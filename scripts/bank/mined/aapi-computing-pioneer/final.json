@@ -3,7 +3,7 @@
   {
    "name": "Jensen Huang",
    "aliases": [],
-   "judge": "npe"
+   "judge": "off-by-one"
   },
   {
    "name": "Jerry Yang",
@@ -11,7 +11,37 @@
    "judge": "off-by-one"
   },
   {
-   "name": "An Wang",
+   "name": "Satya Nadella",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Andrew Ng",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Steve Chen",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Fei-Fei Li",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amit Singhal",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Shantanu Narayen",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sabeer Bhatia",
    "aliases": [],
    "judge": "npe"
   },
@@ -26,19 +56,509 @@
    "judge": "race"
   },
   {
-   "name": "Pradeep Sindhu",
+   "name": "Feng-hsiung Hsu",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tsutomu Shimomura",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Rajeev Motwani",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Prabhakar Raghavan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shankar Sastry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Umesh Vazirani",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sanjeev Arora",
+   "aliases": [
+    "Sanjeev Arora (computer scientist)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Santosh Vempala",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Peter Chen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vinod Dham",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jayshree Ullal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vivek Ranadivé",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Naveen Jain",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ming Hsieh",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pradeep Khosla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Raj Jain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dharmendra Modha",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Thomas Huang",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Thomas Kailath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Krishna Bharat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Leon O. Chua",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lixia Zhang",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sartaj Sahni",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Surajit Chaudhuri",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Theodore Ts'o",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Victor Zue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wen-mei Hwu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yoky Matsuoka",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Isaac Chuang",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kai Li",
    "aliases": [],
    "judge": "race"
   },
   {
    "name": "Kai-Fu Lee",
    "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sanjay Ghemawat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Narendra Karmarkar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nasir Ahmed",
+   "aliases": [
+    "Nasir Ahmed (engineer)"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Lov Grover",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jiawei Han",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Madhu Sudan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Philip S. Yu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jitendra Malik",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jay Chaudhry",
+   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Fei-Fei Li",
+   "name": "Romesh Wadhwani",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Yishan Wong",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tien Tzuo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Aneel Bhusri",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Alexandr Wang",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "Scott Wu",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Jyoti Bansal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Muneeb Ali",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ravindra K. Ahuja",
    "aliases": [],
    "judge": "heisenbug"
+  },
+  {
+   "name": "Arun Netravali",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ashok Agrawala",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ashwin Ram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Avinash Kak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bhubaneswar Mishra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C. Mohan",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Chittoor V. Ramamoorthy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Der-Tsai Lee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ding-Zhu Du",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dennis Hong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "George Varghese",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "H. T. Kung",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "T. C. Hu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thomas Anantharaman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keshab K. Parhi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keshav K Pingali",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "King-Sun Fu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ming C. Lin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paul Tseng",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quoc V. Le",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Radhika Nagpal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Rohit Khare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Srini Devadas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Syed Jafar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Tin Kam Ho",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "V. S. Subrahmanian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vijay Vazirani",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vijay Kumar",
+   "aliases": [
+    "Vijay Kumar (roboticist)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wenliang Du",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xuedong Huang",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yinyu Ye",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Shwetak Patel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sujata Banerjee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jason Cong",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ponnuswamy Sadayappan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prabhat Mishra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Ashutosh Saxena",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Amit Sheth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amit Sahai",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amar Gupta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Chin-Hui Lee",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Victor Bahl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Subhash Kak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Tracy Chou",
+   "aliases": [
+    "Tracy Chou (software engineer)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ken Xie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Andrew Yao",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vijay S. Pande",
+   "aliases": [
+    "Vijay Pande"
+   ],
+   "judge": "race"
   }
  ],
  "_samename": {

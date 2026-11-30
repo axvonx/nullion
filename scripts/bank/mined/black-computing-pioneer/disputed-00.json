@@ -1,91 +1,155 @@
 [
  {
-  "name": "Philip Emeagwali",
-  "a": {
-   "name": "Philip Emeagwali",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Christine Darden",
-  "a": {
-   "name": "Christine Darden",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "memory (no source)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Katherine Johnson",
-  "a": null,
-  "b": {
-   "name": "Katherine Johnson",
-   "aliases": [
-    "Katherine G. Johnson"
-   ],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Mark Dean",
-  "a": null,
-  "b": {
-   "name": "Mark Dean",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Dorothy Vaughan",
-  "a": null,
-  "b": {
-   "name": "Dorothy Vaughan",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-00.txt"
- },
- {
   "name": "Gerald Lawson",
-  "a": null,
-  "b": {
+  "a": {
    "name": "Gerald Lawson",
    "aliases": [],
    "judge": "race",
    "evidence": "memory (no source)"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Marian Croak",
+  "name": "Charles Lee Isbell Jr.",
   "a": null,
   "b": {
-   "name": "Marian Croak",
+   "name": "Charles Lee Isbell Jr.",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "memory (no source)"
+   "judge": "race",
+   "evidence": "Charles Lee Isbell Jr. (refs/derived/black-computing-pioneer.txt (registry lines))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Ayanna Howard",
+  "name": "Cheryl L. Shavers",
   "a": null,
   "b": {
-   "name": "Ayanna Howard",
+   "name": "Cheryl L. Shavers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cheryl L. Shavers (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jakita O. Thomas",
+  "a": null,
+  "b": {
+   "name": "Jakita O. Thomas",
    "aliases": [],
    "judge": "race",
-   "evidence": "memory (no source)"
+   "evidence": "Jakita O. Thomas (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "James Mickens",
+  "a": null,
+  "b": {
+   "name": "James Mickens",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "James Mickens (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "James McLurkin",
+  "a": null,
+  "b": {
+   "name": "James McLurkin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "James McLurkin (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Joseph Monroe",
+  "a": null,
+  "b": {
+   "name": "Joseph Monroe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joseph Monroe (computer scientist) (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kaya Thomas",
+  "a": null,
+  "b": {
+   "name": "Kaya Thomas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kaya Thomas (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kelsey Hightower",
+  "a": null,
+  "b": {
+   "name": "Kelsey Hightower",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Kelsey Hightower (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kenneth Washington",
+  "a": null,
+  "b": {
+   "name": "Kenneth Washington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kenneth Washington (engineer) (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kerrie Holley",
+  "a": null,
+  "b": {
+   "name": "Kerrie Holley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kerrie Holley (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kevin Kornegay",
+  "a": null,
+  "b": {
+   "name": "Kevin Kornegay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kevin Kornegay (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Leilani Battle",
+  "a": null,
+  "b": {
+   "name": "Leilani Battle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Leilani Battle (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lester Mackey",
+  "a": null,
+  "b": {
+   "name": "Lester Mackey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lester Mackey (refs/derived/black-computing-pioneer.txt (registry lines))"
   },
   "batch": "batch-00.txt"
  }

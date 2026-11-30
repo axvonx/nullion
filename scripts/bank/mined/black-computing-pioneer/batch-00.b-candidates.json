@@ -2,59 +2,259 @@
  "black-computing-pioneer": [
   {
    "name": "Katherine Johnson",
-   "aliases": [
-    "Katherine G. Johnson"
-   ],
+   "aliases": [],
    "judge": "off-by-one",
-   "evidence": "memory (no source)"
+   "evidence": "Katherine Johnson (refs/derived/black-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Mark Dean",
    "aliases": [],
    "judge": "npe",
-   "evidence": "memory (no source)"
+   "evidence": "Mark Dean (computer scientist) (refs/derived/black-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Dorothy Vaughan",
    "aliases": [],
    "judge": "leak",
-   "evidence": "memory (no source)"
-  },
-  {
-   "name": "Gerald Lawson",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "memory (no source)"
+   "evidence": "Dorothy Vaughan (refs/derived/black-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Marian Croak",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "memory (no source)"
+   "evidence": "Marian Croak (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Annie Easley",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Annie Easley (refs/derived/black-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Ayanna Howard",
    "aliases": [],
+   "judge": "npe",
+   "evidence": "Ayanna Howard (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Brandeis Marshall",
+   "aliases": [],
    "judge": "race",
-   "evidence": "memory (no source)"
+   "evidence": "Brandeis Marshall (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Carlotta Berry",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carlotta Berry (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Carol Espy-Wilson",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carol Espy-Wilson (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Charles Lee Isbell Jr.",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Charles Lee Isbell Jr. (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Cheryl L. Shavers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cheryl L. Shavers (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Chinasa T. Okolo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chinasa T. Okolo (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Clarence Ellis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clarence Ellis (computer scientist) (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Deborah Washington Brown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deborah Washington Brown (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Gladys West",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gladys West (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Jakita O. Thomas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jakita O. Thomas (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "James Mickens",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "James Mickens (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "James McLurkin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "James McLurkin (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Jelani Nelson",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jelani Nelson (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Joseph Monroe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joseph Monroe (computer scientist) (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Joy Buolamwini",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Joy Buolamwini (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Juan E. Gilbert",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Juan E. Gilbert (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Kaya Thomas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kaya Thomas (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Kelsey Hightower",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Kelsey Hightower (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Kenneth Washington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kenneth Washington (engineer) (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Kerrie Holley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kerrie Holley (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Kevin Kornegay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kevin Kornegay (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Kimberly Bryant",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kimberly Bryant (technologist) (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Latanya Sweeney",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Latanya Sweeney (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Leilani Battle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Leilani Battle (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Lester Mackey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lester Mackey (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Melba Roy Mouton",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Melba Roy Mouton (refs/derived/black-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Mary Jackson",
-   "aliases": [
-    "Mary W. Jackson"
-   ],
+   "aliases": [],
    "judge": "leak",
-   "evidence": "memory (no source)"
+   "evidence": "Mary Jackson (engineer) (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Nashlie Sephus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nashlie Sephus (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Odest Chadwicke Jenkins",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Odest Chadwicke Jenkins (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Roy Clay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roy Clay (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Seny Kamara",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Seny Kamara (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Shaundra Daily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shaundra Daily (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Tawanna Dillahunt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tawanna Dillahunt (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Timnit Gebru",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Timnit Gebru (refs/derived/black-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Valerie Taylor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Valerie Taylor (computer scientist) (refs/derived/black-computing-pioneer.txt (registry lines))"
   }
  ],
  "womm_candidates": [
+  "Gladys West",
   "Mary Jackson",
-  "Dorothy Vaughan",
-  "Mark Dean"
+  "Timnit Gebru"
  ],
  "bitflip_candidates": [
-  "Marian Croak",
-  "Ayanna Howard",
-  "Gerald Lawson"
+  "Roy Clay",
+  "Clarence Ellis",
+  "Melba Roy Mouton"
  ]
 }

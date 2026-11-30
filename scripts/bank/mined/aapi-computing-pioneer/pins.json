@@ -1,0 +1,43 @@
+{
+ "bitflip": {
+  "name": "Nasir Ahmed",
+  "why": "He co-invented the discrete cosine transform (DCT) that underpins JPEG, but almost nobody could name him unprompted, and he is a documented Indian-born American engineer."
+ },
+ "womm": [
+  {
+   "name": "Tsutomu Shimomura",
+   "why": "His 1994 hunt for hacker Kevin Mitnick is a famous cybersecurity story that people still retell, and it is his most-cited computing claim to fame."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Lov Grover",
+    "why": "Grover's search algorithm is famous among quantum computing people, so it is real but less exotic than Ahmed."
+   },
+   {
+    "name": "Leon O. Chua",
+    "why": "He predicted the memristor, a fourth circuit element, which makes him a known but niche pick for circuit theorists."
+   },
+   {
+    "name": "Peter Chen",
+    "why": "He created the entity-relationship model, which database students meet, so he is obscure but not truly exotic."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Feng-hsiung Hsu",
+    "why": "His Deep Blue chess machine beating Kasparov is a well-known milestone, but it is a respected story rather than a retold oddity."
+   },
+   {
+    "name": "Sanjay Ghemawat",
+    "why": "He co-designed Google's MapReduce and GFS, which are influential but not the kind of story people reach for to sound clever."
+   },
+   {
+    "name": "Theodore Ts'o",
+    "why": "He is a long-time Linux ext4 maintainer whose name is known in kernel circles, but he lacks a famous story."
+   }
+  ]
+ }
+}

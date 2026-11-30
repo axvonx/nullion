@@ -1,25 +1,23 @@
 {
- "wiki": [
-  "Category:Computer graphics pioneers",
-  "Category:American pioneers",
-  "Category:Aviation pioneers"
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "derived/black-computing-pioneer.txt",
+   "regex": "^(.+)$"
+  }
  ],
  "covers": {
   "Hardware and systems engineers": [
-   "Category:American pioneers",
-   "Category:Computer graphics pioneers"
+   "refs/derived/black-computing-pioneer.txt"
   ],
   "Video game hardware and software engineers": [
-   "Category:American pioneers",
-   "Category:Computer graphics pioneers"
+   "refs/derived/black-computing-pioneer.txt"
   ],
   "Mathematicians and NASA computing staff": [
-   "Category:American pioneers",
-   "Category:Aviation pioneers"
+   "refs/derived/black-computing-pioneer.txt"
   ],
   "Academic computer scientists and roboticists": [
-   "Category:American pioneers",
-   "Category:Computer graphics pioneers"
+   "refs/derived/black-computing-pioneer.txt"
   ]
  }
 }

@@ -1,20 +1,79 @@
 # Scoring report
 
-No scoring report was written for black-computing-pioneer.
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+## black-computing-pioneer
+
+40 candidates; 35 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Ayanna Howard | 0 | 1 | 0 | 0.40 | npe | judge | npe | — |
+| Clarence Ellis | 0 | 1 | 1 | 0.40 | race | judge | race | — |
+| Kimberly Bryant | 0 | 1 | 0 | 0.40 | leak | judge | leak | — |
+| Katherine Johnson ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Mark Dean ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Dorothy Vaughan ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Marian Croak ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Valerie Taylor ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Annie Easley ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Gladys West | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| Mary Jackson ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Melba Roy Mouton | 0 | 0 | 0 | 0.00 | bitflip | pin | leak | — |
+| Joy Buolamwini ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Timnit Gebru ⚠ no evidence | 0 | 0 | 4 | 0.00 | npe | judge | npe | — |
+| Latanya Sweeney ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Juan E. Gilbert ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Carlotta Berry ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Chinasa T. Okolo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Jelani Nelson ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Roy Clay ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Odest Chadwicke Jenkins ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nashlie Sephus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Brandeis Marshall ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Carol Espy-Wilson ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Deborah Washington Brown ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Shaundra Daily ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tawanna Dillahunt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Seny Kamara ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gerald Lawson ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Charles Lee Isbell Jr. ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Jakita O. Thomas ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| James McLurkin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kerrie Holley ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Lester Mackey ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cheryl L. Shavers ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| James Mickens ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kaya Thomas ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kelsey Hightower ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Kevin Kornegay ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Leilani Battle ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
 
 ## black-computing-pioneer
 _Name a Black pioneer in computing_
 
 Works on my machine:
-- [ ] Katherine Johnson
-- [ ] Dorothy Vaughan
-- [ ] Mark Dean
+- [ ] Valerie Taylor
+- [ ] Clarence Ellis
+- [ ] Roy Clay
+- [ ] Gladys West
+- [ ] Mary Jackson
+- [ ] Timnit Gebru
 - [ ] other: 
 
 Bit Flip:
-- [ ] Marian Croak
-- [ ] Gerald Lawson
-- [ ] Ayanna Howard
+- [ ] Melba Roy Mouton
+- [ ] Nashlie Sephus
+- [ ] Odest Chadwicke Jenkins
+- [ ] Roy Clay
+- [ ] Clarence Ellis
 - [ ] other: 
 
 ```
@@ -23,49 +82,72 @@ Bit Flip:
 
 | stage | status | seconds |
 |---|---|---|
-| plan | done | 8 |
+| plan | done | 0 |
 | harvest | done | 0 |
-| filter | done | 11 |
+| filter | done | 24 |
 | compare | done | 0 |
-| escalate | done | 6 |
-| merge | failed | 0 |
-| aliases | pending |  |
-| recall | pending |  |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
+| escalate | done | 15 |
+| merge | done | 11 |
+| aliases | done | 14 |
+| recall | done | 50 |
+| links | done | 0 |
+| precision | done | 13 |
+| search | failed | 2 |
 | report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-30 22:08 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage merge failed: black-computing-pioneer: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest**
+Generated 2026-11-30 23:07 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
-- scripts/bank/plans/black-computing-pioneer.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (Melba Roy Mouton; Gladys West): the owner confirms or swaps them (reasons and contenders in the report)
+- scripts/bank/obvious-draft/black-computing-pioneer.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
-| filter kept | PASS | pass A kept 3, pass B kept 7 of 1132 harvested lines |
-| answer count | WARN | 0 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | WARN | 0 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| filter kept | PASS | pass A kept 29, pass B kept 41 of 78 harvested lines |
+| obvious coverage | PASS | 11/11 obvious answers accepted |
+| head recall | PASS | head 14/16 common and mid probe answers playable (88%); all depths 15/17 (88%); 0 Inbox-only, 2 added to the Inbox; misses: Evelyn Boyd Granville, Rediet Abebe (design/recall/black-computing-pioneer-probe.md) |
+| link coverage | WARN | 5/35 answers have an article (0 found now) (14%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
+| answer count | WARN | 35 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 0 | 0 |
-| Works on my machine | 0 | 0 |
-| Null pointer exception | 0 | 0 |
-| Memory leak | 0 | 0 |
-| Race condition | 0 | 0 |
-| Heisenbug | 0 | 0 |
-| Bit Flip | 0 | 0 |
+| Off-by-one | 1 | 1 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 5 | 5 |
+| Memory leak | 6 | 6 |
+| Race condition | 20 | 20 |
+| Heisenbug | 1 | 1 |
+| Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 0.
+Inbox (never accepted in play): 8.
+
+Source gaps (report only, adopting a source is the owner's call): 2 listed answers the bank lacks; 6 proposed sources exist (design/source-audit/black-computing-pioneer.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: Melba Roy Mouton**: A NASA mathematician who computed orbital trajectories by hand and later managed the human computers, so almost nobody would name her, yet her Wikipedia article and NASA records verify her work.
+- **Works on my machine: Gladys West**: Her unrecognised mathematical modelling of the Earth's shape underpins GPS, a hidden-figure story people love to retell.
+
+Contenders:
+
+- Bit Flip: Nashlie Sephus: Her facial-recognition bias research at Amazon is documented, but it is too familiar in AI circles to count as exotic.
+- Bit Flip: Odest Chadwicke Jenkins: A respected roboticist with a real record, but a niche pick that some players would still recognise.
+- Bit Flip: Clarence Ellis: A Xerox PARC office-systems pioneer with a verifiable record, but too obscure for a show-off to reach for.
+- Works on my machine: Mary Jackson: Her NASA engineering career is known mainly through the film Hidden Figures, so she is famous rather than an oddity.
+- Works on my machine: Timnit Gebru: Her high-profile exit from Google is widely discussed, but it is a controversy story rather than a clever pick.
+- Works on my machine: Valerie Taylor: A pioneering computer scientist in her own right, but she lacks a famous oddity or retold story that players would reach for.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -76,20 +158,20 @@ Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose
 _Name a Black pioneer in computing_
 
 Works on my machine:
-- [ ] Philip Emeagwali
-- [ ] Christine Darden
+- [ ] Valerie Taylor
+- [ ] Clarence Ellis
+- [ ] Roy Clay
+- [ ] Gladys West
 - [ ] Mary Jackson
-- [ ] Dorothy Vaughan
-- [ ] Mark Dean
+- [ ] Timnit Gebru
 - [ ] other: 
 
 Bit Flip:
-- [ ] Philip Emeagwali
-- [ ] Christine Darden
-- [ ] Mary Jackson
-- [ ] Marian Croak
-- [ ] Ayanna Howard
-- [ ] Gerald Lawson
+- [ ] Melba Roy Mouton
+- [ ] Nashlie Sephus
+- [ ] Odest Chadwicke Jenkins
+- [ ] Roy Clay
+- [ ] Clarence Ellis
 - [ ] other: 
 
 ```
@@ -98,15 +180,15 @@ Bit Flip:
 
 | stage | status | seconds |
 |---|---|---|
-| plan | done | 8 |
+| plan | done | 0 |
 | harvest | done | 0 |
-| filter | done | 18 |
+| filter | done | 24 |
 | compare | done | 0 |
-| escalate | done | 10 |
-| merge | failed | 0 |
-| aliases | pending |  |
-| recall | pending |  |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| escalate | done | 15 |
+| merge | done | 11 |
+| aliases | done | 14 |
+| recall | done | 50 |
+| links | done | 0 |
+| precision | done | 0 |
+| search | done | 0 |
+| report | running |  |

@@ -2,55 +2,115 @@
  "hispanic-latino-computing-pioneer": [
   {
    "name": "Luis von Ahn",
-   "aliases": [
-    "Luis Von Ahn"
-   ],
+   "aliases": [],
    "judge": "off-by-one",
-   "evidence": "memory (no source)"
+   "evidence": "Luis von Ahn (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Manuel Blum",
    "aliases": [],
    "judge": "npe",
-   "evidence": "memory (no source)"
-  },
-  {
-   "name": "Ellen Ochoa",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "memory (no source)"
+   "evidence": "Manuel Blum (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Gonzalo Navarro",
    "aliases": [],
    "judge": "leak",
-   "evidence": "memory (no source)"
+   "evidence": "Gonzalo Navarro (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Ricardo Baeza-Yates",
-   "aliases": [
-    "Ricardo Baeza Yates"
-   ],
+   "aliases": [],
    "judge": "race",
-   "evidence": "memory (no source)"
+   "evidence": "Ricardo Baeza-Yates (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Héctor García-Molina",
-   "aliases": [
-    "Hector Garcia-Molina"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "memory (no source)"
+   "evidence": "Héctor García-Molina (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Martín Abadi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Martín Abadi (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Luis Gravano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luis Gravano (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Miguel de Icaza",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Miguel de Icaza (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Matías Duarte",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Matías Duarte (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Sergio Rajsbaum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sergio Rajsbaum (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Eric Goles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eric Goles (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Verónica Dahl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Alberto O. Mendelzon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alberto O. Mendelzon (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Manuel Sadosky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Manuel Sadosky (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Verónica Becher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Verónica Becher (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "J.J. Garcia-Luna-Aceves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "J.J. Garcia-Luna-Aceves (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Carlos Gershenson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carlos Gershenson (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
   }
  ],
  "womm_candidates": [
-  "Luis von Ahn",
   "Manuel Blum",
-  "Ellen Ochoa"
+  "Luis von Ahn",
+  "Gonzalo Navarro"
  ],
  "bitflip_candidates": [
-  "Gonzalo Navarro",
-  "Héctor García-Molina",
-  "Ricardo Baeza-Yates"
+  "Verónica Dahl",
+  "Alberto O. Mendelzon",
+  "Manuel Sadosky"
  ]
 }

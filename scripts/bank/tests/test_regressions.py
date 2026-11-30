@@ -182,6 +182,12 @@ class MemoryShape(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "belongs inside each sub-kind"):
             P.check_memory(d, None, False)
 
+    def test_answer_in_two_sub_kinds_counts_once(self):  # Sonnet listed Lynn Conway twice; the check rejected it
+        d = {"subkinds": [{"name": "hw", "answers": [{"name": "Lynn Conway", "depth": "npe"}], "sources": [{"k": 1}]},
+                          {"name": "cs", "answers": [{"name": "lynn conway", "depth": "mid"}], "sources": []}]}
+        probe = P.memory_probe(d)
+        self.assertEqual([(x["name"], x["sub_kind"]) for x in probe], [("Lynn Conway", "hw")])
+
     def test_no_sub_kind_source_rejected(self):
         d = {"subkinds": [{"name": "a", "answers": [{"name": "x", "depth": P.DEPTHS[0]}], "sources": []}]}
         with self.assertRaisesRegex(ValueError, "no sub-kind names a source"):
@@ -368,6 +374,18 @@ class PipelinePrecision(unittest.TestCase):
             self.assertEqual(calls["score"], 2)
             self.assertEqual(run.state["gates"]["precision"]["level"], "pass")
             self.assertIn("first sample 0%", run.state["gates"]["precision"]["detail"])
+
+
+class WikiIntersect(unittest.TestCase):
+    def test_direct_whole_identity_only_with_computing(self):  # people categories Wikipedia does not hold directly
+        WI = load("wiki_intersect", "scripts/bank/wiki-intersect.py")
+        cats = {"Category:Direct CS": ["Ada"], "Category:Identity": ["Bea", "Cal"], "Category:CS": ["Cal", "Dee"]}
+        with mock.patch.object(WI.W, "members", lambda c: (cats.get(c, []), [])), \
+                mock.patch.object(WI, "SETS", {"x": {"direct": ["Direct CS"], "identity": ["Identity"]}}), \
+                mock.patch.object(WI, "COMPUTING", ["CS"]):
+            self.assertEqual(WI.build("x"), ["Ada", "Cal"])  # Bea is not in computing; Dee has no identity match
+            with mock.patch.object(WI, "SETS", {"x": {"direct": [], "identity": ["Nope"]}}), self.assertRaises(SystemExit):
+                WI.build("x")  # an empty intersection is a mistake in SETS, not an empty category
 
 
 class JevSlots(unittest.TestCase):

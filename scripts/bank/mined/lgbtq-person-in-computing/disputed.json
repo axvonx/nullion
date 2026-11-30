@@ -1,46 +1,35 @@
 [
  {
-  "name": "Alan Turing",
+  "name": "Ian Coldwater",
   "a": {
-   "name": "Alan Turing",
+   "name": "Ian Coldwater",
    "aliases": [],
-   "judge": "race",
-   "evidence": "memory (no source)"
+   "judge": "heisenbug",
+   "evidence": "Ian Coldwater (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Lynn Conway",
-  "a": {
-   "name": "Lynn Conway",
+  "name": "Christopher Strachey",
+  "a": null,
+  "b": {
+   "name": "Christopher Strachey",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)"
+   "judge": "heisenbug",
+   "evidence": "Christopher Strachey (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Sophie Wilson",
-  "a": {
-   "name": "Sophie Wilson",
+  "name": "Luca Trevisan",
+  "a": null,
+  "b": {
+   "name": "Luca Trevisan",
    "aliases": [],
-   "judge": "npe",
-   "evidence": "memory (no source)"
+   "judge": "heisenbug",
+   "evidence": "Luca Trevisan (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
   },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Tim Cook",
-  "a": {
-   "name": "Tim Cook",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)"
-  },
-  "b": null,
   "batch": "batch-00.txt"
  }
 ]

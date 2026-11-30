@@ -1,46 +1,67 @@
 {
  "hispanic-latino-computing-pioneer": [
   {
-   "name": "Luis von Ahn",
-   "aliases": [
-    "Luis Von Ahn"
-   ],
-   "judge": "off-by-one",
-   "why": "Scope example; CAPTCHA, reCAPTCHA"
-  },
-  {
-   "name": "Manuel Blum",
-   "aliases": [],
-   "judge": "npe",
-   "why": "Scope example; Turing Award theorist"
-  },
-  {
-   "name": "Ellen Ochoa",
+   "name": "Eric Goles",
    "aliases": [],
    "judge": "leak",
-   "why": "Scope sub-kind; NASA engineer"
+   "confidence": "low",
+   "why": "Chilean; Hispanic classification uncertain"
   },
   {
-   "name": "Gonzalo Navarro",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Scope example; compressed data structures"
-  },
-  {
-   "name": "Ricardo Baeza-Yates",
+   "name": "Veronica Dahl",
    "aliases": [
-    "Ricardo Baeza Yates"
+    "Verónica Dahl"
    ],
    "judge": "race",
-   "why": "Scope example; web search research"
+   "why": "Logic programming; accented spelling alias"
   },
   {
-   "name": "Héctor García-Molina",
+   "name": "J.J. Garcia-Luna-Aceves",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Network routing protocols researcher"
+  },
+  {
+   "name": "Gabriel Wainer",
+   "aliases": [],
+   "judge": "race",
+   "why": "DEVS simulation; Argentine computer scientist"
+  },
+  {
+   "name": "Carlos A. Coello Coello",
    "aliases": [
-    "Hector Garcia-Molina"
+    "Carlos Coello Coello"
    ],
-   "judge": "heisenbug",
-   "why": "Scope example; database systems"
+   "judge": "leak",
+   "why": "Evolutionary multi-objective optimization researcher"
+  },
+  {
+   "name": "Marina Umaschi Bers",
+   "aliases": [],
+   "judge": "race",
+   "why": "Developmental technologies; childhood computing"
+  },
+  {
+   "name": "Jorge Urrutia Galicia",
+   "aliases": [],
+   "judge": "race",
+   "why": "Computational geometry researcher"
+  },
+  {
+   "name": "Fabián E. Bustamante",
+   "aliases": [
+    "Fabian E. Bustamante"
+   ],
+   "judge": "race",
+   "why": "Distributed systems researcher"
+  },
+  {
+   "name": "María Cecilia Rivara",
+   "aliases": [
+    "Maria Cecilia Rivara"
+   ],
+   "judge": "race",
+   "why": "Mesh refinement algorithms researcher"
   }
  ]
 }

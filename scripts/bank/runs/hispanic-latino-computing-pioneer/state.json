@@ -3,37 +3,123 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-11-30T22:50:44+00:00",
-   "seconds": 17,
+   "started": "2026-11-30T23:01:48+00:00",
+   "seconds": 0,
    "pipeline": 1,
-   "commit": "cf8bec8+dirty",
-   "finished": "2026-11-30T22:51:02+00:00"
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:01:48+00:00"
   },
   "harvest": {
-   "status": "failed",
-   "started": "2026-11-30T22:51:02+00:00",
+   "status": "done",
+   "started": "2026-11-30T23:01:48+00:00",
    "seconds": 0,
-   "error": "scripts/bank/mined/hispanic-latino-computing-pioneer already holds hand-run outputs (['batch-00.in.txt', 'batch-00.a-candidates.json', 'batch-00.a-aliases.json']...): rerun with --force to discard them and start this category over"
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:01:48+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T23:01:48+00:00",
+   "seconds": 27,
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:02:16+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T23:02:16+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:02:16+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T23:02:16+00:00",
+   "seconds": 15,
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:02:30+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T23:02:30+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:02:40+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T23:11:04+00:00",
+   "seconds": 6,
+   "pipeline": 1,
+   "commit": "0d2aeb1f+dirty",
+   "finished": "2026-11-30T23:11:09+00:00"
+  },
+  "recall": {
+   "status": "failed",
+   "started": "2026-11-30T23:11:10+00:00",
+   "seconds": 4,
+   "error": "GATE FAILED: head recall: head 11/15 common and mid probe answers playable (73%); all depths 18/30 (60%); 12 Inbox-only, 0 added to the Inbox; misses: Eduardo Sontag, Marcos Kiwi, Alejandro López-Ortiz, Carlos Castillo, César Hidalgo, Marcelo Arenas, Pablo Barceló, Leopoldo Bertossi, Juan Reutter, Jorge Pérez, Francisco Rodríguez-Henríquez, Rafael Reif (design/recall/hispanic-latino-computing-pioneer-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
- "gates": {},
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 17, pass B kept 22 of 126 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "6/6 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "fail",
+   "detail": "head 11/15 common and mid probe answers playable (73%); all depths 18/30 (60%); 12 Inbox-only, 0 added to the Inbox; misses: Eduardo Sontag, Marcos Kiwi, Alejandro López-Ortiz, Carlos Castillo, César Hidalgo, Marcelo Arenas, Pablo Barceló, Leopoldo Bertossi, Juan Reutter, Jorge Pérez, Francisco Rodríguez-Henríquez, Rafael Reif (design/recall/hispanic-latino-computing-pioneer-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  }
+ },
  "warnings": [
   {
-   "stage": "plan",
-   "text": "scripts/bank/plans/hispanic-latino-computing-pioneer.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Manuel Sadosky; Luis von Ahn): the owner confirms or swaps them (reasons and contenders in the report)"
   }
  ],
- "plan_origin": "llm-drafted",
+ "plan_origin": "existing",
  "harvest": {
   "batches": 1,
-  "lines": 109,
-  "summary": "hispanic-latino-computing-pioneer: 106 mined lines from 3 sources -> 1 batches in scripts/bank/mined/hispanic-latino-computing-pioneer"
+  "lines": 126,
+  "summary": "hispanic-latino-computing-pioneer: 125 mined lines from 1 sources -> 1 batches in scripts/bank/mined/hispanic-latino-computing-pioneer"
  },
  "filter": [
-  "batch-00.a: 6 kept",
-  "batch-00.b: 0 kept"
+  "batch-00.a: 17 kept",
+  "batch-00.b: 22 kept"
  ],
- "compare": "hispanic-latino-computing-pioneer: 0 agreed, 6 disputed (100%) across 1 batches",
- "escalate": "6 disputes in 1 calls -> 6 kept (0 low-confidence -> Inbox), 0 dropped",
- "samename": "0 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined"
+ "compare": "hispanic-latino-computing-pioneer: 14 agreed, 10 disputed (42%) across 1 batches",
+ "escalate": "10 disputes in 1 calls -> 9 kept (1 low-confidence -> Inbox), 1 dropped",
+ "samename": "1 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Manuel Sadosky",
+  "womm": [
+   "Luis von Ahn"
+  ]
+ },
+ "merge": "22 tiered answers, 1 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "hispanic-latino-computing-pioneer: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "13 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/hispanic-latino-computing-pioneer.md)",
+ "recall": {
+  "head_share": 0.733,
+  "playable": 18,
+  "real": 30,
+  "inbox_only": 12,
+  "added": 0,
+  "not_members": 1,
+  "report": "design/recall/hispanic-latino-computing-pioneer-probe.md"
+ },
+ "links": "0/31 answers have an article (0 found now)",
+ "search": "hispanic-latino-computing-pioneer: 31 answers, 0 asked, 0 stale dropped"
 }

@@ -262,7 +262,9 @@ REFS: dict[str, tuple[str, str]] = {
     "github-topic-dependency-injection.txt": S("GitHub Topics", "https://github.com/topics"),
     "x86-sdm-index.tsv": S("Intel SDM", "https://www.felixcloutier.com/x86/"),
 }
-REF_PREFIXES = {"wikipedia-lists/": WIKIPEDIA}
+REF_PREFIXES = {
+    # scripts/bank/wiki-intersect.py: Wikipedia's own category membership, intersected (people categories).
+    "derived/": WIKIPEDIA,"wikipedia-lists/": WIKIPEDIA}
 
 # Headings that are not a tree, repo or Wikipedia/Repology listing (older hand-run harvests).
 EXACT_HEADINGS: dict[str, list[tuple[str, str]]] = {

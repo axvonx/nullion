@@ -2,13 +2,42 @@
  "lgbtq-person-in-computing": [
   {
    "name": "Alan Turing",
+   "aliases": [
+    "Alan Mathison Turing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Audrey Tang",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Emma Haruka Iwao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Liz Fong-Jones",
    "aliases": [],
    "judge": "race"
   },
   {
    "name": "Lynn Conway",
    "aliases": [],
-   "judge": "leak"
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Peter Thiel",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sam Altman",
+   "aliases": [],
+   "judge": "npe"
   },
   {
    "name": "Sophie Wilson",
@@ -16,9 +45,15 @@
    "judge": "npe"
   },
   {
-   "name": "Tim Cook",
+   "name": "Ian Coldwater",
    "aliases": [],
-   "judge": "off-by-one"
+   "judge": "race"
+  },
+  {
+   "name": "Luca Trevisan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
  "_samename": {

@@ -1,0 +1,82 @@
+{
+ "Danielle Bunten Berry": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game designer (M.U.L.E., Modem Wars) who publicly identified as gay; Wikipedia article exists; no source line, kept from memory."
+ },
+ "Alan Turing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named as an example in the scope spec and in registry source line; race tier matches the spec."
+ },
+ "Luca Trevisan": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Registry source line confirms; openly gay theoretical computer scientist. Theory specialists fit race, not heisenbug (deep internals)."
+ },
+ "Tom Jennings": {
+  "member": true,
+  "tier_ok": false,
+  "why": "FidoNet founder with a Wikipedia article; publicly gay per my knowledge, no source line. Obscure history figure fits race better than heisenbug."
+ },
+ "Rebecca Heineman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Video game programmer (Interplay, BioWare) who publicly identifies as a trans woman; Wikipedia article exists; race tier fits specialists."
+ },
+ "Sophie Wilson": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope spec examples and registry source line; ARM and BBC BASIC designer who is openly trans; npe matches spec."
+ },
+ "Peter Thiel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Registry source line confirms; openly gay tech founder (PayPal, Palantir); npe tier is plausible for a widely known figure."
+ },
+ "Tim Gill": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Colorado software entrepreneur (Quark) and publicly gay philanthropist; Wikipedia article exists; no source line, kept from memory. Race tier is reasonable."
+ },
+ "Ian Coldwater": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Registry source line confirms; openly queer/trans Kubernetes security researcher; race tier fits specialists."
+ },
+ "Sage Sharp": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Publicly non-binary Linux kernel and open-source contributor with a Wikipedia article; no source line. Heisenbug (deep internals) overstates her tier; race fits better."
+ },
+ "Sam Altman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Registry source line confirms; openly gay tech executive (OpenAI); npe tier fits a widely known name."
+ },
+ "Audrey Tang": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Registry source line confirms; openly trans Taiwanese digital minister and software developer; npe tier is plausible."
+ },
+ "Meredith L. Patterson": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Security researcher (LangSec) who publicly identifies as queer/trans, with a Wikipedia article and no source line. Heisenbug fits parsing and security internals specialists."
+ },
+ "Mary Ann Horton": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early Usenet and email pioneer who publicly identifies as a trans woman; Wikipedia article exists; race tier fits specialists."
+ },
+ "Liz Fong-Jones": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Registry source line confirms; openly queer SRE and Honeycomb engineer; race tier fits specialists."
+ },
+ "Tim Cook": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named as an off-by-one example in the scope spec; openly gay Apple CEO with a Wikipedia article."
+ }
+}

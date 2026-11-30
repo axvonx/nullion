@@ -1,3 +1,82 @@
 {
- "hispanic-latino-computing-pioneer": []
+ "hispanic-latino-computing-pioneer": [
+  {
+   "name": "Luis von Ahn",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Manuel Blum",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gonzalo Navarro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ricardo Baeza-Yates",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Héctor García-Molina",
+   "aliases": [
+    "Hector Garcia-Molina"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Martín Abadi",
+   "aliases": [
+    "Martin Abadi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Luis Gravano",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Miguel de Icaza",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Matías Duarte",
+   "aliases": [
+    "Matias Duarte"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sergio Rajsbaum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alberto O. Mendelzon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Manuel Sadosky",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Verónica Becher",
+   "aliases": [
+    "Veronica Becher"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Carlos Gershenson",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
 }

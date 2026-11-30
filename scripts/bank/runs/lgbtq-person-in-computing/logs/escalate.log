@@ -1,3 +1,6 @@
 --- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 3206 chars, stdout 621 chars
 {"files": {"scripts/bank/mined/lgbtq-person-in-computing/resolved-00-candidates.json": {"lgbtq-person-in-computing": [{"name": "Alan Turing", "aliases": [], "judge": "race", "why": "Scope example; Wikipedia classifies as gay"}, {"name": "Lynn Conway", "aliases": [], "judge": "leak", "why": "Publicly out trans woman; VLSI pioneer"}, {"name": "Sophie Wilson", "aliases": [], "judge": "npe", "why": "Publicly out trans woman; ARM co-designer"}, {"name": "Tim Cook", "aliases": [], "judge": "off-by-one", "why": "Publicly out gay; Apple CEO"}]}, "scripts/bank/mined/lgbtq-person-in-computing/resolved-00-aliases.json": {}}}
 stderr: usage: 4553 in, 1085 out
+--- gemini via claude:claude-haiku-5-5 call, 6s, exit 0, prompt 3206 chars, stdout 461 chars
+{"files": {"scripts/bank/mined/lgbtq-person-in-computing/resolved-00-candidates.json": {"lgbtq-person-in-computing": [{"name": "Ian Coldwater", "aliases": [], "judge": "race", "why": "Openly trans Kubernetes security engineer"}, {"name": "Luca Trevisan", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Theory computer scientist; self-identification unverified"}]}, "scripts/bank/mined/lgbtq-person-in-computing/resolved-00-aliases.json": {}}}
+stderr: usage: 4559 in, 976 out

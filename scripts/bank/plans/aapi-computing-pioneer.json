@@ -1,53 +1,23 @@
 {
- "wiki": [
-  "Category:Computer graphics pioneers",
-  "Category:American pioneers",
-  "Category:Pacific Islands American history"
- ],
- "heads": [
-  "Wang",
-  "Huang",
-  "Yang",
-  "Khosla",
-  "Reddy",
-  "Sindhu",
-  "Kai-Fu Lee",
-  "Fei-Fei Li"
- ],
- "trees": [
-  "kernel",
-  "src/linux",
-  "src/llvm",
-  "src/cpython",
-  "src/freebsd"
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "derived/aapi-computing-pioneer.txt",
+   "regex": "^(.+)$"
+  }
  ],
  "covers": {
   "hardware and memory": [
-   "Category:Computer graphics pioneers",
-   "Category:American pioneers",
-   "kernel",
-   "src/linux",
-   "src/freebsd"
+   "refs/derived/aapi-computing-pioneer.txt"
   ],
   "internet and company founders": [
-   "Category:American pioneers",
-   "Category:Computer graphics pioneers",
-   "kernel",
-   "src/linux",
-   "src/freebsd"
+   "refs/derived/aapi-computing-pioneer.txt"
   ],
   "software and networking engineers": [
-   "kernel",
-   "src/linux",
-   "src/freebsd",
-   "src/llvm",
-   "src/cpython"
+   "refs/derived/aapi-computing-pioneer.txt"
   ],
   "AI and research leaders": [
-   "Category:Computer graphics pioneers",
-   "kernel",
-   "src/llvm",
-   "src/cpython"
+   "refs/derived/aapi-computing-pioneer.txt"
   ]
  }
 }

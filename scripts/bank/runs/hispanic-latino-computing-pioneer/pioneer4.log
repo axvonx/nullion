@@ -1,0 +1,10 @@
+[hispanic-latino-computing-pioneer] plan: done (skipped)
+[hispanic-latino-computing-pioneer] harvest: done (skipped)
+[hispanic-latino-computing-pioneer] filter: done (skipped)
+[hispanic-latino-computing-pioneer] compare: done (skipped)
+[hispanic-latino-computing-pioneer] escalate: done (skipped)
+[hispanic-latino-computing-pioneer] merge: done (skipped)
+[hispanic-latino-computing-pioneer] aliases: done (skipped)
+[hispanic-latino-computing-pioneer] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 11/15 common and mid probe answers playable (73%); all depths 18/30 (60%); 12 Inbox-only, 0 added to the Inbox; misses: Eduardo Sontag, Marcos Kiwi, Alejandro López-Ortiz, Carlos Castillo, César Hidalgo, Marcelo Arenas, Pablo Barceló, Leopoldo Bertossi, Juan Reutter, Jorge Pérez, Francisco Rodríguez-Henríquez, Rafael Reif (design/recall/hispanic-latino-computing-pioneer-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

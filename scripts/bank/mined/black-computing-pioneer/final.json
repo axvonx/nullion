@@ -1,44 +1,21 @@
 {
  "black-computing-pioneer": [
   {
-   "name": "Mary Jackson",
-   "aliases": [
-    "Mary W. Jackson"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Philip Emeagwali",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Christine Darden",
-   "aliases": [],
-   "judge": "race",
-   "confidence": "low"
-  },
-  {
    "name": "Katherine Johnson",
-   "aliases": [
-    "Katherine G. Johnson"
-   ],
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
    "name": "Mark Dean",
-   "aliases": [],
+   "aliases": [
+    "Mark Dean (computer scientist)"
+   ],
    "judge": "npe"
   },
   {
    "name": "Dorothy Vaughan",
    "aliases": [],
    "judge": "leak"
-  },
-  {
-   "name": "Gerald Lawson",
-   "aliases": [],
-   "judge": "race"
   },
   {
    "name": "Marian Croak",
@@ -48,12 +25,218 @@
   {
    "name": "Ayanna Howard",
    "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Valerie Taylor",
+   "aliases": [
+    "Valerie Taylor (computer scientist)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Clarence Ellis",
+   "aliases": [
+    "Clarence Ellis (computer scientist)"
+   ],
    "judge": "race"
+  },
+  {
+   "name": "Annie Easley",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gladys West",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Mary Jackson",
+   "aliases": [
+    "Mary Jackson (engineer)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Melba Roy Mouton",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Joy Buolamwini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Timnit Gebru",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Latanya Sweeney",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Juan E. Gilbert",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Carlotta Berry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chinasa T. Okolo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jelani Nelson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Roy Clay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Odest Chadwicke Jenkins",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nashlie Sephus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brandeis Marshall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Carol Espy-Wilson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kimberly Bryant",
+   "aliases": [
+    "Kimberly Bryant (technologist)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Deborah Washington Brown",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shaundra Daily",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tawanna Dillahunt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Seny Kamara",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gerald Lawson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Charles Lee Isbell Jr.",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jakita O. Thomas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "James McLurkin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kerrie Holley",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lester Mackey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cheryl L. Shavers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "James Mickens",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Kaya Thomas",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Kelsey Hightower",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Kevin Kornegay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Leilani Battle",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
   }
  ],
  "_samename": {
   "folded": {},
   "joined": [],
-  "decisions": []
+  "decisions": [
+   {
+    "a": "Mark Dean",
+    "b": "Valerie Taylor",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mark Dean",
+    "b": "Clarence Ellis",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   }
+  ]
  }
 }

@@ -1,0 +1,102 @@
+{
+ "Lov Grover": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line names him; Indian American computer scientist known for Grover's search algorithm. Race tier suits a quantum-computing specialist."
+ },
+ "Mung Chiang": {
+  "member": false,
+  "tier_ok": false,
+  "why": "No source line names him; kept from memory. Wikipedia AAPI classification is unverified, so membership is not established. Networking-optimization work fits race, not heisenbug."
+ },
+ "Ming C. Lin": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line names him; computer graphics and robotics academic. A specialist, so race fits better than heisenbug."
+ },
+ "Philip S. Yu": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line names him; data mining researcher. Race tier suits a specialist."
+ },
+ "Sabeer Bhatia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article; Hotmail co-founder of Indian descent. NPE is well known. 'Bhatia Sabeer' is a name-order alias, which is acceptable."
+ },
+ "Raj Reddy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and scope example; Turing Award 1994. Race tier matches the scope example."
+ },
+ "Jayshree Ullal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article; Arista Networks executive of Indian descent. Leak tier fits a domain figure."
+ },
+ "Xuedong Huang": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line; Microsoft speech-recognition pioneer of Chinese descent. Race tier suits a specialist."
+ },
+ "Ming Hsieh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line; Cirrus Logic founder of Chinese descent. Leak tier fits a company founder."
+ },
+ "Thomas Kailath": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line; Stanford information-theory and systems researcher of Indian descent. Race tier suits a specialist."
+ },
+ "Dawon Kahng": {
+  "member": true,
+  "tier_ok": true,
+  "why": "No source line; kept from memory. Wikipedia article exists; Korean-born inventor of the MOSFET, classified as Korean American. Race tier suits a hardware specialist."
+ },
+ "Madhu Sudan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line; theoretical computer scientist of Indian descent. Race tier suits a specialist."
+ },
+ "Jensen Huang": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example and source line; NVIDIA co-founder. Off-by-one tier matches the scope example."
+ },
+ "Ashwin Ram": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line; AI researcher at Georgia Tech of Indian descent. Less widely known than the heisenbug example, so race fits better."
+ },
+ "Narendra Karmarkar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line; Karmarkar's algorithm for linear programming, Indian American. Race tier suits a specialist."
+ },
+ "Parag Agrawal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "No source line; kept from memory. Wikipedia article exists; Indian American computer scientist and former Twitter CEO. NPE fits a widely known tech executive."
+ },
+ "Muneeb Ali": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line; Blockstack co-founder of Pakistani descent. Leak tier fits a company founder."
+ },
+ "Ravindra K. Ahuja": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line; network-flow and combinatorial optimization researcher of Indian descent. A specialist, so race fits better than heisenbug."
+ },
+ "Chin-Hui Lee": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line; speech-recognition researcher of Taiwanese descent. Race tier suits a specialist."
+ },
+ "Ponnuswamy Sadayappan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line; high-performance computing and compiler researcher of Indian descent. Heisenbug suits deep parallel-systems internals."
+ }
+}

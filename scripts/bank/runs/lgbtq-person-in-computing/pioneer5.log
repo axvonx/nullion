@@ -1,0 +1,10 @@
+[lgbtq-person-in-computing] plan: done (skipped)
+[lgbtq-person-in-computing] harvest: done (skipped)
+[lgbtq-person-in-computing] filter: done (skipped)
+[lgbtq-person-in-computing] compare: done (skipped)
+[lgbtq-person-in-computing] escalate: done (skipped)
+[lgbtq-person-in-computing] merge: done (skipped)
+[lgbtq-person-in-computing] aliases: done (skipped)
+[lgbtq-person-in-computing] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 6/10 common and mid probe answers playable (60%); all depths 6/13 (46%); 0 Inbox-only, 7 added to the Inbox; misses: Mary Ann Horton, Meredith L. Patterson, Danielle Bunten Berry, Rebecca Heineman, Tom Jennings, Sage Sharp, Tim Gill (design/recall/lgbtq-person-in-computing-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

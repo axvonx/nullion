@@ -1,0 +1,243 @@
+{
+ "aapi-computing-pioneer": [
+  {
+   "name": "Kai-Fu Lee",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Taiwanese-American AI leader, Sinovation founder"
+  },
+  {
+   "name": "Sanjay Ghemawat",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian-American Google distributed systems engineer, MapReduce"
+  },
+  {
+   "name": "Narendra Karmarkar",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian-American, Karmarkar's interior-point algorithm"
+  },
+  {
+   "name": "Nasir Ahmed (engineer)",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian-American, co-invented discrete cosine transform"
+  },
+  {
+   "name": "Lov Grover",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian-American, Grover's quantum search algorithm"
+  },
+  {
+   "name": "Jiawei Han",
+   "aliases": [],
+   "judge": "race",
+   "why": "Chinese-American data mining researcher"
+  },
+  {
+   "name": "Madhu Sudan",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian-American theoretical computer scientist, MIT"
+  },
+  {
+   "name": "Philip S. Yu",
+   "aliases": [],
+   "judge": "race",
+   "why": "Taiwanese-American data mining researcher"
+  },
+  {
+   "name": "Jitendra Malik",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian-American computer vision researcher, Berkeley"
+  },
+  {
+   "name": "Jay Chaudhry",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Indian-American, Zscaler founder, cloud security"
+  },
+  {
+   "name": "Romesh Wadhwani",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Indian-American software founder; investor-leaning"
+  },
+  {
+   "name": "Yishan Wong",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Chinese-American, former Reddit CEO, tech founder"
+  },
+  {
+   "name": "Tien Tzuo",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Taiwanese-American, Zuora founder, subscription software"
+  },
+  {
+   "name": "Aneel Bhusri",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Indian-American, Workday co-founder"
+  },
+  {
+   "name": "Alexandr Wang",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Chinese-American, Scale AI founder; classification uncertain"
+  },
+  {
+   "name": "Scott Wu",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Chinese-American, Cognition AI founder; classification uncertain"
+  },
+  {
+   "name": "Jyoti Bansal",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Indian-American, AppDynamics founder"
+  },
+  {
+   "name": "Muneeb Ali",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Pakistani-American, Blockstack co-founder"
+  },
+  {
+   "name": "Ravindra K. Ahuja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian-American, network flow algorithms researcher"
+  },
+  {
+   "name": "Arun Netravali",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian-American, Bell Labs image coding engineer"
+  },
+  {
+   "name": "Ashok Agrawala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian-American computer scientist, real-time systems"
+  },
+  {
+   "name": "Ashwin Ram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian-American AI researcher"
+  },
+  {
+   "name": "Avinash Kak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian-American computer engineer, Purdue"
+  },
+  {
+   "name": "Bhubaneswar Mishra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian-American computer scientist, NYU"
+  },
+  {
+   "name": "C. Mohan",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Indian-born IBM database researcher; classification uncertain"
+  },
+  {
+   "name": "Chittoor V. Ramamoorthy",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian-American, Berkeley computer engineering pioneer"
+  },
+  {
+   "name": "Der-Tsai Lee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese-American algorithms researcher"
+  },
+  {
+   "name": "Ding-Zhu Du",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese-American combinatorial optimization researcher"
+  },
+  {
+   "name": "Dennis Hong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Taiwanese-American roboticist; computing notability unclear"
+  },
+  {
+   "name": "George Varghese",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian-American networking researcher"
+  },
+  {
+   "name": "H. T. Kung",
+   "aliases": [],
+   "judge": "race",
+   "why": "Taiwanese-American, systolic arrays, networking"
+  },
+  {
+   "name": "T. C. Hu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese-American, Hu's algorithms, optimization"
+  },
+  {
+   "name": "Thomas Anantharaman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian-American, Deep Blue chess team"
+  },
+  {
+   "name": "Keshab K. Parhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian-American VLSI signal processing researcher"
+  },
+  {
+   "name": "Keshav K Pingali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian-American compiler and parallelism researcher"
+  },
+  {
+   "name": "King-Sun Fu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese-American, pattern recognition pioneer"
+  },
+  {
+   "name": "Ming C. Lin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese-American computer graphics researcher"
+  },
+  {
+   "name": "Paul Tseng",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese-American optimization researcher"
+  },
+  {
+   "name": "Quoc V. Le",
+   "aliases": [],
+   "judge": "race",
+   "why": "Vietnamese-American, Google AI researcher"
+  }
+ ]
+}

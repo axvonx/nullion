@@ -1,11 +1,154 @@
 {
  "black-computing-pioneer": [
   {
-   "name": "Mary Jackson",
+   "name": "Katherine Johnson",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mark Dean",
    "aliases": [
-    "Mary W. Jackson"
+    "Mark Dean (computer scientist)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dorothy Vaughan",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Marian Croak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ayanna Howard",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Valerie Taylor",
+   "aliases": [
+    "Valerie Taylor (computer scientist)"
    ],
    "judge": "leak"
+  },
+  {
+   "name": "Clarence Ellis",
+   "aliases": [
+    "Clarence Ellis (computer scientist)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Annie Easley",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gladys West",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mary Jackson",
+   "aliases": [
+    "Mary Jackson (engineer)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Melba Roy Mouton",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Joy Buolamwini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Timnit Gebru",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Latanya Sweeney",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Juan E. Gilbert",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Carlotta Berry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chinasa T. Okolo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jelani Nelson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Roy Clay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Odest Chadwicke Jenkins",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nashlie Sephus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brandeis Marshall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Carol Espy-Wilson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kimberly Bryant",
+   "aliases": [
+    "Kimberly Bryant (technologist)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Deborah Washington Brown",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shaundra Daily",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tawanna Dillahunt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Seny Kamara",
+   "aliases": [],
+   "judge": "race"
   }
  ]
 }

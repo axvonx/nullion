@@ -1,31 +1,26 @@
 {
- "wiki": [
-  "Category:Hispanic and Latino",
-  "Category:Computer graphics pioneers"
- ],
- "context": [
-  "computer",
-  "computing",
-  "software",
-  "engineer",
-  "computer scientist"
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "derived/hispanic-latino-computing-pioneer.txt",
+   "regex": "^(.+)$"
+  }
  ],
  "covers": {
   "Theorists and algorithm designers": [
-   "Category:Hispanic and Latino"
+   "refs/derived/hispanic-latino-computing-pioneer.txt"
   ],
   "Information retrieval and web search": [
-   "Category:Hispanic and Latino"
+   "refs/derived/hispanic-latino-computing-pioneer.txt"
   ],
   "Databases and distributed systems": [
-   "Category:Hispanic and Latino"
+   "refs/derived/hispanic-latino-computing-pioneer.txt"
   ],
   "Human computation and security": [
-   "Category:Hispanic and Latino"
+   "refs/derived/hispanic-latino-computing-pioneer.txt"
   ],
   "Engineers and computing in space": [
-   "Category:Hispanic and Latino",
-   "Category:Computer graphics pioneers"
+   "refs/derived/hispanic-latino-computing-pioneer.txt"
   ]
  }
 }

@@ -1247,9 +1247,17 @@ def memory_obvious(d: dict) -> list[dict]:
 
 
 def memory_probe(d: dict) -> list[dict]:
-    return [{"name": a["name"], "aliases": a.get("aliases", []), "sub_kind": s["name"],
-             "depth": "common" if a["depth"] in ("off-by-one", "npe") else a["depth"]}
-            for s in d["subkinds"] for a in s["answers"]]
+    """The probe from a memory reply. An answer listed under two sub-kinds (Lynn Conway: hardware AND computer
+    science) is one answer: its first listing counts. (An owner-written probe file is still checked strictly.)"""
+    out, seen = [], set()
+    for s in d["subkinds"]:
+        for a in s["answers"]:
+            if a["name"].lower() in seen:
+                continue
+            seen.add(a["name"].lower())
+            out.append({"name": a["name"], "aliases": a.get("aliases", []), "sub_kind": s["name"],
+                        "depth": "common" if a["depth"] in ("off-by-one", "npe") else a["depth"]})
+    return out
 
 
 def check_memory(d, n_answers: int | None, need_obvious: bool) -> dict:
@@ -1312,7 +1320,9 @@ def stage_recall(run: Run) -> None:
         memory = json.loads(memory_path.read_text())
     elif need_obvious or not owner_probe.exists():
         _, target, _ = obvious_bounds(n_answers)
-        memory = llm.call("haiku", memory_prompt(run, b, target if need_obvious else 15),
+        # NULLION_MEMORY_MODEL=sonnet: this one knowledge-heavy, token-light call on Sonnet (small or people
+        # categories where Haiku cannot list enough; docs/decisions.md: model per stage).
+        memory = llm.call(os.environ.get("NULLION_MEMORY_MODEL") or "haiku", memory_prompt(run, b, target if need_obvious else 15),
                           lambda d: check_memory(d, n_answers, need_obvious), log=run.log("recall"))
         write_json(memory_path, memory)
     if need_obvious:

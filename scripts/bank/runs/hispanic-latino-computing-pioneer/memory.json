@@ -1,0 +1,329 @@
+{
+ "subkinds": [
+  {
+   "name": "Theorists and algorithm designers",
+   "answers": [
+    {
+     "name": "Manuel Blum",
+     "aliases": [
+      "Blum"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gonzalo Navarro",
+     "aliases": [
+      "Navarro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Raúl Rojas",
+     "aliases": [
+      "Raul Rojas"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Armando Solar-Lezama",
+     "aliases": [
+      "Solar-Lezama",
+      "Armando Solar Lezama"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jaime Carbonell",
+     "aliases": [
+      "Carbonell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eduardo Sontag",
+     "aliases": [
+      "Sontag",
+      "Eduardo D. Sontag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Marcos Kiwi",
+     "aliases": [
+      "Kiwi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jorge Urrutia",
+     "aliases": [
+      "Urrutia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Héctor Geffner",
+     "aliases": [
+      "Hector Geffner",
+      "Geffner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Carlos Coello Coello",
+     "aliases": [
+      "Coello Coello",
+      "Carlos A. Coello Coello"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hector Zenil",
+     "aliases": [
+      "Héctor Zenil",
+      "Zenil"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alejandro López-Ortiz",
+     "aliases": [
+      "Alejandro Lopez-Ortiz",
+      "López-Ortiz",
+      "Lopez-Ortiz"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chilean computer scientists",
+     "why": "Chilean computer scientists incl. Navarro, Kiwi"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mexican computer scientists",
+     "why": "Mexican computer scientists incl. Rojas, Coello"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Argentine computer scientists",
+     "why": "Argentine computer scientists incl. Sontag, Geffner"
+    }
+   ]
+  },
+  {
+   "name": "Information retrieval and web search",
+   "answers": [
+    {
+     "name": "Ricardo Baeza-Yates",
+     "aliases": [
+      "Baeza-Yates",
+      "Ricardo Baeza Yates"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Carlos Castillo",
+     "aliases": [
+      "Carlos Castillo Ocaranza"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "César Hidalgo",
+     "aliases": [
+      "Cesar Hidalgo",
+      "Cesar A. Hidalgo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Luis Gravano",
+     "aliases": [
+      "Gravano"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bernardo Huberman",
+     "aliases": [
+      "Huberman",
+      "Bernardo A. Huberman"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chilean computer scientists",
+     "why": "Baeza-Yates, Castillo, Hidalgo"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Argentine computer scientists",
+     "why": "Gravano, Huberman"
+    }
+   ]
+  },
+  {
+   "name": "Databases and distributed systems",
+   "answers": [
+    {
+     "name": "Héctor García-Molina",
+     "aliases": [
+      "Hector Garcia-Molina",
+      "Garcia-Molina",
+      "Hector Garcia Molina"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Marcelo Arenas",
+     "aliases": [
+      "Arenas"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pablo Barceló",
+     "aliases": [
+      "Pablo Barcelo",
+      "Barceló"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alberto Mendelzon",
+     "aliases": [
+      "Mendelzon",
+      "Alberto O. Mendelzon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Leopoldo Bertossi",
+     "aliases": [
+      "Bertossi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Juan Reutter",
+     "aliases": [
+      "Reutter",
+      "Juan L. Reutter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jorge Pérez",
+     "aliases": [
+      "Jorge Perez Rojas",
+      "Jorge Perez"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chilean computer scientists",
+     "why": "Arenas, Barceló, Bertossi"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Argentine computer scientists",
+     "why": "Mendelzon"
+    }
+   ]
+  },
+  {
+   "name": "Human computation and security",
+   "answers": [
+    {
+     "name": "Luis von Ahn",
+     "aliases": [
+      "von Ahn",
+      "Luis Von Ahn",
+      "Luis vonAhn"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Francisco Rodríguez-Henríquez",
+     "aliases": [
+      "Francisco Rodriguez-Henriquez",
+      "Rodríguez-Henríquez",
+      "Rodriguez-Henriquez"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mexican computer scientists",
+     "why": "Mexican crypto/computing researchers"
+    }
+   ]
+  },
+  {
+   "name": "Engineers and computing in space",
+   "answers": [
+    {
+     "name": "Ellen Ochoa",
+     "aliases": [
+      "Ochoa",
+      "Ellen L. Ochoa"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Miguel de Icaza",
+     "aliases": [
+      "de Icaza",
+      "Miguel De Icaza",
+      "Icaza"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Guillermo Rauch",
+     "aliases": [
+      "Rauch",
+      "Guillermo Rauch Vercel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rafael Reif",
+     "aliases": [
+      "Reif",
+      "L. Rafael Reif",
+      "Leo Rafael Reif"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Franklin Chang-Díaz",
+     "aliases": [
+      "Franklin Chang-Diaz",
+      "Chang-Díaz",
+      "Chang Diaz"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mexican computer scientists",
+     "why": "Mexican software engineers such as de Icaza"
+    }
+   ]
+  }
+ ]
+}

@@ -3,17 +3,13 @@
   {
    "name": "Luis von Ahn",
    "aliases": [],
-   "judge": "off-by-one"
+   "judge": "off-by-one",
+   "pin": "womm"
   },
   {
    "name": "Manuel Blum",
    "aliases": [],
    "judge": "npe"
-  },
-  {
-   "name": "Ellen Ochoa",
-   "aliases": [],
-   "judge": "leak"
   },
   {
    "name": "Gonzalo Navarro",
@@ -31,11 +27,125 @@
     "Hector Garcia-Molina"
    ],
    "judge": "heisenbug"
+  },
+  {
+   "name": "Martín Abadi",
+   "aliases": [
+    "Martin Abadi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Luis Gravano",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Miguel de Icaza",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Matías Duarte",
+   "aliases": [
+    "Matias Duarte"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sergio Rajsbaum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alberto O. Mendelzon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Manuel Sadosky",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Verónica Becher",
+   "aliases": [
+    "Veronica Becher"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Carlos Gershenson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eric Goles",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Veronica Dahl",
+   "aliases": [
+    "Verónica Dahl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "J.J. Garcia-Luna-Aceves",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gabriel Wainer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Carlos A. Coello Coello",
+   "aliases": [
+    "Carlos Coello Coello"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Marina Umaschi Bers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jorge Urrutia Galicia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fabián E. Bustamante",
+   "aliases": [
+    "Fabian E. Bustamante"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "María Cecilia Rivara",
+   "aliases": [
+    "Maria Cecilia Rivara"
+   ],
+   "judge": "race"
   }
  ],
  "_samename": {
   "folded": {},
   "joined": [],
-  "decisions": []
+  "decisions": [
+   {
+    "a": "Verónica Becher",
+    "b": "Veronica Dahl",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   }
+  ]
  }
 }

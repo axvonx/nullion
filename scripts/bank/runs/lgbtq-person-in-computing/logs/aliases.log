@@ -1,0 +1,14 @@
+--- haiku call, 10s, exit 0, prompt 4540 chars, stdout 679 chars
+{"aliases": {"Audrey Tang": ["Tang Feng"], "Sophie Wilson": ["Roger Wilson"], "Liz Fong-Jones": ["Elizabeth Fong-Jones"], "Emma Haruka Iwao": ["Emma Iwao"]}, "queries": {"Lynn Conway": "Lynn Conway VLSI design computer scientist", "Audrey Tang": "Audrey Tang Taiwan digital minister", "Peter Thiel": "Peter Thiel PayPal Palantir investor", "Sam Altman": "Sam Altman OpenAI CEO", "Sophie Wilson": "Sophie Wilson ARM co-designer BBC BASIC", "Alan Turing": "Alan Turing computer scientist", "Liz Fong-Jones": "Liz Fong-Jones site reliability engineer", "Ian Coldwater": "Ian Coldwater Kubernetes security engineer", "Emma Haruka Iwao": "Emma Haruka Iwao Google computer scientist"}}
+stderr: usage: 3092 in, 2012 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py lgbtq-person-in-computing --bare-only --with-search  [10s, exit 0]
+lgbtq-person-in-computing: {'cid': 'lgbtq-person-in-computing', 'applied': 3, 'proposed': 1, 'dropped': 0}
+1 categories: 3 entries got aliases, 1 proposals
+
+--- haiku call, 13s, exit 0, prompt 4619 chars, stdout 707 chars
+{"aliases": {"Danielle Bunten Berry": ["Dani Bunten Berry", "Dani Bunten", "Danielle Bunten"], "Meredith L. Patterson": ["Meredith Patterson"], "Emma Haruka Iwao": ["Emma Iwao"]}, "queries": {"Tim Cook": "Tim Cook Apple CEO", "Mary Ann Horton": "Mary Ann Horton programmer Usenet", "Danielle Bunten Berry": "Dani Bunten Berry game designer M.U.L.E.", "Rebecca Heineman": "Rebecca Heineman video game programmer", "Tim Gill": "Tim Gill Quark software founder", "Luca Trevisan": "Luca Trevisan theoretical computer scientist", "Meredith L. Patterson": "Meredith Patterson LangSec language-theoretic security", "Tom Jennings": "Tom Jennings FidoNet creator", "Sage Sharp": "Sage Sharp Linux kernel developer"}}
+stderr: usage: 3129 in, 2881 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py lgbtq-person-in-computing --bare-only --with-search  [14s, exit 0]
+lgbtq-person-in-computing: {'cid': 'lgbtq-person-in-computing', 'applied': 2, 'proposed': 1, 'dropped': 0}
+1 categories: 2 entries got aliases, 1 proposals
+

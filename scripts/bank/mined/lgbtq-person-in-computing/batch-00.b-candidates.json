@@ -1,5 +1,74 @@
 {
- "lgbtq-person-in-computing": [],
- "womm_candidates": [],
- "bitflip_candidates": []
+ "lgbtq-person-in-computing": [
+  {
+   "name": "Alan Turing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alan Turing (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Christopher Strachey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Christopher Strachey (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Audrey Tang",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Audrey Tang (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Emma Haruka Iwao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emma Haruka Iwao (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Liz Fong-Jones",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liz Fong-Jones (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Luca Trevisan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luca Trevisan (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Lynn Conway",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lynn Conway (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Peter Thiel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Peter Thiel (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Sam Altman",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sam Altman (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Sophie Wilson",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sophie Wilson (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "Lynn Conway",
+  "Christopher Strachey",
+  "Audrey Tang"
+ ],
+ "bitflip_candidates": [
+  "Christopher Strachey",
+  "Emma Haruka Iwao",
+  "Luca Trevisan"
+ ]
 }

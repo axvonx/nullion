@@ -2,37 +2,69 @@
  "lgbtq-person-in-computing": [
   {
    "name": "Alan Turing",
+   "aliases": [
+    "Alan Mathison Turing"
+   ],
+   "judge": "race",
+   "evidence": "Alan Turing (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Audrey Tang",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Audrey Tang (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Emma Haruka Iwao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emma Haruka Iwao (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Ian Coldwater",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ian Coldwater (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Liz Fong-Jones",
    "aliases": [],
    "judge": "race",
-   "evidence": "memory (no source)"
+   "evidence": "Liz Fong-Jones (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
   },
   {
    "name": "Lynn Conway",
    "aliases": [],
    "judge": "leak",
-   "evidence": "memory (no source)"
+   "evidence": "Lynn Conway (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Peter Thiel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Peter Thiel (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
+  },
+  {
+   "name": "Sam Altman",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sam Altman (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
   },
   {
    "name": "Sophie Wilson",
    "aliases": [],
    "judge": "npe",
-   "evidence": "memory (no source)"
-  },
-  {
-   "name": "Tim Cook",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)"
+   "evidence": "Sophie Wilson (refs/derived/lgbtq-person-in-computing.txt (registry lines))"
   }
  ],
  "womm_candidates": [
   "Alan Turing",
-  "Tim Cook",
-  "Lynn Conway"
+  "Lynn Conway",
+  "Audrey Tang"
  ],
  "bitflip_candidates": [
-  "Sophie Wilson",
-  "Lynn Conway",
-  "Alan Turing"
+  "Emma Haruka Iwao",
+  "Ian Coldwater",
+  "Liz Fong-Jones"
  ]
 }

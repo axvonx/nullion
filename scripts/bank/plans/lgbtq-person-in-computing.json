@@ -1,32 +1,23 @@
 {
- "sparse": [
-  {
-   "repo": "torvalds/linux",
-   "dir": "linux-credits",
-   "paths": [
-    "CREDITS"
-   ]
-  }
- ],
  "extract": [
   {
-   "tree": "src/linux-credits",
-   "file": "CREDITS",
-   "regex": "^N: (.+)$"
+   "tree": "refs",
+   "file": "derived/lgbtq-person-in-computing.txt",
+   "regex": "^(.+)$"
   }
  ],
  "covers": {
   "computer scientists and mathematicians": [
-   "src/linux-credits"
+   "refs/derived/lgbtq-person-in-computing.txt"
   ],
   "hardware and chip engineers": [
-   "src/linux-credits"
+   "refs/derived/lgbtq-person-in-computing.txt"
   ],
   "software developers and engineers": [
-   "src/linux-credits"
+   "refs/derived/lgbtq-person-in-computing.txt"
   ],
   "technology executives and founders": [
-   "src/linux-credits"
+   "refs/derived/lgbtq-person-in-computing.txt"
   ]
  }
 }

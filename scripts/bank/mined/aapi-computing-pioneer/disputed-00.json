@@ -1,0 +1,452 @@
+[
+ {
+  "name": "Kai-Fu Lee",
+  "a": {
+   "name": "Kai-Fu Lee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kai-Fu Lee (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": {
+   "name": "Kai-Fu Lee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Kai-Fu Lee (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sanjay Ghemawat",
+  "a": {
+   "name": "Sanjay Ghemawat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sanjay Ghemawat (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": {
+   "name": "Sanjay Ghemawat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sanjay Ghemawat (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Narendra Karmarkar",
+  "a": {
+   "name": "Narendra Karmarkar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Narendra Karmarkar (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nasir Ahmed (engineer)",
+  "a": {
+   "name": "Nasir Ahmed (engineer)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nasir Ahmed (engineer) (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lov Grover",
+  "a": {
+   "name": "Lov Grover",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lov Grover (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jiawei Han",
+  "a": {
+   "name": "Jiawei Han",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jiawei Han (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Madhu Sudan",
+  "a": {
+   "name": "Madhu Sudan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Madhu Sudan (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Subhash Khot",
+  "a": {
+   "name": "Subhash Khot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Subhash Khot (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Philip S. Yu",
+  "a": {
+   "name": "Philip S. Yu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Philip S. Yu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jitendra Malik",
+  "a": {
+   "name": "Jitendra Malik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jitendra Malik (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jay Chaudhry",
+  "a": {
+   "name": "Jay Chaudhry",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jay Chaudhry (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Romesh Wadhwani",
+  "a": {
+   "name": "Romesh Wadhwani",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Romesh Wadhwani (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yishan Wong",
+  "a": {
+   "name": "Yishan Wong",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Yishan Wong (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tien Tzuo",
+  "a": {
+   "name": "Tien Tzuo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tien Tzuo (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aneel Bhusri",
+  "a": {
+   "name": "Aneel Bhusri",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Aneel Bhusri (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alexandr Wang",
+  "a": {
+   "name": "Alexandr Wang",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Alexandr Wang (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scott Wu",
+  "a": {
+   "name": "Scott Wu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Scott Wu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jyoti Bansal",
+  "a": {
+   "name": "Jyoti Bansal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jyoti Bansal (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Muneeb Ali",
+  "a": {
+   "name": "Muneeb Ali",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Muneeb Ali (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ravindra K. Ahuja",
+  "a": {
+   "name": "Ravindra K. Ahuja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ravindra K. Ahuja (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Arun Netravali",
+  "a": {
+   "name": "Arun Netravali",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arun Netravali (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ashok Agrawala",
+  "a": {
+   "name": "Ashok Agrawala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ashok Agrawala (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ashwin Ram",
+  "a": {
+   "name": "Ashwin Ram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ashwin Ram (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Avinash Kak",
+  "a": {
+   "name": "Avinash Kak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Avinash Kak (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bhubaneswar Mishra",
+  "a": {
+   "name": "Bhubaneswar Mishra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bhubaneswar Mishra (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "C. Mohan",
+  "a": {
+   "name": "C. Mohan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "C. Mohan (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chittoor V. Ramamoorthy",
+  "a": {
+   "name": "Chittoor V. Ramamoorthy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chittoor V. Ramamoorthy (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Der-Tsai Lee",
+  "a": {
+   "name": "Der-Tsai Lee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Der-Tsai Lee (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ding-Zhu Du",
+  "a": {
+   "name": "Ding-Zhu Du",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ding-Zhu Du (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dennis Hong",
+  "a": {
+   "name": "Dennis Hong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dennis Hong (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "George Varghese",
+  "a": {
+   "name": "George Varghese",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "George Varghese (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "H. T. Kung",
+  "a": {
+   "name": "H. T. Kung",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "H. T. Kung (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "T. C. Hu",
+  "a": {
+   "name": "T. C. Hu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T. C. Hu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Thomas Anantharaman",
+  "a": {
+   "name": "Thomas Anantharaman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thomas Anantharaman (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Keshab K. Parhi",
+  "a": {
+   "name": "Keshab K. Parhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keshab K. Parhi (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Keshav K Pingali",
+  "a": {
+   "name": "Keshav K Pingali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keshav K Pingali (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "King-Sun Fu",
+  "a": {
+   "name": "King-Sun Fu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "King-Sun Fu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ming C. Lin",
+  "a": {
+   "name": "Ming C. Lin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ming C. Lin (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Paul Tseng",
+  "a": {
+   "name": "Paul Tseng",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paul Tseng (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Quoc V. Le",
+  "a": {
+   "name": "Quoc V. Le",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quoc V. Le (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

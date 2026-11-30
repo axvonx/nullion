@@ -1,55 +1,82 @@
 {
  "black-computing-pioneer": [
   {
-   "name": "Philip Emeagwali",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Parallel computing pioneer; documented computing work."
-  },
-  {
-   "name": "Christine Darden",
-   "aliases": [],
-   "judge": "race",
-   "confidence": "low",
-   "why": "Aerodynamics and computational fluid work; borderline."
-  },
-  {
-   "name": "Katherine Johnson",
-   "aliases": [
-    "Katherine G. Johnson"
-   ],
-   "judge": "off-by-one",
-   "why": "Spec example; trajectory calculations."
-  },
-  {
-   "name": "Mark Dean",
-   "aliases": [],
-   "judge": "npe",
-   "why": "Spec example; ISA bus co-inventor."
-  },
-  {
-   "name": "Dorothy Vaughan",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Spec example; NASA human computer."
-  },
-  {
    "name": "Gerald Lawson",
    "aliases": [],
    "judge": "race",
-   "why": "Spec example; Channel F cartridge engineer."
+   "why": "Fairchild Channel F engineer; scope example"
   },
   {
-   "name": "Marian Croak",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Spec example; VoIP research."
-  },
-  {
-   "name": "Ayanna Howard",
+   "name": "Charles Lee Isbell Jr.",
    "aliases": [],
    "judge": "race",
-   "why": "Spec example; robotics research."
+   "why": "Georgia Tech computer scientist, machine learning"
+  },
+  {
+   "name": "Jakita O. Thomas",
+   "aliases": [],
+   "judge": "race",
+   "why": "Black computer scientist, academic research"
+  },
+  {
+   "name": "James McLurkin",
+   "aliases": [],
+   "judge": "race",
+   "why": "Swarm robotics roboticist"
+  },
+  {
+   "name": "Kerrie Holley",
+   "aliases": [],
+   "judge": "race",
+   "why": "IBM engineer, computing career"
+  },
+  {
+   "name": "Lester Mackey",
+   "aliases": [],
+   "judge": "race",
+   "why": "Microsoft Research machine learning"
+  },
+  {
+   "name": "Cheryl L. Shavers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Engineer; computing notability uncertain"
+  },
+  {
+   "name": "James Mickens",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Harvard systems researcher; race uncertain"
+  },
+  {
+   "name": "Kaya Thomas",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Software engineer; notability uncertain"
+  },
+  {
+   "name": "Kelsey Hightower",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Kubernetes figure; race uncertain"
+  },
+  {
+   "name": "Kevin Kornegay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Engineer; notability uncertain"
+  },
+  {
+   "name": "Leilani Battle",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Visualization researcher; race uncertain"
   }
  ]
 }

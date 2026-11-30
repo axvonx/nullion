@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-224 categories: 176 draft, 45 approved, 3 retired.
+224 categories: 175 draft, 45 approved, 4 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -69,7 +69,7 @@
 | file-sharing | Name a file-sharing network or program | everyday-computing | draft | 71 | 69 | 3 |
 | image-file-format | Name an image file format | everyday-computing | draft | 70 | 68 | 10 |
 | instant-messenger | Name an instant messenger | everyday-computing | draft | 82 | 81 | 4 |
-| it-outage | Name a famous IT outage | everyday-computing | approved | 75 | 73 | 0 |
+| it-outage | Name a famous IT outage | everyday-computing | approved | 75 | 73 | 2 |
 | keyboard-layout | Name a keyboard layout | everyday-computing | draft | 56 | 54 | 7 |
 | media-player | Name a media player | everyday-computing | draft | 142 | 140 | 2 |
 | mobile-operating-system | Name a smartphone or mobile operating system | everyday-computing | draft | 74 | 72 | 4 |
@@ -80,15 +80,15 @@
 | spreadsheet-function | Name a spreadsheet function | everyday-computing | draft | 166 | 164 | 0 |
 | timekeeping-bug | Name a timekeeping bug | everyday-computing | draft | 14 | 12 | 2 |
 | top-level-domain | Name a top-level domain | everyday-computing | draft | 372 | 370 | 6 |
-| traffic-takedown | Name a site taken down by its own traffic | everyday-computing | draft | 0 | 0 | 0 |
+| traffic-takedown | Name a site taken down by its own traffic | everyday-computing | retired | 0 | 0 | 0 |
 | video-game-console | Name a video game console | everyday-computing | draft | 196 | 194 | 27 |
 | web-browser | Name a web browser | everyday-computing | draft | 120 | 118 | 9 |
 | windows-version | Name a Windows version | everyday-computing | draft | 53 | 51 | 2 |
-| aapi-computing-pioneer | Name an Asian American or Pacific Islander computing pioneer | hardware-security-history | draft | 0 | 0 | 0 |
+| aapi-computing-pioneer | Name an Asian American or Pacific Islander computing pioneer | hardware-security-history | draft | 115 | 113 | 14 |
 | acpi-table | Name an ACPI table | hardware-security-history | draft | 61 | 59 | 1 |
 | apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | draft | 66 | 64 | 1 |
 | arm-core | Name an ARM core | hardware-security-history | draft | 87 | 85 | 7 |
-| black-computing-pioneer | Name a Black pioneer in computing | hardware-security-history | draft | 0 | 0 | 0 |
+| black-computing-pioneer | Name a Black pioneer in computing | hardware-security-history | draft | 35 | 33 | 8 |
 | block-cipher | Name a block cipher | hardware-security-history | approved | 111 | 109 | 0 |
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | draft | 56 | 55 | 0 |
 | bootloader | Name a bootloader | hardware-security-history | draft | 62 | 60 | 0 |
@@ -108,7 +108,7 @@
 | fuzzer | Name a fuzzer | hardware-security-history | draft | 77 | 76 | 0 |
 | gpu-microarchitecture | Name a GPU microarchitecture | hardware-security-history | draft | 72 | 70 | 0 |
 | hardware-description-language | Name a hardware description language | hardware-security-history | draft | 58 | 57 | 4 |
-| hispanic-latino-computing-pioneer | Name a Hispanic or Latino computing pioneer | hardware-security-history | draft | 0 | 0 | 0 |
+| hispanic-latino-computing-pioneer | Name a Hispanic or Latino computing pioneer | hardware-security-history | draft | 31 | 29 | 12 |
 | historical-cipher | Name a historical cipher | hardware-security-history | approved | 78 | 74 | 5 |
 | home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | draft | 69 | 67 | 0 |
 | hypervisor | Name a hypervisor | hardware-security-history | draft | 61 | 60 | 0 |
@@ -116,7 +116,7 @@
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | draft | 65 | 64 | 0 |
 | interconnect-topology | Name an interconnect topology | hardware-security-history | retired | 28 | 24 | 42 |
 | key-derivation-function | Name a key derivation function | hardware-security-history | draft | 0 | 0 | 7 |
-| lgbtq-person-in-computing | Name an LGBTQ+ person in computing | hardware-security-history | draft | 0 | 0 | 0 |
+| lgbtq-person-in-computing | Name an LGBTQ+ person in computing | hardware-security-history | draft | 18 | 16 | 0 |
 | logic-gate | Name a logic gate | hardware-security-history | draft | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | draft | 710 | 709 | 28 |
 | memory-technology | Name a computer memory technology | hardware-security-history | draft | 42 | 38 | 5 |

@@ -1,28 +1,17 @@
 {
  "lgbtq-person-in-computing": [
   {
-   "name": "Alan Turing",
+   "name": "Ian Coldwater",
    "aliases": [],
    "judge": "race",
-   "why": "Scope example; Wikipedia classifies as gay"
+   "why": "Openly trans Kubernetes security engineer"
   },
   {
-   "name": "Lynn Conway",
+   "name": "Luca Trevisan",
    "aliases": [],
-   "judge": "leak",
-   "why": "Publicly out trans woman; VLSI pioneer"
-  },
-  {
-   "name": "Sophie Wilson",
-   "aliases": [],
-   "judge": "npe",
-   "why": "Publicly out trans woman; ARM co-designer"
-  },
-  {
-   "name": "Tim Cook",
-   "aliases": [],
-   "judge": "off-by-one",
-   "why": "Publicly out gay; Apple CEO"
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Theory computer scientist; self-identification unverified"
   }
  ]
 }

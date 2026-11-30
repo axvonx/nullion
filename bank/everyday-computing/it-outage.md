@@ -88,3 +88,5 @@ id: it-outage · domain: everyday-computing · status: approved
 - ARPANET routing collapse | ARPANET collapse | ARPANET collapse 1980 | 1980 ARPANET collapse
 
 ## Inbox
+- J.Crew Cyber Monday outage 2017 | J.Crew 2017 (suggested: heisenbug)
+- Shopify Cyber Monday outage 2021 | Shopify 2021 (suggested: race)

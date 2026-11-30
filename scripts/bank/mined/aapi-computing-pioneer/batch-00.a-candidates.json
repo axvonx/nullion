@@ -3,60 +3,642 @@
   {
    "name": "Jensen Huang",
    "aliases": [],
-   "judge": "npe",
-   "evidence": "Jensen Huang (Wikipedia Category:Computer graphics pioneers (article titles))"
+   "judge": "off-by-one",
+   "evidence": "Jensen Huang (refs/derived/aapi-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Jerry Yang",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "memory (no source)"
+   "evidence": "Jerry Yang (refs/derived/aapi-computing-pioneer.txt (registry lines))"
   },
   {
-   "name": "An Wang",
+   "name": "Satya Nadella",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Satya Nadella (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Andrew Ng",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Andrew Ng (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Steve Chen",
    "aliases": [],
    "judge": "npe",
-   "evidence": "memory (no source)"
-  },
-  {
-   "name": "Vinod Khosla",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)"
-  },
-  {
-   "name": "Raj Reddy",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "memory (no source)"
-  },
-  {
-   "name": "Pradeep Sindhu",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "memory (no source)"
-  },
-  {
-   "name": "Kai-Fu Lee",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)"
+   "evidence": "Steve Chen (refs/derived/aapi-computing-pioneer.txt (registry lines))"
   },
   {
    "name": "Fei-Fei Li",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "memory (no source)"
+   "evidence": "Fei-Fei Li (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Kai-Fu Lee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kai-Fu Lee (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Amit Singhal",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Amit Singhal (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Sanjay Ghemawat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sanjay Ghemawat (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Shantanu Narayen",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shantanu Narayen (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Sabeer Bhatia",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sabeer Bhatia (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Vinod Khosla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Vinod Khosla (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Raj Reddy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Raj Reddy (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Feng-hsiung Hsu",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Feng-hsiung Hsu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Tsutomu Shimomura",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tsutomu Shimomura (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Narendra Karmarkar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Narendra Karmarkar (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Nasir Ahmed (engineer)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nasir Ahmed (engineer) (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Lov Grover",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lov Grover (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Rajeev Motwani",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rajeev Motwani (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Prabhakar Raghavan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prabhakar Raghavan (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Jiawei Han",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jiawei Han (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Madhu Sudan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Madhu Sudan (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Shankar Sastry",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shankar Sastry (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Umesh Vazirani",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Umesh Vazirani (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Sanjeev Arora (computer scientist)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sanjeev Arora (computer scientist) (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Santosh Vempala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Santosh Vempala (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Subhash Khot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Subhash Khot (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Peter Chen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Peter Chen (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Philip S. Yu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Philip S. Yu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Jitendra Malik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jitendra Malik (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Vinod Dham",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Vinod Dham (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Jayshree Ullal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jayshree Ullal (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Jay Chaudhry",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jay Chaudhry (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Romesh Wadhwani",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Romesh Wadhwani (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Vivek Ranadivé",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Vivek Ranadivé (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Naveen Jain",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Naveen Jain (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Yishan Wong",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Yishan Wong (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Tien Tzuo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tien Tzuo (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Aneel Bhusri",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Aneel Bhusri (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Alexandr Wang",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Alexandr Wang (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Scott Wu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Scott Wu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Jyoti Bansal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jyoti Bansal (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Muneeb Ali",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Muneeb Ali (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Ming Hsieh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ming Hsieh (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Pradeep Khosla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pradeep Khosla (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Raj Jain",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Raj Jain (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Ravindra K. Ahuja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ravindra K. Ahuja (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Arun Netravali",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arun Netravali (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Ashok Agrawala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ashok Agrawala (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Ashwin Ram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ashwin Ram (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Avinash Kak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Avinash Kak (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Bhubaneswar Mishra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bhubaneswar Mishra (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "C. Mohan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "C. Mohan (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Chittoor V. Ramamoorthy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chittoor V. Ramamoorthy (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Dharmendra Modha",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dharmendra Modha (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Der-Tsai Lee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Der-Tsai Lee (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Ding-Zhu Du",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ding-Zhu Du (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Dennis Hong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dennis Hong (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "George Varghese",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "George Varghese (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "H. T. Kung",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "H. T. Kung (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "T. C. Hu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T. C. Hu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Thomas Huang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thomas Huang (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Thomas Kailath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thomas Kailath (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Thomas Anantharaman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thomas Anantharaman (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Keshab K. Parhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keshab K. Parhi (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Keshav K Pingali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keshav K Pingali (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "King-Sun Fu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "King-Sun Fu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Krishna Bharat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Krishna Bharat (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Leon O. Chua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leon O. Chua (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Lixia Zhang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lixia Zhang (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Ming C. Lin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ming C. Lin (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Paul Tseng",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paul Tseng (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Quoc V. Le",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quoc V. Le (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Radhika Nagpal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radhika Nagpal (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Rohit Khare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rohit Khare (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Sartaj Sahni",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sartaj Sahni (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Srini Devadas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Srini Devadas (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Surajit Chaudhuri",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surajit Chaudhuri (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Syed Jafar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Syed Jafar (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Theodore Ts'o",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Theodore Ts'o (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Tin Kam Ho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tin Kam Ho (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "V. S. Subrahmanian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "V. S. Subrahmanian (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Vijay Pande",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Vijay Vazirani",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vijay Vazirani (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Vijay Kumar (roboticist)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vijay Kumar (roboticist) (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Victor Zue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Victor Zue (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Wen-mei Hwu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wen-mei Hwu (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Wenliang Du",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wenliang Du (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Xuedong Huang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xuedong Huang (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Yinyu Ye",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yinyu Ye (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Yoky Matsuoka",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yoky Matsuoka (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Shwetak Patel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shwetak Patel (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Sujata Banerjee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sujata Banerjee (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Jason Cong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jason Cong (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Ponnuswamy Sadayappan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ponnuswamy Sadayappan (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Prabhat Mishra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prabhat Mishra (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Ashutosh Saxena",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ashutosh Saxena (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Amit Sheth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amit Sheth (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Amit Sahai",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amit Sahai (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Amar Gupta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amar Gupta (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Chin-Hui Lee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chin-Hui Lee (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Victor Bahl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Victor Bahl (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Subhash Kak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Subhash Kak (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Isaac Chuang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Isaac Chuang (refs/derived/aapi-computing-pioneer.txt (registry lines))"
+  },
+  {
+   "name": "Kai Li",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kai Li (refs/derived/aapi-computing-pioneer.txt (registry lines))"
   }
  ],
  "womm_candidates": [
-  "Pradeep Sindhu",
-  "Raj Reddy",
-  "An Wang"
+  "Sanjay Ghemawat",
+  "Feng-hsiung Hsu",
+  "Narendra Karmarkar"
  ],
  "bitflip_candidates": [
-  "Pradeep Sindhu",
-  "Kai-Fu Lee",
-  "Raj Reddy"
+  "Nasir Ahmed (engineer)",
+  "Lov Grover",
+  "Tsutomu Shimomura"
  ]
 }

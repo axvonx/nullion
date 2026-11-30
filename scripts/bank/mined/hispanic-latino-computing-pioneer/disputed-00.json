@@ -1,74 +1,123 @@
 [
  {
-  "name": "Luis von Ahn",
+  "name": "Eric Goles",
   "a": {
-   "name": "Luis von Ahn",
-   "aliases": [
-    "Luis Von Ahn"
-   ],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Manuel Blum",
-  "a": {
-   "name": "Manuel Blum",
+   "name": "Eric Goles",
    "aliases": [],
-   "judge": "npe",
-   "evidence": "memory (no source)"
+   "judge": "heisenbug",
+   "evidence": "Eric Goles (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
   },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Ellen Ochoa",
-  "a": {
-   "name": "Ellen Ochoa",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "memory (no source)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Gonzalo Navarro",
-  "a": {
-   "name": "Gonzalo Navarro",
+  "b": {
+   "name": "Eric Goles",
    "aliases": [],
    "judge": "leak",
-   "evidence": "memory (no source)"
+   "evidence": "Eric Goles (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Verónica Dahl",
+  "a": {
+   "name": "Verónica Dahl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Ricardo Baeza-Yates",
+  "name": "J.J. Garcia-Luna-Aceves",
   "a": {
-   "name": "Ricardo Baeza-Yates",
+   "name": "J.J. Garcia-Luna-Aceves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "J.J. Garcia-Luna-Aceves (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Veronica Dahl",
+  "a": null,
+  "b": {
+   "name": "Veronica Dahl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Veronica Dahl (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gabriel Wainer",
+  "a": null,
+  "b": {
+   "name": "Gabriel Wainer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gabriel Wainer (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Carlos A. Coello Coello",
+  "a": null,
+  "b": {
+   "name": "Carlos A. Coello Coello",
    "aliases": [
-    "Ricardo Baeza Yates"
+    "Carlos Coello Coello"
+   ],
+   "judge": "leak",
+   "evidence": "Carlos A. Coello Coello (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marina Umaschi Bers",
+  "a": null,
+  "b": {
+   "name": "Marina Umaschi Bers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Marina Umaschi Bers (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jorge Urrutia Galicia",
+  "a": null,
+  "b": {
+   "name": "Jorge Urrutia Galicia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jorge Urrutia Galicia (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fabián E. Bustamante",
+  "a": null,
+  "b": {
+   "name": "Fabián E. Bustamante",
+   "aliases": [
+    "Fabian E. Bustamante"
    ],
    "judge": "race",
-   "evidence": "memory (no source)"
+   "evidence": "Fabián E. Bustamante (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Héctor García-Molina",
-  "a": {
-   "name": "Héctor García-Molina",
+  "name": "María Cecilia Rivara",
+  "a": null,
+  "b": {
+   "name": "María Cecilia Rivara",
    "aliases": [
-    "Hector Garcia-Molina"
+    "Maria Cecilia Rivara"
    ],
-   "judge": "heisenbug",
-   "evidence": "memory (no source)"
+   "judge": "race",
+   "evidence": "María Cecilia Rivara (refs/derived/hispanic-latino-computing-pioneer.txt (registry lines))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  }
 ]

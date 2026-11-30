@@ -3,37 +3,168 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-11-30T22:50:44+00:00",
-   "seconds": 32,
+   "started": "2026-11-30T23:01:48+00:00",
+   "seconds": 0,
    "pipeline": 1,
-   "commit": "cf8bec8+dirty",
-   "finished": "2026-11-30T22:51:16+00:00"
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:01:48+00:00"
   },
   "harvest": {
-   "status": "failed",
-   "started": "2026-11-30T22:51:16+00:00",
+   "status": "done",
+   "started": "2026-11-30T23:01:48+00:00",
    "seconds": 0,
-   "error": "scripts/bank/mined/lgbtq-person-in-computing already holds hand-run outputs (['batch-00.in.txt', 'batch-00.a-candidates.json', 'batch-00.a-aliases.json']...): rerun with --force to discard them and start this category over"
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:01:48+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T23:01:48+00:00",
+   "seconds": 15,
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:02:03+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T23:02:03+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:02:03+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T23:02:03+00:00",
+   "seconds": 6,
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:02:09+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T23:02:09+00:00",
+   "seconds": 13,
+   "pipeline": 1,
+   "commit": "20f96ed9+dirty",
+   "finished": "2026-11-30T23:02:22+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T23:13:57+00:00",
+   "seconds": 14,
+   "pipeline": 1,
+   "commit": "0d2aeb1f+dirty",
+   "finished": "2026-11-30T23:14:10+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T23:14:11+00:00",
+   "seconds": 5,
+   "pipeline": 1,
+   "commit": "0d2aeb1f+dirty",
+   "finished": "2026-11-30T23:14:17+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T23:14:17+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0d2aeb1f+dirty",
+   "finished": "2026-11-30T23:14:17+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T23:14:17+00:00",
+   "seconds": 16,
+   "pipeline": 1,
+   "commit": "0d2aeb1f+dirty",
+   "finished": "2026-11-30T23:14:32+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T23:14:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0d2aeb1f+dirty",
+   "finished": "2026-11-30T23:14:32+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T23:14:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "0d2aeb1f+dirty",
+   "finished": "2026-11-30T23:14:32+00:00"
   }
  },
- "gates": {},
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 9, pass B kept 10 of 30 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "5/5 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 10/10 common and mid probe answers playable (100%); all depths 13/13 (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/lgbtq-person-in-computing-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "1/18 answers have an article (0 found now) (6%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "16/16 sampled answers are members (100%), 13/16 with acceptable tier"
+  }
+ },
  "warnings": [
   {
-   "stage": "plan",
-   "text": "scripts/bank/plans/lgbtq-person-in-computing.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Emma Haruka Iwao; Lynn Conway): the owner confirms or swaps them (reasons and contenders in the report)"
   }
  ],
- "plan_origin": "llm-drafted",
+ "plan_origin": "existing",
  "harvest": {
   "batches": 1,
-  "lines": 703,
-  "summary": "lgbtq-person-in-computing: 700 mined lines from 3 sources -> 1 batches in scripts/bank/mined/lgbtq-person-in-computing"
+  "lines": 30,
+  "summary": "lgbtq-person-in-computing: 29 mined lines from 1 sources -> 1 batches in scripts/bank/mined/lgbtq-person-in-computing"
  },
  "filter": [
-  "batch-00.a: 4 kept",
-  "batch-00.b: 0 kept"
+  "batch-00.a: 9 kept",
+  "batch-00.b: 10 kept"
  ],
- "compare": "lgbtq-person-in-computing: 0 agreed, 4 disputed (100%) across 1 batches",
- "escalate": "4 disputes in 1 calls -> 4 kept (0 low-confidence -> Inbox), 0 dropped",
- "samename": "0 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined"
+ "compare": "lgbtq-person-in-computing: 8 agreed, 3 disputed (27%) across 1 batches",
+ "escalate": "3 disputes in 1 calls -> 2 kept (1 low-confidence -> Inbox), 1 dropped",
+ "samename": "0 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Emma Haruka Iwao",
+  "womm": [
+   "Lynn Conway"
+  ]
+ },
+ "merge": "9 tiered answers, 1 in the Inbox",
+ "aliases": "1 categories: 2 entries got aliases, 1 proposals",
+ "obvious_origin": "existing",
+ "obvious": "lgbtq-person-in-computing: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "2 listed answers the bank lacks; 4 proposed sources exist (design/source-audit/lgbtq-person-in-computing.md)",
+ "recall": {
+  "head_share": 1.0,
+  "playable": 13,
+  "real": 13,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 2,
+  "report": "design/recall/lgbtq-person-in-computing-probe.md"
+ },
+ "links": "1/18 answers have an article (0 found now)",
+ "search": "lgbtq-person-in-computing: 18 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/lgbtq-person-in-computing.md"
 }

@@ -1,0 +1,15 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py black-computing-pioneer sample  [0s, exit 0]
+black-computing-pioneer: sampled 20 of 33 unconfirmed answers -> scripts/bank/mined/black-computing-pioneer/sample.json
+
+--- haiku call, 13s, exit 0, prompt 11110 chars, stdout 3381 chars
+ true, "why": "Registry line and Wikipedia disambiguation page exist; Xerox PARC and groupware computer scientist, specialist tier fits."}, "Shaundra Daily": {"member": true, "tier_ok": true, "why": "Registry line and Wikipedia article exist; Duke computing researcher, specialist tier fits."}, "Philip Emeagwali": {"member": true, "tier_ok": true, "why": "No registry line; kept from memory, but a Wikipedia article of that title exists and he is a known supercomputing pioneer, so null pointer exception fits."}, "Mark Dean": {"member": true, "tier_ok": true, "why": "Registry line and Wikipedia disambiguation page exist; scope spec lists him as the npe example."}, "Carlotta Berry": {"member": true, "tier_ok": true, "why": "Registry line and Wikipedia article exist; robotics and computing educator, specialist tier fits."}, "Deborah Washington Brown": {"member": true, "tier_ok": true, "why": "Registry line and Wikipedia article exist; computing researcher, specialist tier fits."}, "Ayanna Howard": {"member": true, "tier_ok": true, "why": "Registry line and Wikipedia article exist; roboticist and human-robot interaction researcher, so null pointer exception fits."}, "James McLurkin": {"member": true, "tier_ok": true, "why": "Registry line and Wikipedia article exist; swarm robotics researcher, specialist tier fits."}, "Brandeis Marshall": {"member": true, "tier_ok": true, "why": "Registry line and Wikipedia article exist; data science and computing educator, specialist tier fits."}}
+stderr: usage: 5528 in, 2925 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py black-computing-pioneer score  [0s, exit 0]
+black-computing-pioneer: precision 100% (20/20), tier ok 20/20
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py black-computing-pioneer sample  [0s, exit 0]
+black-computing-pioneer: sampled 20 of 33 unconfirmed answers -> scripts/bank/mined/black-computing-pioneer/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py black-computing-pioneer score  [0s, exit 0]
+black-computing-pioneer: precision 100% (20/20), tier ok 20/20
+
