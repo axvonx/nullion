@@ -1,0 +1,16 @@
+{
+ "sources": [
+  {
+   "name": "BCC",
+   "url": "https://github.com/iovisor/bcc"
+  },
+  {
+   "name": "bpftrace",
+   "url": "https://bpftrace.org"
+  },
+  {
+   "name": "Linux kernel source",
+   "url": "https://www.kernel.org"
+  }
+ ]
+}

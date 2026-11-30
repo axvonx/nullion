@@ -32,7 +32,8 @@ Stages (see STAGES below for the code):
              real ones go to the Inbox (gate: >= MIN_HEAD_RECALL playable); the source-gap report (design/source-audit/)
   links      bank/links/<id>.json from the local Wikipedia index (no LLM; coverage is advisory; score.py reads it)
   precision  sample-precision.py, a Haiku reviewer's verdicts, score; gate: >= 90% members
-  search     search-names.py: a web-search query per new tier line (bank/search/<id>.json)
+  search     search-names.py: a web-search query per new tier line (bank/search/<id>.json); source-names.py: the
+             category's player-facing sources (bank/sources/<id>.json, up to 3, by answers drawn from each)
   report     bank/reports/<id>.md gets a "Pipeline report" section: gates, tier counts, pick shortlists
 """
 import argparse
@@ -1237,9 +1238,11 @@ def stage_aliases(run: Run) -> None:
 
 
 def stage_search(run: Run) -> None:
-    """search-names.py: the web-search query for every new tier line (bank/search/<id>.json), last, once lines settle."""
+    """search-names.py (a web-search query for every new tier line, bank/search/<id>.json), then source-names.py
+    (bank/sources/<id>.json), last, once lines settle."""
     out = py(run, "search", "bank/search-names.py", run.cid)
     run.state["search"] = out.strip().splitlines()[-1] if out.strip() else "done"
+    py(run, "search", "bank/source-names.py", run.cid)  # raises (non-zero) when no answer traces to a source
 
 
 # ---------------------------------------------------------------- stage: precision

@@ -1,0 +1,16 @@
+{
+ "sources": [
+  {
+   "name": "odeint",
+   "url": "https://github.com/headmyshoulder/odeint-v2"
+  },
+  {
+   "name": "PETSc",
+   "url": "https://petsc.org"
+  },
+  {
+   "name": "SciPy",
+   "url": "https://scipy.org"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "sources": [
+  {
+   "name": "ClickHouse source",
+   "url": "https://clickhouse.com"
+  },
+  {
+   "name": "DuckDB source",
+   "url": "https://duckdb.org"
+  },
+  {
+   "name": "Apache Arrow",
+   "url": "https://arrow.apache.org"
+  }
+ ]
+}
