@@ -884,7 +884,8 @@ Proposed Bit Flip: {picks.get('bitflip_candidates', [])}
 Proposed Works on my machine: {picks.get('womm_candidates', [])}
 All candidate names: {sorted(names)}
 Choose exactly ONE bitflip and 0 to 2 womm (usually 1; none when nothing is a real clever pick, and then say why in
-womm_none), plus 2-3 contenders for each role: the runners-up the owner should weigh. Every name spelled exactly as in
+womm_none), plus 2-3 contenders for each role: the runners-up the owner should weigh (womm contenders may be empty
+when nothing fits). Every name spelled exactly as in
 the candidate names; a name in at most one place. Each "why" is one short sentence on what makes it special for that
 role (the story, the oddity, why players would or would not reach for it).{scope_block(run.cid)}
 Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [{{"name": "<name>", "why": "..."}}, ...],
@@ -901,9 +902,12 @@ Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [
             raise ValueError(f'"womm" must be 0-{WOMM_MAX} {{name, why}} with candidate names')
         if not womm and not (isinstance(o.get("womm_none"), str) and o["womm_none"].strip()):
             raise ValueError('no womm pick: say why in "womm_none"')
-        if not (isinstance(con, dict) and all(isinstance(con.get(k), list) and 2 <= len(con[k]) <= 3 and all(pick(c) for c in con[k])
+        if womm and o.get("womm_none"):
+            raise ValueError('"womm_none" only when "womm" is empty')
+        lo = {"bitflip": 2, "womm": 2 if womm else 0}  # no fitting clever pick: runners-up are optional
+        if not (isinstance(con, dict) and all(isinstance(con.get(k), list) and lo[k] <= len(con[k]) <= 3 and all(pick(c) for c in con[k])
                                               for k in ("bitflip", "womm"))):
-            raise ValueError('"contenders" needs bitflip and womm lists of 2-3 {name, why} each')
+            raise ValueError('"contenders" needs bitflip (2-3) and womm (2-3; 0-3 when womm is empty) lists of {name, why}')
         used = [o["bitflip"]["name"], *[w["name"] for w in womm], *[c["name"] for k in ("bitflip", "womm") for c in con[k]]]
         if len(used) != len(set(used)):
             raise ValueError("a name may appear in only one place (pick or contender)")
@@ -922,12 +926,23 @@ Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [
 
 
 def pins_block(run: Run) -> list[str]:
-    """The report's view of mined/<id>/pins.json: the preliminary picks and contenders, each with its reason."""
+    """The report's view of mined/<id>/pins.json: the preliminary picks and contenders, each with its reason, checked
+    against the bank file: a pick that has since changed (the repin, or the owner by hand) is shown as the bank has it."""
     f = run.mined / "pins.json"
     if not f.exists():
         return []
     o = json.loads(f.read_text())
-    out = ["### Preliminary picks (confirm or swap)", "",
+    t = parse_bank(run.bank)["tiers"]
+    bf_now = [a["name"] for a in t.get("Bit Flip", [])]
+    wm_now = [a["name"] for a in t.get("Works on my machine", [])]
+    changed = []
+    if bf_now != [o["bitflip"]["name"]]:
+        changed.append(f"- **The bank's Bit Flip is now {', '.join(bf_now) or 'none'}** (the preliminary pick "
+                       f"{o['bitflip']['name']} was replaced: {o.get('repinned', 'by hand')}).")
+    if wm_now != [w["name"] for w in o["womm"]]:
+        changed.append(f"- **The bank's Works on my machine is now {', '.join(wm_now) or 'none'}** (changed since the "
+                       f"preliminary picks below).")
+    out = ["### Preliminary picks (confirm or swap)", "", *changed, *([""] if changed else []),
            f"- **Bit Flip: {o['bitflip']['name']}**: {o['bitflip']['why']}",
            *[f"- **Works on my machine: {w['name']}**: {w['why']}" for w in o["womm"]],
            *([f"- **Works on my machine: none**: {o['womm_none']}"] if not o["womm"] else []), "",
@@ -1141,6 +1156,11 @@ Reply with ONLY JSON: {{"pick": <its number>}}"""
     BE.write(run.bank, before, "\n".join(lines), owner=True)  # the Bit Flip gate's own repin: an owner-rule edit
     run.state["repinned"] = {"from": old, "to": new}
     run.state.setdefault("pins", {})["bitflip"] = new
+    pf = run.mined / "pins.json"
+    if pf.exists():  # the report shows the repin, not the rejected preliminary pick as current
+        o = json.loads(pf.read_text())
+        o["repinned"] = f"it is an answer players commonly give, so Haiku repinned {new}"
+        write_json(pf, o)
     run.warn("recall", f"Bit Flip '{old}' was obvious: RE-PINNED BY AN LLM to '{new}' (the owner vets it)")
 
 

@@ -312,11 +312,53 @@ class Pins(unittest.TestCase):
         pins, block = self.run_pins({**self.GOOD, "womm": [], "womm_none": "nothing is a real clever pick"})
         self.assertIn("- **Works on my machine: none**: nothing is a real clever pick", block)
 
+    def test_no_womm_may_have_no_contenders(self):
+        reply = {**self.GOOD, "womm": [], "womm_none": "none fits",
+                 "contenders": {"bitflip": self.GOOD["contenders"]["bitflip"], "womm": []}}
+        self.run_pins(reply)
+        with self.assertRaisesRegex(ValueError, "only when"):
+            self.run_pins({**self.GOOD, "womm_none": "contradiction"})
+
+    def test_report_shows_the_bank_pick_after_a_repin(self):  # it showed the rejected preliminary pick as current
+        cands = [{"name": n} for n in "ABCDEFG"]
+
+        def fake_call(model, prompt, validate, log=None):
+            validate(self.GOOD)
+            return self.GOOD
+        with Sandbox() as sb, mock.patch.object(P.llm, "call", fake_call), mock.patch.object(P, "scope_block", lambda cid: ""):
+            (sb.root / "mined" / "thing").mkdir(parents=True)
+            run = P.Run("thing")
+            P.choose_pins(run, {"thing": cands})
+            block = "\n".join(P.pins_block(run))  # the sandbox bank's Bit Flip is Flip, not the preliminary A
+            self.assertIn("The bank's Bit Flip is now Flip", block)
+
     def test_a_name_in_one_place_only(self):
         bad = json.loads(json.dumps(self.GOOD))
         bad["contenders"]["bitflip"][0]["name"] = "A"
         with self.assertRaisesRegex(ValueError, "only one place"):
             self.run_pins(bad)
+
+
+class JevSlots(unittest.TestCase):
+    def test_slots_cap_requests_across_processes(self):  # 25 parallel builds x 8 workers was ~200 Jev requests
+        SN = load("samename_t", "scripts/bank/samename.py")
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(SN, "HERE", pathlib.Path(t)), mock.patch.object(SN, "JEV_SLOTS", 2):
+            import threading
+            inside, peak, lock = [0], [0], threading.Lock()
+
+            def work():
+                with SN.jev_slot():
+                    with lock:
+                        inside[0] += 1
+                        peak[0] = max(peak[0], inside[0])
+                    import time
+                    time.sleep(0.05)
+                    with lock:
+                        inside[0] -= 1
+            ts = [threading.Thread(target=work) for _ in range(6)]
+            [x.start() for x in ts]
+            [x.join() for x in ts]
+            self.assertEqual(peak[0], 2)
 
 
 class ResourceUnharvested(unittest.TestCase):
@@ -424,6 +466,15 @@ class BankEdit(unittest.TestCase):
         BE.check(t, b.render(), p, approved=frozenset({"Alpha"}))
         with self.assertRaises(BE.BankEditError):  # a pick is never merged away, approved or not
             self.bank(t).merge("Swift", "Flip", approved=True)
+        for bad in (frozenset({"Alpah"}), frozenset({"Flip"})):  # a typo or a pick is not silently ignored
+            with self.assertRaisesRegex(BE.BankEditError, "not confirmed, non-pick"):
+                BE.check(t, b.render(), p, approved=bad)
+        lost = t.replace("- Alpha | alpha-alias\n", "")  # gone with its names nowhere: not a merge
+        with self.assertRaisesRegex(BE.BankEditError, "not all its names"):
+            BE.check(t, lost, p, approved=frozenset({"Alpha"}))
+        demoted = t.replace("- Alpha | alpha-alias", "- Alpha | alpha-alias (auto)")
+        with self.assertRaisesRegex(BE.BankEditError, "may only lose aliases"):
+            BE.check(t, demoted, p, approved=frozenset({"Alpha"}))
 
     def test_parser_matches_the_loader_grammar(self):
         t = BANK.format(cid="thing")

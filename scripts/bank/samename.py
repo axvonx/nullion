@@ -21,6 +21,8 @@ copying collector / Copying garbage collection). It writes design/merge/audit-<i
 changes nothing: the owner (or a reviewed fix) acts on it.
 """
 import itertools
+import fcntl
+import contextlib
 import json
 import os
 import pathlib
@@ -60,18 +62,43 @@ def pair_key(a: str, b: str) -> str:
     return "\t".join(sorted((a, b)))
 
 
+JEV_SLOTS = 16  # Jev requests in flight across ALL processes: 25 parallel builds x JEV_WORKERS would be ~200
+
+
+@contextlib.contextmanager
+def jev_slot():
+    """One of JEV_SLOTS machine-wide slots (lock files under runs/.jev-slots; flock, so a dead process frees its slot)."""
+    d = HERE / "runs" / ".jev-slots"
+    d.mkdir(parents=True, exist_ok=True)
+    while True:
+        for k in range(JEV_SLOTS):
+            f = open(d / f"{k}.lock", "w")
+            try:
+                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                f.close()
+                continue
+            try:
+                yield
+            finally:
+                fcntl.flock(f, fcntl.LOCK_UN)
+                f.close()
+            return
+        time.sleep(0.2)
+
+
 def _post(body: dict) -> dict:
     key = os.environ.get("TYPESAFE_API_KEY")
     if not key:
         raise SystemExit("TYPESAFE_API_KEY is not set")
     req = urllib.request.Request(JEV_URL, data=json.dumps(body).encode(), method="POST",
                                  headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-    for attempt in range(5):
+    for attempt in range(7):  # 3 s doubling: up to ~3 min of backoff before it fails the stage, loudly
         try:
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with jev_slot(), urllib.request.urlopen(req, timeout=180) as r:
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503) and attempt < 4:
+            if e.code in (429, 500, 502, 503) and attempt < 6:
                 time.sleep(3 * 2 ** attempt)
                 continue
             raise RuntimeError(f"Jev HTTP {e.code}: {e.read()[:300]!r}") from e

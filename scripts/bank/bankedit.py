@@ -271,8 +271,25 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
     if order != sorted(order, key=lambda s: TIERS.index(s) if s in TIERS else len(TIERS)):
         raise BankEditError(f"{path.name}: sections out of order: {order}")
     after_by_name = {e.name: (s, e) for s, e in a.tiered()}
+    confirmed = {e.name: s for s, e in b.tiered() if not e.auto}
+    wrong = sorted(n for n in approved if confirmed.get(n) in (None, *OWNER))
+    if wrong:  # a typo or a pick must not pass silently
+        raise BankEditError(f"{path.name}: approved names {wrong} are not confirmed, non-pick tier lines")
+    tier_keys = {norm(n) for _, e in a.tiered() for n in e.names}
     for s, e in b.tiered():
-        if e.auto or (e.name in approved and s not in OWNER):  # approved: confirmed lines the owner ticked for this edit
+        if e.name in approved:  # the owner ticked this line for this edit: merged away, or an alias dropped
+            got = after_by_name.get(e.name)
+            if got is None:
+                if not all(norm(n) in tier_keys for n in e.names):
+                    raise BankEditError(f"{path.name}: approved line {e.name!r} is gone but not all its names are on "
+                                        f"another tier line: a merge keeps every name")
+                continue
+            s2, e2 = got
+            if s2 != s or e2.auto or e2.notes != e.notes or not set(e.names) - set(e2.names) <= set(e.names[1:]):
+                raise BankEditError(f"{path.name}: approved line {e.name!r} may only lose aliases or be merged away "
+                                    f"({s} {e.names} -> {s2} {e2.names})")
+            continue
+        if e.auto:
             continue
         got = after_by_name.get(e.name)
         if got is None:
