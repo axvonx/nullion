@@ -87,6 +87,7 @@ MIN_ANSWERS = 40  # the roadmap's admission test: at least 40 answers
 MIN_LINK_SHARE = 0.4  # the local index finds about half of the articles; below this is a warning, not a stop
 MIN_FRESH_CANDIDATES = 10  # a fresh draft needs at least this many accepted candidates before pins are chosen
 FILTER_WORKERS = 4
+PROBE_MIN = 15  # the probe asks for about PROBE_SIZE; a small category (timekeeping bugs) honestly has fewer
 MIN_HEAD_RECALL = 0.85  # placeholder until calibrated on approved categories (like recall.py's MIN_RECALL)
 PROBE_SIZE = 60
 
@@ -616,7 +617,10 @@ Write ONLY the plan JSON to the file {out.relative_to(REPO)}. Reply with only "d
 
     # Three retries, not one: a plan that must cover every sub-kind fails the check (or names a path that 404s) more
     # often than a one-source plan did, and each retry is told exactly what was wrong.
-    plan = llm.call("gemini", prompt, validate, out_path=out, log=run.log("plan"), retries=3)
+    # NULLION_PLAN_MODEL: a different model for this one judgement-heavy, token-light call (e.g. claude-sonnet-5-5),
+    # without moving the token-heavy filter passes that share the pass-A role (docs/decisions.md: model per stage).
+    plan = llm.call("gemini", prompt, validate, out_path=out, log=run.log("plan"), retries=3,
+                    a_model=os.environ.get("NULLION_PLAN_MODEL") or None)
     PLANS.mkdir(parents=True, exist_ok=True)
     write_json(path, plan)
     out.unlink(missing_ok=True)
@@ -1265,7 +1269,7 @@ def check_memory(d, n_answers: int | None, need_obvious: bool) -> dict:
                 raise ValueError(f"{a['name']!r}: depth must be one of {DEPTHS}")
     if not any(s["sources"] for s in d["subkinds"]):
         raise ValueError("no sub-kind names a source: each needs at least one that lists its answers")
-    check_probe(memory_probe(d))  # size, aliases, duplicates
+    check_probe(memory_probe(d), minimum=PROBE_MIN)  # size, aliases, duplicates
     if need_obvious:
         check_obvious(memory_obvious(d), n_answers)
     return d
@@ -1344,7 +1348,24 @@ def stage_recall(run: Run) -> None:
         BE.reindex()
     not_members = sum(1 for l in report if ": not an answer:" in l)
     real = len(covered) + aliased + len(inbox_only) + added
-    share = (len(covered) + aliased) / real if real else 0.0
+    share_all = (len(covered) + aliased) / real if real else 0.0
+    # The gate is HEAD recall: the probe's common and mid answers. Its deep ones (Mamma, Kartoo, aTunes for broad
+    # everyday categories) are listed on purpose and reported, but a miss there is the tail, not a broken plan.
+    def fate(x) -> str:
+        if x in covered:
+            return "playable"
+        if x in inbox_only:
+            return "miss"
+        line = next((l for l in report if l.startswith(f"- {x['name']} (")), "")
+        if ": not an answer:" in line:
+            return "not member"
+        if "is already in the bank" in line:
+            return "playable"
+        return "miss"
+    head = [x for x in probe if x.get("depth") != "deep"]
+    head_fates = [fate(x) for x in head]
+    head_real = sum(f != "not member" for f in head_fates)
+    share = head_fates.count("playable") / head_real if head_real else share_all
     out = REPO / "design" / "recall" / f"{run.cid}-probe.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     by_kind: dict[str, list[str]] = {}
@@ -1352,15 +1373,17 @@ def stage_recall(run: Run) -> None:
         by_kind.setdefault(x.get("sub_kind", "?"), []).append(x["name"])
     out.write_text("\n".join([
         f"# Head-recall probe: {run.cid} ({b['prompt']})", "",
-        f"{len(covered) + aliased} of {real} real probe answers are playable ({share:.0%}); {len(inbox_only)} only in the "
+        f"Head (common and mid): {share:.0%} playable. All depths: {len(covered) + aliased} of {real} real probe answers "
+        f"are playable ({share_all:.0%}); {len(inbox_only)} only in the "
         f"Inbox; {added} new ones added to the Inbox; {not_members} probe answers judged not members (out of scope or not real).",
         "", "## Misses by sub-kind", *[f"- {k}: {', '.join(v)}" for k, v in sorted(by_kind.items())],
         "", "## Inbox only (rejected in play until promoted)", *[f"- {x['name']}" for x in inbox_only],
         "", "## Judged", *report, "", "## Covered", *[f"- {x['name']}" for x in covered], ""]))
-    run.state["recall"] = {"playable": len(covered) + aliased, "real": real, "inbox_only": len(inbox_only),
+    run.state["recall"] = {"head_share": round(share, 3), "playable": len(covered) + aliased, "real": real, "inbox_only": len(inbox_only),
                            "added": added, "not_members": not_members, "report": str(out.relative_to(REPO))}
     missed = [x["name"] for x in inbox_only + unknown if not any(x["name"] in l and ": not an answer:" in l for l in report)]
-    detail = (f"{len(covered) + aliased}/{real} real probe answers playable ({share:.0%}); "
+    detail = (f"head {head_fates.count('playable')}/{head_real} common and mid probe answers playable ({share:.0%}); "
+              f"all depths {len(covered) + aliased}/{real} ({share_all:.0%}); "
               f"{len(inbox_only)} Inbox-only, {added} added to the Inbox; misses: {', '.join(missed[:12])}"
               f"{' ...' if len(missed) > 12 else ''} ({out.relative_to(REPO)})")
     run.gate("recall", "head recall", "pass" if share >= MIN_HEAD_RECALL else "fail",

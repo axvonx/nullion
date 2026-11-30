@@ -92,6 +92,7 @@ REPOS: dict[str, tuple[str, str]] = dict([
     ("NixOS/nixpkgs", NIXPKGS), ("postgres/postgres", POSTGRES), ("openssl/openssl", OPENSSL),
     ("util-linux/util-linux", S("util-linux", "https://github.com/util-linux/util-linux")),
     ("ClickHouse/ClickHouse", S("ClickHouse source", "https://clickhouse.com")),
+    ("ImageMagick/ImageMagick", S("ImageMagick (coders)", "https://imagemagick.org/script/formats.php")),
     ("scikit-learn/scikit-learn", S("scikit-learn", "https://scikit-learn.org")),
     ("ampl/gsl", S("GNU Scientific Library", "https://www.gnu.org/software/gsl/")),
     ("ARM-software/arm-trusted-firmware", S("Trusted Firmware-A", "https://www.trustedfirmware.org")),

@@ -136,7 +136,7 @@ def _log(log: pathlib.Path | None, text: str) -> None:
 
 
 def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.Path | None,
-          also_out: list[pathlib.Path] | None = None) -> Any:
+          also_out: list[pathlib.Path] | None = None, a_model: str | None = None) -> Any:
     t0 = time.time()
     outs = ([out_path] if out_path else []) + (also_out or [])
     lean_files = model == "gemini" and A_BACKEND == "claude" and bool(outs)
@@ -144,7 +144,7 @@ def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.P
         for o in outs:
             o.unlink(missing_ok=True)
         if A_BACKEND == "claude":
-            r = claude_text(A_MODEL, inline_files(prompt, outs) if lean_files else prompt)
+            r = claude_text(a_model or A_MODEL, inline_files(prompt, outs) if lean_files else prompt)
         else:
             r = run_group(["agy", "-p", prompt, "--model", GEMINI_MODEL, "--dangerously-skip-permissions"])
     elif model == "haiku":
@@ -153,7 +153,7 @@ def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.P
         r = claude_text(SONNET_MODEL, prompt)
     else:
         raise LLMError(f"unknown model backend {model!r}")
-    who = f"{model} via claude:{A_MODEL}" if model == "gemini" and A_BACKEND == "claude" else model
+    who = f"{model} via claude:{a_model or A_MODEL}" if model == "gemini" and A_BACKEND == "claude" else model
     _log(log, f"--- {who} call, {time.time() - t0:.0f}s, exit {r.returncode}, prompt {len(prompt)} chars, "
               f"stdout {len(r.stdout)} chars\n{r.stdout[-1500:]}\n{('stderr: ' + r.stderr[-800:]) if r.stderr.strip() else ''}")
     if r.returncode != 0:
@@ -176,7 +176,8 @@ def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.P
 
 
 def call(model: str, prompt: str, validate: Callable[[Any], Any], *, out_path: pathlib.Path | None = None,
-         log: pathlib.Path | None = None, retries: int = 1, also_out: list[pathlib.Path] | None = None) -> Any:
+         log: pathlib.Path | None = None, retries: int = 1, also_out: list[pathlib.Path] | None = None,
+         a_model: str | None = None) -> Any:
     """Ask `model`, validate, retry once with the complaint appended. Returns validate()'s return value (or the raw
     object when it returns None). For gemini, out_path is where the prompt tells the model to write its JSON."""
     err = ""
@@ -184,7 +185,7 @@ def call(model: str, prompt: str, validate: Callable[[Any], Any], *, out_path: p
         p = prompt if not err else (
             f"{prompt}\n\nYOUR PREVIOUS ANSWER WAS REJECTED: {err}\nFix exactly that and answer again in the same format.")
         try:
-            obj = _once(model, p, out_path, log, also_out)
+            obj = _once(model, p, out_path, log, also_out, a_model)  # a_model: this call's pass-A model (the plan)
             checked = validate(obj)
             return obj if checked is None else checked
         except (ValueError, KeyError, TypeError) as e:  # bad output: expected, retried once, then loud

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sort an approved category's Inbox three ways so the owner reads only what needs them.
+"""Sort a category's Inbox (approved or draft) so the owner reads only what needs them.
 
   python3 -I scripts/bank/inbox-triage.py <id>... | --approved  [--dry-run] [--jobs J]
   python3 -I scripts/bank/inbox-triage.py <id>... --names-only   (redo aliases/links/search after a failed run)
@@ -115,8 +115,8 @@ Reply with only JSON: {{"verdicts": [{{"n": <line number>, "v": "accept"|"alias"
 def triage(cid: str, dry: bool) -> str:
     run = P.Run(cid)
     b = P.parse_bank(run.bank)
-    if b["status"] != "approved":
-        raise TriageError(f"{cid} is {b['status']}: only approved categories are triaged")
+    if b["status"] == "retired":  # drafts too (2026-11-30): a draft's recall gate counts only tiered answers
+        raise TriageError(f"{cid} is retired")
     rows = inbox(run.bank)
     if not rows:
         return f"{cid}: Inbox empty"
