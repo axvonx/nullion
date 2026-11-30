@@ -8,7 +8,8 @@ failed, plus any category with a running stage. Approved categories' old failed 
 succeeded) and stages a re-source or Inbox step reset are not in progress. A failure stays until it is fixed.
 
 Line 1  what is moving: the running count, then running builds (spinner, the short name as a progress bar: bold
-        green underlined letters fill it from the left by expected time, the stage in 4 letters, elapsed), then
+        green underlined letters fill it from the left by expected time, the stage in 4 letters, time since the
+        build started: this run of stages, not a resumed run's old ones), then
         builds finished in the last hour (✓), "+N" for the rest, then how long since anything changed.
 Line 2  what needs you: failed and paused counts, then each failed one with its stage and why (a gate's value,
         "thin" for too few candidates, else the error's type; a guard message such as a refused rerun is looked
@@ -93,6 +94,13 @@ def short(cid):
     return s if len(s) <= MAXLEN else s[:MAXLEN - 1] + "…"
 
 
+def finished(v):
+    try:
+        return datetime.fromisoformat(v["finished"]).timestamp()
+    except (KeyError, ValueError, TypeError):
+        return None
+
+
 def started(v):
     try:
         return datetime.fromisoformat(v["started"]).timestamp()
@@ -172,8 +180,16 @@ for cid, age, st in states:
         continue  # finished, or an approved category's old/reset stage states: not in progress
     done_w = sum(weight[s] for s in STAGES if sts[s] == "done")
     t0 = started(stages.get(cur) or {}) if cur else None
-    if kind == "running" and t0:  # the running stage counts up to its expected length, never past it
-        done_w += min(weight[cur], now - t0) * 0.95
+    if kind == "running" and t0:  # the timer runs from the BUILD's start: walk back while each stage began right as
+        i = STAGES.index(cur)     # the previous one finished (a resumed run starts later, so its old stages are not it)
+        while i > 0:
+            prev = stages.get(STAGES[i - 1]) or {}
+            fin, st0 = finished(prev), started(stages.get(STAGES[i]) or {})
+            if prev.get("status") != "done" or fin is None or st0 is None or st0 - fin > 120:
+                break
+            t0, i = started(prev) or t0, i - 1
+    if kind == "running" and (st_cur := started(stages.get(cur) or {})):  # the running stage counts up to its
+        done_w += min(weight[cur], now - st_cur) * 0.95                    # expected length, never past it
     cats.append({"cid": cid, "kind": kind, "age": age, "cur": cur, "st": st,
                  "frac": 1.0 if kind == "built" else done_w / total_w,
                  "elapsed": (now - t0) if (kind == "running" and t0) else None})
