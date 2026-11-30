@@ -100,8 +100,9 @@ class MergeTitles(unittest.TestCase):
 
     def test_paren_shapes(self):
         yes = ["Janus (concurrent constraint programming language)", "Fish (Unix shell)", "LETA (AI assistant)"]
+        yes += ["Yarn (Hadoop)", "EDT (Univac)", "Cat (Unix)"]  # a capitalised word is a disambiguator, not an acronym
         no = ["Cloudflare outage (2019)", "Mac Pro (Late 2013)", "Xerox Network Systems (XNS)", "CLP(R)", "AC^0[m]",
-              "Foo (1990s)", "Bar (C++)", "E (1970s text editor)"]
+              "Foo (1990s)", "Bar (C++)", "E (1970s text editor)", "Thing (R&D)"]
         for n in yes:
             self.assertTrue(MM.PAREN.match(n), n)
         for n in no:
@@ -231,6 +232,45 @@ class ResourceRestore(unittest.TestCase):
                 r.restore()
 
 
+class ResourceReview(unittest.TestCase):
+    """Findings of the 2026-11-30 code review."""
+
+    def test_restore_deletes_a_file_absent_at_baseline(self):  # restore raised half done (20 categories lack links)
+        with Sandbox() as sb:
+            r = RS.Resource("thing")
+            r.baseline()
+            links = sb.root / "bank/links/thing.json"
+            links.write_text(json.dumps({"prompt": "u", "answers": {"Alpha": "https://a"}}))
+            r.restore()
+            self.assertFalse(links.exists())
+
+    def test_no_verified_source_reports_gaps_without_crashing(self):  # UnboundLocalError on `gaps`
+        scope = "# Scope: x\n\n## Sub-kinds\n- covered: a\n- uncovered: c\n\n## In\n- x\n"
+        fake = mock.Mock()
+        fake.audit_from.return_value = {"rows": [{"name": "covered", "missing": ["m"], "sources": [
+            {"kind": "wiki", "ref": "Category:Nope", "check": {"exists": False, "note": "no such category"}}]}]}
+        with Sandbox() as sb, mock.patch.object(P, "scope_text", lambda cid: scope), \
+                mock.patch.object(P, "CORPORA", sb.root / "corp"), \
+                mock.patch.object(P, "load_module", lambda name, path: fake if name == "source_audit" else load(name, path)):
+            (sb.root / "corp" / "refs").mkdir(parents=True)
+            (sb.root / "corp" / "refs" / "l.txt").write_text("a\n")
+            (sb.root / "plans" / "thing.json").write_text(json.dumps(
+                {"extract": [{"tree": "refs", "file": "l.txt", "regex": "^(.+)$"}], "covers": {"covered": ["refs/l.txt"]}}))
+            (sb.root / "runs" / "thing").mkdir(parents=True)
+            (sb.root / "runs" / "thing" / "memory.json").write_text(json.dumps({"subkinds": []}))
+            r = RS.Resource("thing")
+            r.sources()
+            self.assertEqual(r.st["sources"]["added"], [])
+            self.assertEqual(r.st["sources"]["subkind_gaps"], ["uncovered"])
+
+    def test_inbox_moves_are_saved_at_once(self):  # a failed second review lost which names went to the Inbox
+        with Sandbox() as sb:
+            r = RS.Resource("thing")
+            self.assertEqual(r.to_inbox(["Swift"]), ["Swift"])
+            self.assertIn("- Swift (suggested: off-by-one)", sb.bank.read_text())
+            self.assertEqual(json.loads((sb.root / "runs/thing/resource.json").read_text())["inboxed_so_far"], ["Swift"])
+
+
 class ResourceUnharvested(unittest.TestCase):
     def test_hand_added_plan_source_counts_as_new(self):  # hand-added sources were never harvested
         with Sandbox() as sb:
@@ -245,6 +285,24 @@ class ResourceUnharvested(unittest.TestCase):
         with Sandbox() as sb:
             (sb.root / "plans" / "thing.json").write_text(json.dumps({"wiki": ["Category:New"]}))
             self.assertEqual(RS.Resource("thing").unharvested(), [])
+
+
+class TriageReview(unittest.TestCase):
+    """Findings of the 2026-11-30 code review."""
+
+    def test_second_sample_skips_what_the_first_reviewed(self):  # it re-reviewed passed names: a near-free pass
+        acc = [{"names": [f"n{i}"]} for i in range(12)]
+        seen = {r["names"][0] for r in TR.spread(acc)}
+        self.assertEqual(len(seen), 10)
+        self.assertTrue(all(r["names"][0] not in seen for r in TR.second_pool(acc, seen)))
+        self.assertEqual(len(TR.second_pool(acc, seen)), 2)
+
+    def test_alias_never_lands_on_an_owner_pick(self):  # Bit Flip / Works on my machine are the owner's lines
+        text = BANK.format(cid="x").replace("## Heisenbug", "## Bit Flip\n- Picked | picked-alias\n\n## Heisenbug")
+        targets = TR.alias_targets(text)
+        self.assertIn(TR.misses.norm("Alpha"), targets)
+        self.assertNotIn(TR.misses.norm("Picked"), targets)
+        self.assertNotIn(TR.misses.norm("picked-alias"), targets)
 
 
 class TriageTiers(unittest.TestCase):

@@ -26,13 +26,13 @@ _TITLE = re.compile(r"^(.+?) \(([^()]+)\)$")
 
 class _Paren:
     """Matches "Name (disambiguator)", a Wikipedia title. Not a number or anything dated ("Cloudflare outage (2019)",
-    "Mac Pro (Late 2013)": the date is the name) and not an acronym ("Xerox Network Systems (XNS)"): those brackets
-    are part of what players type."""
+    "Mac Pro (Late 2013)": the date is the name) and not an acronym, all capitals ("Xerox Network Systems (XNS)", "Bar (C++)"): those brackets
+    are part of what players type. A capitalised word is a disambiguator ("Yarn (Hadoop)", "EDT (Univac)")."""
 
     @staticmethod
     def match(n: str):
         m = _TITLE.match(n)
-        if m and not re.fullmatch(r"\d+s?|[A-Z][A-Za-z0-9./+-]{0,11}", m.group(2)) and not re.search(r"\b\d{4}s?\b", m.group(2)):
+        if m and not re.fullmatch(r"\d+s?|[A-Z][A-Z0-9./+&-]{0,11}", m.group(2)) and not re.search(r"\b\d{4}s?\b", m.group(2)):
             return m
         return None
 

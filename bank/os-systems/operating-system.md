@@ -1224,7 +1224,6 @@ id: operating-system · domain: os-systems · status: approved
 - SymplyOS (auto)
 - Windows Trust (auto)
 - ZFSGuru (auto)
-- Cosmos (Olivetti) (auto)
 - DEFT Linux (auto)
 - Dpup (auto)
 - Femto OS (auto)
@@ -2271,3 +2270,4 @@ id: operating-system · domain: os-systems · status: approved
 - MERLIN | MERLIN for the Corvus Concept (suggested: heisenbug)
 - Serpent OS | SerpaeOS (suggested: heisenbug)
 - LCOS (suggested: heisenbug)
+- Cosmos (Olivetti) (suggested: heisenbug)

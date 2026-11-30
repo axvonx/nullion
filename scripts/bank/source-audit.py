@@ -33,6 +33,7 @@ sys.path.insert(0, str(HERE))
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
 import wikilocal  # noqa: E402  # pyright: ignore[reportMissingImports]
+HARVEST = pipeline.load_module("harvest", REPO / "scripts" / "harvest.py")  # what a listing harvest keeps
 
 OUT = REPO / "design" / "source-audit"
 CORPORA = pathlib.Path("~/nullion-corpora").expanduser()
@@ -130,7 +131,7 @@ def check_source(s: dict, keys: set[str], missing: list[str], tier: set[str] | N
                 # (one subdirectory, asm) pass as a big listing.
                 dirs = sorted({x["name"] for x in d if x.get("type") == "dir"})
                 files = sorted({x["name"].rsplit(".", 1)[0] for x in d if x.get("type") == "file"
-                                and x["name"] not in ("README.md", "Makefile", "LICENSE", "index.rst")})
+                                and x["name"] not in HARVEST.LISTING_BOILERPLATE})
                 ref_tier = tier if tier is not None else keys
                 overlap_of = lambda ns: len({misses.norm(x) for n in ns for x in (n, strip_name(n))} & ref_tier)  # noqa: E731
                 listing_type, names = max((("dir", dirs), ("file", files)), key=lambda kv: (overlap_of(kv[1]), len(kv[1])))

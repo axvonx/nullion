@@ -268,7 +268,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Beap (auto)
 - Cardinal tree (auto)
 - Compressed cover tree (auto)
-- Enfilade (Xanadu) (auto)
 - Iacono's working set structure (auto)
 - K-D heap (auto)
 - Kinetic heap (auto)
@@ -366,3 +365,4 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - 2–3 heap (suggested: npe)
 - PQ tree (suggested: heisenbug)
 - SPQR tree (suggested: heisenbug)
+- Enfilade (Xanadu) (suggested: heisenbug)

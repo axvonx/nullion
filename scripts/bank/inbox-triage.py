@@ -2,6 +2,7 @@
 """Sort an approved category's Inbox three ways so the owner reads only what needs them.
 
   python3 -I scripts/bank/inbox-triage.py <id>... | --approved  [--dry-run] [--jobs J]
+  python3 -I scripts/bank/inbox-triage.py <id>... --names-only   (redo aliases/links/search after a failed run)
 
 Sonnet judges every Inbox line (40 per call) against the category prompt, its scope spec and any source evidence:
   accept  a clear member under a name players type -> its suggested tier as an (auto) line (unconfirmed, like any
@@ -34,6 +35,7 @@ CHUNK = 40
 SAMPLE = 10
 REJECTED = REPO / "design" / "inbox-rejected"
 NAME_STAGES = ["aliases", "links", "search"]
+OWNER_TIERS = {"Bit Flip", "Works on my machine"}  # the owner's picks: no script appends to them
 
 
 class TriageError(Exception):
@@ -52,6 +54,29 @@ def inbox(path: pathlib.Path) -> list[dict]:
             names = [n.strip() for n in m.group(1).split(" | ") if n.strip()]
             out.append({"i": i, "line": l, "names": names, "tier": m.group(2)})
     return out
+
+
+def alias_targets(text: str) -> dict[str, int]:
+    """Normalized name -> line index of every tier line an alias may be appended to: never the owner's picks."""
+    line_of: dict[str, int] = {}
+    sec = None
+    for i, l in enumerate(text.split("\n")):
+        if l.startswith("## "):
+            sec = l[3:].strip()
+        elif l.startswith("- ") and sec in P.TIER_HEADINGS and sec not in OWNER_TIERS:
+            for n in PI.AUTO.sub(r"- \1", l)[2:].split(" | "):
+                line_of[misses.norm(n.strip())] = i
+    return line_of
+
+
+def spread(pool: list[dict]) -> list[dict]:
+    """Up to SAMPLE rows spread evenly over the pool (deterministic, so a rerun reviews the same ones)."""
+    return pool if len(pool) <= SAMPLE else [pool[round(j * (len(pool) - 1) / (SAMPLE - 1))] for j in range(SAMPLE)]
+
+
+def second_pool(acc: list[dict], seen: set[str]) -> list[dict]:
+    """The second precision sample draws only from accepted rows the first never reviewed (as resource.py does)."""
+    return [r for r in acc if r["names"][0] not in seen]
 
 
 def into_tier(out: list[str], head: str, new: list[str]) -> None:
@@ -121,21 +146,14 @@ def triage(cid: str, dry: bool) -> str:
     by = {v: [r for r in ask if verdicts[r["i"]]["v"] == v] for v in ("accept", "alias", "reject", "unsure")}
 
     # An alias needs a tiered answer to attach to: the line that holds that name (else the owner decides).
-    line_of: dict[str, int] = {}
-    sec = None
-    for i, l in enumerate(run.bank.read_text().split("\n")):
-        if l.startswith("## "):
-            sec = l[3:].strip()
-        elif l.startswith("- ") and sec in P.TIER_HEADINGS:
-            for n in PI.AUTO.sub(r"- \1", l)[2:].split(" | "):
-                line_of[misses.norm(n.strip())] = i
+    line_of = alias_targets(run.bank.read_text())
     for r in list(by["alias"]):
         t = line_of.get(misses.norm(verdicts[r["i"]]["of"]))
         if t is None:
             by["alias"].remove(r)
             by["unsure"].append(r)
         else:
-            r["target"] = t
+            r["target"], r["target_line"] = t, run.bank.read_text().split("\n")[t]
 
     # Precision guard on what would become playable, the re-source's two-stage gate: a first sample below 90% sends
     # its flagged names back to the Inbox and a second sample of the rest decides; a second fail accepts nothing.
@@ -143,22 +161,22 @@ def triage(cid: str, dry: bool) -> str:
     note = ""
     acc = by["accept"]
 
-    def review(pool: list[dict]) -> tuple[int, int, set[str], list[str]]:
-        pick = pool if len(pool) <= SAMPLE else [pool[round(j * (len(pool) - 1) / (SAMPLE - 1))] for j in range(SAMPLE)]
+    def review(pool: list[dict]) -> tuple[int, int, set[str], list[str], set[str]]:
+        pick = spread(pool)
         sample = [{"name": r["names"][0], "aliases": r["names"][1:], "tier": PI.HEADINGS[r["tier"]]} for r in pick]
         rv = P.review_answers(run, sample, "inbox-triage")
         bad = {n for n, v in rv.items() if not v["member"]}
-        return sum(v["member"] for v in rv.values()), len(sample), bad, [f"{n} ({rv[n]['why']})" for n in bad]
+        return (sum(v["member"] for v in rv.values()), len(sample), bad, [f"{n} ({rv[n]['why']})" for n in bad],
+                {x["name"] for x in sample})
 
     if acc:
-        m1, of1, bad, flagged = review(acc)
+        m1, of1, bad, flagged, seen = review(acc)
         note = f"precision check {m1}/{of1}"
         ok = m1 / of1 >= P.MIN_PRECISION or len(acc) <= SAMPLE  # every accepted name reviewed: only the flagged stay
         if not ok:
-            rest = [r for r in acc if r["names"][0] not in bad]
-            pool2 = rest[1::2] if len(rest) > SAMPLE else rest  # a different spread than the first pick
-            if pool2 and len(acc) > SAMPLE:
-                m2, of2, bad2, fl2 = review(pool2)
+            pool2 = second_pool(acc, seen)
+            if pool2:
+                m2, of2, bad2, fl2, _ = review(pool2)
                 bad |= bad2
                 flagged += fl2
                 ok = m2 / of2 >= P.MIN_PRECISION
@@ -180,6 +198,7 @@ def triage(cid: str, dry: bool) -> str:
     with P.global_lock("bank"):
         lines = run.bank.read_text().split("\n")
         stale = [r["line"] for r in rows if r["i"] >= len(lines) or lines[r["i"]] != r["line"]]
+        stale += [r["target_line"] for r in by["alias"] if lines[r["target"]] != r["target_line"]]
         if stale:  # the file changed during the calls: line numbers no longer point at what was judged
             raise TriageError(f"{cid}: the bank file changed during triage ({stale[:3]}): rerun")
         taken = misses.playable_keys(run.bank.read_text())
@@ -190,6 +209,7 @@ def triage(cid: str, dry: bool) -> str:
                 clashed.append(r)
                 continue
             moved[PI.HEADINGS[r["tier"]]].append(f"- {' | '.join(r['names'])} (auto)")
+            taken |= {misses.norm(n) for n in r["names"]}  # a second row (or an alias below) must not reuse these keys
             drop.add(r["i"])
         drop |= {r["i"] for r in by["reject"]}
         aliased = []
@@ -217,10 +237,6 @@ def triage(cid: str, dry: bool) -> str:
             stamp = f"{datetime.now(timezone.utc):%Y-%m-%d}"
             rf.write_text(head.rstrip("\n") + "\n\n" + f"## {stamp}\n\n"
                           + "\n".join(f"{r['line']} — {verdicts[r['i']]['why']}" for r in by["reject"]) + "\n")
-    if acc and len(acc) > len(clashed):
-        for s in NAME_STAGES:
-            run.state["stages"].pop(s, None)
-        P.run_stages(run, NAME_STAGES, False, True)
     report = REPO / "bank" / "reports" / f"{cid}.md"
     text = report.read_text() if report.exists() else f"# Scoring report\n\nNo scoring report was written for {cid}.\n"
     acc_names = [r["names"][0] for r in acc if r not in clashed]
@@ -236,14 +252,36 @@ def triage(cid: str, dry: bool) -> str:
         text = text[:m.end()].rstrip("\n") + "\n\n" + entry + text[m.end():]
     else:
         text = text.rstrip("\n") + "\n\n## Inbox triage\n\nscripts/bank/inbox-triage.py, newest last.\n\n" + entry
-    report.write_text(text)
+    report.write_text(text)  # before the names stages: a failure there must not lose the record of what moved
+    if acc_names:
+        for st in NAME_STAGES:
+            run.state["stages"].pop(st, None)
+        try:
+            P.run_stages(run, NAME_STAGES, False, True)
+        except Exception as e:
+            raise TriageError(f"{cid}: the Inbox moves are written (see its report) but the names stages failed, so "
+                              f"bank/links and bank/search lack the accepted answers: rerun python3 -I scripts/bank/"
+                              f"inbox-triage.py {cid} --names-only ({type(e).__name__}: {e})") from e
     return (f"{cid}: {len(rows)} Inbox -> accepted {len(acc_names)}, aliased {len(aliased)}, rejected {len(by['reject'])}, "
             f"left {len(by['unsure']) + len(owner_names) + len(clashed)}; {note or 'nothing accepted'}")
+
+
+def names_only(cid: str) -> str:
+    """Rerun just the names stages (aliases, links, search) after a triage whose names stages failed."""
+    run = P.Run(cid)
+    for st in NAME_STAGES:
+        run.state["stages"].pop(st, None)
+    P.run_stages(run, NAME_STAGES, False, True)
+    return f"{cid}: names stages rerun"
 
 
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry-run" in sys.argv
+    if "--names-only" in sys.argv:
+        for c in args:
+            print(names_only(c), flush=True)
+        return
     jobs = int(sys.argv[sys.argv.index("--jobs") + 1]) if "--jobs" in sys.argv else 4
     if "--jobs" in sys.argv:
         args.remove(str(jobs))

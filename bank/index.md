@@ -20,7 +20,7 @@
 | conflict-free-replicated-data-type | Name a conflict-free replicated data type | data-graphics-algorithms | draft | 32 | 31 | 1 |
 | consensus-protocol | Name a consensus protocol | data-graphics-algorithms | draft | 68 | 67 | 0 |
 | cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | draft | 62 | 61 | 0 |
-| data-structure | Name a data structure | data-graphics-algorithms | approved | 339 | 160 | 6 |
+| data-structure | Name a data structure | data-graphics-algorithms | approved | 338 | 159 | 7 |
 | database | Name a database | data-graphics-algorithms | approved | 246 | 241 | 3 |
 | distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | draft | 59 | 58 | 1 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 60 | 59 | 2 |
@@ -153,7 +153,7 @@
 | terminal-emulator | Name a terminal emulator | languages-tools | draft | 77 | 75 | 0 |
 | test-framework | Name a test framework | languages-tools | draft | 79 | 78 | 0 |
 | testing-technique | Name a software testing technique | languages-tools | draft | 110 | 109 | 1 |
-| text-editor | Name a text editor | languages-tools | approved | 203 | 200 | 7 |
+| text-editor | Name a text editor | languages-tools | approved | 202 | 199 | 8 |
 | version-control-system | Name a version control system | languages-tools | draft | 57 | 55 | 0 |
 | vim-plugin | Name a Vim plugin | languages-tools | draft | 0 | 0 | 7 |
 | web-framework | Name a web framework | languages-tools | draft | 126 | 125 | 4 |
@@ -189,7 +189,7 @@
 | monitoring-system | Name a monitoring system | os-systems | draft | 67 | 66 | 0 |
 | network-protocol | Name a network protocol | os-systems | approved | 567 | 563 | 19 |
 | nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
-| operating-system | Name an operating system | os-systems | approved | 2248 | 2227 | 4 |
+| operating-system | Name an operating system | os-systems | approved | 2247 | 2226 | 5 |
 | routing-protocol | Name a routing protocol | os-systems | draft | 76 | 74 | 1 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 100 | 98 | 33 |
 | socket-address-family | Name a socket address family | os-systems | draft | 61 | 60 | 0 |

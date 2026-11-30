@@ -164,6 +164,9 @@ def ensure_sparse(spec: dict) -> None:
             raise RuntimeError(f"{spec['repo']}: {p} is not in the checkout (wrong path in the plan?)")
 
 
+LISTING_BOILERPLATE = ("README.md", "Makefile", "LICENSE", "index.rst")  # never a kind; source-audit.py drops them too
+
+
 def listing(spec: dict) -> list[str]:
     kind = spec.get("type", "dir")
     if kind not in ("dir", "file"):
@@ -172,7 +175,7 @@ def listing(spec: dict) -> list[str]:
               f'.[] | select(.type=="{kind}") | .name')
     names = [n for n in out.split("\n") if n]
     if kind == "file":
-        names = [n.rsplit(".", 1)[0] for n in names]
+        names = [n.rsplit(".", 1)[0] for n in names if n not in LISTING_BOILERPLATE]
     if spec.get("exclude"):  # entries the listing holds that are not the kind (bcc's *_example files, SPDX's pinned variants)
         rx = re.compile(spec["exclude"])
         kept = [n for n in names if not rx.search(n)]

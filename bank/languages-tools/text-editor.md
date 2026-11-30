@@ -195,7 +195,6 @@ id: text-editor · domain: languages-tools · status: approved
 - EncryptPad (auto)
 - elementary Code (auto)
 - DeforaOS Editor (auto)
-- EDT (Univac) (auto)
 - ED (CP/M) (auto)
 - QUED/M (auto)
 - GoMate (auto)
@@ -230,3 +229,4 @@ id: text-editor · domain: languages-tools · status: approved
 - TeXnicCenter (suggested: leak)
 - TeXShop (suggested: leak)
 - E (PC DOS) (suggested: heisenbug)
+- EDT (Univac) (suggested: heisenbug)

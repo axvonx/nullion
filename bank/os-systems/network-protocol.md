@@ -597,7 +597,7 @@ id: network-protocol · domain: os-systems · status: approved
 - IEEE 1394 (suggested: leak)
 - USB (suggested: npe)
 - X.21 (suggested: heisenbug)
-- IEEE 802.16 (WiMAX) (suggested: leak)
+- IEEE 802.16 | IEEE 802.16 (WiMAX) | WiMAX (suggested: leak)
 - Simplified Message Transfer Part (Q.710) | Q.710 Simplified Message Transfer Part (suggested: leak)
 - NSP | NSP Network Service Part (suggested: heisenbug)
 - SCCP | SCCP Signalling Connection Control Part (suggested: race)

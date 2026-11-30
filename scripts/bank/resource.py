@@ -109,19 +109,25 @@ class Resource:
         tmp.replace(self.path)
 
     def keyed(self) -> list[tuple[pathlib.Path, pathlib.Path]]:
-        """The per-answer files the names step rewrites (keys must equal the answers), with their baseline snapshots."""
+        """The per-answer files the names step rewrites (keys must equal the answers), with their baseline snapshots.
+        A file absent at baseline is recorded as <snapshot>.absent: restoring it means deleting what the run made."""
         return [(REPO / "bank" / d / f"{self.cid}.json", self.run.dir / f"resource-before.{d}.json") for d in ("links", "search")]
 
     def restore(self) -> None:
         """Put the bank file and its per-answer files back as they were at baseline (the plan and scope keep their
-        verified sources). A missing snapshot would leave links/search keyed to answers that are gone: fail."""
+        verified sources). Checked before anything is written, so a restore never stops half done: a live file with
+        neither a snapshot nor an absent marker would stay keyed to answers that are gone, so that fails first."""
         with P.global_lock("bank"):
+            for live, snap in self.keyed():
+                absent = snap.with_name(snap.name + ".absent")
+                if live.exists() and not snap.exists() and not absent.exists():
+                    raise ResourceError(f"{self.cid}: no baseline snapshot {snap.name}: restore {live} by hand")
             shutil.copyfile(self.run.dir / "resource-before.md", self.run.bank)
             for live, snap in self.keyed():
-                if live.exists() and not snap.exists():
-                    raise ResourceError(f"{self.cid}: no baseline snapshot {snap.name}: restore {live} by hand")
                 if snap.exists():
                     shutil.copyfile(snap, live)
+                elif snap.with_name(snap.name + ".absent").exists():
+                    live.unlink(missing_ok=True)
             bank_index()
         self.st["restored"] = True
         self.save()
@@ -135,8 +141,13 @@ class Resource:
         self.run.dir.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(self.run.bank, self.run.dir / "resource-before.md")
         for live, snap in self.keyed():
+            absent = snap.with_name(snap.name + ".absent")
+            snap.unlink(missing_ok=True)
+            absent.unlink(missing_ok=True)
             if live.exists():
                 shutil.copyfile(live, snap)
+            else:
+                absent.write_text("")
         self.st["before"] = tier_names(self.run.bank)
         self.st["mark"] = log_sizes(self.run)
         self.st["started"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -200,6 +211,14 @@ class Resource:
                 e = chosen.setdefault(sid, {"yield": c["yield"], "why": s.get("why", ""), "subkinds": set()})
                 e["subkinds"].add(row["name"])
         if not chosen:  # nothing to extend the plan with: pipeline.. end unchanged, and the plan is left as it was
+            gaps: list[str] = []
+            if plan_f.exists():  # the plan as it stands still says which sub-kinds nothing covers
+                try:
+                    P.check_plan(plan, self.run, frozenset(before), [], gaps)
+                except ValueError as e:
+                    raise ResourceError(f"{self.cid}: the plan fails its check: {e}") from e
+            else:  # no plan and no verified source: no sub-kind has one
+                gaps = P.scope_subkinds(P.scope_text(self.cid) or "")
             self.st["sources"] = {"added": [], "notes": [], "yield": {}, "rejected": rejected[:20],
                                   "gaps": sum(len(r["missing"]) for r in rec["rows"]), "subkind_gaps": gaps}
             return
@@ -349,13 +368,17 @@ class Resource:
                         d.pop(n, None)
                     P.write_json(live, j)
             bank_index()
+        # Saved now: a later failure (the second review) must not lose which names the owner has to look at.
+        self.st["inboxed_so_far"] = [*self.st.get("inboxed_so_far", []), *moved]
+        self.save()
         return moved
 
     def precision(self) -> None:
         """Two-stage gate. A first sample at >= MIN_PRECISION passes. Below it, the flagged names go to the Inbox (the
         owner decides) and a second sample of the other additions decides: a pass keeps the rest, a fail restores
         the bank from the snapshot. One sample of 10 fails a truly 90%-precise batch about 1 run in 4."""
-        added = self.st.get("added", [])
+        gone = set(self.st.get("inboxed_so_far", []))  # moved to the Inbox by an earlier, interrupted attempt
+        added = [n for n in self.st.get("added", []) if n not in gone]
         if not added:
             self.st["precision"] = "nothing added" + (f": {self.unchanged()}" if self.unchanged() else "")
             return
@@ -389,11 +412,13 @@ class Resource:
             else:
                 ok = False
                 detail += "; no other additions to sample a second time"
+        inboxed = list(dict.fromkeys([*self.st.pop("inboxed_so_far", []), *inboxed]))  # a resumed run's earlier moves too
         self.st["added"] = [n for n in added if n not in set(inboxed)]
         self.st["precision"] = {"members": members, "of": of, "first": first, "inboxed": inboxed,
                                 "flagged": [f"{n} ({why[n]})" for n in flagged], "tier_off": tier_off}
         if not ok:
-            self.restore()
+            self.restore()  # the restore also undoes the Inbox moves: nothing is left for the report to list
+            self.st["precision"]["inboxed"] = []
             detail += f": the bank file was restored from the snapshot. Not members: {'; '.join(f'{n} ({why[n]})' for n in flagged)}"
         self.run.gate("precision", "precision (added answers)", "pass" if ok else "fail", detail)
 
