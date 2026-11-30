@@ -195,4 +195,4 @@ if cats:
         tint = {"running": "1;33", "paused": "38;5;245", "failed": "31"}  # the same colours as their names on line 2
         counts = [c(tint[k], f"{n[k]} {k}") for k in ("running", "paused", "failed") if n[k]]
         line = c("1;36", f"{I_BANK} {len(busy)} in progress") + (grey(": ") + grey(" · ").join(counts) if counts else "")
-        print(line + "   " + grey(f"{I_AGE} {ago(min(x['age'] for x in busy))}"))
+        print(line + " " + grey(f"{I_AGE} {ago(min(x['age'] for x in busy))}"))
