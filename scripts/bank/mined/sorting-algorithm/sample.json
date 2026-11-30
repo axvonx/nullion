@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Interpolation sort",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "American flag sort",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "X + Y sorting",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Polyphase merge sort",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Flashsort",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Quantum sort",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sorting network",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Proportion extend sort",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Splaysort",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cascade merge sort",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

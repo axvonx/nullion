@@ -4,7 +4,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - Dijkstra's algorithm | Dijkstra (auto)
-- A* search | A star | A* (auto)
+- A* search | A star | A* | A* search algorithm (auto)
 - breadth-first search | BFS (auto)
 - depth-first search | DFS (auto)
 - PageRank (auto)
@@ -29,9 +29,10 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Race condition
 - Kosaraju's algorithm | Kosaraju (auto)
-- push-relabel algorithm | Goldberg-Tarjan | Push-relabel (auto)
+- push-relabel algorithm | Goldberg-Tarjan | Push-relabel | Push–relabel maximum flow algorithm (auto)
 - Louvain method (auto)
 - Karger's algorithm | Karger (auto)
+- D* (auto)
 
 ## Heisenbug
 - Christofides algorithm (auto)
@@ -53,12 +54,12 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Borůvka's algorithm | Boruvka (auto)
 - Dinic's algorithm | Dinic | Dinitz's algorithm (auto)
 - Hopcroft-Karp algorithm | Hopcroft-Karp (auto)
-- IDA* (auto)
+- IDA* | Iterative deepening A* (auto)
 - Edmonds' blossom algorithm | blossom algorithm (auto)
 - Johnson's algorithm | Johnson (auto)
 - Held-Karp algorithm (auto)
 - Stoer-Wagner algorithm | Stoer-Wagner (auto)
-- Chu-Liu/Edmonds algorithm (auto)
+- Chu-Liu/Edmonds algorithm | Edmonds' algorithm (auto)
 - Bron-Kerbosch algorithm | Bron-Kerbosch (auto)
 - Girvan-Newman algorithm (auto)
 - HITS algorithm (auto)
@@ -68,6 +69,27 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - d-separation (auto)
 - Kahn's algorithm | Kahn (auto)
 - Welsh-Powell algorithm (auto)
+- Path-based strong component algorithm (auto)
+- Theta* (auto)
+- SMA* (auto)
+- Coffman–Graham algorithm (auto)
+- FKT algorithm (auto)
+- HCS clustering algorithm (auto)
+- Knuth's Simpath algorithm (auto)
+- MaxCliqueDyn algorithm (auto)
+- Rocha–Thatte cycle detection algorithm (auto)
+- Kleitman–Wang algorithm | Kleitman-Wang algorithms (auto)
+- Misra & Gries edge-coloring algorithm (auto)
+- Havel–Hakimi algorithm (auto)
+- Network simplex algorithm (auto)
+- Reverse-delete algorithm (auto)
+- Clique percolation method (auto)
+- Colour refinement algorithm | Weisfeiler Leman graph isomorphism test (auto)
+- Dulmage–Mendelsohn decomposition (auto)
+- Seidel's algorithm (auto)
+- Suurballe's algorithm (auto)
+- Tarjan's off-line lowest common ancestors algorithm (auto)
+- Fringe search (auto)
 
 ## Bit Flip
 - Gomory-Hu tree
@@ -75,9 +97,6 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - TrustRank (suggested: race)
-- Reverse-delete algorithm (suggested: race)
 - Nearest neighbour algorithm (suggested: leak)
 - Beam stack search (suggested: heisenbug)
-- D* (suggested: leak)
-- Path-based strong component algorithm (suggested: heisenbug)
 - Ant colony optimization | Swarm intelligence Ant colony optimization (suggested: leak)

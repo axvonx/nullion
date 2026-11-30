@@ -1,0 +1,551 @@
+{
+ "subkinds": [
+  {
+   "name": "synchronous software stream ciphers",
+   "answers": [
+    {
+     "name": "RC4",
+     "aliases": [
+      "ARC4",
+      "Rivest Cipher 4",
+      "RC-4"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Salsa20",
+     "aliases": [
+      "Salsa 20",
+      "Salsa",
+      "Salsa20/12"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ChaCha20",
+     "aliases": [
+      "ChaCha",
+      "ChaCha 20",
+      "ChaCha-20"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SEAL",
+     "aliases": [
+      "SEAL 3.0",
+      "Software-optimized Encryption Algorithm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SNOW 3G",
+     "aliases": [
+      "SNOW3G",
+      "SNOW-3G"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rabbit",
+     "aliases": [
+      "Rabbit cipher",
+      "Rabbit stream cipher"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sosemanuk",
+     "aliases": [
+      "SOSEMANUK",
+      "Sosemanuk cipher"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SNOW 2.0",
+     "aliases": [
+      "SNOW2",
+      "SNOW 2",
+      "SNOW-2.0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Helix",
+     "aliases": [
+      "Helix cipher",
+      "Helix stream cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Phelix",
+     "aliases": [
+      "Phelix cipher",
+      "Phelix stream cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pike",
+     "aliases": [
+      "Pike cipher",
+      "Pike stream cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SOBER",
+     "aliases": [
+      "SOBER-128",
+      "SOBER-t32",
+      "SOBER cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HC-128",
+     "aliases": [
+      "HC128",
+      "HC 128"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dragon",
+     "aliases": [
+      "Dragon cipher",
+      "Dragon stream cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VMPC",
+     "aliases": [
+      "VMPC cipher",
+      "Variably Modified Permutation Composition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WAKE",
+     "aliases": [
+      "WAKE cipher",
+      "Word Auto Key Encryption"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CryptMT",
+     "aliases": [
+      "CryptMT3",
+      "CryptMT cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HC-256",
+     "aliases": [
+      "HC256",
+      "HC 256"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ABC",
+     "aliases": [
+      "ABC stream cipher",
+      "Alternating Bit Cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SSC2",
+     "aliases": [
+      "Self-Synchronizing Stream Cipher 2",
+      "SSC-2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MUGI",
+     "aliases": [
+      "MUGI cipher",
+      "MUGI stream cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mir-1",
+     "aliases": [
+      "Mir1",
+      "MIR-1 cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SNOW 1.0",
+     "aliases": [
+      "SNOW1",
+      "SNOW 1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lili-128",
+     "aliases": [
+      "LILI-128",
+      "Lili128"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NLS",
+     "aliases": [
+      "Non-Linear Stream cipher",
+      "NLS cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LEX",
+     "aliases": [
+      "LEX stream cipher",
+      "LEX cipher"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Stream ciphers",
+     "why": "Wikipedia category listing stream cipher articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Stream_cipher.json",
+     "why": "Stream cipher list from Wikipedia corpus"
+    },
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/rc4",
+     "why": "OpenSSL RC4 implementation directory"
+    }
+   ]
+  },
+  {
+   "name": "eSTREAM-era hardware-oriented designs",
+   "answers": [
+    {
+     "name": "Trivium",
+     "aliases": [
+      "Trivium cipher",
+      "TRIVIUM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Grain",
+     "aliases": [
+      "Grain cipher",
+      "Grain v1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MICKEY",
+     "aliases": [
+      "MICKEY-128",
+      "MICKEY 2.0"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Grain-128a",
+     "aliases": [
+      "Grain 128a",
+      "Grain128a"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lizard",
+     "aliases": [
+      "Lizard cipher",
+      "Lizard stream cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Achterbahn",
+     "aliases": [
+      "Achterbahn-128",
+      "Achterbahn cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Edon80",
+     "aliases": [
+      "EDON-80",
+      "Edon 80"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hermes8",
+     "aliases": [
+      "Hermes-8",
+      "Hermes 8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fruit",
+     "aliases": [
+      "Fruit-80",
+      "Fruit cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pomaranch",
+     "aliases": [
+      "Pomaranch cipher",
+      "Pomaranch stream cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Decim",
+     "aliases": [
+      "Decim-v2",
+      "DECIM cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Enocoro",
+     "aliases": [
+      "Enocoro-128",
+      "Enocoro cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frogbit",
+     "aliases": [
+      "Frogbit cipher",
+      "Frogbit stream cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Plantlet",
+     "aliases": [
+      "Plantlet cipher",
+      "Plantlet stream cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sfinks",
+     "aliases": [
+      "Sfinks cipher",
+      "Sfinks stream cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fubuki",
+     "aliases": [
+      "Fubuki cipher",
+      "Fubuki stream cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trivia-SC",
+     "aliases": [
+      "Trivia SC",
+      "TriviaSC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WG-7",
+     "aliases": [
+      "WG7",
+      "Welch-Gong 7"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sprout",
+     "aliases": [
+      "Sprout cipher",
+      "Sprout stream cipher"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ecrypt.eu.org/stream/",
+     "why": "eSTREAM project page listing portfolio and candidate ciphers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Stream ciphers",
+     "why": "Wikipedia category listing stream cipher articles"
+    }
+   ]
+  },
+  {
+   "name": "LFSR-based telecom and radio ciphers",
+   "answers": [
+    {
+     "name": "A5/1",
+     "aliases": [
+      "A51",
+      "A5-1",
+      "A5/1 cipher"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "E0",
+     "aliases": [
+      "E0 cipher",
+      "Bluetooth E0",
+      "E0 stream cipher"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "A5/2",
+     "aliases": [
+      "A52",
+      "A5-2",
+      "A5/2 cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GEA/1",
+     "aliases": [
+      "GEA1",
+      "GEA-1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GEA/2",
+     "aliases": [
+      "GEA2",
+      "GEA-2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZUC",
+     "aliases": [
+      "ZUC-128",
+      "ZUC stream cipher",
+      "Zu Chongzhi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Crypto-1",
+     "aliases": [
+      "Crypto1",
+      "CRYPTO-1 cipher",
+      "MIFARE Crypto-1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hitag2",
+     "aliases": [
+      "HITAG2",
+      "Hitag 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DSC",
+     "aliases": [
+      "DECT Standard Cipher",
+      "DECT stream cipher"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Stream ciphers",
+     "why": "Wikipedia category listing stream cipher articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Stream_cipher.json",
+     "why": "Stream cipher list from Wikipedia corpus"
+    }
+   ]
+  },
+  {
+   "name": "teleprinter and cipher machines that XOR a keystream",
+   "answers": [
+    {
+     "name": "Lorenz cipher",
+     "aliases": [
+      "Lorenz",
+      "SZ40",
+      "SZ42",
+      "Lorenz SZ42"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Geheimschreiber",
+     "aliases": [
+      "Siemens T52",
+      "T52",
+      "Geheimschreiber T52"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hagelin M-209",
+     "aliases": [
+      "M-209",
+      "M209",
+      "Hagelin M209"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Siemens T52d",
+     "aliases": [
+      "T52d",
+      "Geheimschreiber T52d"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cipher machines",
+     "why": "Wikipedia category of cipher machines"
+    }
+   ]
+  }
+ ]
+}

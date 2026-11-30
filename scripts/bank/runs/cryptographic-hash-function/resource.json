@@ -1,0 +1,181 @@
+{
+ "id": "cryptographic-hash-function",
+ "done": [
+  "baseline",
+  "scope",
+  "memory",
+  "sources",
+  "pipeline",
+  "promote",
+  "names",
+  "recall",
+  "precision",
+  "report"
+ ],
+ "times": {
+  "baseline": 0.036119699478149414,
+  "scope": 24.75366997718811,
+  "memory": 64.3734359741211,
+  "sources": 11.319422960281372,
+  "pipeline": 61.6799590587616,
+  "promote": 0.5783848762512207,
+  "names": 16.341513872146606,
+  "recall": 0.0035581588745117188,
+  "precision": 13.842182159423828,
+  "report": 0.0035429000854492188
+ },
+ "before": [
+  "MD5",
+  "SHA-1",
+  "SHA-256",
+  "SHA-2",
+  "Whirlpool",
+  "SHA-512",
+  "SHA-3",
+  "SHA3-256",
+  "SHA3-512",
+  "SHA-224",
+  "BLAKE3",
+  "RIPEMD-160",
+  "Streebog",
+  "MDC-2",
+  "Snefru",
+  "N-Hash",
+  "FORK-256",
+  "Fugue",
+  "Hamsi",
+  "Luffa",
+  "CubeHash",
+  "Shabal",
+  "SHAvite-3",
+  "Blue Midnight Wish",
+  "Panama",
+  "SWIFFT",
+  "KangarooTwelve",
+  "Gimli",
+  "Ascon-Hash",
+  "Xoodyak",
+  "RIPEMD-320",
+  "MD4",
+  "MD2",
+  "SM3",
+  "MD6",
+  "HAVAL",
+  "Skein",
+  "Groestl",
+  "JH",
+  "GOST R 34.11-94",
+  "RIPEMD-128",
+  "SHA-384",
+  "SHA-512/256",
+  "ECHO",
+  "SHA-0",
+  "SHAKE128",
+  "SHAKE256",
+  "BLAKE2b",
+  "BLAKE",
+  "BLAKE2s",
+  "Tiger",
+  "LSH",
+  "RadioGatun"
+ ],
+ "mark": {
+  "source-audit.log": 3201,
+  "search-names.log": 1599,
+  "aliases.log": 184,
+  "discover.log": 1160
+ },
+ "started": "2026-11-30T06:19:32+00:00",
+ "pipeline": 1,
+ "commit": "05bdfb8+dirty",
+ "scope": "drafted (anchored; the owner may veto)",
+ "recall_before": {
+  "hit": 46,
+  "of": 55,
+  "misses": [
+   "SHA-512/224",
+   "FIPS 202",
+   "RIPEMD-256",
+   "Tiger2",
+   "Edon-R",
+   "MDC-4",
+   "ARIRANG",
+   "HAS-160",
+   "Kupyna"
+  ],
+  "probe": "memory"
+ },
+ "plan_was": "existing",
+ "main_written": [
+  "Comparison of cryptographic hash functions",
+  "torvalds/linux/crypto",
+  "List of hash functions",
+  "Cryptographic hash functions",
+  "openssl/openssl/crypto/sha"
+ ],
+ "sources": {
+  "added": [
+   "Category:Cryptographic hash functions",
+   "openssl/openssl/crypto/sha",
+   "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt",
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt"
+  ],
+  "notes": [],
+  "yield": {
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt": 62,
+   "Category:Cryptographic hash functions": 42,
+   "openssl/openssl/crypto/sha": 10,
+   "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt": 139,
+   "torvalds/linux/crypto": 117
+  },
+  "rejected": [
+   "github openssl/openssl crypto/md5 (shared 1)",
+   "github openssl/openssl crypto/ripemd (shared 0)",
+   "github openssl/openssl crypto/sm3 (shared 1)"
+  ],
+  "gaps": 9
+ },
+ "pipeline_reset": true,
+ "added": [
+  "Secure Hash Algorithms",
+  "HAS-160",
+  "Kupyna",
+  "LANE",
+  "SIMD",
+  "RIPEMD-256",
+  "Spectral Hash",
+  "MASH-1",
+  "HAS-V",
+  "Quark",
+  "SMASH",
+  "SANDstorm hash",
+  "Very smooth hash",
+  "VEST",
+  "NaSHA",
+  "UUHash",
+  "Fast syndrome-based hash",
+  "Elliptic curve only hash"
+ ],
+ "recall_after": {
+  "hit": 49,
+  "of": 55,
+  "misses": [
+   "SHA-512/224",
+   "FIPS 202",
+   "Tiger2",
+   "Edon-R",
+   "MDC-4",
+   "ARIRANG"
+  ]
+ },
+ "precision": {
+  "members": 10,
+  "of": 10,
+  "flagged": [],
+  "tier_off": [
+   "Kupyna"
+  ]
+ },
+ "summary": "53 -> 71 answers; recall 46->49/55; precision 10/10; 7 calls, 35k in / 38k out; 193s",
+ "finished": "2026-11-30T06:29:24+00:00"
+}

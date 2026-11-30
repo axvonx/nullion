@@ -9,6 +9,7 @@
  "RMSProp": "RMSProp optimizer",
  "Momentum": "classical momentum gradient descent optimizer",
  "Nesterov accelerated gradient": "Nesterov accelerated gradient optimizer",
+ "Sharpness-Aware Minimization": "Sharpness-Aware Minimization SAM deep learning optimizer",
  "Lookahead": "Lookahead optimizer k steps slow weights",
  "Apollo": "Apollo adaptive quasi-Newton optimizer",
  "Levenberg-Marquardt": "Levenberg-Marquardt algorithm nonlinear least squares",
@@ -55,5 +56,14 @@
  "Yogi": "Yogi optimizer adaptive methods nonconvex",
  "natural gradient": "natural gradient descent Fisher information",
  "SOAP": "SOAP optimizer Shampoo Adam preconditioner",
+ "AdEMAMix": "AdEMAMix optimizer deep learning",
+ "ADOPT": "ADOPT adaptive gradient method Adam",
+ "Barzilai–Borwein method": "Barzilai–Borwein method gradient descent",
+ "COCOB": "COCOB continuous coin betting optimizer",
+ "DoG": "DoG distance over gradients optimizer",
+ "GaLore": "GaLore gradient low-rank projection optimizer",
+ "MoMo": "MoMo momentum models adaptive learning rates optimizer",
+ "ACProp": "ACProp adaptive gradient optimizer",
+ "Landweber iteration": "Landweber iteration gradient descent least squares",
  "Shampoo": "Shampoo preconditioned stochastic tensor optimization"
 }

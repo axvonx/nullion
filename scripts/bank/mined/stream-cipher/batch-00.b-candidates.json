@@ -1,23 +1,295 @@
 {
-  "stream-cipher": [
-    {
-      "name": "RC4",
-      "aliases": ["ARC4", "ARCFOUR"],
-      "judge": "off-by-one",
-      "evidence": "arc4",
-      "why": "classic byte-oriented stream cipher (also in OpenSSL as rc4)"
-    },
-    {
-      "name": "ChaCha20",
-      "aliases": ["ChaCha"],
-      "judge": "off-by-one",
-      "evidence": "chacha",
-      "why": "modern ARX-based stream cipher used in TLS, SSH, and WireGuard"
-    }
-  ],
-  "womm_candidates": [
-    "RC4",
-    "ChaCha20"
-  ],
-  "bitflip_candidates": []
+ "stream-cipher": [
+  {
+   "name": "Trivium",
+   "aliases": [
+    "Trivium (cipher)"
+   ],
+   "judge": "npe",
+   "evidence": "Trivium (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "E0",
+   "aliases": [
+    "E0 (cipher)"
+   ],
+   "judge": "npe",
+   "evidence": "E0 (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Grain",
+   "aliases": [
+    "Grain (cipher)"
+   ],
+   "judge": "npe",
+   "evidence": "Grain (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Grain 128a",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grain 128a (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Rabbit",
+   "aliases": [
+    "Rabbit (cipher)"
+   ],
+   "judge": "leak",
+   "evidence": "Rabbit (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "SEAL",
+   "aliases": [
+    "SEAL (cipher)"
+   ],
+   "judge": "leak",
+   "evidence": "SEAL (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "ZUC",
+   "aliases": [
+    "ZUC stream cipher"
+   ],
+   "judge": "leak",
+   "evidence": "ZUC stream cipher (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Helix",
+   "aliases": [
+    "Helix (cipher)"
+   ],
+   "judge": "race",
+   "evidence": "Helix (cipher) (refs/wikipedia-lists/Stream_cipher.links.txt (registry lines))"
+  },
+  {
+   "name": "Spritz",
+   "aliases": [
+    "Spritz (cipher)"
+   ],
+   "judge": "race",
+   "evidence": "Spritz (cipher) (refs/wikipedia-lists/Stream_cipher.links.txt (registry lines))"
+  },
+  {
+   "name": "ABC",
+   "aliases": [
+    "ABC (stream cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ABC (stream cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Achterbahn",
+   "aliases": [
+    "Achterbahn (stream cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Achterbahn (stream cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Dragon",
+   "aliases": [
+    "Dragon (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dragon (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Frogbit",
+   "aliases": [
+    "Frogbit (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Frogbit (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "FISH",
+   "aliases": [
+    "FISH (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FISH (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Hermes8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hermes8 (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "LEVIATHAN",
+   "aliases": [
+    "LEVIATHAN (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LEVIATHAN (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "LEX",
+   "aliases": [
+    "LEX (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LEX (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "LILI-128",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LILI-128 (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "MULTI-S01",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MULTI-S01 (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Mir-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mir-1 (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "NLS",
+   "aliases": [
+    "NLS (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NLS (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "ORYX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ORYX (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Panama",
+   "aliases": [
+    "Panama (cryptography)",
+    "Panama (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Panama (cryptography) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Pike",
+   "aliases": [
+    "Pike (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pike (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Polar Bear",
+   "aliases": [
+    "Polar Bear (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Polar Bear (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Py",
+   "aliases": [
+    "Py (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Py (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "QUAD",
+   "aliases": [
+    "QUAD (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QUAD (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "SFINKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SFINKS (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "SSS",
+   "aliases": [
+    "SSS (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SSS (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Scream",
+   "aliases": [
+    "Scream (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scream (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Solitaire",
+   "aliases": [
+    "Solitaire (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Solitaire (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Schlüsselgerät 41",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schlüsselgerät 41 (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "TRBDK3 YAEA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRBDK3 YAEA (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "TSC-3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TSC-3 (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "Turing",
+   "aliases": [
+    "Turing (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Turing (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "VEST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VEST (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "VMPC",
+   "aliases": [
+    "Variably Modified Permutation Composition"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Variably Modified Permutation Composition (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "WAKE",
+   "aliases": [
+    "WAKE (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WAKE (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  {
+   "name": "WG",
+   "aliases": [
+    "WG (cipher)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WG (cipher) (Wikipedia Category:Stream ciphers (article titles))"
+  }
+ ]
 }

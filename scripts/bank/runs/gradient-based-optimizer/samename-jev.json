@@ -45,5 +45,11 @@
 "Conjugate gradient\tnonlinear conjugate gradient": 1.26,
 "Conjugate gradient\tFrank-Wolfe": 0.89,
 "Proximal gradient descent\tnatural gradient": 0.89,
-"NAdam\tRAdam": 0.98
+"NAdam\tRAdam": 0.98,
+"AdamW\tD-Adaptation AdamW": 1.02,
+"Conjugate gradient\tNonlinear conjugate gradient method": 1.61,
+"D-Adaptation\tD-Adaptation AdamW": 1.26,
+"Nonlinear conjugate gradient method\tnonlinear conjugate gradient": 1.99,
+"Proximal gradient descent\tProximal gradient method": 1.94,
+"Frank-Wolfe\tFrank–Wolfe algorithm": 2.0
 }

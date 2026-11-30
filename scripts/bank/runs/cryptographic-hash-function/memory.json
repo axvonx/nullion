@@ -1,0 +1,575 @@
+{
+ "subkinds": [
+  {
+   "name": "MD family",
+   "answers": [
+    {
+     "name": "MD5",
+     "aliases": [
+      "MD-5",
+      "Message Digest 5",
+      "md5"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MD4",
+     "aliases": [
+      "Message Digest 4",
+      "md4"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MD2",
+     "aliases": [
+      "Message Digest 2",
+      "md2"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/md5",
+     "why": "OpenSSL MD5 implementation directory"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_hash_functions.json",
+     "why": "Wikipedia list of hash functions, includes MD-family entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic hash functions",
+     "why": "Wikipedia category covering MD-family designs"
+    }
+   ]
+  },
+  {
+   "name": "SHA family",
+   "answers": [
+    {
+     "name": "SHA-1",
+     "aliases": [
+      "SHA1",
+      "Secure Hash Algorithm 1"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SHA-256",
+     "aliases": [
+      "SHA256",
+      "SHA2-256"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SHA-2",
+     "aliases": [
+      "SHA2",
+      "Secure Hash Algorithm 2"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SHA-512",
+     "aliases": [
+      "SHA512",
+      "SHA2-512"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SHA-384",
+     "aliases": [
+      "SHA384"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SHA-224",
+     "aliases": [
+      "SHA224"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SHA-512/224",
+     "aliases": [
+      "SHA512/224",
+      "SHA-512-224"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SHA-0",
+     "aliases": [
+      "SHA0",
+      "Secure Hash Algorithm 0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SHA-512/256",
+     "aliases": [
+      "SHA512/256",
+      "SHA-512-256"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/sha",
+     "why": "OpenSSL SHA implementation directory"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.json",
+     "why": "Comparison table listing SHA variants"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "crypto",
+     "why": "Linux kernel crypto dir with generic SHA implementations"
+    }
+   ]
+  },
+  {
+   "name": "SHA-3 and Keccak",
+   "answers": [
+    {
+     "name": "SHA-3",
+     "aliases": [
+      "SHA3",
+      "SHA3-256",
+      "Secure Hash Algorithm 3"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Keccak",
+     "aliases": [
+      "Keccak-256",
+      "keccak"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SHAKE128",
+     "aliases": [
+      "SHAKE-128",
+      "shake128"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SHAKE256",
+     "aliases": [
+      "SHAKE-256",
+      "shake256"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FIPS 202",
+     "aliases": [
+      "FIPS202",
+      "FIPS-202"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "crypto",
+     "why": "Linux kernel crypto dir includes sha3_generic"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_hash_functions.json",
+     "why": "Wikipedia list including Keccak and SHA-3"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic hash functions",
+     "why": "Wikipedia category including SHA-3 and Keccak"
+    }
+   ]
+  },
+  {
+   "name": "RIPEMD and HAVAL",
+   "answers": [
+    {
+     "name": "RIPEMD-160",
+     "aliases": [
+      "RIPEMD160",
+      "RIPEMD 160"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RIPEMD",
+     "aliases": [
+      "RIPE Message Digest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HAVAL",
+     "aliases": [
+      "HAVAL-128",
+      "HAVAL-256"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RIPEMD-128",
+     "aliases": [
+      "RIPEMD128"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RIPEMD-256",
+     "aliases": [
+      "RIPEMD256"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RIPEMD-320",
+     "aliases": [
+      "RIPEMD320"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/ripemd",
+     "why": "OpenSSL RIPEMD implementation directory"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic hash functions",
+     "why": "Wikipedia category covering RIPEMD and HAVAL"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.json",
+     "why": "Comparison table listing RIPEMD and HAVAL variants"
+    }
+   ]
+  },
+  {
+   "name": "Academic and competition designs",
+   "answers": [
+    {
+     "name": "Whirlpool",
+     "aliases": [
+      "WHIRLPOOL",
+      "Whirlpool-512"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tiger",
+     "aliases": [
+      "Tiger-192",
+      "TIGER"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Skein",
+     "aliases": [
+      "Skein-512",
+      "Skein-256"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Grøstl",
+     "aliases": [
+      "Groestl",
+      "Grostl"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BLAKE2",
+     "aliases": [
+      "BLAKE2b",
+      "BLAKE2s",
+      "Blake2"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BLAKE3",
+     "aliases": [
+      "Blake3",
+      "BLAKE-3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BLAKE",
+     "aliases": [
+      "BLAKE-256",
+      "BLAKE-512"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RadioGatun",
+     "aliases": [
+      "Radio Gatun"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Panama",
+     "aliases": [
+      "Panama hash",
+      "PANAMA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Snefru",
+     "aliases": [
+      "Snefru-256",
+      "Snefru-128"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shabal",
+     "aliases": [
+      "SHABAL"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ECHO",
+     "aliases": [
+      "ECHO-256",
+      "ECHO-512"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JH",
+     "aliases": [
+      "JH-512",
+      "JH hash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fugue",
+     "aliases": [
+      "Fugue-256",
+      "Fugue-512"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hamsi",
+     "aliases": [
+      "HAMSI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Luffa",
+     "aliases": [
+      "LUFFA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CubeHash",
+     "aliases": [
+      "Cube Hash",
+      "CubeHash-512"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SWIFFT",
+     "aliases": [
+      "SWIFFT hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blue Midnight Wish",
+     "aliases": [
+      "BMW",
+      "Blue Midnight"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tiger2",
+     "aliases": [
+      "Tiger-2",
+      "TIGER2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Edon-R",
+     "aliases": [
+      "EdonR",
+      "Edon R"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shavite-3",
+     "aliases": [
+      "SHAVITE-3",
+      "Shavite3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MDC-2",
+     "aliases": [
+      "MDC2",
+      "Modification Detection Code 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MDC-4",
+     "aliases": [
+      "MDC4",
+      "Modification Detection Code 4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MD6",
+     "aliases": [
+      "MD-6",
+      "md6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ARIRANG",
+     "aliases": [
+      "Arirang"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic hash functions",
+     "why": "Wikipedia category covering competition and academic designs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.json",
+     "why": "Comparison table of academic and finalist hash designs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_hash_functions.json",
+     "why": "Wikipedia list of hash functions with competition entrants"
+    }
+   ]
+  },
+  {
+   "name": "National standards",
+   "answers": [
+    {
+     "name": "Streebog",
+     "aliases": [
+      "GOST R 34.11-2012",
+      "Streebog-512",
+      "Streebog-256"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SM3",
+     "aliases": [
+      "SM3 hash",
+      "SM3-256"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GOST R 34.11-94",
+     "aliases": [
+      "GOST hash",
+      "GOST 34.11-94",
+      "GOST R 34.11"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HAS-160",
+     "aliases": [
+      "HAS160"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LSH",
+     "aliases": [
+      "LSH-512",
+      "LSH hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kupyna",
+     "aliases": [
+      "DSTU 7564",
+      "Kupyna-512"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "crypto",
+     "why": "Linux kernel crypto dir includes streebog and sm3 generic code"
+    },
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/sm3",
+     "why": "OpenSSL SM3 implementation directory"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_hash_functions.json",
+     "why": "Wikipedia list including national standards"
+    }
+   ]
+  }
+ ]
+}

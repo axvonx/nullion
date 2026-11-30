@@ -1,0 +1,47 @@
+{
+ "graph-algorithm": [
+  {
+   "name": "D*",
+   "aliases": [
+    "D-star"
+   ],
+   "judge": "leak",
+   "why": "Incremental shortest-path search, Stentz; graph input"
+  },
+  {
+   "name": "Fringe search",
+   "aliases": [],
+   "judge": "race",
+   "why": "A*-family heuristic graph search; specialists know it"
+  },
+  {
+   "name": "Network simplex algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Minimum-cost flow on graphs; named algorithm"
+  },
+  {
+   "name": "Havel–Hakimi algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Graph realisation; input is degree sequence"
+  },
+  {
+   "name": "Kleitman–Wang algorithm",
+   "aliases": [
+    "Kleitman-Wang algorithms"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Directed realisation; input is degree sequence"
+  },
+  {
+   "name": "Misra & Gries edge-coloring algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named edge-colouring; output not a listed type"
+  }
+ ]
+}

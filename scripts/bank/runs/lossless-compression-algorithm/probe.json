@@ -1,0 +1,550 @@
+[
+ {
+  "name": "LZ77",
+  "aliases": [
+   "Lempel-Ziv 1977",
+   "LZ1"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "common"
+ },
+ {
+  "name": "LZW",
+  "aliases": [
+   "Lempel-Ziv-Welch",
+   "Lempel Ziv Welch"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "common"
+ },
+ {
+  "name": "DEFLATE",
+  "aliases": [
+   "deflate",
+   "RFC 1951"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "common"
+ },
+ {
+  "name": "LZSS",
+  "aliases": [
+   "Lempel-Ziv-Storer-Szymanski"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "common"
+ },
+ {
+  "name": "LZO",
+  "aliases": [
+   "Lempel-Ziv-Oberhumer"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "common"
+ },
+ {
+  "name": "LZ4",
+  "aliases": [
+   "lz4",
+   "LZ4 compression"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "common"
+ },
+ {
+  "name": "Snappy",
+  "aliases": [
+   "Google Snappy",
+   "snappy compression"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "common"
+ },
+ {
+  "name": "LZ78",
+  "aliases": [
+   "Lempel-Ziv 1978",
+   "LZ2"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "mid"
+ },
+ {
+  "name": "LZMA",
+  "aliases": [
+   "Lempel-Ziv-Markov chain",
+   "LZMA2"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "mid"
+ },
+ {
+  "name": "Zstandard",
+  "aliases": [
+   "ZStandard",
+   "ZSTD algorithm"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "mid"
+ },
+ {
+  "name": "Brotli",
+  "aliases": [
+   "brotli compression"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "mid"
+ },
+ {
+  "name": "LZRW1",
+  "aliases": [
+   "LZRW"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "deep"
+ },
+ {
+  "name": "QuickLZ",
+  "aliases": [
+   "Quick LZ"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "deep"
+ },
+ {
+  "name": "LZFSE",
+  "aliases": [
+   "Lempel-Ziv Finite State Entropy"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "deep"
+ },
+ {
+  "name": "LZX",
+  "aliases": [
+   "LZX compression",
+   "LZX algorithm"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "deep"
+ },
+ {
+  "name": "LZP",
+  "aliases": [
+   "Lempel-Ziv prediction"
+  ],
+  "sub_kind": "dictionary coders",
+  "depth": "deep"
+ },
+ {
+  "name": "Huffman coding",
+  "aliases": [
+   "Huffman",
+   "Huffman encoding"
+  ],
+  "sub_kind": "entropy coders",
+  "depth": "common"
+ },
+ {
+  "name": "arithmetic coding",
+  "aliases": [
+   "arithmetic encoding",
+   "arith coding"
+  ],
+  "sub_kind": "entropy coders",
+  "depth": "common"
+ },
+ {
+  "name": "Shannon-Fano coding",
+  "aliases": [
+   "Shannon-Fano",
+   "Shannon Fano coding"
+  ],
+  "sub_kind": "entropy coders",
+  "depth": "common"
+ },
+ {
+  "name": "range coding",
+  "aliases": [
+   "range encoding"
+  ],
+  "sub_kind": "entropy coders",
+  "depth": "mid"
+ },
+ {
+  "name": "ANS",
+  "aliases": [
+   "asymmetric numeral systems",
+   "ANS coding"
+  ],
+  "sub_kind": "entropy coders",
+  "depth": "mid"
+ },
+ {
+  "name": "Adaptive Huffman coding",
+  "aliases": [
+   "adaptive Huffman",
+   "FGK algorithm"
+  ],
+  "sub_kind": "entropy coders",
+  "depth": "mid"
+ },
+ {
+  "name": "rANS",
+  "aliases": [
+   "range asymmetric numeral systems"
+  ],
+  "sub_kind": "entropy coders",
+  "depth": "deep"
+ },
+ {
+  "name": "tANS",
+  "aliases": [
+   "tabled ANS",
+   "table ANS"
+  ],
+  "sub_kind": "entropy coders",
+  "depth": "deep"
+ },
+ {
+  "name": "FSE",
+  "aliases": [
+   "finite state entropy"
+  ],
+  "sub_kind": "entropy coders",
+  "depth": "deep"
+ },
+ {
+  "name": "Byte pair encoding",
+  "aliases": [
+   "BPE",
+   "byte pair encoding"
+  ],
+  "sub_kind": "variable-to-fixed and grammar coders",
+  "depth": "mid"
+ },
+ {
+  "name": "Tunstall coding",
+  "aliases": [
+   "Tunstall",
+   "Tunstall code"
+  ],
+  "sub_kind": "variable-to-fixed and grammar coders",
+  "depth": "deep"
+ },
+ {
+  "name": "Re-Pair",
+  "aliases": [
+   "RePair",
+   "Re Pair"
+  ],
+  "sub_kind": "variable-to-fixed and grammar coders",
+  "depth": "deep"
+ },
+ {
+  "name": "Sequitur",
+  "aliases": [
+   "SEQUITUR algorithm",
+   "Nevill-Manning Witten"
+  ],
+  "sub_kind": "variable-to-fixed and grammar coders",
+  "depth": "deep"
+ },
+ {
+  "name": "LZ-End",
+  "aliases": [
+   "LZEnd",
+   "LZ End"
+  ],
+  "sub_kind": "variable-to-fixed and grammar coders",
+  "depth": "deep"
+ },
+ {
+  "name": "run-length encoding",
+  "aliases": [
+   "RLE",
+   "run length encoding"
+  ],
+  "sub_kind": "run and universal codes",
+  "depth": "common"
+ },
+ {
+  "name": "Elias gamma coding",
+  "aliases": [
+   "Elias gamma",
+   "gamma code"
+  ],
+  "sub_kind": "run and universal codes",
+  "depth": "common"
+ },
+ {
+  "name": "Golomb coding",
+  "aliases": [
+   "Golomb code",
+   "Golomb codes"
+  ],
+  "sub_kind": "run and universal codes",
+  "depth": "common"
+ },
+ {
+  "name": "Rice coding",
+  "aliases": [
+   "Rice code",
+   "Golomb-Rice coding"
+  ],
+  "sub_kind": "run and universal codes",
+  "depth": "common"
+ },
+ {
+  "name": "Elias delta coding",
+  "aliases": [
+   "Elias delta",
+   "delta code"
+  ],
+  "sub_kind": "run and universal codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Exp-Golomb coding",
+  "aliases": [
+   "Exponential-Golomb",
+   "Exp Golomb"
+  ],
+  "sub_kind": "run and universal codes",
+  "depth": "mid"
+ },
+ {
+  "name": "unary coding",
+  "aliases": [
+   "unary code",
+   "unary encoding"
+  ],
+  "sub_kind": "run and universal codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Fibonacci coding",
+  "aliases": [
+   "Zeckendorf code",
+   "Fibonacci code"
+  ],
+  "sub_kind": "run and universal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Elias omega coding",
+  "aliases": [
+   "Elias omega",
+   "omega code"
+  ],
+  "sub_kind": "run and universal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Burrows-Wheeler coding",
+  "aliases": [
+   "BWT compression",
+   "Burrows-Wheeler compression"
+  ],
+  "sub_kind": "block-sorting coders",
+  "depth": "mid"
+ },
+ {
+  "name": "bijective BWT",
+  "aliases": [
+   "bijective Burrows-Wheeler",
+   "bijective block sorting"
+  ],
+  "sub_kind": "block-sorting coders",
+  "depth": "deep"
+ },
+ {
+  "name": "PPM",
+  "aliases": [
+   "prediction by partial matching",
+   "PPM compression"
+  ],
+  "sub_kind": "context-modelling coders",
+  "depth": "common"
+ },
+ {
+  "name": "context mixing",
+  "aliases": [
+   "CM",
+   "context mixing coder"
+  ],
+  "sub_kind": "context-modelling coders",
+  "depth": "mid"
+ },
+ {
+  "name": "PAQ",
+  "aliases": [
+   "PAQ8",
+   "paq compression"
+  ],
+  "sub_kind": "context-modelling coders",
+  "depth": "deep"
+ },
+ {
+  "name": "ZPAQ",
+  "aliases": [
+   "ZPAQ algorithm",
+   "ZPAQ compression"
+  ],
+  "sub_kind": "context-modelling coders",
+  "depth": "deep"
+ },
+ {
+  "name": "PPMd",
+  "aliases": [
+   "PPMd var.H",
+   "Shkarin PPM"
+  ],
+  "sub_kind": "context-modelling coders",
+  "depth": "deep"
+ },
+ {
+  "name": "CTW",
+  "aliases": [
+   "context tree weighting",
+   "Context Tree Weighting"
+  ],
+  "sub_kind": "context-modelling coders",
+  "depth": "deep"
+ },
+ {
+  "name": "cmix",
+  "aliases": [
+   "CMIX",
+   "cmix compressor"
+  ],
+  "sub_kind": "context-modelling coders",
+  "depth": "deep"
+ },
+ {
+  "name": "DMC",
+  "aliases": [
+   "dynamic Markov compression",
+   "dynamic Markov coding"
+  ],
+  "sub_kind": "context-modelling coders",
+  "depth": "deep"
+ },
+ {
+  "name": "FLAC",
+  "aliases": [
+   "Free Lossless Audio Codec",
+   "flac codec"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "mid"
+ },
+ {
+  "name": "ALAC",
+  "aliases": [
+   "Apple Lossless",
+   "Apple Lossless Audio Codec"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "mid"
+ },
+ {
+  "name": "lossless JPEG",
+  "aliases": [
+   "JPEG lossless",
+   "lossless JPEG coding"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "mid"
+ },
+ {
+  "name": "lossless WebP",
+  "aliases": [
+   "WebP lossless",
+   "WebP lossless mode"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "mid"
+ },
+ {
+  "name": "WavPack",
+  "aliases": [
+   "WavPack lossless",
+   "wavpack codec"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "mid"
+ },
+ {
+  "name": "Monkey's Audio",
+  "aliases": [
+   "APE",
+   "Monkeys Audio"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "deep"
+ },
+ {
+  "name": "JPEG-LS",
+  "aliases": [
+   "JPEG LS",
+   "LOCO-I"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "deep"
+ },
+ {
+  "name": "FFV1",
+  "aliases": [
+   "FFV1 codec",
+   "FF Video Codec 1"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "deep"
+ },
+ {
+  "name": "HuffYUV",
+  "aliases": [
+   "Huffyuv",
+   "HFYU"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "deep"
+ },
+ {
+  "name": "MPEG-4 ALS",
+  "aliases": [
+   "ALS",
+   "MPEG-4 Audio Lossless Coding"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "deep"
+ },
+ {
+  "name": "TTA",
+  "aliases": [
+   "True Audio",
+   "TTA codec"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "deep"
+ },
+ {
+  "name": "FELICS",
+  "aliases": [
+   "FELICS algorithm",
+   "fast efficient lossless image compression"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "deep"
+ },
+ {
+  "name": "CALIC",
+  "aliases": [
+   "Context Adaptive Lossless Image Coding",
+   "CALIC algorithm"
+  ],
+  "sub_kind": "lossless audio, image and video codecs",
+  "depth": "deep"
+ }
+]

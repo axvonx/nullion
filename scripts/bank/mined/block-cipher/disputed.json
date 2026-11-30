@@ -1,1 +1,75 @@
-[]
+[
+ {
+  "name": "CAST",
+  "a": {
+   "name": "CAST",
+   "aliases": [
+    "cast_common"
+   ],
+   "judge": "leak",
+   "evidence": "cast_common (torvalds/linux/crypto (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hasty Pudding cipher",
+  "a": {
+   "name": "Hasty Pudding cipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hasty Pudding cipher (Wikipedia Category:Block ciphers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AES",
+  "a": null,
+  "b": {
+   "name": "AES",
+   "aliases": [
+    "Rijndael",
+    "Advanced Encryption Standard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AES implementations (Wikipedia Category:Block ciphers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DES",
+  "a": null,
+  "b": {
+   "name": "DES",
+   "aliases": [
+    "Data Encryption Standard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ladder-DES (Wikipedia Category:Block ciphers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CAST-128",
+  "a": null,
+  "b": {
+   "name": "CAST-128",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cast (openssl/openssl/crypto (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hasty Pudding",
+  "a": null,
+  "b": {
+   "name": "Hasty Pudding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hasty Pudding cipher (Wikipedia Category:Block ciphers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

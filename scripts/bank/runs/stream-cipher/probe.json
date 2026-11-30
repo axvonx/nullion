@@ -1,0 +1,538 @@
+[
+ {
+  "name": "RC4",
+  "aliases": [
+   "ARC4",
+   "Rivest Cipher 4",
+   "RC-4"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "common"
+ },
+ {
+  "name": "Salsa20",
+  "aliases": [
+   "Salsa 20",
+   "Salsa",
+   "Salsa20/12"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "common"
+ },
+ {
+  "name": "ChaCha20",
+  "aliases": [
+   "ChaCha",
+   "ChaCha 20",
+   "ChaCha-20"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "common"
+ },
+ {
+  "name": "SEAL",
+  "aliases": [
+   "SEAL 3.0",
+   "Software-optimized Encryption Algorithm"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "common"
+ },
+ {
+  "name": "SNOW 3G",
+  "aliases": [
+   "SNOW3G",
+   "SNOW-3G"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "common"
+ },
+ {
+  "name": "Rabbit",
+  "aliases": [
+   "Rabbit cipher",
+   "Rabbit stream cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "common"
+ },
+ {
+  "name": "Sosemanuk",
+  "aliases": [
+   "SOSEMANUK",
+   "Sosemanuk cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "common"
+ },
+ {
+  "name": "SNOW 2.0",
+  "aliases": [
+   "SNOW2",
+   "SNOW 2",
+   "SNOW-2.0"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "Helix",
+  "aliases": [
+   "Helix cipher",
+   "Helix stream cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "Phelix",
+  "aliases": [
+   "Phelix cipher",
+   "Phelix stream cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "Pike",
+  "aliases": [
+   "Pike cipher",
+   "Pike stream cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "SOBER",
+  "aliases": [
+   "SOBER-128",
+   "SOBER-t32",
+   "SOBER cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "HC-128",
+  "aliases": [
+   "HC128",
+   "HC 128"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "Dragon",
+  "aliases": [
+   "Dragon cipher",
+   "Dragon stream cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "VMPC",
+  "aliases": [
+   "VMPC cipher",
+   "Variably Modified Permutation Composition"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "WAKE",
+  "aliases": [
+   "WAKE cipher",
+   "Word Auto Key Encryption"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "CryptMT",
+  "aliases": [
+   "CryptMT3",
+   "CryptMT cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "HC-256",
+  "aliases": [
+   "HC256",
+   "HC 256"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "ABC",
+  "aliases": [
+   "ABC stream cipher",
+   "Alternating Bit Cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "SSC2",
+  "aliases": [
+   "Self-Synchronizing Stream Cipher 2",
+   "SSC-2"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "MUGI",
+  "aliases": [
+   "MUGI cipher",
+   "MUGI stream cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "Mir-1",
+  "aliases": [
+   "Mir1",
+   "MIR-1 cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "SNOW 1.0",
+  "aliases": [
+   "SNOW1",
+   "SNOW 1"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "Lili-128",
+  "aliases": [
+   "LILI-128",
+   "Lili128"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "NLS",
+  "aliases": [
+   "Non-Linear Stream cipher",
+   "NLS cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "LEX",
+  "aliases": [
+   "LEX stream cipher",
+   "LEX cipher"
+  ],
+  "sub_kind": "synchronous software stream ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "Trivium",
+  "aliases": [
+   "Trivium cipher",
+   "TRIVIUM"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "common"
+ },
+ {
+  "name": "Grain",
+  "aliases": [
+   "Grain cipher",
+   "Grain v1"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "common"
+ },
+ {
+  "name": "MICKEY",
+  "aliases": [
+   "MICKEY-128",
+   "MICKEY 2.0"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "common"
+ },
+ {
+  "name": "Grain-128a",
+  "aliases": [
+   "Grain 128a",
+   "Grain128a"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Lizard",
+  "aliases": [
+   "Lizard cipher",
+   "Lizard stream cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Achterbahn",
+  "aliases": [
+   "Achterbahn-128",
+   "Achterbahn cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Edon80",
+  "aliases": [
+   "EDON-80",
+   "Edon 80"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Hermes8",
+  "aliases": [
+   "Hermes-8",
+   "Hermes 8"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Fruit",
+  "aliases": [
+   "Fruit-80",
+   "Fruit cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Pomaranch",
+  "aliases": [
+   "Pomaranch cipher",
+   "Pomaranch stream cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Decim",
+  "aliases": [
+   "Decim-v2",
+   "DECIM cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Enocoro",
+  "aliases": [
+   "Enocoro-128",
+   "Enocoro cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Frogbit",
+  "aliases": [
+   "Frogbit cipher",
+   "Frogbit stream cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Plantlet",
+  "aliases": [
+   "Plantlet cipher",
+   "Plantlet stream cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Sfinks",
+  "aliases": [
+   "Sfinks cipher",
+   "Sfinks stream cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Fubuki",
+  "aliases": [
+   "Fubuki cipher",
+   "Fubuki stream cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Trivia-SC",
+  "aliases": [
+   "Trivia SC",
+   "TriviaSC"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "WG-7",
+  "aliases": [
+   "WG7",
+   "Welch-Gong 7"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Sprout",
+  "aliases": [
+   "Sprout cipher",
+   "Sprout stream cipher"
+  ],
+  "sub_kind": "eSTREAM-era hardware-oriented designs",
+  "depth": "deep"
+ },
+ {
+  "name": "A5/1",
+  "aliases": [
+   "A51",
+   "A5-1",
+   "A5/1 cipher"
+  ],
+  "sub_kind": "LFSR-based telecom and radio ciphers",
+  "depth": "common"
+ },
+ {
+  "name": "E0",
+  "aliases": [
+   "E0 cipher",
+   "Bluetooth E0",
+   "E0 stream cipher"
+  ],
+  "sub_kind": "LFSR-based telecom and radio ciphers",
+  "depth": "common"
+ },
+ {
+  "name": "A5/2",
+  "aliases": [
+   "A52",
+   "A5-2",
+   "A5/2 cipher"
+  ],
+  "sub_kind": "LFSR-based telecom and radio ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "GEA/1",
+  "aliases": [
+   "GEA1",
+   "GEA-1"
+  ],
+  "sub_kind": "LFSR-based telecom and radio ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "GEA/2",
+  "aliases": [
+   "GEA2",
+   "GEA-2"
+  ],
+  "sub_kind": "LFSR-based telecom and radio ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "ZUC",
+  "aliases": [
+   "ZUC-128",
+   "ZUC stream cipher",
+   "Zu Chongzhi"
+  ],
+  "sub_kind": "LFSR-based telecom and radio ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "Crypto-1",
+  "aliases": [
+   "Crypto1",
+   "CRYPTO-1 cipher",
+   "MIFARE Crypto-1"
+  ],
+  "sub_kind": "LFSR-based telecom and radio ciphers",
+  "depth": "mid"
+ },
+ {
+  "name": "Hitag2",
+  "aliases": [
+   "HITAG2",
+   "Hitag 2"
+  ],
+  "sub_kind": "LFSR-based telecom and radio ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "DSC",
+  "aliases": [
+   "DECT Standard Cipher",
+   "DECT stream cipher"
+  ],
+  "sub_kind": "LFSR-based telecom and radio ciphers",
+  "depth": "deep"
+ },
+ {
+  "name": "Lorenz cipher",
+  "aliases": [
+   "Lorenz",
+   "SZ40",
+   "SZ42",
+   "Lorenz SZ42"
+  ],
+  "sub_kind": "teleprinter and cipher machines that XOR a keystream",
+  "depth": "common"
+ },
+ {
+  "name": "Geheimschreiber",
+  "aliases": [
+   "Siemens T52",
+   "T52",
+   "Geheimschreiber T52"
+  ],
+  "sub_kind": "teleprinter and cipher machines that XOR a keystream",
+  "depth": "common"
+ },
+ {
+  "name": "Hagelin M-209",
+  "aliases": [
+   "M-209",
+   "M209",
+   "Hagelin M209"
+  ],
+  "sub_kind": "teleprinter and cipher machines that XOR a keystream",
+  "depth": "common"
+ },
+ {
+  "name": "Siemens T52d",
+  "aliases": [
+   "T52d",
+   "Geheimschreiber T52d"
+  ],
+  "sub_kind": "teleprinter and cipher machines that XOR a keystream",
+  "depth": "deep"
+ }
+]

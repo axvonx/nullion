@@ -1,5 +1,142 @@
 {
-  "graph-algorithm": [],
-  "womm_candidates": [],
-  "bitflip_candidates": []
+ "graph-algorithm": [
+  {
+   "name": "A* search algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "A* search algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Iterative deepening A*",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Iterative deepening A* (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "D*",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "D* (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Theta*",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Theta* (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "SMA*",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMA* (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Fringe search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fringe search (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Clique percolation method",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clique percolation method (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Coffman–Graham algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coffman–Graham algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Colour refinement algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Colour refinement algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Dulmage–Mendelsohn decomposition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dulmage–Mendelsohn decomposition (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Edmonds' algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Edmonds' algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "FKT algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FKT algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "HCS clustering algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HCS clustering algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Knuth's Simpath algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Knuth's Simpath algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "MaxCliqueDyn algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MaxCliqueDyn algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Network simplex algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network simplex algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Path-based strong component algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Path-based strong component algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Push–relabel maximum flow algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Push–relabel maximum flow algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Reverse-delete algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reverse-delete algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Rocha–Thatte cycle detection algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocha–Thatte cycle detection algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Seidel's algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Seidel's algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Suurballe's algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Suurballe's algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Tarjan's off-line lowest common ancestors algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tarjan's off-line lowest common ancestors algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  }
+ ]
 }

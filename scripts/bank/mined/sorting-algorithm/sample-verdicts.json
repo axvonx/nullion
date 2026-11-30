@@ -1,0 +1,52 @@
+{
+ "Interpolation sort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category/registry source lines; a distribution sort that is a named variant of bucket sort, which the spec lists as a distribution sort."
+ },
+ "American flag sort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category/registry source lines; an in-place radix (digit) sort, a distribution sort in the spec. Specialist-level knowledge fits race."
+ },
+ "X + Y sorting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category/registry source lines; a named integer sorting algorithm. Deep-internals knowledge fits heisenbug."
+ },
+ "Polyphase merge sort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category source lines; a named external merge sort variant with its own article, kept as a distinct entry like pdqsort. Systems-domain knowledge fits leak."
+ },
+ "Flashsort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category/registry source lines; a named distribution sort. Specialist-level knowledge fits race."
+ },
+ "Quantum sort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category/registry source lines; a named joke/theoretical sort. Deep and obscure, so heisenbug fits."
+ },
+ "Sorting network": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named kind in the category source lines and in the scope's network sorts. Scope places network and parallel sorts in the race tier, so memory leak is too easy."
+ },
+ "Proportion extend sort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category source lines; a named comparison sort. Specialist-level knowledge fits race."
+ },
+ "Splaysort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category/registry source lines; a named sort built on splay trees. Domain-level knowledge fits leak."
+ },
+ "Cascade merge sort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category source lines; a named external merge sort variant with its own article, kept as a distinct entry. Specialist-level knowledge fits race."
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "stream-cipher",
+ "stages": {
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T06:23:46+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:23:48+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T06:23:48+00:00",
+   "seconds": 25,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:24:13+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T06:24:13+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:24:13+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T06:24:13+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:24:21+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T06:24:21+00:00",
+   "seconds": 4,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:24:26+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T06:24:26+00:00",
+   "seconds": 18,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:24:44+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T06:24:44+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:24:44+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T06:24:44+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:24:44+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 37, pass B kept 39 of 452 harvested lines"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "71/76 answers have an article (21 found now) (93%); score.py looks up the rest itself"
+  },
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "35/58 -> 44/58 probe answers playable; misses: SSC2, SNOW 1.0, Edon80, Pomaranch, Enocoro, Fubuki, Trivia-SC, WG-7, GEA/1, GEA/2, DSC, Geheimschreiber"
+  },
+  "precision (added answers)": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "10/10 sampled additions are members"
+  }
+ },
+ "warnings": [],
+ "harvest": {
+  "batches": 1,
+  "lines": 452,
+  "summary": "stream-cipher: 448 mined lines from 4 sources -> 1 batches in scripts/bank/mined/stream-cipher"
+ },
+ "filter": [
+  "batch-00.a: 37 kept (50 batch lines already in the bank)",
+  "batch-00.b: 39 kept (50 batch lines already in the bank)"
+ ],
+ "compare": "stream-cipher: 36 agreed, 3 disputed (8%) across 1 batches",
+ "escalate": "3 disputes in 1 calls -> 3 kept (1 low-confidence -> Inbox), 0 dropped",
+ "samename": "13 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "merge": "56 tiered answers, 60 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 2 proposals",
+ "links": "71/76 answers have an article (21 found now)",
+ "search": "stream-cipher: 76 answers, 0 asked, 0 stale dropped"
+}

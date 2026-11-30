@@ -6,67 +6,47 @@ Counts only rows that also mention: hash.
 
 ## cryptographic-hash-function
 
-49 candidates; 5 with no evidence.
+18 candidates; 7 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| MD5 | 5 | 35 | 28 | 1.00 | off-by-one | counts | off-by-one | — |
-| SHA-256 | 11 | 27 | 68 | 0.98 | off-by-one | counts | off-by-one | — |
-| SHA-1 | 4 | 33 | 19 | 0.93 | off-by-one | counts | off-by-one | — |
-| SHA-3 | 1 | 53 | 29 | 0.88 | npe | counts | npe | — |
-| LSH ⚠ counts said npe | 0 | 30 | 269 | 0.79 | heisenbug | judge (override) | heisenbug | — |
-| SHA-2 | 2 | 19 | 8 | 0.72 | npe | counts | npe | — |
-| SHA-512 | 3 | 10 | 6 | 0.66 | npe | counts | npe | — |
-| SM3 ⚠ counts said npe | 2 | 18 | 3 | 0.62 | race | judge (override) | race | — |
-| ECHO | 2 | 7 | 6 | 0.59 | heisenbug | judge | heisenbug | — |
-| BLAKE2b | 2 | 4 | 5 | 0.52 | leak | judge | leak | — |
-| N-Hash | 7 | 1 | 6 | 0.51 | heisenbug | judge | heisenbug | — |
-| RIPEMD-160 | 1 | 11 | 2 | 0.49 | leak | counts | leak | — |
-| BLAKE | 0 | 14 | 3 | 0.47 | leak | counts | leak | — |
-| MD4 | 0 | 11 | 3 | 0.44 | leak | counts | leak | — |
-| BLAKE2s | 1 | 4 | 2 | 0.39 | leak | judge | leak | — |
-| Whirlpool | 0 | 20 | 0 | 0.35 | womm | pin | — | — |
-| HAVAL | 0 | 4 | 2 | 0.31 | race | judge | race | — |
-| BLAKE3 | 0 | 1 | 5 | 0.29 | npe | judge | npe | — |
-| Skein | 0 | 5 | 1 | 0.28 | race | judge | race | — |
-| Fugue | 0 | 5 | 1 | 0.28 | heisenbug | judge | heisenbug | — |
-| Groestl | 0 | 11 | 0 | 0.28 | race | counts | race | — |
-| Streebog | 0 | 4 | 1 | 0.26 | heisenbug | judge | heisenbug | — |
-| Ascon-Hash | 0 | 8 | 0 | 0.25 | heisenbug | judge | heisenbug | — |
-| JH | 0 | 7 | 0 | 0.24 | race | judge | race | — |
-| Blue Midnight Wish | 0 | 7 | 0 | 0.24 | heisenbug | judge | heisenbug | — |
-| MD2 | 0 | 2 | 1 | 0.21 | race | judge | race | — |
-| SHA-0 | 0 | 2 | 1 | 0.21 | race | judge | race | — |
-| CubeHash | 0 | 2 | 1 | 0.21 | heisenbug | judge | heisenbug | — |
-| Xoodyak | 0 | 2 | 1 | 0.21 | heisenbug | judge | heisenbug | — |
-| Luffa | 0 | 5 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
-| Gimli | 0 | 5 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
-| SHA-224 | 1 | 2 | 0 | 0.20 | leak | judge | leak | — |
-| Tiger | 0 | 4 | 0 | 0.18 | race | judge | race | — |
-| FORK-256 | 0 | 3 | 0 | 0.16 | heisenbug | judge | heisenbug | — |
-| RadioGatun | 0 | 3 | 0 | 0.16 | bitflip | pin | — | — |
-| SWIFFT | 0 | 3 | 0 | 0.16 | heisenbug | judge | heisenbug | — |
-| SHA-384 | 3 | 0 | 0 | 0.15 | leak | judge | leak | — |
-| MD6 | 0 | 2 | 0 | 0.12 | race | judge | race | — |
-| Shabal | 0 | 2 | 0 | 0.12 | heisenbug | judge | heisenbug | — |
-| SHAvite-3 | 0 | 2 | 0 | 0.12 | heisenbug | judge | heisenbug | — |
-| KangarooTwelve | 0 | 2 | 0 | 0.12 | heisenbug | judge | heisenbug | — |
-| RIPEMD-128 | 0 | 2 | 0 | 0.12 | race | judge | race | — |
-| GOST R 34.11-94 | 0 | 1 | 0 | 0.08 | race | judge | race | — |
-| Snefru | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
-| Hamsi | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
-| Panama | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
-| MDC-2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| RIPEMD-320 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SHA-512/256 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Secure Hash Algorithms | 0 | 53 | 21 | 0.80 | npe | counts | off-by-one | — |
+| Lane | 0 | 7 | 7 | 0.80 | heisenbug | judge | heisenbug | — |
+| SIMD ⚠ counts said npe | 0 | 7 | 16 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| Spectral Hash ⚠ counts said npe | 0 | 35 | 3 | 0.67 | race | judge (override) | race | — |
+| SMASH | 0 | 5 | 1 | 0.48 | heisenbug | judge | heisenbug | — |
+| Kupyna | 0 | 5 | 0 | 0.34 | heisenbug | judge | heisenbug | — |
+| Quark | 0 | 4 | 0 | 0.31 | heisenbug | judge | heisenbug | — |
+| HAS-V | 0 | 3 | 0 | 0.27 | heisenbug | judge | heisenbug | — |
+| Very smooth hash | 0 | 2 | 0 | 0.21 | heisenbug | judge | heisenbug | — |
+| Fast syndrome-based hash | 0 | 2 | 0 | 0.21 | heisenbug | judge | heisenbug | — |
+| HAS-160 | 0 | 1 | 0 | 0.13 | race | judge | race | — |
+| VEST | 0 | 0 | 1 | 0.13 | heisenbug | judge | heisenbug | — |
+| Elliptic curve only hash | 0 | 1 | 0 | 0.13 | heisenbug | judge | heisenbug | — |
+| MASH-1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SANDstorm hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NaSHA ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| UUHash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| RIPEMD-256 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): SM3 (counts said npe, now race), LSH (counts said npe, now heisenbug)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): SIMD (counts said npe, now heisenbug), Spectral Hash (counts said npe, now race)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: ascon-hash, blake, blake2b, blake2s, blake3, blue midnight wish, cubehash, echo, fork-256, fugue, gimli, gost r 34.11-94, groestl, hamsi, haval, jh, kangarootwelve, lsh, luffa, md2, md4, md5, md6, mdc-2, n-hash, panama, radiogatun, ripemd-128, ripemd-160, ripemd-320, sha-0, sha-1, sha-2, sha-224, sha-256, sha-3, sha-384, sha-512, sha-512/256, sha3-256, sha3-512, shabal, shake128, shake256, shavite-3, skein, sm3, snefru, streebog, swifft, tiger, whirlpool, xoodyak
 
+## Re-source report
 
-## Precision sample
+2026-11-30 06:29 UTC, scripts/bank/resource.py (pipeline v1, 05bdfb8+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+- Answers: 53 -> 71 (18 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 55): 46 -> 49 playable. Still missed (no source names them; add by hand if they belong): SHA-512/224, FIPS 202, Tiger2, Edon-R, MDC-4, ARIRANG.
+- Precision on added answers: 10/10 members; tier questionable: Kupyna.
+- Sources added to the plan: Category:Cryptographic hash functions, openssl/openssl/crypto/sha, refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt, refs/wikipedia-lists/List_of_hash_functions.links.txt; scope Main sources written: Comparison of cryptographic hash functions, torvalds/linux/crypto, List of hash functions, Cryptographic hash functions, openssl/openssl/crypto/sha.
+- Cost: 7 calls, 35,583 tokens in, 38,907 out; 193 s wall (scope 25s, memory 64s, sources 11s, pipeline 62s, names 16s, precision 14s).
+
+### Added, by tier
+
+- **Null pointer exception** (1): Secure Hash Algorithms
+- **Race condition** (6): HAS-160, Kupyna, LANE, SIMD, RIPEMD-256, Spectral Hash
+- **Heisenbug** (11): MASH-1, HAS-V, Quark, SMASH, SANDstorm hash, Very smooth hash, VEST, NaSHA, UUHash, Fast syndrome-based hash, Elliptic curve only hash

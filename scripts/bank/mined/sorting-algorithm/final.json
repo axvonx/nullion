@@ -1,0 +1,163 @@
+{
+ "sorting-algorithm": [
+  {
+   "name": "Adaptive heap sort",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "American flag sort",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cascade merge sort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flashsort",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Funnelsort",
+   "aliases": [
+    "Cache-oblivious distribution sort"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interpolation sort",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Polyphase merge sort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Proportion extend sort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quantum sort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Splaysort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spreadsort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X + Y sorting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sorting network",
+   "aliases": [
+    "sorting networks"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "merge sort",
+    "b": "Cascade merge sort",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "merge sort",
+    "b": "Polyphase merge sort",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "insertion sort",
+    "b": "Interpolation sort",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heapsort",
+    "b": "Adaptive heap sort",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "merge-insertion sort",
+    "b": "Cascade merge sort",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "merge-insertion sort",
+    "b": "Polyphase merge sort",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "oscillating merge sort",
+    "b": "Cascade merge sort",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "oscillating merge sort",
+    "b": "Polyphase merge sort",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "pairwise sorting network",
+    "b": "Sorting network",
+    "score": 1.49,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Block sort",
+    "b": "Cascade merge sort",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Block sort",
+    "b": "Polyphase merge sort",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cascade merge sort",
+    "b": "Polyphase merge sort",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ }
+}

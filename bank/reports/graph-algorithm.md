@@ -6,68 +6,52 @@ Counts only rows that also mention: graph.
 
 ## graph-algorithm
 
-50 candidates; 8 with no evidence.
+22 candidates; 13 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| A* search | 0 | 59 | 428 | 0.80 | npe | counts | off-by-one | — |
-| PageRank | 0 | 183 | 521 | 0.80 | npe | counts | npe | — |
-| Johnson's algorithm ⚠ counts said npe | 0 | 101 | 142 | 0.77 | race | judge (override) | race | — |
-| breadth-first search | 0 | 35 | 224 | 0.75 | npe | counts | off-by-one | — |
-| depth-first search | 0 | 42 | 143 | 0.73 | npe | counts | off-by-one | — |
-| Dijkstra's algorithm | 0 | 21 | 208 | 0.70 | npe | counts | off-by-one | — |
-| Bellman-Ford algorithm | 0 | 8 | 58 | 0.52 | leak | counts | npe | — |
-| Gomory-Hu tree | 0 | 7 | 31 | 0.46 | bitflip | pin | — | — |
-| Kruskal's algorithm | 1 | 5 | 36 | 0.44 | leak | counts | npe | — |
-| d-separation | 0 | 3 | 49 | 0.42 | leak | counts | race | — |
-| Floyd-Warshall algorithm | 0 | 4 | 22 | 0.39 | leak | counts | npe | — |
-| Hungarian algorithm | 0 | 2 | 29 | 0.36 | leak | counts | leak | — |
-| contraction hierarchies ⚠ counts said leak | 0 | 4 | 14 | 0.36 | heisenbug | judge (override) | heisenbug | — |
-| push-relabel algorithm | 0 | 4 | 12 | 0.35 | leak | counts | race | — |
-| IDA* | 0 | 3 | 15 | 0.34 | leak | counts | race | — |
-| Louvain method | 0 | 2 | 22 | 0.34 | leak | counts | race | — |
-| Bron-Kerbosch algorithm | 0 | 2 | 11 | 0.29 | race | counts | race | — |
-| Ford-Fulkerson algorithm ⚠ counts said race | 0 | 2 | 10 | 0.28 | npe | judge (override) | npe | — |
-| Hopcroft-Karp algorithm | 0 | 2 | 9 | 0.28 | leak | judge | leak | — |
-| DSatur | 0 | 2 | 9 | 0.28 | heisenbug | judge | heisenbug | — |
-| Lexicographic breadth-first search | 0 | 1 | 12 | 0.26 | race | counts | heisenbug | — |
-| HITS algorithm | 0 | 1 | 11 | 0.25 | race | counts | race | — |
-| D* Lite | 0 | 2 | 5 | 0.24 | heisenbug | judge | heisenbug | — |
-| Borůvka's algorithm | 0 | 1 | 7 | 0.22 | leak | judge | leak | — |
-| Edmonds' blossom algorithm | 0 | 1 | 7 | 0.22 | race | judge | race | — |
-| bidirectional search ⚠ counts said heisenbug | 0 | 0 | 17 | 0.21 | leak | judge (override) | leak | — |
-| Yen's algorithm | 0 | 1 | 5 | 0.20 | heisenbug | judge | heisenbug | — |
-| Weisfeiler-Lehman algorithm | 0 | 0 | 14 | 0.20 | heisenbug | counts | heisenbug | — |
-| Prim's algorithm ⚠ counts said heisenbug | 0 | 0 | 10 | 0.18 | npe | judge (override) | npe | — |
-| Christofides algorithm | 0 | 0 | 10 | 0.18 | heisenbug | counts | race | — |
-| Boykov-Kolmogorov algorithm | 0 | 1 | 3 | 0.17 | heisenbug | judge | heisenbug | — |
-| Jump Point Search | 0 | 1 | 2 | 0.15 | heisenbug | judge | heisenbug | — |
-| Karger's algorithm | 0 | 0 | 5 | 0.13 | race | judge | race | — |
-| VF2 algorithm | 0 | 1 | 1 | 0.12 | heisenbug | judge | heisenbug | — |
-| Tarjan's strongly connected components algorithm | 0 | 0 | 4 | 0.12 | womm | pin | — | — |
-| Edmonds-Karp algorithm | 0 | 0 | 4 | 0.12 | leak | judge | leak | — |
-| Girvan-Newman algorithm | 0 | 0 | 3 | 0.10 | race | judge | race | — |
-| Brandes' algorithm | 0 | 0 | 3 | 0.10 | heisenbug | judge | heisenbug | — |
-| Eppstein's algorithm | 0 | 0 | 3 | 0.10 | heisenbug | judge | heisenbug | — |
-| Gabow's algorithm | 0 | 0 | 3 | 0.10 | heisenbug | judge | heisenbug | — |
-| Dinic's algorithm | 0 | 0 | 2 | 0.08 | leak | judge | leak | — |
-| Held-Karp algorithm | 0 | 0 | 2 | 0.08 | race | judge | race | — |
-| Hierholzer's algorithm | 0 | 0 | 2 | 0.08 | race | judge | race | — |
-| Chu-Liu/Edmonds algorithm | 0 | 0 | 2 | 0.08 | race | judge | race | — |
-| Cuthill-McKee algorithm | 0 | 0 | 2 | 0.08 | heisenbug | judge | heisenbug | — |
-| Kosaraju's algorithm | 0 | 0 | 1 | 0.05 | leak | judge | leak | — |
-| Dial's algorithm | 0 | 0 | 1 | 0.05 | heisenbug | judge | heisenbug | — |
-| Kahn's algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Stoer-Wagner algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Welsh-Powell algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Theta* ⚠ counts said npe | 0 | 118 | 141 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| D* | 2 | 885 | 4386 | 0.80 | npe | counts | leak | — |
+| Dulmage–Mendelsohn decomposition | 0 | 3 | 7 | 0.74 | race | judge | race | — |
+| SMA* | 0 | 4 | 4 | 0.71 | heisenbug | judge | heisenbug | — |
+| Clique percolation method | 0 | 0 | 4 | 0.31 | race | judge | race | — |
+| Colour refinement algorithm | 0 | 0 | 4 | 0.31 | race | judge | race | — |
+| FKT algorithm | 0 | 0 | 4 | 0.31 | heisenbug | judge | heisenbug | — |
+| Havel–Hakimi algorithm | 0 | 0 | 4 | 0.31 | npe | judge | npe | — |
+| HCS clustering algorithm | 0 | 0 | 1 | 0.13 | heisenbug | judge | heisenbug | — |
+| Suurballe's algorithm | 0 | 0 | 1 | 0.13 | race | judge | race | — |
+| Coffman–Graham algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Knuth's Simpath algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MaxCliqueDyn algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Path-based strong component algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Reverse-delete algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rocha–Thatte cycle detection algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Seidel's algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tarjan's off-line lowest common ancestors algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Fringe search ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Network simplex algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Kleitman–Wang algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Misra & Gries edge-coloring algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Prim's algorithm (counts said heisenbug, now npe), Ford-Fulkerson algorithm (counts said race, now npe), Johnson's algorithm (counts said npe, now race), bidirectional search (counts said heisenbug, now leak), contraction hierarchies (counts said leak, now heisenbug)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Theta* (counts said npe, now heisenbug)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: a* search, bellman-ford algorithm, bidirectional search, borůvka's algorithm, boykov-kolmogorov algorithm, brandes' algorithm, breadth-first search, bron-kerbosch algorithm, christofides algorithm, chu-liu/edmonds algorithm, contraction hierarchies, cuthill-mckee algorithm, d* lite, d-separation, depth-first search, dial's algorithm, dijkstra's algorithm, dinic's algorithm, dsatur, edmonds' blossom algorithm, edmonds-karp algorithm, eppstein's algorithm, fleury's algorithm, floyd-warshall algorithm, ford-fulkerson algorithm, gabow's algorithm, girvan-newman algorithm, gomory-hu tree, held-karp algorithm, hierholzer's algorithm, hits algorithm, hopcroft-karp algorithm, hopcroft-tarjan planarity testing, hungarian algorithm, ida*, iterative deepening dfs, johnson's algorithm, jump point search, kahn's algorithm, karger's algorithm, kosaraju's algorithm, kruskal's algorithm, lexicographic breadth-first search, louvain method, pagerank, prim's algorithm, push-relabel algorithm, spfa, stoer-wagner algorithm, tarjan's strongly connected components algorithm, topological sort, vf2 algorithm, weisfeiler-lehman algorithm, welsh-powell algorithm, yen's algorithm
 
+## Re-source report
 
-## Precision sample
+2026-11-30 06:23 UTC, scripts/bank/resource.py (pipeline v1, 05bdfb8+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+- Answers: 55 -> 77 (22 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 59): 39 -> 42 playable. Still missed (no source names them; add by hand if they belong): Depth-limited search, Bidirectional Dijkstra, Uniform-cost search, Johnson's all-pairs shortest paths algorithm, Gabow-Galil-Spencer-Tarjan algorithm, Successive shortest path algorithm, Capacity scaling algorithm, Cycle canceling algorithm, Kuhn's algorithm, Micali-Vazirani algorithm, Johnson's algorithm for elementary circuits, Label propagation algorithm, Biconnected components algorithm, Warshall's algorithm, Tarjan's bridge-finding algorithm, Hopcroft-Tarjan articulation point algorithm, Leiden algorithm.
+- Precision on added answers: 10/10 members.
+- Sources added to the plan: Category:Graph algorithms.
+- Cost: 7 calls, 34,681 tokens in, 42,408 out; 169 s wall (scope 8s, memory 64s, sources 13s, pipeline 46s, names 26s, precision 11s).
+
+### Added, by tier
+
+- **Null pointer exception** (1): Havel–Hakimi algorithm
+- **Memory leak** (2): D*, Network simplex algorithm
+- **Race condition** (8): Reverse-delete algorithm, Clique percolation method, Colour refinement algorithm, Dulmage–Mendelsohn decomposition, Seidel's algorithm, Suurballe's algorithm, Tarjan's off-line lowest common ancestors algorithm, Fringe search
+- **Heisenbug** (11): Path-based strong component algorithm, Theta*, SMA*, Coffman–Graham algorithm, FKT algorithm, HCS clustering algorithm, Knuth's Simpath algorithm, MaxCliqueDyn algorithm, Rocha–Thatte cycle detection algorithm, Kleitman–Wang algorithm, Misra & Gries edge-coloring algorithm

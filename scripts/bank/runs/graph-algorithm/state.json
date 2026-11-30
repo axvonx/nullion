@@ -1,0 +1,108 @@
+{
+ "id": "graph-algorithm",
+ "stages": {
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T06:22:32+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:22:33+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T06:22:33+00:00",
+   "seconds": 28,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:23:01+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T06:23:01+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:23:01+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T06:23:01+00:00",
+   "seconds": 13,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:23:14+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T06:23:14+00:00",
+   "seconds": 4,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:23:19+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T06:23:19+00:00",
+   "seconds": 26,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:23:45+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T06:23:45+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:23:45+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T06:23:45+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "05bdfb8+dirty",
+   "finished": "2026-11-30T06:23:46+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 23, pass B kept 25 of 264 harvested lines"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "73/77 answers have an article (23 found now) (95%); score.py looks up the rest itself"
+  },
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "39/59 -> 42/59 probe answers playable; misses: Depth-limited search, Bidirectional Dijkstra, Uniform-cost search, Johnson's all-pairs shortest paths algorithm, Gabow-Galil-Spencer-Tarjan algorithm, Successive shortest path algorithm, Capacity scaling algorithm, Cycle canceling algorithm, Kuhn's algorithm, Micali-Vazirani algorithm, Johnson's algorithm for elementary circuits, Label propagation algorithm"
+  },
+  "precision (added answers)": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "10/10 sampled additions are members"
+  }
+ },
+ "warnings": [],
+ "harvest": {
+  "batches": 1,
+  "lines": 264,
+  "summary": "graph-algorithm: 261 mined lines from 3 sources -> 1 batches in scripts/bank/mined/graph-algorithm"
+ },
+ "filter": [
+  "batch-00.a: 23 kept (34 batch lines already in the bank)",
+  "batch-00.b: 25 kept (34 batch lines already in the bank)"
+ ],
+ "compare": "graph-algorithm: 20 agreed, 6 disputed (23%) across 1 batches",
+ "escalate": "6 disputes in 1 calls -> 6 kept (3 low-confidence -> Inbox), 0 dropped",
+ "samename": "20 look-alike pairs asked; 3 lines took new aliases, 0 candidates joined",
+ "merge": "55 tiered answers, 26 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 15 proposals",
+ "links": "73/77 answers have an article (23 found now)",
+ "search": "graph-algorithm: 77 answers, 0 asked, 0 stale dropped"
+}

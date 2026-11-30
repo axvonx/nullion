@@ -1,105 +1,58 @@
 [
  {
-  "name": "Fruit",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Dragon",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "HC-256",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Rabbit",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "E0",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Achterbahn",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "SOSEMANUK",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "CryptMT",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "RC4",
+  "name": "Frogbit",
   "aliases": [
-   "ARC4",
-   "ARCFOUR"
+   "Frogbit (cipher)"
   ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VEST",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ABC",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NLS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hermes8",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mir-1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FISH",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Grain 128a",
+  "aliases": [],
   "tier": "Null pointer exception"
  },
  {
-  "name": "VMPC",
-  "aliases": [],
+  "name": "SSS",
+  "aliases": [
+   "SSS (cipher)"
+  ],
   "tier": "Heisenbug"
  },
  {
-  "name": "Trivium",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "SEAL",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "SNOW 3G",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "ZUC",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "SNOW 2.0",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "F-FCSR",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Helix",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Lizard",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "ISAAC",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Plantlet",
-  "aliases": [],
+  "name": "Solitaire",
+  "aliases": [
+   "Solitaire (cipher)"
+  ],
   "tier": "Heisenbug"
  }
 ]

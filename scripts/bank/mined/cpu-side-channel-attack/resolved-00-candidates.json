@@ -1,0 +1,12 @@
+{
+ "cpu-side-channel-attack": [
+  {
+   "name": "Lazy FP",
+   "aliases": [
+    "Lazy FP state restore"
+   ],
+   "judge": "race",
+   "why": "Lazy FPU state restore transient-execution leak"
+  }
+ ]
+}

@@ -1,0 +1,497 @@
+## source: torvalds/linux/crypto (file names)
+842
+Kconfig
+Makefile
+acompress
+adiantum
+aead
+aegis
+aegis-neon
+aegis128-core
+aegis128-neon
+aegis128-neon-inner
+aes
+af_alg
+ahash
+akcipher
+algapi
+algboss
+algif_aead
+algif_hash
+algif_rng
+algif_skcipher
+anubis
+api
+arc4
+aria_generic
+authenc
+authencesn
+blowfish_common
+blowfish_generic
+camellia_generic
+cast5_generic
+cast6_generic
+cast_common
+cbc
+ccm
+chacha
+chacha20poly1305
+cipher
+cmac
+compress
+crc32
+crc32c
+cryptd
+crypto_engine
+crypto_null
+crypto_user
+ctr
+cts
+deflate
+des_generic
+dh
+dh_helper
+drbg
+ecb
+ecc
+ecc_curve_defs
+ecdh
+ecdh_helper
+ecdsa
+ecdsa-p1363
+ecdsa-x962
+ecdsasignature
+echainiv
+ecrdsa
+ecrdsa_defs
+ecrdsa_params
+ecrdsa_pub_key
+essiv
+fips
+gcm
+geniv
+hash
+hctr2
+hmac
+internal
+jitterentropy
+jitterentropy-kcapi
+jitterentropy-testing
+kdf_sp800108
+khazad
+kpp
+krb5enc
+lrw
+lskcipher
+lz4
+lz4hc
+lzo
+lzo-rle
+mldsa
+pcrypt
+proc
+rng
+rsa
+rsa-pkcs1pad
+rsa_helper
+rsaprivkey
+rsapubkey
+rsassa-pkcs1
+scatterwalk
+scompress
+seed
+seqiv
+serpent_generic
+shash
+sig
+simd
+skcipher
+sm4
+sm4_generic
+tcrypt
+tea
+testmgr
+twofish_common
+twofish_generic
+xcbc
+xctr
+xts
+xxhash_generic
+zstd
+## source: openssl/openssl/crypto (dir names)
+aes
+aria
+asn1
+async
+bf
+bio
+bn
+buffer
+camellia
+cast
+chacha
+cmac
+cmp
+cms
+comp
+conf
+crmf
+ct
+des
+dh
+dsa
+dso
+ec
+encode_decode
+err
+ess
+evp
+ffc
+hashtable
+hmac
+hpke
+http
+idea
+kdf
+lhash
+lms
+ml_dsa
+ml_kem
+modes
+objects
+ocsp
+pem
+perlasm
+pkcs12
+pkcs7
+poly1305
+property
+rand
+rbtree
+rc2
+rc4
+rc5
+rsa
+seed
+sha
+siphash
+slh_dsa
+sm2
+sm4
+srp
+stack
+store
+thread
+ts
+txt_db
+ui
+x509
+## source: openssl/openssl/crypto/sha (file names)
+build
+keccak1600
+sha1_one
+sha1dgst
+sha3_encode
+sha3_x4_avx512vl
+sha_local
+sha_loongarch
+sha_ppc
+sha_riscv
+## source: Wikipedia Category:Cryptographic hash functions (article titles)
+Argon2
+Ascon (cipher)
+BLAKE (hash function)
+Balloon hashing
+Bcrypt
+Collision attack
+Crypt (C)
+Cryptographic hash function
+Elliptic curve only hash
+Extendable-output function
+Fast syndrome-based hash
+Fugue (hash function)
+GOST (hash function)
+Gimli (cipher)
+HAIFA construction
+HAS-160
+HAS-V
+HKDF
+Hash calendar
+Hash function security summary
+Hash list
+JH (hash function)
+Key derivation function
+Kupyna
+LAN Manager
+LSH (hash function)
+Lane (hash function)
+Lyra2
+MASH-1
+MD2 (hash function)
+Mask generation function
+Merkle tree
+Merkle–Damgård construction
+Message Authenticator Algorithm
+NIST hash function competition
+NaSHA
+One-way compression function
+PBKDF2
+Panama (cryptography)
+Puzzle friendliness
+Quantum fingerprinting
+Quark (hash function)
+Rainbow table
+Random oracle
+SANDstorm hash
+SIMD (hash function)
+SM3 (hash function)
+SMASH (hash)
+Scrypt
+Security of cryptographic hash functions
+Skein (hash function)
+Spectral Hash
+Sponge function
+Ssdeep
+Tiger (hash function)
+UUHash
+Universal hashing
+Universal one-way hash function
+VEST
+Very smooth hash
+Whirlpool (hash function)
+Yescrypt
+## source: refs/wikipedia-lists/List_of_hash_functions.links.txt (registry lines)
+Adler-32
+BLAKE (hash function)
+BSD checksum
+Binary operation
+CRC-16
+CRC-32
+CRC-64
+CRC-8
+Checksum
+Cksum
+Comparison of cryptographic hash functions
+Cryptographic hash function
+Cyclic redundancy check
+Daniel J. Bernstein
+Doi (identifier)
+Eli Biham
+Elliptic curve only hash
+Extendable-output function
+Fast syndrome-based hash
+Fletcher's checksum
+Fowler–Noll–Vo hash function
+GAWK
+GOST (hash function)
+GitHub
+HAS-160
+HMAC
+Hash function security summary
+IPv4 header checksum
+ISBN (identifier)
+JH (hash function)
+Jenkins hash function
+LSH (hash function)
+Longitudinal redundancy check
+Luhn algorithm
+MD2 (hash function)
+Merkle tree
+Merkle–Damgård construction
+Message authentication code
+MurmurHash
+NIST hash function competition
+NLFSR
+Non-cryptographic hash function
+One-key MAC
+OpenSubtitles
+Orr Dunkelman
+PJW hash function
+PMAC (cryptography)
+Pearson hashing
+Perceptual hashing
+Poly1305-AES
+Pseudorandom function family
+Quasigroup
+Rabin fingerprint
+Rolling hash
+S2CID (identifier)
+SYSV checksum
+Secure Hash Algorithms
+SipHash
+Skein (hash function)
+Spectral Hash
+Sponge function
+Tabulation hashing
+Tiger (hash function)
+UMAC (cryptography)
+Universal hashing
+Universal one-way hash function
+VMAC
+Verhoeff algorithm
+Wayback Machine
+Whirlpool (hash function)
+Xorshift
+Zobrist hashing
+## source: refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt (registry lines)
+Argon2
+Authenticated encryption
+Authentication protocol
+Avalanche effect
+BLAKE (hash function)
+Balloon hashing
+Bart Preneel
+Bcrypt
+Birthday attack
+Bit
+Bitwise operation
+Bitwise operations
+Block cipher
+Brute-force attack
+CAESAR Competition
+CBC-MAC
+CCM mode
+CRYPTREC
+CWC mode
+Catena (cryptography)
+ChaCha20
+ChaCha20-Poly1305
+Ciphertext
+Classical cipher
+Codetext
+Collision attack
+Commercial National Security Algorithm Suite
+Crypt (C)
+Cryptanalysis
+Cryptocurrency
+Cryptographic hash function
+Cryptographic nonce
+Cryptographic primitive
+Cryptographic protocol
+Cryptographically secure pseudorandom number generator
+Cryptography
+Cryptosystem
+Cryptovirology
+Data Authentication Algorithm
+Decryption
+Digital signature
+Doi (identifier)
+EAX mode
+Eli Biham
+Elliptic curve only hash
+Encryption
+End-to-end encryption
+Endianness
+Extendable-output function
+FAPSI
+Fast syndrome-based hash
+Federal Security Service
+Fugue (hash function)
+GOST (block cipher)
+GOST (hash function)
+Galois Message Authentication Code
+Galois/Counter Mode
+Garlic routing
+Gilles Van Assche
+HAIFA construction
+HAS-160
+HKDF
+HMAC
+Hans Dobbertin
+Harvest now, decrypt later
+Hash collision
+Hash function
+Hash function security summary
+History of cryptography
+IAPM (mode)
+Information-theoretic security
+Insecure channel
+JH (hash function)
+Jennifer Seberry
+Joan Daemen
+Josef Pieprzyk
+Kademlia
+Key (cryptography)
+Key derivation function
+Key exchange
+Key generator
+Key schedule
+Key stretching
+Key-based routing
+Keygen
+Kleptography
+Kupyna
+LAN Manager
+LSH (hash function)
+Lane (hash function)
+Length extension attack
+List of hash functions
+Lookup table
+Lyra2
+MASH-1
+MD2 (hash function)
+Makwa (cryptography)
+Merkle tree
+Merkle–Damgård construction
+Message authentication
+Message authentication code
+Mix network
+NESSIE
+NIST hash function competition
+NMAC
+NSA Suite B Cryptography
+National Security Agency
+OCB mode
+One-key MAC
+One-way compression function
+Onion routing
+Outline of cryptography
+PBKDF2
+PMAC (cryptography)
+Password Hashing Competition
+Paulo S. L. M. Barreto
+Pepper (cryptography)
+Plaintext
+Poly1305
+Post-quantum cryptography
+Preimage attack
+Proof of work
+Pseudorandom noise
+Public-key cryptography
+Quantum cryptography
+Quantum key distribution
+RFC (identifier)
+RIPEMD-256
+Rainbow table
+Random number generation
+Ransomware
+Ronald Rivest
+Ross J. Anderson
+Round (cryptography)
+SIMD (hash function)
+SM3 (hash function)
+Salt (cryptography)
+Scrypt
+Secure Hash Algorithms
+Secure channel
+Shared secret
+Side-channel attack
+SipHash
+Skein (hash function)
+Sponge function
+Steganography
+Stream cipher
+Subliminal channel
+Symmetric-key algorithm
+Tiger (hash function)
+Trapdoor function
+Trusted timestamping
+UMAC (cryptography)
+VMAC
+Very smooth hash
+Vincent Rijmen
+Whirlpool (hash function)
+Word (computer architecture)
+Yescrypt
+Yuliang Zheng
+Zooko Wilcox-O'Hearn

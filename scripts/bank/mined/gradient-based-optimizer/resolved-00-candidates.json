@@ -1,0 +1,36 @@
+{
+ "gradient-based-optimizer": [
+  {
+   "name": "ACProp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named adaptive first-order optimizer in optax contrib"
+  },
+  {
+   "name": "Nonlinear conjugate gradient method",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named first-order gradient method, not Newton"
+  },
+  {
+   "name": "Frank–Wolfe algorithm",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named first-order conditional gradient method"
+  },
+  {
+   "name": "Proximal gradient method",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Gradient-based but composite-objective framework, uncertain"
+  },
+  {
+   "name": "Landweber iteration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Gradient-descent iteration for inverse problems, uncertain"
+  }
+ ]
+}

@@ -1,67 +1,50 @@
 # Source audit: lossless-compression-algorithm (Name a lossless compression algorithm)
 
-Status approved, 49 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 49 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## Codec-embedded and domain-specific lossless · ~2 in bank · 9 verified missing
+## lossless audio, image and video codecs · ~0 in bank · 13 verified missing
 
-Missing: FLAC, ALAC, HuffYUV, JPEG-LS, Lepton, packJPG, WavPack, Monkey's Audio, FFV1
+Missing: FLAC, ALAC, lossless JPEG, lossless WebP, WavPack, Monkey's Audio, JPEG-LS, FFV1, HuffYUV, MPEG-4 ALS, TTA, FELICS, CALIC
 
-- ✓ local `refs/wikipedia-lists/List_of_file_formats.json`: a file (166040 bytes) naming 4 of the missing (FLAC, JPEG-LS, WavPack, Monkey's Audio): needs an extract regex to harvest
-- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 31 already in the bank, 149 new; lists 5 of the missing (FLAC, HuffYUV, WavPack, Monkey's Audio, FFV1). New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
+- ~ wiki `Category:Lossless audio codecs`: 15 entries, 9 already in the bank, 6 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category); lists 3 of the missing (FLAC, WavPack, Monkey's Audio). New: Apple Lossless Audio Codec, Audio Lossless Coding, Lossless predictive audio compression, Mp3HD, Ogg Squish, Original Sound Quality
+- ✗ wiki `Category:Lossless video codecs`: no such category in the local index
 
-## Universal integer and prefix codes · ~3 in bank · 6 verified missing
+## run and universal codes · ~4 in bank · 5 verified missing
 
-Missing: Elias delta coding, Elias omega coding, Fibonacci coding, Exponential-Golomb coding, Unary coding, Levenshtein coding
+Missing: Elias delta coding, Exp-Golomb coding, unary coding, Fibonacci coding, Elias omega coding
 
-- ✗ wiki `Category:Entropy encoding`: no such category in the local index
-- ✓ local `refs/wikipedia-lists/List_of_algorithms.json`: a file (108141 bytes) naming 6 of the missing (Elias delta coding, Elias omega coding, Fibonacci coding, Exponential-Golomb coding, Unary coding, Levenshtein coding): needs an extract regex to harvest
+- ✓ wiki `Category:Entropy coding`: 17 entries, 7 already in the bank, 10 new, 35% of it already in the tiers; lists 3 of the missing (Elias delta coding, unary coding, Elias omega coding). New: Context adaptive variable length coding, Elias delta coding, Elias omega coding, Entropy coding, Even–Rodeh coding, Exponential Golomb coding, Truncated binary encoding, Unary coding, Universal code, Variable length encoding
+- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 47 already in the bank, 133 new, 17% of it already in the tiers; lists 4 of the missing (Elias delta coding, unary coding, Fibonacci coding, Elias omega coding). New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
 
-## Classic LZ dictionary coders · ~8 in bank · 5 verified missing
+## variable-to-fixed and grammar coders · ~1 in bank · 4 verified missing
 
-Missing: LZMW, LZB, LZH, LZFG, LZR
+Missing: Byte pair encoding, Re-Pair, Sequitur, LZ-End
 
-- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 31 already in the bank, 149 new. New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
-- ✓ local `refs/wikipedia-lists/List_of_algorithms.json`: a file (108141 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 47 already in the bank, 133 new, 17% of it already in the tiers; lists 2 of the missing (Byte pair encoding, Re-Pair). New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
+- ~ local `refs/wikipedia-lists/List_of_algorithms.json`: 1225 entries, 25 already in the bank, 1200 new, 2% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category); lists 1 of the missing (Byte pair encoding). New: List of algorithms for automated planning, Combinatorics, Graph theory, Graph drawing, Network theory, Graph search algorithm, State space search, Sequences, Selection algorithm, Merge algorithm
 
-## Context-mixing and PPM-style modeling · ~6 in bank · 4 verified missing
+## block-sorting coders · ~0 in bank · 2 verified missing
 
-Missing: Context Tree Weighting, lpaq1, paq8px, PPMZ
+Missing: Burrows-Wheeler coding, bijective BWT
 
-- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 31 already in the bank, 149 new; lists 1 of the missing (Context Tree Weighting). New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
-- ✓ local `refs/wikipedia-lists/List_of_algorithms.json`: a file (108141 bytes) naming 1 of the missing (Context Tree Weighting): needs an extract regex to harvest
+- ~ github `inikep/lzbench`: 15 entries, 1 already in the bank, 14 new, 7% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: .gitattributes, .github, .gitignore, BUILD, CHANGELOG, CONTRIBUTING, azure pipelines, bench, doc, lz+entropy
+- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 47 already in the bank, 133 new, 17% of it already in the tiers. New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
 
-## Entropy coders (symbol-level statistical) · ~9 in bank · 3 verified missing
+## context-modelling coders · ~6 in bank · 2 verified missing
 
-Missing: Hu–Tucker coding, Gilbert–Moore code, Adaptive arithmetic coding
+Missing: context mixing, CTW
 
-- ✗ wiki `Category:Entropy encoding`: no such category in the local index
-- ✓ local `refs/wikipedia-lists/List_of_algorithms.json`: a file (108141 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 47 already in the bank, 133 new, 17% of it already in the tiers. New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
+- ✓ wiki `Category:Data compression`: 389 entries, 40 already in the bank, 349 new, 8% of it already in the tiers; lists 1 of the missing (context mixing). New: .ipa, 7z, 842, A law algorithm, ACE, ARC, ARJ, AV1, AV2, AVC Intra
 
-## Fast and real-time LZ variants · ~8 in bank · 3 verified missing
+## dictionary coders · ~16 in bank · 0 verified missing
 
-Missing: LZVN, Density, Pithy
+- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 47 already in the bank, 133 new, 17% of it already in the tiers. New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
+- ~ github `inikep/lzbench`: 15 entries, 1 already in the bank, 14 new, 7% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: .gitattributes, .github, .gitignore, BUILD, CHANGELOG, CONTRIBUTING, azure pipelines, bench, doc, lz+entropy
+- ~ local `refs/wikipedia-lists/List_of_algorithms.json`: 1225 entries, 25 already in the bank, 1200 new, 2% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: List of algorithms for automated planning, Combinatorics, Graph theory, Graph drawing, Network theory, Graph search algorithm, State space search, Sequences, Selection algorithm, Merge algorithm
 
-- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 31 already in the bank, 149 new. New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
-- ✓ local `refs/wikipedia-lists/List_of_algorithms.json`: a file (108141 bytes) naming 1 of the missing (Density): needs an extract regex to harvest
+## entropy coders · ~9 in bank · 0 verified missing
 
-## Heavyweight LZ and general-purpose formats · ~8 in bank · 3 verified missing
-
-Missing: LZNT1, XPRESS, LZHUF
-
-- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 31 already in the bank, 149 new. New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
-- ✓ local `refs/wikipedia-lists/List_of_file_formats.json`: a file (166040 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## Grammar-based compression · ~0 in bank · 3 verified missing
-
-Missing: Sequitur, Re-Pair, Byte-pair encoding
-
-- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 31 already in the bank, 149 new; lists 2 of the missing (Re-Pair, Byte-pair encoding). New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
-- ✓ local `refs/wikipedia-lists/List_of_algorithms.json`: a file (108141 bytes) naming 2 of the missing (Sequitur, Byte-pair encoding): needs an extract regex to harvest
-
-## Block-sorting and reversible transforms · ~5 in bank · 1 verified missing
-
-Missing: Bijective Burrows–Wheeler transform
-
-- ✓ wiki `Category:Lossless compression algorithms`: 180 entries, 31 already in the bank, 149 new. New: 842, AMV video format, AVC Intra, AZ64, Adam7 algorithm, Adaptive coding, Advanced Professional Video, Advanced Video Coding, Algorithm BSTW, Apple Lossless Audio Codec
-- ✓ local `refs/wikipedia-lists/List_of_algorithms.json`: a file (108141 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ✓ wiki `Category:Entropy coding`: 17 entries, 7 already in the bank, 10 new, 35% of it already in the tiers. New: Context adaptive variable length coding, Elias delta coding, Elias omega coding, Entropy coding, Even–Rodeh coding, Exponential Golomb coding, Truncated binary encoding, Unary coding, Universal code, Variable length encoding
+- ~ local `refs/wikipedia-lists/List_of_algorithms.json`: 1225 entries, 25 already in the bank, 1200 new, 2% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: List of algorithms for automated planning, Combinatorics, Graph theory, Graph drawing, Network theory, Graph search algorithm, State space search, Sequences, Selection algorithm, Merge algorithm

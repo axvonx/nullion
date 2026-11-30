@@ -1,102 +1,52 @@
 {
- "AdaGrad-Norm": {
+ "COCOB": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Parameter-free first-order optimizer (COCOB-Backprop); source line _cocob in optax contrib."
  },
- "Fromage": {
+ "ADOPT": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Modified Adam variant with a named method (2024 paper); source line _adopt in optax contrib."
  },
- "Hessian-free optimization": {
+ "MoMo": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Momentum-based adaptive-step method for SGD (Schaipp et al.); source line _momo in optax contrib."
  },
- "Adadelta": {
+ "GaLore": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Gradient low-rank projection method that updates parameters from projected gradients; source lines _galore and _galore_test in optax contrib."
  },
- "Lookahead": {
+ "Landweber iteration": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Gradient-descent method for least squares; listed in Wikipedia Category:Gradient methods. Niche to ML, so heisenbug is plausible."
  },
- "QHAdam": {
+ "ACProp": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Centered adaptive-gradient optimizer; source line _acprop in optax contrib."
  },
- "LARS": {
+ "AdEMAMix": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Adam-style optimizer mixing two EMAs of gradients; source line _ademamix in optax contrib."
  },
- "momentum SGD": {
+ "DoG": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Distance over Gradients, a parameter-free SGD-style method; source line _dog in optax contrib. The alias is just the expansion of the abbreviation."
  },
- "Adan": {
+ "Barzilai–Borwein method": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Gradient method with spectral step size; listed in Wikipedia Category:Gradient methods and has its own article. Punctuation alias accepted."
  },
- "Rprop": {
+ "Sharpness-Aware Minimization": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "AdaHessian": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "NAdam": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Schedule-Free AdamW": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "AdaBound": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Sophia": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Ranger": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Adam-mini": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Apollo": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "RAdam": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Adafactor": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named training method that updates parameters from gradients at perturbed weights; source lines _sam and _sam_test in optax contrib. Widely known among ML practitioners, so npe fits."
  }
 }

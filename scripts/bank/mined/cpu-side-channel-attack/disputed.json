@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "name": "Lazy FP",
+  "a": {
+   "name": "Lazy FP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lazy FP state restore (Wikipedia Category:Side-channel attacks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lazy FP state restore",
+  "a": null,
+  "b": {
+   "name": "Lazy FP state restore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lazy FP state restore (Wikipedia Category:Side-channel attacks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

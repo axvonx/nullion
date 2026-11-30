@@ -1,0 +1,355 @@
+[
+ {
+  "name": "Flush+Reload",
+  "aliases": [
+   "Flush and Reload",
+   "FLUSH+RELOAD",
+   "F+R"
+  ],
+  "sub_kind": "cache timing",
+  "depth": "common"
+ },
+ {
+  "name": "Prime+Probe",
+  "aliases": [
+   "Prime and Probe",
+   "PRIME+PROBE",
+   "P+P"
+  ],
+  "sub_kind": "cache timing",
+  "depth": "common"
+ },
+ {
+  "name": "Evict+Time",
+  "aliases": [
+   "Evict and Time",
+   "EVICT+TIME"
+  ],
+  "sub_kind": "cache timing",
+  "depth": "mid"
+ },
+ {
+  "name": "FLUSH+FLUSH",
+  "aliases": [
+   "Flush+Flush",
+   "Flush and Flush"
+  ],
+  "sub_kind": "cache timing",
+  "depth": "mid"
+ },
+ {
+  "name": "Bernstein's AES cache-timing attack",
+  "aliases": [
+   "Bernstein AES attack",
+   "AES cache timing attack",
+   "Bernstein cache timing"
+  ],
+  "sub_kind": "cache timing",
+  "depth": "mid"
+ },
+ {
+  "name": "Prime+Scope",
+  "aliases": [
+   "Prime and Scope",
+   "PRIME+SCOPE"
+  ],
+  "sub_kind": "cache timing",
+  "depth": "deep"
+ },
+ {
+  "name": "SGAxe",
+  "aliases": [
+   "SGAxe attack",
+   "SGA-xe"
+  ],
+  "sub_kind": "cache timing",
+  "depth": "deep"
+ },
+ {
+  "name": "Spectre",
+  "aliases": [
+   "Spectre attack",
+   "Spectre v1",
+   "Spectre variant 1",
+   "Bounds check bypass"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "common"
+ },
+ {
+  "name": "Meltdown",
+  "aliases": [
+   "Meltdown attack",
+   "Rogue data cache load"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "common"
+ },
+ {
+  "name": "Foreshadow",
+  "aliases": [
+   "L1 Terminal Fault",
+   "L1TF",
+   "Foreshadow-NG"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "common"
+ },
+ {
+  "name": "ZombieLoad",
+  "aliases": [
+   "Zombieload",
+   "Microarchitectural Data Sampling"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "common"
+ },
+ {
+  "name": "RIDL",
+  "aliases": [
+   "Rogue In-flight Data Load",
+   "Rogue Inflight Data Load"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "common"
+ },
+ {
+  "name": "Fallout",
+  "aliases": [
+   "Fallout attack",
+   "Store-to-Leak Forwarding"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "common"
+ },
+ {
+  "name": "Downfall",
+  "aliases": [
+   "GDS",
+   "Gather Data Sampling",
+   "Downfall GDS"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "common"
+ },
+ {
+  "name": "CacheOut",
+  "aliases": [
+   "Cacheout",
+   "CacheOut attack",
+   "L1D eviction sampling"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "mid"
+ },
+ {
+  "name": "Lazy FP",
+  "aliases": [
+   "LazyFP",
+   "Lazy FPU state"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "mid"
+ },
+ {
+  "name": "Retbleed",
+  "aliases": [
+   "RetBleed",
+   "Return Bleed"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "mid"
+ },
+ {
+  "name": "CrossTalk",
+  "aliases": [
+   "SRBDS",
+   "Special Register Buffer Data Sampling"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "deep"
+ },
+ {
+  "name": "Spectre-STL",
+  "aliases": [
+   "Spectre STL",
+   "Speculative Store Bypass"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "deep"
+ },
+ {
+  "name": "Spoiler",
+  "aliases": [
+   "Spoiler attack",
+   "Store-to-load aliasing leak"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "deep"
+ },
+ {
+  "name": "SpectreRewind",
+  "aliases": [
+   "Spectre Rewind",
+   "SpectreRewind attack"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "deep"
+ },
+ {
+  "name": "NetSpectre",
+  "aliases": [
+   "Net Spectre",
+   "NetSpectre attack"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "deep"
+ },
+ {
+  "name": "PACMAN",
+  "aliases": [
+   "PAC MAN",
+   "PACMAN attack"
+  ],
+  "sub_kind": "transient execution",
+  "depth": "deep"
+ },
+ {
+  "name": "Spectre v2",
+  "aliases": [
+   "Spectre variant 2",
+   "Branch Target Injection",
+   "BTI"
+  ],
+  "sub_kind": "branch predictor",
+  "depth": "common"
+ },
+ {
+  "name": "BranchScope",
+  "aliases": [
+   "Branch Scope",
+   "BranchScope attack"
+  ],
+  "sub_kind": "branch predictor",
+  "depth": "mid"
+ },
+ {
+  "name": "Jump Over ASLR",
+  "aliases": [
+   "JOA",
+   "Jump over ASLR"
+  ],
+  "sub_kind": "branch predictor",
+  "depth": "mid"
+ },
+ {
+  "name": "SpectreRSB",
+  "aliases": [
+   "Spectre RSB",
+   "Spectre-RSB",
+   "Return stack buffer Spectre"
+  ],
+  "sub_kind": "branch predictor",
+  "depth": "deep"
+ },
+ {
+  "name": "Spectre-BHB",
+  "aliases": [
+   "Branch History Injection",
+   "Spectre BHB"
+  ],
+  "sub_kind": "branch predictor",
+  "depth": "deep"
+ },
+ {
+  "name": "Inception",
+  "aliases": [
+   "Inception attack",
+   "AMD Inception"
+  ],
+  "sub_kind": "branch predictor",
+  "depth": "deep"
+ },
+ {
+  "name": "PortSmash",
+  "aliases": [
+   "Port Smash",
+   "PortSmash attack"
+  ],
+  "sub_kind": "execution-unit contention",
+  "depth": "common"
+ },
+ {
+  "name": "SMoTher Spectre",
+  "aliases": [
+   "SMoTher",
+   "SMoTherSpectre",
+   "Smother Spectre"
+  ],
+  "sub_kind": "execution-unit contention",
+  "depth": "deep"
+ },
+ {
+  "name": "TLBleed",
+  "aliases": [
+   "TLB Bleed",
+   "TLB side channel"
+  ],
+  "sub_kind": "TLB and DRAM timing",
+  "depth": "common"
+ },
+ {
+  "name": "DRAMA",
+  "aliases": [
+   "DRAM Addressing attack",
+   "DRAM Address Leak"
+  ],
+  "sub_kind": "TLB and DRAM timing",
+  "depth": "common"
+ },
+ {
+  "name": "Differential power analysis",
+  "aliases": [
+   "DPA",
+   "Differential power analysis attack"
+  ],
+  "sub_kind": "power analysis",
+  "depth": "common"
+ },
+ {
+  "name": "Simple power analysis",
+  "aliases": [
+   "SPA",
+   "Simple Power Analysis"
+  ],
+  "sub_kind": "power analysis",
+  "depth": "mid"
+ },
+ {
+  "name": "Platypus",
+  "aliases": [
+   "PLATYPUS",
+   "Platypus attack"
+  ],
+  "sub_kind": "power analysis",
+  "depth": "mid"
+ },
+ {
+  "name": "Collide+Power",
+  "aliases": [
+   "Collide and Power",
+   "COLLIDE+POWER"
+  ],
+  "sub_kind": "power analysis",
+  "depth": "deep"
+ },
+ {
+  "name": "Hertzbleed",
+  "aliases": [
+   "Hertz bleed",
+   "Hertzbleed attack"
+  ],
+  "sub_kind": "power and frequency",
+  "depth": "common"
+ }
+]

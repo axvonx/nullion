@@ -6,62 +6,81 @@ Counts only rows that also mention: compression.
 
 ## lossless-compression-algorithm
 
-44 candidates; 8 with no evidence.
+50 candidates; 28 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| Huffman coding | 4 | 142 | 127 | 0.93 | off-by-one | counts | off-by-one | — |
-| Lempel-Ziv | 0 | 99 | 158 | 0.80 | npe | counts | off-by-one | — |
-| arithmetic coding | 0 | 103 | 101 | 0.79 | npe | counts | npe | — |
-| run-length encoding | 2 | 26 | 78 | 0.74 | npe | counts | off-by-one | — |
-| LZ77 | 1 | 32 | 75 | 0.72 | npe | counts | npe | — |
-| Burrows-Wheeler transform | 0 | 39 | 117 | 0.72 | npe | counts | npe | — |
-| DEFLATE | 10 | 10 | 31 | 0.70 | npe | counts | off-by-one | — |
-| LZ4 | 10 | 9 | 9 | 0.59 | npe | counts | npe | — |
-| LZW | 0 | 58 | 15 | 0.59 | womm | pin | — | — |
-| LZ78 | 0 | 17 | 26 | 0.53 | leak | counts | leak | — |
-| PPM | 0 | 28 | 15 | 0.52 | leak | counts | leak | — |
-| LZMA | 4 | 4 | 10 | 0.48 | leak | counts | npe | — |
-| asymmetric numeral systems | 0 | 9 | 25 | 0.47 | leak | counts | race | — |
-| bzip2 | 5 | 2 | 14 | 0.47 | leak | counts | npe | — |
-| LZO | 13 | 3 | 1 | 0.38 | leak | counts | leak | — |
-| Golomb coding | 0 | 10 | 6 | 0.37 | leak | counts | leak | — |
-| LZSS | 0 | 16 | 3 | 0.36 | leak | counts | leak | — |
-| Zstandard | 1 | 2 | 9 | 0.35 | npe | judge | npe | — |
-| Brotli | 0 | 3 | 5 | 0.27 | npe | judge | npe | — |
-| LZMA2 | 3 | 0 | 4 | 0.25 | race | judge | race | — |
-| adaptive Huffman coding | 0 | 2 | 4 | 0.23 | heisenbug | judge | heisenbug | — |
-| Tunstall coding | 0 | 2 | 3 | 0.21 | bitflip | pin | — | — |
-| range coding | 0 | 0 | 8 | 0.18 | leak | judge | leak | — |
-| dynamic Markov compression | 0 | 2 | 1 | 0.15 | heisenbug | judge | heisenbug | — |
-| PAQ | 0 | 0 | 5 | 0.15 | race | judge | race | — |
-| ZPAQ | 0 | 0 | 3 | 0.12 | heisenbug | judge | heisenbug | — |
-| cmix | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
-| LZP | 0 | 1 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
-| move-to-front transform | 0 | 1 | 0 | 0.06 | leak | judge | leak | — |
-| Snappy | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
-| Shannon-Fano coding | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
-| LZFSE | 0 | 0 | 1 | 0.06 | race | judge | race | — |
-| PPMd | 0 | 0 | 1 | 0.06 | race | judge | race | — |
-| Zopfli | 0 | 0 | 1 | 0.06 | race | judge | race | — |
-| LZF | 1 | 0 | 0 | 0.06 | race | judge | race | — |
-| LZ4HC | 1 | 0 | 0 | 0.06 | race | judge | race | — |
-| Elias gamma coding ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| LZX ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| LZJB ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| LZRW ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| QuickLZ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FastLZ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| LZHAM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Lizard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Re-Pair | 0 | 6 | 12 | 0.80 | npe | counts | leak | — |
+| Shorten (codec) ⚠ counts said npe | 0 | 6 | 127 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| Lossless JPEG | 0 | 5 | 8 | 0.71 | race | judge | race | — |
+| Context tree weighting | 0 | 3 | 7 | 0.61 | leak | judge | leak | — |
+| Grammar-based code | 0 | 5 | 2 | 0.54 | race | judge | race | — |
+| FLAC | 0 | 1 | 8 | 0.49 | race | judge | race | — |
+| Exponential-Golomb coding | 0 | 3 | 2 | 0.46 | leak | judge | leak | — |
+| Byte-pair encoding | 0 | 0 | 59 | 0.40 | leak | counts | npe | — |
+| JBIG | 0 | 8 | 0 | 0.40 | race | judge | race | — |
+| Fibonacci coding | 0 | 1 | 4 | 0.39 | npe | judge | npe | — |
+| Context mixing | 0 | 1 | 3 | 0.36 | leak | judge | leak | — |
+| FELICS | 0 | 2 | 1 | 0.33 | heisenbug | judge | heisenbug | — |
+| Shannon coding | 0 | 0 | 4 | 0.25 | leak | judge | leak | — |
+| Unary coding | 0 | 1 | 1 | 0.25 | npe | judge | npe | — |
+| Audio Lossless Coding | 0 | 2 | 0 | 0.23 | heisenbug | judge | heisenbug | — |
+| Sequitur algorithm | 0 | 1 | 0 | 0.14 | race | judge | race | — |
+| Huffyuv | 0 | 1 | 0 | 0.14 | race | judge | race | — |
+| Free Lossless Image Format | 0 | 1 | 0 | 0.14 | heisenbug | judge | heisenbug | — |
+| Microsoft Point-to-Point Compression | 0 | 1 | 0 | 0.14 | race | judge | race | — |
+| Lempel–Ziv–Stac | 0 | 1 | 0 | 0.14 | heisenbug | judge | heisenbug | — |
+| Elias omega coding | 0 | 0 | 1 | 0.11 | heisenbug | judge | heisenbug | — |
+| FFV1 | 0 | 0 | 1 | 0.11 | heisenbug | judge | heisenbug | — |
+| WavPack | 0 | 0 | 1 | 0.11 | race | judge | race | — |
+| Dictionary coder ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Modified Huffman coding ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Shannon–Fano–Elias coding ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Elias delta coding ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Negafibonacci coding ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Levenshtein coding ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Even–Rodeh coding ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PackBits ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Apple Lossless Audio Codec ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Monkey's Audio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OptimFROG ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lossless Transform Audio Compression ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Meridian Lossless Packing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dolby TrueHD ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DTS-HD Master Audio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MSU Lossless Video Codec ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lagarith ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ut Video Codec Suite ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| QOI (image format) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| AZ64 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Binary Ordered Compression for Unicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Algorithm BSTW ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LZWL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| YULS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 842 (compression algorithm) ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Modulo-N code ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Package-merge algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Shorten (codec) (counts said npe, now heisenbug)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: adaptive huffman coding, arithmetic coding, asymmetric numeral systems, brotli, burrows-wheeler transform, bzip2, cabac, canonical huffman coding, cmix, deflate, delta encoding, dynamic markov compression, elias gamma coding, fastlz, finite state entropy, golomb coding, huffman coding, lempel-ziv, lizard, lz4, lz4hc, lz77, lz78, lzf, lzfse, lzham, lzjb, lzma, lzma2, lzo, lzp, lzrw, lzss, lzw, lzx, move-to-front transform, paq, ppm, ppmd, quicklz, range coding, rice coding, run-length encoding, shannon-fano coding, snappy, tunstall coding, zopfli, zpaq, zstandard
 
+## Re-source report
 
-## Precision sample
+2026-11-30 06:22 UTC, scripts/bank/resource.py (pipeline v1, 05bdfb8+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+- Answers: 49 -> 97 (48 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 62): 36 -> 54 playable. Still missed (no source names them; add by hand if they belong): LZ-End, Burrows-Wheeler coding, bijective BWT, CTW, lossless WebP, JPEG-LS, TTA, CALIC.
+- Precision on added answers: 10/10 members.
+- Sources added to the plan: Category:Data compression, Category:Entropy coding, Category:Lossless compression algorithms; scope Main sources written: Data compression, Lossless compression algorithms, Entropy coding.
+- Cost: 7 calls, 39,389 tokens in, 43,498 out; 161 s wall (scope 21s, memory 47s, sources 2s, pipeline 57s, names 21s, precision 13s).
+
+### Added, by tier
+
+- **Off-by-one** (1): Dictionary coder
+- **Null pointer exception** (3): FLAC, Unary coding, PackBits
+- **Memory leak** (9): Monkey's Audio, WavPack, Byte-pair encoding, Modified Huffman coding, Shannon coding, Elias delta coding, Exponential-Golomb coding, Context mixing, 842 (compression algorithm)
+- **Race condition** (15): Dolby TrueHD, DTS-HD Master Audio, Meridian Lossless Packing, OptimFROG, FLIF, QOI, Shannon–Fano–Elias coding, Fibonacci coding, Grammar-based code, Sequitur algorithm, Lossless JPEG, JBIG, Apple Lossless Audio Codec, Huffyuv, Microsoft Point-to-Point Compression
+- **Heisenbug** (20): Shorten, Lossless Transform Audio Compression, Levenshtein coding, Re-Pair, Elias omega coding, Negafibonacci coding, Even–Rodeh coding, FELICS, FFV1, Audio Lossless Coding, MSU Lossless Video Codec, Lagarith, Ut Video Codec Suite, AZ64, Binary Ordered Compression for Unicode, Algorithm BSTW, LZWL, YULS, Modulo-N code, Package-merge algorithm

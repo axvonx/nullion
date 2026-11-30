@@ -13,5 +13,47 @@
  ],
  "context": [
   "cipher"
- ]
+ ],
+ "wiki": [
+  "Category:Block ciphers"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Block_cipher.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "Block cipher": [
+   "refs/wikipedia-lists/Block_cipher.links.txt"
+  ],
+  "torvalds/linux/crypto": [
+   "torvalds/linux/crypto"
+  ],
+  "Block ciphers": [
+   "Category:Block ciphers"
+  ]
+ },
+ "covers": {
+  "Feistel ciphers": [
+   "Category:Block ciphers",
+   "refs/wikipedia-lists/Block_cipher.links.txt"
+  ],
+  "substitution-permutation ciphers": [
+   "Category:Block ciphers",
+   "torvalds/linux/crypto"
+  ],
+  "ARX ciphers (add, rotate, XOR, no lookup tables)": [
+   "Category:Block ciphers",
+   "refs/wikipedia-lists/Block_cipher.links.txt"
+  ],
+  "standardized national and regional ciphers": [
+   "openssl/openssl/crypto",
+   "torvalds/linux/crypto"
+  ],
+  "historical and research designs": [
+   "Category:Block ciphers"
+  ]
+ }
 }

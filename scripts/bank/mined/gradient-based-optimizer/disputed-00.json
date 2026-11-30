@@ -1,0 +1,57 @@
+[
+ {
+  "name": "ACProp",
+  "a": null,
+  "b": {
+   "name": "ACProp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_acprop (google-deepmind/optax/optax/contrib (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nonlinear conjugate gradient method",
+  "a": null,
+  "b": {
+   "name": "Nonlinear conjugate gradient method",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nonlinear conjugate gradient method (Wikipedia Category:Gradient methods (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Proximal gradient method",
+  "a": null,
+  "b": {
+   "name": "Proximal gradient method",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Proximal gradient method (Wikipedia Category:Gradient methods (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Landweber iteration",
+  "a": null,
+  "b": {
+   "name": "Landweber iteration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Landweber iteration (Wikipedia Category:Gradient methods (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Frank–Wolfe algorithm",
+  "a": null,
+  "b": {
+   "name": "Frank–Wolfe algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Frank–Wolfe algorithm (Wikipedia Category:Gradient methods (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

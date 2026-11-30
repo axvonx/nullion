@@ -1,0 +1,158 @@
+{
+ "id": "cpu-side-channel-attack",
+ "done": [
+  "baseline",
+  "scope",
+  "memory",
+  "sources",
+  "pipeline",
+  "promote",
+  "names",
+  "recall",
+  "precision",
+  "report"
+ ],
+ "times": {
+  "baseline": 0.040808916091918945,
+  "scope": 18.859533071517944,
+  "memory": 46.22429299354553,
+  "sources": 1.8824512958526611,
+  "pipeline": 26.626615047454834,
+  "promote": 0.5883662700653076,
+  "names": 11.557773113250732,
+  "recall": 0.002788066864013672,
+  "precision": 5.024380922317505,
+  "report": 0.0033822059631347656
+ },
+ "before": [
+  "Spectre",
+  "Meltdown",
+  "Spectre-PHT",
+  "L1 Terminal Fault",
+  "Flush+Reload",
+  "Rowhammer",
+  "Timing attack",
+  "Power analysis",
+  "ZombieLoad",
+  "Spectre v1",
+  "Spectre v2",
+  "PACMAN",
+  "Special Register Buffer Data Sampling",
+  "Speculative Return Stack Overflow",
+  "VMSCAPE",
+  "Augury",
+  "SWAPGS attack",
+  "SMoTherSpectre",
+  "Branch Privilege Injection",
+  "Training Solo",
+  "Phantom",
+  "Prime+Abort",
+  "ret2spec",
+  "MeltdownPrime",
+  "SpectrePrime",
+  "Prime+Probe",
+  "Plundervolt",
+  "Acoustic cryptanalysis",
+  "Electromagnetic attack",
+  "GhostRace",
+  "Gather Data Sampling",
+  "TSX Async Abort",
+  "Processor MMIO Stale Data",
+  "Register File Data Sampling",
+  "Indirect Target Selection",
+  "RIDL",
+  "Fallout",
+  "CacheOut",
+  "SGAxe",
+  "Load Value Injection",
+  "Branch History Injection",
+  "Retbleed",
+  "SpectreRSB",
+  "BranchScope",
+  "Flush+Flush",
+  "Evict+Reload",
+  "Evict+Time",
+  "Hertzbleed",
+  "Zenbleed",
+  "GoFetch",
+  "NetSpectre",
+  "TLBleed",
+  "PortSmash",
+  "PLATYPUS",
+  "Spectre v4",
+  "Branch target injection",
+  "Bounds check bypass",
+  "Microarchitectural Data Sampling",
+  "Collide+Power"
+ ],
+ "mark": {
+  "source-audit.log": 3202,
+  "search-names.log": 1600,
+  "aliases.log": 751,
+  "discover.log": 1498
+ },
+ "started": "2026-11-30T06:23:53+00:00",
+ "pipeline": 1,
+ "commit": "05bdfb8+dirty",
+ "scope": "drafted (anchored; the owner may veto)",
+ "recall_before": {
+  "hit": 31,
+  "of": 38,
+  "misses": [
+   "Bernstein's AES cache-timing attack",
+   "Prime+Scope",
+   "Lazy FP",
+   "Spoiler",
+   "SpectreRewind",
+   "Jump Over ASLR",
+   "DRAMA"
+  ],
+  "probe": "memory"
+ },
+ "main_written": [
+  "Side-channel attacks",
+  "torvalds/linux/Documentation/admin-guide/hw-vuln",
+  "Transient execution CPU vulnerabilities"
+ ],
+ "sources": {
+  "added": [
+   "Category:Side-channel attacks",
+   "Category:Transient execution CPU vulnerabilities"
+  ],
+  "notes": [],
+  "yield": {
+   "Category:Side-channel attacks": 14,
+   "Category:Transient execution CPU vulnerabilities": 5,
+   "torvalds/linux/Documentation/admin-guide/hw-vuln": 7
+  },
+  "rejected": [
+   "local refs/wikipedia-lists/Transient_execution_CPU_vulnerability.json (shared 15)"
+  ],
+  "gaps": 7
+ },
+ "pipeline_reset": true,
+ "added": [
+  "Lazy FP",
+  "Spoiler",
+  "cross-thread-rsb"
+ ],
+ "recall_after": {
+  "hit": 33,
+  "of": 38,
+  "misses": [
+   "Bernstein's AES cache-timing attack",
+   "Prime+Scope",
+   "SpectreRewind",
+   "Jump Over ASLR",
+   "DRAMA"
+  ]
+ },
+ "precision": {
+  "members": 3,
+  "of": 3,
+  "flagged": [],
+  "tier_off": []
+ },
+ "summary": "59 -> 62 answers; recall 31->33/38; precision 3/3; 7 calls, 27k in / 21k out; 111s",
+ "finished": "2026-11-30T06:25:43+00:00"
+}

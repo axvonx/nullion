@@ -1,119 +1,390 @@
 {
  "block-cipher": [
   {
-   "name": "AES",
-   "aliases": [
-    "Rijndael",
-    "Advanced Encryption Standard"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Anubis",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ARIA",
-   "aliases": [
-    "aria_generic"
-   ],
-   "judge": "race"
-  },
-  {
    "name": "Blowfish",
-   "aliases": [
-    "blowfish_common",
-    "blowfish_generic"
-   ],
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
    "name": "Camellia",
-   "aliases": [
-    "camellia_generic"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "CAST-128",
-   "aliases": [
-    "CAST5",
-    "cast5_generic"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "CAST-256",
-   "aliases": [
-    "CAST6",
-    "cast6_generic"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "DES",
-   "aliases": [
-    "Data Encryption Standard",
-    "des_generic"
-   ],
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
-   "name": "IDEA",
-   "aliases": [
-    "International Data Encryption Algorithm"
-   ],
+   "name": "Serpent",
+   "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "KHAZAD",
+   "name": "IDEA",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Skipjack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Speck",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Simon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Khufu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Khafre",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "RC2",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "RC5",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "SEED",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Serpent",
+   "name": "GOST 28147-89",
    "aliases": [
-    "serpent_generic"
+    "GOST"
    ],
    "judge": "leak"
   },
   {
    "name": "SM4",
-   "aliases": [
-    "sm4_generic"
-   ],
+   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "TEA",
-   "aliases": [
-    "Tiny Encryption Algorithm"
-   ],
-   "judge": "npe"
+   "name": "ARIA",
+   "aliases": [],
+   "judge": "race"
   },
   {
-   "name": "Twofish",
+   "name": "LEA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kalyna",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PRINCE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QARMA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Akelarre",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Anubis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeeLoq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MULTI2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ICE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IDEA NXT",
    "aliases": [
-    "twofish_common",
-    "twofish_generic"
+    "FOX"
    ],
-   "judge": "npe"
+   "judge": "race"
+  },
+  {
+   "name": "Secure and Fast Encryption Routine",
+   "aliases": [
+    "SAFER"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cellular Message Encryption Algorithm",
+   "aliases": [
+    "CMEA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BATON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BEAR and LION",
+   "aliases": [
+    "BEAR",
+    "LION"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BaseKing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BassOmatic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIKS-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIPHERUNICORN-A",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIPHERUNICORN-E",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COCONUT98",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CS-Cipher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chiasmus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cobra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cryptomeria",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DFC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EnRUPT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FEA-M",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FROG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GDES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grand Cru",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KN-Cipher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOKI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ladder-DES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lucifer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M6",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MARS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MESH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MMB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacGuffin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Madryga",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mercy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MultiSwap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NUSH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New Data Seal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NewDES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nimbus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PC1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red Pike",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAVILLE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SC2000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHACAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHARK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SXAL/MBAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spectr-H64",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Square",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Treyfer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zodiac",
+   "aliases": [],
+   "judge": "heisenbug"
   }
  ]
 }

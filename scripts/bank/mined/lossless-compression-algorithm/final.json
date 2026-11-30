@@ -1,247 +1,462 @@
 {
  "lossless-compression-algorithm": [
   {
-   "name": "Burrows-Wheeler transform",
-   "aliases": [
-    "bwt"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Lempel-Ziv",
+   "name": "Dictionary coder",
    "aliases": [],
    "judge": "off-by-one"
   },
   {
-   "name": "Huffman coding",
+   "name": "Byte-pair encoding",
    "aliases": [
-    "Huffman"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "arithmetic coding",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "DEFLATE",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "LZ77",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "LZ78",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "LZW",
-   "aliases": [],
-   "pin": "womm"
-  },
-  {
-   "name": "LZSS",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "LZMA",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "LZ4",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Snappy",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Zstandard",
-   "aliases": [
-    "zstd"
+    "BPE"
    ],
    "judge": "npe"
   },
   {
-   "name": "Brotli",
+   "name": "Modified Huffman coding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shannon coding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shannon–Fano–Elias coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elias delta coding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Elias omega coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exponential-Golomb coding",
+   "aliases": [
+    "Exp-Golomb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fibonacci coding",
    "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "bzip2",
+   "name": "Negafibonacci coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Levenshtein coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Even–Rodeh coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unary coding",
    "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "PPM",
+   "name": "Context tree weighting",
    "aliases": [
-    "prediction by partial matching"
+    "CTW"
    ],
    "judge": "leak"
   },
   {
-   "name": "PAQ",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "range coding",
+   "name": "Context mixing",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "asymmetric numeral systems",
-   "aliases": [
-    "ANS",
-    "rANS",
-    "tANS"
-   ],
+   "name": "Grammar-based code",
+   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Shannon-Fano coding",
+   "name": "Sequitur algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Re-Pair",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "run-length encoding",
-   "aliases": [
-    "RLE"
-   ],
-   "judge": "off-by-one"
+   "name": "PackBits",
+   "aliases": [],
+   "judge": "npe"
   },
   {
-   "name": "Golomb coding",
+   "name": "Lossless JPEG",
    "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JBIG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FELICS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FFV1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Lossless Audio Codec",
+   "aliases": [
+    "ALAC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Monkey's Audio",
+   "aliases": [
+    "APE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WavPack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Audio Lossless Coding",
+   "aliases": [
+    "MPEG-4 ALS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shorten (codec)",
+   "aliases": [
+    "Shorten"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OptimFROG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lossless Transform Audio Compression",
+   "aliases": [
+    "LTAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meridian Lossless Packing",
+   "aliases": [
+    "MLP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dolby TrueHD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DTS-HD Master Audio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSU Lossless Video Codec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Huffyuv",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lagarith",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ut Video Codec Suite",
+   "aliases": [
+    "Ut Video"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Free Lossless Image Format",
+   "aliases": [
+    "FLIF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QOI (image format)",
+   "aliases": [
+    "QOI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AZ64",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Binary Ordered Compression for Unicode",
+   "aliases": [
+    "BOCU"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Point-to-Point Compression",
+   "aliases": [
+    "MPPC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Algorithm BSTW",
+   "aliases": [
+    "BSTW"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LZWL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YULS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "842 (compression algorithm)",
+   "aliases": [
+    "842"
+   ],
    "judge": "leak"
   },
   {
-   "name": "Elias gamma coding",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "LZO",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "LZF",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "LZFSE",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "LZX",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "LZJB",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "LZRW",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LZP",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LZMA2",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "PPMd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "QuickLZ",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FastLZ",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LZHAM",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Zopfli",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "move-to-front transform",
+   "name": "Lempel–Ziv–Stac",
    "aliases": [
-    "MTF"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Tunstall coding",
-   "aliases": [],
-   "pin": "bitflip"
-  },
-  {
-   "name": "adaptive Huffman coding",
-   "aliases": [
-    "Vitter algorithm",
-    "FGK"
+    "LZS"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "dynamic Markov compression",
-   "aliases": [
-    "DMC"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ZPAQ",
+   "name": "Modulo-N code",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "cmix",
+   "name": "Package-merge algorithm",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LZ4HC",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Lizard",
-   "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {
+   "Canonical Huffman coding": [
+    "Canonical Huffman code"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Huffman coding",
+    "b": "Canonical Huffman code",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Huffman coding",
+    "b": "Modified Huffman coding",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LZW",
+    "b": "Lempel–Ziv–Stac",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lempel-Ziv",
+    "b": "Lempel–Ziv–Stac",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LZ77",
+    "b": "Lempel–Ziv–Stac",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LZ4",
+    "b": "842 (compression algorithm)",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LZ78",
+    "b": "Lempel–Ziv–Stac",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "adaptive Huffman coding",
+    "b": "Modified Huffman coding",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Delta encoding",
+    "b": "Elias delta coding",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Delta encoding",
+    "b": "Lossless Transform Audio Compression",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Canonical Huffman coding",
+    "b": "Canonical Huffman code",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Canonical Huffman coding",
+    "b": "Modified Huffman coding",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LZSS",
+    "b": "Lempel–Ziv–Stac",
+    "score": 1.47,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Shannon-Fano coding",
+    "b": "Shannon coding",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Shannon-Fano coding",
+    "b": "Shannon–Fano–Elias coding",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Golomb coding",
+    "b": "Exponential-Golomb coding",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Elias gamma coding",
+    "b": "Elias delta coding",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Elias gamma coding",
+    "b": "Elias omega coding",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LZO",
+    "b": "Lempel–Ziv–Stac",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shannon coding",
+    "b": "Shannon–Fano–Elias coding",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Elias delta coding",
+    "b": "Elias omega coding",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fibonacci coding",
+    "b": "Negafibonacci coding",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Lossless Audio Codec",
+    "b": "Lossless Transform Audio Compression",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "lossless-compression-algorithm": [
    "compression"

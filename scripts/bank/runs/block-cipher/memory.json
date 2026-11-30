@@ -1,0 +1,513 @@
+{
+ "subkinds": [
+  {
+   "name": "Feistel ciphers",
+   "answers": [
+    {
+     "name": "DES",
+     "aliases": [
+      "Data Encryption Standard",
+      "DEA"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Blowfish",
+     "aliases": [
+      "Blow Fish"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Skipjack",
+     "aliases": [
+      "SKIPJACK"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CAST-128",
+     "aliases": [
+      "CAST5",
+      "CAST-5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MISTY1",
+     "aliases": [
+      "MISTY"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FEAL",
+     "aliases": [
+      "FEAL-N",
+      "FEAL cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TEA",
+     "aliases": [
+      "Tiny Encryption Algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XTEA",
+     "aliases": [
+      "Extended TEA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XXTEA",
+     "aliases": [
+      "Corrected Block TEA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Khufu",
+     "aliases": [
+      "Khufu cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LOKI91",
+     "aliases": [
+      "LOKI-91"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Block ciphers",
+     "why": "Wikipedia category listing block cipher articles"
+    },
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/des",
+     "why": "DES reference implementation directory"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Block_cipher.json",
+     "why": "harvested block cipher list from Wikipedia"
+    }
+   ]
+  },
+  {
+   "name": "substitution-permutation ciphers",
+   "answers": [
+    {
+     "name": "AES",
+     "aliases": [
+      "Rijndael",
+      "Advanced Encryption Standard"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Serpent",
+     "aliases": [
+      "Serpent cipher"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PRESENT",
+     "aliases": [
+      "PRESENT cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kuznyechik",
+     "aliases": [
+      "Kuznechik",
+      "GOST R 34.12-2015"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Anubis",
+     "aliases": [
+      "Anubis cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SAFER",
+     "aliases": [
+      "SAFER K-64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SKINNY",
+     "aliases": [
+      "SKINNY cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Khazad",
+     "aliases": [
+      "KHAZAD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Square",
+     "aliases": [
+      "Square cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Piccolo",
+     "aliases": [
+      "Piccolo cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LBlock",
+     "aliases": [
+      "L-Block"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/aes",
+     "why": "AES implementation directory"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "crypto",
+     "why": "kernel crypto directory with generic SPN cipher files"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Block ciphers",
+     "why": "Wikipedia category listing block cipher articles"
+    }
+   ]
+  },
+  {
+   "name": "ARX ciphers",
+   "answers": [
+    {
+     "name": "RC5",
+     "aliases": [
+      "RC5 cipher",
+      "Rivest Cipher 5"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Speck",
+     "aliases": [
+      "SPECK cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Simon",
+     "aliases": [
+      "SIMON cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RC6",
+     "aliases": [
+      "RC6 cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Threefish",
+     "aliases": [
+      "Threefish cipher"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/rc5",
+     "why": "RC5 implementation directory"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Block ciphers",
+     "why": "Wikipedia category listing block cipher articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Block_cipher.json",
+     "why": "harvested block cipher list from Wikipedia"
+    }
+   ]
+  },
+  {
+   "name": "standardized national and regional ciphers",
+   "answers": [
+    {
+     "name": "Camellia",
+     "aliases": [
+      "Camellia cipher"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SEED",
+     "aliases": [
+      "SEED cipher",
+      "KISA SEED"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ARIA",
+     "aliases": [
+      "ARIA cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SM4",
+     "aliases": [
+      "SMS4",
+      "GB/T 32907"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GOST 28147-89",
+     "aliases": [
+      "GOST 28147",
+      "Gost89"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HIGHT",
+     "aliases": [
+      "HIGHT cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LEA",
+     "aliases": [
+      "LEA cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kalyna",
+     "aliases": [
+      "DSTU 7624"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CLEFIA",
+     "aliases": [
+      "CLEFIA cipher"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/camellia",
+     "why": "Camellia implementation directory"
+    },
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/aria",
+     "why": "ARIA implementation directory"
+    },
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/seed",
+     "why": "SEED implementation directory"
+    }
+   ]
+  },
+  {
+   "name": "historical and research designs",
+   "answers": [
+    {
+     "name": "Twofish",
+     "aliases": [
+      "Twofish cipher"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IDEA",
+     "aliases": [
+      "International Data Encryption Algorithm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RC2",
+     "aliases": [
+      "RC2 cipher",
+      "ARC2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lucifer",
+     "aliases": [
+      "Lucifer cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MARS",
+     "aliases": [
+      "MARS cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hasty Pudding",
+     "aliases": [
+      "Hasty Pudding Cipher",
+      "HPC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NOEKEON",
+     "aliases": [
+      "Noekeon cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KATAN",
+     "aliases": [
+      "KATAN cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CAST-256",
+     "aliases": [
+      "CAST6",
+      "CAST-6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Crypton",
+     "aliases": [
+      "Crypton cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "E2",
+     "aliases": [
+      "E2 cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shacal",
+     "aliases": [
+      "SHACAL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FROG",
+     "aliases": [
+      "FROG cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DEAL",
+     "aliases": [
+      "DEAL cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LOKI97",
+     "aliases": [
+      "LOKI-97"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magenta",
+     "aliases": [
+      "Magenta cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SHARK",
+     "aliases": [
+      "SHARK cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hierocrypt",
+     "aliases": [
+      "Hierocrypt-3"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/idea",
+     "why": "IDEA implementation directory"
+    },
+    {
+     "kind": "github",
+     "ref": "openssl/openssl",
+     "path": "crypto/rc2",
+     "why": "RC2 implementation directory"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Block ciphers",
+     "why": "Wikipedia category listing block cipher articles"
+    }
+   ]
+  }
+ ]
+}

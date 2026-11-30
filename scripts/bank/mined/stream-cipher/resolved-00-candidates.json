@@ -1,0 +1,23 @@
+{
+ "stream-cipher": [
+  {
+   "name": "Grain 128a",
+   "aliases": [],
+   "judge": "leak",
+   "why": "eSTREAM-era hardware-oriented keystream cipher"
+  },
+  {
+   "name": "Schlüsselgerät 41",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Teleprinter stream cipher machine, WWII German"
+  },
+  {
+   "name": "TRBDK3 YAEA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unverified name from category listing"
+  }
+ ]
+}

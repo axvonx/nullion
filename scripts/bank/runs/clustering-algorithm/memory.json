@@ -1,0 +1,667 @@
+{
+ "subkinds": [
+  {
+   "name": "Partitioning",
+   "answers": [
+    {
+     "name": "k-means",
+     "aliases": [
+      "kmeans",
+      "k-means clustering",
+      "Lloyd's algorithm",
+      "Lloyd"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "k-medoids",
+     "aliases": [
+      "k medoids",
+      "kmedoids",
+      "PAM",
+      "partitioning around medoids"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CLARANS",
+     "aliases": [
+      "clarans",
+      "Clustering Large Applications based on RANdomized Search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fuzzy c-means",
+     "aliases": [
+      "FCM",
+      "fuzzy k-means",
+      "soft k-means"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PAM",
+     "aliases": [
+      "partitioning around medoids",
+      "pam clustering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "k-modes",
+     "aliases": [
+      "kmodes",
+      "k modes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bisecting k-means",
+     "aliases": [
+      "bisecting kmeans",
+      "bisect k-means"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gustafson-Kessel",
+     "aliases": [
+      "Gustafson Kessel",
+      "GK clustering",
+      "GK algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kernel k-means",
+     "aliases": [
+      "kernel kmeans",
+      "kernelized k-means"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "X-means",
+     "aliases": [
+      "x-means",
+      "xmeans"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "G-means",
+     "aliases": [
+      "g-means",
+      "gmeans"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Linde-Buzo-Gray",
+     "aliases": [
+      "LBG",
+      "LBG algorithm",
+      "Linde Buzo Gray"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scikit-learn/scikit-learn",
+     "path": "sklearn/cluster",
+     "why": "scikit-learn cluster implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cluster analysis",
+     "why": "cluster analysis articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "why": "algorithm list including clustering entries"
+    }
+   ]
+  },
+  {
+   "name": "Hierarchical",
+   "answers": [
+    {
+     "name": "hierarchical clustering",
+     "aliases": [
+      "hierarchical cluster analysis",
+      "HCA",
+      "hierarchical agglomerative clustering"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "agglomerative clustering",
+     "aliases": [
+      "agglomerative hierarchical clustering",
+      "AGNES",
+      "bottom-up clustering"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Ward's method",
+     "aliases": [
+      "Ward method",
+      "Ward linkage",
+      "Ward's minimum variance"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BIRCH",
+     "aliases": [
+      "birch clustering",
+      "Balanced Iterative Reducing and Clustering using Hierarchies"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "single-linkage clustering",
+     "aliases": [
+      "single linkage",
+      "nearest neighbour clustering",
+      "SLINK-style single linkage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "complete-linkage clustering",
+     "aliases": [
+      "complete linkage",
+      "furthest neighbour clustering",
+      "maximum linkage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UPGMA",
+     "aliases": [
+      "unweighted pair group method with arithmetic mean",
+      "average linkage clustering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CURE",
+     "aliases": [
+      "cure clustering",
+      "Clustering Using REpresentatives"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chameleon",
+     "aliases": [
+      "chameleon clustering",
+      "Chameleon algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SLINK",
+     "aliases": [
+      "sibson linkage",
+      "SLINK algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CLINK",
+     "aliases": [
+      "complete linkage CLINK",
+      "defays CLINK"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scikit-learn/scikit-learn",
+     "path": "sklearn/cluster",
+     "why": "scikit-learn agglomerative and BIRCH code"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cluster analysis",
+     "why": "cluster analysis articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "why": "algorithm list including hierarchical entries"
+    }
+   ]
+  },
+  {
+   "name": "Density-based",
+   "answers": [
+    {
+     "name": "DBSCAN",
+     "aliases": [
+      "dbscan clustering",
+      "density-based spatial clustering of applications with noise"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "OPTICS",
+     "aliases": [
+      "optics clustering",
+      "Ordering Points To Identify the Clustering Structure"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HDBSCAN",
+     "aliases": [
+      "hdbscan clustering",
+      "hierarchical DBSCAN"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DENCLUE",
+     "aliases": [
+      "denclue clustering",
+      "DENsity-based CLUstEring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OPTICS-xi",
+     "aliases": [
+      "OPTICS xi",
+      "xi clustering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DBSCAN++",
+     "aliases": [
+      "DBSCAN plus plus",
+      "dbscan pp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GDBSCAN",
+     "aliases": [
+      "generalized DBSCAN",
+      "generalised DBSCAN"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scikit-learn/scikit-learn",
+     "path": "sklearn/cluster",
+     "why": "scikit-learn density clustering code"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cluster analysis",
+     "why": "cluster analysis articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "why": "algorithm list including density entries"
+    }
+   ]
+  },
+  {
+   "name": "Mode-seeking and exemplar-based",
+   "answers": [
+    {
+     "name": "Mean Shift",
+     "aliases": [
+      "mean-shift",
+      "meanshift",
+      "mean shift clustering"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Affinity Propagation",
+     "aliases": [
+      "affinity propagation clustering",
+      "AP clustering"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Quick Shift",
+     "aliases": [
+      "quickshift",
+      "quick-shift"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Medoid shift",
+     "aliases": [
+      "medoidshift",
+      "medoid-shift"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scikit-learn/scikit-learn",
+     "path": "sklearn/cluster",
+     "why": "scikit-learn mean shift and affinity propagation code"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cluster analysis",
+     "why": "cluster analysis articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "why": "algorithm list including clustering entries"
+    }
+   ]
+  },
+  {
+   "name": "Model-based",
+   "answers": [
+    {
+     "name": "Gaussian mixture model",
+     "aliases": [
+      "Gaussian mixture models",
+      "GMM",
+      "gaussian mixture clustering"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "latent class analysis",
+     "aliases": [
+      "latent class clustering",
+      "LCA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dirichlet process mixture",
+     "aliases": [
+      "Dirichlet process mixture model",
+      "DPMM",
+      "Dirichlet process clustering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "COBWEB",
+     "aliases": [
+      "cobweb clustering",
+      "COBWEB concept clustering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AutoClass",
+     "aliases": [
+      "autoclass clustering",
+      "AutoClass Bayesian clustering"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scikit-learn/scikit-learn",
+     "path": "sklearn/mixture",
+     "why": "scikit-learn mixture model implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cluster analysis",
+     "why": "cluster analysis articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "why": "algorithm list including model-based entries"
+    }
+   ]
+  },
+  {
+   "name": "Grid and subspace",
+   "answers": [
+    {
+     "name": "CLIQUE",
+     "aliases": [
+      "clique clustering",
+      "CLustering In QUEst"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "STING",
+     "aliases": [
+      "sting clustering",
+      "STatistical INformation Grid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WaveCluster",
+     "aliases": [
+      "wave cluster",
+      "wavecluster algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PROCLUS",
+     "aliases": [
+      "proclus clustering",
+      "PROjected CLUStering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MAFIA",
+     "aliases": [
+      "mafia clustering",
+      "Merging Adaptive Finite Intervals"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ENCLUS",
+     "aliases": [
+      "enclus clustering",
+      "entropy-based subspace clustering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DOC",
+     "aliases": [
+      "doc clustering",
+      "Density-based Optimal projective Clustering"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cluster analysis",
+     "why": "cluster analysis articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "why": "algorithm list including clustering entries"
+    }
+   ]
+  },
+  {
+   "name": "Spectral and graph-similarity",
+   "answers": [
+    {
+     "name": "spectral clustering",
+     "aliases": [
+      "spectral cluster analysis",
+      "graph spectral clustering"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Markov clustering",
+     "aliases": [
+      "MCL",
+      "MCL clustering",
+      "Markov cluster algorithm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "normalized cut",
+     "aliases": [
+      "normalised cut",
+      "Shi-Malik",
+      "Ncut"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ROCK",
+     "aliases": [
+      "rock clustering",
+      "Robust Clustering using links"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "spectral co-clustering",
+     "aliases": [
+      "spectral coclustering",
+      "co-clustering spectral"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "power iteration clustering",
+     "aliases": [
+      "PIC",
+      "power iteration clustering algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "spectral biclustering",
+     "aliases": [
+      "spectral bicluster",
+      "Kluger biclustering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chinese whispers",
+     "aliases": [
+      "chinese whispers clustering",
+      "Chinese Whispers graph clustering"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scikit-learn/scikit-learn",
+     "path": "sklearn/cluster",
+     "why": "scikit-learn spectral and bicluster code"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cluster analysis",
+     "why": "cluster analysis articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "why": "algorithm list including spectral entries"
+    }
+   ]
+  },
+  {
+   "name": "Competitive and neural",
+   "answers": [
+    {
+     "name": "self-organising map",
+     "aliases": [
+      "self-organizing map",
+      "SOM",
+      "Kohonen map",
+      "Kohonen network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "adaptive resonance theory",
+     "aliases": [
+      "ART",
+      "adaptive resonance theory clustering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "growing neural gas",
+     "aliases": [
+      "GNG",
+      "growing neural gas clustering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "neural gas",
+     "aliases": [
+      "neural-gas",
+      "Martinetz neural gas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fuzzy ART",
+     "aliases": [
+      "fuzzy adaptive resonance theory",
+      "FuzzyART"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial neural networks",
+     "why": "neural network articles including SOM and ART"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "why": "algorithm list including neural clustering entries"
+    }
+   ]
+  }
+ ]
+}

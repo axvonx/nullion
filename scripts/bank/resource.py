@@ -145,9 +145,9 @@ class Resource:
         mem = json.loads((self.run.dir / "memory.json").read_text())
         rec = sa.audit_from(self.cid, mem["subkinds"])
         plan_f = P.PLANS / f"{self.cid}.json"
-        if not plan_f.exists():
-            raise ResourceError(f"{self.cid}: no plan ({plan_f.relative_to(REPO)}): a re-source extends a built category's plan")
-        plan = json.loads(plan_f.read_text())
+        # A category built before plans existed (sorting-algorithm) has none: its verified sources become the plan.
+        plan = json.loads(plan_f.read_text()) if plan_f.exists() else {}
+        self.st["plan_was"] = "existing" if plan_f.exists() else "none (built before plans)"
         before = P.plan_source_ids(plan)
         chosen: dict[str, dict] = {}  # source id -> {yield, why, subkinds}
         rejected = []
@@ -170,7 +170,7 @@ class Resource:
                 elif kind == "github" and s.get("path"):
                     sid = f"{ref}/{s['path']}"
                     if sid not in before and not any(f"{l['repo']}/{l['path']}" == sid for l in plan.get("listings", [])):
-                        plan.setdefault("listings", []).append({"repo": ref, "path": s["path"], "type": "dir"})
+                        plan.setdefault("listings", []).append({"repo": ref, "path": s["path"], "type": c.get("listing_type", "dir")})
                 elif kind == "local" and ref.startswith("refs/wikipedia-lists/"):
                     stem = ref.removeprefix("refs/").removesuffix(".json").removesuffix(".links.txt")
                     sid = f"refs/{stem}.links.txt"
@@ -181,6 +181,10 @@ class Resource:
                     continue  # other files and URLs need an extract regex: the source-gap report lists them
                 e = chosen.setdefault(sid, {"yield": c["yield"], "why": s.get("why", ""), "subkinds": set()})
                 e["subkinds"].add(row["name"])
+        if not chosen:  # nothing to extend the plan with: pipeline.. end unchanged, and the plan is left as it was
+            self.st["sources"] = {"added": [], "notes": [], "yield": {}, "rejected": rejected[:20],
+                                  "gaps": sum(len(r["missing"]) for r in rec["rows"])}
+            return
         scope = P.scope_text(self.cid)
         if scope is None:
             raise ResourceError(f"{self.cid}: no scope spec after the scope step")

@@ -1,0 +1,131 @@
+[
+ {
+  "name": "LZ4",
+  "a": {
+   "name": "LZ4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LZ4 (compression algorithm) (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "b": {
+   "name": "LZ4",
+   "aliases": [
+    "LZ4 (compression algorithm)"
+   ],
+   "judge": "race",
+   "evidence": "LZ4 (compression algorithm) (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snappy",
+  "a": {
+   "name": "Snappy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Snappy (compression) (Wikipedia Category:Data compression (article titles))"
+  },
+  "b": {
+   "name": "Snappy",
+   "aliases": [
+    "Snappy (compression)"
+   ],
+   "judge": "npe",
+   "evidence": "Snappy (compression) (Wikipedia Category:Data compression (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Entropy coding",
+  "a": {
+   "name": "Entropy coding",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Entropy coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "b": {
+   "name": "Entropy coding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Entropy coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Context-adaptive variable-length coding",
+  "a": {
+   "name": "Context-adaptive variable-length coding",
+   "aliases": [
+    "CAVLC"
+   ],
+   "judge": "race",
+   "evidence": "Context-adaptive variable-length coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Package-merge algorithm",
+  "a": {
+   "name": "Package-merge algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Package-merge algorithm (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YULS",
+  "a": {
+   "name": "YULS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YULS (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "842 (compression algorithm)",
+  "a": {
+   "name": "842 (compression algorithm)",
+   "aliases": [
+    "842"
+   ],
+   "judge": "leak",
+   "evidence": "842 (compression algorithm) (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lempel–Ziv–Stac",
+  "a": {
+   "name": "Lempel–Ziv–Stac",
+   "aliases": [
+    "LZS"
+   ],
+   "judge": "leak",
+   "evidence": "Lempel–Ziv–Stac (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "b": {
+   "name": "Lempel–Ziv–Stac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lempel–Ziv–Stac (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Modulo-N code",
+  "a": null,
+  "b": {
+   "name": "Modulo-N code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Modulo-N code (Wikipedia Category:Data compression (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

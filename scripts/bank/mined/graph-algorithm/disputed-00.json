@@ -1,0 +1,78 @@
+[
+ {
+  "name": "D*",
+  "a": {
+   "name": "D*",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "D* (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fringe search",
+  "a": {
+   "name": "Fringe search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fringe search (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  "b": {
+   "name": "Fringe search",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fringe search (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Network simplex algorithm",
+  "a": {
+   "name": "Network simplex algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network simplex algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  "b": {
+   "name": "Network simplex algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Network simplex algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Havel–Hakimi algorithm",
+  "a": null,
+  "b": {
+   "name": "Havel–Hakimi algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Havel–Hakimi algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kleitman–Wang algorithms",
+  "a": null,
+  "b": {
+   "name": "Kleitman–Wang algorithms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kleitman–Wang algorithms (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Misra & Gries edge-coloring algorithm",
+  "a": null,
+  "b": {
+   "name": "Misra & Gries edge-coloring algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Misra & Gries edge-coloring algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

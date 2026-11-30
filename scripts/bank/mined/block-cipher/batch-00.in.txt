@@ -1,0 +1,613 @@
+## source: torvalds/linux/crypto (file names)
+842
+Kconfig
+Makefile
+acompress
+aead
+aegis
+aegis-neon
+aegis128-core
+aegis128-neon
+aegis128-neon-inner
+af_alg
+ahash
+akcipher
+algapi
+algboss
+algif_aead
+algif_hash
+algif_rng
+algif_skcipher
+api
+arc4
+authenc
+authencesn
+blake2b
+cast_common
+cbc
+ccm
+chacha
+chacha20poly1305
+cipher
+cmac
+compress
+crc32
+crc32c
+cryptd
+crypto_engine
+crypto_null
+crypto_user
+ctr
+cts
+deflate
+dh
+dh_helper
+drbg
+ecb
+ecc
+ecc_curve_defs
+ecdh
+ecdh_helper
+ecdsa
+ecdsa-p1363
+ecdsa-x962
+ecdsasignature
+echainiv
+ecrdsa
+ecrdsa_defs
+ecrdsa_params
+ecrdsa_pub_key
+essiv
+fips
+gcm
+geniv
+hash
+hctr2
+hmac
+internal
+jitterentropy
+jitterentropy-kcapi
+jitterentropy-testing
+kdf_sp800108
+kpp
+krb5enc
+lrw
+lskcipher
+lz4
+lz4hc
+lzo
+lzo-rle
+md4
+md5
+mldsa
+pcrypt
+proc
+ripemd
+rmd160
+rng
+rsa
+rsa-pkcs1pad
+rsa_helper
+rsaprivkey
+rsapubkey
+rsassa-pkcs1
+scatterwalk
+scompress
+seqiv
+sha1
+sha256
+sha3
+sha512
+shash
+sig
+simd
+skcipher
+sm3
+streebog_generic
+tcrypt
+testmgr
+wp512
+xcbc
+xctr
+xts
+xxhash_generic
+zstd
+## source: openssl/openssl/crypto (dir names)
+ascon
+asn1
+async
+bf
+bio
+bn
+buffer
+cast
+chacha
+cmac
+cmp
+cms
+comp
+conf
+crmf
+ct
+dh
+dsa
+dso
+ec
+encode_decode
+err
+ess
+evp
+ffc
+hashtable
+hmac
+hpke
+http
+kdf
+lhash
+lms
+md2
+md4
+md5
+mdc2
+ml_dsa
+ml_kem
+modes
+objects
+ocsp
+pem
+perlasm
+pkcs12
+pkcs7
+poly1305
+property
+rand
+rbtree
+rc4
+ripemd
+rsa
+sha
+siphash
+slh_dsa
+sm2
+sm3
+srp
+stack
+store
+thread
+ts
+txt_db
+ui
+whrlpool
+x509
+## source: Wikipedia Category:Block ciphers (article titles)
+AES implementations
+AES instruction set
+AES key schedule
+AES-GCM-SIV
+ARIA (cipher)
+Adiantum (cipher)
+Advanced Encryption Standard process
+Akelarre (cipher)
+Anubis (cipher)
+Ascon (cipher)
+BATON
+BEAR and LION ciphers
+BaseKing
+BassOmatic
+Block cipher
+Block cipher mode of operation
+Blowfish (cipher)
+CBC-MAC
+CCM mode
+CDMF
+CIKS-1
+CIPHERUNICORN-A
+CIPHERUNICORN-E
+COCONUT98
+CS-Cipher
+CWC mode
+Camellia (cipher)
+Cellular Message Encryption Algorithm
+Chiasmus (cipher)
+Churning (cipher)
+Cinavia
+Cipher security summary
+Cobra ciphers
+Crab (cipher)
+Crypto-PAn
+Cryptomeria cipher
+DFC (cipher)
+Disk encryption theory
+E2 (cipher)
+EAX mode
+EnRUPT
+Everykey
+FEA-M
+FROG
+Feistel cipher
+Format-preserving encryption
+GDES
+GOST (block cipher)
+Galois/Counter Mode
+Grand Cru (cipher)
+Hasty Pudding cipher
+IAPM (mode)
+ICE (cipher)
+IDEA NXT
+Initialization vector
+Intel Cascade Cipher
+Iraqi block cipher
+KN-Cipher
+Kalyna (cipher)
+KeeLoq
+Key whitening
+Khufu and Khafre
+LEA (cipher)
+LOKI
+Ladder-DES
+Lai–Massey scheme
+Lucifer (cipher)
+M6 (cipher)
+M8 (cipher)
+MARS (cipher)
+MESH (cipher)
+MMB (cipher)
+MULTI2
+MacGuffin (cipher)
+Madryga
+Mercy (cipher)
+MultiSwap
+NUSH
+New Data Seal
+NewDES
+Nimbus (cipher)
+OCB mode
+PC1 cipher
+Poly1305
+Prince (cipher)
+Product cipher
+Q (cipher)
+QARMA
+RadioGatún
+Red Pike (cipher)
+Rijndael MixColumns
+Rijndael S-box
+S-1 block cipher
+SAVILLE
+SC2000
+SHACAL
+SHARK
+SM4 (cipher)
+SXAL/MBAL
+Secure and Fast Encryption Routine
+Serpent (cipher)
+Simon (cipher)
+Skipjack (cipher)
+Sophie Germain Counter Mode
+Speck (cipher)
+Spectr-H64
+Square (cipher)
+Substitution–permutation network
+Treyfer
+UES (cipher)
+Xmx
+Xor–encrypt–xor
+Zodiac (cipher)
+## source: refs/wikipedia-lists/Block_cipher.links.txt (registry lines)
+3-subset meet-in-the-middle attack
+ARIA (cipher)
+Acoustic cryptanalysis
+Adaptive chosen ciphertext attack
+Adaptive chosen plaintext attack
+Adi Shamir
+Adiantum (cipher)
+Advanced Encryption Standard process
+Adversary (cryptography)
+Affine transformation
+Akelarre (cipher)
+Algebraic attack
+Algorithm
+Alphabet (computer science)
+Anne Canteaut
+Anubis (cipher)
+Ascon (cipher)
+Attack model
+Authenticated encryption
+Authentication
+Authentication protocol
+Avalanche effect
+BATON
+BEAR and LION ciphers
+BLAKE (hash function)
+BaseKing
+BassOmatic
+Bell System Technical Journal
+Bibcode (identifier)
+Biclique attack
+Bijection
+Bijective
+Birthday attack
+Bit
+Black-bag cryptanalysis
+Block cipher mode of operation
+Block cipher modes of operation
+Block size (cryptography)
+Blowfish (cipher)
+Boomerang attack
+Bruce Schneier
+Brute-force attack
+Bundesamt für Sicherheit in der Informationstechnik
+CBC-MAC
+CCM mode
+CIKS-1
+CIPHERUNICORN-A
+CIPHERUNICORN-E
+COCONUT98
+CRYPTREC
+CS-Cipher
+Camellia (cipher)
+Cellular Message Encryption Algorithm
+ChaCha20
+Chi-squared test
+Chiasmus (cipher)
+Chosen plaintext attack
+Chosen-ciphertext attack
+Cipher
+Cipher block chaining
+Cipher feedback
+Cipher security summary
+Ciphertext
+Ciphertext indistinguishability
+Ciphertext-only attack
+Circular shift
+Classical cipher
+Claude Shannon
+Cobra ciphers
+Codetext
+Column-major order
+Commercial National Security Algorithm Suite
+Communication Theory of Secrecy Systems
+Computer memory
+Confidentiality
+Confusion (cryptography)
+Confusion and diffusion
+Counter mode
+Crab (cipher)
+Cryptanalysis
+Cryptocurrency
+Cryptographic hash function
+Cryptographic nonce
+Cryptographic primitive
+Cryptographic protocol
+Cryptographically secure pseudorandom number generator
+Cryptography
+Cryptomeria cipher
+Cryptosystem
+Cryptovirology
+Cube attack
+DES supplementary material
+DFC (cipher)
+Daniel J. Bernstein
+Data-flow diagram
+Davies attack
+Decryption
+Deterministic algorithm
+Differential cryptanalysis
+Differential fault analysis
+Differential-linear attack
+Diffusion (cryptography)
+Digital signature
+Disk encryption theory
+Distinguishing attack
+Doi (identifier)
+E (mathematical constant)
+E2 (cipher)
+EAX mode
+EFF DES cracker
+ETH Zurich
+EUROCRYPT
+Electromagnetic attack
+Electronic Frontier Foundation
+Electronic codebook
+Electronic hardware
+Eli Biham
+Encryption
+End-to-end encryption
+Even–Mansour cipher
+Exclusive or
+FAQ
+FEA-M
+FROG
+Federal Information Processing Standard
+Feistel cipher
+Feistel network
+Feistel structure
+Formal language
+Format-Preserving Encryption
+Format-preserving encryption
+GDES
+GOST (block cipher)
+Galois/Counter Mode
+Garlic routing
+Gate count
+Golden ratio
+Grand Cru (cipher)
+Group (mathematics)
+Gröbner basis
+Harvest now, decrypt later
+Hash function
+Hasty Pudding cipher
+Higher-order differential cryptanalysis
+History of cryptography
+Horst Feistel
+IBM
+ICE (cipher)
+IDEA (cipher)
+IDEA NXT
+ISBN (identifier)
+ISO/IEC 10116
+ISSN (identifier)
+Impossible differential cryptanalysis
+Information-theoretic security
+Initialization vector
+Insecure channel
+Integral cryptanalysis
+Intel Cascade Cipher
+Intellectual property right
+Interpolation attack
+Inverse function
+Iraqi block cipher
+James Massey
+Joan Daemen
+KN-Cipher
+Kademlia
+Kalyna (cipher)
+KeeLoq
+Kendall rank correlation coefficient
+Key (cryptography)
+Key derivation function
+Key exchange
+Key generator
+Key length
+Key schedule
+Key size
+Key stream
+Key stretching
+Key whitening
+Key-based routing
+Keygen
+Khufu and Khafre
+Kleptography
+Known-key distinguishing attack
+Known-plaintext attack
+LEA (cipher)
+LOKI
+Ladder-DES
+Lai–Massey scheme
+Linear cryptanalysis
+Lookup table
+Lucifer (cipher)
+M6 (cipher)
+M8 (cipher)
+MARS (cipher)
+MESH (cipher)
+MMB (cipher)
+MULTI2
+MacGuffin (cipher)
+Madryga
+Meet-in-the-middle attack
+Mercy (cipher)
+Message authentication code
+Mitsuru Matsui
+Mix network
+Mod n cryptanalysis
+Modular arithmetic
+MultiSwap
+NESSIE
+NIST
+NSA
+NSA Suite B Cryptography
+NUSH
+National Institute of Standards and Technology
+New Data Seal
+NewDES
+Nimbus (cipher)
+Nothing up my sleeve number
+OCB mode
+OCLC (identifier)
+One-key MAC
+One-way compression function
+One-way function
+Onion routing
+Oracle machine
+Orr Dunkelman
+Outline of cryptography
+Output feedback
+PMAC (cryptography)
+Padding (cryptography)
+Padding oracle attack
+Partitioning cryptanalysis
+Patent
+Permutation
+Permutation box
+Piling-up lemma
+Plaintext
+Post-quantum cryptography
+Power analysis
+Prince (cipher)
+Probabilistic encryption
+Product cipher
+Provable security
+Pseudo-random
+Pseudorandom noise
+Pseudorandom number generator
+Pseudorandom permutation
+Public domain
+Public-key cryptography
+Q (cipher)
+QARMA
+Quantum cryptography
+Quantum key distribution
+Random number generation
+Randomization
+Ransomware
+Rebound attack
+Red Pike (cipher)
+Reduction (complexity)
+Related-key attack
+Ron Rivest
+Rotational cryptanalysis
+Round (cryptography)
+Rubber-hose cryptanalysis
+S-1 block cipher
+S-box
+SAVILLE
+SC2000
+SHACAL
+SHARK
+SM4 (cipher)
+SXAL/MBAL
+Secure Hash Algorithms
+Secure and Fast Encryption Routine
+Secure channel
+Semantic security
+Serpent (cipher)
+Shared secret
+Side-channel attack
+Simon (cipher)
+Skipjack (cipher)
+Slide attack
+Software
+Speck (cipher)
+Spectr-H64
+Square (cipher)
+Steganography
+Stream cipher
+Subliminal channel
+Substitution box
+Substitution cipher
+Substitution–permutation network
+Symmetric-key algorithm
+Throughput
+Time/memory/data tradeoff attack
+Timing attack
+Topics in cryptography
+Transposition cipher
+Trapdoor function
+Treyfer
+Truncated differential cryptanalysis
+Trusted timestamping
+Tux (mascot)
+UES (cipher)
+Universal hash function
+Unpredictable permutation
+Vincent Rijmen
+Wayback Machine
+Weak key
+Whitening transformation
+XOR
+XOR cipher
+XSL attack
+Xmx
+Xuejia Lai
+Zodiac (cipher)

@@ -26,11 +26,12 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 
 ## Race condition
 - Speculative Return Stack Overflow | SRSO | Inception (auto)
+- PortSmash (auto)
 
 ## Heisenbug
 - VMSCAPE (auto)
 - Augury (auto)
-- SWAPGS attack (auto)
+- SWAPGS attack | SWAPGS (auto)
 - SMoTherSpectre (auto)
 - Branch Privilege Injection (auto)
 - Training Solo (auto)
@@ -66,12 +67,14 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - GoFetch (auto)
 - NetSpectre (auto)
 - TLBleed (auto)
-- PortSmash (auto)
 - PLATYPUS (auto)
 - Spectre v4 | Speculative store bypass | SSB (auto)
 - Branch target injection | BTI (auto)
 - Bounds check bypass | BCB (auto)
 - Microarchitectural Data Sampling | MDS (auto)
+- Spoiler (auto)
+- cross-thread-rsb | Cross-thread Return Address Predictions (auto)
+- Lazy FP | Lazy FP state restore (auto)
 
 ## Bit Flip
 - Collide+Power

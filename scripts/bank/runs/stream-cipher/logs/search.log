@@ -1,0 +1,7 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py stream-cipher  [0s, exit 0]
+stream-cipher: 76 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py stream-cipher  [0s, exit 0]
+stream-cipher: Wikipedia 67/76, Linux kernel source 28/76, OpenSSL source 3/76
+

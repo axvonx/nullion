@@ -1,0 +1,574 @@
+{
+ "subkinds": [
+  {
+   "name": "exchange and selection sorts",
+   "answers": [
+    {
+     "name": "bubble sort",
+     "aliases": [
+      "bubblesort",
+      "bubble"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "insertion sort",
+     "aliases": [
+      "insertionsort",
+      "insertion"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "selection sort",
+     "aliases": [
+      "selectionsort",
+      "selection"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "cocktail shaker sort",
+     "aliases": [
+      "cocktail sort",
+      "shaker sort",
+      "bidirectional bubble sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gnome sort",
+     "aliases": [
+      "gnomesort",
+      "stupid sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "odd-even sort",
+     "aliases": [
+      "odd-even transposition sort",
+      "brick sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pancake sort",
+     "aliases": [
+      "pancakesort",
+      "pancake flip sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cycle sort",
+     "aliases": [
+      "cyclesort"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sorting algorithms",
+     "why": "sorting algorithm category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Sorting_algorithm.json",
+     "why": "Wikipedia sorting algorithm list"
+    }
+   ]
+  },
+  {
+   "name": "gap sorts",
+   "answers": [
+    {
+     "name": "shell sort",
+     "aliases": [
+      "shellsort",
+      "shell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "comb sort",
+     "aliases": [
+      "combsort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "library sort",
+     "aliases": [
+      "librarysort",
+      "gapped insertion sort"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sorting algorithms",
+     "why": "sorting algorithm category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Sorting_algorithm.json",
+     "why": "Wikipedia sorting algorithm list"
+    }
+   ]
+  },
+  {
+   "name": "divide-and-conquer sorts",
+   "answers": [
+    {
+     "name": "quicksort",
+     "aliases": [
+      "quick sort",
+      "qsort algorithm",
+      "partition exchange sort"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "merge sort",
+     "aliases": [
+      "mergesort",
+      "merge"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "strand sort",
+     "aliases": [
+      "strandsort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pdqsort",
+     "aliases": [
+      "pattern-defeating quicksort",
+      "pdq sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wikisort",
+     "aliases": [
+      "wiki sort",
+      "in-place merge sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "grailsort",
+     "aliases": [
+      "grail sort",
+      "grail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ford-johnson sort",
+     "aliases": [
+      "merge-insertion sort",
+      "ford johnson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "sample sort",
+     "aliases": [
+      "samplesort",
+      "super scalar sample sort"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Comparison sorts",
+     "why": "comparison sorts category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Sorting_algorithm.json",
+     "why": "Wikipedia sorting algorithm list"
+    }
+   ]
+  },
+  {
+   "name": "heap and tree sorts",
+   "answers": [
+    {
+     "name": "heapsort",
+     "aliases": [
+      "heap sort",
+      "heapsort algorithm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tree sort",
+     "aliases": [
+      "treesort",
+      "binary tree sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tournament sort",
+     "aliases": [
+      "tournamentsort",
+      "tournament selection sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "smoothsort",
+     "aliases": [
+      "smooth sort",
+      "dijkstra smoothsort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "weak-heap sort",
+     "aliases": [
+      "weakheapsort",
+      "weak heap sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "splaysort",
+     "aliases": [
+      "splay sort",
+      "splay tree sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cartesian tree sort",
+     "aliases": [
+      "cartesian sort"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Comparison sorts",
+     "why": "comparison sorts category"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/lib",
+     "why": "Linux lib/sort.c heapsort implementation"
+    }
+   ]
+  },
+  {
+   "name": "hybrid adaptive sorts",
+   "answers": [
+    {
+     "name": "timsort",
+     "aliases": [
+      "tim sort",
+      "tim-sort"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "introsort",
+     "aliases": [
+      "introspective sort",
+      "intro sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "driftsort",
+     "aliases": [
+      "drift sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ipnsort",
+     "aliases": [
+      "ipn sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "quadsort",
+     "aliases": [
+      "quad sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fluxsort",
+     "aliases": [
+      "flux sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "crumsort",
+     "aliases": [
+      "crum sort"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython/Objects",
+     "why": "CPython listsort.txt documents timsort"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sorting algorithms",
+     "why": "sorting algorithm category"
+    }
+   ]
+  },
+  {
+   "name": "distribution and digit sorts",
+   "answers": [
+    {
+     "name": "radix sort",
+     "aliases": [
+      "radixsort",
+      "radix"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "counting sort",
+     "aliases": [
+      "countingsort",
+      "counting"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bucket sort",
+     "aliases": [
+      "bucketsort",
+      "bin sort"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pigeonhole sort",
+     "aliases": [
+      "pigeonholesort",
+      "pigeon hole sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flashsort",
+     "aliases": [
+      "flash sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "burstsort",
+     "aliases": [
+      "burst sort",
+      "burst trie sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "postman sort",
+     "aliases": [
+      "postmans sort",
+      "postman radix sort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ska sort",
+     "aliases": [
+      "ska"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sorting algorithms",
+     "why": "sorting algorithm category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Sorting_algorithm.json",
+     "why": "Wikipedia sorting algorithm list"
+    }
+   ]
+  },
+  {
+   "name": "network and parallel sorts",
+   "answers": [
+    {
+     "name": "bitonic sort",
+     "aliases": [
+      "bitonicsort",
+      "bitonic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "batcher's odd-even merge sort",
+     "aliases": [
+      "batcher odd-even merge sort",
+      "odd-even merge sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pairwise sorting network",
+     "aliases": [
+      "pairwise sort",
+      "pairwise network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AKS sorting network",
+     "aliases": [
+      "AKS network",
+      "ajtai komlos szemeredi sorting network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "shearsort",
+     "aliases": [
+      "shear sort"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sorting algorithms",
+     "why": "sorting algorithm category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Sorting_algorithm.json",
+     "why": "Wikipedia sorting algorithm list"
+    }
+   ]
+  },
+  {
+   "name": "joke and physical sorts",
+   "answers": [
+    {
+     "name": "bogosort",
+     "aliases": [
+      "bogo sort",
+      "stupid sort",
+      "monkey sort"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sleep sort",
+     "aliases": [
+      "sleepsort"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "spaghetti sort",
+     "aliases": [
+      "spaghettisort",
+      "spaghetti"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "stalin sort",
+     "aliases": [
+      "stalinsort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "permutation sort",
+     "aliases": [
+      "permutation sort joke",
+      "try all permutations sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bead sort",
+     "aliases": [
+      "beadsort",
+      "gravity bead sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gravity sort",
+     "aliases": [
+      "gravitysort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "patience sort",
+     "aliases": [
+      "patiencesort",
+      "patience sorting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "stooge sort",
+     "aliases": [
+      "stoogesort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "slowsort",
+     "aliases": [
+      "slow sort"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sorting algorithms",
+     "why": "sorting algorithm category"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Sorting_algorithm.json",
+     "why": "Wikipedia sorting algorithm list"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "sorting-algorithm": [
+  {
+   "name": "Adaptive heap sort",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "American flag sort",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cascade merge sort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flashsort",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Funnelsort",
+   "aliases": [
+    "Cache-oblivious distribution sort"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interpolation sort",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Polyphase merge sort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Proportion extend sort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quantum sort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Splaysort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spreadsort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X + Y sorting",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

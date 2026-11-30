@@ -1,0 +1,4 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py sorting-algorithm  [0s, exit 0]
+sorting-algorithm: 340 mined lines from 3 sources -> 1 batches in scripts/bank/mined/sorting-algorithm
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

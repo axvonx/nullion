@@ -9,5 +9,49 @@
   "src/folly",
   "src/redis",
   "src/freebsd"
- ]
+ ],
+ "covers": {
+  "general-purpose": [
+   "kernel",
+   "src/folly",
+   "src/freebsd",
+   "src/llvm",
+   "src/redis"
+  ],
+  "hardened and security-focused": [
+   "kernel",
+   "src/folly",
+   "src/freebsd",
+   "src/llvm",
+   "src/redis"
+  ],
+  "embedded and real-time": [
+   "kernel",
+   "src/folly",
+   "src/freebsd",
+   "src/llvm",
+   "src/redis"
+  ],
+  "kernel object and slab allocators": [
+   "kernel",
+   "src/folly",
+   "src/freebsd",
+   "src/llvm",
+   "src/redis"
+  ],
+  "arena, pool and region allocators": [
+   "kernel",
+   "src/folly",
+   "src/freebsd",
+   "src/llvm",
+   "src/redis"
+  ],
+  "fit and placement algorithms": [
+   "kernel",
+   "src/folly",
+   "src/freebsd",
+   "src/llvm",
+   "src/redis"
+  ]
+ }
 }

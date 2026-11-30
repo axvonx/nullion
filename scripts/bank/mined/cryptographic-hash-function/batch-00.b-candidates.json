@@ -1,140 +1,190 @@
 {
-  "cryptographic-hash-function": [
-    {
-      "name": "BLAKE2b",
-      "aliases": [
-        "blake2b"
-      ],
-      "judge": "leak",
-      "evidence": "blake2b",
-      "why": "64-bit variant of the BLAKE2 cryptographic hash function"
-    },
-    {
-      "name": "MD2",
-      "aliases": [
-        "md2"
-      ],
-      "judge": "race",
-      "evidence": "md2",
-      "why": "Rivest's 128-bit cryptographic hash function designed for 8-bit machines"
-    },
-    {
-      "name": "MD4",
-      "aliases": [
-        "md4"
-      ],
-      "judge": "leak",
-      "evidence": "md4",
-      "why": "Rivest's 128-bit cryptographic hash function and predecessor to MD5"
-    },
-    {
-      "name": "MD5",
-      "aliases": [
-        "md5"
-      ],
-      "judge": "off-by-one",
-      "evidence": "md5",
-      "why": "widely known 128-bit cryptographic hash function"
-    },
-    {
-      "name": "MDC-2",
-      "aliases": [
-        "mdc2",
-        "MDC2"
-      ],
-      "judge": "heisenbug",
-      "evidence": "mdc2",
-      "why": "DES-based Modification Detection Code 2 cryptographic hash function"
-    },
-    {
-      "name": "RIPEMD-160",
-      "aliases": [
-        "RIPEMD",
-        "rmd160",
-        "ripemd160"
-      ],
-      "judge": "leak",
-      "evidence": "rmd160",
-      "why": "160-bit European cryptographic hash function used in Bitcoin addresses"
-    },
-    {
-      "name": "SHA-1",
-      "aliases": [
-        "sha1",
-        "SHA1"
-      ],
-      "judge": "off-by-one",
-      "evidence": "sha1",
-      "why": "ubiquitous 160-bit NIST cryptographic hash function"
-    },
-    {
-      "name": "SHA-256",
-      "aliases": [
-        "sha256",
-        "SHA256"
-      ],
-      "judge": "off-by-one",
-      "evidence": "sha256",
-      "why": "widely used 256-bit SHA-2 cryptographic hash function"
-    },
-    {
-      "name": "SHA-3",
-      "aliases": [
-        "sha3",
-        "Keccak"
-      ],
-      "judge": "npe",
-      "evidence": "sha3",
-      "why": "sponge-based NIST cryptographic hash standard"
-    },
-    {
-      "name": "SHA-512",
-      "aliases": [
-        "sha512",
-        "SHA512"
-      ],
-      "judge": "npe",
-      "evidence": "sha512",
-      "why": "512-bit SHA-2 cryptographic hash function"
-    },
-    {
-      "name": "SM3",
-      "aliases": [
-        "sm3"
-      ],
-      "judge": "race",
-      "evidence": "sm3",
-      "why": "256-bit Chinese national standard cryptographic hash function"
-    },
-    {
-      "name": "Streebog",
-      "aliases": [
-        "GOST R 34.11-2012",
-        "streebog_generic"
-      ],
-      "judge": "heisenbug",
-      "evidence": "streebog_generic",
-      "why": "Russian GOST R 34.11-2012 cryptographic hash function"
-    },
-    {
-      "name": "Whirlpool",
-      "aliases": [
-        "wp512",
-        "whrlpool"
-      ],
-      "judge": "race",
-      "evidence": "wp512",
-      "why": "512-bit cryptographic hash function designed by Rijmen and Barreto"
-    }
-  ],
-  "womm_candidates": [
-    "BLAKE2b",
-    "Whirlpool",
-    "RIPEMD-160"
-  ],
-  "bitflip_candidates": [
-    "MDC-2",
-    "Streebog",
-    "SM3"
-  ]
+ "cryptographic-hash-function": [
+  {
+   "name": "BLAKE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BLAKE (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Fugue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fugue (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "GOST R 34.11-94",
+   "aliases": [
+    "GOST"
+   ],
+   "judge": "race",
+   "evidence": "GOST (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "HAS-160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HAS-160 (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "HAS-V",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HAS-V (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "JH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JH (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Kupyna",
+   "aliases": [
+    "DSTU 7564"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kupyna (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "LSH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LSH (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Lane",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lane (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "MASH-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MASH-1 (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "MD2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MD2 (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "NaSHA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NaSHA (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Panama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Panama (cryptography) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Quark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quark (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "SIMD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "simd (torvalds/linux/crypto (file names))"
+  },
+  {
+   "name": "SM3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SM3 (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "SMASH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMASH (hash) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "SANDstorm hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SANDstorm hash (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Skein",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Skein (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Spectral Hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spectral Hash (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Tiger",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tiger (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Whirlpool",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Whirlpool (hash function) (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "VEST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VEST (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Very smooth hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Very smooth hash (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Elliptic curve only hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elliptic curve only hash (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "Fast syndrome-based hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fast syndrome-based hash (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "UUHash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UUHash (Wikipedia Category:Cryptographic hash functions (article titles))"
+  },
+  {
+   "name": "RIPEMD-256",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RIPEMD-256 (refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt (registry lines))"
+  },
+  {
+   "name": "Secure Hash Algorithms",
+   "aliases": [
+    "SHA"
+   ],
+   "judge": "off-by-one",
+   "evidence": "sha (openssl/openssl/crypto (dir names))"
+  },
+  {
+   "name": "Keccak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ]
 }

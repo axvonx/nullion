@@ -6,67 +6,104 @@ Counts only rows that also mention: optimizer, gradient.
 
 ## gradient-based-optimizer
 
-49 candidates; 7 with no evidence.
+11 candidates; 5 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| SGD | 0 | 1515 | 4903 | 0.80 | npe | counts | off-by-one | — |
-| natural gradient ⚠ counts said npe | 0 | 404 | 444 | 0.80 | race | judge (override) | race | — |
-| Adam | 0 | 242 | 1467 | 0.79 | npe | counts | off-by-one | — |
-| Lion | 0 | 273 | 124 | 0.72 | womm | pin | — | — |
-| BFGS | 0 | 112 | 269 | 0.70 | npe | counts | leak | — |
-| Muon ⚠ counts said npe | 0 | 57 | 440 | 0.69 | race | judge (override) | race | — |
-| Lookahead ⚠ counts said npe | 0 | 59 | 271 | 0.66 | race | judge (override) | race | — |
-| AdamW | 0 | 18 | 426 | 0.61 | npe | counts | off-by-one | — |
-| L-BFGS | 0 | 39 | 167 | 0.60 | npe | counts | npe | — |
-| nonlinear conjugate gradient | 0 | 90 | 50 | 0.58 | npe | counts | leak | — |
-| Adagrad | 0 | 19 | 220 | 0.57 | npe | counts | npe | — |
-| ASGD | 0 | 26 | 87 | 0.53 | leak | counts | race | — |
-| RMSProp ⚠ counts said leak | 0 | 12 | 155 | 0.51 | off-by-one | judge (override) | off-by-one | — |
-| FTRL | 0 | 8 | 157 | 0.49 | leak | counts | race | — |
-| SOAP ⚠ counts said leak | 0 | 17 | 63 | 0.48 | heisenbug | judge (override) | heisenbug | — |
-| Nesterov accelerated gradient | 0 | 17 | 45 | 0.46 | leak | counts | leak | — |
-| momentum SGD | 0 | 12 | 61 | 0.45 | leak | counts | npe | — |
-| signSGD | 0 | 8 | 64 | 0.43 | leak | counts | race | — |
-| Apollo ⚠ counts said leak | 0 | 11 | 42 | 0.42 | heisenbug | judge (override) | heisenbug | — |
-| Hessian-free optimization | 0 | 22 | 13 | 0.40 | leak | counts | race | — |
-| LAMB | 0 | 10 | 29 | 0.39 | leak | counts | leak | — |
-| Shampoo | 0 | 4 | 69 | 0.39 | bitflip | pin | — | — |
-| AdaBelief | 0 | 10 | 24 | 0.38 | leak | counts | race | — |
-| AMSGrad | 0 | 2 | 71 | 0.36 | leak | counts | leak | — |
-| LARS | 0 | 4 | 35 | 0.35 | leak | counts | race | — |
-| K-FAC | 0 | 2 | 51 | 0.34 | leak | counts | race | — |
-| Sophia | 0 | 7 | 16 | 0.33 | leak | counts | race | — |
-| Adadelta | 0 | 3 | 35 | 0.33 | leak | counts | npe | — |
-| AdaBound | 0 | 6 | 14 | 0.32 | race | counts | race | — |
-| NAdam | 0 | 4 | 18 | 0.31 | race | counts | leak | — |
-| Ranger | 0 | 2 | 14 | 0.26 | race | counts | race | — |
-| diffGrad | 0 | 5 | 5 | 0.25 | heisenbug | judge | heisenbug | — |
-| Adamax | 0 | 1 | 17 | 0.24 | race | counts | leak | — |
-| Adafactor | 0 | 1 | 17 | 0.24 | race | counts | leak | — |
-| RAdam | 0 | 1 | 16 | 0.24 | race | counts | leak | — |
-| Rprop | 0 | 3 | 7 | 0.24 | race | judge | race | — |
-| Adan | 0 | 2 | 9 | 0.23 | heisenbug | judge | heisenbug | — |
-| AdaHessian | 0 | 3 | 6 | 0.23 | heisenbug | judge | heisenbug | — |
-| D-Adaptation | 0 | 2 | 8 | 0.22 | heisenbug | judge | heisenbug | — |
-| AdaGrad-Norm | 0 | 0 | 15 | 0.18 | heisenbug | counts | heisenbug | — |
-| Prodigy | 0 | 0 | 10 | 0.16 | heisenbug | counts | heisenbug | — |
-| Yogi | 0 | 1 | 2 | 0.12 | race | judge | race | — |
-| Adam-mini | 0 | 0 | 5 | 0.12 | heisenbug | judge | heisenbug | — |
-| Schedule-Free AdamW | 0 | 0 | 4 | 0.11 | heisenbug | judge | heisenbug | — |
-| QHAdam | 0 | 0 | 2 | 0.07 | heisenbug | judge | heisenbug | — |
-| Novograd | 0 | 0 | 2 | 0.07 | heisenbug | judge | heisenbug | — |
-| Madgrad | 0 | 0 | 1 | 0.05 | heisenbug | judge | heisenbug | — |
-| Fromage | 0 | 0 | 1 | 0.05 | heisenbug | judge | heisenbug | — |
-| SparseAdam ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ADOPT ⚠ counts said npe | 1 | 138 | 11612 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| DoG ⚠ counts said npe | 0 | 29 | 143 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| Sharpness-Aware Minimization | 0 | 25 | 223 | 0.78 | npe | counts | leak | — |
+| Barzilai–Borwein method ⚠ counts said npe | 0 | 49 | 54 | 0.72 | heisenbug | judge (override) | heisenbug | — |
+| GaLore ⚠ counts said leak | 2 | 7 | 36 | 0.54 | heisenbug | judge (override) | heisenbug | — |
+| AdEMAMix | 0 | 3 | 6 | 0.32 | heisenbug | judge | heisenbug | — |
+| MoMo | 0 | 2 | 8 | 0.31 | heisenbug | judge | heisenbug | — |
+| Landweber iteration | 0 | 0 | 12 | 0.21 | heisenbug | counts | heisenbug | — |
+| COCOB | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| ACProp | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| D-Adaptation AdamW ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): RMSProp (counts said leak, now off-by-one), Muon (counts said npe, now race), Lookahead (counts said npe, now race), SOAP (counts said leak, now heisenbug), natural gradient (counts said npe, now race), Apollo (counts said leak, now heisenbug)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): ADOPT (counts said npe, now heisenbug), Barzilai–Borwein method (counts said npe, now heisenbug), DoG (counts said npe, now heisenbug), GaLore (counts said leak, now heisenbug)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: adabelief, adabound, adadelta, adafactor, adagrad, adagrad-norm, adahessian, adam, adam-mini, adamax, adamw, adan, amsgrad, apollo, asgd, bfgs, conjugate gradient, coordinate descent, d-adaptation, diffgrad, frank-wolfe, fromage, ftrl, gauss-newton, hessian-free optimization, k-fac, l-bfgs, lamb, lars, levenberg-marquardt, lion, lookahead, madgrad, mirror descent, momentum, muon, nadam, natural gradient, nesterov accelerated gradient, newton's method, nonlinear conjugate gradient, novograd, prodigy, proximal gradient descent, qhadam, radam, ranger, rmsprop, rprop, schedule-free adamw, sgd, shampoo, signsgd, soap, sophia, sparseadam, yogi
 
+## Pipeline report
 
-## Precision sample
+Generated 2026-11-30 06:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `approved`: approval is the owner's call.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+**INCOMPLETE RUN: stage search failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py gradient-based-optimizer` exited 1:     counts, total = attribute(p, cid)
+                    ~~~~~~~~~^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 479, in attribute
+    fo**
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 23, pass B kept 28 of 113 harvested lines |
+| link coverage | PASS | 31/67 answers have an article (2 found now) (46%); score.py looks up the rest itself |
+| answer count | PASS | 67 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 8 | 8 |
+| Memory leak | 3 | 3 |
+| Race condition | 5 | 5 |
+| Heisenbug | 47 | 47 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 7.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## gradient-based-optimizer
+_Name a gradient-based optimizer_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | pending |  |
+| harvest | done | 2 |
+| filter | done | 18 |
+| compare | done | 0 |
+| escalate | done | 8 |
+| merge | done | 7 |
+| aliases | done | 19 |
+| recall | pending |  |
+| links | done | 0 |
+| precision | pending |  |
+| search | failed | 0 |
+| report | pending |  |
+
+## Re-source report
+
+2026-11-30 06:31 UTC, scripts/bank/resource.py (pipeline v1, 05bdfb8+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 57 -> 67 (10 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 59): 40 -> 40 playable. Still missed (no source names them; add by hand if they belong): YellowFin, Quasi-hyperbolic momentum, SVRG, SAGA, Padam, AdaMod, AdaShift, Signum, iRprop+, iRprop-, LARC, NVLAMB, SM3, Distributed Shampoo, Kron, Eva, GGT, M-FAC, Full-matrix AdaGrad.
+- Precision on added answers: 10/10 members.
+- Sources added to the plan: Category:Gradient methods, google-deepmind/optax/optax/contrib; scope Main sources written: google-deepmind/optax/optax/contrib, keras-team/keras/keras/src/optimizers, Gradient methods, pytorch/pytorch/torch/optim.
+- Cost: 8 calls, 31,463 tokens in, 36,595 out; 178 s wall (scope 15s, memory 73s, sources 15s, pipeline 35s, names 29s, precision 10s).
+
+### Added, by tier
+
+- **Null pointer exception** (1): Sharpness-Aware Minimization
+- **Heisenbug** (9): AdEMAMix, ADOPT, Barzilai–Borwein method, COCOB, DoG, GaLore, MoMo, ACProp, Landweber iteration

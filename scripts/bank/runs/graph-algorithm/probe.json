@@ -1,0 +1,571 @@
+[
+ {
+  "name": "Breadth-first search",
+  "aliases": [
+   "BFS",
+   "breadth first search",
+   "breadth-first traversal"
+  ],
+  "sub_kind": "traversal and reachability",
+  "depth": "common"
+ },
+ {
+  "name": "Depth-first search",
+  "aliases": [
+   "DFS",
+   "depth first search"
+  ],
+  "sub_kind": "traversal and reachability",
+  "depth": "common"
+ },
+ {
+  "name": "Kosaraju's algorithm",
+  "aliases": [
+   "Kosaraju",
+   "Kosaraju-Sharir"
+  ],
+  "sub_kind": "traversal and reachability",
+  "depth": "mid"
+ },
+ {
+  "name": "Iterative deepening depth-first search",
+  "aliases": [
+   "IDDFS",
+   "iterative deepening DFS"
+  ],
+  "sub_kind": "traversal and reachability",
+  "depth": "mid"
+ },
+ {
+  "name": "Depth-limited search",
+  "aliases": [
+   "depth limited search",
+   "DLS"
+  ],
+  "sub_kind": "traversal and reachability",
+  "depth": "mid"
+ },
+ {
+  "name": "Tarjan's strongly connected components algorithm",
+  "aliases": [
+   "Tarjan's SCC",
+   "Tarjan SCC",
+   "Tarjan's SCC algorithm"
+  ],
+  "sub_kind": "traversal and reachability",
+  "depth": "deep"
+ },
+ {
+  "name": "Hopcroft-Tarjan planarity testing",
+  "aliases": [
+   "planarity testing",
+   "Hopcroft-Tarjan planarity test",
+   "Hopcroft Tarjan planarity"
+  ],
+  "sub_kind": "traversal and reachability",
+  "depth": "deep"
+ },
+ {
+  "name": "Lexicographic breadth-first search",
+  "aliases": [
+   "LexBFS",
+   "Lex BFS",
+   "lexicographic BFS"
+  ],
+  "sub_kind": "traversal and reachability",
+  "depth": "deep"
+ },
+ {
+  "name": "Dijkstra's algorithm",
+  "aliases": [
+   "Dijkstra",
+   "Dijkstra's shortest path",
+   "Dijkstra algorithm"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "common"
+ },
+ {
+  "name": "Bellman-Ford algorithm",
+  "aliases": [
+   "Bellman Ford",
+   "Bellman-Ford"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "common"
+ },
+ {
+  "name": "Floyd-Warshall algorithm",
+  "aliases": [
+   "Floyd Warshall",
+   "Floyd's algorithm",
+   "Roy-Floyd-Warshall"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "common"
+ },
+ {
+  "name": "A* search algorithm",
+  "aliases": [
+   "A*",
+   "A star",
+   "A* search"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "common"
+ },
+ {
+  "name": "Bidirectional Dijkstra",
+  "aliases": [
+   "bidirectional Dijkstra",
+   "bi-directional Dijkstra",
+   "bidirectional Dijkstra's algorithm"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "mid"
+ },
+ {
+  "name": "Uniform-cost search",
+  "aliases": [
+   "UCS",
+   "uniform cost search"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "mid"
+ },
+ {
+  "name": "Dial's algorithm",
+  "aliases": [
+   "Dial algorithm",
+   "Dial's shortest path"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "deep"
+ },
+ {
+  "name": "Yen's k-shortest paths algorithm",
+  "aliases": [
+   "Yen's algorithm",
+   "Yen's KSP",
+   "Yen KSP"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "deep"
+ },
+ {
+  "name": "Contraction hierarchies",
+  "aliases": [
+   "contraction hierarchy",
+   "contraction hierarchies speedup"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "deep"
+ },
+ {
+  "name": "Shortest Path Faster Algorithm",
+  "aliases": [
+   "SPFA",
+   "SPFA algorithm"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "deep"
+ },
+ {
+  "name": "Johnson's all-pairs shortest paths algorithm",
+  "aliases": [
+   "Johnson's APSP",
+   "Johnson all-pairs shortest path"
+  ],
+  "sub_kind": "shortest paths",
+  "depth": "deep"
+ },
+ {
+  "name": "Kruskal's algorithm",
+  "aliases": [
+   "Kruskal",
+   "Kruskal's MST",
+   "Kruskal MST"
+  ],
+  "sub_kind": "spanning trees",
+  "depth": "common"
+ },
+ {
+  "name": "Prim's algorithm",
+  "aliases": [
+   "Prim",
+   "Prim's MST",
+   "Prim MST"
+  ],
+  "sub_kind": "spanning trees",
+  "depth": "common"
+ },
+ {
+  "name": "Borůvka's algorithm",
+  "aliases": [
+   "Boruvka",
+   "Boruvka's algorithm",
+   "Boruvka MST"
+  ],
+  "sub_kind": "spanning trees",
+  "depth": "mid"
+ },
+ {
+  "name": "Reverse-delete algorithm",
+  "aliases": [
+   "reverse delete",
+   "reverse-delete MST"
+  ],
+  "sub_kind": "spanning trees",
+  "depth": "mid"
+ },
+ {
+  "name": "Chu-Liu/Edmonds' algorithm",
+  "aliases": [
+   "Chu-Liu Edmonds",
+   "Edmonds' algorithm",
+   "Chu-Liu/Edmonds arborescence"
+  ],
+  "sub_kind": "spanning trees",
+  "depth": "deep"
+ },
+ {
+  "name": "Gabow-Galil-Spencer-Tarjan algorithm",
+  "aliases": [
+   "GGST",
+   "Gabow-Galil-Spencer-Tarjan",
+   "Gabow-Galil"
+  ],
+  "sub_kind": "spanning trees",
+  "depth": "deep"
+ },
+ {
+  "name": "Ford-Fulkerson algorithm",
+  "aliases": [
+   "Ford Fulkerson",
+   "FF algorithm",
+   "Ford-Fulkerson method"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "common"
+ },
+ {
+  "name": "Edmonds-Karp algorithm",
+  "aliases": [
+   "Edmonds Karp",
+   "EK algorithm",
+   "Edmonds-Karp"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "common"
+ },
+ {
+  "name": "Dinic's algorithm",
+  "aliases": [
+   "Dinic",
+   "Dinitz's algorithm",
+   "Dinitz"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "mid"
+ },
+ {
+  "name": "Karger's algorithm",
+  "aliases": [
+   "Karger",
+   "Karger min cut",
+   "randomized contraction"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "mid"
+ },
+ {
+  "name": "Successive shortest path algorithm",
+  "aliases": [
+   "successive shortest path",
+   "SSP algorithm"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "mid"
+ },
+ {
+  "name": "Push-relabel algorithm",
+  "aliases": [
+   "push-relabel",
+   "Goldberg-Tarjan",
+   "preflow-push"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "deep"
+ },
+ {
+  "name": "Gomory-Hu tree construction",
+  "aliases": [
+   "Gomory-Hu tree",
+   "Gomory Hu",
+   "Gomory-Hu algorithm"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "deep"
+ },
+ {
+  "name": "Stoer-Wagner minimum cut",
+  "aliases": [
+   "Stoer-Wagner",
+   "Stoer Wagner",
+   "SW min cut"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "deep"
+ },
+ {
+  "name": "Boykov-Kolmogorov algorithm",
+  "aliases": [
+   "Boykov-Kolmogorov",
+   "BK algorithm",
+   "Boykov Kolmogorov"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "deep"
+ },
+ {
+  "name": "Capacity scaling algorithm",
+  "aliases": [
+   "capacity scaling",
+   "max-flow capacity scaling"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "deep"
+ },
+ {
+  "name": "Network simplex algorithm",
+  "aliases": [
+   "network simplex",
+   "min-cost flow network simplex"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "deep"
+ },
+ {
+  "name": "Cycle canceling algorithm",
+  "aliases": [
+   "cycle canceling",
+   "minimum-cost cycle canceling"
+  ],
+  "sub_kind": "flows and cuts",
+  "depth": "deep"
+ },
+ {
+  "name": "Hopcroft-Karp algorithm",
+  "aliases": [
+   "Hopcroft Karp",
+   "HK algorithm",
+   "Hopcroft-Karp matching"
+  ],
+  "sub_kind": "matchings",
+  "depth": "common"
+ },
+ {
+  "name": "Kuhn's algorithm",
+  "aliases": [
+   "Kuhn's matching",
+   "Kuhn augmenting path",
+   "Kuhn bipartite matching"
+  ],
+  "sub_kind": "matchings",
+  "depth": "mid"
+ },
+ {
+  "name": "Hungarian algorithm",
+  "aliases": [
+   "Kuhn-Munkres",
+   "Kuhn-Munkres algorithm",
+   "Munkres algorithm"
+  ],
+  "sub_kind": "matchings",
+  "depth": "deep"
+ },
+ {
+  "name": "Edmonds' blossom algorithm",
+  "aliases": [
+   "blossom algorithm",
+   "Edmonds blossom",
+   "Edmonds matching"
+  ],
+  "sub_kind": "matchings",
+  "depth": "deep"
+ },
+ {
+  "name": "Micali-Vazirani algorithm",
+  "aliases": [
+   "MV algorithm",
+   "Micali Vazirani",
+   "Micali-Vazirani matching"
+  ],
+  "sub_kind": "matchings",
+  "depth": "deep"
+ },
+ {
+  "name": "Topological sort",
+  "aliases": [
+   "topo sort",
+   "topological ordering",
+   "topsort"
+  ],
+  "sub_kind": "ordering and cycles",
+  "depth": "common"
+ },
+ {
+  "name": "Kahn's algorithm",
+  "aliases": [
+   "Kahn",
+   "Kahn's topological sort",
+   "Kahn topo sort"
+  ],
+  "sub_kind": "ordering and cycles",
+  "depth": "common"
+ },
+ {
+  "name": "Fleury's algorithm",
+  "aliases": [
+   "Fleury",
+   "Fleury's Eulerian path"
+  ],
+  "sub_kind": "ordering and cycles",
+  "depth": "mid"
+ },
+ {
+  "name": "Johnson's algorithm for elementary circuits",
+  "aliases": [
+   "Johnson's circuit algorithm",
+   "Johnson's cycle algorithm",
+   "Johnson circuits"
+  ],
+  "sub_kind": "ordering and cycles",
+  "depth": "deep"
+ },
+ {
+  "name": "Hierholzer's algorithm",
+  "aliases": [
+   "Hierholzer",
+   "Hierholzer Eulerian path",
+   "Hierholzer's Eulerian circuit"
+  ],
+  "sub_kind": "ordering and cycles",
+  "depth": "deep"
+ },
+ {
+  "name": "PageRank",
+  "aliases": [
+   "page rank",
+   "PageRank algorithm",
+   "Google PageRank"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "common"
+ },
+ {
+  "name": "Louvain method",
+  "aliases": [
+   "Louvain",
+   "Louvain community detection",
+   "Louvain algorithm"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "mid"
+ },
+ {
+  "name": "Girvan-Newman algorithm",
+  "aliases": [
+   "Girvan Newman",
+   "Girvan-Newman",
+   "edge betweenness community detection"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "mid"
+ },
+ {
+  "name": "Label propagation algorithm",
+  "aliases": [
+   "label propagation",
+   "LPA"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "mid"
+ },
+ {
+  "name": "HITS algorithm",
+  "aliases": [
+   "hubs and authorities",
+   "Kleinberg's HITS",
+   "HITS"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "mid"
+ },
+ {
+  "name": "Biconnected components algorithm",
+  "aliases": [
+   "biconnected components",
+   "BCC"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "mid"
+ },
+ {
+  "name": "Warshall's algorithm",
+  "aliases": [
+   "Warshall",
+   "Warshall transitive closure"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "mid"
+ },
+ {
+  "name": "Tarjan's bridge-finding algorithm",
+  "aliases": [
+   "Tarjan bridges",
+   "bridge-finding algorithm",
+   "Tarjan's bridge algorithm"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "deep"
+ },
+ {
+  "name": "Hopcroft-Tarjan articulation point algorithm",
+  "aliases": [
+   "articulation point algorithm",
+   "Hopcroft-Tarjan articulation points",
+   "Tarjan articulation points"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "deep"
+ },
+ {
+  "name": "Leiden algorithm",
+  "aliases": [
+   "Leiden",
+   "Leiden community detection"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "deep"
+ },
+ {
+  "name": "Brandes' algorithm",
+  "aliases": [
+   "Brandes algorithm",
+   "Brandes betweenness",
+   "Brandes' betweenness centrality"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "deep"
+ },
+ {
+  "name": "Suurballe's algorithm",
+  "aliases": [
+   "Suurballe",
+   "Suurballe-Tarjan"
+  ],
+  "sub_kind": "connectivity and decomposition",
+  "depth": "deep"
+ }
+]

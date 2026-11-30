@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py stream-cipher /Users/axvon/nullion/scripts/bank/mined/stream-cipher/final.json /Users/axvon/nullion/scripts/bank/mined/stream-cipher/agreed /Users/axvon/nullion/scripts/bank/mined/stream-cipher/resolved  [0s, exit 0]
+stream-cipher: 20 new candidates -> /Users/axvon/nullion/scripts/bank/mined/stream-cipher/final.json; 20 aliases added to bank/hardware-security-history/stream-cipher.md
+
+--- haiku call, 3s, exit 0, prompt 560 chars, stdout 54 chars
+{"0": "different", "1": "different", "2": "different"}
+stderr: usage: 1485 in, 244 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/stream-cipher/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+stream-cipher: 10 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  00:24:25
+   Duration  301ms (transform 62%, tests 21%, import 16%, worker 1%)
+
+

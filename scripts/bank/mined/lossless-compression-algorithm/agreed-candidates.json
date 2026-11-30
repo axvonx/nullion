@@ -1,16 +1,274 @@
 {
  "lossless-compression-algorithm": [
   {
-   "name": "Burrows-Wheeler transform",
+   "name": "LZ77",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LZ78",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Dictionary coder",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Byte-pair encoding",
    "aliases": [
-    "bwt"
+    "BPE"
    ],
    "judge": "npe"
   },
   {
-   "name": "Lempel-Ziv",
+   "name": "Canonical Huffman code",
    "aliases": [],
-   "judge": "off-by-one"
+   "judge": "npe"
+  },
+  {
+   "name": "Modified Huffman coding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shannon coding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shannon–Fano–Elias coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elias delta coding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Elias omega coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exponential-Golomb coding",
+   "aliases": [
+    "Exp-Golomb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fibonacci coding",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Negafibonacci coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Levenshtein coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Even–Rodeh coding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unary coding",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Context tree weighting",
+   "aliases": [
+    "CTW"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Context mixing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Grammar-based code",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sequitur algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Re-Pair",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PackBits",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Lossless JPEG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JBIG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FELICS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FFV1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Lossless Audio Codec",
+   "aliases": [
+    "ALAC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Monkey's Audio",
+   "aliases": [
+    "APE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WavPack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Audio Lossless Coding",
+   "aliases": [
+    "MPEG-4 ALS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shorten (codec)",
+   "aliases": [
+    "Shorten"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OptimFROG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lossless Transform Audio Compression",
+   "aliases": [
+    "LTAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meridian Lossless Packing",
+   "aliases": [
+    "MLP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dolby TrueHD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DTS-HD Master Audio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSU Lossless Video Codec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Huffyuv",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lagarith",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ut Video Codec Suite",
+   "aliases": [
+    "Ut Video"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Free Lossless Image Format",
+   "aliases": [
+    "FLIF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QOI (image format)",
+   "aliases": [
+    "QOI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AZ64",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Binary Ordered Compression for Unicode",
+   "aliases": [
+    "BOCU"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Point-to-Point Compression",
+   "aliases": [
+    "MPPC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Algorithm BSTW",
+   "aliases": [
+    "BSTW"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LZWL",
+   "aliases": [],
+   "judge": "heisenbug"
   }
  ]
 }

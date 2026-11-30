@@ -1,0 +1,552 @@
+[
+ {
+  "name": "k-means",
+  "aliases": [
+   "kmeans",
+   "k-means clustering",
+   "Lloyd's algorithm",
+   "Lloyd"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "common"
+ },
+ {
+  "name": "k-medoids",
+  "aliases": [
+   "k medoids",
+   "kmedoids",
+   "PAM",
+   "partitioning around medoids"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "common"
+ },
+ {
+  "name": "CLARANS",
+  "aliases": [
+   "clarans",
+   "Clustering Large Applications based on RANdomized Search"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "common"
+ },
+ {
+  "name": "fuzzy c-means",
+  "aliases": [
+   "FCM",
+   "fuzzy k-means",
+   "soft k-means"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "mid"
+ },
+ {
+  "name": "PAM",
+  "aliases": [
+   "partitioning around medoids",
+   "pam clustering"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "mid"
+ },
+ {
+  "name": "k-modes",
+  "aliases": [
+   "kmodes",
+   "k modes"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "mid"
+ },
+ {
+  "name": "bisecting k-means",
+  "aliases": [
+   "bisecting kmeans",
+   "bisect k-means"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "mid"
+ },
+ {
+  "name": "Gustafson-Kessel",
+  "aliases": [
+   "Gustafson Kessel",
+   "GK clustering",
+   "GK algorithm"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "deep"
+ },
+ {
+  "name": "kernel k-means",
+  "aliases": [
+   "kernel kmeans",
+   "kernelized k-means"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "deep"
+ },
+ {
+  "name": "X-means",
+  "aliases": [
+   "x-means",
+   "xmeans"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "deep"
+ },
+ {
+  "name": "G-means",
+  "aliases": [
+   "g-means",
+   "gmeans"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "deep"
+ },
+ {
+  "name": "Linde-Buzo-Gray",
+  "aliases": [
+   "LBG",
+   "LBG algorithm",
+   "Linde Buzo Gray"
+  ],
+  "sub_kind": "Partitioning",
+  "depth": "deep"
+ },
+ {
+  "name": "hierarchical clustering",
+  "aliases": [
+   "hierarchical cluster analysis",
+   "HCA",
+   "hierarchical agglomerative clustering"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "common"
+ },
+ {
+  "name": "agglomerative clustering",
+  "aliases": [
+   "agglomerative hierarchical clustering",
+   "AGNES",
+   "bottom-up clustering"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "common"
+ },
+ {
+  "name": "Ward's method",
+  "aliases": [
+   "Ward method",
+   "Ward linkage",
+   "Ward's minimum variance"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "common"
+ },
+ {
+  "name": "BIRCH",
+  "aliases": [
+   "birch clustering",
+   "Balanced Iterative Reducing and Clustering using Hierarchies"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "common"
+ },
+ {
+  "name": "single-linkage clustering",
+  "aliases": [
+   "single linkage",
+   "nearest neighbour clustering",
+   "SLINK-style single linkage"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "mid"
+ },
+ {
+  "name": "complete-linkage clustering",
+  "aliases": [
+   "complete linkage",
+   "furthest neighbour clustering",
+   "maximum linkage"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "mid"
+ },
+ {
+  "name": "UPGMA",
+  "aliases": [
+   "unweighted pair group method with arithmetic mean",
+   "average linkage clustering"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "mid"
+ },
+ {
+  "name": "CURE",
+  "aliases": [
+   "cure clustering",
+   "Clustering Using REpresentatives"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "mid"
+ },
+ {
+  "name": "Chameleon",
+  "aliases": [
+   "chameleon clustering",
+   "Chameleon algorithm"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "mid"
+ },
+ {
+  "name": "SLINK",
+  "aliases": [
+   "sibson linkage",
+   "SLINK algorithm"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "deep"
+ },
+ {
+  "name": "CLINK",
+  "aliases": [
+   "complete linkage CLINK",
+   "defays CLINK"
+  ],
+  "sub_kind": "Hierarchical",
+  "depth": "deep"
+ },
+ {
+  "name": "DBSCAN",
+  "aliases": [
+   "dbscan clustering",
+   "density-based spatial clustering of applications with noise"
+  ],
+  "sub_kind": "Density-based",
+  "depth": "common"
+ },
+ {
+  "name": "OPTICS",
+  "aliases": [
+   "optics clustering",
+   "Ordering Points To Identify the Clustering Structure"
+  ],
+  "sub_kind": "Density-based",
+  "depth": "common"
+ },
+ {
+  "name": "HDBSCAN",
+  "aliases": [
+   "hdbscan clustering",
+   "hierarchical DBSCAN"
+  ],
+  "sub_kind": "Density-based",
+  "depth": "common"
+ },
+ {
+  "name": "DENCLUE",
+  "aliases": [
+   "denclue clustering",
+   "DENsity-based CLUstEring"
+  ],
+  "sub_kind": "Density-based",
+  "depth": "deep"
+ },
+ {
+  "name": "OPTICS-xi",
+  "aliases": [
+   "OPTICS xi",
+   "xi clustering"
+  ],
+  "sub_kind": "Density-based",
+  "depth": "deep"
+ },
+ {
+  "name": "DBSCAN++",
+  "aliases": [
+   "DBSCAN plus plus",
+   "dbscan pp"
+  ],
+  "sub_kind": "Density-based",
+  "depth": "deep"
+ },
+ {
+  "name": "GDBSCAN",
+  "aliases": [
+   "generalized DBSCAN",
+   "generalised DBSCAN"
+  ],
+  "sub_kind": "Density-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Mean Shift",
+  "aliases": [
+   "mean-shift",
+   "meanshift",
+   "mean shift clustering"
+  ],
+  "sub_kind": "Mode-seeking and exemplar-based",
+  "depth": "common"
+ },
+ {
+  "name": "Affinity Propagation",
+  "aliases": [
+   "affinity propagation clustering",
+   "AP clustering"
+  ],
+  "sub_kind": "Mode-seeking and exemplar-based",
+  "depth": "common"
+ },
+ {
+  "name": "Quick Shift",
+  "aliases": [
+   "quickshift",
+   "quick-shift"
+  ],
+  "sub_kind": "Mode-seeking and exemplar-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Medoid shift",
+  "aliases": [
+   "medoidshift",
+   "medoid-shift"
+  ],
+  "sub_kind": "Mode-seeking and exemplar-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Gaussian mixture model",
+  "aliases": [
+   "Gaussian mixture models",
+   "GMM",
+   "gaussian mixture clustering"
+  ],
+  "sub_kind": "Model-based",
+  "depth": "common"
+ },
+ {
+  "name": "latent class analysis",
+  "aliases": [
+   "latent class clustering",
+   "LCA"
+  ],
+  "sub_kind": "Model-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Dirichlet process mixture",
+  "aliases": [
+   "Dirichlet process mixture model",
+   "DPMM",
+   "Dirichlet process clustering"
+  ],
+  "sub_kind": "Model-based",
+  "depth": "mid"
+ },
+ {
+  "name": "COBWEB",
+  "aliases": [
+   "cobweb clustering",
+   "COBWEB concept clustering"
+  ],
+  "sub_kind": "Model-based",
+  "depth": "mid"
+ },
+ {
+  "name": "AutoClass",
+  "aliases": [
+   "autoclass clustering",
+   "AutoClass Bayesian clustering"
+  ],
+  "sub_kind": "Model-based",
+  "depth": "deep"
+ },
+ {
+  "name": "CLIQUE",
+  "aliases": [
+   "clique clustering",
+   "CLustering In QUEst"
+  ],
+  "sub_kind": "Grid and subspace",
+  "depth": "mid"
+ },
+ {
+  "name": "STING",
+  "aliases": [
+   "sting clustering",
+   "STatistical INformation Grid"
+  ],
+  "sub_kind": "Grid and subspace",
+  "depth": "mid"
+ },
+ {
+  "name": "WaveCluster",
+  "aliases": [
+   "wave cluster",
+   "wavecluster algorithm"
+  ],
+  "sub_kind": "Grid and subspace",
+  "depth": "mid"
+ },
+ {
+  "name": "PROCLUS",
+  "aliases": [
+   "proclus clustering",
+   "PROjected CLUStering"
+  ],
+  "sub_kind": "Grid and subspace",
+  "depth": "deep"
+ },
+ {
+  "name": "MAFIA",
+  "aliases": [
+   "mafia clustering",
+   "Merging Adaptive Finite Intervals"
+  ],
+  "sub_kind": "Grid and subspace",
+  "depth": "deep"
+ },
+ {
+  "name": "ENCLUS",
+  "aliases": [
+   "enclus clustering",
+   "entropy-based subspace clustering"
+  ],
+  "sub_kind": "Grid and subspace",
+  "depth": "deep"
+ },
+ {
+  "name": "DOC",
+  "aliases": [
+   "doc clustering",
+   "Density-based Optimal projective Clustering"
+  ],
+  "sub_kind": "Grid and subspace",
+  "depth": "deep"
+ },
+ {
+  "name": "spectral clustering",
+  "aliases": [
+   "spectral cluster analysis",
+   "graph spectral clustering"
+  ],
+  "sub_kind": "Spectral and graph-similarity",
+  "depth": "common"
+ },
+ {
+  "name": "Markov clustering",
+  "aliases": [
+   "MCL",
+   "MCL clustering",
+   "Markov cluster algorithm"
+  ],
+  "sub_kind": "Spectral and graph-similarity",
+  "depth": "common"
+ },
+ {
+  "name": "normalized cut",
+  "aliases": [
+   "normalised cut",
+   "Shi-Malik",
+   "Ncut"
+  ],
+  "sub_kind": "Spectral and graph-similarity",
+  "depth": "mid"
+ },
+ {
+  "name": "ROCK",
+  "aliases": [
+   "rock clustering",
+   "Robust Clustering using links"
+  ],
+  "sub_kind": "Spectral and graph-similarity",
+  "depth": "mid"
+ },
+ {
+  "name": "spectral co-clustering",
+  "aliases": [
+   "spectral coclustering",
+   "co-clustering spectral"
+  ],
+  "sub_kind": "Spectral and graph-similarity",
+  "depth": "mid"
+ },
+ {
+  "name": "power iteration clustering",
+  "aliases": [
+   "PIC",
+   "power iteration clustering algorithm"
+  ],
+  "sub_kind": "Spectral and graph-similarity",
+  "depth": "deep"
+ },
+ {
+  "name": "spectral biclustering",
+  "aliases": [
+   "spectral bicluster",
+   "Kluger biclustering"
+  ],
+  "sub_kind": "Spectral and graph-similarity",
+  "depth": "deep"
+ },
+ {
+  "name": "Chinese whispers",
+  "aliases": [
+   "chinese whispers clustering",
+   "Chinese Whispers graph clustering"
+  ],
+  "sub_kind": "Spectral and graph-similarity",
+  "depth": "deep"
+ },
+ {
+  "name": "self-organising map",
+  "aliases": [
+   "self-organizing map",
+   "SOM",
+   "Kohonen map",
+   "Kohonen network"
+  ],
+  "sub_kind": "Competitive and neural",
+  "depth": "mid"
+ },
+ {
+  "name": "adaptive resonance theory",
+  "aliases": [
+   "ART",
+   "adaptive resonance theory clustering"
+  ],
+  "sub_kind": "Competitive and neural",
+  "depth": "deep"
+ },
+ {
+  "name": "growing neural gas",
+  "aliases": [
+   "GNG",
+   "growing neural gas clustering"
+  ],
+  "sub_kind": "Competitive and neural",
+  "depth": "deep"
+ },
+ {
+  "name": "neural gas",
+  "aliases": [
+   "neural-gas",
+   "Martinetz neural gas"
+  ],
+  "sub_kind": "Competitive and neural",
+  "depth": "deep"
+ },
+ {
+  "name": "Fuzzy ART",
+  "aliases": [
+   "fuzzy adaptive resonance theory",
+   "FuzzyART"
+  ],
+  "sub_kind": "Competitive and neural",
+  "depth": "deep"
+ }
+]

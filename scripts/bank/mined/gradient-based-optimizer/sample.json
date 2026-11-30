@@ -1,106 +1,58 @@
 [
  {
-  "name": "AdaGrad-Norm",
+  "name": "COCOB",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Fromage",
+  "name": "ADOPT",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Hessian-free optimization",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Adadelta",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Lookahead",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "QHAdam",
+  "name": "MoMo",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "LARS",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "momentum SGD",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Adan",
+  "name": "GaLore",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Rprop",
+  "name": "Landweber iteration",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ACProp",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AdEMAMix",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DoG",
   "aliases": [
-   "Resilient Backpropagation"
+   "Distance over Gradients"
   ],
-  "tier": "Race condition"
- },
- {
-  "name": "AdaHessian",
-  "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "NAdam",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Schedule-Free AdamW",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "AdaBound",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Sophia",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Ranger",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Adam-mini",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Apollo",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "RAdam",
+  "name": "Barzilai–Borwein method",
   "aliases": [
-   "Rectified Adam"
+   "Barzilai-Borwein"
   ],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  },
  {
-  "name": "Adafactor",
-  "aliases": [],
-  "tier": "Race condition"
+  "name": "Sharpness-Aware Minimization",
+  "aliases": [
+   "SAM"
+  ],
+  "tier": "Null pointer exception"
  }
 ]

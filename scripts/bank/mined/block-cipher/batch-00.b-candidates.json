@@ -1,125 +1,494 @@
 {
-  "block-cipher": [
-    {
-      "name": "AES",
-      "aliases": ["Advanced Encryption Standard", "Rijndael"],
-      "judge": "off-by-one",
-      "evidence": "aes",
-      "why": "ubiquitous NIST-standardized 128-bit symmetric block cipher"
-    },
-    {
-      "name": "DES",
-      "aliases": ["Data Encryption Standard", "des_generic"],
-      "judge": "off-by-one",
-      "evidence": "des_generic",
-      "why": "classic 1970s NIST-standardized 64-bit Feistel block cipher"
-    },
-    {
-      "name": "Blowfish",
-      "aliases": ["blowfish_common", "blowfish_generic"],
-      "judge": "npe",
-      "evidence": "blowfish_generic",
-      "why": "widely known 64-bit Feistel block cipher designed by Bruce Schneier"
-    },
-    {
-      "name": "Twofish",
-      "aliases": ["twofish_common", "twofish_generic"],
-      "judge": "npe",
-      "evidence": "twofish_generic",
-      "why": "well-known 128-bit AES finalist block cipher by Bruce Schneier"
-    },
-    {
-      "name": "Serpent",
-      "aliases": ["serpent_generic"],
-      "judge": "leak",
-      "evidence": "serpent_generic",
-      "why": "128-bit AES finalist block cipher known for conservative security margin"
-    },
-    {
-      "name": "Camellia",
-      "aliases": ["camellia_generic"],
-      "judge": "leak",
-      "evidence": "camellia_generic",
-      "why": "128-bit block cipher jointly developed by Mitsubishi and NTT"
-    },
-    {
-      "name": "IDEA",
-      "aliases": ["International Data Encryption Algorithm"],
-      "judge": "leak",
-      "evidence": "idea",
-      "why": "64-bit block cipher originally used in PGP"
-    },
-    {
-      "name": "TEA",
-      "aliases": ["Tiny Encryption Algorithm"],
-      "judge": "leak",
-      "evidence": "tea",
-      "why": "compact 64-bit Feistel block cipher by Wheeler and Needham"
-    },
-    {
-      "name": "CAST-128",
-      "aliases": ["CAST5", "cast5_generic"],
-      "judge": "leak",
-      "evidence": "cast5_generic",
-      "why": "64-bit Feistel block cipher standardized in RFC 2144"
-    },
-    {
-      "name": "RC2",
-      "aliases": [],
-      "judge": "leak",
-      "evidence": "rc2",
-      "why": "legacy 64-bit block cipher designed by Ron Rivest"
-    },
-    {
-      "name": "RC5",
-      "aliases": [],
-      "judge": "leak",
-      "evidence": "rc5",
-      "why": "parameterized block cipher by Ron Rivest with data-dependent rotations"
-    },
-    {
-      "name": "CAST-256",
-      "aliases": ["CAST6", "cast6_generic"],
-      "judge": "race",
-      "evidence": "cast6_generic",
-      "why": "128-bit AES candidate block cipher standardized in RFC 2612"
-    },
-    {
-      "name": "ARIA",
-      "aliases": ["aria_generic"],
-      "judge": "race",
-      "evidence": "aria_generic",
-      "why": "South Korean national standard 128-bit block cipher"
-    },
-    {
-      "name": "SEED",
-      "aliases": [],
-      "judge": "race",
-      "evidence": "seed",
-      "why": "128-bit Feistel block cipher developed by KISA"
-    },
-    {
-      "name": "SM4",
-      "aliases": ["sm4_generic"],
-      "judge": "race",
-      "evidence": "sm4",
-      "why": "Chinese national standard 128-bit block cipher"
-    },
-    {
-      "name": "Anubis",
-      "aliases": [],
-      "judge": "heisenbug",
-      "evidence": "anubis",
-      "why": "128-bit NESSIE candidate block cipher by Rijmen and Barreto"
-    },
-    {
-      "name": "KHAZAD",
-      "aliases": [],
-      "judge": "heisenbug",
-      "evidence": "khazad",
-      "why": "64-bit NESSIE candidate block cipher by Barreto and Rijmen"
-    }
-  ],
-  "womm_candidates": ["Twofish", "Serpent", "TEA"],
-  "bitflip_candidates": ["Anubis", "KHAZAD", "CAST-256"]
+ "block-cipher": [
+  {
+   "name": "AES",
+   "aliases": [
+    "Rijndael",
+    "Advanced Encryption Standard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AES implementations (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "DES",
+   "aliases": [
+    "Data Encryption Standard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ladder-DES (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Blowfish",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Blowfish (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Camellia",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Camellia (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "ARIA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ARIA (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Akelarre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akelarre (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Anubis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anubis (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "BATON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BATON (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "BEAR and LION",
+   "aliases": [
+    "BEAR",
+    "LION"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BEAR and LION ciphers (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "BaseKing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BaseKing (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "BassOmatic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BassOmatic (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "CAST-128",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cast (openssl/openssl/crypto (dir names))"
+  },
+  {
+   "name": "CIKS-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CIKS-1 (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "CIPHERUNICORN-A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CIPHERUNICORN-A (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "CIPHERUNICORN-E",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CIPHERUNICORN-E (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "COCONUT98",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COCONUT98 (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "CS-Cipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CS-Cipher (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Cellular Message Encryption Algorithm",
+   "aliases": [
+    "CMEA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cellular Message Encryption Algorithm (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Chiasmus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chiasmus (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "COBRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cobra ciphers (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Crab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crab (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Cryptomeria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cryptomeria cipher (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "DFC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DFC (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "E2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E2 (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "EnRUPT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EnRUPT (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "FEA-M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FEA-M (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "FROG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FROG (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "GDES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GDES (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "GOST 28147-89",
+   "aliases": [
+    "GOST"
+   ],
+   "judge": "leak",
+   "evidence": "GOST (block cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Grand Cru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grand Cru (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Hasty Pudding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hasty Pudding cipher (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "ICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ICE (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "IDEA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IDEA NXT (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "IDEA NXT",
+   "aliases": [
+    "FOX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IDEA NXT (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "KN-Cipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KN-Cipher (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Kalyna",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kalyna (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "KeeLoq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeeLoq (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Khufu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Khufu and Khafre (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Khafre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Khufu and Khafre (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "LEA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LEA (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "LOKI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOKI (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Ladder-DES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ladder-DES (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Lucifer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lucifer (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "M6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M6 (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "M8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M8 (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "MARS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MARS (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "MESH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MESH (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "MMB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MMB (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "MULTI2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MULTI2 (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "MacGuffin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacGuffin (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Madryga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Madryga (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Mercy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mercy (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "MultiSwap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MultiSwap (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "NUSH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NUSH (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "New Data Seal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "New Data Seal (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "NewDES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NewDES (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Nimbus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nimbus (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "PC1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PC1 cipher (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "PRINCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prince (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Q (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "QARMA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QARMA (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Red Pike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Red Pike (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "S-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S-1 block cipher (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "SAVILLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAVILLE (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "SC2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SC2000 (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "SHACAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHACAL (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "SHARK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHARK (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "SM4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SM4 (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "SXAL/MBAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SXAL/MBAL (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "SAFER",
+   "aliases": [
+    "Secure and Fast Encryption Routine"
+   ],
+   "judge": "race",
+   "evidence": "Secure and Fast Encryption Routine (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Serpent",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Serpent (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Simon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Simon (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Skipjack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Skipjack (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Speck",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Speck (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Spectr-H64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spectr-H64 (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Square (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Treyfer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Treyfer (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "UES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UES (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  },
+  {
+   "name": "Zodiac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zodiac (cipher) (Wikipedia Category:Block ciphers (article titles))"
+  }
+ ]
 }

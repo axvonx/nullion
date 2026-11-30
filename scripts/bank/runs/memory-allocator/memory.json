@@ -1,0 +1,582 @@
+{
+ "subkinds": [
+  {
+   "name": "general-purpose",
+   "answers": [
+    {
+     "name": "dlmalloc",
+     "aliases": [
+      "Doug Lea malloc",
+      "Doug Lea's malloc",
+      "Doug Lea's allocator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ptmalloc",
+     "aliases": [
+      "ptmalloc2",
+      "glibc malloc",
+      "glibc allocator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "tcmalloc",
+     "aliases": [
+      "thread-caching malloc",
+      "TCMalloc",
+      "Google tcmalloc"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "jemalloc",
+     "aliases": [
+      "JEMalloc",
+      "je malloc",
+      "Jason Evans malloc"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "mimalloc",
+     "aliases": [
+      "Microsoft mimalloc",
+      "mi-malloc",
+      "mi malloc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hoard",
+     "aliases": [
+      "Hoard allocator",
+      "Berger Hoard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Low Fragmentation Heap",
+     "aliases": [
+      "LFH",
+      "Windows LFH"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows NT heap",
+     "aliases": [
+      "NT heap",
+      "Windows heap"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "snmalloc",
+     "aliases": [
+      "SNMalloc",
+      "sn malloc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rpmalloc",
+     "aliases": [
+      "RPMalloc",
+      "Rampant Pixels malloc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mesh",
+     "aliases": [
+      "Mesh allocator",
+      "Mesh malloc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "nedmalloc",
+     "aliases": [
+      "NedMalloc",
+      "ned malloc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "libumem",
+     "aliases": [
+      "umem",
+      "Solaris libumem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lockless allocator",
+     "aliases": [
+      "Lockless Inc. malloc",
+      "lockless malloc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jemalloc/jemalloc",
+     "path": "src",
+     "why": "jemalloc source tree"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/mimalloc",
+     "path": "src",
+     "why": "mimalloc source tree"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd/contrib/jemalloc",
+     "why": "jemalloc vendored in FreeBSD"
+    }
+   ]
+  },
+  {
+   "name": "hardened and security-focused",
+   "answers": [
+    {
+     "name": "Scudo",
+     "aliases": [
+      "LLVM Scudo",
+      "Scudo allocator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "hardened_malloc",
+     "aliases": [
+      "hardened malloc",
+      "GrapheneOS hardened_malloc",
+      "h_malloc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenBSD malloc",
+     "aliases": [
+      "omalloc",
+      "OpenBSD allocator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DieHarder",
+     "aliases": [
+      "Die Harder",
+      "Die-Harder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "isoalloc",
+     "aliases": [
+      "iso alloc",
+      "isoalloc allocator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PartitionAlloc",
+     "aliases": [
+      "Chromium PartitionAlloc",
+      "Partition alloc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/llvm/compiler-rt/lib/scudo/standalone",
+     "why": "Scudo allocator sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/GrapheneOS/hardened_malloc",
+     "why": "hardened_malloc repository"
+    }
+   ]
+  },
+  {
+   "name": "embedded and real-time",
+   "answers": [
+    {
+     "name": "TLSF",
+     "aliases": [
+      "Two-Level Segregated Fit",
+      "Two-level segregated fit allocator",
+      "tlsf allocator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FreeRTOS heap_4",
+     "aliases": [
+      "heap4",
+      "FreeRTOS heap4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FreeRTOS heap_5",
+     "aliases": [
+      "heap5",
+      "FreeRTOS heap5"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FreeRTOS heap_2",
+     "aliases": [
+      "heap2",
+      "FreeRTOS heap2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "newlib nano-malloc",
+     "aliases": [
+      "nano-malloc",
+      "newlib nano malloc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Half-fit",
+     "aliases": [
+      "Half-fit allocator",
+      "half fit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "FreeRTOS/FreeRTOS-Kernel",
+     "path": "portable/MemMang",
+     "why": "FreeRTOS heap_1 to heap_5 implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Memory management",
+     "why": "broad memory management articles"
+    }
+   ]
+  },
+  {
+   "name": "kernel object and slab allocators",
+   "answers": [
+    {
+     "name": "SLUB",
+     "aliases": [
+      "SLUB allocator",
+      "Linux SLUB"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SLAB",
+     "aliases": [
+      "Linux SLAB",
+      "SLAB allocator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bonwick slab allocator",
+     "aliases": [
+      "Bonwick slab",
+      "slab allocator (Bonwick)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Solaris kmem",
+     "aliases": [
+      "kmem",
+      "Solaris kmem allocator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Linux buddy allocator",
+     "aliases": [
+      "Linux page allocator",
+      "kernel buddy allocator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SLOB",
+     "aliases": [
+      "SLOB allocator",
+      "Linux SLOB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SLQB",
+     "aliases": [
+      "Linux SLQB",
+      "SLQB allocator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Solaris magazine allocator",
+     "aliases": [
+      "magazine layer",
+      "magazine allocator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XNU zone allocator",
+     "aliases": [
+      "zone allocator",
+      "XNU zone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UMA",
+     "aliases": [
+      "Universal Memory Allocator",
+      "FreeBSD UMA"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/mm",
+     "why": "SLAB, SLUB, SLOB and the page allocator"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu/osfmk/kern",
+     "why": "XNU zone allocator"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/vm",
+     "why": "FreeBSD UMA"
+    }
+   ]
+  },
+  {
+   "name": "arena, pool and region allocators",
+   "answers": [
+    {
+     "name": "obstack",
+     "aliases": [
+      "GNU obstack",
+      "obstacks"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apache APR pools",
+     "aliases": [
+      "APR pools",
+      "Apache Portable Runtime pools"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "arena allocator",
+     "aliases": [
+      "arena",
+      "memory arena"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Region-based allocation",
+     "aliases": [
+      "region allocator",
+      "region-based memory management"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pool allocator",
+     "aliases": [
+      "memory pool",
+      "object pool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bump allocator",
+     "aliases": [
+      "bump pointer",
+      "linear allocator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pymalloc",
+     "aliases": [
+      "Python pymalloc",
+      "CPython pymalloc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "talloc",
+     "aliases": [
+      "Samba talloc",
+      "hierarchical talloc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GSlice",
+     "aliases": [
+      "GLib slice allocator",
+      "GLib GSlice"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vmem",
+     "aliases": [
+      "Bonwick vmem",
+      "vmem resource allocator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AllocSet",
+     "aliases": [
+      "PostgreSQL AllocSet",
+      "postgres AllocSet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres/src/backend/utils/mmgr",
+     "why": "PostgreSQL AllocSet, generation and slab contexts"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython/Objects",
+     "why": "CPython obmalloc (pymalloc)"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Memory management",
+     "why": "broad memory management articles"
+    }
+   ]
+  },
+  {
+   "name": "fit and placement algorithms",
+   "answers": [
+    {
+     "name": "buddy system",
+     "aliases": [
+      "binary buddy",
+      "buddy allocator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "first-fit",
+     "aliases": [
+      "first fit",
+      "first-fit allocation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "best-fit",
+     "aliases": [
+      "best fit",
+      "best-fit allocation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "next-fit",
+     "aliases": [
+      "next fit",
+      "rover"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "worst-fit",
+     "aliases": [
+      "worst fit",
+      "worst-fit allocation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "segregated free lists",
+     "aliases": [
+      "segregated fit",
+      "segregated free list"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fibonacci buddy system",
+     "aliases": [
+      "Fibonacci buddy",
+      "fibonacci buddy allocator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boundary tag allocation",
+     "aliases": [
+      "boundary tags",
+      "boundary-tag method"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sequential fit",
+     "aliases": [
+      "sequential fit allocation",
+      "sequential-fit allocator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Quick fit",
+     "aliases": [
+      "quick fit",
+      "Weinstock quick fit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Memory management",
+     "why": "broad memory management articles including fit and placement strategies"
+    }
+   ]
+  }
+ ]
+}

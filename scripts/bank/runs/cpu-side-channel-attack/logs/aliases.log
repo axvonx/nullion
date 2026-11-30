@@ -1,3 +1,10 @@
 --- haiku call, 27s, exit 0, prompt 4157 chars, stdout 652 chars
 {"aliases": {"ZombieLoad": ["Microarchitectural Load Port Data Sampling", "MLPDS"], "Spectre v1": ["Spectre variant 1"], "Spectre v2": ["Spectre variant 2", "Spectre-BTB"], "Spectre v4": ["Spectre variant 4"], "Electromagnetic attack": ["Electromagnetic analysis", "EMA"], "CacheOut": ["L1D Eviction Sampling", "L1DES"], "Branch History Injection": ["BHI", "Spectre-BHB"]}, "merges": [{"keep": "Spectre v1", "fold": ["Spectre-PHT", "Bounds check bypass"], "why": "Same bounds-check-bypass attack (CVE-2017-5753) under different names"}, {"keep": "Spectre v2", "fold": ["Branch target injection"], "why": "Intel's name for Spectre v2 (CVE-2017-5715)"}]}
 stderr: usage: 3098 in, 6399 out
+--- haiku call, 11s, exit 0, prompt 5730 chars, stdout 512 chars
+{"aliases": {"Spectre v1": ["Bounds Check Bypass", "BCB"], "Spectre-PHT": ["Bounds Check Bypass", "BCB"], "Spectre v2": ["Branch Target Injection", "BTI"], "ZombieLoad": ["Microarchitectural Fill Buffer Data Sampling", "MFBDS"], "CacheOut": ["L1D Eviction Sampling"], "Branch History Injection": ["BHI", "Spectre-BHB"]}, "queries": {"Lazy FP": "LazyFP Intel FPU register leak attack", "Spoiler": "Spoiler speculative load hazards CPU attack", "cross-thread-rsb": "cross-thread return stack buffer attack Intel"}}
+stderr: usage: 3552 in, 2246 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py cpu-side-channel-attack --bare-only --with-search  [11s, exit 0]
+cpu-side-channel-attack: {'cid': 'cpu-side-channel-attack', 'applied': 0, 'proposed': 3, 'dropped': 6}
+1 categories: 0 entries got aliases, 3 proposals
+

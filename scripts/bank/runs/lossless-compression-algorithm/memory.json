@@ -1,0 +1,629 @@
+{
+ "subkinds": [
+  {
+   "name": "dictionary coders",
+   "answers": [
+    {
+     "name": "LZ77",
+     "aliases": [
+      "Lempel-Ziv 1977",
+      "LZ1"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LZW",
+     "aliases": [
+      "Lempel-Ziv-Welch",
+      "Lempel Ziv Welch"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DEFLATE",
+     "aliases": [
+      "deflate",
+      "RFC 1951"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LZSS",
+     "aliases": [
+      "Lempel-Ziv-Storer-Szymanski"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LZO",
+     "aliases": [
+      "Lempel-Ziv-Oberhumer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LZ4",
+     "aliases": [
+      "lz4",
+      "LZ4 compression"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Snappy",
+     "aliases": [
+      "Google Snappy",
+      "snappy compression"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LZ78",
+     "aliases": [
+      "Lempel-Ziv 1978",
+      "LZ2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LZMA",
+     "aliases": [
+      "Lempel-Ziv-Markov chain",
+      "LZMA2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zstandard",
+     "aliases": [
+      "ZStandard",
+      "ZSTD algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brotli",
+     "aliases": [
+      "brotli compression"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LZRW1",
+     "aliases": [
+      "LZRW"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QuickLZ",
+     "aliases": [
+      "Quick LZ"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LZFSE",
+     "aliases": [
+      "Lempel-Ziv Finite State Entropy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LZX",
+     "aliases": [
+      "LZX compression",
+      "LZX algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LZP",
+     "aliases": [
+      "Lempel-Ziv prediction"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless compression algorithms",
+     "path": "",
+     "why": "lists lossless compression algorithms broadly"
+    },
+    {
+     "kind": "github",
+     "ref": "inikep/lzbench",
+     "path": "",
+     "why": "benchmark suite of LZ-family compressors"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "general algorithm list including compression entries"
+    }
+   ]
+  },
+  {
+   "name": "entropy coders",
+   "answers": [
+    {
+     "name": "Huffman coding",
+     "aliases": [
+      "Huffman",
+      "Huffman encoding"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "arithmetic coding",
+     "aliases": [
+      "arithmetic encoding",
+      "arith coding"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Shannon-Fano coding",
+     "aliases": [
+      "Shannon-Fano",
+      "Shannon Fano coding"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "range coding",
+     "aliases": [
+      "range encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ANS",
+     "aliases": [
+      "asymmetric numeral systems",
+      "ANS coding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adaptive Huffman coding",
+     "aliases": [
+      "adaptive Huffman",
+      "FGK algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rANS",
+     "aliases": [
+      "range asymmetric numeral systems"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tANS",
+     "aliases": [
+      "tabled ANS",
+      "table ANS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FSE",
+     "aliases": [
+      "finite state entropy"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Entropy coding",
+     "path": "",
+     "why": "entropy coding methods"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "general algorithm list with coding entries"
+    }
+   ]
+  },
+  {
+   "name": "variable-to-fixed and grammar coders",
+   "answers": [
+    {
+     "name": "Byte pair encoding",
+     "aliases": [
+      "BPE",
+      "byte pair encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tunstall coding",
+     "aliases": [
+      "Tunstall",
+      "Tunstall code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Re-Pair",
+     "aliases": [
+      "RePair",
+      "Re Pair"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sequitur",
+     "aliases": [
+      "SEQUITUR algorithm",
+      "Nevill-Manning Witten"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LZ-End",
+     "aliases": [
+      "LZEnd",
+      "LZ End"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless compression algorithms",
+     "path": "",
+     "why": "lists lossless compression methods including grammar coders"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "path": "",
+     "why": "general algorithm list"
+    }
+   ]
+  },
+  {
+   "name": "run and universal codes",
+   "answers": [
+    {
+     "name": "run-length encoding",
+     "aliases": [
+      "RLE",
+      "run length encoding"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Elias gamma coding",
+     "aliases": [
+      "Elias gamma",
+      "gamma code"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Golomb coding",
+     "aliases": [
+      "Golomb code",
+      "Golomb codes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rice coding",
+     "aliases": [
+      "Rice code",
+      "Golomb-Rice coding"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Elias delta coding",
+     "aliases": [
+      "Elias delta",
+      "delta code"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Exp-Golomb coding",
+     "aliases": [
+      "Exponential-Golomb",
+      "Exp Golomb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "unary coding",
+     "aliases": [
+      "unary code",
+      "unary encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fibonacci coding",
+     "aliases": [
+      "Zeckendorf code",
+      "Fibonacci code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Elias omega coding",
+     "aliases": [
+      "Elias omega",
+      "omega code"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Entropy coding",
+     "path": "",
+     "why": "universal and integer codes are filed under entropy coding"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless compression algorithms",
+     "path": "",
+     "why": "lists run-length and universal code articles"
+    }
+   ]
+  },
+  {
+   "name": "block-sorting coders",
+   "answers": [
+    {
+     "name": "Burrows-Wheeler coding",
+     "aliases": [
+      "BWT compression",
+      "Burrows-Wheeler compression"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bijective BWT",
+     "aliases": [
+      "bijective Burrows-Wheeler",
+      "bijective block sorting"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "inikep/lzbench",
+     "path": "",
+     "why": "benchmark suite that includes block-sorting compressors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless compression algorithms",
+     "path": "",
+     "why": "lists lossless compression methods"
+    }
+   ]
+  },
+  {
+   "name": "context-modelling coders",
+   "answers": [
+    {
+     "name": "PPM",
+     "aliases": [
+      "prediction by partial matching",
+      "PPM compression"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "context mixing",
+     "aliases": [
+      "CM",
+      "context mixing coder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PAQ",
+     "aliases": [
+      "PAQ8",
+      "paq compression"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZPAQ",
+     "aliases": [
+      "ZPAQ algorithm",
+      "ZPAQ compression"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PPMd",
+     "aliases": [
+      "PPMd var.H",
+      "Shkarin PPM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CTW",
+     "aliases": [
+      "context tree weighting",
+      "Context Tree Weighting"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cmix",
+     "aliases": [
+      "CMIX",
+      "cmix compressor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DMC",
+     "aliases": [
+      "dynamic Markov compression",
+      "dynamic Markov coding"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless compression algorithms",
+     "path": "",
+     "why": "lists context-modelling compression methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Data compression",
+     "path": "",
+     "why": "broader data compression articles"
+    }
+   ]
+  },
+  {
+   "name": "lossless audio, image and video codecs",
+   "answers": [
+    {
+     "name": "FLAC",
+     "aliases": [
+      "Free Lossless Audio Codec",
+      "flac codec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ALAC",
+     "aliases": [
+      "Apple Lossless",
+      "Apple Lossless Audio Codec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "lossless JPEG",
+     "aliases": [
+      "JPEG lossless",
+      "lossless JPEG coding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "lossless WebP",
+     "aliases": [
+      "WebP lossless",
+      "WebP lossless mode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WavPack",
+     "aliases": [
+      "WavPack lossless",
+      "wavpack codec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Monkey's Audio",
+     "aliases": [
+      "APE",
+      "Monkeys Audio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JPEG-LS",
+     "aliases": [
+      "JPEG LS",
+      "LOCO-I"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FFV1",
+     "aliases": [
+      "FFV1 codec",
+      "FF Video Codec 1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HuffYUV",
+     "aliases": [
+      "Huffyuv",
+      "HFYU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MPEG-4 ALS",
+     "aliases": [
+      "ALS",
+      "MPEG-4 Audio Lossless Coding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TTA",
+     "aliases": [
+      "True Audio",
+      "TTA codec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FELICS",
+     "aliases": [
+      "FELICS algorithm",
+      "fast efficient lossless image compression"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CALIC",
+     "aliases": [
+      "Context Adaptive Lossless Image Coding",
+      "CALIC algorithm"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless audio codecs",
+     "path": "",
+     "why": "lossless audio codec articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless video codecs",
+     "path": "",
+     "why": "lossless video codec articles"
+    }
+   ]
+  }
+ ]
+}

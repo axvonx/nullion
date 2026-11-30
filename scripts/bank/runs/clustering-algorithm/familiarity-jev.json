@@ -198,5 +198,57 @@
  "feature agglomeration": {
   "score": 0.83,
   "confidence": 0.59
+ },
+ "k-medians": {
+  "score": 1.98,
+  "confidence": 0.7
+ },
+ "Neighbor joining": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "WPGMA": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "BFR": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Linde-Buzo-Gray": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "FLAME": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Farthest-first traversal": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "Brown clustering": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "Cluster-weighted modeling": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "K q-flats": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Jenks natural breaks": {
+  "score": 0.92,
+  "confidence": 0.8
+ },
+ "WACA": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "quantum clustering": {
+  "score": 0.31,
+  "confidence": 0.86
  }
 }

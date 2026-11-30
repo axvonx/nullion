@@ -1,3 +1,10 @@
 --- haiku call, 13s, exit 0, prompt 2665 chars, stdout 86 chars
 {"aliases": {"Blue Midnight Wish": ["BMW"], "SM3": ["GB/T 32905-2016"]}, "merges": []}
 stderr: usage: 2546 in, 2655 out
+--- haiku call, 16s, exit 0, prompt 5991 chars, stdout 1455 chars
+{"aliases": {"MD5": ["Message-Digest Algorithm 5"], "SHA-256": ["SHA2-256"], "SHA-512": ["SHA2-512"], "SHA-224": ["SHA2-224"], "Kupyna": ["DSTU 7564"], "MDC-2": ["Meyer-Schilling"], "Blue Midnight Wish": ["BMW"], "Gimli": ["Gimli-Hash"], "SHA-384": ["SHA2-384"], "SHA-512/256": ["SHA2-512/256"], "Very smooth hash": ["VSH"], "Fast syndrome-based hash": ["FSB"], "Elliptic curve only hash": ["ECOH"]}, "queries": {"Secure Hash Algorithms": "Secure Hash Algorithms cryptographic hash family", "HAS-160": "HAS-160 Korean cryptographic hash function", "Kupyna": "Kupyna DSTU 7564 Ukrainian hash function", "LANE": "LANE cryptographic hash function", "SIMD": "SIMD hash function SHA-3 candidate", "RIPEMD-256": "RIPEMD-256 cryptographic hash function", "Spectral Hash": "Spectral Hash cryptographic hash function", "MASH-1": "MASH-1 Modular Arithmetic Secure Hash cryptographic", "HAS-V": "HAS-V Korean cryptographic hash function", "Quark": "Quark lightweight cryptographic hash function", "SMASH": "SMASH cryptographic hash function", "SANDstorm hash": "SANDstorm hash function cryptographic", "Very smooth hash": "Very Smooth Hash VSH cryptographic hash function", "VEST": "VEST hash function cryptographic", "NaSHA": "NaSHA cryptographic hash function", "UUHash": "UUHash cryptographic hash function", "Fast syndrome-based hash": "Fast syndrome-based hash FSB cryptographic", "Elliptic curve only hash": "Elliptic Curve Only Hash ECOH cryptographic hash"}}
+stderr: usage: 3905 in, 3822 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py cryptographic-hash-function --bare-only --with-search  [16s, exit 0]
+cryptographic-hash-function: {'cid': 'cryptographic-hash-function', 'applied': 0, 'proposed': 10, 'dropped': 3}
+1 categories: 0 entries got aliases, 10 proposals
+

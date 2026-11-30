@@ -194,6 +194,7 @@ REPOS: dict[str, tuple[str, str]] = dict([
     ("riscv/riscv-isa-manual", S("RISC-V ISA manual", "https://riscv.org")),
     ("assimp/assimp", S("Assimp", "https://www.assimp.org")),
     ("pytorch/pytorch", S("PyTorch", "https://pytorch.org")),
+    ("google-deepmind/optax", S("Optax", "https://github.com/google-deepmind/optax")),
     ("keras-team/keras", S("Keras", "https://keras.io")),
     ("DEShawResearch/random123", S("Random123", "https://github.com/DEShawResearch/random123")),
     ("Luzkan/smells", S("Code smells catalog", "https://luzkan.github.io/smells/")),
@@ -486,8 +487,8 @@ def attribute(p, cid: str) -> tuple[dict[tuple[str, str], int], int]:
 # Each entry cites its evidence.
 OVERRIDES: dict[str, list[tuple[str, str]]] = {
     # commit d90ba3b "Repair today's 5 placeholder categories: Wikidata (languages, OSes, sorting)": the lists were
-    # hand-written, then extended from Wikidata (scripts/wikidata-merge.py).
-    "sorting-algorithm": [WIKIDATA],
+    # hand-written, then extended from Wikidata (scripts/wikidata-merge.py). (sorting-algorithm left this table when
+    # its 2026-11-30 re-source gave it a plan whose harvest attribution can read.)
     "programming-language": [WIKIDATA],
     # no build record names a source (commits a1f76e5, d7fc934; its mined batches were deleted); 66 of 101 tiered
     # answers (65%) resolve to an English Wikipedia article in the local index (wikilocal.resolve on name or alias).

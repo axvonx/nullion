@@ -1,0 +1,6 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cpu-side-channel-attack sample 10 --names /Users/axvon/nullion/scripts/bank/runs/cpu-side-channel-attack/resource-added.json  [0s, exit 0]
+cpu-side-channel-attack: sampled 3 of 3 unconfirmed answers -> scripts/bank/mined/cpu-side-channel-attack/sample.json
+
+--- haiku call, 5s, exit 0, prompt 7174 chars, stdout 854 chars
+{"cross-thread-rsb": {"member": true, "tier_ok": true, "why": "Named in the kernel hw-vuln docs (source line: cross-thread-rsb), which cover the Cross-thread Return Address Predictions attack on CPUs. Deep microarchitectural internals fit the Heisenbug tier."}, "Spoiler": {"member": true, "tier_ok": true, "why": "Wikipedia article 'Spoiler (security vulnerability)' appears in both the Side-channel attacks and Transient execution CPU vulnerabilities category lists. It is a named speculative-execution timing attack on Intel CPUs, and the deep tier fits."}, "Lazy FP": {"member": true, "tier_ok": true, "why": "Listed in both Wikipedia category sources as 'Lazy FP state restore' and backed by that article. It is a named CPU side-channel attack that leaks FPU state through lazy context switching. The Race condition tier fits a specialist attack."}}
+stderr: usage: 3953 in, 851 out

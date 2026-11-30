@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "name": "SHA-3",
+  "a": {
+   "name": "SHA-3",
+   "aliases": [
+    "sha3_encode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "sha3_encode (openssl/openssl/crypto/sha (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SHA-1",
+  "a": {
+   "name": "SHA-1",
+   "aliases": [
+    "sha1dgst"
+   ],
+   "judge": "off-by-one",
+   "evidence": "sha1dgst (openssl/openssl/crypto/sha (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

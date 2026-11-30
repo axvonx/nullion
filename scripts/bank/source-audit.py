@@ -125,7 +125,15 @@ def check_source(s: dict, keys: set[str], missing: list[str], tier: set[str] | N
                 return {"exists": False, "note": f"gh api: {r.stderr.strip()[:120] or 'not found'}"}
             d = json.loads(r.stdout)
             if isinstance(d, list):
-                names = [x["name"] for x in d if x["name"] not in ("README.md", "Makefile", "LICENSE", "index.rst")]
+                # Exactly what harvest.listing would take, as a "dir" listing (subdirectory names) or a "file" listing
+                # (file stems): whichever shares more with the tiers. Counting every entry let openssl's crypto/sha
+                # (one subdirectory, asm) pass as a big listing.
+                dirs = sorted({x["name"] for x in d if x.get("type") == "dir"})
+                files = sorted({x["name"].rsplit(".", 1)[0] for x in d if x.get("type") == "file"
+                                and x["name"] not in ("README.md", "Makefile", "LICENSE", "index.rst")})
+                ref_tier = tier if tier is not None else keys
+                overlap_of = lambda ns: len({misses.norm(x) for n in ns for x in (n, strip_name(n))} & ref_tier)  # noqa: E731
+                listing_type, names = max((("dir", dirs), ("file", files)), key=lambda kv: (overlap_of(kv[1]), len(kv[1])))
             else:
                 raw = subprocess.run(["gh", "api", "-H", "Accept: application/vnd.github.raw", f"repos/{repo}/contents/{path}"],
                                      capture_output=True, text=True, timeout=120)
@@ -171,7 +179,7 @@ def check_source(s: dict, keys: set[str], missing: list[str], tier: set[str] | N
     shared = len({misses.norm(x) for n in names for x in (n, strip_name(n), strip_name(n, pre))} & (tier if tier is not None else keys))
     overlap = shared / len(names) if names else 0.0
     relevant = shared >= RELEVANT_MIN and overlap >= RELEVANT_SHARE
-    return {"exists": True, "size": len(names), "known": known, "shared": shared, "overlap": round(overlap, 3),
+    return {"exists": True, "size": len(names), "known": known, **({"listing_type": listing_type} if kind == "github" else {}), "shared": shared, "overlap": round(overlap, 3),
             "yield": len(fresh) if relevant else 0, "raw_new": len(fresh), "relevant": relevant, "new": fresh[:12], "hits": hits}
 
 

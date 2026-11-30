@@ -10,5 +10,45 @@
   "side-channel",
   "side channel",
   "speculative"
- ]
+ ],
+ "wiki": [
+  "Category:Side-channel attacks",
+  "Category:Transient execution CPU vulnerabilities"
+ ],
+ "main": {
+  "Side-channel attacks": [
+   "Category:Side-channel attacks"
+  ],
+  "torvalds/linux/Documentation/admin-guide/hw-vuln": [
+   "torvalds/linux/Documentation/admin-guide/hw-vuln"
+  ],
+  "Transient execution CPU vulnerabilities": [
+   "Category:Transient execution CPU vulnerabilities"
+  ]
+ },
+ "covers": {
+  "cache timing": [
+   "Category:Side-channel attacks"
+  ],
+  "transient execution": [
+   "Category:Transient execution CPU vulnerabilities",
+   "torvalds/linux/Documentation/admin-guide/hw-vuln"
+  ],
+  "branch predictor": [
+   "Category:Side-channel attacks",
+   "torvalds/linux/Documentation/admin-guide/hw-vuln"
+  ],
+  "execution-unit contention": [
+   "Category:Side-channel attacks"
+  ],
+  "TLB and DRAM timing": [
+   "Category:Side-channel attacks"
+  ],
+  "power analysis": [
+   "Category:Side-channel attacks"
+  ],
+  "power and frequency": [
+   "Category:Side-channel attacks"
+  ]
+ }
 }

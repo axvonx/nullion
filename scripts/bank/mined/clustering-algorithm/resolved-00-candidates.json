@@ -1,0 +1,34 @@
+{
+ "clustering-algorithm": [
+  {
+   "name": "WACA",
+   "aliases": [
+    "WACA clustering algorithm"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure named clustering algorithm; membership uncertain"
+  },
+  {
+   "name": "Neighbor joining",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Distance-based tree method; clustering membership uncertain"
+  },
+  {
+   "name": "WPGMA",
+   "aliases": [
+    "weighted pair group method average"
+   ],
+   "judge": "race",
+   "why": "Weighted UPGMA-style hierarchical linkage method"
+  },
+  {
+   "name": "quantum clustering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Horn-Gottlieb potential-based clustering algorithm"
+  }
+ ]
+}

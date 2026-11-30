@@ -1,102 +1,52 @@
 {
- "Fruit": {
+ "Frogbit": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Listed in the Wikipedia Stream ciphers category as 'Frogbit (cipher)'; the bare name is the cipher's title, and the parenthetical is an alias."
  },
- "Dragon": {
+ "VEST": {
   "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "tier_ok": false,
+  "why": "VEST is a hardware-oriented eSTREAM-era stream cipher, confirmed by the category and stream cipher link registry. Heisenbug is too deep for a design specialists usually name, so leak or race fits better."
  },
- "HC-256": {
+ "ABC": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "'ABC (stream cipher)' is listed in the stream cipher category. Specialist-level recognition matches race condition."
  },
- "Rabbit": {
+ "NLS": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "'NLS (cipher)' is listed in the stream cipher category, and the disambiguation page supports it as a named cipher. Obscure, so heisenbug is plausible."
  },
- "E0": {
+ "Hermes8": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Listed in the stream cipher category with its own article. Obscure enough for heisenbug."
  },
- "Achterbahn": {
+ "Mir-1": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Listed in the stream cipher category with its own article. Obscure enough for heisenbug."
  },
- "SOSEMANUK": {
+ "FISH": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "'FISH (cipher)' is listed in the stream cipher category and the link registry. It is a historical Siemens cipher known to cryptanalysis specialists, so race condition fits."
  },
- "CryptMT": {
+ "Grain 128a": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Listed in the stream cipher category with its own article. It is a distinct named design from the scope's example 'Grain', not a mere spelling variant, and npe is consistent with that example."
  },
- "RC4": {
+ "SSS": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "'SSS (cipher)' is listed in the stream cipher category, and the disambiguation page supports it as a named cipher. Obscure enough for heisenbug."
  },
- "VMPC": {
+ "Solitaire": {
   "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Trivium": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "SEAL": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "SNOW 3G": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "ZUC": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "SNOW 2.0": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "F-FCSR": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Helix": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Lizard": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "ISAAC": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Plantlet": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "tier_ok": false,
+  "why": "Schneier's pencil-and-paper Solitaire cipher is listed in the stream cipher category with its own article. It is known to crypto and puzzle readers, so heisenbug is too deep; npe fits better."
  }
 }

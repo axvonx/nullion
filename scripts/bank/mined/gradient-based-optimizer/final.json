@@ -1,267 +1,128 @@
 {
  "gradient-based-optimizer": [
   {
-   "name": "SGD",
+   "name": "AdEMAMix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ADOPT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barzilai–Borwein method",
    "aliases": [
-    "Stochastic Gradient Descent"
+    "Barzilai-Borwein"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "Adam",
+   "name": "COCOB",
    "aliases": [],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "AdamW",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "RMSProp",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Adagrad",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Adadelta",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "NAdam",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "L-BFGS",
+   "name": "D-Adaptation AdamW",
    "aliases": [
-    "Limited-memory BFGS"
+    "DAdaptAdamW"
    ],
-   "judge": "npe"
+   "judge": "heisenbug"
   },
   {
-   "name": "Adamax",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "RAdam",
+   "name": "DoG",
    "aliases": [
-    "Rectified Adam"
+    "Distance over Gradients"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GaLore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MoMo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharpness-Aware Minimization",
+   "aliases": [
+    "SAM"
    ],
    "judge": "leak"
   },
   {
-   "name": "Adafactor",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Lion",
-   "aliases": [],
-   "pin": "womm"
-  },
-  {
-   "name": "LAMB",
-   "aliases": [
-    "Layer-wise Adaptive Moments"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "FTRL",
-   "aliases": [
-    "Follow-The-Regularized-Leader",
-    "FTRL-Proximal"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Rprop",
-   "aliases": [
-    "Resilient Backpropagation"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "ASGD",
-   "aliases": [
-    "Averaged SGD",
-    "Averaged Stochastic Gradient Descent"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Muon",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Schedule-Free AdamW",
+   "name": "ACProp",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "SparseAdam",
+   "name": "Landweber iteration",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "momentum SGD",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Nesterov accelerated gradient",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AMSGrad",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AdaBelief",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "AdaBound",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Yogi",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Lookahead",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Sophia",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Shampoo",
-   "aliases": [],
-   "pin": "bitflip"
-  },
-  {
-   "name": "SOAP",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AdaHessian",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Adan",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Prodigy",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "D-Adaptation",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LARS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Ranger",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "QHAdam",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "K-FAC",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "BFGS",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "nonlinear conjugate gradient",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Hessian-free optimization",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "natural gradient",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Madgrad",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "signSGD",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Novograd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Adam-mini",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Fromage",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AdaGrad-Norm",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "diffGrad",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Apollo",
-   "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {
+   "Frank-Wolfe": [
+    "Frank–Wolfe algorithm"
+   ],
+   "nonlinear conjugate gradient": [
+    "Nonlinear conjugate gradient method"
+   ],
+   "Proximal gradient descent": [
+    "Proximal gradient method"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "AdamW",
+    "b": "D-Adaptation AdamW",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Conjugate gradient",
+    "b": "Nonlinear conjugate gradient method",
+    "score": 1.61,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "D-Adaptation",
+    "b": "D-Adaptation AdamW",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "nonlinear conjugate gradient",
+    "b": "Nonlinear conjugate gradient method",
+    "score": 1.99,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Proximal gradient descent",
+    "b": "Proximal gradient method",
+    "score": 1.94,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Frank-Wolfe",
+    "b": "Frank–Wolfe algorithm",
+    "score": 2.0,
+    "vetted": "same",
+    "same": true
+   }
+  ]
+ },
  "_context": {
   "gradient-based-optimizer": [
    "optimizer",

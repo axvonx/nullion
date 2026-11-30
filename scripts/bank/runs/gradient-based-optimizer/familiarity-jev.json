@@ -222,5 +222,45 @@
  "Apollo": {
   "score": 0.88,
   "confidence": 0.57
+ },
+ "Sharpness-Aware Minimization": {
+  "score": 0.89,
+  "confidence": 0.71
+ },
+ "AdEMAMix": {
+  "score": 1.67,
+  "confidence": 0.53
+ },
+ "ADOPT": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "Barzilai–Borwein method": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "COCOB": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "DoG": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "GaLore": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MoMo": {
+  "score": 1.95,
+  "confidence": 0.35
+ },
+ "ACProp": {
+  "score": 1.72,
+  "confidence": 0.46
+ },
+ "Landweber iteration": {
+  "score": 0.28,
+  "confidence": 0.86
  }
 }

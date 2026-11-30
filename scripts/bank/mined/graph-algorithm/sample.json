@@ -1,118 +1,52 @@
 [
  {
-  "name": "Stoer-Wagner algorithm",
+  "name": "Theta*",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SMA*",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dulmage–Mendelsohn decomposition",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "Hierholzer's algorithm",
+  "name": "Knuth's Simpath algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Seidel's algorithm",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "Edmonds-Karp algorithm",
-  "aliases": [
-   "Edmonds-Karp"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Cuthill-McKee algorithm",
+  "name": "HCS clustering algorithm",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Yen's algorithm",
+  "name": "D*",
   "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "push-relabel algorithm",
-  "aliases": [
-   "Goldberg-Tarjan"
-  ],
   "tier": "Memory leak"
  },
  {
-  "name": "Lexicographic breadth-first search",
+  "name": "Reverse-delete algorithm",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "breadth-first search",
-  "aliases": [
-   "BFS"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "DSatur",
+  "name": "Rocha–Thatte cycle detection algorithm",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Gabow's algorithm",
+  "name": "Clique percolation method",
   "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Kahn's algorithm",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Johnson's algorithm",
-  "aliases": [
-   "Johnson"
-  ],
   "tier": "Race condition"
- },
- {
-  "name": "D* Lite",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Kruskal's algorithm",
-  "aliases": [
-   "Kruskal"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Floyd-Warshall algorithm",
-  "aliases": [
-   "Floyd-Warshall"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Boykov-Kolmogorov algorithm",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Edmonds' blossom algorithm",
-  "aliases": [
-   "blossom algorithm"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "Weisfeiler-Lehman algorithm",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Louvain method",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Ford-Fulkerson algorithm",
-  "aliases": [
-   "Ford-Fulkerson"
-  ],
-  "tier": "Null pointer exception"
  }
 ]

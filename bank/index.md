@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | 3d-model-file-format | Name a 3D model file format | data-graphics-algorithms | approved | 60 | 58 | 18 |
 | approximate-nearest-neighbor-index | Name an approximate nearest neighbor index | data-graphics-algorithms | draft | 61 | 60 | 0 |
-| clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 52 | 50 | 6 |
+| clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 65 | 63 | 6 |
 | collision-detection-algorithm | Name a collision detection algorithm | data-graphics-algorithms | draft | 46 | 45 | 3 |
 | color-space | Name a color space | data-graphics-algorithms | draft | 73 | 71 | 1 |
 | column-encoding-scheme | Name a column encoding scheme | data-graphics-algorithms | draft | 51 | 50 | 0 |
@@ -27,12 +27,12 @@
 | fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | draft | 57 | 56 | 0 |
 | game-ai-technique | Name a game AI technique | data-graphics-algorithms | draft | 87 | 85 | 0 |
 | game-engine | Name a game engine | data-graphics-algorithms | approved | 64 | 60 | 103 |
-| gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 57 | 55 | 6 |
-| graph-algorithm | Name a graph algorithm | data-graphics-algorithms | approved | 55 | 53 | 7 |
+| gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 67 | 65 | 7 |
+| graph-algorithm | Name a graph algorithm | data-graphics-algorithms | approved | 77 | 75 | 4 |
 | graphics-api | Name a graphics API | data-graphics-algorithms | draft | 32 | 30 | 1 |
 | image-filter | Name an image filter | data-graphics-algorithms | draft | 65 | 64 | 0 |
 | join-algorithm | Name a join algorithm | data-graphics-algorithms | draft | 53 | 52 | 3 |
-| lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 49 | 47 | 32 |
+| lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 97 | 95 | 16 |
 | map-projection | Name a map projection | data-graphics-algorithms | retired | 114 | 112 | 62 |
 | matrix-factorization | Name a matrix factorization | data-graphics-algorithms | draft | 54 | 53 | 10 |
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 65 | 0 |
@@ -51,7 +51,7 @@
 | query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 53 | 49 | 13 |
 | shading-technique | Name a shading technique | data-graphics-algorithms | approved | 81 | 61 | 0 |
-| sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 49 | 28 | 19 |
+| sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 62 | 41 | 10 |
 | storage-engine | Name a storage engine | data-graphics-algorithms | draft | 64 | 62 | 1 |
 | stream-processing-system | Name a stream processing system | data-graphics-algorithms | draft | 63 | 62 | 0 |
 | string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | draft | 59 | 58 | 1 |
@@ -64,15 +64,15 @@
 | acpi-table | Name an ACPI table | hardware-security-history | draft | 61 | 59 | 1 |
 | apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | draft | 66 | 64 | 1 |
 | arm-core | Name an ARM core | hardware-security-history | draft | 87 | 85 | 7 |
-| block-cipher | Name a block cipher | hardware-security-history | approved | 56 | 54 | 0 |
+| block-cipher | Name a block cipher | hardware-security-history | approved | 111 | 109 | 0 |
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | draft | 56 | 55 | 0 |
 | bootloader | Name a bootloader | hardware-security-history | draft | 62 | 60 | 0 |
 | bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | draft | 83 | 81 | 0 |
 | computing-benchmark | Name a computing benchmark | hardware-security-history | draft | 159 | 157 | 7 |
-| cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 59 | 57 | 15 |
+| cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 62 | 60 | 15 |
 | cpu-socket | Name a CPU socket | hardware-security-history | draft | 77 | 76 | 3 |
 | cryptographic-attack | Name a cryptographic attack | hardware-security-history | draft | 102 | 100 | 1 |
-| cryptographic-hash-function | Name a cryptographic hash function | hardware-security-history | approved | 53 | 51 | 38 |
+| cryptographic-hash-function | Name a cryptographic hash function | hardware-security-history | approved | 71 | 69 | 31 |
 | dec-computer | Name a Digital Equipment Corporation computer | hardware-security-history | draft | 58 | 56 | 0 |
 | defunct-computer-company | Name a computer hardware company that no longer exists | hardware-security-history | draft | 521 | 520 | 13 |
 | disassembler | Name a disassembler or decompiler | hardware-security-history | draft | 61 | 60 | 0 |
@@ -99,7 +99,7 @@
 | public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | draft | 0 | 0 | 7 |
 | riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 78 | 76 | 0 |
 | simd-extension | Name a SIMD extension | hardware-security-history | draft | 73 | 71 | 0 |
-| stream-cipher | Name a stream cipher | hardware-security-history | approved | 56 | 54 | 50 |
+| stream-cipher | Name a stream cipher | hardware-security-history | approved | 76 | 74 | 40 |
 | supercomputer-pre-2000 | Name a supercomputer built before 2000 | hardware-security-history | draft | 87 | 85 | 0 |
 | tpm2-command | Name a TPM 2.0 command | hardware-security-history | draft | 0 | 0 | 7 |
 | turing-award-winner | Name a Turing Award winner | hardware-security-history | draft | 81 | 80 | 0 |

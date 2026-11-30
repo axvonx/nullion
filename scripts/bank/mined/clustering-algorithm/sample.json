@@ -1,111 +1,66 @@
 [
  {
-  "name": "DENCLUE",
+  "name": "Cluster-weighted modeling",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "k-modes",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "spectral clustering",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Gaussian mixture model",
+  "name": "BFR",
   "aliases": [
-   "GMM",
-   "EM clustering"
+   "BFR algorithm"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "k-medians",
+  "aliases": [
+   "K-medians clustering"
   ],
   "tier": "Null pointer exception"
  },
  {
-  "name": "COBWEB",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "neural gas",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "UPGMA",
-  "aliases": [
-   "average linkage"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "canopy clustering",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "complete-linkage clustering",
-  "aliases": [
-   "complete linkage"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "CLARANS",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "CLIQUE",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "density peaks clustering",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "single-linkage clustering",
-  "aliases": [
-   "single linkage"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "SLINK",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "CHAMELEON",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "PROCLUS",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "k-means++",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "CLINK",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "CLARA",
+  "name": "Neighbor joining",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "bisecting k-means",
+  "name": "WACA",
+  "aliases": [
+   "WACA clustering algorithm"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "quantum clustering",
   "aliases": [],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Brown clustering",
+  "aliases": [
+   "Brown cluster"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Linde-Buzo-Gray",
+  "aliases": [
+   "LBG",
+   "Linde-Buzo-Gray algorithm",
+   "Linde–Buzo–Gray algorithm"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FLAME",
+  "aliases": [
+   "FLAME clustering"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "K q-flats",
+  "aliases": [],
+  "tier": "Heisenbug"
  }
 ]

@@ -1,46 +1,6 @@
 {
  "clustering-algorithm": [
   {
-   "name": "Affinity Propagation",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "agglomerative clustering",
-   "aliases": [
-    "agglomerative hierarchical clustering",
-    "hierarchical agglomerative clustering"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "BIRCH",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "bisecting k-means",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "DBSCAN",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Elkan's k-means",
-   "aliases": [
-    "Elkan k-means"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HDBSCAN",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
    "name": "k-means",
    "aliases": [
     "Lloyd's algorithm"
@@ -48,19 +8,120 @@
    "judge": "off-by-one"
   },
   {
-   "name": "Mean Shift",
+   "name": "DBSCAN",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mini-batch k-means",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "OPTICS",
+   "name": "Elkan k-means",
    "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bisecting k-means",
+   "aliases": [
+    "bisect k-means",
+    "_bisect_k_means"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CURE",
+   "aliases": [
+    "CURE algorithm"
+   ],
    "judge": "race"
   },
   {
-   "name": "spectral clustering",
+   "name": "COBWEB",
    "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OPTICS",
+   "aliases": [
+    "OPTICS algorithm"
+   ],
    "judge": "npe"
+  },
+  {
+   "name": "Canopy clustering",
+   "aliases": [
+    "Canopy clustering algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chinese whispers",
+   "aliases": [
+    "Chinese whispers clustering method",
+    "Chinese whispers (clustering method)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BFR",
+   "aliases": [
+    "BFR algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Linde-Buzo-Gray",
+   "aliases": [
+    "LBG",
+    "Linde-Buzo-Gray algorithm",
+    "Linde–Buzo–Gray algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FLAME",
+   "aliases": [
+    "FLAME clustering"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "k-medians",
+   "aliases": [
+    "K-medians clustering"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Farthest-first traversal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brown clustering",
+   "aliases": [
+    "Brown cluster"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cluster-weighted modeling",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K q-flats",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jenks natural breaks",
+   "aliases": [
+    "Jenks natural breaks optimization"
+   ],
+   "judge": "heisenbug"
   }
  ]
 }

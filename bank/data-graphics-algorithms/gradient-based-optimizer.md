@@ -32,7 +32,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Conjugate gradient | CG (auto)
 
 ## Heisenbug
-- Schedule-Free AdamW (auto)
+- Schedule-Free AdamW | Schedule-Free (auto)
 - AdaHessian (auto)
 - Adan (auto)
 - Prodigy (auto)
@@ -44,11 +44,11 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Fromage (auto)
 - AdaGrad-Norm (auto)
 - diffGrad (auto)
-- nonlinear conjugate gradient (auto)
-- Proximal gradient descent | proximal gradient | ISTA (auto)
+- nonlinear conjugate gradient | Nonlinear conjugate gradient method (auto)
+- Proximal gradient descent | proximal gradient | ISTA | Proximal gradient method (auto)
 - Coordinate descent | stochastic coordinate descent (auto)
 - Mirror descent (auto)
-- Frank-Wolfe | conditional gradient (auto)
+- Frank-Wolfe | conditional gradient | Frank–Wolfe algorithm (auto)
 - Adadelta (auto)
 - LAMB | Layer-wise Adaptive Moments | Layer-wise Adaptive Moments optimizer for Batch training (auto)
 - FTRL | Follow-The-Regularized-Leader | FTRL-Proximal (auto)
@@ -70,6 +70,16 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Yogi (auto)
 - natural gradient | Natural gradient descent | NGD (auto)
 - SOAP (auto)
+- AdEMAMix (auto)
+- ADOPT (auto)
+- Barzilai–Borwein method | Barzilai-Borwein (auto)
+- COCOB (auto)
+- DoG | Distance over Gradients (auto)
+- GaLore (auto)
+- MoMo (auto)
+- ACProp (auto)
+- Landweber iteration (auto)
+- Sharpness-Aware Minimization | SAM (auto)
 
 ## Bit Flip
 - Shampoo
@@ -82,3 +92,4 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Signum | optax.signum (suggested: race)
 - SM3 | optax.sm3 (suggested: heisenbug)
 - Polyak SGD (suggested: race)
+- D-Adaptation AdamW | DAdaptAdamW (suggested: heisenbug)

@@ -1,3 +1,110 @@
 {
- "graph-algorithm": []
+ "graph-algorithm": [
+  {
+   "name": "A* search algorithm",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Iterative deepening A*",
+   "aliases": [
+    "IDA*"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Theta*",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMA*",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clique percolation method",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coffman–Graham algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Colour refinement algorithm",
+   "aliases": [
+    "Weisfeiler Leman graph isomorphism test"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dulmage–Mendelsohn decomposition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Edmonds' algorithm",
+   "aliases": [
+    "Chu-Liu/Edmonds' algorithm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FKT algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HCS clustering algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Knuth's Simpath algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MaxCliqueDyn algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Path-based strong component algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Push–relabel maximum flow algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reverse-delete algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rocha–Thatte cycle detection algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seidel's algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Suurballe's algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tarjan's off-line lowest common ancestors algorithm",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
 }

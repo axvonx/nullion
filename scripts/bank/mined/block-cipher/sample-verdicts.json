@@ -1,102 +1,52 @@
 {
- "Hierocrypt": {
+ "Red Pike": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named 64-bit block cipher (Red Pike, 1998). Appears in the Block ciphers category and the Block_cipher registry lines, and has a Wikipedia article."
  },
- "KASUMI": {
+ "COCONUT98": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named block cipher from Nakahara et al. Appears in the Block ciphers category and the registry lines, and has a Wikipedia article."
  },
- "MISTY1": {
+ "FROG": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named AES candidate block cipher. Appears in the category and registry lines, and has a Wikipedia article. Heisenbug matches the scope's placement of AES-candidate designs such as MARS and RC6."
  },
- "Kuznyechik": {
+ "DFC": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Decorrelated Fast Cipher, a named AES candidate. Appears in the category and registry lines, and has a Wikipedia article. Heisenbug matches the scope's placement of MARS and RC6."
  },
- "RC6": {
+ "CIPHERUNICORN-E": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named Japanese block cipher from NEC. Appears in the category and registry lines, and has a Wikipedia article."
  },
- "MARS": {
+ "FEA-M": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named block cipher in the FEA family. Appears in the category and registry lines, and has a Wikipedia article."
  },
- "Skipjack": {
+ "Crab": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named block cipher (Crab, a cipher article). Appears in the category and registry lines, and has a Wikipedia article."
  },
- "3-Way": {
+ "SHARK": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named SPN block cipher by Rijmen, Daemen et al. Appears in the category and registry lines, and has a Wikipedia article. Heisenbug is consistent with the scope's heisenbug examples."
  },
- "GOST 28147-89": {
+ "Cryptomeria": {
   "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "tier_ok": false,
+  "why": "Named block cipher (the Cryptomeria cipher, used in CPRM/C2 DRM). Appears in the category and registry lines, and has a Wikipedia article. Its knowledge is concentrated in DRM and systems circles, so leak fits better than heisenbug."
  },
- "GIFT": {
+ "Zodiac": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "XTEA": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "PRESENT": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "TEA": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "KHAZAD": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "NOEKEON": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "DEAL": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Square": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "SKINNY": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Blowfish": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Magenta": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named block cipher (Zodiac). Appears in the category and registry lines, and has a Wikipedia article. Deep-internals tier is plausible for an obscure design."
  }
 }

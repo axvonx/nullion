@@ -1,82 +1,191 @@
 {
  "cryptographic-hash-function": [
   {
-   "name": "MD5",
-   "aliases": [],
+   "name": "BLAKE",
+   "aliases": [
+    "BLAKE (hash function)"
+   ],
    "judge": "off-by-one"
   },
   {
-   "name": "SHA-1",
-   "aliases": [],
+   "name": "Secure Hash Algorithms",
+   "aliases": [
+    "SHA"
+   ],
    "judge": "off-by-one"
-  },
-  {
-   "name": "SHA-256",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "SHA-512",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "SHA-3",
-   "aliases": [
-    "Keccak"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "BLAKE2b",
-   "aliases": [
-    "BLAKE2"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "RIPEMD-160",
-   "aliases": [
-    "RIPEMD",
-    "rmd160"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "MD4",
-   "aliases": [],
-   "judge": "leak"
   },
   {
    "name": "MD2",
-   "aliases": [],
-   "judge": "race"
+   "aliases": [
+    "MD2 (hash function)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Keccak",
+   "aliases": [
+    "keccak1600"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SM3",
+   "aliases": [
+    "SM3 (hash function)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Skein",
+   "aliases": [
+    "Skein (hash function)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Tiger",
+   "aliases": [
+    "Tiger (hash function)"
+   ],
+   "judge": "npe"
   },
   {
    "name": "Whirlpool",
    "aliases": [
-    "wp512",
-    "whrlpool"
+    "Whirlpool (hash function)"
    ],
-   "judge": "race"
+   "judge": "npe"
   },
   {
-   "name": "SM3",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Streebog",
+   "name": "GOST",
    "aliases": [
-    "streebog_generic",
-    "GOST R 34.11-2012"
+    "GOST (hash function)",
+    "GOST R 34.11-94"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HAS-160",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HAS-V",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JH",
+   "aliases": [
+    "JH (hash function)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kupyna",
+   "aliases": [
+    "DSTU 7564"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "MDC-2",
+   "name": "LSH",
+   "aliases": [
+    "LSH (hash function)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lane",
+   "aliases": [
+    "Lane (hash function)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MASH-1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Panama",
+   "aliases": [
+    "Panama (cryptography)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quark",
+   "aliases": [
+    "Quark (hash function)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIMD",
+   "aliases": [
+    "SIMD (hash function)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMASH",
+   "aliases": [
+    "SMASH (hash)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SANDstorm hash",
    "aliases": [],
    "judge": "heisenbug"
+  },
+  {
+   "name": "Spectral Hash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Very smooth hash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VEST",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NaSHA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UUHash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fast syndrome-based hash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elliptic curve only hash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fugue",
+   "aliases": [
+    "Fugue (hash function)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RIPEMD-256",
+   "aliases": [],
+   "judge": "race"
   }
  ]
 }

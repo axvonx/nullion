@@ -1,22 +1,241 @@
 {
  "stream-cipher": [
   {
-   "name": "RC4",
+   "name": "Achterbahn",
    "aliases": [
-    "ARC4",
-    "arc4",
-    "ARCFOUR"
+    "Achterbahn (stream cipher)"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "ChaCha20",
+   "name": "ABC",
    "aliases": [
-    "ChaCha",
-    "chacha",
-    "chacha20poly1305"
+    "ABC (stream cipher)"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dragon",
+   "aliases": [
+    "Dragon (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E0",
+   "aliases": [
+    "E0 (cipher)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FISH",
+   "aliases": [
+    "FISH (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frogbit",
+   "aliases": [
+    "Frogbit (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grain",
+   "aliases": [
+    "Grain (cipher)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Helix",
+   "aliases": [
+    "Helix (cipher)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hermes8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEVIATHAN",
+   "aliases": [
+    "LEVIATHAN (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEX",
+   "aliases": [
+    "LEX (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LILI-128",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MULTI-S01",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mir-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NLS",
+   "aliases": [
+    "NLS (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ORYX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panama",
+   "aliases": [
+    "Panama (cipher)",
+    "Panama (cryptography)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pike",
+   "aliases": [
+    "Pike (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polar Bear",
+   "aliases": [
+    "Polar Bear (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Py",
+   "aliases": [
+    "Py (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QUAD",
+   "aliases": [
+    "QUAD (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rabbit",
+   "aliases": [
+    "Rabbit (cipher)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SEAL",
+   "aliases": [
+    "SEAL (cipher)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SFINKS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSS",
+   "aliases": [
+    "SSS (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scream",
+   "aliases": [
+    "Scream (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solitaire",
+   "aliases": [
+    "Solitaire (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spritz",
+   "aliases": [
+    "Spritz (cipher)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TSC-3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trivium",
+   "aliases": [
+    "Trivium (cipher)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Turing",
+   "aliases": [
+    "Turing (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VEST",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMPC",
+   "aliases": [
+    "Variably Modified Permutation Composition"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WAKE",
+   "aliases": [
+    "WAKE (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WG",
+   "aliases": [
+    "WG (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZUC",
+   "aliases": [
+    "ZUC stream cipher"
+   ],
+   "judge": "leak"
   }
  ]
 }

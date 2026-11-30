@@ -1,272 +1,222 @@
 {
  "stream-cipher": [
   {
-   "name": "RC4",
+   "name": "ABC",
    "aliases": [
-    "ARC4",
-    "ARCFOUR"
+    "ABC (stream cipher)"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "ChaCha20",
+   "name": "FISH",
    "aliases": [
-    "ChaCha",
-    "chacha20poly1305"
+    "FISH (cipher)"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "Salsa20",
+   "name": "Frogbit",
+   "aliases": [
+    "Frogbit (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hermes8",
    "aliases": [],
-   "pin": "womm"
+   "judge": "heisenbug"
   },
   {
-   "name": "XSalsa20",
+   "name": "LILI-128",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "XChaCha20",
+   "name": "MULTI-S01",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mir-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NLS",
+   "aliases": [
+    "NLS (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ORYX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pike",
+   "aliases": [
+    "Pike (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polar Bear",
+   "aliases": [
+    "Polar Bear (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QUAD",
+   "aliases": [
+    "QUAD (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SFINKS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSS",
+   "aliases": [
+    "SSS (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solitaire",
+   "aliases": [
+    "Solitaire (cipher)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TSC-3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VEST",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grain 128a",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "ChaCha8",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ChaCha12",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Grain",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Grain-128",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Trivium",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "MICKEY",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Rabbit",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "HC-128",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "HC-256",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "SOSEMANUK",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ISAAC",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "A5/1",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "A5/2",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "E0",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Crypto1",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "SNOW 3G",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "SNOW 2.0",
+   "name": "Schlüsselgerät 41",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ZUC",
+   "name": "TRBDK3 YAEA",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "SEAL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "WAKE",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Py",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Phelix",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Helix",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LEVIATHAN",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Scream",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "VMPC",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Spritz",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Achterbahn",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "F-FCSR",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DECIM",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MUGI",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Turing",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Dragon",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LEX",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Fruit",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Plantlet",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Lizard",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Sprout",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "KCipher-2",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "WG",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CryptMT",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Lorenz cipher",
-   "aliases": [
-    "SZ40",
-    "SZ42"
-   ],
-   "pin": "bitflip"
-  },
-  {
-   "name": "Content Scramble System",
-   "aliases": [
-    "CSS cipher"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Hitag2",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SNOW-V",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Panama",
-   "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "WAKE",
+    "b": "Pike",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Scream",
+    "b": "ABC",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Achterbahn",
+    "b": "ABC",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rabbit",
+    "b": "Frogbit",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E0",
+    "b": "Pike",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ZUC",
+    "b": "ABC",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grain",
+    "b": "Grain 128a",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Grain-128",
+    "b": "Grain 128a",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Content Scramble System",
+    "b": "NLS",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content Scramble System",
+    "b": "SSS",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Py",
+    "b": "Pike",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LEX",
+    "b": "NLS",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NLS",
+    "b": "SSS",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "stream-cipher": [
    "stream cipher",

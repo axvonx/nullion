@@ -1,266 +1,359 @@
 {
  "cryptographic-hash-function": [
   {
-   "name": "MD5",
-   "aliases": [],
+   "name": "Secure Hash Algorithms",
+   "aliases": [
+    "SHA"
+   ],
    "judge": "off-by-one"
   },
   {
-   "name": "SHA-1",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "SHA-256",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "SHA-512",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "SHA-3",
-   "aliases": [
-    "Keccak"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "BLAKE2b",
-   "aliases": [
-    "BLAKE2"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "RIPEMD-160",
-   "aliases": [
-    "RIPEMD",
-    "rmd160"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "MD4",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "MD2",
+   "name": "HAS-160",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Whirlpool",
-   "aliases": [
-    "wp512",
-    "whrlpool"
-   ],
-   "pin": "womm"
-  },
-  {
-   "name": "SM3",
+   "name": "HAS-V",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "Streebog",
+   "name": "Kupyna",
    "aliases": [
-    "streebog_generic",
-    "GOST R 34.11-2012"
+    "DSTU 7564"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "MDC-2",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SHA-224",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SHA-384",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SHA-2",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "SHA-0",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "MD6",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Tiger",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "HAVAL",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Skein",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Groestl",
+   "name": "Lane",
    "aliases": [
-    "Grøstl"
+    "Lane (hash function)"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "JH",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "BLAKE",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "BLAKE2s",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "BLAKE3",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "GOST R 34.11-94",
+   "name": "MASH-1",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Snefru",
+   "name": "Quark",
+   "aliases": [
+    "Quark (hash function)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIMD",
+   "aliases": [
+    "SIMD (hash function)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMASH",
+   "aliases": [
+    "SMASH (hash)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SANDstorm hash",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "N-Hash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FORK-256",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LSH",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Fugue",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Hamsi",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Luffa",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CubeHash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ECHO",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Shabal",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SHAvite-3",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Blue Midnight Wish",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Panama",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RadioGatun",
-   "aliases": [],
-   "pin": "bitflip"
-  },
-  {
-   "name": "SWIFFT",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "KangarooTwelve",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Gimli",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Ascon-Hash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Xoodyak",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RIPEMD-128",
+   "name": "Spectral Hash",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "RIPEMD-320",
+   "name": "Very smooth hash",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "SHA-512/256",
+   "name": "VEST",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NaSHA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UUHash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fast syndrome-based hash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elliptic curve only hash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RIPEMD-256",
    "aliases": [],
    "judge": "race"
   }
  ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "SHA-1",
+    "b": "Secure Hash Algorithms",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHA-256",
+    "b": "Secure Hash Algorithms",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHA-2",
+    "b": "Secure Hash Algorithms",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHA-512",
+    "b": "Secure Hash Algorithms",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHA-3",
+    "b": "Secure Hash Algorithms",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHA-224",
+    "b": "Secure Hash Algorithms",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fugue",
+    "b": "Lane",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fugue",
+    "b": "Quark",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MD2",
+    "b": "Lane",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MD2",
+    "b": "Quark",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MD2",
+    "b": "SIMD",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM3",
+    "b": "Lane",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM3",
+    "b": "Quark",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SM3",
+    "b": "SIMD",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Skein",
+    "b": "Lane",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Skein",
+    "b": "Quark",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Skein",
+    "b": "SIMD",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JH",
+    "b": "Lane",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JH",
+    "b": "Quark",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JH",
+    "b": "SIMD",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GOST R 34.11-94",
+    "b": "Lane",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GOST R 34.11-94",
+    "b": "SIMD",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHA-384",
+    "b": "Secure Hash Algorithms",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHA-512/256",
+    "b": "Secure Hash Algorithms",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHA-0",
+    "b": "Secure Hash Algorithms",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BLAKE",
+    "b": "Lane",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BLAKE",
+    "b": "Quark",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Lane",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Quark",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "SIMD",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LSH",
+    "b": "Lane",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LSH",
+    "b": "Quark",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LSH",
+    "b": "SIMD",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lane",
+    "b": "Quark",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lane",
+    "b": "SIMD",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "cryptographic-hash-function": [
    "hash"

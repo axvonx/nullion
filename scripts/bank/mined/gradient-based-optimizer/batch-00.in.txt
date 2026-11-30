@@ -1,0 +1,76 @@
+## source: pytorch/pytorch/torch/optim (file names)
+REVIEW
+__init__
+_functional
+_stateless
+_utils
+functional
+lr_scheduler
+optimizer
+swa_utils
+## source: keras-team/keras/keras/src/optimizers (file names)
+__init__
+adadelta_test
+adafactor_test
+adagrad_test
+adam_test
+adamax_test
+adamw_test
+base_optimizer
+ftrl_test
+lamb_test
+lion_test
+loss_scale_optimizer
+loss_scale_optimizer_test
+multi_optimizer
+multi_optimizer_test
+muon_test
+nadam_test
+optimizer
+optimizer_sparse_test
+optimizer_test
+rmsprop_test
+schedule_free_adamw_test
+sgd_test
+## source: google-deepmind/optax/optax/contrib (file names)
+__init__
+_acprop
+_ademamix
+_adopt
+_cocob
+_common_test
+_complex_valued
+_complex_valued_test
+_dadapt_adamw
+_dog
+_galore
+_galore_test
+_mechanic
+_mechanic_test
+_momo
+_muon_test
+_privacy
+_privacy_test
+_reduce_on_plateau
+_reduce_on_plateau_test
+_sam
+_sam_test
+_schedule_free
+_schedule_free_test
+_sharding_test
+## source: Wikipedia Category:Gradient methods (article titles)
+Barzilai–Borwein method
+Biconjugate gradient method
+Biconjugate gradient stabilized method
+Conjugate gradient method
+Conjugate gradient squared method
+Contour currents
+Derivation of the conjugate gradient method
+Frank–Wolfe algorithm
+Gradient method
+Landweber iteration
+Nonlinear conjugate gradient method
+Proximal gradient method
+Random coordinate descent
+Stochastic gradient Langevin dynamics
+Stochastic variance reduction

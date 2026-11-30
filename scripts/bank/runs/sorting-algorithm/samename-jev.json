@@ -37,5 +37,17 @@
 "Stalin sort\tstrand sort": 0.5,
 "Block sort\todd–even sort": 0.37,
 "Block sort\tbitonic sorter": 0.75,
-"bead sort\todd–even sort": 0.61
+"bead sort\todd–even sort": 0.61,
+"Cascade merge sort\tmerge sort": 1.01,
+"Polyphase merge sort\tmerge sort": 1.02,
+"Interpolation sort\tinsertion sort": 0.4,
+"Adaptive heap sort\theapsort": 1.05,
+"Cascade merge sort\tmerge-insertion sort": 0.61,
+"Polyphase merge sort\tmerge-insertion sort": 0.63,
+"Cascade merge sort\toscillating merge sort": 1.02,
+"Polyphase merge sort\toscillating merge sort": 0.97,
+"Sorting network\tpairwise sorting network": 1.49,
+"Block sort\tCascade merge sort": 0.81,
+"Block sort\tPolyphase merge sort": 0.89,
+"Cascade merge sort\tPolyphase merge sort": 0.99
 }

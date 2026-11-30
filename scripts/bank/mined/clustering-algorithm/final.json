@@ -1,297 +1,208 @@
 {
  "clustering-algorithm": [
   {
-   "name": "Affinity Propagation",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "agglomerative clustering",
+   "name": "BFR",
    "aliases": [
-    "agglomerative hierarchical clustering",
-    "hierarchical agglomerative clustering"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "BIRCH",
-   "aliases": [],
-   "pin": "bitflip"
-  },
-  {
-   "name": "bisecting k-means",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "DBSCAN",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Elkan's k-means",
-   "aliases": [
-    "Elkan k-means"
+    "BFR algorithm"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "HDBSCAN",
-   "aliases": [],
+   "name": "Linde-Buzo-Gray",
+   "aliases": [
+    "LBG",
+    "Linde-Buzo-Gray algorithm",
+    "Linde–Buzo–Gray algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FLAME",
+   "aliases": [
+    "FLAME clustering"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "k-medians",
+   "aliases": [
+    "K-medians clustering"
+   ],
    "judge": "leak"
   },
   {
-   "name": "k-means",
+   "name": "Farthest-first traversal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brown clustering",
    "aliases": [
-    "Lloyd's algorithm"
+    "Brown cluster"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "Mean Shift",
+   "name": "Cluster-weighted modeling",
    "aliases": [],
-   "pin": "womm"
+   "judge": "heisenbug"
   },
   {
-   "name": "OPTICS",
+   "name": "K q-flats",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "spectral clustering",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "hierarchical clustering",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "mini-batch k-means",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "biclustering",
+   "name": "Jenks natural breaks",
    "aliases": [
-    "co-clustering"
+    "Jenks natural breaks optimization"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "feature agglomeration",
-   "aliases": [],
+   "name": "WACA",
+   "aliases": [
+    "WACA clustering algorithm"
+   ],
    "judge": "heisenbug",
    "confidence": "low"
   },
   {
-   "name": "k-medoids",
+   "name": "Neighbor joining",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "WPGMA",
    "aliases": [
-    "PAM",
-    "partitioning around medoids"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "CLARA",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "CLARANS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "fuzzy c-means",
-   "aliases": [
-    "FCM"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Gaussian mixture model",
-   "aliases": [
-    "GMM",
-    "EM clustering"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CURE",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ROCK",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CHAMELEON",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "STING",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CLIQUE",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DENCLUE",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "X-means",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "G-means",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "k-modes",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "k-prototypes",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "self-organizing map",
-   "aliases": [
-    "SOM",
-    "Kohonen map"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "single-linkage clustering",
-   "aliases": [
-    "single linkage"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "complete-linkage clustering",
-   "aliases": [
-    "complete linkage"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Ward's method",
-   "aliases": [
-    "Ward linkage"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "UPGMA",
-   "aliases": [
-    "average linkage"
+    "weighted pair group method average"
    ],
    "judge": "race"
   },
   {
-   "name": "SLINK",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DIANA",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "COBWEB",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "canopy clustering",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Markov clustering",
-   "aliases": [
-    "MCL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "neural gas",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "growing neural gas",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "kernel k-means",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "spherical k-means",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Jarvis-Patrick clustering",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "density peaks clustering",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "k-means++",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "PROCLUS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SUBCLU",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Chinese whispering",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Leader algorithm",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CLINK",
+   "name": "quantum clustering",
    "aliases": [],
    "judge": "heisenbug"
   }
  ],
+ "_samename": {
+  "folded": {
+   "Chinese whispering": [
+    "Chinese whispers",
+    "Chinese whispers clustering method",
+    "Chinese whispers (clustering method)"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "k-means",
+    "b": "FLAME",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-means",
+    "b": "k-medians",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Gaussian mixture model",
+    "b": "FLAME",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gaussian mixture model",
+    "b": "quantum clustering",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-means++",
+    "b": "k-medians",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chinese whispering",
+    "b": "Chinese whispers",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "UPGMA",
+    "b": "WPGMA",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "biclustering",
+    "b": "Brown clustering",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ward's method",
+    "b": "FLAME",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ward's method",
+    "b": "Brown clustering",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "canopy clustering",
+    "b": "WACA",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-medoids",
+    "b": "k-medians",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Markov clustering",
+    "b": "Brown clustering",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Markov clustering",
+    "b": "quantum clustering",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FLAME",
+    "b": "quantum clustering",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "clustering-algorithm": [
    "clustering"

@@ -1,0 +1,17 @@
+cpu-side-channel-attack: 3 promoted
+  stays (the filter did not keep it): - Meltdown-GP (suggested: leak)
+  stays (the filter did not keep it): - Meltdown-NM (suggested: race)
+  stays (the filter did not keep it): - Foreshadow-NG (OS) | Foreshadow-OS (suggested: leak)
+  stays (the filter did not keep it): - Foreshadow-NG (VMM) | Foreshadow-VMM (suggested: race)
+  stays (the filter did not keep it): - Meltdown-PK and Meltdown-BND (suggested: leak)
+  stays (the filter did not keep it): - Spectre-BTB-SA-IP and Spectre-BTB-SA-OP (suggested: heisenbug)
+  stays (the filter did not keep it): - Spectre-BHI (suggested: npe)
+  stays (the filter did not keep it): - SQUIP (suggested: heisenbug)
+  stays (the filter did not keep it): - SLAM (suggested: race)
+  stays (the filter did not keep it): - TikTag (suggested: race)
+  stays (the filter did not keep it): - Indirector (suggested: heisenbug)
+  stays (the filter did not keep it): - Transient Scheduler Attacks (suggested: leak)
+  stays (the filter did not keep it): - RAMBleed (suggested: race)
+  stays (the filter did not keep it): - Spectre-LAM | Spectre based on Linear Address Masking (suggested: race)
+  stays (the filter did not keep it): - LoongLeak (suggested: heisenbug)
+3 lines promoted

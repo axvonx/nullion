@@ -13,5 +13,31 @@
  ],
  "context": [
   "graph"
- ]
+ ],
+ "wiki": [
+  "Category:Graph algorithms"
+ ],
+ "covers": {
+  "traversal and reachability": [
+   "Category:Graph algorithms"
+  ],
+  "shortest paths": [
+   "networkx/networkx/networkx/algorithms"
+  ],
+  "spanning trees": [
+   "networkx/networkx/networkx/algorithms"
+  ],
+  "flows and cuts": [
+   "networkx/networkx/networkx/algorithms"
+  ],
+  "matchings": [
+   "networkx/networkx/networkx/algorithms"
+  ],
+  "ordering and cycles": [
+   "networkx/networkx/networkx/algorithms"
+  ],
+  "connectivity and decomposition": [
+   "networkx/networkx/networkx/algorithms"
+  ]
+ }
 }

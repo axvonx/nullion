@@ -1,0 +1,522 @@
+[
+ {
+  "name": "dlmalloc",
+  "aliases": [
+   "Doug Lea malloc",
+   "Doug Lea's malloc",
+   "Doug Lea's allocator"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "ptmalloc",
+  "aliases": [
+   "ptmalloc2",
+   "glibc malloc",
+   "glibc allocator"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "tcmalloc",
+  "aliases": [
+   "thread-caching malloc",
+   "TCMalloc",
+   "Google tcmalloc"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "jemalloc",
+  "aliases": [
+   "JEMalloc",
+   "je malloc",
+   "Jason Evans malloc"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "mimalloc",
+  "aliases": [
+   "Microsoft mimalloc",
+   "mi-malloc",
+   "mi malloc"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "Hoard",
+  "aliases": [
+   "Hoard allocator",
+   "Berger Hoard"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "mid"
+ },
+ {
+  "name": "Low Fragmentation Heap",
+  "aliases": [
+   "LFH",
+   "Windows LFH"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows NT heap",
+  "aliases": [
+   "NT heap",
+   "Windows heap"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "mid"
+ },
+ {
+  "name": "snmalloc",
+  "aliases": [
+   "SNMalloc",
+   "sn malloc"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "rpmalloc",
+  "aliases": [
+   "RPMalloc",
+   "Rampant Pixels malloc"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "Mesh",
+  "aliases": [
+   "Mesh allocator",
+   "Mesh malloc"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "nedmalloc",
+  "aliases": [
+   "NedMalloc",
+   "ned malloc"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "libumem",
+  "aliases": [
+   "umem",
+   "Solaris libumem"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "Lockless allocator",
+  "aliases": [
+   "Lockless Inc. malloc",
+   "lockless malloc"
+  ],
+  "sub_kind": "general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "Scudo",
+  "aliases": [
+   "LLVM Scudo",
+   "Scudo allocator"
+  ],
+  "sub_kind": "hardened and security-focused",
+  "depth": "common"
+ },
+ {
+  "name": "hardened_malloc",
+  "aliases": [
+   "hardened malloc",
+   "GrapheneOS hardened_malloc",
+   "h_malloc"
+  ],
+  "sub_kind": "hardened and security-focused",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenBSD malloc",
+  "aliases": [
+   "omalloc",
+   "OpenBSD allocator"
+  ],
+  "sub_kind": "hardened and security-focused",
+  "depth": "mid"
+ },
+ {
+  "name": "DieHarder",
+  "aliases": [
+   "Die Harder",
+   "Die-Harder"
+  ],
+  "sub_kind": "hardened and security-focused",
+  "depth": "deep"
+ },
+ {
+  "name": "isoalloc",
+  "aliases": [
+   "iso alloc",
+   "isoalloc allocator"
+  ],
+  "sub_kind": "hardened and security-focused",
+  "depth": "deep"
+ },
+ {
+  "name": "PartitionAlloc",
+  "aliases": [
+   "Chromium PartitionAlloc",
+   "Partition alloc"
+  ],
+  "sub_kind": "hardened and security-focused",
+  "depth": "deep"
+ },
+ {
+  "name": "TLSF",
+  "aliases": [
+   "Two-Level Segregated Fit",
+   "Two-level segregated fit allocator",
+   "tlsf allocator"
+  ],
+  "sub_kind": "embedded and real-time",
+  "depth": "common"
+ },
+ {
+  "name": "FreeRTOS heap_4",
+  "aliases": [
+   "heap4",
+   "FreeRTOS heap4"
+  ],
+  "sub_kind": "embedded and real-time",
+  "depth": "mid"
+ },
+ {
+  "name": "FreeRTOS heap_5",
+  "aliases": [
+   "heap5",
+   "FreeRTOS heap5"
+  ],
+  "sub_kind": "embedded and real-time",
+  "depth": "deep"
+ },
+ {
+  "name": "FreeRTOS heap_2",
+  "aliases": [
+   "heap2",
+   "FreeRTOS heap2"
+  ],
+  "sub_kind": "embedded and real-time",
+  "depth": "deep"
+ },
+ {
+  "name": "newlib nano-malloc",
+  "aliases": [
+   "nano-malloc",
+   "newlib nano malloc"
+  ],
+  "sub_kind": "embedded and real-time",
+  "depth": "deep"
+ },
+ {
+  "name": "Half-fit",
+  "aliases": [
+   "Half-fit allocator",
+   "half fit"
+  ],
+  "sub_kind": "embedded and real-time",
+  "depth": "deep"
+ },
+ {
+  "name": "SLUB",
+  "aliases": [
+   "SLUB allocator",
+   "Linux SLUB"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "common"
+ },
+ {
+  "name": "SLAB",
+  "aliases": [
+   "Linux SLAB",
+   "SLAB allocator"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "common"
+ },
+ {
+  "name": "Bonwick slab allocator",
+  "aliases": [
+   "Bonwick slab",
+   "slab allocator (Bonwick)"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "mid"
+ },
+ {
+  "name": "Solaris kmem",
+  "aliases": [
+   "kmem",
+   "Solaris kmem allocator"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "mid"
+ },
+ {
+  "name": "Linux buddy allocator",
+  "aliases": [
+   "Linux page allocator",
+   "kernel buddy allocator"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "mid"
+ },
+ {
+  "name": "SLOB",
+  "aliases": [
+   "SLOB allocator",
+   "Linux SLOB"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "SLQB",
+  "aliases": [
+   "Linux SLQB",
+   "SLQB allocator"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "Solaris magazine allocator",
+  "aliases": [
+   "magazine layer",
+   "magazine allocator"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "XNU zone allocator",
+  "aliases": [
+   "zone allocator",
+   "XNU zone"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "UMA",
+  "aliases": [
+   "Universal Memory Allocator",
+   "FreeBSD UMA"
+  ],
+  "sub_kind": "kernel object and slab allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "obstack",
+  "aliases": [
+   "GNU obstack",
+   "obstacks"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "common"
+ },
+ {
+  "name": "Apache APR pools",
+  "aliases": [
+   "APR pools",
+   "Apache Portable Runtime pools"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "common"
+ },
+ {
+  "name": "arena allocator",
+  "aliases": [
+   "arena",
+   "memory arena"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "common"
+ },
+ {
+  "name": "Region-based allocation",
+  "aliases": [
+   "region allocator",
+   "region-based memory management"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "mid"
+ },
+ {
+  "name": "Pool allocator",
+  "aliases": [
+   "memory pool",
+   "object pool"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "mid"
+ },
+ {
+  "name": "Bump allocator",
+  "aliases": [
+   "bump pointer",
+   "linear allocator"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "mid"
+ },
+ {
+  "name": "pymalloc",
+  "aliases": [
+   "Python pymalloc",
+   "CPython pymalloc"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "mid"
+ },
+ {
+  "name": "talloc",
+  "aliases": [
+   "Samba talloc",
+   "hierarchical talloc"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "GSlice",
+  "aliases": [
+   "GLib slice allocator",
+   "GLib GSlice"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "Vmem",
+  "aliases": [
+   "Bonwick vmem",
+   "vmem resource allocator"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "AllocSet",
+  "aliases": [
+   "PostgreSQL AllocSet",
+   "postgres AllocSet"
+  ],
+  "sub_kind": "arena, pool and region allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "buddy system",
+  "aliases": [
+   "binary buddy",
+   "buddy allocator"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "common"
+ },
+ {
+  "name": "first-fit",
+  "aliases": [
+   "first fit",
+   "first-fit allocation"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "common"
+ },
+ {
+  "name": "best-fit",
+  "aliases": [
+   "best fit",
+   "best-fit allocation"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "common"
+ },
+ {
+  "name": "next-fit",
+  "aliases": [
+   "next fit",
+   "rover"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "mid"
+ },
+ {
+  "name": "worst-fit",
+  "aliases": [
+   "worst fit",
+   "worst-fit allocation"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "mid"
+ },
+ {
+  "name": "segregated free lists",
+  "aliases": [
+   "segregated fit",
+   "segregated free list"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "mid"
+ },
+ {
+  "name": "Fibonacci buddy system",
+  "aliases": [
+   "Fibonacci buddy",
+   "fibonacci buddy allocator"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "deep"
+ },
+ {
+  "name": "Boundary tag allocation",
+  "aliases": [
+   "boundary tags",
+   "boundary-tag method"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "deep"
+ },
+ {
+  "name": "Sequential fit",
+  "aliases": [
+   "sequential fit allocation",
+   "sequential-fit allocator"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "deep"
+ },
+ {
+  "name": "Quick fit",
+  "aliases": [
+   "quick fit",
+   "Weinstock quick fit"
+  ],
+  "sub_kind": "fit and placement algorithms",
+  "depth": "deep"
+ }
+]

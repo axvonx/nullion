@@ -1,0 +1,179 @@
+{
+ "id": "sorting-algorithm",
+ "done": [
+  "baseline",
+  "scope",
+  "memory",
+  "sources",
+  "pipeline",
+  "promote",
+  "names",
+  "recall",
+  "precision",
+  "report"
+ ],
+ "times": {
+  "baseline": 0.03574109077453613,
+  "scope": 22.647082805633545,
+  "memory": 43.544822216033936,
+  "sources": 0.19056224822998047,
+  "pipeline": 27.02350687980652,
+  "promote": 0.7223351001739502,
+  "names": 31.1883761882782,
+  "recall": 0.003942966461181641,
+  "precision": 15.10202693939209,
+  "report": 0.003320932388305664
+ },
+ "before": [
+  "quicksort",
+  "merge sort",
+  "bubble sort",
+  "insertion sort",
+  "selection sort",
+  "bogosort",
+  "sleep sort",
+  "heapsort",
+  "radix sort",
+  "counting sort",
+  "bucket sort",
+  "shell sort",
+  "timsort",
+  "introsort",
+  "cocktail shaker sort",
+  "comb sort",
+  "cycle sort",
+  "Powersort",
+  "pancake sorting",
+  "pdqsort",
+  "smoothsort",
+  "bitonic sort",
+  "library sort",
+  "slowsort",
+  "Batcher odd–even mergesort",
+  "Burstsort",
+  "merge-insertion sort",
+  "tournament sort",
+  "oscillating merge sort",
+  "samplesort",
+  "Proxmap sort",
+  "multi-key quicksort",
+  "cubesort",
+  "Kirkpatrick–Reisch sort",
+  "hybridsort",
+  "swapsort",
+  "exchange sort",
+  "pairwise sorting network",
+  "Stalin sort",
+  "Block sort",
+  "gnome sort",
+  "odd–even sort",
+  "stooge sort",
+  "pigeonhole sort",
+  "bead sort",
+  "tree sort",
+  "patience sorting",
+  "strand sort",
+  "spaghetti sort"
+ ],
+ "mark": {
+  "source-audit.log": 3203,
+  "search-names.log": 1605,
+  "aliases.log": 509,
+  "discover.log": 1335
+ },
+ "started": "2026-11-30T06:19:32+00:00",
+ "pipeline": 1,
+ "commit": "05bdfb8+dirty",
+ "scope": "drafted (anchored; the owner may veto)",
+ "recall_before": {
+  "hit": 41,
+  "of": 56,
+  "misses": [
+   "wikisort",
+   "grailsort",
+   "weak-heap sort",
+   "splaysort",
+   "cartesian tree sort",
+   "driftsort",
+   "ipnsort",
+   "quadsort",
+   "fluxsort",
+   "crumsort",
+   "flashsort",
+   "postman sort",
+   "ska sort",
+   "AKS sorting network",
+   "shearsort"
+  ],
+  "probe": "memory"
+ },
+ "plan_was": "none (built before plans)",
+ "main_written": [
+  "Sorting algorithm",
+  "Sorting algorithms",
+  "Comparison sorts"
+ ],
+ "sources": {
+  "added": [
+   "Category:Comparison sorts",
+   "Category:Sorting algorithms",
+   "refs/wikipedia-lists/Sorting_algorithm.links.txt"
+  ],
+  "notes": [],
+  "yield": {
+   "Category:Sorting algorithms": 38,
+   "refs/wikipedia-lists/Sorting_algorithm.links.txt": 161,
+   "Category:Comparison sorts": 6
+  },
+  "rejected": [
+   "local src/linux/lib (no such path under ~/nullion-corpora)",
+   "local src/cpython/Objects (no such path under ~/nullion-corpora)"
+  ],
+  "gaps": 15
+ },
+ "pipeline_reset": true,
+ "added": [
+  "Sorting network",
+  "Splaysort",
+  "Polyphase merge sort",
+  "Interpolation sort",
+  "Proportion extend sort",
+  "Cascade merge sort",
+  "American flag sort",
+  "Flashsort",
+  "Spreadsort",
+  "Adaptive heap sort",
+  "Funnelsort",
+  "Quantum sort",
+  "X + Y sorting"
+ ],
+ "recall_after": {
+  "hit": 43,
+  "of": 56,
+  "misses": [
+   "wikisort",
+   "grailsort",
+   "weak-heap sort",
+   "cartesian tree sort",
+   "driftsort",
+   "ipnsort",
+   "quadsort",
+   "fluxsort",
+   "crumsort",
+   "postman sort",
+   "ska sort",
+   "AKS sorting network",
+   "shearsort"
+  ]
+ },
+ "precision": {
+  "members": 10,
+  "of": 10,
+  "flagged": [],
+  "tier_off": [
+   "Sorting network"
+  ]
+ },
+ "summary": "49 -> 62 answers; recall 41->43/56; precision 10/10; 8 calls, 32k in / 26k out; 140s",
+ "finished": "2026-11-30T06:31:19+00:00"
+}

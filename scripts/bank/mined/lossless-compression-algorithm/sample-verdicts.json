@@ -1,102 +1,52 @@
 {
- "LZHAM": {
+ "FFV1": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named lossless video codec; source line in the lossless-compression category; the spec lists lossless video codecs as In. Heisenbug fits the spec's example tier."
  },
- "Snappy": {
+ "Dolby TrueHD": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named lossless audio codec; source line in the lossless-compression category; lossless audio codecs are In. Race fits specialist knowledge."
  },
- "LZJB": {
+ "Microsoft Point-to-Point Compression": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named compression algorithm (RFC 2118 MPPC); source lines in both the lossless and data-compression categories. Race fits specialists. MPPC is an abbreviation alias of this entry."
  },
- "Elias gamma coding": {
+ "Lossless JPEG": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Lossless image codec named in the spec's In list; source lines in both categories. Race fits specialist image-codec knowledge."
  },
- "range coding": {
+ "OptimFROG": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named lossless audio compression algorithm known by its project name, which the spec allows; source line in the lossless category. Race fits specialists."
  },
- "Zstandard": {
+ "Modified Huffman coding": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Distinct named variant (CCITT/fax run-length Huffman), not a plain Huffman alias; source lines in both categories. Leak fits domain people."
  },
- "LZ78": {
+ "Exponential-Golomb coding": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Same kind as the spec's sub-kind Exp-Golomb, written in full; the full form is the kept name and Exp-Golomb is its alias. Source lines in lossless and entropy-coding categories. Leak fits video-codec and domain people."
  },
- "LZP": {
+ "Negafibonacci coding": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named universal code from the Fibonacci family; source lines in both categories. Heisenbug fits this obscure internals-level code."
  },
- "Brotli": {
+ "Shannon coding": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Distinct named prefix-code construction (not Shannon-Fano); source lines in both categories and its own Wikipedia article. Leak is a plausible tier for domain people."
  },
- "LZFSE": {
+ "Package-merge algorithm": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "cmix": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "DEFLATE": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "LZF": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "dynamic Markov compression": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "LZMA2": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "move-to-front transform": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "PPM": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Huffman coding": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Burrows-Wheeler transform": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "run-length encoding": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named algorithm that builds optimal length-limited Huffman codes, so it compresses data; source line in the lossless category. Heisenbug fits deep-internals knowledge."
  }
 }

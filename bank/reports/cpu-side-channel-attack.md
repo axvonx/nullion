@@ -6,68 +6,31 @@ Counts only rows that also mention: side-channel, side channel, speculative.
 
 ## cpu-side-channel-attack
 
-50 candidates; 16 with no evidence.
+3 candidates; 3 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| Spectre | 32 | 38 | 107 | 1.00 | off-by-one | counts | off-by-one | — |
-| Meltdown | 2 | 6 | 32 | 0.94 | off-by-one | counts | npe | — |
-| Flush+Reload | 0 | 6 | 17 | 0.80 | npe | counts | leak | — |
-| Prime+Probe | 0 | 5 | 16 | 0.76 | npe | counts | leak | — |
-| Special Register Buffer Data Sampling | 0 | 5 | 5 | 0.62 | race | judge | race | — |
-| L1 Terminal Fault | 1 | 4 | 3 | 0.61 | womm | pin | — | — |
-| Gather Data Sampling | 2 | 1 | 5 | 0.53 | leak | judge | leak | — |
-| Spectre v1 | 1 | 0 | 11 | 0.43 | leak | counts | leak | — |
-| Speculative Return Stack Overflow | 4 | 0 | 4 | 0.42 | race | judge | race | — |
-| Spectre-PHT | 0 | 1 | 5 | 0.39 | heisenbug | judge | heisenbug | — |
-| Hertzbleed | 0 | 2 | 2 | 0.38 | race | judge | race | — |
-| Retbleed | 4 | 1 | 0 | 0.34 | race | judge | race | — |
-| SMoTherSpectre | 0 | 2 | 1 | 0.32 | heisenbug | judge | heisenbug | — |
-| ret2spec | 0 | 2 | 1 | 0.32 | heisenbug | judge | heisenbug | — |
-| Flush+Flush | 0 | 1 | 2 | 0.29 | race | judge | race | — |
-| PLATYPUS | 0 | 1 | 1 | 0.24 | race | judge | race | — |
-| Microarchitectural Data Sampling | 2 | 0 | 1 | 0.23 | leak | judge | leak | — |
-| PACMAN | 0 | 2 | 0 | 0.23 | race | judge | race | — |
-| Evict+Reload | 0 | 0 | 3 | 0.19 | race | judge | race | — |
-| SpectreRSB | 1 | 0 | 1 | 0.18 | race | judge | race | — |
-| Spectre v2 | 3 | 0 | 0 | 0.17 | leak | judge | leak | — |
-| Spectre v4 | 0 | 0 | 2 | 0.15 | race | judge | race | — |
-| BranchScope | 0 | 1 | 0 | 0.14 | race | judge | race | — |
-| Collide+Power | 0 | 1 | 0 | 0.14 | bitflip | pin | — | — |
-| TSX Async Abort | 2 | 0 | 0 | 0.14 | race | judge | race | — |
-| ZombieLoad | 0 | 0 | 1 | 0.10 | leak | judge | leak | — |
-| Fallout | 0 | 0 | 1 | 0.10 | race | judge | race | — |
-| Load Value Injection | 0 | 0 | 1 | 0.10 | race | judge | race | — |
-| Branch History Injection | 0 | 0 | 1 | 0.10 | race | judge | race | — |
-| PortSmash | 0 | 0 | 1 | 0.10 | race | judge | race | — |
-| MeltdownPrime | 0 | 0 | 1 | 0.10 | heisenbug | judge | heisenbug | — |
-| SpectrePrime | 0 | 0 | 1 | 0.10 | heisenbug | judge | heisenbug | — |
-| VMSCAPE | 1 | 0 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
-| TLBleed | 1 | 0 | 0 | 0.09 | race | judge | race | — |
-| Processor MMIO Stale Data ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Register File Data Sampling ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Indirect Target Selection ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| RIDL ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| CacheOut ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| SGAxe ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Evict+Time ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Zenbleed ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Augury ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| GoFetch ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| NetSpectre ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| SWAPGS attack ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Branch Privilege Injection ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Training Solo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Phantom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Prime+Abort ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Spoiler ⚠ no evidence | 0 | 2 | 2 | 0.00 | heisenbug | judge | heisenbug | — |
+| cross-thread-rsb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lazy FP ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 
 Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: acoustic cryptanalysis, augury, bounds check bypass, branch history injection, branch privilege injection, branch target injection, branchscope, cacheout, collide+power, electromagnetic attack, evict+reload, evict+time, fallout, flush+flush, flush+reload, gather data sampling, ghostrace, gofetch, hertzbleed, indirect target selection, l1 terminal fault, load value injection, meltdown, meltdownprime, microarchitectural data sampling, netspectre, pacman, phantom, platypus, plundervolt, portsmash, power analysis, prime+abort, prime+probe, processor mmio stale data, register file data sampling, ret2spec, retbleed, ridl, rowhammer, sgaxe, smotherspectre, special register buffer data sampling, spectre, spectre v1, spectre v2, spectre v4, spectre-pht, spectreprime, spectrersb, speculative return stack overflow, swapgs attack, timing attack, tlbleed, training solo, tsx async abort, vmscape, zenbleed, zombieload
 
+## Re-source report
 
-## Precision sample
+2026-11-30 06:25 UTC, scripts/bank/resource.py (pipeline v1, 05bdfb8+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+- Answers: 59 -> 62 (3 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 38): 31 -> 33 playable. Still missed (no source names them; add by hand if they belong): Bernstein's AES cache-timing attack, Prime+Scope, SpectreRewind, Jump Over ASLR, DRAMA.
+- Precision on added answers: 3/3 members.
+- Sources added to the plan: Category:Side-channel attacks, Category:Transient execution CPU vulnerabilities; scope Main sources written: Side-channel attacks, torvalds/linux/Documentation/admin-guide/hw-vuln, Transient execution CPU vulnerabilities.
+- Cost: 7 calls, 27,118 tokens in, 21,654 out; 111 s wall (scope 19s, memory 46s, sources 2s, pipeline 27s, names 12s, precision 5s).
+
+### Added, by tier
+
+- **Race condition** (1): Lazy FP
+- **Heisenbug** (2): Spoiler, cross-thread-rsb

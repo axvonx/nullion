@@ -1,0 +1,21 @@
+{
+ "cryptographic-hash-function": [
+  {
+   "name": "SHA-3",
+   "aliases": [
+    "SHA3"
+   ],
+   "judge": "off-by-one",
+   "why": "FIPS 202 standard named in scope"
+  },
+  {
+   "name": "SHA-1",
+   "aliases": [
+    "sha1dgst",
+    "SHA1"
+   ],
+   "judge": "off-by-one",
+   "why": "SHA family member; sha1dgst abbreviates it"
+  }
+ ]
+}

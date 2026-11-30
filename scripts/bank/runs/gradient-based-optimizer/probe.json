@@ -1,0 +1,541 @@
+[
+ {
+  "name": "SGD",
+  "aliases": [
+   "stochastic gradient descent",
+   "stochastic gradient"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "common"
+ },
+ {
+  "name": "Gradient descent",
+  "aliases": [
+   "steepest descent",
+   "batch gradient descent",
+   "vanilla gradient descent"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "common"
+ },
+ {
+  "name": "Nesterov accelerated gradient",
+  "aliases": [
+   "Nesterov momentum",
+   "NAG",
+   "Nesterov"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "common"
+ },
+ {
+  "name": "Heavy-ball momentum",
+  "aliases": [
+   "momentum",
+   "Polyak momentum",
+   "SGD with momentum"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "common"
+ },
+ {
+  "name": "Averaged SGD",
+  "aliases": [
+   "ASGD",
+   "Polyak-Ruppert averaging"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "mid"
+ },
+ {
+  "name": "Mirror descent",
+  "aliases": [
+   "mirror descent method",
+   "entropic mirror descent"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "mid"
+ },
+ {
+  "name": "Lookahead",
+  "aliases": [
+   "Lookahead optimizer",
+   "look-ahead"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "mid"
+ },
+ {
+  "name": "YellowFin",
+  "aliases": [
+   "Yellowfin",
+   "auto-tuned momentum"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "mid"
+ },
+ {
+  "name": "Quasi-hyperbolic momentum",
+  "aliases": [
+   "QHM",
+   "quasi-hyperbolic"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "deep"
+ },
+ {
+  "name": "SVRG",
+  "aliases": [
+   "stochastic variance reduced gradient",
+   "variance reduced gradient"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "deep"
+ },
+ {
+  "name": "SAGA",
+  "aliases": [
+   "SAGA optimizer",
+   "Defazio SAGA"
+  ],
+  "sub_kind": "SGD family",
+  "depth": "deep"
+ },
+ {
+  "name": "Adam",
+  "aliases": [
+   "adaptive moment estimation",
+   "Adam optimizer"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "common"
+ },
+ {
+  "name": "RMSprop",
+  "aliases": [
+   "RMSProp",
+   "root mean square propagation",
+   "rmsprop"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "common"
+ },
+ {
+  "name": "Adagrad",
+  "aliases": [
+   "AdaGrad",
+   "adaptive gradient",
+   "adaptive gradient algorithm"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "common"
+ },
+ {
+  "name": "AdamW",
+  "aliases": [
+   "Adam with decoupled weight decay",
+   "decoupled weight decay"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "common"
+ },
+ {
+  "name": "Adadelta",
+  "aliases": [
+   "AdaDelta",
+   "adaptive learning rate delta"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "common"
+ },
+ {
+  "name": "Adamax",
+  "aliases": [
+   "AdaMax",
+   "Adam infinity norm"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "common"
+ },
+ {
+  "name": "Nadam",
+  "aliases": [
+   "NAdam",
+   "Nesterov-accelerated Adam",
+   "Nesterov Adam"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "common"
+ },
+ {
+  "name": "Adafactor",
+  "aliases": [
+   "AdaFactor",
+   "factored second moment"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "common"
+ },
+ {
+  "name": "AMSGrad",
+  "aliases": [
+   "AMSgrad",
+   "AMS-Grad"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "mid"
+ },
+ {
+  "name": "RAdam",
+  "aliases": [
+   "Rectified Adam",
+   "rectified adam"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "mid"
+ },
+ {
+  "name": "AdaBelief",
+  "aliases": [
+   "Ada Belief",
+   "adaptive belief"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "mid"
+ },
+ {
+  "name": "Yogi",
+  "aliases": [
+   "YOGI",
+   "Yogi optimizer"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "mid"
+ },
+ {
+  "name": "FTRL",
+  "aliases": [
+   "FTRL-Proximal",
+   "follow the regularized leader"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "mid"
+ },
+ {
+  "name": "AdaBound",
+  "aliases": [
+   "Ada Bound",
+   "AdaBound optimizer"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "mid"
+ },
+ {
+  "name": "Adan",
+  "aliases": [
+   "Adan optimizer",
+   "adaptive Nesterov momentum"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "mid"
+ },
+ {
+  "name": "Ranger",
+  "aliases": [
+   "Ranger optimizer",
+   "RAdam Lookahead"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "mid"
+ },
+ {
+  "name": "Padam",
+  "aliases": [
+   "partially adaptive momentum",
+   "PAdam"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "deep"
+ },
+ {
+  "name": "AdaMod",
+  "aliases": [
+   "Adam momentum bound",
+   "adaptive momentum bounds"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "deep"
+ },
+ {
+  "name": "Prodigy",
+  "aliases": [
+   "Prodigy optimizer",
+   "parameter-free Adam"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "deep"
+ },
+ {
+  "name": "Schedule-Free AdamW",
+  "aliases": [
+   "schedule-free AdamW",
+   "Schedule-Free Adam",
+   "schedule free"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "deep"
+ },
+ {
+  "name": "AdaShift",
+  "aliases": [
+   "Ada Shift",
+   "AdaShift optimizer"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "deep"
+ },
+ {
+  "name": "Adam-mini",
+  "aliases": [
+   "Adam mini",
+   "Adam-mini optimizer"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "deep"
+ },
+ {
+  "name": "AdaGrad-Norm",
+  "aliases": [
+   "AdaGrad norm",
+   "scalar AdaGrad"
+  ],
+  "sub_kind": "adaptive per-coordinate",
+  "depth": "deep"
+ },
+ {
+  "name": "signSGD",
+  "aliases": [
+   "sign SGD",
+   "sign gradient descent"
+  ],
+  "sub_kind": "sign and update-direction methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Signum",
+  "aliases": [
+   "SignSGD with momentum",
+   "signum optimizer"
+  ],
+  "sub_kind": "sign and update-direction methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Lion",
+  "aliases": [
+   "EvoLved Sign Momentum",
+   "Lion optimizer"
+  ],
+  "sub_kind": "sign and update-direction methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Rprop",
+  "aliases": [
+   "resilient backpropagation",
+   "resilient propagation",
+   "RProp"
+  ],
+  "sub_kind": "sign and update-direction methods",
+  "depth": "common"
+ },
+ {
+  "name": "iRprop+",
+  "aliases": [
+   "improved Rprop",
+   "iRprop plus"
+  ],
+  "sub_kind": "sign and update-direction methods",
+  "depth": "deep"
+ },
+ {
+  "name": "iRprop-",
+  "aliases": [
+   "improved Rprop minus",
+   "iRprop minus"
+  ],
+  "sub_kind": "sign and update-direction methods",
+  "depth": "deep"
+ },
+ {
+  "name": "LARS",
+  "aliases": [
+   "Layer-wise Adaptive Rate Scaling",
+   "layer-wise adaptive rate scaling"
+  ],
+  "sub_kind": "layer-wise adaptive",
+  "depth": "common"
+ },
+ {
+  "name": "LAMB",
+  "aliases": [
+   "Layer-wise Adaptive Moments for Batch training",
+   "Lamb optimizer"
+  ],
+  "sub_kind": "layer-wise adaptive",
+  "depth": "mid"
+ },
+ {
+  "name": "NovoGrad",
+  "aliases": [
+   "Novo Grad",
+   "normalized gradient method"
+  ],
+  "sub_kind": "layer-wise adaptive",
+  "depth": "mid"
+ },
+ {
+  "name": "LARC",
+  "aliases": [
+   "LARS clipped",
+   "Layer-wise Adaptive Rate Clipping"
+  ],
+  "sub_kind": "layer-wise adaptive",
+  "depth": "deep"
+ },
+ {
+  "name": "NVLAMB",
+  "aliases": [
+   "NV LAMB",
+   "NVIDIA LAMB"
+  ],
+  "sub_kind": "layer-wise adaptive",
+  "depth": "deep"
+ },
+ {
+  "name": "Shampoo",
+  "aliases": [
+   "Shampoo optimizer",
+   "Shampoo preconditioner"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "mid"
+ },
+ {
+  "name": "SM3",
+  "aliases": [
+   "sm3 optimizer",
+   "Square-root of Minima"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "mid"
+ },
+ {
+  "name": "K-FAC",
+  "aliases": [
+   "KFAC",
+   "Kronecker-factored approximate curvature"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "SOAP",
+  "aliases": [
+   "SOAP optimizer",
+   "Shampoo with Adam in the preconditioner eigenbasis"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Muon",
+  "aliases": [
+   "Muon optimizer",
+   "MomentUm Orthogonalized by Newton-Schulz"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Sophia",
+  "aliases": [
+   "Sophia optimizer",
+   "second-order clipped stochastic optimization"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "AdaHessian",
+  "aliases": [
+   "Ada Hessian",
+   "AdaHessian optimizer"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Natural gradient descent",
+  "aliases": [
+   "natural gradient",
+   "Amari natural gradient"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Distributed Shampoo",
+  "aliases": [
+   "distributed Shampoo",
+   "Shampoo distributed"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Kron",
+  "aliases": [
+   "PSGD Kron",
+   "preconditioned SGD Kron"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Eva",
+  "aliases": [
+   "Eva optimizer",
+   "Eva Kronecker"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "GGT",
+  "aliases": [
+   "GGT optimizer",
+   "Agarwal GGT"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "M-FAC",
+  "aliases": [
+   "M-FAC optimizer",
+   "matrix-free approximate curvature"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Full-matrix AdaGrad",
+  "aliases": [
+   "full matrix AdaGrad",
+   "full-matrix adaptive gradient"
+  ],
+  "sub_kind": "preconditioned matrix or curvature methods",
+  "depth": "deep"
+ }
+]

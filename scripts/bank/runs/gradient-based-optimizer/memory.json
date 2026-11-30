@@ -1,0 +1,590 @@
+{
+ "subkinds": [
+  {
+   "name": "SGD family",
+   "answers": [
+    {
+     "name": "SGD",
+     "aliases": [
+      "stochastic gradient descent",
+      "stochastic gradient"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Gradient descent",
+     "aliases": [
+      "steepest descent",
+      "batch gradient descent",
+      "vanilla gradient descent"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nesterov accelerated gradient",
+     "aliases": [
+      "Nesterov momentum",
+      "NAG",
+      "Nesterov"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Heavy-ball momentum",
+     "aliases": [
+      "momentum",
+      "Polyak momentum",
+      "SGD with momentum"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Averaged SGD",
+     "aliases": [
+      "ASGD",
+      "Polyak-Ruppert averaging"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mirror descent",
+     "aliases": [
+      "mirror descent method",
+      "entropic mirror descent"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lookahead",
+     "aliases": [
+      "Lookahead optimizer",
+      "look-ahead"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "YellowFin",
+     "aliases": [
+      "Yellowfin",
+      "auto-tuned momentum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Quasi-hyperbolic momentum",
+     "aliases": [
+      "QHM",
+      "quasi-hyperbolic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SVRG",
+     "aliases": [
+      "stochastic variance reduced gradient",
+      "variance reduced gradient"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SAGA",
+     "aliases": [
+      "SAGA optimizer",
+      "Defazio SAGA"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Gradient_methods",
+     "why": "gradient-method articles"
+    },
+    {
+     "kind": "github",
+     "ref": "pytorch/pytorch",
+     "path": "torch/optim",
+     "why": "SGD, ASGD and NAdam implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "keras-team/keras",
+     "path": "keras/src/optimizers",
+     "why": "Keras SGD implementation"
+    }
+   ]
+  },
+  {
+   "name": "adaptive per-coordinate",
+   "answers": [
+    {
+     "name": "Adam",
+     "aliases": [
+      "adaptive moment estimation",
+      "Adam optimizer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RMSprop",
+     "aliases": [
+      "RMSProp",
+      "root mean square propagation",
+      "rmsprop"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Adagrad",
+     "aliases": [
+      "AdaGrad",
+      "adaptive gradient",
+      "adaptive gradient algorithm"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AdamW",
+     "aliases": [
+      "Adam with decoupled weight decay",
+      "decoupled weight decay"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Adadelta",
+     "aliases": [
+      "AdaDelta",
+      "adaptive learning rate delta"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Adamax",
+     "aliases": [
+      "AdaMax",
+      "Adam infinity norm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nadam",
+     "aliases": [
+      "NAdam",
+      "Nesterov-accelerated Adam",
+      "Nesterov Adam"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Adafactor",
+     "aliases": [
+      "AdaFactor",
+      "factored second moment"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AMSGrad",
+     "aliases": [
+      "AMSgrad",
+      "AMS-Grad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RAdam",
+     "aliases": [
+      "Rectified Adam",
+      "rectified adam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AdaBelief",
+     "aliases": [
+      "Ada Belief",
+      "adaptive belief"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yogi",
+     "aliases": [
+      "YOGI",
+      "Yogi optimizer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FTRL",
+     "aliases": [
+      "FTRL-Proximal",
+      "follow the regularized leader"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AdaBound",
+     "aliases": [
+      "Ada Bound",
+      "AdaBound optimizer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adan",
+     "aliases": [
+      "Adan optimizer",
+      "adaptive Nesterov momentum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ranger",
+     "aliases": [
+      "Ranger optimizer",
+      "RAdam Lookahead"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Padam",
+     "aliases": [
+      "partially adaptive momentum",
+      "PAdam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AdaMod",
+     "aliases": [
+      "Adam momentum bound",
+      "adaptive momentum bounds"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Prodigy",
+     "aliases": [
+      "Prodigy optimizer",
+      "parameter-free Adam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Schedule-Free AdamW",
+     "aliases": [
+      "schedule-free AdamW",
+      "Schedule-Free Adam",
+      "schedule free"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AdaShift",
+     "aliases": [
+      "Ada Shift",
+      "AdaShift optimizer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Adam-mini",
+     "aliases": [
+      "Adam mini",
+      "Adam-mini optimizer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AdaGrad-Norm",
+     "aliases": [
+      "AdaGrad norm",
+      "scalar AdaGrad"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pytorch/pytorch",
+     "path": "torch/optim",
+     "why": "Adam, AdamW, RMSprop and RAdam implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "keras-team/keras",
+     "path": "keras/src/optimizers",
+     "why": "Keras Adam, Adadelta, Adafactor and related implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "google-deepmind/optax",
+     "path": "optax/_src",
+     "why": "Optax optimizer implementations"
+    }
+   ]
+  },
+  {
+   "name": "sign and update-direction methods",
+   "answers": [
+    {
+     "name": "signSGD",
+     "aliases": [
+      "sign SGD",
+      "sign gradient descent"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Signum",
+     "aliases": [
+      "SignSGD with momentum",
+      "signum optimizer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lion",
+     "aliases": [
+      "EvoLved Sign Momentum",
+      "Lion optimizer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rprop",
+     "aliases": [
+      "resilient backpropagation",
+      "resilient propagation",
+      "RProp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iRprop+",
+     "aliases": [
+      "improved Rprop",
+      "iRprop plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iRprop-",
+     "aliases": [
+      "improved Rprop minus",
+      "iRprop minus"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pytorch/pytorch",
+     "path": "torch/optim",
+     "why": "Rprop implementation"
+    },
+    {
+     "kind": "github",
+     "ref": "keras-team/keras",
+     "path": "keras/src/optimizers",
+     "why": "Lion implementation"
+    }
+   ]
+  },
+  {
+   "name": "layer-wise adaptive",
+   "answers": [
+    {
+     "name": "LARS",
+     "aliases": [
+      "Layer-wise Adaptive Rate Scaling",
+      "layer-wise adaptive rate scaling"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LAMB",
+     "aliases": [
+      "Layer-wise Adaptive Moments for Batch training",
+      "Lamb optimizer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NovoGrad",
+     "aliases": [
+      "Novo Grad",
+      "normalized gradient method"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LARC",
+     "aliases": [
+      "LARS clipped",
+      "Layer-wise Adaptive Rate Clipping"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NVLAMB",
+     "aliases": [
+      "NV LAMB",
+      "NVIDIA LAMB"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NVIDIA/apex",
+     "path": "apex/optimizers",
+     "why": "FusedLAMB and FusedNovoGrad implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "google-deepmind/optax",
+     "path": "optax/_src",
+     "why": "Optax LAMB and LARS implementations"
+    }
+   ]
+  },
+  {
+   "name": "preconditioned matrix or curvature methods",
+   "answers": [
+    {
+     "name": "Shampoo",
+     "aliases": [
+      "Shampoo optimizer",
+      "Shampoo preconditioner"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SM3",
+     "aliases": [
+      "sm3 optimizer",
+      "Square-root of Minima"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "K-FAC",
+     "aliases": [
+      "KFAC",
+      "Kronecker-factored approximate curvature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SOAP",
+     "aliases": [
+      "SOAP optimizer",
+      "Shampoo with Adam in the preconditioner eigenbasis"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Muon",
+     "aliases": [
+      "Muon optimizer",
+      "MomentUm Orthogonalized by Newton-Schulz"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sophia",
+     "aliases": [
+      "Sophia optimizer",
+      "second-order clipped stochastic optimization"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AdaHessian",
+     "aliases": [
+      "Ada Hessian",
+      "AdaHessian optimizer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Natural gradient descent",
+     "aliases": [
+      "natural gradient",
+      "Amari natural gradient"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Distributed Shampoo",
+     "aliases": [
+      "distributed Shampoo",
+      "Shampoo distributed"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kron",
+     "aliases": [
+      "PSGD Kron",
+      "preconditioned SGD Kron"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Eva",
+     "aliases": [
+      "Eva optimizer",
+      "Eva Kronecker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GGT",
+     "aliases": [
+      "GGT optimizer",
+      "Agarwal GGT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "M-FAC",
+     "aliases": [
+      "M-FAC optimizer",
+      "matrix-free approximate curvature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Full-matrix AdaGrad",
+     "aliases": [
+      "full matrix AdaGrad",
+      "full-matrix adaptive gradient"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "google-deepmind/optax",
+     "path": "optax/contrib",
+     "why": "contrib optimizers such as Sophia and Shampoo"
+    },
+    {
+     "kind": "github",
+     "ref": "keras-team/keras",
+     "path": "keras/src/optimizers",
+     "why": "Keras optimizer implementations, including Muon if present"
+    }
+   ]
+  }
+ ]
+}

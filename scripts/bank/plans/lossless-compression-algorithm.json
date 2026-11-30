@@ -8,5 +8,46 @@
  ],
  "context": [
   "compression"
- ]
+ ],
+ "wiki": [
+  "Category:Lossless compression algorithms",
+  "Category:Entropy coding",
+  "Category:Data compression"
+ ],
+ "main": {
+  "Data compression": [
+   "Category:Data compression"
+  ],
+  "Lossless compression algorithms": [
+   "Category:Lossless compression algorithms"
+  ],
+  "Entropy coding": [
+   "Category:Entropy coding"
+  ]
+ },
+ "covers": {
+  "dictionary coders": [
+   "Category:Lossless compression algorithms"
+  ],
+  "entropy coders": [
+   "Category:Entropy coding"
+  ],
+  "variable-to-fixed and grammar coders": [
+   "Category:Lossless compression algorithms"
+  ],
+  "run and universal codes": [
+   "Category:Entropy coding",
+   "Category:Lossless compression algorithms"
+  ],
+  "block-sorting coders": [
+   "Category:Lossless compression algorithms"
+  ],
+  "context-modelling coders": [
+   "Category:Data compression",
+   "Category:Lossless compression algorithms"
+  ],
+  "lossless audio, image and video codecs": [
+   "inikep/lzbench/"
+  ]
+ }
 }

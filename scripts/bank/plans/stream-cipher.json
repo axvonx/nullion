@@ -14,5 +14,32 @@
  "context": [
   "stream cipher",
   "cipher"
- ]
+ ],
+ "wiki": [
+  "Category:Stream ciphers"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Stream_cipher.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "covers": {
+  "synchronous software stream ciphers": [
+   "Category:Stream ciphers",
+   "refs/wikipedia-lists/Stream_cipher.links.txt"
+  ],
+  "eSTREAM-era hardware-oriented designs": [
+   "Category:Stream ciphers"
+  ],
+  "LFSR-based telecom and radio ciphers": [
+   "Category:Stream ciphers",
+   "refs/wikipedia-lists/Stream_cipher.links.txt"
+  ],
+  "teleprinter and cipher machines that XOR a keystream": [
+   "openssl/openssl/crypto",
+   "torvalds/linux/crypto"
+  ]
+ }
 }

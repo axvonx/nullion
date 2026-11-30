@@ -1,0 +1,40 @@
+[
+ {
+  "name": "Grain 128a",
+  "a": {
+   "name": "Grain 128a",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Grain 128a (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  "b": {
+   "name": "Grain 128a",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grain 128a (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Schlüsselgerät 41",
+  "a": null,
+  "b": {
+   "name": "Schlüsselgerät 41",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schlüsselgerät 41 (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TRBDK3 YAEA",
+  "a": null,
+  "b": {
+   "name": "TRBDK3 YAEA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRBDK3 YAEA (Wikipedia Category:Stream ciphers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

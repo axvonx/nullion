@@ -6,74 +6,83 @@ Counts only rows that also mention: cipher.
 
 ## block-cipher
 
-56 candidates; 14 with no evidence.
+55 candidates; 31 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| AES | 28 | 156 | 116 | 1.00 | off-by-one | counts | off-by-one | — |
-| DES | 1 | 46 | 30 | 0.88 | npe | counts | off-by-one | — |
-| PRESENT ⚠ counts said npe | 0 | 78 | 282 | 0.80 | race | judge (override) | race | — |
-| SEED ⚠ counts said npe | 2 | 15 | 11 | 0.74 | race | judge (override) | race | — |
-| Simon ⚠ counts said npe | 0 | 80 | 12 | 0.70 | race | judge (override) | race | — |
-| IDEA | 0 | 18 | 28 | 0.66 | npe | counts | npe | — |
-| Square ⚠ counts said npe | 0 | 18 | 17 | 0.61 | heisenbug | judge (override) | heisenbug | — |
-| Speck | 0 | 36 | 5 | 0.54 | leak | counts | race | — |
-| Camellia | 0 | 35 | 5 | 0.54 | leak | counts | leak | — |
-| DEAL ⚠ counts said leak | 1 | 1 | 12 | 0.49 | heisenbug | judge (override) | heisenbug | — |
-| PRINCE ⚠ counts said leak | 0 | 24 | 4 | 0.48 | heisenbug | judge (override) | heisenbug | — |
-| GIFT ⚠ counts said leak | 0 | 25 | 2 | 0.43 | heisenbug | judge (override) | heisenbug | — |
-| KASUMI | 0 | 12 | 4 | 0.42 | leak | counts | race | — |
-| SM4 | 0 | 20 | 2 | 0.41 | leak | counts | leak | — |
-| RC6 | 0 | 13 | 3 | 0.40 | leak | counts | race | — |
-| ARIA | 0 | 12 | 2 | 0.36 | leak | counts | race | — |
-| Blowfish | 0 | 4 | 5 | 0.36 | off-by-one | judge | off-by-one | — |
-| Serpent | 0 | 6 | 3 | 0.34 | leak | judge | leak | — |
-| XTEA | 0 | 5 | 3 | 0.33 | race | judge | race | — |
-| E2 | 0 | 4 | 3 | 0.31 | heisenbug | judge | heisenbug | — |
-| TEA ⚠ counts said race | 0 | 11 | 1 | 0.31 | npe | judge (override) | npe | — |
-| Kuznyechik | 0 | 6 | 2 | 0.31 | race | judge | race | — |
-| MISTY1 | 0 | 10 | 1 | 0.30 | race | counts | race | — |
-| Triple DES | 0 | 5 | 2 | 0.29 | leak | judge | leak | — |
-| SAFER | 0 | 5 | 2 | 0.29 | race | judge | race | — |
-| SKINNY | 0 | 21 | 0 | 0.28 | race | counts | heisenbug | — |
-| HIGHT | 0 | 18 | 0 | 0.27 | race | counts | heisenbug | — |
-| CLEFIA | 0 | 17 | 0 | 0.26 | race | counts | heisenbug | — |
-| LEA | 0 | 13 | 0 | 0.24 | race | counts | heisenbug | — |
-| Skipjack | 0 | 4 | 1 | 0.23 | race | judge | race | — |
-| NOEKEON | 0 | 4 | 1 | 0.23 | heisenbug | judge | heisenbug | — |
-| RC5 | 0 | 1 | 3 | 0.22 | npe | judge | npe | — |
-| CAST-128 | 0 | 3 | 1 | 0.21 | leak | judge | leak | — |
-| Kalyna | 0 | 3 | 1 | 0.21 | heisenbug | judge | heisenbug | — |
-| Adiantum | 2 | 0 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
-| Deoxys | 0 | 5 | 0 | 0.16 | heisenbug | judge | heisenbug | — |
-| Twofish | 0 | 0 | 3 | 0.16 | womm | pin | — | — |
-| Anubis | 0 | 1 | 1 | 0.14 | heisenbug | judge | heisenbug | — |
-| Hierocrypt | 0 | 1 | 1 | 0.14 | heisenbug | judge | heisenbug | — |
-| KHAZAD | 0 | 3 | 0 | 0.13 | heisenbug | judge | heisenbug | — |
-| Crypton | 0 | 3 | 0 | 0.13 | heisenbug | judge | heisenbug | — |
-| XXTEA | 0 | 3 | 0 | 0.13 | race | judge | race | — |
-| FEAL | 0 | 2 | 0 | 0.10 | race | judge | race | — |
-| RC2 | 0 | 0 | 1 | 0.08 | npe | judge | npe | — |
-| Lucifer | 0 | 0 | 1 | 0.08 | race | judge | race | — |
-| CAST-256 | 0 | 1 | 0 | 0.06 | race | judge | race | — |
-| Threefish | 0 | 1 | 0 | 0.06 | race | judge | race | — |
-| MARS | 0 | 1 | 0 | 0.06 | race | judge | race | — |
-| REDOC | 0 | 1 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
-| GOST 28147-89 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| LOKI97 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| DES-X ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Magenta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| 3-Way ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Khufu | 0 | 0 | 0 | 0.00 | bitflip | pin | — | — |
-| Khafre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SC2000 | 0 | 4 | 2 | 0.76 | heisenbug | judge | heisenbug | — |
+| QARMA | 0 | 6 | 1 | 0.65 | race | judge | race | — |
+| Zodiac | 0 | 8 | 1 | 0.65 | heisenbug | judge | heisenbug | — |
+| Q ⚠ counts said npe | 0 | 2 | 16 | 0.65 | heisenbug | judge (override) | heisenbug | — |
+| MESH | 0 | 4 | 1 | 0.61 | heisenbug | judge | heisenbug | — |
+| SHACAL | 0 | 4 | 1 | 0.61 | heisenbug | judge | heisenbug | — |
+| KeeLoq | 0 | 3 | 1 | 0.56 | race | judge | race | — |
+| ICE | 0 | 1 | 3 | 0.55 | race | judge | race | — |
+| BEAR and LION | 0 | 1 | 1 | 0.41 | heisenbug | judge | heisenbug | — |
+| NUSH | 0 | 1 | 1 | 0.41 | heisenbug | judge | heisenbug | — |
+| SHARK | 0 | 1 | 1 | 0.41 | heisenbug | judge | heisenbug | — |
+| MMB | 0 | 5 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| S-1 | 0 | 0 | 2 | 0.40 | heisenbug | judge | heisenbug | — |
+| Cobra | 0 | 4 | 0 | 0.36 | heisenbug | judge | heisenbug | — |
+| CS-Cipher | 0 | 3 | 0 | 0.31 | heisenbug | judge | heisenbug | — |
+| Chiasmus | 0 | 0 | 1 | 0.25 | heisenbug | judge | heisenbug | — |
+| Grand Cru | 0 | 0 | 1 | 0.25 | heisenbug | judge | heisenbug | — |
+| UES | 0 | 0 | 1 | 0.25 | heisenbug | judge | heisenbug | — |
+| MacGuffin | 0 | 2 | 0 | 0.25 | heisenbug | judge | heisenbug | — |
+| Mercy | 0 | 2 | 0 | 0.25 | heisenbug | judge | heisenbug | — |
+| Spectr-H64 | 0 | 2 | 0 | 0.25 | heisenbug | judge | heisenbug | — |
+| MULTI2 | 0 | 1 | 0 | 0.15 | race | judge | race | — |
+| CIKS-1 | 0 | 1 | 0 | 0.15 | heisenbug | judge | heisenbug | — |
+| DFC | 0 | 1 | 0 | 0.15 | heisenbug | judge | heisenbug | — |
+| KN-Cipher | 0 | 1 | 0 | 0.15 | heisenbug | judge | heisenbug | — |
+| Akelarre ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IDEA NXT ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cellular Message Encryption Algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| BATON ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BaseKing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BassOmatic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CIPHERUNICORN-A ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CIPHERUNICORN-E ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| COCONUT98 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Crab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cryptomeria ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EnRUPT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FEA-M ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FROG ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GDES ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LOKI ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ladder-DES ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| M6 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| M8 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Madryga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MultiSwap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| New Data Seal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NewDES ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nimbus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PC1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Red Pike ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SAVILLE ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SXAL/MBAL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Treyfer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hasty Pudding ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): SEED (counts said npe, now race), TEA (counts said race, now npe), Square (counts said npe, now heisenbug), DEAL (counts said leak, now heisenbug), PRESENT (counts said npe, now race), Simon (counts said npe, now race), PRINCE (counts said leak, now heisenbug), GIFT (counts said leak, now heisenbug)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Q (counts said npe, now heisenbug)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: 3-way, adiantum, aes, anubis, aria, blowfish, camellia, cast-128, cast-256, clefia, crypton, deal, deoxys, des, des-x, e2, feal, gift, gost 28147-89, hierocrypt, hight, idea, kalyna, kasumi, khafre, khazad, khufu, kuznyechik, lea, loki97, lucifer, magenta, mars, misty1, noekeon, present, prince, rc2, rc5, rc6, redoc, safer, seed, serpent, simon, skinny, skipjack, sm4, speck, square, tea, threefish, triple des, twofish, xtea, xxtea
 
+## Re-source report
 
-## Precision sample
+2026-11-30 06:24 UTC, scripts/bank/resource.py (pipeline v1, 05bdfb8+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+- Answers: 56 -> 111 (55 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 54): 46 -> 50 playable. Still missed (no source names them; add by hand if they belong): LOKI91, Piccolo, LBlock, KATAN.
+- Precision on added answers: 10/10 members; tier questionable: Cryptomeria.
+- Sources added to the plan: Category:Block ciphers, refs/wikipedia-lists/Block_cipher.links.txt; scope Main sources written: Block cipher, torvalds/linux/crypto, Block ciphers.
+- Cost: 7 calls, 38,088 tokens in, 43,400 out; 159 s wall (scope 14s, memory 42s, sources 6s, pipeline 61s, names 23s, precision 12s).
+
+### Added, by tier
+
+- **Race condition** (7): QARMA, Akelarre, KeeLoq, MULTI2, ICE, IDEA NXT, Cellular Message Encryption Algorithm
+- **Heisenbug** (48): BATON, BEAR and LION, BaseKing, BassOmatic, CIKS-1, CIPHERUNICORN-A, CIPHERUNICORN-E, COCONUT98, CS-Cipher, Chiasmus, Cobra, Crab, Cryptomeria, DFC, EnRUPT, FEA-M, FROG, GDES, Grand Cru, KN-Cipher, LOKI, Ladder-DES, M6, M8, MESH, MMB, MacGuffin, Madryga, Mercy, MultiSwap, NUSH, New Data Seal, NewDES, Nimbus, PC1, Q, Red Pike, S-1, SAVILLE, SC2000, SHACAL, SHARK, SXAL/MBAL, Spectr-H64, Treyfer, UES, Zodiac, Hasty Pudding

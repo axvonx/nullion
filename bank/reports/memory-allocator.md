@@ -66,3 +66,16 @@ In the bank file but not scored: none
 ## Precision sample
 
 19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: vmalloc (kernel function/API, not a named allocator kind).
+
+## Re-source report
+
+2026-11-30 06:22 UTC, scripts/bank/resource.py (pipeline v1, 05bdfb8+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 54 -> 54 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 57): 35 -> 35 playable. Still missed (no source names them; add by hand if they belong): Windows NT heap, Lockless allocator, isoalloc, FreeRTOS heap_4, FreeRTOS heap_5, FreeRTOS heap_2, newlib nano-malloc, Bonwick slab allocator, Solaris kmem, Linux buddy allocator, SLQB, Solaris magazine allocator, UMA, obstack, Apache APR pools, GSlice, AllocSet, worst-fit, Fibonacci buddy system, Boundary tag allocation, Sequential fit, Quick fit.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 5,097 tokens in, 19,836 out; 99 s wall (scope 19s, memory 78s, sources 3s).
+
+### Added, by tier
+

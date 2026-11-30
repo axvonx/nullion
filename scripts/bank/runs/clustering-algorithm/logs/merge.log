@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py clustering-algorithm /Users/axvon/nullion/scripts/bank/mined/clustering-algorithm/final.json /Users/axvon/nullion/scripts/bank/mined/clustering-algorithm/agreed /Users/axvon/nullion/scripts/bank/mined/clustering-algorithm/resolved  [0s, exit 0]
+clustering-algorithm: 14 new candidates -> /Users/axvon/nullion/scripts/bank/mined/clustering-algorithm/final.json; 4 aliases added to bank/data-graphics-algorithms/clustering-algorithm.md
+
+--- haiku call, 2s, exit 0, prompt 840 chars, stdout 67 chars
+{"0": "same", "1": "different", "2": "different", "3": "different"}
+stderr: usage: 1575 in, 154 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/clustering-algorithm/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+clustering-algorithm: 13 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  00:21:20
+   Duration  260ms (transform 63%, tests 22%, import 14%, worker 1%)
+
+

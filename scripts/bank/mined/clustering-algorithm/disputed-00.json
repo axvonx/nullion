@@ -1,0 +1,50 @@
+[
+ {
+  "name": "WACA",
+  "a": {
+   "name": "WACA",
+   "aliases": [
+    "WACA clustering algorithm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WACA clustering algorithm (Wikipedia Category:Cluster analysis (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Neighbor joining",
+  "a": {
+   "name": "Neighbor joining",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neighbor joining (Wikipedia Category:Cluster analysis (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WPGMA",
+  "a": {
+   "name": "WPGMA",
+   "aliases": [
+    "weighted pair group method average"
+   ],
+   "judge": "race",
+   "evidence": "WPGMA (Wikipedia Category:Cluster analysis (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "quantum clustering",
+  "a": null,
+  "b": {
+   "name": "quantum clustering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quantum clustering (Wikipedia Category:Cluster analysis (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

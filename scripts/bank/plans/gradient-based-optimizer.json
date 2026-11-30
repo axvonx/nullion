@@ -9,10 +9,55 @@
    "repo": "keras-team/keras",
    "path": "keras/src/optimizers",
    "type": "file"
+  },
+  {
+   "repo": "google-deepmind/optax",
+   "path": "optax/contrib",
+   "type": "file"
   }
  ],
  "context": [
   "optimizer",
   "gradient"
- ]
+ ],
+ "wiki": [
+  "Category:Gradient methods"
+ ],
+ "main": {
+  "google-deepmind/optax/optax/contrib": [
+   "google-deepmind/optax/optax/contrib"
+  ],
+  "keras-team/keras/keras/src/optimizers": [
+   "keras-team/keras/keras/src/optimizers"
+  ],
+  "Gradient methods": [
+   "Category:Gradient methods"
+  ],
+  "pytorch/pytorch/torch/optim": [
+   "pytorch/pytorch/torch/optim"
+  ]
+ },
+ "covers": {
+  "SGD family": [
+   "Category:Gradient methods",
+   "keras-team/keras/keras/src/optimizers",
+   "pytorch/pytorch/torch/optim"
+  ],
+  "adaptive per-coordinate": [
+   "keras-team/keras/keras/src/optimizers",
+   "pytorch/pytorch/torch/optim"
+  ],
+  "sign and update-direction methods": [
+   "keras-team/keras/keras/src/optimizers",
+   "pytorch/pytorch/torch/optim"
+  ],
+  "layer-wise adaptive": [
+   "keras-team/keras/keras/src/optimizers",
+   "pytorch/pytorch/torch/optim"
+  ],
+  "preconditioned matrix or curvature methods": [
+   "google-deepmind/optax/optax/contrib",
+   "keras-team/keras/keras/src/optimizers"
+  ]
+ }
 }

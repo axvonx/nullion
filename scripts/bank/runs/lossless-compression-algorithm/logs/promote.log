@@ -1,0 +1,18 @@
+lossless-compression-algorithm: 48 promoted
+  stays (the filter did not keep it): - Apple Lossless (suggested: leak)
+  stays (the filter did not keep it): - Direct Stream Transfer (suggested: heisenbug)
+  stays (the filter did not keep it): - TTA (suggested: heisenbug)
+  stays (the filter did not keep it): - WMA Lossless | Windows Media Audio 9 Lossless (suggested: race)
+  stays (the filter did not keep it): - PNG (suggested: npe)
+  stays (the filter did not keep it): - GIF (suggested: npe)
+  stays (the filter did not keep it): - ILBM (suggested: heisenbug)
+  stays (the filter did not keep it): - JBIG2 (suggested: race)
+  stays (the filter did not keep it): - JPEG-LS (suggested: race)
+  stays (the filter did not keep it): - PCX (suggested: race)
+  stays (the filter did not keep it): - Lempel–Ziv 842 (suggested: heisenbug)
+  stays (no source names it): - Context Tree Weighting (CTW) | CTW (suggested: heisenbug)
+  stays (the filter did not keep it): - Sequitur (suggested: race)
+  stays (no source names it): - LZS (Lempel-Ziv-Stac) | LZS (suggested: heisenbug)
+  stays (the filter did not keep it): - LZH | LZSS + Huffman LHA/LZH (suggested: heisenbug)
+  stays (the filter did not keep it): - Freeman chain code | Chain code (suggested: heisenbug)
+48 lines promoted

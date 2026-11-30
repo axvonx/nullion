@@ -1,0 +1,658 @@
+{
+ "subkinds": [
+  {
+   "name": "traversal and reachability",
+   "answers": [
+    {
+     "name": "Breadth-first search",
+     "aliases": [
+      "BFS",
+      "breadth first search",
+      "breadth-first traversal"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Depth-first search",
+     "aliases": [
+      "DFS",
+      "depth first search"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Kosaraju's algorithm",
+     "aliases": [
+      "Kosaraju",
+      "Kosaraju-Sharir"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Iterative deepening depth-first search",
+     "aliases": [
+      "IDDFS",
+      "iterative deepening DFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Depth-limited search",
+     "aliases": [
+      "depth limited search",
+      "DLS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tarjan's strongly connected components algorithm",
+     "aliases": [
+      "Tarjan's SCC",
+      "Tarjan SCC",
+      "Tarjan's SCC algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hopcroft-Tarjan planarity testing",
+     "aliases": [
+      "planarity testing",
+      "Hopcroft-Tarjan planarity test",
+      "Hopcroft Tarjan planarity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lexicographic breadth-first search",
+     "aliases": [
+      "LexBFS",
+      "Lex BFS",
+      "lexicographic BFS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/traversal",
+     "why": "NetworkX traversal algorithms directory (BFS, DFS)"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graph algorithms",
+     "why": "Wikipedia category of graph algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_algorithms.json",
+     "why": "Curated list of algorithms including graph traversal entries"
+    }
+   ]
+  },
+  {
+   "name": "shortest paths",
+   "answers": [
+    {
+     "name": "Dijkstra's algorithm",
+     "aliases": [
+      "Dijkstra",
+      "Dijkstra's shortest path",
+      "Dijkstra algorithm"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bellman-Ford algorithm",
+     "aliases": [
+      "Bellman Ford",
+      "Bellman-Ford"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Floyd-Warshall algorithm",
+     "aliases": [
+      "Floyd Warshall",
+      "Floyd's algorithm",
+      "Roy-Floyd-Warshall"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "A* search algorithm",
+     "aliases": [
+      "A*",
+      "A star",
+      "A* search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bidirectional Dijkstra",
+     "aliases": [
+      "bidirectional Dijkstra",
+      "bi-directional Dijkstra",
+      "bidirectional Dijkstra's algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Uniform-cost search",
+     "aliases": [
+      "UCS",
+      "uniform cost search"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dial's algorithm",
+     "aliases": [
+      "Dial algorithm",
+      "Dial's shortest path"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yen's k-shortest paths algorithm",
+     "aliases": [
+      "Yen's algorithm",
+      "Yen's KSP",
+      "Yen KSP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Contraction hierarchies",
+     "aliases": [
+      "contraction hierarchy",
+      "contraction hierarchies speedup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shortest Path Faster Algorithm",
+     "aliases": [
+      "SPFA",
+      "SPFA algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Johnson's all-pairs shortest paths algorithm",
+     "aliases": [
+      "Johnson's APSP",
+      "Johnson all-pairs shortest path"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/shortest_paths",
+     "why": "NetworkX shortest path algorithms directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Shortest_path_problem",
+     "why": "Wikipedia overview of shortest path algorithms"
+    }
+   ]
+  },
+  {
+   "name": "spanning trees",
+   "answers": [
+    {
+     "name": "Kruskal's algorithm",
+     "aliases": [
+      "Kruskal",
+      "Kruskal's MST",
+      "Kruskal MST"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Prim's algorithm",
+     "aliases": [
+      "Prim",
+      "Prim's MST",
+      "Prim MST"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Borůvka's algorithm",
+     "aliases": [
+      "Boruvka",
+      "Boruvka's algorithm",
+      "Boruvka MST"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Reverse-delete algorithm",
+     "aliases": [
+      "reverse delete",
+      "reverse-delete MST"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chu-Liu/Edmonds' algorithm",
+     "aliases": [
+      "Chu-Liu Edmonds",
+      "Edmonds' algorithm",
+      "Chu-Liu/Edmonds arborescence"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gabow-Galil-Spencer-Tarjan algorithm",
+     "aliases": [
+      "GGST",
+      "Gabow-Galil-Spencer-Tarjan",
+      "Gabow-Galil"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/tree",
+     "why": "NetworkX tree and spanning tree algorithms directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Minimum_spanning_tree",
+     "why": "Wikipedia article covering MST algorithms"
+    }
+   ]
+  },
+  {
+   "name": "flows and cuts",
+   "answers": [
+    {
+     "name": "Ford-Fulkerson algorithm",
+     "aliases": [
+      "Ford Fulkerson",
+      "FF algorithm",
+      "Ford-Fulkerson method"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Edmonds-Karp algorithm",
+     "aliases": [
+      "Edmonds Karp",
+      "EK algorithm",
+      "Edmonds-Karp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dinic's algorithm",
+     "aliases": [
+      "Dinic",
+      "Dinitz's algorithm",
+      "Dinitz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Karger's algorithm",
+     "aliases": [
+      "Karger",
+      "Karger min cut",
+      "randomized contraction"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Successive shortest path algorithm",
+     "aliases": [
+      "successive shortest path",
+      "SSP algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Push-relabel algorithm",
+     "aliases": [
+      "push-relabel",
+      "Goldberg-Tarjan",
+      "preflow-push"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gomory-Hu tree construction",
+     "aliases": [
+      "Gomory-Hu tree",
+      "Gomory Hu",
+      "Gomory-Hu algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stoer-Wagner minimum cut",
+     "aliases": [
+      "Stoer-Wagner",
+      "Stoer Wagner",
+      "SW min cut"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boykov-Kolmogorov algorithm",
+     "aliases": [
+      "Boykov-Kolmogorov",
+      "BK algorithm",
+      "Boykov Kolmogorov"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Capacity scaling algorithm",
+     "aliases": [
+      "capacity scaling",
+      "max-flow capacity scaling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Network simplex algorithm",
+     "aliases": [
+      "network simplex",
+      "min-cost flow network simplex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cycle canceling algorithm",
+     "aliases": [
+      "cycle canceling",
+      "minimum-cost cycle canceling"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/flow",
+     "why": "NetworkX flow algorithms directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Maximum_flow_problem",
+     "why": "Wikipedia article on max-flow algorithms"
+    }
+   ]
+  },
+  {
+   "name": "matchings",
+   "answers": [
+    {
+     "name": "Hopcroft-Karp algorithm",
+     "aliases": [
+      "Hopcroft Karp",
+      "HK algorithm",
+      "Hopcroft-Karp matching"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kuhn's algorithm",
+     "aliases": [
+      "Kuhn's matching",
+      "Kuhn augmenting path",
+      "Kuhn bipartite matching"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hungarian algorithm",
+     "aliases": [
+      "Kuhn-Munkres",
+      "Kuhn-Munkres algorithm",
+      "Munkres algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Edmonds' blossom algorithm",
+     "aliases": [
+      "blossom algorithm",
+      "Edmonds blossom",
+      "Edmonds matching"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Micali-Vazirani algorithm",
+     "aliases": [
+      "MV algorithm",
+      "Micali Vazirani",
+      "Micali-Vazirani matching"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/matching.py",
+     "why": "NetworkX matching algorithms module"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Matching_(graph_theory)",
+     "why": "Wikipedia article on graph matchings and algorithms"
+    }
+   ]
+  },
+  {
+   "name": "ordering and cycles",
+   "answers": [
+    {
+     "name": "Topological sort",
+     "aliases": [
+      "topo sort",
+      "topological ordering",
+      "topsort"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kahn's algorithm",
+     "aliases": [
+      "Kahn",
+      "Kahn's topological sort",
+      "Kahn topo sort"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fleury's algorithm",
+     "aliases": [
+      "Fleury",
+      "Fleury's Eulerian path"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Johnson's algorithm for elementary circuits",
+     "aliases": [
+      "Johnson's circuit algorithm",
+      "Johnson's cycle algorithm",
+      "Johnson circuits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hierholzer's algorithm",
+     "aliases": [
+      "Hierholzer",
+      "Hierholzer Eulerian path",
+      "Hierholzer's Eulerian circuit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/dag.py",
+     "why": "NetworkX DAG and topological sort module"
+    },
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/cycles.py",
+     "why": "NetworkX cycle-finding module"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Topological_sorting",
+     "why": "Wikipedia article on topological sorting algorithms"
+    }
+   ]
+  },
+  {
+   "name": "connectivity and decomposition",
+   "answers": [
+    {
+     "name": "PageRank",
+     "aliases": [
+      "page rank",
+      "PageRank algorithm",
+      "Google PageRank"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Louvain method",
+     "aliases": [
+      "Louvain",
+      "Louvain community detection",
+      "Louvain algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Girvan-Newman algorithm",
+     "aliases": [
+      "Girvan Newman",
+      "Girvan-Newman",
+      "edge betweenness community detection"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Label propagation algorithm",
+     "aliases": [
+      "label propagation",
+      "LPA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HITS algorithm",
+     "aliases": [
+      "hubs and authorities",
+      "Kleinberg's HITS",
+      "HITS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Biconnected components algorithm",
+     "aliases": [
+      "biconnected components",
+      "BCC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Warshall's algorithm",
+     "aliases": [
+      "Warshall",
+      "Warshall transitive closure"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tarjan's bridge-finding algorithm",
+     "aliases": [
+      "Tarjan bridges",
+      "bridge-finding algorithm",
+      "Tarjan's bridge algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hopcroft-Tarjan articulation point algorithm",
+     "aliases": [
+      "articulation point algorithm",
+      "Hopcroft-Tarjan articulation points",
+      "Tarjan articulation points"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Leiden algorithm",
+     "aliases": [
+      "Leiden",
+      "Leiden community detection"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brandes' algorithm",
+     "aliases": [
+      "Brandes algorithm",
+      "Brandes betweenness",
+      "Brandes' betweenness centrality"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Suurballe's algorithm",
+     "aliases": [
+      "Suurballe",
+      "Suurballe-Tarjan"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/community",
+     "why": "NetworkX community detection algorithms directory"
+    },
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/components",
+     "why": "NetworkX connected and biconnected components directory"
+    },
+    {
+     "kind": "github",
+     "ref": "networkx/networkx",
+     "path": "networkx/algorithms/link_analysis",
+     "why": "NetworkX link analysis (PageRank, HITS) directory"
+    }
+   ]
+  }
+ ]
+}

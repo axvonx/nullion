@@ -1,10 +1,18 @@
 {
  "gradient-based-optimizer": [
   {
-   "name": "SGD",
-   "aliases": [
-    "Stochastic Gradient Descent"
-   ],
+   "name": "Adadelta",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Adafactor",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Adagrad",
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
@@ -13,89 +21,77 @@
    "judge": "off-by-one"
   },
   {
-   "name": "AdamW",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "RMSProp",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Adagrad",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Adadelta",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "NAdam",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "L-BFGS",
-   "aliases": [
-    "Limited-memory BFGS"
-   ],
-   "judge": "npe"
-  },
-  {
    "name": "Adamax",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "RAdam",
-   "aliases": [
-    "Rectified Adam"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Adafactor",
+   "name": "AdamW",
    "aliases": [],
-   "judge": "leak"
+   "judge": "npe"
   },
   {
-   "name": "Lion",
+   "name": "AdEMAMix",
    "aliases": [],
-   "judge": "leak"
+   "judge": "heisenbug"
   },
   {
-   "name": "LAMB",
+   "name": "ADOPT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barzilai–Borwein method",
    "aliases": [
-    "Layer-wise Adaptive Moments"
+    "Barzilai-Borwein"
    ],
-   "judge": "leak"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COCOB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "D-Adaptation AdamW",
+   "aliases": [
+    "DAdaptAdamW"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DoG",
+   "aliases": [
+    "Distance over Gradients"
+   ],
+   "judge": "heisenbug"
   },
   {
    "name": "FTRL",
    "aliases": [
-    "Follow-The-Regularized-Leader",
-    "FTRL-Proximal",
-    "Follow The Regularized Leader"
+    "Follow-the-Regularized-Leader"
    ],
+   "judge": "leak"
+  },
+  {
+   "name": "GaLore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lion",
+   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Rprop",
-   "aliases": [
-    "Resilient Backpropagation"
-   ],
-   "judge": "race"
+   "name": "LAMB",
+   "aliases": [],
+   "judge": "leak"
   },
   {
-   "name": "ASGD",
-   "aliases": [
-    "Averaged SGD",
-    "Averaged Stochastic Gradient Descent"
-   ],
-   "judge": "race"
+   "name": "MoMo",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
    "name": "Muon",
@@ -103,14 +99,35 @@
    "judge": "race"
   },
   {
-   "name": "Schedule-Free AdamW",
+   "name": "NAdam",
    "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RMSprop",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Schedule-Free AdamW",
+   "aliases": [
+    "Schedule-Free"
+   ],
    "judge": "heisenbug"
   },
   {
-   "name": "SparseAdam",
-   "aliases": [],
-   "judge": "race"
+   "name": "Sharpness-Aware Minimization",
+   "aliases": [
+    "SAM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SGD",
+   "aliases": [
+    "stochastic gradient descent"
+   ],
+   "judge": "off-by-one"
   }
  ]
 }

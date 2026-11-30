@@ -1,0 +1,35 @@
+{
+ "block-cipher": [
+  {
+   "name": "AES",
+   "aliases": [
+    "Rijndael",
+    "Advanced Encryption Standard"
+   ],
+   "judge": "off-by-one",
+   "why": "Standard block cipher; Rijndael alias"
+  },
+  {
+   "name": "DES",
+   "aliases": [
+    "Data Encryption Standard"
+   ],
+   "judge": "off-by-one",
+   "why": "Classic Feistel standard, named in category"
+  },
+  {
+   "name": "CAST-128",
+   "aliases": [],
+   "judge": "race",
+   "why": "Feistel cipher, specialist-known"
+  },
+  {
+   "name": "Hasty Pudding",
+   "aliases": [
+    "Hasty Pudding cipher"
+   ],
+   "judge": "heisenbug",
+   "why": "AES candidate; research design"
+  }
+ ]
+}

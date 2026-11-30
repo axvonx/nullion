@@ -1,61 +1,32 @@
 # Source audit: stream-cipher (Name a stream cipher)
 
-Status approved, 56 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 56 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## Clock-controlled and irregularly clocked generators · ~2 in bank · 7 verified missing
+## eSTREAM-era hardware-oriented designs · ~9 in bank · 10 verified missing
 
-Missing: Self-shrinking generator, Stop-and-go generator, Bilateral stop-and-go generator, Cascade generator, Summation generator, Geffe generator, Pless generator
+Missing: Grain-128a, Edon80, Hermes8, Pomaranch, Enocoro, Frogbit, Sfinks, Fubuki, Trivia-SC, WG-7
 
-- ✓ wiki `Category:Stream ciphers`: 79 entries, 39 already in the bank, 40 new. New: ABC, Autokey cipher, Black, CJCSG, Correlation attack, DICING, ESTREAM, Enigma machine, FISH, Feedback with Carry Shift Registers
-- ✓ local `refs/wikipedia-lists/Stream_cipher.json`: a file (29163 bytes) naming 2 of the missing (Self-shrinking generator, Stop-and-go generator): needs an extract regex to harvest
+- ✗ url `https://www.ecrypt.eu.org/stream/`: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+- ✓ wiki `Category:Stream ciphers`: 79 entries, 49 already in the bank, 30 new, 49% of it already in the tiers; lists 4 of the missing (Grain-128a, Hermes8, Frogbit, Sfinks). New: Autokey cipher, Black, CJCSG, Correlation attack, DICING, ESTREAM, Enigma machine, Feedback with Carry Shift Registers, Frogbit, Gilbert Vernam
 
-## Software ARX and word-based eSTREAM ciphers · ~17 in bank · 6 verified missing
+## synchronous software stream ciphers · ~19 in bank · 7 verified missing
 
-Missing: Salsa20/12, Salsa20/8, Hermes8, Yamb, Mir-1, NLS
+Missing: Pike, ABC, SSC2, Mir-1, SNOW 1.0, Lili-128, NLS
 
-- ✓ github `torvalds/linux crypto`: 137 entries, 3 already in the bank, 134 new. New: 842, Kconfig, acompress, adiantum, aead, aegis neon, aegis, aegis128 core, aegis128 neon inner, aegis128 neon
-- ~ github `openssl/openssl crypto`: 164 entries, 2 already in the bank, 162 new (shares almost nothing with the bank: probably not a list of this category). New: LPdir nyi, LPdir unix, LPdir vms, LPdir win, LPdir win32, README sparse array, aes, aligned alloc, alphacpuid, aria
-- ✗ url `https://www.ecrypt.eu.org/stream/`: HTTPError: HTTP Error 502: Bad Gateway
+- ✓ wiki `Category:Stream ciphers`: 79 entries, 49 already in the bank, 30 new, 49% of it already in the tiers; lists 5 of the missing (Pike, ABC, Mir-1, Lili-128, NLS). New: Autokey cipher, Black, CJCSG, Correlation attack, DICING, ESTREAM, Enigma machine, Feedback with Carry Shift Registers, Frogbit, Gilbert Vernam
+- ✓ local `refs/wikipedia-lists/Stream_cipher.json`: 163 entries, 42 already in the bank, 121 new, 22% of it already in the tiers; lists 1 of the missing (Pike). New: Stream cipher attacks, 2G, 32 bit, 64 bit, AES CTR, ARM7TDMI, Adi Shamir, Application specific integrated circuit, Attack, Authenticated encryption
+- ~ github `openssl/openssl crypto/rc4`: 5 entries, 0 already in the bank, 5 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: asm, build, enc, local, skey
 
-## Military and historical machine ciphers · ~2 in bank · 5 verified missing
+## LFSR-based telecom and radio ciphers · ~6 in bank · 3 verified missing
 
-Missing: Hagelin M-209, Typex, Geheimschreiber, Fialka, Running-key cipher
+Missing: GEA/1, GEA/2, DSC
 
-- ✓ wiki `Category:Rotor machines`: 58 entries, 0 already in the bank, 58 new; lists 2 of the missing (Typex, Fialka). New: AVA Radio Company, Alan Turing, Alex Stuart Menteth, BID/60, Bletchley Park, Breaking the Code, Breaking the Code, Brinley Newton John, Cadix, Combined Cipher Machine
-- ✓ local `refs/wikipedia-lists/Stream_cipher.json`: a file (29163 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ✓ wiki `Category:Stream ciphers`: 79 entries, 49 already in the bank, 30 new, 49% of it already in the tiers. New: Autokey cipher, Black, CJCSG, Correlation attack, DICING, ESTREAM, Enigma machine, Feedback with Carry Shift Registers, Frogbit, Gilbert Vernam
+- ✓ local `refs/wikipedia-lists/Stream_cipher.json`: 163 entries, 42 already in the bank, 121 new, 22% of it already in the tiers. New: Stream cipher attacks, 2G, 32 bit, 64 bit, AES CTR, ARM7TDMI, Adi Shamir, Application specific integrated circuit, Attack, Authenticated encryption
 
-## Telecom and RFID LFSR-combiner ciphers · ~5 in bank · 5 verified missing
+## teleprinter and cipher machines that XOR a keystream · ~1 in bank · 3 verified missing
 
-Missing: GEA1, GMR-1 cipher, DECT Standard Cipher, Hitag1, Megamos Crypto
+Missing: Geheimschreiber, Hagelin M-209, Siemens T52d
 
-- ✓ wiki `Category:Stream ciphers`: 79 entries, 39 already in the bank, 40 new. New: ABC, Autokey cipher, Black, CJCSG, Correlation attack, DICING, ESTREAM, Enigma machine, FISH, Feedback with Carry Shift Registers
-- ✓ local `refs/wikipedia-lists/Stream_cipher.json`: a file (29163 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## Hardware-oriented eSTREAM NLFSR ciphers · ~11 in bank · 4 verified missing
-
-Missing: Grain-128a, Pomaranch, Edon80, Moustique
-
-- ✗ url `https://www.ecrypt.eu.org/stream/`: HTTPError: HTTP Error 502: Bad Gateway
-- ✓ wiki `Category:Stream ciphers`: 79 entries, 39 already in the bank, 40 new; lists 1 of the missing (Grain-128a). New: ABC, Autokey cipher, Black, CJCSG, Correlation attack, DICING, ESTREAM, Enigma machine, FISH, Feedback with Carry Shift Registers
-
-## Byte-oriented state-table (RC4 family) ciphers · ~5 in bank · 4 verified missing
-
-Missing: RC4+, RC4-drop, SSC2, Pike
-
-- ~ local `kernel/linux-src/crypto`: 4 entries, 0 already in the bank, 4 new (shares almost nothing with the bank: probably not a list of this category). New: asymmetric keys, async tx, Kconfig, krb5
-- ✓ wiki `Category:Stream ciphers`: 79 entries, 39 already in the bank, 40 new; lists 1 of the missing (Pike). New: ABC, Autokey cipher, Black, CJCSG, Correlation attack, DICING, ESTREAM, Enigma machine, FISH, Feedback with Carry Shift Registers
-
-## Proprietary, AES-based, and hash-based stream ciphers · ~6 in bank · 4 verified missing
-
-Missing: LILI-128, Turbo-SEAL, Panama-based keystream, AES-CTR-style keystream
-
-- ✓ wiki `Category:Stream ciphers`: 79 entries, 39 already in the bank, 40 new; lists 1 of the missing (LILI-128). New: ABC, Autokey cipher, Black, CJCSG, Correlation attack, DICING, ESTREAM, Enigma machine, FISH, Feedback with Carry Shift Registers
-- ✓ github `torvalds/linux crypto`: 137 entries, 3 already in the bank, 134 new. New: 842, Kconfig, acompress, adiantum, aead, aegis neon, aegis, aegis128 core, aegis128 neon inner, aegis128 neon
-
-## Word-oriented LFSR with S-box ciphers · ~8 in bank · 3 verified missing
-
-Missing: SNOW 1.0, SOBER-t16, SOBER-t32
-
-- ✓ wiki `Category:Stream ciphers`: 79 entries, 39 already in the bank, 40 new. New: ABC, Autokey cipher, Black, CJCSG, Correlation attack, DICING, ESTREAM, Enigma machine, FISH, Feedback with Carry Shift Registers
-- ✗ local `src/linux/crypto`: no such path under ~/nullion-corpora
+- ✗ wiki `Category:Cipher machines`: no such category in the local index

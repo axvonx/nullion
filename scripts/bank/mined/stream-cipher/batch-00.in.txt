@@ -1,0 +1,402 @@
+## source: torvalds/linux/crypto (file names)
+842
+Kconfig
+Makefile
+acompress
+adiantum
+aead
+aegis
+aegis-neon
+aegis128-core
+aegis128-neon
+aegis128-neon-inner
+aes
+af_alg
+ahash
+akcipher
+algapi
+algboss
+algif_aead
+algif_hash
+algif_rng
+algif_skcipher
+anubis
+api
+aria_generic
+authenc
+authencesn
+blake2b
+blowfish_common
+blowfish_generic
+camellia_generic
+cast5_generic
+cast6_generic
+cast_common
+cbc
+ccm
+cipher
+cmac
+compress
+crc32
+crc32c
+cryptd
+crypto_engine
+crypto_null
+crypto_user
+ctr
+cts
+deflate
+des_generic
+dh
+dh_helper
+drbg
+ecb
+ecc
+ecc_curve_defs
+ecdh
+ecdh_helper
+ecdsa
+ecdsa-p1363
+ecdsa-x962
+ecdsasignature
+echainiv
+ecrdsa
+ecrdsa_defs
+ecrdsa_params
+ecrdsa_pub_key
+essiv
+fips
+gcm
+geniv
+hash
+hctr2
+hmac
+internal
+jitterentropy
+jitterentropy-kcapi
+jitterentropy-testing
+kdf_sp800108
+khazad
+kpp
+krb5enc
+lrw
+lskcipher
+lz4
+lz4hc
+lzo
+lzo-rle
+md4
+md5
+mldsa
+pcrypt
+proc
+ripemd
+rmd160
+rng
+rsa
+rsa-pkcs1pad
+rsa_helper
+rsaprivkey
+rsapubkey
+rsassa-pkcs1
+scatterwalk
+scompress
+seed
+seqiv
+serpent_generic
+sha1
+sha256
+sha3
+sha512
+shash
+sig
+simd
+skcipher
+sm3
+sm4
+sm4_generic
+streebog_generic
+tcrypt
+tea
+testmgr
+twofish_common
+twofish_generic
+wp512
+xcbc
+xctr
+xts
+xxhash_generic
+zstd
+## source: openssl/openssl/crypto (dir names)
+aes
+aria
+ascon
+asn1
+async
+bf
+bio
+bn
+buffer
+camellia
+cast
+cmac
+cmp
+cms
+comp
+conf
+crmf
+ct
+des
+dh
+dsa
+dso
+ec
+encode_decode
+err
+ess
+evp
+ffc
+hashtable
+hmac
+hpke
+http
+idea
+kdf
+lhash
+lms
+md2
+md4
+md5
+mdc2
+ml_dsa
+ml_kem
+modes
+objects
+ocsp
+pem
+perlasm
+pkcs12
+pkcs7
+poly1305
+property
+rand
+rbtree
+rc2
+rc5
+ripemd
+rsa
+seed
+sha
+siphash
+slh_dsa
+sm2
+sm3
+sm4
+srp
+stack
+store
+thread
+ts
+txt_db
+ui
+whrlpool
+x509
+## source: Wikipedia Category:Stream ciphers (article titles)
+ABC (stream cipher)
+Achterbahn (stream cipher)
+Autokey cipher
+Black (code)
+CJCSG
+Correlation attack
+DICING
+Dragon (cipher)
+E0 (cipher)
+ESTREAM
+Enigma machine
+FISH (cipher)
+Feedback with Carry Shift Registers
+Frogbit (cipher)
+Gilbert Vernam
+Gimli (cipher)
+Grain (cipher)
+Grain 128a
+Hermes8
+High-bandwidth Digital Content Protection
+ISAAC (cipher)
+Keystream
+LEVIATHAN (cipher)
+LEX (cipher)
+LILI-128
+MULTI-S01
+Mir-1
+NLS (cipher)
+Nonlinear-feedback shift register
+ORYX
+Panama (cryptography)
+Pike (cipher)
+Polar Bear (cipher)
+Py (cipher)
+QUAD (cipher)
+Rabbit (cipher)
+Rambutan (cryptography)
+Running key cipher
+SEAL (cipher)
+SFINKS
+SSS (cipher)
+Schlüsselgerät 41
+Scream (cipher)
+Solitaire (cipher)
+Stream cipher
+TRBDK3 YAEA
+TSC-3
+Trivium (cipher)
+Turing (cipher)
+VEST
+Variably Modified Permutation Composition
+Vigenère cipher
+WAKE (cipher)
+WG (cipher)
+XOR cipher
+ZUC stream cipher
+## source: refs/wikipedia-lists/Stream_cipher.links.txt (registry lines)
+2G
+32-bit
+64-bit
+AES-CTR
+ARM7TDMI
+Achterbahn (stream cipher)
+Adi Shamir
+Application-specific integrated circuit
+Attack (computing)
+Authenticated encryption
+Authentication protocol
+Autokey cipher
+Bit
+Block cipher
+Block cipher mode of operation
+Block cipher modes of operation
+Boolean function
+Brute force attack
+Chosen-ciphertext attack
+Chosen-plaintext attack
+Cipher
+Cipher feedback
+Ciphertext
+Ciphertext stealing
+Classical cipher
+Claude E. Shannon
+Codetext
+Correlation attack
+Correlation immunity
+Cryptanalysis
+Cryptocurrency
+Cryptographic hash function
+Cryptographic key
+Cryptographic nonce
+Cryptographic primitive
+Cryptographic protocol
+Cryptographically secure pseudorandom number generator
+Cryptography
+Cryptosystem
+Cryptovirology
+Cycles per byte
+Data Encryption Standard
+Decryption
+Digital signature
+Doi (identifier)
+E0 (cipher)
+ESTREAM
+Encryption
+End-to-end encryption
+Exclusive or
+Exclusive-or
+FISH (cipher)
+Field-programmable gate array
+Garlic routing
+Grain (cipher)
+Harvest now, decrypt later
+Hash function
+Helix (cipher)
+History of cryptography
+ISAAC (cipher)
+ISBN (identifier)
+Information-theoretic security
+Initialization vector
+Insecure channel
+Intel P5 (microarchitecture)
+Kademlia
+Key (cryptography)
+Key derivation function
+Key exchange
+Key generator
+Key schedule
+Key size
+Key stretching
+Key-based routing
+Keygen
+Keystream
+Kleptography
+Known-plaintext attack
+Linear-feedback shift register
+Logic gate
+Megabyte
+Message authentication code
+Mix network
+Nonlinear-feedback shift register
+Numerical digit
+ORYX
+Onion routing
+Outline of cryptography
+Output feedback
+Padding (cryptography)
+Panama (cipher)
+Panama (cryptography)
+Pentium 4
+Pentium III
+Periodic function
+Pike (cipher)
+Plaintext
+Post-quantum cryptography
+PowerPC G4
+Pseudorandom
+Pseudorandom noise
+Public-key cryptography
+Py (cipher)
+QUAD (cipher)
+Quantum cryptography
+Quantum key distribution
+Rabbit (cipher)
+Random
+Random number generation
+Ransomware
+Related key
+Residual block termination
+SEAL (cipher)
+Scream (cipher)
+Secure Hash Algorithms
+Secure channel
+Seed value
+Self-shrinking generator
+Shared secret
+Shift register
+Software
+Spritz (cipher)
+Steganography
+Stream cipher attack
+Stream cipher attacks
+Subliminal channel
+Symmetric key algorithm
+Symmetric-key algorithm
+T-function
+Trapdoor function
+Trivium (cipher)
+Trusted timestamping
+Turing (cipher)
+VEST
+Variably Modified Permutation Composition
+WAKE (cipher)
+Wayback Machine
+Weak key
+Wireless network
+X86 architecture
+ZUC stream cipher

@@ -13,6 +13,7 @@
  "PACMAN": "PACMAN pointer authentication speculative execution attack",
  "Special Register Buffer Data Sampling": "Special Register Buffer Data Sampling SRBDS CPU attack",
  "Speculative Return Stack Overflow": "Speculative Return Stack Overflow SRSO AMD CPU attack",
+ "Lazy FP": "LazyFP Intel FPU register leak attack",
  "VMSCAPE": "VMSCAPE branch target injection hypervisor attack",
  "Augury": "Augury Apple CPU data memory-dependent prefetcher side-channel",
  "SWAPGS attack": "SWAPGS attack Spectre v1 speculative execution",
@@ -57,5 +58,7 @@
  "Branch target injection": "branch target injection Spectre v2 CPU attack",
  "Bounds check bypass": "bounds check bypass Spectre v1 CPU speculative attack",
  "Microarchitectural Data Sampling": "Microarchitectural Data Sampling MDS CPU attack",
+ "Spoiler": "Spoiler speculative load hazards CPU attack",
+ "cross-thread-rsb": "cross-thread return stack buffer attack Intel",
  "Collide+Power": "Collide+Power side-channel attack CPU power"
 }

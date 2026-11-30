@@ -9,9 +9,75 @@
    "repo": "openssl/openssl",
    "path": "crypto",
    "type": "dir"
+  },
+  {
+   "repo": "openssl/openssl",
+   "path": "crypto/sha",
+   "type": "file"
   }
  ],
  "context": [
   "hash"
- ]
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_hash_functions.links.txt",
+   "regex": "^(.+)$"
+  },
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "wiki": [
+  "Category:Cryptographic hash functions"
+ ],
+ "main": {
+  "Comparison of cryptographic hash functions": [
+   "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt"
+  ],
+  "torvalds/linux/crypto": [
+   "torvalds/linux/crypto"
+  ],
+  "List of hash functions": [
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt"
+  ],
+  "Cryptographic hash functions": [
+   "Category:Cryptographic hash functions"
+  ],
+  "openssl/openssl/crypto/sha": [
+   "openssl/openssl/crypto/sha"
+  ]
+ },
+ "covers": {
+  "MD family": [
+   "Category:Cryptographic hash functions",
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt"
+  ],
+  "SHA family": [
+   "openssl/openssl/crypto/sha",
+   "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt",
+   "torvalds/linux/crypto"
+  ],
+  "SHA-3 and Keccak": [
+   "Category:Cryptographic hash functions",
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt",
+   "torvalds/linux/crypto"
+  ],
+  "RIPEMD and HAVAL": [
+   "Category:Cryptographic hash functions",
+   "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt"
+  ],
+  "Academic and competition designs": [
+   "Category:Cryptographic hash functions",
+   "refs/wikipedia-lists/Comparison_of_cryptographic_hash_functions.links.txt",
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt"
+  ],
+  "National standards": [
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt",
+   "torvalds/linux/crypto"
+  ]
+ }
 }

@@ -1,116 +1,56 @@
 [
  {
-  "name": "LZHAM",
+  "name": "FFV1",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Snappy",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "LZJB",
+  "name": "Dolby TrueHD",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "Elias gamma coding",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "range coding",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Zstandard",
+  "name": "Microsoft Point-to-Point Compression",
   "aliases": [
-   "zstd"
+   "MPPC"
   ],
-  "tier": "Null pointer exception"
+  "tier": "Race condition"
  },
  {
-  "name": "LZ78",
+  "name": "Lossless JPEG",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OptimFROG",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Modified Huffman coding",
   "aliases": [],
   "tier": "Memory leak"
  },
  {
-  "name": "LZP",
+  "name": "Exponential-Golomb coding",
+  "aliases": [
+   "Exp-Golomb"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Negafibonacci coding",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Brotli",
+  "name": "Shannon coding",
   "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "LZFSE",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "cmix",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "DEFLATE",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "LZF",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "dynamic Markov compression",
-  "aliases": [
-   "DMC"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "LZMA2",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "move-to-front transform",
-  "aliases": [
-   "MTF"
-  ],
   "tier": "Memory leak"
  },
  {
-  "name": "PPM",
-  "aliases": [
-   "prediction by partial matching"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Huffman coding",
-  "aliases": [
-   "Huffman"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "Burrows-Wheeler transform",
-  "aliases": [
-   "bwt"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "run-length encoding",
-  "aliases": [
-   "RLE"
-  ],
-  "tier": "Null pointer exception"
+  "name": "Package-merge algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
  }
 ]

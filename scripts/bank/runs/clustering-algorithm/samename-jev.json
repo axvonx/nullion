@@ -61,5 +61,20 @@
 "Markov clustering\tbiclustering": 0.88,
 "G-means\tX-means": 1.21,
 "Markov clustering\tWard's method": 0.64,
-"Markov clustering\tcanopy clustering": 0.61
+"Markov clustering\tcanopy clustering": 0.61,
+"FLAME\tk-means": 0.89,
+"k-means\tk-medians": 1.0,
+"FLAME\tGaussian mixture model": 0.72,
+"Gaussian mixture model\tquantum clustering": 0.74,
+"k-means++\tk-medians": 0.99,
+"Chinese whispering\tChinese whispers": 1.98,
+"UPGMA\tWPGMA": 1.03,
+"Brown clustering\tbiclustering": 0.83,
+"FLAME\tWard's method": 0.75,
+"Brown clustering\tWard's method": 0.75,
+"WACA\tcanopy clustering": 0.46,
+"k-medians\tk-medoids": 1.01,
+"Brown clustering\tMarkov clustering": 0.76,
+"Markov clustering\tquantum clustering": 0.71,
+"FLAME\tquantum clustering": 0.57
 }

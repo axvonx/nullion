@@ -1,8 +1,376 @@
 {
-  "lossless-compression-algorithm": [
-    {"name": "Burrows-Wheeler transform", "aliases": ["bwt"], "judge": "leak", "evidence": "bwt", "why": "reversible block-sorting compression transform"},
-    {"name": "Lempel-Ziv", "aliases": [], "judge": "npe", "evidence": "lz", "why": "foundational dictionary-based lossless compression family"}
-  ],
-  "womm_candidates": ["Lempel-Ziv", "Burrows-Wheeler transform"],
-  "bitflip_candidates": ["Burrows-Wheeler transform"]
+ "lossless-compression-algorithm": [
+  {
+   "name": "LZ77",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "LZ77 and LZ78 (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "LZ78",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LZ77 and LZ78 (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "LZ4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LZ4 (compression algorithm) (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Snappy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Snappy (compression) (Wikipedia Category:Data compression (article titles))"
+  },
+  {
+   "name": "Dictionary coder",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Dictionary coder (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Entropy coding",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Entropy coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Byte-pair encoding",
+   "aliases": [
+    "BPE"
+   ],
+   "judge": "npe",
+   "evidence": "Byte-pair encoding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Canonical Huffman code",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Canonical Huffman code (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Modified Huffman coding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Modified Huffman coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Shannon coding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shannon coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Shannon–Fano–Elias coding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shannon–Fano–Elias coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Elias delta coding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Elias delta coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Elias omega coding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elias omega coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Exponential-Golomb coding",
+   "aliases": [
+    "Exp-Golomb"
+   ],
+   "judge": "leak",
+   "evidence": "Exponential-Golomb coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Fibonacci coding",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Fibonacci coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Negafibonacci coding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Negafibonacci coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Levenshtein coding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Levenshtein coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Even–Rodeh coding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Even–Rodeh coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Unary coding",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Unary coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Context-adaptive variable-length coding",
+   "aliases": [
+    "CAVLC"
+   ],
+   "judge": "race",
+   "evidence": "Context-adaptive variable-length coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Context tree weighting",
+   "aliases": [
+    "CTW"
+   ],
+   "judge": "race",
+   "evidence": "Context tree weighting (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Context mixing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Context mixing (Wikipedia Category:Data compression (article titles))"
+  },
+  {
+   "name": "Package-merge algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Package-merge algorithm (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Grammar-based code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Grammar-based code (Wikipedia Category:Data compression (article titles))"
+  },
+  {
+   "name": "Sequitur algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sequitur algorithm (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Re-Pair",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Re-Pair (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "PackBits",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PackBits (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Lossless JPEG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lossless JPEG (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "JBIG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JBIG (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "FELICS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FELICS (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "FFV1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FFV1 (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FLAC (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Apple Lossless Audio Codec",
+   "aliases": [
+    "ALAC"
+   ],
+   "judge": "race",
+   "evidence": "Apple Lossless Audio Codec (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Monkey's Audio",
+   "aliases": [
+    "APE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Monkey's Audio (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "WavPack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WavPack (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Audio Lossless Coding",
+   "aliases": [
+    "MPEG-4 ALS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Audio Lossless Coding (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Shorten (codec)",
+   "aliases": [
+    "Shorten"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shorten (codec) (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "OptimFROG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OptimFROG (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Lossless Transform Audio Compression",
+   "aliases": [
+    "LTAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lossless Transform Audio Compression (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Meridian Lossless Packing",
+   "aliases": [
+    "MLP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Meridian Lossless Packing (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Dolby TrueHD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dolby TrueHD (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "DTS-HD Master Audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DTS-HD Master Audio (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "MSU Lossless Video Codec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSU Lossless Video Codec (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Huffyuv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Huffyuv (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Lagarith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lagarith (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Ut Video Codec Suite",
+   "aliases": [
+    "Ut Video"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ut Video Codec Suite (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "YULS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YULS (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Free Lossless Image Format",
+   "aliases": [
+    "FLIF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Free Lossless Image Format (Wikipedia Category:Data compression (article titles))"
+  },
+  {
+   "name": "QOI (image format)",
+   "aliases": [
+    "QOI"
+   ],
+   "judge": "race",
+   "evidence": "QOI (image format) (Wikipedia Category:Data compression (article titles))"
+  },
+  {
+   "name": "842 (compression algorithm)",
+   "aliases": [
+    "842"
+   ],
+   "judge": "leak",
+   "evidence": "842 (compression algorithm) (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "AZ64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AZ64 (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Binary Ordered Compression for Unicode",
+   "aliases": [
+    "BOCU"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Binary Ordered Compression for Unicode (Wikipedia Category:Data compression (article titles))"
+  },
+  {
+   "name": "Lempel–Ziv–Stac",
+   "aliases": [
+    "LZS"
+   ],
+   "judge": "leak",
+   "evidence": "Lempel–Ziv–Stac (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Microsoft Point-to-Point Compression",
+   "aliases": [
+    "MPPC"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Point-to-Point Compression (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "Algorithm BSTW",
+   "aliases": [
+    "BSTW"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Algorithm BSTW (Wikipedia Category:Lossless compression algorithms (article titles))"
+  },
+  {
+   "name": "LZWL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LZWL (Wikipedia Category:Lossless compression algorithms (article titles))"
+  }
+ ]
 }

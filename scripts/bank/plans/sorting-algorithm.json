@@ -1,0 +1,56 @@
+{
+ "wiki": [
+  "Category:Sorting algorithms",
+  "Category:Comparison sorts"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Sorting_algorithm.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "Sorting algorithm": [
+   "refs/wikipedia-lists/Sorting_algorithm.links.txt"
+  ],
+  "Sorting algorithms": [
+   "Category:Sorting algorithms"
+  ],
+  "Comparison sorts": [
+   "Category:Comparison sorts"
+  ]
+ },
+ "covers": {
+  "exchange and selection sorts": [
+   "Category:Sorting algorithms",
+   "refs/wikipedia-lists/Sorting_algorithm.links.txt"
+  ],
+  "gap sorts": [
+   "Category:Sorting algorithms",
+   "refs/wikipedia-lists/Sorting_algorithm.links.txt"
+  ],
+  "divide-and-conquer sorts": [
+   "Category:Comparison sorts",
+   "refs/wikipedia-lists/Sorting_algorithm.links.txt"
+  ],
+  "heap and tree sorts": [
+   "Category:Comparison sorts"
+  ],
+  "hybrid adaptive sorts": [
+   "Category:Sorting algorithms"
+  ],
+  "distribution and digit sorts": [
+   "Category:Sorting algorithms",
+   "refs/wikipedia-lists/Sorting_algorithm.links.txt"
+  ],
+  "network and parallel sorts": [
+   "Category:Sorting algorithms",
+   "refs/wikipedia-lists/Sorting_algorithm.links.txt"
+  ],
+  "joke and physical sorts": [
+   "Category:Sorting algorithms",
+   "refs/wikipedia-lists/Sorting_algorithm.links.txt"
+  ]
+ }
+}

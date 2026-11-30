@@ -1,102 +1,53 @@
 {
- "Stoer-Wagner algorithm": {
+ "Theta*": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Any-angle path-finding algorithm, a variant of A*. Listed in the Wikipedia Graph algorithms category and has its own article. Computes a path, so it is in scope."
  },
- "Hierholzer's algorithm": {
+ "SMA*": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Simplified memory-bounded A*, a named shortest-path search. Listed in the Wikipedia Graph algorithms category with its own article."
  },
- "Edmonds-Karp algorithm": {
+ "Dulmage–Mendelsohn decomposition": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "race": true,
+  "why": "Matching-based decomposition of a bipartite graph, named after its authors. Listed in the Wikipedia Graph algorithms category with its own article. Computes a matching-derived graph structure, so it is in scope."
  },
- "Cuthill-McKee algorithm": {
+ "Knuth's Simpath algorithm": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Knuth's frontier-based method for enumerating simple paths in a graph. Listed in the Wikipedia Graph algorithms category with its own article. Niche, so heisenbug is plausible."
  },
- "Yen's algorithm": {
+ "Seidel's algorithm": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Seidel's all-pairs shortest paths algorithm for unweighted undirected graphs. Listed in the Wikipedia Graph algorithms category with its own article."
  },
- "push-relabel algorithm": {
+ "HCS clustering algorithm": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Highly Connected Subgraphs clustering, which partitions a graph by repeated minimum cuts. Listed in the Wikipedia Graph algorithms category with its own article. Analogous to the in-scope Louvain community detection."
  },
- "Lexicographic breadth-first search": {
+ "D*": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "D* (Stentz), an incremental dynamic shortest-path search. Listed in the Wikipedia Graph algorithms category with its own article. The networkx line is unrelated and was not relied on."
  },
- "breadth-first search": {
+ "Reverse-delete algorithm": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Minimum spanning tree algorithm that deletes edges in reverse-sorted order. Listed in the Wikipedia Graph algorithms category with its own article."
  },
- "DSatur": {
+ "Rocha–Thatte cycle detection algorithm": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Distributed algorithm for detecting cycles in directed graphs, named after its authors. Listed in the Wikipedia Graph algorithms category with its own article."
  },
- "Gabow's algorithm": {
+ "Clique percolation method": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Kahn's algorithm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Johnson's algorithm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "D* Lite": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Kruskal's algorithm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Floyd-Warshall algorithm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Boykov-Kolmogorov algorithm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Edmonds' blossom algorithm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Weisfeiler-Lehman algorithm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Louvain method": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Ford-Fulkerson algorithm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Palla et al.'s community detection method for overlapping communities in graphs. Listed in the Wikipedia Graph algorithms category with its own article. In scope as a community detection algorithm, like Louvain."
  }
 }

@@ -1,7 +1,160 @@
 {
-  "graph-algorithm": [
-    {"name": "d-separation", "aliases": ["d_separation"], "judge": "race", "evidence": "networkx/networkx/networkx/algorithms (file names): d_separation", "why": "directed separation algorithm on DAGs"}
-  ],
-  "womm_candidates": [],
-  "bitflip_candidates": ["d-separation"]
+ "graph-algorithm": [
+  {
+   "name": "A* search algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "A* search algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Iterative deepening A*",
+   "aliases": [
+    "IDA*"
+   ],
+   "judge": "race",
+   "evidence": "Iterative deepening A* (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Fringe search",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fringe search (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "SMA*",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMA* (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Theta*",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Theta* (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Clique percolation method",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clique percolation method (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "HCS clustering algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HCS clustering algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Coffman–Graham algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coffman–Graham algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Dulmage–Mendelsohn decomposition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dulmage–Mendelsohn decomposition (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Chu-Liu/Edmonds' algorithm",
+   "aliases": [
+    "Edmonds' algorithm"
+   ],
+   "judge": "race",
+   "evidence": "Edmonds' algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "FKT algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FKT algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Havel–Hakimi algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Havel–Hakimi algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Kleitman–Wang algorithms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kleitman–Wang algorithms (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Knuth's Simpath algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Knuth's Simpath algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "MaxCliqueDyn algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MaxCliqueDyn algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Misra & Gries edge-coloring algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Misra & Gries edge-coloring algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Network simplex algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Network simplex algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Path-based strong component algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Path-based strong component algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Push–relabel maximum flow algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Push–relabel maximum flow algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Reverse-delete algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reverse-delete algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Rocha–Thatte cycle detection algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocha–Thatte cycle detection algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Seidel's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seidel's algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Suurballe's algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Suurballe's algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Tarjan's off-line lowest common ancestors algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tarjan's off-line lowest common ancestors algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  },
+  {
+   "name": "Weisfeiler Leman graph isomorphism test",
+   "aliases": [
+    "Colour refinement algorithm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Colour refinement algorithm (Wikipedia Category:Graph algorithms (article titles))"
+  }
+ ]
 }
