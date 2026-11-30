@@ -41,6 +41,12 @@ A_MODEL = os.environ.get("NULLION_A_MODEL", "claude-haiku-5-5")
 if A_BACKEND not in ("agy", "claude"):
     raise SystemExit(f"NULLION_A_BACKEND must be agy or claude, got {A_BACKEND!r}")
 TIMEOUT = int(os.environ.get("NULLION_LLM_TIMEOUT", "1800"))
+# Claude's --effort for every lean call (low | medium | high | max); unset = the CLI's default. Most output tokens are
+# hidden reasoning (2026-11-29: ~75% of a typeface run's). Filter A/B (4 approved categories x 2 runs): low cut output
+# tokens 18% and time 20% but tier agreement fell 88% -> 82% and off-bank keeps doubled, so it stays unset there.
+EFFORT = os.environ.get("NULLION_EFFORT") or None
+if EFFORT not in (None, "low", "medium", "high", "max"):
+    raise SystemExit(f"NULLION_EFFORT must be low, medium, high or max, got {EFFORT!r}")
 
 
 LEAN_SYSTEM = ("You are a careful, terse expert judge of computing terminology for a trivia game's answer bank. "
@@ -53,7 +59,8 @@ PATH_RX = re.compile(r"(?<![\w/])((?:scripts|bank|design)/[A-Za-z0-9_.\-/]+\.(?:
 def claude_text(model: str, prompt: str) -> subprocess.CompletedProcess:
     """One lean `claude -p` call, prompt on stdin. Returns the reply text as stdout, and the call's token usage
     (input incl. cache, output) as a `usage:` line in stderr for the call log."""
-    r = run_group(["claude", "-p", "--model", model, "--tools", "", "--output-format", "json", *LEAN], stdin=prompt)
+    r = run_group(["claude", "-p", "--model", model, "--tools", "", "--output-format", "json", *LEAN,
+                   *(["--effort", EFFORT] if EFFORT else [])], stdin=prompt)
     try:
         d = json.loads(r.stdout)
     except json.JSONDecodeError:
