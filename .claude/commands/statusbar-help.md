@@ -5,9 +5,8 @@ Reply with exactly this legend (no other text, no tool calls):
 
 **Line 1.** Left: where you are (path, branch, git counts). Middle: the session (working + this turn's time and where it went, or idle + how long the last turn took). Right: model and effort, context left, 󰘕 compactions, cost.
 
-**Line 2: category builds, in the order they need you.** Failed first (✗, red: stage and why: a gate's value like `rcll 78%`, `thin` for too few candidates, else the error's type), then running, then paused (⏸, grey: the process died or was interrupted), then ✓ built in the last hour; `+N` for the rest.
-A running build is its **short name as a progress bar**: its letters turn bold green and underlined from the left by expected time (each stage weighs its median duration), then the current stage in 4 letters (`plan harv filt comp escl merg alia rcll link prec srch rept`), a spinner and the stage's elapsed time.
+**Line 2: what's moving** (only when something is). The running count, then each running build: spinner, its **short name as a progress bar** (letters turn bold green and underlined from the left by expected time; each stage weighs its median duration), the current stage in 4 letters (`plan harv filt comp escl merg alia rcll link prec srch rept`) and its elapsed time; then ✓ builds finished in the last hour; `+N` for the rest; how long since anything changed.
 
-**Line 3: counts only.** How many categories are in progress (running, paused or failed, until fixed: a state, not a time window, the same in every session) and how long since any of them changed.
+**Line 3: what needs you** (only when something does). ✗ failed and ⏸ paused counts, then each failed draft with its stage and why (a gate's value like `78%`, `thin` for too few candidates, else the error's type; a refused rerun is looked past to the real failure), then paused ones (the process died or was interrupted) with how long ago.
 
-Short names are hand-picked in `.claude/statusline-project` (SHORT), else generic words are dropped and long ones become initials (dynamic-programming-problem → dp-problem). Refresh: every 2 s; an idle Claude Code may still repaint only on input (a known issue), but every timer is computed from recorded start times.
+A failure stays on line 3 until it is fixed (a state, not a time window, the same in every session). Short names: hand-picked in `.claude/statusline-project` (SHORT), else generic words dropped and long ones turned to initials. Refresh every 2 s; every timer is computed from recorded start times.

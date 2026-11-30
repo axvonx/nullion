@@ -7,12 +7,13 @@ whose pipeline is running, paused (a running stage whose process died: no change
 failed, plus any category with a running stage. Approved categories' old failed stages (from runs that later
 succeeded) and stages a re-source or Inbox step reset are not in progress. A failure stays until it is fixed.
 
-Line 1  names, in the order they need you: failed first (newest first, at most FAIL_CAP so running ones keep room),
-        each with its stage and a short reason (a gate's value, "thin" for too few candidates, else the error's
-        type); then running (the short name as a progress bar: bold green underlined letters fill it from the
-        left by expected time; stage, spinner, elapsed); then paused; then built in the last hour; "+N" for the rest.
-Line 2  counts only, never names: in progress, of which running / paused / failed, and how long since any change.
-Nothing in progress and nothing built in the last hour: no lines at all.
+Line 1  what is moving: the running count, then running builds (spinner, the short name as a progress bar: bold
+        green underlined letters fill it from the left by expected time, the stage in 4 letters, elapsed), then
+        builds finished in the last hour (✓), "+N" for the rest, then how long since anything changed.
+Line 2  what needs you: failed and paused counts, then each failed one with its stage and why (a gate's value,
+        "thin" for too few candidates, else the error's type; a guard message such as a refused rerun is looked
+        past, to the run's real failure), then paused ones with how long ago they stopped.
+Each line appears only when it has something; every item starts with its icon, so single spaces separate them.
 """
 import json
 import os
@@ -99,7 +100,23 @@ def started(v):
         return None
 
 
-def reason(st, stage):
+GUARDS = ("already holds hand-run outputs", "rerun with --force")
+
+
+def last_real_failure(cid):
+    """The newest PIPELINE FAILED line in the category's run logs that is not a guard message (tails only)."""
+    best, when = "", 0.0
+    for log in pathlib.Path("scripts/bank/runs", cid).glob("*.log"):
+        with open(log, "rb") as f:
+            f.seek(max(0, log.stat().st_size - 20000))
+            tail = f.read().decode(errors="replace")
+        lines = [l for l in tail.split("\n") if "PIPELINE FAILED" in l and not any(g in l for g in GUARDS)]
+        if lines and log.stat().st_mtime > when:
+            best, when = lines[-1], log.stat().st_mtime
+    return best
+
+
+def reason(st, stage, cid=""):
     """A few words on why a stage failed: the gate and its value, "thin", or the error's type."""
     fails = [(k, g) for k, g in st.get("gates", {}).items() if g.get("level") == "fail"]
     if fails:
@@ -107,9 +124,11 @@ def reason(st, stage):
         m = re.search(r"\((\d+%)\)", g.get("detail", ""))
         return m.group(1) if m else k.split()[-1][:10]  # the stage is already shown: "rcll 78%"
     err = (st.get("stages", {}).get(stage) or {}).get("error", "")
+    if any(g in err for g in GUARDS):  # an operator/guard message (a rerun refused), not why the build failed
+        err = last_real_failure(cid) or err
     if "too thin" in err or "candidates survived" in err:
         return "thin"
-    m = re.match(r"\s*(?:PIPELINE FAILED: )?([A-Za-z]+Error)", err)
+    m = re.search(r"\b([A-Z][A-Za-z]*Error)\b", err)
     return m.group(1).removesuffix("Error").lower() + " err" if m else "error"
 
 
@@ -168,31 +187,33 @@ def bar(name, frac):
 def item(x):
     name, cur = short(x["cid"]), ABBR.get(x["cur"] or "", "")
     if x["kind"] == "failed":
-        return c("31", f"{I_FAIL} {name}") + " " + grey(cur) + " " + c("31", reason(x["st"], x["cur"]))
+        return c("31", f"{I_FAIL} {name}") + " " + grey(cur) + " " + c("31", reason(x["st"], x["cur"], x["cid"]))
     if x["kind"] == "running":
-        return bar(name, x["frac"]) + " " + c("1;33", f"{cur} {I_RUN}") + (" " + grey(clock(x["elapsed"])) if x["elapsed"] is not None else "")
+        return c("1;33", I_RUN) + " " + bar(name, x["frac"]) + " " + c("1;33", cur) + (" " + grey(clock(x["elapsed"])) if x["elapsed"] is not None else "")
     if x["kind"] == "paused":
         return grey(f"{I_PAUSE} {name} {cur} {ago(x['age'])}")
     return c("32", I_OK) + " " + grey(name)
 
 
-busy = [x for x in cats if x["kind"] != "built"]
-if cats:
-    by = lambda k: sorted((x for x in cats if x["kind"] == k), key=lambda x: x["age"])  # noqa: E731
-    failed = by("failed")
-    order = failed[:FAIL_CAP] + by("running") + failed[FAIL_CAP:] + by("paused") + by("built")
-    items, used = [], 0
-    for i, x in enumerate(order):
+def fill(head, xs, tail=""):
+    """head, then as many items as fit (single spaces: every item starts with its icon), "+N", then tail."""
+    out, room = head, cols - 6 - width(tail) - 1
+    for i, x in enumerate(xs):
         it = item(x)
-        if used + width(it) + 3 > cols - 6:
-            items.append(grey(f"+{len(order) - i}"))
+        if width(out) + 1 + width(it) > room - 4:
+            out += " " + grey(f"+{len(xs) - i}")
             break
-        items.append(it)
-        used += width(it) + 3
-    print("   ".join(items))
-    if busy:
-        n = {k: sum(1 for x in busy if x["kind"] == k) for k in ("running", "paused", "failed")}
-        tint = {"running": "1;33", "paused": "38;5;245", "failed": "31"}  # the same colours as their names on line 2
-        counts = [c(tint[k], f"{n[k]} {k}") for k in ("running", "paused", "failed") if n[k]]
-        line = c("1;36", f"{I_BANK} {len(busy)} in progress") + (grey(": ") + grey(" · ").join(counts) if counts else "")
-        print(line + " " + grey(f"{I_AGE} {ago(min(x['age'] for x in busy))}"))
+        out += (" " if out else "") + it
+    return out + (" " + tail if tail else "")
+
+
+by = lambda k: sorted((x for x in cats if x["kind"] == k), key=lambda x: x["age"])  # noqa: E731
+running, built, failed, paused = by("running"), by("built"), by("failed"), by("paused")
+# Line 2: what is moving (running, then built in the last hour) and how long since anything changed.
+if running or built:
+    head = c("1;33", f"{I_RUN} {len(running)}") if running else ""
+    print(fill(head, running + built, grey(f"{I_AGE} {ago(min(x['age'] for x in running + built))}")))
+# Line 3: what needs you (failed, then paused), counts first; absent when nothing does.
+if failed or paused:
+    counts = " ".join(([c("31", f"{I_FAIL} {len(failed)}")] if failed else []) + ([grey(f"{I_PAUSE} {len(paused)}")] if paused else []))
+    print(fill(counts + " " + grey("│"), failed + paused))
