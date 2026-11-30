@@ -1,84 +1,52 @@
 # Source audit: complexity-class (Name a complexity class)
 
-Status approved, 102 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 102 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## circuit and parallel classes · ~3 in bank · 9 verified missing
+## oracle-relative and special · ~2 in bank · 4 verified missing
 
-Missing: NC1, NC2, AC, AC1, ACC0, TC1, TC2, LOGCFL, SAC1
+Missing: RP^NP, PromiseBPP, PromiseBQP, PromiseQMA
 
-- ✓ wiki `Category:Complexity classes`: 98 entries, 38 already in the bank, 60 new; lists 3 of the missing (AC, ACC0, LOGCFL). New: 2 EXPTIME, AC, ACC0, APX, Arithmetical hierarchy, BPL, CC, Catalytic computing, Claw finding problem, Co NP complete
-- ✓ local `src/complexity-zoology/data/classes.txt`: a file (12714 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ url `https://complexityzoo.net/Complexity_Zoo`: HTTP 200, 72172 bytes, naming 2 of the missing (AC, LOGCFL): needs fetching (fetch-references.py) and an extract
+- ~ local `src/complexity-zoology data/classes.txt`: 6 entries, 0 already in the bank, 6 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: outgraph, outgraph abridged, progress, redundancies, data, zoology
+- ~ local `refs/wikipedia-lists List_of_complexity_classes.json`: 117 entries, 0 already in the bank, 117 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Transient execution CPU vulnerability, Comparison of programming languages, Lock (computer science).json.source, of relational database management systems, Block cipher.json.source, of map projections, of HTTP status codes.json.source, of hash functions, of game engines.links, of game engines.json.source
+- ✓ wiki `Category:Complexity classes`: 98 entries, 45 already in the bank, 53 new, 38% of it already in the tiers. New: 2 EXPTIME, APX, Arithmetical hierarchy, CC, Catalytic computing, Claw finding problem, Co NP complete, Complexity class, DLIN, DLOGTIME
 
-## deterministic and nondeterministic time/space bounds · ~13 in bank · 8 verified missing
+## deterministic time and space · ~5 in bank · 3 verified missing
 
-Missing: LINSPACE, NLINSPACE, DLIN, NQP, ELEMENTARY, 2EXP, NSUBEXP, DTIME(n)
+Missing: E, LINSPACE, DTIME(n log n)
 
-- ✓ wiki `Category:Complexity classes`: 98 entries, 38 already in the bank, 60 new; lists 2 of the missing (DLIN, ELEMENTARY). New: 2 EXPTIME, AC, ACC0, APX, Arithmetical hierarchy, BPL, CC, Catalytic computing, Claw finding problem, Co NP complete
-- ✓ local `src/complexity-zoology/data/classes.txt`: a file (12714 bytes) naming 1 of the missing (2EXP): needs an extract regex to harvest
-- ✓ local `refs/wikipedia-lists/List_of_complexity_classes.json`: a file (10568 bytes) naming 2 of the missing (DLIN, ELEMENTARY): needs an extract regex to harvest
+- ~ local `src/complexity-zoology data/classes.txt`: 6 entries, 0 already in the bank, 6 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: outgraph, outgraph abridged, progress, redundancies, data, zoology
+- ~ local `refs/wikipedia-lists List_of_complexity_classes.json`: 117 entries, 0 already in the bank, 117 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Transient execution CPU vulnerability, Comparison of programming languages, Lock (computer science).json.source, of relational database management systems, Block cipher.json.source, of map projections, of HTTP status codes.json.source, of hash functions, of game engines.links, of game engines.json.source
+- ✓ wiki `Category:Complexity classes`: 98 entries, 45 already in the bank, 53 new, 38% of it already in the tiers; lists 1 of the missing (E). New: 2 EXPTIME, APX, Arithmetical hierarchy, CC, Catalytic computing, Claw finding problem, Co NP complete, Complexity class, DLIN, DLOGTIME
 
-## probabilistic and randomized classes · ~8 in bank · 8 verified missing
+## nondeterministic and alternating · ~8 in bank · 3 verified missing
 
-Missing: coRP, BPL, BPEXP, coBPP, RSPACE, coRL, PPT, BPE
+Missing: Π₂P, AC, ATIME
 
-- ✓ wiki `Category:Probabilistic complexity classes`: 15 entries, 11 already in the bank, 4 new; lists 1 of the missing (BPL). New: BPL, Claw finding problem, Hamiltonian complexity, PL
-- ~ github `RJSanders/Complexity-Zoology data`: 4 entries, 0 already in the bank, 4 new (shares almost nothing with the bank: probably not a list of this category). New: classes abridged, classes, operators, operators
-- ✓ url `https://complexityzoo.net/Complexity_Zoo`: HTTP 200, 72172 bytes, naming 4 of the missing (coRP, BPL, RSPACE, BPE): needs fetching (fetch-references.py) and an extract
+- ~ local `src/complexity-zoology data/classes.txt`: 6 entries, 0 already in the bank, 6 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: outgraph, outgraph abridged, progress, redundancies, data, zoology
+- ~ local `refs/wikipedia-lists List_of_complexity_classes.json`: 117 entries, 0 already in the bank, 117 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Transient execution CPU vulnerability, Comparison of programming languages, Lock (computer science).json.source, of relational database management systems, Block cipher.json.source, of map projections, of HTTP status codes.json.source, of hash functions, of game engines.links, of game engines.json.source
+- ✓ wiki `Category:Complexity classes`: 98 entries, 45 already in the bank, 53 new, 38% of it already in the tiers; lists 1 of the missing (AC). New: 2 EXPTIME, APX, Arithmetical hierarchy, CC, Catalytic computing, Claw finding problem, Co NP complete, Complexity class, DLIN, DLOGTIME
 
-## interactive proofs and zero-knowledge · ~14 in bank · 8 verified missing
+## nonuniform and advice · ~6 in bank · 3 verified missing
 
-Missing: PZK, CZK, NIZK, PCP, HVZK, IP(2), AM[k], MA(2)
+Missing: SIZE(n²), P/log, NC1
 
-- ✓ wiki `Category:Complexity classes`: 98 entries, 38 already in the bank, 60 new. New: 2 EXPTIME, AC, ACC0, APX, Arithmetical hierarchy, BPL, CC, Catalytic computing, Claw finding problem, Co NP complete
-- ✓ local `src/complexity-zoology/data/classes.txt`: a file (12714 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ local `refs/wikipedia-lists/List_of_complexity_classes.json`: a file (10568 bytes) naming 1 of the missing (PCP): needs an extract regex to harvest
+- ~ local `src/complexity-zoology data/classes.txt`: 6 entries, 0 already in the bank, 6 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: outgraph, outgraph abridged, progress, redundancies, data, zoology
+- ~ local `refs/wikipedia-lists List_of_complexity_classes.json`: 117 entries, 0 already in the bank, 117 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Transient execution CPU vulnerability, Comparison of programming languages, Lock (computer science).json.source, of relational database management systems, Block cipher.json.source, of map projections, of HTTP status codes.json.source, of hash functions, of game engines.links, of game engines.json.source
+- ✓ wiki `Category:Complexity classes`: 98 entries, 45 already in the bank, 53 new, 38% of it already in the tiers. New: 2 EXPTIME, APX, Arithmetical hierarchy, CC, Catalytic computing, Claw finding problem, Co NP complete, Complexity class, DLIN, DLOGTIME
 
-## quantum complexity classes · ~24 in bank · 8 verified missing
+## probabilistic · ~8 in bank · 2 verified missing
 
-Missing: EQP, BQNC, QNC, BQL, QMA(k), QLOGSPACE, NQP_quantum, PromiseBQP
+Missing: coRP, BPL
 
-- ✗ wiki `Category:Quantum complexity classes`: no such category in the local index
-- ~ github `RJSanders/Complexity-Zoology data`: 4 entries, 0 already in the bank, 4 new (shares almost nothing with the bank: probably not a list of this category). New: classes abridged, classes, operators, operators
-- ✓ local `src/complexity-zoology/data/classes.txt`: a file (12714 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ~ local `src/complexity-zoology data/classes.txt`: 6 entries, 0 already in the bank, 6 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: outgraph, outgraph abridged, progress, redundancies, data, zoology
+- ~ local `refs/wikipedia-lists List_of_complexity_classes.json`: 117 entries, 0 already in the bank, 117 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Transient execution CPU vulnerability, Comparison of programming languages, Lock (computer science).json.source, of relational database management systems, Block cipher.json.source, of map projections, of HTTP status codes.json.source, of hash functions, of game engines.links, of game engines.json.source
+- ✓ wiki `Category:Complexity classes`: 98 entries, 45 already in the bank, 53 new, 38% of it already in the tiers; lists 1 of the missing (BPL). New: 2 EXPTIME, APX, Arithmetical hierarchy, CC, Catalytic computing, Claw finding problem, Co NP complete, Complexity class, DLIN, DLOGTIME
 
-## counting and gap classes · ~7 in bank · 7 verified missing
+## quantum · ~6 in bank · 2 verified missing
 
-Missing: #L, GapP, GapL, C=P, C=L, coC=P, PL
+Missing: BQNC, EQP
 
-- ✓ wiki `Category:Complexity classes`: 98 entries, 38 already in the bank, 60 new; lists 2 of the missing (GapP, PL). New: 2 EXPTIME, AC, ACC0, APX, Arithmetical hierarchy, BPL, CC, Catalytic computing, Claw finding problem, Co NP complete
-- ~ github `RJSanders/Complexity-Zoology data`: 4 entries, 0 already in the bank, 4 new (shares almost nothing with the bank: probably not a list of this category). New: classes abridged, classes, operators, operators
-- ✓ local `src/complexity-zoology/data/classes.txt`: a file (12714 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## polynomial hierarchy and bounded alternation · ~10 in bank · 7 verified missing
-
-Missing: Pi_2P, Theta_2P, BH, DP, Delta_4P, P^NP, NP^NP
-
-- ✓ wiki `Category:Complexity classes`: 98 entries, 38 already in the bank, 60 new. New: 2 EXPTIME, AC, ACC0, APX, Arithmetical hierarchy, BPL, CC, Catalytic computing, Claw finding problem, Co NP complete
-- ✓ local `refs/wikipedia-lists/List_of_complexity_classes.json`: a file (10568 bytes) naming 1 of the missing (P^NP): needs an extract regex to harvest
-- ~ github `RJSanders/Complexity-Zoology data`: 4 entries, 0 already in the bank, 4 new (shares almost nothing with the bank: probably not a list of this category). New: classes abridged, classes, operators, operators
-
-## unique-solution, promise and total search classes · ~3 in bank · 6 verified missing
-
-Missing: coUP, FewP, PromiseBPP, PLS, PPA, PPADS
-
-- ✓ wiki `Category:Complexity classes`: 98 entries, 38 already in the bank, 60 new; lists 2 of the missing (PLS, PPA). New: 2 EXPTIME, AC, ACC0, APX, Arithmetical hierarchy, BPL, CC, Catalytic computing, Claw finding problem, Co NP complete
-- ✓ local `src/complexity-zoology/data/classes.txt`: a file (12714 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ url `https://complexityzoo.net/Complexity_Zoo`: HTTP 200, 72172 bytes, naming 6 of the missing (coUP, FewP, PromiseBPP, PLS, PPA, PPADS): needs fetching (fetch-references.py) and an extract
-
-## algebraic complexity classes · ~0 in bank · 6 verified missing
-
-Missing: VP, VNP, VBP, VPSPACE, VNC, VPE
-
-- ✓ wiki `Category:Complexity classes`: 98 entries, 38 already in the bank, 60 new. New: 2 EXPTIME, AC, ACC0, APX, Arithmetical hierarchy, BPL, CC, Catalytic computing, Claw finding problem, Co NP complete
-- ✓ local `src/complexity-zoology/data/classes.txt`: a file (12714 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ url `https://complexityzoo.net/Complexity_Zoo`: HTTP 200, 72172 bytes, naming 3 of the missing (VP, VNP, VNC): needs fetching (fetch-references.py) and an extract
-
-## advice and nonuniform classes · ~10 in bank · 5 verified missing
-
-Missing: L/poly, NL/poly, BPP/poly, coNP/poly, EXP/poly
-
-- ✓ wiki `Category:Complexity classes`: 98 entries, 38 already in the bank, 60 new; lists 1 of the missing (L/poly). New: 2 EXPTIME, AC, ACC0, APX, Arithmetical hierarchy, BPL, CC, Catalytic computing, Claw finding problem, Co NP complete
-- ✓ local `src/complexity-zoology/data/classes.txt`: a file (12714 bytes) naming 1 of the missing (coNP/poly): needs an extract regex to harvest
-- ✓ url `https://complexityzoo.net/Complexity_Zoo`: HTTP 200, 72172 bytes, naming 4 of the missing (L/poly, NL/poly, coNP/poly, EXP/poly): needs fetching (fetch-references.py) and an extract
+- ~ local `src/complexity-zoology data/classes.txt`: 6 entries, 0 already in the bank, 6 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: outgraph, outgraph abridged, progress, redundancies, data, zoology
+- ~ local `refs/wikipedia-lists List_of_complexity_classes.json`: 117 entries, 0 already in the bank, 117 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Transient execution CPU vulnerability, Comparison of programming languages, Lock (computer science).json.source, of relational database management systems, Block cipher.json.source, of map projections, of HTTP status codes.json.source, of hash functions, of game engines.links, of game engines.json.source
+- ✓ wiki `Category:Complexity classes`: 98 entries, 45 already in the bank, 53 new, 38% of it already in the tiers. New: 2 EXPTIME, APX, Arithmetical hierarchy, CC, Catalytic computing, Claw finding problem, Co NP complete, Complexity class, DLIN, DLOGTIME

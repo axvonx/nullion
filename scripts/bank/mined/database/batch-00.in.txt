@@ -1,0 +1,1058 @@
+## source: apache/superset/superset/db_engine_specs (file names)
+METADATA_STATUS
+README
+__init__
+arc
+athena
+aws_iam
+base
+d1
+databricks
+datafusion
+denodo
+dremio
+drill
+exceptions
+gsheets
+hive
+ibmi
+impala
+lib
+lint_metadata
+openobserve
+opteryx
+parseable
+presto
+shillelagh
+spark
+superset
+trino
+## source: trinodb/trino/plugin (dir names)
+trino-ai-functions
+trino-base-jdbc
+trino-bigquery
+trino-blackhole
+trino-blob-cache-alluxio
+trino-blob-cache-memory
+trino-cassandra
+trino-clickhouse
+trino-datasketches
+trino-delta-lake
+trino-druid
+trino-duckdb
+trino-elasticsearch
+trino-example-http
+trino-example-jdbc
+trino-exasol
+trino-exchange-filesystem
+trino-exchange-hdfs
+trino-faker
+trino-functions-python
+trino-geospatial
+trino-google-sheets
+trino-hive
+trino-http-event-listener
+trino-http-server-event-listener
+trino-hudi
+trino-iceberg
+trino-ignite
+trino-jmx
+trino-kafka
+trino-kafka-event-listener
+trino-lakehouse
+trino-ldap-group-provider
+trino-loki
+trino-mariadb
+trino-memory
+trino-ml
+trino-mongodb
+trino-mysql
+trino-mysql-event-listener
+trino-opa
+trino-openlineage
+trino-opensearch
+trino-oracle
+trino-password-authenticators
+trino-pinot
+trino-postgresql
+trino-prometheus
+trino-ranger
+trino-redis
+trino-redshift
+trino-resource-group-managers
+trino-session-property-managers
+trino-singlestore
+trino-snowflake
+trino-spooling-filesystem
+trino-sqlserver
+trino-teradata-functions
+trino-thrift
+trino-thrift-api
+trino-thrift-testing-server
+trino-tpcds
+trino-tpch
+## source: Wikipedia Category:Relational database management systems (article titles)
+4th Dimension (software)
+A Relational Model of Data for Large Shared Data Banks
+Actian Vector
+Adaptive Server Enterprise
+Adminer
+Altibase
+Apache Calcite
+ArcSDE
+Aria (storage engine)
+Block Range Index
+CMS Made Simple
+CUBRID
+Candidate key
+Cardinality (data modeling)
+Codd's 12 rules
+Codd's theorem
+Comdb2
+DB-Engines ranking
+DBeaver
+Data USA
+Data retrieval
+Database Workbench
+Database schema
+Domain relational calculus
+Drizzle (database server)
+ECPG
+EnterpriseDB
+Falcon (storage engine)
+Firebird (database server)
+FrontBase
+GaussDB
+GiST
+H2 Database Engine
+HSQLDB
+HeidiSQL
+IBM IS1
+IBM Peterlee Relational Test Vehicle
+IBM SQL/DS
+IBM System R
+Imieliński–Lipski algebra
+InfiniDB
+Infobright
+Ingres (database)
+InnoDB
+InterBase
+InterSystems
+InterSystems Caché
+LAMP (software bundle)
+Linter SQL RDBMS
+MODX
+Materialized view
+Memory (storage engine)
+Mimer SQL
+MyISAM
+MyRocks
+MySQL Archive
+MySQL Cluster
+MySQL Connector/ODBC
+MySQL Enterprise
+MySQL Federated
+MySQL Workbench
+MySQLi
+Navicat
+Nested SQL
+NitrosBase
+Object–relational impedance mismatch
+Oracle metadata
+PL/Perl
+PL/pgSQL
+Partial index
+Percona
+Percona Server for MySQL
+PhpMyAdmin
+PointBase
+Polymorphic association
+PostGIS
+Postgres-XL
+Pro*C
+Propagation constraint
+QUEL query languages
+Query by Example
+R:Base
+REAL Server
+Recursive join
+Relation (database)
+Relational algebra
+Relational calculus
+Relational data mining
+Relational data stream management system
+Relational database
+Relational model
+Relvar
+Row (database)
+SESAM (database)
+SQL
+SQL Anywhere
+SQL Plus
+SQL Server Compact
+SQL programming tool
+SQL syntax
+SQLBuddy
+SQLSTATE
+SQLf
+SQream DB
+SQuirreL SQL Client
+Sargable
+Skyline operator
+Slony-I
+SolidDB
+Sqlnet.ora
+Strozzi NoSQL
+Sublanguage
+Suppliers and Parts database
+Table (database)
+TimesTen
+Toad (software)
+Toad Data Modeler
+TokuDB
+Truviso
+Tuple relational calculus
+Virtuoso Universal Server
+Weak entity
+WebScaleSQL
+WxSQLite3
+Xeround
+XtraDB
+YDB (database)
+## source: Wikipedia Category:Database management systems (article titles)
+.NET Persistence API
+1753
+389 Directory Server
+4th Dimension (software)
+A Relational Model of Data for Large Shared Data Banks
+ABC (programming language)
+ACID
+ADOdb Lite
+ADSO
+ANSI-SPARC Architecture
+Access Database Engine
+Act! LLC
+Actian NoSQL Object Database
+Actian Vector
+Active Directory
+ActiveX Data Objects
+Adabas D
+Adaptive Server Enterprise
+Adminer
+Aerospike (database)
+Alias (SQL)
+Alpha (programming language)
+Altibase
+Amazon DocumentDB
+Amazon SimpleDB
+Analyst's Notebook
+Apache Accumulo
+Apache Calcite
+Apache Cayenne
+Apache Directory
+Apache Drill
+Apache Fortress
+Apache Iceberg
+Apache Kudu
+Apache LDAP API
+Apache OpenJPA
+Apache Sedona
+Apache iBATIS
+Apple Open Directory
+Applix
+ArcSDE
+Arcplan
+Aria (storage engine)
+Armstrong's axioms
+Array DBMS
+AutoFetch
+AutoNumber
+BSON
+Banyan VINES
+BaseX
+Basho Technologies
+Basis database
+Bento (database)
+Berkeley DB
+Bidirectionalization
+Bigtable
+Bitcask
+Block contention
+Blockchain
+Borland Database Engine
+Borland Reflex
+Btrieve
+Butler SQL
+C-Store
+CAP theorem
+CUBRID
+Caché ObjectScript
+Call Level Interface
+Candidate key
+Cardinality (SQL statements)
+CaseMap
+Castor (framework)
+Cdb (software)
+Channel hookup
+Check constraint
+Clusterpoint
+Column (data store)
+Column (database)
+Column family
+Comdb2
+Commit (data management)
+Common Source Data Base
+Composite index (database)
+ConceptBase
+Concurrency control
+Connection pool
+Content repository API for Java
+Corpus manager
+Correlated subquery
+Couchbase, Inc.
+Create, read, update and delete
+Crystal Analysis
+CubePort
+Cubes (OLAP server)
+Cursor (databases)
+Cypher (query language)
+DB-Engines ranking
+DBIx::Class
+DBM (computing)
+DBOMP
+DBeaver
+Dapper ORM
+Data Analysis Expressions
+Data Transformation Services
+Data access
+Data control language
+Data definition language
+Data hub
+Data manipulation language
+Data mart
+Data masking
+Data query language
+Data retrieval
+Data source name
+DataEase
+DataMapper
+DataStax
+Database
+Database Workbench
+Database administration
+Database administrator
+Database caching
+Database design
+Database engine
+Database index
+Database model
+Database normalization
+Database object
+Database scalability
+Database testing
+Database theory
+Database transaction
+Database trigger
+Database tuning
+DatabaseSpy
+Datasource
+Db4o
+DbForge
+DbVisualizer
+Decision time
+Deductive database
+Dimensional Insight
+Directory service
+Distributed SQL
+Distributed database
+Distributional–relational database
+Doctrine (PHP)
+Document-oriented database
+Dynamo (storage system)
+ELDIS
+ER/Studio
+EXist
+EXtremeDB
+Ebean
+EclipseLink
+Elliptics
+Embedded SQL
+Embedded database
+Emergency management information system
+Empress Embedded Database
+Entity Framework
+Erwin Data Modeler
+Essbase
+Expression index
+Extensible Storage Engine
+FAISS
+FASMI
+Fact constellation
+Falcon (storage engine)
+Federated database system
+FileMaker
+Firebird (database server)
+Fluidinfo
+Flyway (software)
+Foreign key
+Formatted File System
+FrontBase
+Functional database model
+GUN (graph database)
+Ganymede (software)
+GaussDB
+GemStone/S
+Generic Mapping Tools
+GeoMesa
+Gizzard (Scala framework)
+Global Address List
+H2 Database Engine
+HCL Notes
+HSQLDB
+Harbour (programming language)
+HealthShare
+HeidiSQL
+Hekaton (database)
+Hesiod (name service)
+Heterogeneous database system
+Hi/Lo algorithm
+Hibernate (framework)
+Hierarchical and recursive queries in SQL
+Hint (SQL)
+Holos (software)
+Hypertable
+IBM AIX
+IBM IS1
+IBM Information Management System
+IBM Peterlee Relational Test Vehicle
+IBM Planning Analytics
+IBM Query Management Facility
+IBM SPUFI
+IBM SQL/DS
+IBM System R
+IDAPI
+IMAGE (database)
+ISO/IEC 9075
+IdeaList
+Imieliński–Lipski algebra
+In-database processing
+In-memory database
+In-memory processing
+InfinityDB
+Ingres (database)
+InnoDB
+Integrated Data Store
+Integrated manufacturing database
+InterBase
+InterSystems
+InterSystems Caché
+Interfolio
+International Crop Information System
+JADE (programming language)
+JDBC driver
+JOOQ Object Oriented Querying
+JXplorer
+Jakarta Persistence
+JanusGraph
+Java Data Objects
+Journal of Database Management
+Json2Ldap
+Keyspace (distributed data store)
+Key–value database
+Kirix Strata
+LDAP Account Manager
+LDAP Admin
+LIFER/LADDER
+LibreOffice Base
+Lightning Memory-Mapped Database
+Lightweight Directory Access Protocol
+Linter SQL RDBMS
+Liquibase
+Lotus Approach
+Lotus DataLens
+MDB Tools
+MLab
+MUMPS
+Mandriva Directory Server
+Map database management
+MarkLogic Server
+Master data management
+Materialized view
+Memcached
+Memory (storage engine)
+Merge (SQL)
+Metadatabase
+Metadirectory
+MicroStrategy
+Microsoft Analysis Services
+Microsoft Entra ID
+Microsoft Query
+Milvus (vector database)
+Mimer SQL
+Module SQL
+Mondrian OLAP server
+Multi-model database
+MultiDimensional eXpressions
+MultiValue database
+Multics Relational Data Store
+MyBatis
+MyISAM
+MyRocks
+MySQL Archive
+MySQL Federated
+MySQL Workbench
+MySQLi
+NHibernate
+NIS+
+Name Service Switch
+Napier88
+Navicat
+Nested SQL
+NetIQ eDirectory
+NetInfo
+Network Information Service
+NewSQL
+NexusDB
+NitrosBase
+No-force
+NoSQL
+NoSQLz
+NotesPeek
+NuoDB
+OLAP cube
+OLE DB for OLAP
+Object Exchange Model
+Object database
+Object-based spatial database
+ObjectDB
+ObjectDatabase++
+ObjectStore
+Objectivity/DB
+Object–relational database
+Object–relational impedance mismatch
+Object–relational mapping
+Odaba
+Online analytical processing
+Online transaction processing
+OpenDJ
+OpenEdge Advanced Business Language
+OpenLDAP
+OpenSAFELY
+Oracle Advanced Security
+Oracle Call Interface
+Oracle Enterprise Manager
+Oracle Exadata
+Oracle Flashback
+Oracle Internet Directory
+Oracle LogMiner
+Oracle NoSQL Database
+Oracle OLAP
+Oracle Retail Predictive Application Server
+Oracle SQL Developer
+Oracle Streams
+Oracle TopLink
+Oracle Ultra Search
+Ordered key–value store
+OrientDB
+Ouroboros (protocol)
+PACELC design principle
+PL/SQL
+PL/pgSQL
+Palo (OLAP database)
+Panorama (database engine)
+Panorama Software
+Paradox (database)
+Partial index
+Partition (database)
+Password synchronization
+Persistent programming language
+Perst
+PhpLDAPadmin
+PhpLiteAdmin
+PhpMyAdmin
+PhpSQLiteAdmin
+PointBase
+Polyinstantiation
+Pool (computer science)
+Postgres-XL
+Precedence graph
+Prepared statement
+Presto (SQL query engine)
+Prevayler
+Primary key
+Pro*C
+ProCite
+ProClarity
+Probabilistic database
+Project-Level Aid Database
+Propagation constraint
+QUEL query languages
+Query language
+Query optimization
+Query plan
+Query rewriting
+QuickDex
+Quorum (distributed computing)
+R:Base
+REAL Server
+RETAIN
+RETRIEVE
+RMAN
+RadRails
+Rasdaman
+RavenDB
+Realm (database)
+Recordset
+Referential integrity
+Relation (database)
+Relational algebra
+Relational calculus
+Relational database
+Relational model
+Remote Database Access
+Replication (computing)
+Resources, Events, Agents
+Result set
+Rocket U2
+Rollback (data management)
+Row (database)
+SAP BI Accelerator
+SAP NetWeaver Business Warehouse
+SESAM (database)
+SQL
+SQL Access Group
+SQL Anywhere
+SQL CLR
+SQL Database Studio
+SQL PL
+SQL Server Compact
+SQL Server Express
+SQL Server Integration Services
+SQL Server Management Objects
+SQL Server Management Studio
+SQL Server Notification Services
+SQL Server Reporting Services
+SQL injection
+SQL programming tool
+SQL syntax
+SQL-92
+SQL/JRT
+SQL/MED
+SQL/OLB
+SQL/PSM
+SQL/Schemata
+SQL/XML
+SQL:1999
+SQL:2003
+SQL:2006
+SQL:2008
+SQL:2011
+SQL:2016
+SQL:2023
+SQLAlchemy
+SQLBits
+SQLObject
+SQLSTATE
+SQLf
+SQLyog
+SQream DB
+SQuirreL SQL Client
+Sargable
+Savepoint
+Schema-agnostic databases
+SciDB
+Sedna (database)
+SequoiaDB
+Shard (database architecture)
+Sketch Engine
+Skipper (computer software)
+Skyline operator
+Slapd
+Snowflake schema
+SolidDB
+Soup (Apple)
+Sourcegraph
+Spatiotemporal database
+Sqsh
+Standard Interchange Language
+Standard column family
+Starcounter
+Stored procedure
+Storm (software)
+Strozzi NoSQL
+Structured type
+Sun Java System Directory Server
+Super column family
+Superbase (database)
+Superkey
+Surrogate key
+Synonym (database)
+System 2000 (software)
+System Global Area
+TOra
+Table (database)
+Tablespace
+Tarantool
+Taxpayer Identification Number
+Technical Information Project
+Tellico (software)
+Temporal database
+Terminfo
+Terminology-oriented database
+TerminusDB
+TimesTen
+Tkrzw
+Toad (software)
+Toad Data Modeler
+TokuDB
+Transact-SQL
+Transaction log
+Transaction processing
+Transaction time
+Transactions per second
+Trino (SQL query engine)
+Triplestore
+U1DB
+Unique key
+Upsizing (database)
+User activity monitoring
+User-defined function
+VDX (library software)
+Valid time
+Valkey
+Varchar
+Vector database
+Venice Time Machine
+View (SQL)
+Virtual column
+Virtuoso Universal Server
+Visual Expert
+Visual FoxPro
+Voldemort (distributed data store)
+VxInsight
+WHATSIT
+WQL
+Watermark (data synchronization)
+Wide-column store
+Window function (SQL)
+WindowBase
+Windows Azure Caching
+Windows Internal Database
+WiredTiger
+WxSQLite3
+XBase
+XLeratorDB
+XML database
+XML for Analysis
+Xeround
+XtraDB
+YDB (database)
+Zope Object Database
+## source: Wikipedia Category:NoSQL (article titles)
+Aerospike (company)
+Aerospike (database)
+Amazon DocumentDB
+Amazon ElastiCache
+Amazon Neptune
+Amazon SimpleDB
+Apache Accumulo
+BSON
+Basho Technologies
+Berkeley DB
+Bigtable
+Bitcask
+BlueTalon
+Clusterpoint
+Column (data store)
+Column family
+Couchbase, Inc.
+Cypher (query language)
+DBOMP
+DataStax
+Db4o
+Document-oriented database
+Dynamo (storage system)
+ELDIS
+Eclipse ERP
+Elliptics
+Fluidinfo
+GUN (graph database)
+HCL Notes
+IBM Information Management System
+InfiniteGraph
+JanusGraph
+Keyspace (distributed data store)
+Key–value database
+Lightning Memory-Mapped Database
+MLab
+MarkLogic
+MarkLogic Server
+Memcached
+MongoDB Inc.
+Multi-model database
+MultiValue database
+NitrosBase
+NoSQL
+NoSQLz
+ObjectDB
+Oracle NoSQL Database
+Ordered key–value store
+OrientDB
+Rasdaman
+RavenDB
+Rocket U2
+SciDB
+SequoiaDB
+Standard column family
+Super column family
+Tarantool
+TerminusDB
+Tkrzw
+Valkey
+Venice Time Machine
+Virtuoso Universal Server
+Voldemort (distributed data store)
+Wide-column store
+WiredTiger
+Xeround
+## source: refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines)
+4th Dimension (Software)
+4th Dimension (software)
+ACID
+ADABAS
+AIX (operating system)
+API
+Actian
+Actian Vector
+Actian Zen (PSQL)
+Adaptive Server Enterprise
+Advantage Database Server
+Advantage Database Server (ADS)
+Altibase
+AmigaOS
+Android (operating system)
+Apache License 2.0
+Apache Software Foundation
+Apache license
+Aria (storage engine)
+Armstrong's axioms
+Attribute-based access control
+B+ tree
+B-tree
+BSD
+BSD license
+Binary large object
+Bitmap Index
+Bitmap index
+Boolean data type
+Brute-force attack
+CA Datacom
+CA, Inc.
+CAP theorem
+CUBRID
+Candidate key
+Character large object
+Cloud database
+Clustrix
+Codd's 12 rules
+Column (database)
+Column-oriented DBMS
+Common table expressions
+Comparison of database administration tools
+Comparison of multi-model databases
+Comparison of object database management systems
+Comparison of object–relational database management systems
+Concurrency control
+Create, read, update and delete
+Cursor (databases)
+D. Richard Hipp
+DB-Engines ranking
+Data Definition Language
+Data dictionary
+Data domain
+Data orientation
+Database
+Database administration
+Database index
+Database model
+Database normalization
+Database transaction
+Database trigger
+Debian
+Distributed database
+Document-oriented database
+Doi (identifier)
+ENEA AB
+EXASolution
+Eclipse Public License
+Embarcadero Technologies
+Empress database
+Exbibyte
+Except (SQL)
+Expression index
+Federated database system
+FileMaker
+Firebird (database server)
+Floating point
+Foreign key
+Freeware
+Full text search
+Fully qualified name
+Function (computer programming)
+GNU Affero General Public License
+GNU General Public License
+GNU Lesser General Public License
+GPUdb
+GUI
+GiST
+Gibibyte
+GitHub
+Graph database
+Graphical user interface
+H2 (DBMS)
+HCLTech
+HSQLDB
+HTTP
+Hash function
+Hewlett Packard Enterprise
+IBM
+IBM Business System 12
+IOS
+ISBN (identifier)
+ISSN (identifier)
+In-memory database
+Index (database)
+Informix Dynamic Server
+Ingres (database)
+Inner join
+InnoDB
+Integer (computer science)
+InterBase
+Intersect (SQL)
+Intersect (sql)
+Inverted index
+JSON
+Java Database Connectivity
+Join (SQL)
+Key–value database
+Linter SQL RDBMS
+Linux
+Linux on IBM Z
+List of SQL software and tools
+List of column-oriented DBMSes
+List of in-memory databases
+List of relational database management systems
+Lock (computer science)
+LucidDB
+MSQL
+MacOS
+Materialized view
+MaxDB
+Microsoft
+Microsoft Visual FoxPro
+Microsoft Visual Foxpro
+Microsoft Windows
+Mimer SQL
+MorphOS
+Mozilla Public License
+Multi-model database
+Multiversion concurrency control
+MyISAM
+MySQL Workbench
+Namespace
+NewSQL
+NexusDB
+NoSQL
+NonStop SQL
+Null (SQL)
+NuoDB
+ODBC
+Object database
+Object–relational database
+Omnis
+Omnis Studio
+Open Database Connectivity
+OpenEdge Database
+OpenLink Virtuoso
+OpenVMS
+Operating system
+Operator (programming)
+Optimistic locking
+Oracle Corporation
+Oracle RAC
+Oracle Rdb
+Outer join
+Outline of databases
+PACELC design principle
+PL/SQL
+Paradox (database)
+Partial index
+Partition (database)
+Percona
+Percona Server
+Polyhedra DBMS
+Postgres License
+Progress Software Corporation
+Proprietary software
+Public domain
+QUEL query languages
+Query Rewriting
+Query language
+Query optimization
+Query plan
+R+ tree
+R-tree
+R:Base
+RDBMS
+Referential integrity
+Relation (database)
+Relational algebra
+Relational calculus
+Relational database
+Relational database management system
+Relational model
+Replication (computing)
+Reverse index
+Role-based access control
+Row (database)
+S2CID (identifier)
+SAP AG
+SQL
+SQL Anywhere
+SQL Server Compact
+SQL/MED
+SQL:2008
+SQLBase
+SQream DB
+Shard (database architecture)
+Software AG
+Solaris (operating system)
+SolidDB
+Spatial index
+Stored procedure
+String (computer science)
+Subroutine
+Superbase database
+Superkey
+Surrogate key
+Table (database)
+Temporal database
+Teradata Geospatial
+Transaction log
+Transaction processing
+Type inference
+Type system
+UNICOM Global
+UNIX
+UniData
+UniVerse
+Unicode
+Union (SQL)
+Unique key
+View (SQL)
+View (database)
+Virtuoso Universal Server
+Wide-column store
+Window function (SQL)
+XQuery API for Java
+Z/OS

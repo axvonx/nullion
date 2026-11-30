@@ -1,0 +1,552 @@
+[
+ {
+  "name": "ext4",
+  "aliases": [
+   "Fourth Extended",
+   "extfs4"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "FAT",
+  "aliases": [
+   "FAT32",
+   "FAT16",
+   "File Allocation Table"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "NTFS",
+  "aliases": [
+   "New Technology File System"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "HFS+",
+  "aliases": [
+   "HFS Plus",
+   "Mac OS Extended"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "UFS",
+  "aliases": [
+   "Unix File System",
+   "FFS",
+   "Fast File System"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "XFS",
+  "aliases": [
+   "SGI XFS",
+   "X File System"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "Btrfs",
+  "aliases": [
+   "B-tree File System",
+   "Butter FS"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "ZFS",
+  "aliases": [
+   "Zettabyte File System",
+   "OpenZFS"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "APFS",
+  "aliases": [
+   "Apple File System"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "JFS",
+  "aliases": [
+   "Journaled File System",
+   "JFS2"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "ext2",
+  "aliases": [
+   "Second Extended",
+   "extfs2"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "common"
+ },
+ {
+  "name": "ext3",
+  "aliases": [
+   "Third Extended",
+   "extfs3"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "mid"
+ },
+ {
+  "name": "ReiserFS",
+  "aliases": [
+   "Reiser File System",
+   "Reiser3"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "mid"
+ },
+ {
+  "name": "exFAT",
+  "aliases": [
+   "Extended FAT",
+   "FAT64"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "mid"
+ },
+ {
+  "name": "UDF",
+  "aliases": [
+   "Universal Disk Format",
+   "Universal Disc Format"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "mid"
+ },
+ {
+  "name": "HFS",
+  "aliases": [
+   "Hierarchical File System",
+   "Mac HFS"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "mid"
+ },
+ {
+  "name": "bcachefs",
+  "aliases": [
+   "B-cache File System",
+   "bcache fs"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "HAMMER",
+  "aliases": [
+   "HAMMER FS",
+   "DragonFly HAMMER"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "HAMMER2",
+  "aliases": [
+   "HAMMER2 FS",
+   "DragonFly HAMMER2"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "AdvFS",
+  "aliases": [
+   "Advanced File System",
+   "Tru64 AdvFS"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "VxFS",
+  "aliases": [
+   "Veritas File System",
+   "Veritas VxFS"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "Reiser4",
+  "aliases": [
+   "ReiserFS v4",
+   "Reiser 4"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "NILFS2",
+  "aliases": [
+   "NILFS",
+   "New Implementation of a Log-structured File System"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "Tux3",
+  "aliases": [
+   "TUX3 FS",
+   "Tux3 file system"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "zonefs",
+  "aliases": [
+   "zone FS",
+   "Zoned Storage FS"
+  ],
+  "sub_kind": "on-disk general-purpose",
+  "depth": "deep"
+ },
+ {
+  "name": "JFFS2",
+  "aliases": [
+   "Journalling Flash File System 2",
+   "JFFS 2"
+  ],
+  "sub_kind": "flash and embedded",
+  "depth": "mid"
+ },
+ {
+  "name": "UBIFS",
+  "aliases": [
+   "Unsorted Block Image File System",
+   "UBI FS"
+  ],
+  "sub_kind": "flash and embedded",
+  "depth": "mid"
+ },
+ {
+  "name": "YAFFS",
+  "aliases": [
+   "Yet Another Flash File System",
+   "YAFFS2"
+  ],
+  "sub_kind": "flash and embedded",
+  "depth": "mid"
+ },
+ {
+  "name": "F2FS",
+  "aliases": [
+   "Flash-Friendly File System",
+   "Flash Friendly FS"
+  ],
+  "sub_kind": "flash and embedded",
+  "depth": "mid"
+ },
+ {
+  "name": "LittleFS",
+  "aliases": [
+   "Little File System",
+   "littlefs"
+  ],
+  "sub_kind": "flash and embedded",
+  "depth": "mid"
+ },
+ {
+  "name": "SquashFS",
+  "aliases": [
+   "Squash FS",
+   "squashfs"
+  ],
+  "sub_kind": "read-only and archive",
+  "depth": "common"
+ },
+ {
+  "name": "CramFS",
+  "aliases": [
+   "Compressed ROM File System",
+   "Compressed RAM FS"
+  ],
+  "sub_kind": "read-only and archive",
+  "depth": "mid"
+ },
+ {
+  "name": "ISO 9660",
+  "aliases": [
+   "ISO9660",
+   "ISOFS"
+  ],
+  "sub_kind": "read-only and archive",
+  "depth": "mid"
+ },
+ {
+  "name": "ROMFS",
+  "aliases": [
+   "ROM File System",
+   "romfs"
+  ],
+  "sub_kind": "read-only and archive",
+  "depth": "deep"
+ },
+ {
+  "name": "EROFS",
+  "aliases": [
+   "Enhanced Read-Only File System",
+   "erofs"
+  ],
+  "sub_kind": "read-only and archive",
+  "depth": "deep"
+ },
+ {
+  "name": "tmpfs",
+  "aliases": [
+   "temporary file system",
+   "TMPFS"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "common"
+ },
+ {
+  "name": "procfs",
+  "aliases": [
+   "proc filesystem",
+   "/proc FS"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "common"
+ },
+ {
+  "name": "sysfs",
+  "aliases": [
+   "sys filesystem",
+   "SysFS"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "common"
+ },
+ {
+  "name": "devtmpfs",
+  "aliases": [
+   "device tmpfs",
+   "dev tmpfs"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "common"
+ },
+ {
+  "name": "ramfs",
+  "aliases": [
+   "RAM file system",
+   "RAM FS"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "mid"
+ },
+ {
+  "name": "configfs",
+  "aliases": [
+   "config FS",
+   "config filesystem"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "mid"
+ },
+ {
+  "name": "spufs",
+  "aliases": [
+   "SPU file system",
+   "Cell SPU FS"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "deep"
+ },
+ {
+  "name": "debugfs",
+  "aliases": [
+   "debug file system",
+   "debug FS"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "deep"
+ },
+ {
+  "name": "hugetlbfs",
+  "aliases": [
+   "huge TLB file system",
+   "hugetlb FS"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "deep"
+ },
+ {
+  "name": "devpts",
+  "aliases": [
+   "device pseudo terminal FS",
+   "dev pts"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "deep"
+ },
+ {
+  "name": "bpffs",
+  "aliases": [
+   "BPF file system",
+   "bpf fs"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "deep"
+ },
+ {
+  "name": "securityfs",
+  "aliases": [
+   "security file system",
+   "security FS"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "deep"
+ },
+ {
+  "name": "pstore",
+  "aliases": [
+   "pstorefs",
+   "persistent storage FS"
+  ],
+  "sub_kind": "in-memory and pseudo",
+  "depth": "deep"
+ },
+ {
+  "name": "Minix FS",
+  "aliases": [
+   "MINIX file system",
+   "Minix filesystem"
+  ],
+  "sub_kind": "historic",
+  "depth": "mid"
+ },
+ {
+  "name": "Amiga FFS",
+  "aliases": [
+   "AmigaFFS",
+   "Amiga Fast File System",
+   "AFFS"
+  ],
+  "sub_kind": "historic",
+  "depth": "mid"
+ },
+ {
+  "name": "Acorn ADFS",
+  "aliases": [
+   "Advanced Disc Filing System",
+   "ADFS"
+  ],
+  "sub_kind": "historic",
+  "depth": "mid"
+ },
+ {
+  "name": "MFS",
+  "aliases": [
+   "Macintosh File System",
+   "classic MFS"
+  ],
+  "sub_kind": "historic",
+  "depth": "mid"
+ },
+ {
+  "name": "Xenix fs",
+  "aliases": [
+   "Xenix file system",
+   "XENIX FS"
+  ],
+  "sub_kind": "historic",
+  "depth": "mid"
+ },
+ {
+  "name": "HPFS",
+  "aliases": [
+   "High Performance File System",
+   "OS/2 HPFS"
+  ],
+  "sub_kind": "historic",
+  "depth": "mid"
+ },
+ {
+  "name": "QNX6",
+  "aliases": [
+   "QNX6 FS",
+   "QNX6 file system"
+  ],
+  "sub_kind": "historic",
+  "depth": "deep"
+ },
+ {
+  "name": "System V file system",
+  "aliases": [
+   "SysV FS",
+   "sysv fs"
+  ],
+  "sub_kind": "historic",
+  "depth": "deep"
+ },
+ {
+  "name": "LFS",
+  "aliases": [
+   "Log-structured File System",
+   "BSD LFS"
+  ],
+  "sub_kind": "historic",
+  "depth": "deep"
+ },
+ {
+  "name": "Files-11",
+  "aliases": [
+   "ODS-2",
+   "VMS Files-11"
+  ],
+  "sub_kind": "historic",
+  "depth": "deep"
+ },
+ {
+  "name": "RT-11 file system",
+  "aliases": [
+   "RT11 FS",
+   "RT-11 FS"
+  ],
+  "sub_kind": "historic",
+  "depth": "deep"
+ },
+ {
+  "name": "BFS",
+  "aliases": [
+   "Be File System",
+   "BeOS FS"
+  ],
+  "sub_kind": "historic",
+  "depth": "deep"
+ },
+ {
+  "name": "Plan 9 kfs",
+  "aliases": [
+   "Plan 9 kernel file system",
+   "kfs"
+  ],
+  "sub_kind": "historic",
+  "depth": "deep"
+ }
+]

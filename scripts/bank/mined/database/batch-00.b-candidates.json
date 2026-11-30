@@ -1,458 +1,1025 @@
 {
  "database": [
   {
+   "name": "4th Dimension",
+   "aliases": [
+    "4th Dimension (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4th Dimension (software) (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Actian Vector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Actian Vector (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Actian Zen",
+   "aliases": [
+    "Actian Zen (PSQL)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Actian Zen (PSQL) (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Adaptive Server Enterprise",
+   "aliases": [
+    "ASE"
+   ],
+   "judge": "race",
+   "evidence": "Adaptive Server Enterprise (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Adabas D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adabas D (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "ADABAS",
+   "aliases": [
+    "Adabas"
+   ],
+   "judge": "leak",
+   "evidence": "Adabas D (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Access Database Engine",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Access Database Engine (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Advantage Database Server",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Advantage Database Server (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Aerospike",
+   "aliases": [
+    "Aerospike (database)"
+   ],
+   "judge": "race",
+   "evidence": "Aerospike (database) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Altibase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Altibase (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "ArcSDE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArcSDE (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Actian NoSQL Object Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Actian NoSQL Object Database (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Amazon DocumentDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amazon DocumentDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Amazon SimpleDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amazon SimpleDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Amazon Neptune",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amazon Neptune (Wikipedia Category:NoSQL (article titles))"
+  },
+  {
+   "name": "Amazon Redshift",
+   "aliases": [
+    "Redshift"
+   ],
+   "judge": "leak",
+   "evidence": "trino-redshift (trinodb/trino/plugin (dir names))"
+  },
+  {
+   "name": "Apache Accumulo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Accumulo (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Apache Druid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Apache Ignite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Apache Pinot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Apache Cassandra",
+   "aliases": [
+    "Cassandra"
+   ],
+   "judge": "npe",
+   "evidence": "trino-cassandra (trinodb/trino/plugin (dir names))"
+  },
+  {
+   "name": "Bigtable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bigtable (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "BaseX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BaseX (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Basis Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Basis database (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Bento",
+   "aliases": [
+    "Bento (database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bento (database) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Berkeley DB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Berkeley DB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Borland Database Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Borland Database Engine (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Borland Reflex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Borland Reflex (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Btrieve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Btrieve (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Butler SQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Butler SQL (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "C-Store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C-Store (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Cdb",
+   "aliases": [
+    "Cdb (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cdb (software) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "CUBRID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CUBRID (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Comdb2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Comdb2 (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Clusterpoint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clusterpoint (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "CA Datacom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CA Datacom (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Clustrix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clustrix (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Db4o",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Db4o (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "DBOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DBOMP (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "DataEase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DataEase (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Drizzle",
+   "aliases": [
+    "Drizzle (database server)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Drizzle (database server) (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Elliptics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elliptics (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "ELDIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELDIS (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "EXtremeDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EXtremeDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "EXist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXist (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "EXASolution",
+   "aliases": [
+    "Exasol"
+   ],
+   "judge": "race",
+   "evidence": "trino-exasol (trinodb/trino/plugin (dir names))"
+  },
+  {
+   "name": "Empress Embedded Database",
+   "aliases": [
+    "Empress database"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Empress Embedded Database (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "FileMaker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FileMaker (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Firebird",
+   "aliases": [
+    "Firebird (database server)"
+   ],
+   "judge": "npe",
+   "evidence": "Firebird (database server) (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "FrontBase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FrontBase (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Fluidinfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fluidinfo (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "GaussDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GaussDB (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "GemStone/S",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GemStone/S (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "GPUdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GPUdb (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "GUN",
+   "aliases": [
+    "GUN (graph database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GUN (graph database) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "H2 Database Engine",
+   "aliases": [
+    "H2 (DBMS)",
+    "H2"
+   ],
+   "judge": "leak",
+   "evidence": "H2 Database Engine (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "HSQLDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HSQLDB (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Hypertable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hypertable (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "IBM Business System 12",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM Business System 12 (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "IBM Information Management System",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM Information Management System (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "IBM Peterlee Relational Test Vehicle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM Peterlee Relational Test Vehicle (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "IBM SQL/DS",
+   "aliases": [
+    "SQL/DS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM SQL/DS (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "IBM System R",
+   "aliases": [
+    "System R"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System R (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "IdeaList",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IdeaList (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "IMAGE",
+   "aliases": [
+    "IMAGE (database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IMAGE (database) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "InfinityDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InfinityDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "InfiniDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InfiniDB (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Infobright",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infobright (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Informix Dynamic Server",
+   "aliases": [
+    "Informix"
+   ],
+   "judge": "leak",
+   "evidence": "Informix Dynamic Server (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Ingres",
+   "aliases": [
+    "Ingres (database)"
+   ],
+   "judge": "race",
+   "evidence": "Ingres (database) (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "InterBase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InterBase (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "InterSystems Caché",
+   "aliases": [
+    "Caché"
+   ],
+   "judge": "race",
+   "evidence": "InterSystems Caché (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Integrated Data Store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Integrated Data Store (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Kirix Strata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kirix Strata (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "LibreOffice Base",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LibreOffice Base (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Lotus Approach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lotus Approach (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "LucidDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LucidDB (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Lightning Memory-Mapped Database",
+   "aliases": [
+    "LMDB"
+   ],
+   "judge": "leak",
+   "evidence": "Lightning Memory-Mapped Database (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Linter SQL RDBMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linter SQL RDBMS (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "MarkLogic Server",
+   "aliases": [
+    "MarkLogic"
+   ],
+   "judge": "race",
+   "evidence": "MarkLogic Server (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Milvus",
+   "aliases": [
+    "Milvus (vector database)"
+   ],
+   "judge": "race",
+   "evidence": "Milvus (vector database) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Mimer SQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mimer SQL (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "MaxDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MaxDB (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "MSQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSQL (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Multics Relational Data Store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Multics Relational Data Store (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
    "name": "MySQL",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "mysql (db_engine_specs file)",
-   "why": "widely known named DBMS"
+   "evidence": "trino-mysql (trinodb/trino/plugin (dir names))"
+  },
+  {
+   "name": "MariaDB",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "trino-mariadb (trinodb/trino/plugin (dir names))"
+  },
+  {
+   "name": "MongoDB",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "trino-mongodb (trinodb/trino/plugin (dir names))"
+  },
+  {
+   "name": "Redis",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "trino-redis (trinodb/trino/plugin (dir names))"
   },
   {
    "name": "PostgreSQL",
    "aliases": [
-    "postgres"
+    "Postgres"
    ],
    "judge": "off-by-one",
-   "evidence": "postgres (db_engine_specs file)",
-   "why": "named DBMS; abbreviation aliased"
+   "evidence": "trino-postgresql (trinodb/trino/plugin (dir names))"
+  },
+  {
+   "name": "Postgres-XL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Postgres-XL (Wikipedia Category:Relational database management systems (article titles))"
   },
   {
    "name": "Oracle Database",
    "aliases": [
     "Oracle"
    ],
-   "judge": "off-by-one",
-   "evidence": "oracle (db_engine_specs file)",
-   "why": "named commercial DBMS"
-  },
-  {
-   "name": "Vertica",
-   "aliases": [],
    "judge": "race",
-   "evidence": "vertica (db_engine_specs file)",
-   "why": "analytic DBMS, specialist knowledge"
+   "evidence": "trino-oracle (trinodb/trino/plugin (dir names))"
   },
   {
-   "name": "SQLite",
+   "name": "Oracle NoSQL Database",
    "aliases": [],
-   "judge": "npe",
-   "evidence": "sqlite (db_engine_specs file)",
-   "why": "embedded named DBMS"
+   "judge": "leak",
+   "evidence": "Oracle NoSQL Database (Wikipedia Category:Database management systems (article titles))"
   },
   {
-   "name": "MongoDB",
+   "name": "Oracle Rdb",
    "aliases": [],
-   "judge": "npe",
-   "evidence": "mongodb (db_engine_specs file)",
-   "why": "named document DBMS"
-  },
-  {
-   "name": "Redis",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "trino-redis; src/redis 'redis database'",
-   "why": "named in-memory data store"
+   "judge": "heisenbug",
+   "evidence": "Oracle Rdb (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
   },
   {
    "name": "Microsoft SQL Server",
    "aliases": [
-    "mssql"
+    "SQL Server"
    ],
    "judge": "npe",
-   "evidence": "mssql (db_engine_specs file)",
-   "why": "named commercial DBMS"
+   "evidence": "SQL Server Compact (Wikipedia Category:Relational database management systems (article titles))"
   },
   {
-   "name": "MariaDB",
+   "name": "SQL Server Compact",
    "aliases": [],
    "judge": "leak",
-   "evidence": "mariadb (db_engine_specs file)",
-   "why": "MySQL fork, named DBMS"
+   "evidence": "SQL Server Compact (Wikipedia Category:Relational database management systems (article titles))"
   },
   {
-   "name": "Cassandra",
+   "name": "SQL Anywhere",
    "aliases": [],
    "judge": "leak",
-   "evidence": "trino-cassandra (plugin dir)",
-   "why": "named wide-column DBMS"
+   "evidence": "SQL Anywhere (Wikipedia Category:Relational database management systems (article titles))"
   },
   {
-   "name": "ClickHouse",
+   "name": "NitrosBase",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "clickhouse (db_engine_specs file)",
-   "why": "named column-store DBMS"
+   "judge": "heisenbug",
+   "evidence": "NitrosBase (Wikipedia Category:Relational database management systems (article titles))"
   },
   {
-   "name": "CockroachDB",
+   "name": "NonStop SQL",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "cockroachdb (db_engine_specs file)",
-   "why": "named distributed SQL DBMS"
+   "judge": "heisenbug",
+   "evidence": "NonStop SQL (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
   },
   {
-   "name": "Couchbase",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "couchbase (db_engine_specs file)",
-   "why": "named document DBMS"
-  },
-  {
-   "name": "CrateDB",
+   "name": "NuoDB",
    "aliases": [],
    "judge": "race",
-   "evidence": "crate (db_engine_specs file)",
-   "why": "named DBMS; bare word too generic"
+   "evidence": "NuoDB (Wikipedia Category:Database management systems (article titles))"
   },
   {
-   "name": "Amazon Aurora",
+   "name": "NexusDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NexusDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "NoSQLz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NoSQLz (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "ObjectDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjectDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "ObjectDatabase++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Actian NoSQL Object Database (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "ObjectStore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ObjectStore (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Objectivity/DB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Objectivity/DB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Odaba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odaba (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "OpenEdge Database",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenEdge Database (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "OrientDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OrientDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Virtuoso Universal Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Virtuoso Universal Server (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Palo",
    "aliases": [
-    "Aurora"
+    "Palo (OLAP database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Palo (OLAP database) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Panorama",
+   "aliases": [
+    "Panorama (database engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Panorama (database engine) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Paradox",
+   "aliases": [
+    "Paradox (database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Paradox (database) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Perst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Perst (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Polyhedra DBMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polyhedra DBMS (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "PointBase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PointBase (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Prevayler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prevayler (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "QuickDex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QuickDex (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "R:Base",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "R:Base (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "REAL Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REAL Server (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Rasdaman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rasdaman (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "RavenDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RavenDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Realm",
+   "aliases": [
+    "Realm (database)"
    ],
    "judge": "leak",
-   "evidence": "aurora (db_engine_specs file)",
-   "why": "named cloud DBMS"
+   "evidence": "Realm (database) (Wikipedia Category:Database management systems (article titles))"
   },
   {
-   "name": "BigQuery",
+   "name": "Rocket U2",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "bigquery (db_engine_specs file)",
-   "why": "named cloud data warehouse"
+   "judge": "heisenbug",
+   "evidence": "Rocket U2 (Wikipedia Category:Database management systems (article titles))"
   },
   {
-   "name": "DynamoDB",
+   "name": "SciDB",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "dynamodb (db_engine_specs file)",
-   "why": "named cloud key-value DBMS"
+   "judge": "race",
+   "evidence": "SciDB (Wikipedia Category:Database management systems (article titles))"
   },
   {
-   "name": "Snowflake",
+   "name": "SequoiaDB",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "snowflake (db_engine_specs file)",
-   "why": "named cloud data warehouse"
+   "judge": "heisenbug",
+   "evidence": "SequoiaDB (Wikipedia Category:Database management systems (article titles))"
   },
   {
-   "name": "Redshift",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "redshift (db_engine_specs file)",
-   "why": "named cloud data warehouse"
+   "name": "Sedna",
+   "aliases": [
+    "Sedna (database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sedna (database) (Wikipedia Category:Database management systems (article titles))"
   },
   {
-   "name": "Db2",
+   "name": "SESAM",
+   "aliases": [
+    "SESAM (database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SESAM (database) (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "SolidDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SolidDB (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "SQLBase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLBase (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SQream DB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SQream DB (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Starcounter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starcounter (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Strozzi NoSQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strozzi NoSQL (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Superbase",
+   "aliases": [
+    "Superbase (database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Superbase (database) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Tarantool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tarantool (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "TerminusDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TerminusDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Tkrzw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tkrzw (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "TimesTen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TimesTen (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Truviso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Truviso (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "UniData",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UniData (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "UniVerse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UniVerse (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Valkey",
    "aliases": [],
    "judge": "leak",
-   "evidence": "db2 (db_engine_specs file)",
-   "why": "named IBM DBMS"
+   "evidence": "Valkey (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Visual FoxPro",
+   "aliases": [
+    "Microsoft Visual FoxPro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Visual FoxPro (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Voldemort",
+   "aliases": [
+    "Voldemort (distributed data store)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Voldemort (distributed data store) (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "WebScaleSQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebScaleSQL (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Windows Internal Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Internal Database (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "XBase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XBase (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "XLeratorDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XLeratorDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Xeround",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xeround (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "YDB",
+   "aliases": [
+    "YDB (database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "YDB (database) (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  {
+   "name": "Zope Object Database",
+   "aliases": [
+    "ZODB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zope Object Database (Wikipedia Category:Database management systems (article titles))"
+  },
+  {
+   "name": "Percona Server for MySQL",
+   "aliases": [
+    "Percona Server"
+   ],
+   "judge": "leak",
+   "evidence": "Percona Server for MySQL (Wikipedia Category:Relational database management systems (article titles))"
   },
   {
    "name": "Teradata",
    "aliases": [],
    "judge": "leak",
-   "evidence": "teradata (db_engine_specs file)",
-   "why": "named analytic DBMS"
+   "evidence": "trino-teradata-functions (trinodb/trino/plugin (dir names))"
   },
   {
-   "name": "Sybase",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "sybase (db_engine_specs file)",
-   "why": "named commercial DBMS"
-  },
-  {
-   "name": "Firebird",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "firebird (db_engine_specs file)",
-   "why": "named open-source DBMS"
-  },
-  {
-   "name": "MonetDB",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "monetdb (db_engine_specs file)",
-   "why": "named column-store DBMS"
-  },
-  {
-   "name": "DuckDB",
+   "name": "Snowflake",
    "aliases": [],
    "judge": "leak",
-   "evidence": "duckdb (db_engine_specs file)",
-   "why": "named embedded analytic DBMS"
-  },
-  {
-   "name": "Databend",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "databend (db_engine_specs file)",
-   "why": "named cloud warehouse DBMS"
-  },
-  {
-   "name": "D1",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "d1 (db_engine_specs file)",
-   "why": "named serverless SQL DBMS"
-  },
-  {
-   "name": "Cloud Datastore",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "datastore (db_engine_specs file)",
-   "why": "named cloud document DBMS"
-  },
-  {
-   "name": "Apache Doris",
-   "aliases": [
-    "Doris"
-   ],
-   "judge": "race",
-   "evidence": "doris (db_engine_specs file)",
-   "why": "named analytic DBMS"
-  },
-  {
-   "name": "Apache Druid",
-   "aliases": [
-    "Druid"
-   ],
-   "judge": "race",
-   "evidence": "druid (db_engine_specs file)",
-   "why": "named real-time analytic DBMS"
-  },
-  {
-   "name": "Elasticsearch",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "elasticsearch (db_engine_specs file)",
-   "why": "named search and document store"
-  },
-  {
-   "name": "OpenSearch",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "trino-opensearch (plugin dir)",
-   "why": "named Elasticsearch fork; own entry"
-  },
-  {
-   "name": "Exasol",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "exasol (db_engine_specs file)",
-   "why": "named in-memory analytic DBMS"
-  },
-  {
-   "name": "Firebolt",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "firebolt (db_engine_specs file)",
-   "why": "named cloud analytic DBMS"
-  },
-  {
-   "name": "Greenplum",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "greenplum (db_engine_specs file)",
-   "why": "named MPP PostgreSQL DBMS"
-  },
-  {
-   "name": "SAP HANA",
-   "aliases": [
-    "HANA"
-   ],
-   "judge": "leak",
-   "evidence": "hana (db_engine_specs file)",
-   "why": "named in-memory DBMS"
-  },
-  {
-   "name": "Hologres",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "hologres (db_engine_specs file)",
-   "why": "named Alibaba realtime DBMS"
-  },
-  {
-   "name": "Apache Ignite",
-   "aliases": [
-    "Ignite"
-   ],
-   "judge": "race",
-   "evidence": "trino-ignite (plugin dir)",
-   "why": "named in-memory data grid DBMS"
-  },
-  {
-   "name": "Apache IoTDB",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "iotdb (db_engine_specs file)",
-   "why": "named time-series DBMS"
-  },
-  {
-   "name": "Azure Data Explorer",
-   "aliases": [
-    "Kusto"
-   ],
-   "judge": "race",
-   "evidence": "kusto (db_engine_specs file)",
-   "why": "named Microsoft analytics DBMS"
-  },
-  {
-   "name": "Apache Kylin",
-   "aliases": [
-    "Kylin"
-   ],
-   "judge": "heisenbug",
-   "evidence": "kylin (db_engine_specs file)",
-   "why": "named OLAP engine with storage"
-  },
-  {
-   "name": "MaxCompute",
-   "aliases": [
-    "ODPS"
-   ],
-   "judge": "heisenbug",
-   "evidence": "odps (db_engine_specs file)",
-   "why": "named Alibaba warehouse; ODPS older name"
-  },
-  {
-   "name": "Netezza",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "netezza (db_engine_specs file)",
-   "why": "named appliance DBMS"
-  },
-  {
-   "name": "OceanBase",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "oceanbase (db_engine_specs file)",
-   "why": "named distributed SQL DBMS"
-  },
-  {
-   "name": "Ocient",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ocient (db_engine_specs file)",
-   "why": "named hyperscale analytic DBMS"
-  },
-  {
-   "name": "Apache Phoenix",
-   "aliases": [
-    "Phoenix"
-   ],
-   "judge": "race",
-   "evidence": "phoenix (db_engine_specs file)",
-   "why": "named SQL layer over HBase"
-  },
-  {
-   "name": "Apache Pinot",
-   "aliases": [
-    "Pinot"
-   ],
-   "judge": "race",
-   "evidence": "pinot (db_engine_specs file)",
-   "why": "named real-time OLAP DBMS"
-  },
-  {
-   "name": "RisingWave",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "risingwave (db_engine_specs file)",
-   "why": "named streaming database"
+   "evidence": "trino-snowflake (trinodb/trino/plugin (dir names))"
   },
   {
    "name": "SingleStore",
    "aliases": [],
    "judge": "race",
-   "evidence": "singlestore (db_engine_specs file)",
-   "why": "named distributed SQL DBMS"
+   "evidence": "trino-singlestore (trinodb/trino/plugin (dir names))"
   },
   {
-   "name": "StarRocks",
+   "name": "ClickHouse",
    "aliases": [],
    "judge": "race",
-   "evidence": "starrocks (db_engine_specs file)",
-   "why": "named analytic DBMS"
+   "evidence": "trino-clickhouse (trinodb/trino/plugin (dir names))"
   },
-  {
-   "name": "TDengine",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "tdengine (db_engine_specs file)",
-   "why": "named time-series DBMS"
-  },
-  {
-   "name": "TimescaleDB",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "timescaledb (db_engine_specs file)",
-   "why": "named PostgreSQL time-series DBMS"
-  },
-  {
-   "name": "YDB",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "ydb (db_engine_specs file)",
-   "why": "named distributed SQL DBMS"
-  },
-  {
-   "name": "YugabyteDB",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "yugabytedb (db_engine_specs file)",
-   "why": "named distributed SQL DBMS"
-  }
- ],
- "womm_candidates": [
   {
    "name": "DuckDB",
    "aliases": [],
    "judge": "leak",
-   "evidence": "duckdb (db_engine_specs file)",
-   "why": "clever-sounding embedded DBMS pick"
-  },
-  {
-   "name": "Firebird",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "firebird (db_engine_specs file)",
-   "why": "feels obscure, widely used"
-  },
-  {
-   "name": "MonetDB",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "monetdb (db_engine_specs file)",
-   "why": "feels obscure, known to specialists"
-  }
- ],
- "bitflip_candidates": [
-  {
-   "name": "Apache Kylin",
-   "aliases": [
-    "Kylin"
-   ],
-   "judge": "heisenbug",
-   "evidence": "kylin (db_engine_specs file)",
-   "why": "deep OLAP cut, delightful to name"
-  },
-  {
-   "name": "Ocient",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ocient (db_engine_specs file)",
-   "why": "rare hyperscale analytic DBMS"
-  },
-  {
-   "name": "Apache Phoenix",
-   "aliases": [
-    "Phoenix"
-   ],
-   "judge": "race",
-   "evidence": "phoenix (db_engine_specs file)",
-   "why": "unexpected SQL layer over HBase"
+   "evidence": "trino-duckdb (trinodb/trino/plugin (dir names))"
   }
  ]
 }

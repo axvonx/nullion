@@ -1,0 +1,570 @@
+[
+ {
+  "name": "Neighbor Discovery Protocol",
+  "a": {
+   "name": "Neighbor Discovery Protocol",
+   "aliases": [
+    "NDP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Neighbor Discovery Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "NDP",
+   "aliases": [
+    "Neighbor Discovery Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Neighbor Discovery Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Network Control Protocol",
+  "a": {
+   "name": "Network Control Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network Control Protocol (ARPANET) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Non-access stratum",
+  "a": {
+   "name": "Non-access stratum",
+   "aliases": [
+    "NAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Non-access stratum (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OAuth",
+  "a": {
+   "name": "OAuth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OAuth (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "OAuth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OAuth (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Online Certificate Status Protocol",
+  "a": {
+   "name": "Online Certificate Status Protocol",
+   "aliases": [
+    "OCSP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OCSP stapling (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "OCSP",
+   "aliases": [
+    "Online Certificate Status Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "OCSP stapling (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenID",
+  "a": {
+   "name": "OpenID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenID (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "OpenID",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenID (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenVPN",
+  "a": {
+   "name": "OpenVPN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenVPN (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Optimized Link State Routing Protocol",
+  "a": {
+   "name": "Optimized Link State Routing Protocol",
+   "aliases": [
+    "OLSR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Optimized Link State Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "OLSR",
+   "aliases": [
+    "Optimized Link State Routing Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Optimized Link State Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Otway–Rees protocol",
+  "a": {
+   "name": "Otway–Rees protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Otway–Rees protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Parallel Line Internet Protocol",
+  "a": {
+   "name": "Parallel Line Internet Protocol",
+   "aliases": [
+    "PLIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Parallel Line Internet Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Picture Transfer Protocol",
+  "a": {
+   "name": "Picture Transfer Protocol",
+   "aliases": [
+    "PTP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Picture Transfer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RFB",
+  "a": {
+   "name": "RFB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RFB (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "VNC",
+   "aliases": [
+    "RFB",
+    "Remote Framebuffer"
+   ],
+   "judge": "leak",
+   "evidence": "RFB (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RadSec",
+  "a": {
+   "name": "RadSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RadSec (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Realm-Specific IP",
+  "a": {
+   "name": "Realm-Specific IP",
+   "aliases": [
+    "RSIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Realm-Specific IP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Remote Database Access",
+  "a": {
+   "name": "Remote Database Access",
+   "aliases": [
+    "RDA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Remote Database Access (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Remote Shell",
+  "a": {
+   "name": "Remote Shell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Remote Shell (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SILC",
+  "a": {
+   "name": "SILC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SILC (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Serial Line Internet Protocol",
+  "a": {
+   "name": "Serial Line Internet Protocol",
+   "aliases": [
+    "SLIP"
+   ],
+   "judge": "leak",
+   "evidence": "Serial Line Internet Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Short Message Peer-to-Peer",
+  "a": {
+   "name": "Short Message Peer-to-Peer",
+   "aliases": [
+    "SMPP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Short Message Peer-to-Peer (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "SMPP",
+   "aliases": [
+    "Short Message Peer-to-Peer"
+   ],
+   "judge": "leak",
+   "evidence": "Short Message Peer-to-Peer (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Streaming Text Oriented Messaging Protocol",
+  "a": {
+   "name": "Streaming Text Oriented Messaging Protocol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Streaming Text Oriented Messaging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "STOMP",
+   "aliases": [
+    "Streaming Text Oriented Messaging Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Streaming Text Oriented Messaging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Systat",
+  "a": {
+   "name": "Systat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Systat (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TACACS",
+  "a": {
+   "name": "TACACS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TACACS (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "TACACS",
+   "aliases": [
+    "TACACS+"
+   ],
+   "judge": "leak",
+   "evidence": "TACACS (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Traversal Using Relays around NAT",
+  "a": {
+   "name": "Traversal Using Relays around NAT",
+   "aliases": [
+    "TURN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Traversal Using Relays around NAT (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "TURN",
+   "aliases": [
+    "Traversal Using Relays around NAT"
+   ],
+   "judge": "leak",
+   "evidence": "Traversal Using Relays around NAT (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VNC",
+  "a": {
+   "name": "VNC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VNC (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VXLAN",
+  "a": {
+   "name": "VXLAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VXLAN (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "VXLAN",
+   "aliases": [
+    "Virtual eXtensible Local Area Network"
+   ],
+   "judge": "leak",
+   "evidence": "VXLAN (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Virtual Router Redundancy Protocol",
+  "a": {
+   "name": "Virtual Router Redundancy Protocol",
+   "aliases": [
+    "VRRP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Virtual Router Redundancy Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "VRRP",
+   "aliases": [
+    "Virtual Router Redundancy Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Virtual Router Redundancy Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wide Mouth Frog protocol",
+  "a": {
+   "name": "Wide Mouth Frog protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wide Mouth Frog protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WireGuard",
+  "a": {
+   "name": "WireGuard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WireGuard (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "X Window System protocol",
+  "a": {
+   "name": "X Window System protocol",
+   "aliases": [
+    "X11"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  system protocol (kernel (head nouns: protocol))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Xerox Network Systems",
+  "a": {
+   "name": "Xerox Network Systems",
+   "aliases": [
+    "XNS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xerox Network Systems (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "XNS",
+   "aliases": [
+    "Xerox Network Systems"
+   ],
+   "judge": "leak",
+   "evidence": "Xerox Network Systems (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yahalom",
+  "a": {
+   "name": "Yahalom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yahalom (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "I2C",
+  "a": {
+   "name": "I2C",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "17  i2c protocol (kernel (head nouns: protocol))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SMBus",
+  "a": {
+   "name": "SMBus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "6  smbus protocol (kernel (head nouns: protocol))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IPSec cookie exchange",
+  "a": {
+   "name": "IPSec cookie exchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FTP",
+  "a": null,
+  "b": {
+   "name": "FTP",
+   "aliases": [
+    "File Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HTTP",
+  "a": null,
+  "b": {
+   "name": "HTTP",
+   "aliases": [
+    "Hypertext Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Dynamic Adaptive Streaming over HTTP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SMTP",
+  "a": null,
+  "b": {
+   "name": "SMTP",
+   "aliases": [
+    "Simple Mail Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "POP before SMTP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DNS",
+  "a": null,
+  "b": {
+   "name": "DNS",
+   "aliases": [
+    "Domain Name System"
+   ],
+   "judge": "off-by-one",
+   "evidence": "DNS over HTTPS (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NNTP",
+  "a": null,
+  "b": {
+   "name": "NNTP",
+   "aliases": [
+    "Network News Transfer Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IRC",
+  "a": null,
+  "b": {
+   "name": "IRC",
+   "aliases": [
+    "Internet Relay Chat"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ }
+]

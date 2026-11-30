@@ -1,0 +1,12 @@
+{
+ "id": "git-subcommand",
+ "stages": {},
+ "gates": {
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "62/62 -> 62/62 probe answers playable; misses: none"
+  }
+ },
+ "warnings": []
+}

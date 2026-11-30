@@ -1,0 +1,244 @@
+{
+ "network-protocol": [
+  {
+   "name": "CAMEL",
+   "aliases": [
+    "Customised Applications for Mobile network Enhanced Logic"
+   ],
+   "judge": "heisenbug",
+   "why": "3GPP intelligent network telecom protocol"
+  },
+  {
+   "name": "MAP",
+   "aliases": [
+    "Mobile Application Part"
+   ],
+   "judge": "leak",
+   "why": "SS7 mobile application protocol, 3GPP"
+  },
+  {
+   "name": "BSSAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SS7 base station application protocol"
+  },
+  {
+   "name": "BSSGP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GPRS base station protocol, 3GPP"
+  },
+  {
+   "name": "HNBAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "3GPP home NodeB application protocol"
+  },
+  {
+   "name": "E1AP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "3GPP 5G CU-UP interface protocol"
+  },
+  {
+   "name": "F1AP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "3GPP 5G F1 interface protocol"
+  },
+  {
+   "name": "E2AP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "O-RAN E2 application protocol"
+  },
+  {
+   "name": "ALCAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ITU-T Q.2630 transport signalling protocol"
+  },
+  {
+   "name": "BICC",
+   "aliases": [
+    "Bearer Independent Call Control"
+   ],
+   "judge": "heisenbug",
+   "why": "ITU-T Q.1902 call control protocol"
+  },
+  {
+   "name": "TCAP",
+   "aliases": [
+    "Transaction Capabilities Application Part"
+   ],
+   "judge": "heisenbug",
+   "why": "SS7 transaction capabilities protocol"
+  },
+  {
+   "name": "DCE/RPC",
+   "aliases": [
+    "DCERPC"
+   ],
+   "judge": "race",
+   "why": "OSF distributed RPC protocol specification"
+  },
+  {
+   "name": "DCOM",
+   "aliases": [
+    "Distributed Component Object Model"
+   ],
+   "judge": "leak",
+   "why": "Microsoft MS-DCOM protocol specification"
+  },
+  {
+   "name": "DAP",
+   "aliases": [
+    "Directory Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "ITU-T X.519 directory access protocol"
+  },
+  {
+   "name": "ACAP",
+   "aliases": [
+    "Application Configuration Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 2244 configuration access protocol"
+  },
+  {
+   "name": "CMP",
+   "aliases": [
+    "Certificate Management Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 4210 certificate management protocol"
+  },
+  {
+   "name": "ForCES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RFC 5810 forwarding control separation protocol"
+  },
+  {
+   "name": "HSMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SEMI E37 equipment messaging protocol"
+  },
+  {
+   "name": "DeviceNet",
+   "aliases": [],
+   "judge": "leak",
+   "why": "ODVA fieldbus protocol over CAN"
+  },
+  {
+   "name": "CANopen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CiA 301 fieldbus protocol"
+  },
+  {
+   "name": "FlexRay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ISO 17458 automotive network protocol"
+  },
+  {
+   "name": "DMX512",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ANSI E1.11 lighting protocol; unverified"
+  },
+  {
+   "name": "Art-Net",
+   "aliases": [
+    "ArtNet"
+   ],
+   "judge": "heisenbug",
+   "why": "Ethernet lighting control protocol"
+  },
+  {
+   "name": "CIGI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SISO image generator interface protocol"
+  },
+  {
+   "name": "CITP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "lighting and media server control protocol"
+  },
+  {
+   "name": "CCSDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "space packet protocol; name is org"
+  },
+  {
+   "name": "9P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Plan 9 network filesystem protocol"
+  },
+  {
+   "name": "FastCGI",
+   "aliases": [
+    "FCGI"
+   ],
+   "judge": "heisenbug",
+   "why": "Open Market FastCGI protocol specification"
+  },
+  {
+   "name": "DRDA",
+   "aliases": [
+    "Distributed Relational Database Architecture"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM distributed database application protocol"
+  },
+  {
+   "name": "SCION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "future internet architecture and routing"
+  },
+  {
+   "name": "DLEP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RFC 8175 router link exchange protocol"
+  },
+  {
+   "name": "DLSw",
+   "aliases": [
+    "Data Link Switching"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 2166 SNA-over-IP switching protocol"
+  },
+  {
+   "name": "DXL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Trellix vendor messaging protocol"
+  },
+  {
+   "name": "DAAP",
+   "aliases": [
+    "Digital Audio Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "Apple media sharing protocol, documented"
+  },
+  {
+   "name": "Abiding Geocast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "geocast routing protocol, literature-documented"
+  }
+ ]
+}

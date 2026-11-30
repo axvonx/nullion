@@ -4,7 +4,7 @@
   python3 -I scripts/bank/resource.py <id> [--restart]
 
 Steps (resumable: runs/<id>/resource.json records each one; a rerun continues where a failure stopped):
-  baseline   snapshot the bank file (runs/<id>/resource-before.md) and its tier answers; mark the call logs
+  baseline   snapshot the bank file (runs/<id>/resource-before.md), its links and search files, and its tier answers; mark the call logs
   scope      draft scripts/bank/scopes/<id>.md only if missing (anchored to the Accepts line and confirmed answers)
   memory     one Haiku call (runs/<id>/memory.json): per sub-kind, answers players type and sources that list them.
              It feeds the source check, the recall probe and the source-gap report (the full pipeline asks again)
@@ -104,10 +104,20 @@ class Resource:
         tmp.write_text(json.dumps(self.st, indent=1, ensure_ascii=False) + "\n")
         tmp.replace(self.path)
 
+    def keyed(self) -> list[tuple[pathlib.Path, pathlib.Path]]:
+        """The per-answer files the names step rewrites (keys must equal the answers), with their baseline snapshots."""
+        return [(REPO / "bank" / d / f"{self.cid}.json", self.run.dir / f"resource-before.{d}.json") for d in ("links", "search")]
+
     def restore(self) -> None:
-        """Put the bank file back as it was at baseline (the plan and scope keep their verified sources)."""
+        """Put the bank file and its per-answer files back as they were at baseline (the plan and scope keep their
+        verified sources). A missing snapshot would leave links/search keyed to answers that are gone: fail."""
         with P.global_lock("bank"):
             shutil.copyfile(self.run.dir / "resource-before.md", self.run.bank)
+            for live, snap in self.keyed():
+                if live.exists() and not snap.exists():
+                    raise ResourceError(f"{self.cid}: no baseline snapshot {snap.name}: restore {live} by hand")
+                if snap.exists():
+                    shutil.copyfile(snap, live)
             bank_index()
         self.st["restored"] = True
         self.save()
@@ -119,6 +129,9 @@ class Resource:
         if b["status"] == "retired":
             raise ResourceError(f"{self.cid} is retired")
         shutil.copyfile(self.run.bank, self.run.dir / "resource-before.md")
+        for live, snap in self.keyed():
+            if live.exists():
+                shutil.copyfile(live, snap)
         self.st["before"] = tier_names(self.run.bank)
         self.st["mark"] = log_sizes(self.run)
         self.st["started"] = datetime.now(timezone.utc).isoformat(timespec="seconds")

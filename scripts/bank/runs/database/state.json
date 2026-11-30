@@ -7,36 +7,6 @@
    "seconds": 18,
    "finished": "2026-11-27T18:53:47+00:00"
   },
-  "harvest": {
-   "status": "done",
-   "started": "2026-11-27T18:53:47+00:00",
-   "seconds": 5,
-   "finished": "2026-11-27T18:53:52+00:00"
-  },
-  "filter": {
-   "status": "done",
-   "started": "2026-11-27T18:53:52+00:00",
-   "seconds": 60,
-   "finished": "2026-11-27T18:54:52+00:00"
-  },
-  "compare": {
-   "status": "done",
-   "started": "2026-11-27T18:54:52+00:00",
-   "seconds": 0,
-   "finished": "2026-11-27T18:54:52+00:00"
-  },
-  "escalate": {
-   "status": "done",
-   "started": "2026-11-27T18:54:52+00:00",
-   "seconds": 24,
-   "finished": "2026-11-27T18:55:16+00:00"
-  },
-  "merge": {
-   "status": "done",
-   "started": "2026-11-27T18:55:16+00:00",
-   "seconds": 6,
-   "finished": "2026-11-27T18:55:22+00:00"
-  },
   "obvious": {
    "status": "done",
    "started": "2026-11-27T18:55:22+00:00",
@@ -49,23 +19,69 @@
    "seconds": 0,
    "finished": "2026-11-27T18:55:45+00:00"
   },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T15:55:32+00:00",
+   "seconds": 11,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:55:42+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T15:55:42+00:00",
+   "seconds": 81,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:57:04+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T15:57:04+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:57:04+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T15:57:04+00:00",
+   "seconds": 50,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:57:54+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T15:57:54+00:00",
+   "seconds": 6,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:58:00+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T15:58:01+00:00",
+   "seconds": 104,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:59:46+00:00"
+  },
   "links": {
    "status": "done",
-   "started": "2026-11-27T18:55:45+00:00",
-   "seconds": 19,
-   "finished": "2026-11-27T18:56:05+00:00"
-  },
-  "precision": {
-   "status": "done",
-   "started": "2026-11-27T18:56:05+00:00",
-   "seconds": 28,
-   "finished": "2026-11-27T18:56:33+00:00"
-  },
-  "report": {
-   "status": "done",
-   "started": "2026-11-27T18:56:33+00:00",
+   "started": "2026-11-30T15:59:46+00:00",
    "seconds": 0,
-   "finished": "2026-11-27T18:56:33+00:00"
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:59:46+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T15:59:46+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:59:46+00:00"
   }
  },
  "gates": {
@@ -79,15 +95,25 @@
    "level": "pass",
    "detail": "0 likely duplicate pairs"
   },
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 207, pass B kept 227 of 1629 harvested lines"
+  },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "56/66 answers have a verified link (85%); prompt link yes"
+   "detail": "205/239 answers have an article (149 found now) (86%); score.py looks up the rest itself"
   },
-  "precision": {
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "43/61 -> 58/61 probe answers playable; misses: InterSystems IRIS, Google Sheets, Lotus Approach"
+  },
+  "precision (added answers)": {
    "stage": "precision",
    "level": "pass",
-   "detail": "20/20 sampled answers are members (100%), 17/20 with acceptable tier"
+   "detail": "10/10 sampled additions are members"
   }
  },
  "warnings": [
@@ -96,26 +122,24 @@
    "text": "scripts/bank/plans/database.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
   },
   {
-   "stage": "merge",
-   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Ocient; DuckDB, CockroachDB, Firebird): the owner vets them"
-  },
-  {
    "stage": "obvious",
    "text": "scripts/bank/obvious-draft/database.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
  "plan_origin": "llm-drafted",
  "harvest": {
-  "batches": 1,
-  "lines": 352,
-  "summary": "database: 347 mined lines from 6 sources -> 1 batches in scripts/bank/mined/database"
+  "batches": 2,
+  "lines": 1629,
+  "summary": "database: 1619 mined lines from 11 sources -> 2 batches in scripts/bank/mined/database"
  },
  "filter": [
-  "batch-00.a: 60 kept",
-  "batch-00.b: 54 kept"
+  "batch-00.a: 136 kept (154 batch lines already in the bank)",
+  "batch-00.b: 157 kept (154 batch lines already in the bank)",
+  "batch-01.a: 71 kept (31 batch lines already in the bank)",
+  "batch-01.b: 70 kept (31 batch lines already in the bank)"
  ],
- "compare": "database: 51 agreed, 11 disputed (18%) across 1 batches",
- "escalate": "11 disputes -> 5 kept (1 low-confidence -> Inbox), 6 dropped",
+ "compare": "database: 178 agreed, 66 disputed (27%) across 2 batches",
+ "escalate": "66 disputes in 2 calls -> 56 kept (7 low-confidence -> Inbox), 10 dropped",
  "pins": {
   "bitflip": "Ocient",
   "womm": [
@@ -124,14 +148,16 @@
    "Firebird"
   ]
  },
- "merge": "55 tiered answers, 4 in the Inbox",
+ "merge": "84 tiered answers, 167 in the Inbox",
  "obvious_origin": "llm-drafted",
  "obvious": "database: 13 aliases, 11 new answers, 0 promoted from the Inbox",
  "dupes": [],
- "links": [
-  "56/66 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "10 links on other hosts left out → design/links/review.txt"
+ "links": "205/239 answers have an article (149 found now)",
+ "report": "bank/reports/database.md",
+ "samename": "47 look-alike pairs asked; 2 lines took new aliases, 1 candidates joined",
+ "inbox_dropped": [
+  "Sybase SQL Server (suggested: leak)"
  ],
- "report": "bank/reports/database.md"
+ "aliases": "1 categories: 0 entries got aliases, 30 proposals",
+ "search": "database: 239 answers, 0 asked, 0 stale dropped"
 }

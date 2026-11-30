@@ -1,0 +1,458 @@
+{
+ "database": [
+  {
+   "name": "4th Dimension",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4th Dimension (software) (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Access Database Engine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Access Database Engine (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Actian Vector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Actian Vector (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Actian Zen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Actian Zen (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Adabas D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Adabas D (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Adaptive Server Enterprise",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Adaptive Server Enterprise (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Advantage Database Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Advantage Database Server (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Airtable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Airtable (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Altibase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Altibase (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Apache OpenOffice Base",
+   "aliases": [
+    "OpenOffice.org Base"
+   ],
+   "judge": "race",
+   "evidence": "Apache OpenOffice Base (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Business System 12",
+   "aliases": [
+    "IBM Business System 12"
+   ],
+   "judge": "race",
+   "evidence": "Business System 12 (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "CA Datacom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CA Datacom (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "CUBRID",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CUBRID (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Clustrix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clustrix (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "DataFlex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DataFlex (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "EXtremeDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EXtremeDB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Empress Embedded Database",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Empress Embedded Database (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "FileMaker Pro",
+   "aliases": [
+    "FileMaker"
+   ],
+   "judge": "leak",
+   "evidence": "FileMaker Pro (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Firebird",
+   "aliases": [
+    "Firebird (database server)"
+   ],
+   "judge": "npe",
+   "evidence": "Firebird (database server) (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "FrontBase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FrontBase (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "GaussDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GaussDB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Google Fusion Tables",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Fusion Tables (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "H2",
+   "aliases": [
+    "H2 (DBMS)"
+   ],
+   "judge": "npe",
+   "evidence": "H2 (DBMS) (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "HSQLDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HSQLDB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "IBM IS1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM IS1 (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "IBM Lotus Approach",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM Lotus Approach (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "IBM SQL/DS",
+   "aliases": [
+    "SQL/DS"
+   ],
+   "judge": "race",
+   "evidence": "IBM SQL/DS (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "System R",
+   "aliases": [
+    "IBM System R"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System R (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "IDMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IDMS (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Infobright",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Infobright (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Ingres",
+   "aliases": [
+    "Ingres (database)"
+   ],
+   "judge": "race",
+   "evidence": "Ingres (database) (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "InterBase",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "InterBase (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "InterSystems Caché",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InterSystems Caché (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "LibreOffice Base",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LibreOffice Base (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Linter SQL RDBMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linter SQL RDBMS (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "MICRO Relational Database Management System",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MICRO Relational Database Management System (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "MSQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MSQL (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "MaxDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MaxDB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Microsoft Visual FoxPro",
+   "aliases": [
+    "Visual FoxPro"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Visual FoxPro (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Mimer SQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mimer SQL (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Multics Relational Data Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Multics Relational Data Store (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "NexusDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NexusDB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "NonStop SQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NonStop SQL (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "NuoDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NuoDB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Virtuoso Universal Server",
+   "aliases": [
+    "OpenLinkVirtuoso"
+   ],
+   "judge": "race",
+   "evidence": "OpenLinkVirtuoso (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Oracle Rdb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oracle Rdb (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "PRTV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PRTV (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Panorama (database engine)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Panorama (database engine) (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Paradox",
+   "aliases": [
+    "Paradox (database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Paradox (database) (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Percona Server for MySQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Percona Server for MySQL (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Polyhedra DBMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Polyhedra DBMS (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Postgres Plus Advanced Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Postgres Plus Advanced Server (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "R:Base",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "R:Base (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SAND CDBMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SAND CDBMS (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SAP IQ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SAP IQ (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SQL Anywhere",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SQL Anywhere (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SQL Azure",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SQL Azure (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SQLBase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SQLBase (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SQream DB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SQream DB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Snowflake",
+   "aliases": [
+    "Snowflake Computing"
+   ],
+   "judge": "leak",
+   "evidence": "Snowflake Computing (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SolidDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SolidDB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Spanner",
+   "aliases": [
+    "Spanner (database)"
+   ],
+   "judge": "leak",
+   "evidence": "Spanner (database) (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "StarBase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StarBase (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Sybase SQL Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sybase SQL Server (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "TimesTen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TimesTen (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Trafodion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trafodion (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Transbase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Transbase (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "UniData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UniData (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "UniVerse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UniVerse (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Vectorwise",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vectorwise (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "YDB",
+   "aliases": [
+    "YDB (database)"
+   ],
+   "judge": "race",
+   "evidence": "YDB (database) (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  }
+ ]
+}

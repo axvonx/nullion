@@ -1,75 +1,47 @@
 # Source audit: compiler-optimization (Name a compiler optimization)
 
-Status approved, 90 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 90 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## loop structure transformations · ~19 in bank · 7 verified missing
+## memory and scheduling · ~6 in bank · 6 verified missing
 
-Missing: loop reversal, loop skewing, loop normalization, software pipelining, loop coalescing, loop collapsing, loop strip-mining
+Missing: Store-to-load forwarding, Scalar replacement, Software prefetching, Redundant load elimination, Trace scheduling, Superblock scheduling
 
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/Scalar`: 87 entries, 41 already in the bank, 46 new. New: AlignmentFromAssumptions, AnnotationRemarks, CMakeLists, DivRemPairs, DropUnnecessaryAssumes, ExpandMemCmp, FlattenCFGPass, Float2Int, IVUsersPrinter, InferAddressSpaces
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/Utils`: 99 entries, 9 already in the bank, 90 new. New: AMDGPUEmitPrintf, ASanStackFrameLayout, AddDiscriminators, AssignGUID, AssumeBundleBuilder, BasicBlockUtils, BuildLibCalls, BypassSlowDivision, CMakeLists, CallGraphUpdater
-- ✓ wiki `Category:Compiler optimizations`: 62 entries, 19 already in the bank, 43 new; lists 1 of the missing (software pipelining). New: Adaptive optimization, Automatic parallelization, Automatic vectorization, Available expression, Bounds checking elimination, Code motion, Compile time function execution, Copy elision, Data flow analysis, Dead store
+- ✓ github `llvm/llvm-project llvm/lib/Transforms/Vectorize`: 27 entries, 4 already in the bank, 23 new, 15% of it already in the tiers. New: CMakeLists, LoopIdiomVectorize, LoopVectorizationLegality, LoopVectorizationPlanner, VPRecipeBuilder, VPlan, VPlanAnalysis, VPlanCFG, VPlanConstruction, VPlanDominatorTree
 
-## interprocedural optimization and inlining · ~13 in bank · 7 verified missing
+## loop transformations · ~9 in bank · 5 verified missing
 
-Missing: interprocedural constant propagation, procedure cloning, function outlining, interprocedural register allocation, procedure splitting, identical code folding, indirect call promotion
+Missing: Software pipelining, Loop skewing, Loop reversal, Strip mining, Linear function test replacement
 
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/IPO`: 51 entries, 13 already in the bank, 38 new. New: Annotation2Metadata, Attributor, AttributorAttributes, BarrierNoopPass, BlockExtractor, CMakeLists, CalledValuePropagation, CrossDSOCFI, ElimAvailExtern, EmbedBitcodePass
-- ✓ wiki `Category:Compiler optimizations`: 62 entries, 19 already in the bank, 43 new. New: Adaptive optimization, Automatic parallelization, Automatic vectorization, Available expression, Bounds checking elimination, Code motion, Compile time function execution, Copy elision, Data flow analysis, Dead store
+- ✓ github `llvm/llvm-project llvm/lib/Transforms/Scalar`: 85 entries, 41 already in the bank, 44 new, 48% of it already in the tiers. New: AlignmentFromAssumptions, AnnotationRemarks, CMakeLists, DivRemPairs, DropUnnecessaryAssumes, ExpandMemCmp, FlattenCFGPass, Float2Int, IVUsersPrinter, InferAddressSpaces
 
-## local dataflow and algebraic simplification · ~15 in bank · 6 verified missing
+## redundancy elimination · ~8 in bank · 3 verified missing
 
-Missing: partial redundancy elimination, algebraic simplification, value range propagation, sign extension elimination, redundant load elimination, store-to-load forwarding
+Missing: Partial redundancy elimination, Morel-Renvoise partial redundancy elimination, Superlocal value numbering
 
-- ✓ wiki `Category:Compiler optimizations`: 62 entries, 19 already in the bank, 43 new; lists 1 of the missing (partial redundancy elimination). New: Adaptive optimization, Automatic parallelization, Automatic vectorization, Available expression, Bounds checking elimination, Code motion, Compile time function execution, Copy elision, Data flow analysis, Dead store
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/Scalar`: 87 entries, 41 already in the bank, 46 new. New: AlignmentFromAssumptions, AnnotationRemarks, CMakeLists, DivRemPairs, DropUnnecessaryAssumes, ExpandMemCmp, FlattenCFGPass, Float2Int, IVUsersPrinter, InferAddressSpaces
-- ~ github `llvm/llvm-project llvm/lib/Transforms/InstCombine`: 21 entries, 1 already in the bank, 20 new (shares almost nothing with the bank: probably not a list of this category). New: CMakeLists, InstCombineAddSub, InstCombineAndOrXor, InstCombineAtomicRMW, InstCombineCLOptions, InstCombineCLOptions, InstCombineCLOptions, InstCombineCalls, InstCombineCasts, InstCombineCompares
+- ✓ github `llvm/llvm-project llvm/lib/Transforms/Scalar`: 85 entries, 41 already in the bank, 44 new, 48% of it already in the tiers. New: AlignmentFromAssumptions, AnnotationRemarks, CMakeLists, DivRemPairs, DropUnnecessaryAssumes, ExpandMemCmp, FlattenCFGPass, Float2Int, IVUsersPrinter, InferAddressSpaces
 
-## control-flow restructuring · ~8 in bank · 6 verified missing
+## control-flow transformations · ~6 in bank · 3 verified missing
 
-Missing: branch folding, block placement, tail merging, branch chaining, switch-to-lookup-table conversion, branch straightening
+Missing: Branch chaining, Block layout, Tail merging
 
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/Scalar`: 87 entries, 41 already in the bank, 46 new. New: AlignmentFromAssumptions, AnnotationRemarks, CMakeLists, DivRemPairs, DropUnnecessaryAssumes, ExpandMemCmp, FlattenCFGPass, Float2Int, IVUsersPrinter, InferAddressSpaces
-- ~ github `llvm/llvm-project llvm/lib/CodeGen`: 260 entries, 2 already in the bank, 258 new (shares almost nothing with the bank: probably not a list of this category); lists 1 of the missing (branch folding). New: AggressiveAntiDepBreaker, AggressiveAntiDepBreaker, AllocationOrder, AllocationOrder, Analysis, AsmPrinter, AssignmentTrackingAnalysis, AtomicExpandPass, BasicBlockMatchingAndInference, BasicBlockPathCloning
+- ~ github `llvm/llvm-project llvm/lib/CodeGen`: 237 entries, 2 already in the bank, 235 new, 1% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: AggressiveAntiDepBreaker, AllocationOrder, Analysis, AssignmentTrackingAnalysis, AtomicExpandPass, BasicBlockMatchingAndInference, BasicBlockPathCloning, BasicBlockSections, BasicBlockSectionsProfileReader, BasicTargetTransformInfo
 
-## induction variables, bounds and range checks · ~9 in bank · 6 verified missing
+## interprocedural transformations · ~3 in bank · 3 verified missing
 
-Missing: null check elimination, induction variable substitution, induction variable elimination, range check elimination, loop test replacement, linear function test replacement
+Missing: Interprocedural constant propagation, Link-time inlining, Procedure cloning
 
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/Scalar`: 87 entries, 41 already in the bank, 46 new. New: AlignmentFromAssumptions, AnnotationRemarks, CMakeLists, DivRemPairs, DropUnnecessaryAssumes, ExpandMemCmp, FlattenCFGPass, Float2Int, IVUsersPrinter, InferAddressSpaces
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/Utils`: 99 entries, 9 already in the bank, 90 new. New: AMDGPUEmitPrintf, ASanStackFrameLayout, AddDiscriminators, AssignGUID, AssumeBundleBuilder, BasicBlockUtils, BuildLibCalls, BypassSlowDivision, CMakeLists, CallGraphUpdater
+- ✓ github `llvm/llvm-project llvm/lib/Transforms/IPO`: 49 entries, 13 already in the bank, 36 new, 26% of it already in the tiers. New: Annotation2Metadata, Attributor, AttributorAttributes, BarrierNoopPass, BlockExtractor, CMakeLists, CalledValuePropagation, CrossDSOCFI, ElimAvailExtern, EmbedBitcodePass
 
-## memory and aggregate optimization · ~6 in bank · 6 verified missing
+## local rewrites · ~4 in bank · 1 verified missing
 
-Missing: scalar promotion, stack slot coloring, structure splitting, structure peeling, array contraction, field reordering
+Missing: Algebraic simplification
 
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/Scalar`: 87 entries, 41 already in the bank, 46 new. New: AlignmentFromAssumptions, AnnotationRemarks, CMakeLists, DivRemPairs, DropUnnecessaryAssumes, ExpandMemCmp, FlattenCFGPass, Float2Int, IVUsersPrinter, InferAddressSpaces
-- ~ github `llvm/llvm-project llvm/lib/CodeGen`: 260 entries, 2 already in the bank, 258 new (shares almost nothing with the bank: probably not a list of this category); lists 1 of the missing (stack slot coloring). New: AggressiveAntiDepBreaker, AggressiveAntiDepBreaker, AllocationOrder, AllocationOrder, Analysis, AsmPrinter, AssignmentTrackingAnalysis, AtomicExpandPass, BasicBlockMatchingAndInference, BasicBlockPathCloning
+- ~ github `llvm/llvm-project llvm/lib/Transforms/InstCombine`: 19 entries, 1 already in the bank, 18 new, 5% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: CMakeLists, InstCombineAddSub, InstCombineAndOrXor, InstCombineAtomicRMW, InstCombineCLOptions, InstCombineCalls, InstCombineCasts, InstCombineCompares, InstCombineInternal, InstCombineLoadStoreAlloca
+- ✓ wiki `Category:Compiler optimizations`: 62 entries, 29 already in the bank, 33 new, 31% of it already in the tiers. New: Adaptive optimization, Available expression, Code motion, Compile time function execution, Copy elision, Data flow analysis, Dead store, Deforestation, Enabling transformation, Expression templates
 
-## backend and machine-level optimization · ~5 in bank · 6 verified missing
+## dead code removal · ~2 in bank · 1 verified missing
 
-Missing: register coalescing, rematerialization, delay slot filling, branch relaxation, machine sinking, spill code optimization
+Missing: Unreachable code elimination
 
-- ~ github `llvm/llvm-project llvm/lib/CodeGen`: 260 entries, 2 already in the bank, 258 new (shares almost nothing with the bank: probably not a list of this category); lists 1 of the missing (branch relaxation). New: AggressiveAntiDepBreaker, AggressiveAntiDepBreaker, AllocationOrder, AllocationOrder, Analysis, AsmPrinter, AssignmentTrackingAnalysis, AtomicExpandPass, BasicBlockMatchingAndInference, BasicBlockPathCloning
-- ✓ wiki `Category:Compiler optimizations`: 62 entries, 19 already in the bank, 43 new; lists 1 of the missing (rematerialization). New: Adaptive optimization, Automatic parallelization, Automatic vectorization, Available expression, Bounds checking elimination, Code motion, Compile time function execution, Copy elision, Data flow analysis, Dead store
-
-## profile-guided and speculative optimization · ~2 in bank · 6 verified missing
-
-Missing: speculative devirtualization, speculative inlining, speculative load hoisting, trace scheduling, superblock formation, feedback-directed optimization
-
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/IPO`: 51 entries, 13 already in the bank, 38 new. New: Annotation2Metadata, Attributor, AttributorAttributes, BarrierNoopPass, BlockExtractor, CMakeLists, CalledValuePropagation, CrossDSOCFI, ElimAvailExtern, EmbedBitcodePass
-- ✓ wiki `Category:Compiler optimizations`: 62 entries, 19 already in the bank, 43 new; lists 1 of the missing (trace scheduling). New: Adaptive optimization, Automatic parallelization, Automatic vectorization, Available expression, Bounds checking elimination, Code motion, Compile time function execution, Copy elision, Data flow analysis, Dead store
-
-## vectorization and SIMD · ~6 in bank · 5 verified missing
-
-Missing: outer-loop vectorization, loop interleaving, loop reroll, gather-scatter optimization, vector predication
-
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/Vectorize`: 38 entries, 5 already in the bank, 33 new. New: CMakeLists, LoopIdiomVectorize, LoopVectorizationLegality, LoopVectorizationPlanner, LoopVectorizationPlanner, SandboxVectorizer, VPRecipeBuilder, VPlan, VPlan, VPlanAnalysis
-
-## dead code and dead store elimination · ~7 in bank · 4 verified missing
-
-Missing: unreachable code elimination, dead assignment elimination, dead variable elimination, unreachable basic block elimination
-
-- ✓ github `llvm/llvm-project llvm/lib/Transforms/Scalar`: 87 entries, 41 already in the bank, 46 new. New: AlignmentFromAssumptions, AnnotationRemarks, CMakeLists, DivRemPairs, DropUnnecessaryAssumes, ExpandMemCmp, FlattenCFGPass, Float2Int, IVUsersPrinter, InferAddressSpaces
-- ✓ wiki `Category:Compiler optimizations`: 62 entries, 19 already in the bank, 43 new. New: Adaptive optimization, Automatic parallelization, Automatic vectorization, Available expression, Bounds checking elimination, Code motion, Compile time function execution, Copy elision, Data flow analysis, Dead store
+- ✓ github `llvm/llvm-project llvm/lib/Transforms/Utils`: 99 entries, 9 already in the bank, 90 new, 9% of it already in the tiers. New: AMDGPUEmitPrintf, ASanStackFrameLayout, AddDiscriminators, AssignGUID, AssumeBundleBuilder, BasicBlockUtils, BuildLibCalls, BypassSlowDivision, CMakeLists, CallGraphUpdater

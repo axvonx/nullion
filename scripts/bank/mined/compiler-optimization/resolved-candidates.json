@@ -1,120 +1,69 @@
 {
  "compiler-optimization": [
   {
-   "name": "CFG flattening",
+   "name": "automatic parallelization",
    "aliases": [],
-   "judge": "race",
-   "why": "LLVM FlattenCFG",
-   "evidence": "FlattenCFGPass"
+   "judge": "leak",
+   "why": "Named transformation, Wikipedia category listed"
   },
   {
-   "name": "code sinking",
-   "aliases": [],
-   "judge": "race",
-   "why": "LLVM Sink",
-   "evidence": "Sink"
-  },
-  {
-   "name": "DFA jump threading",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "LLVM DFAJumpThreading",
-   "evidence": "DFAJumpThreading"
-  },
-  {
-   "name": "guard widening",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "LLVM GuardWidening",
-   "evidence": "GuardWidening"
-  },
-  {
-   "name": "hot/cold splitting",
+   "name": "Bounds-checking elimination",
    "aliases": [
-    "hot-cold splitting",
-    "HotColdSplitting"
+    "bounds check elimination"
    ],
    "judge": "race",
-   "why": "outlines cold blocks",
-   "evidence": "HotColdSplitting"
+   "why": "Named optimization; punctuation variant aliased"
   },
   {
-   "name": "inductive range check elimination",
-   "aliases": [
-    "IRCE"
-   ],
-   "judge": "heisenbug",
-   "why": "bounds check removal via loop splitting",
-   "evidence": "InductiveRangeCheckElimination"
+   "name": "loop optimization",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Family name used as answer"
   },
   {
-   "name": "instruction simplification",
+   "name": "partial evaluation",
    "aliases": [],
    "judge": "race",
-   "why": "InstSimplify",
-   "evidence": "InstSimplifyPass"
+   "why": "Named specialization transformation, textbook term"
   },
   {
-   "name": "library call simplification",
+   "name": "shrink wrapping",
    "aliases": [],
    "judge": "race",
-   "why": "SimplifyLibCalls",
-   "evidence": "SimplifyLibCalls"
+   "confidence": "low",
+   "why": "Real backend optimization; evidence unverified"
   },
   {
-   "name": "loop bound splitting",
+   "name": "Compile-time function execution",
    "aliases": [],
+   "confidence": "low",
    "judge": "heisenbug",
-   "why": "LoopBoundSplit",
-   "evidence": "LoopBoundSplit"
+   "why": "Listed optimization; may be language feature"
   },
   {
-   "name": "loop versioning",
-   "aliases": [],
-   "judge": "race",
-   "why": "runtime alias check loop clone",
-   "evidence": "LoopVersioningLICM"
-  },
-  {
-   "name": "n-ary reassociation",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "NaryReassociate",
-   "evidence": "NaryReassociate"
-  },
-  {
-   "name": "scalarization",
+   "name": "Loop fission",
    "aliases": [],
    "judge": "race",
-   "why": "Scalarizer",
-   "evidence": "Scalarizer"
+   "why": "Named loop transformation, distinct from fusion"
   },
   {
-   "name": "vector combining",
-   "aliases": [
-    "VectorCombine"
-   ],
-   "judge": "heisenbug",
-   "why": "vector shuffle/extract cleanup",
-   "evidence": "VectorCombine"
-  },
-  {
-   "name": "critical edge splitting",
-   "aliases": [
-    "BreakCriticalEdges"
-   ],
+   "name": "Dead argument elimination",
+   "aliases": [],
    "judge": "race",
-   "why": "splits critical CFG edges",
-   "evidence": "BreakCriticalEdges"
+   "why": "Named interprocedural transformation (DAE)"
   },
   {
-   "name": "loop-closed SSA",
-   "aliases": [
-    "LCSSA"
-   ],
-   "judge": "heisenbug",
-   "why": "phi nodes at loop exits",
-   "evidence": "LCSSA"
+   "name": "Dead global elimination",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Pass-like name; may be descriptive only"
+  },
+  {
+   "name": "Loop versioning",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named textbook loop transformation"
   }
  ]
 }

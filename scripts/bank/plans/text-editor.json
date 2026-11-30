@@ -21,5 +21,70 @@
  "context": [
   "text editor",
   "editor"
- ]
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_text_editors.links.txt",
+   "regex": "^(.+)$"
+  },
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Comparison_of_text_editors.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "wiki": [
+  "Category:Text editors"
+ ],
+ "main": {
+  "freebsd/freebsd-ports/editors": [
+   "freebsd/freebsd-ports/editors"
+  ],
+  "Text editors": [
+   "Category:Text editors"
+  ],
+  "List of text editors": [
+   "refs/wikipedia-lists/List_of_text_editors.links.txt"
+  ],
+  "Comparison of text editors": [
+   "refs/wikipedia-lists/Comparison_of_text_editors.links.txt"
+  ],
+  "NixOS/nixpkgs/pkgs/applications/editors": [
+   "NixOS/nixpkgs/pkgs/applications/editors"
+  ]
+ },
+ "covers": {
+  "vi family and modal editors": [
+   "Category:Text editors",
+   "NixOS/nixpkgs/pkgs/applications/editors",
+   "refs/wikipedia-lists/List_of_text_editors.links.txt"
+  ],
+  "Emacs family": [
+   "freebsd/freebsd-ports/editors",
+   "refs/wikipedia-lists/Comparison_of_text_editors.links.txt"
+  ],
+  "modeless terminal editors": [
+   "NixOS/nixpkgs/pkgs/applications/editors",
+   "refs/wikipedia-lists/Comparison_of_text_editors.links.txt"
+  ],
+  "line and historical editors": [
+   "Category:Text editors",
+   "freebsd/freebsd-ports/editors",
+   "refs/wikipedia-lists/List_of_text_editors.links.txt"
+  ],
+  "desktop GUI editors": [
+   "Category:Text editors",
+   "NixOS/nixpkgs/pkgs/applications/editors",
+   "refs/wikipedia-lists/List_of_text_editors.links.txt"
+  ],
+  "programmer's and code editors": [
+   "NixOS/nixpkgs/pkgs/applications/editors",
+   "refs/wikipedia-lists/Comparison_of_text_editors.links.txt"
+  ],
+  "Plan 9 and research editors": [
+   "Category:Text editors",
+   "refs/wikipedia-lists/List_of_text_editors.links.txt"
+  ]
+ }
 }

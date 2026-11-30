@@ -1,359 +1,3274 @@
 {
  "text-editor": [
   {
-   "name": "vim",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "emacs",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "neovim",
+   "name": "DR-DOS EDIT",
    "aliases": [
-    "nvim"
+    "EDIT (DR-DOS)",
+    "EDITOR (DR-DOS)"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "VS Code",
+   "name": "Brief",
    "aliases": [
-    "Visual Studio Code"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Sublime Text",
-   "aliases": [
-    "sublime"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "nano",
-   "aliases": [
-    "GNU nano"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "micro",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "gedit",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Kate",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "pico",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "GNOME Text Editor",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "MS-DOS Editor",
-   "aliases": [
-    "microsoft-edit"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "JOE",
-   "aliases": [
-    "Joe's Own Editor"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "NEdit",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "JOVE",
-   "aliases": [
-    "Jonathan's Own Version of Emacs"
+    "Brief (text editor)"
    ],
    "judge": "race"
   },
   {
-   "name": "sam",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "FeatherPad",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Textadept",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Lite XL",
+   "name": "Epsilon",
    "aliases": [
-    "lite"
+    "Epsilon (text editor)",
+    "Epsilon text editor"
    ],
    "judge": "race"
   },
   {
-   "name": "CudaText",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "NotepadNext",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "vis",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "vile",
+   "name": "Light Table",
    "aliases": [
-    "xvile"
+    "Light Table (software)"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "mg",
+   "name": "Pe",
    "aliases": [
-    "MicroGnuEmacs"
+    "Personal Editor",
+    "Pe (text editor)"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "MicroEMACS",
-   "aliases": [
-    "uemacs"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Zile",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ne",
-   "aliases": [
-    "nice editor"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Gobby",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Pragtical",
+   "name": "E (1970s text editor)",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "dte",
+   "name": "Lapis",
+   "aliases": [
+    "Lapis (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEXX",
+   "aliases": [
+    "LEXX (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "O26",
+   "aliases": [
+    "O26 (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STET",
+   "aliases": [
+    "STET (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SETEDIT",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "kibi",
+   "name": "PolyEdit",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "mined",
+   "name": "Eddie",
+   "aliases": [
+    "Eddie (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EDIX",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Yudit",
+   "name": "Univac Text Editor",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Diakonos",
+   "name": "Edinburgh Compatible Context Editor",
+   "aliases": [
+    "ecce"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC SED",
+   "aliases": [
+    "DEC SED (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freemacs",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "SciTECO",
+   "name": "MarkEdit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apostrophe",
+   "aliases": [
+    "Apostrophe (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fresh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FXite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EncryptPad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "elementary Code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DeforaOS Editor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The SemWare Editor",
+   "aliases": [
+    "TSE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EDT (Univac)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E (PC DOS)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ED (CP/M)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QUED/M",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KEDIT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mcedit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GoMate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aewan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MINCE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MoonEdit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WinEdt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TED Notepad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Source Program Maintenance Online II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bvi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "aee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tex-Edit Plus",
    "aliases": [],
    "judge": "heisenbug",
-   "pin": "bitflip"
+   "confidence": "low"
   },
   {
-   "name": "vi",
+   "name": "Xeditor",
    "aliases": [],
-   "judge": "off-by-one"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "Helix",
+   "name": "Cream",
    "aliases": [],
-   "judge": "npe",
-   "pin": "womm"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "Zed",
+   "name": "CPEditor",
    "aliases": [],
-   "judge": "npe"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "Kakoune",
-   "aliases": [],
-   "judge": "leak",
-   "pin": "womm"
-  },
-  {
-   "name": "jed",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "TECO",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Mousepad",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Leafpad",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Pluma",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Xed",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "jEdit",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SciTE",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Lapce",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Komodo Edit",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "nvi",
+   "name": "Red",
    "aliases": [
-    "nvi2"
+    "Red (text editor)"
    ],
-   "judge": "leak"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "amp",
+   "name": "Xerlin",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "Vigor",
+   "name": "Jedit X",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "mle",
+   "name": "e93",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "ox",
+   "name": "ecrire",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "e3",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "le",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "THE",
-   "aliases": [
-    "The Hessling Editor"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Cooledit",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "xcoral",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ved",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "se",
-   "aliases": [
-    "screen editor"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "retext",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ghostwriter",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "orbiton",
-   "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {
+   "MS-DOS Editor": [
+    "MS-DOS EDIT",
+    "EDIT (MS-DOS)"
+   ],
+   "EDT": [
+    "EDT (Digital)"
+   ],
+   "EVE": [
+    "Extensible Versatile Editor"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "vim",
+    "b": "Brief",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "Epsilon",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "Pe",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "Lapis",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "LEXX",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "O26",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "STET",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "Eddie",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "Univac Text Editor",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "Apostrophe",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vim",
+    "b": "Red",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Notepad",
+    "b": "TED Notepad",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Notepad++",
+    "b": "TED Notepad",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "Brief",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "Epsilon",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "Pe",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "Lapis",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "LEXX",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "O26",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "STET",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "Eddie",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "Univac Text Editor",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "DEC SED",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "Apostrophe",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gedit",
+    "b": "Red",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "Brief",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "Epsilon",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "Pe",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "Lapis",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "LEXX",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "O26",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "STET",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "Eddie",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "Univac Text Editor",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "DEC SED",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "Apostrophe",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kate",
+    "b": "Red",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "Brief",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "Epsilon",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "Pe",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "Lapis",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "LEXX",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "O26",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "STET",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "Eddie",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "Univac Text Editor",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "Apostrophe",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atom",
+    "b": "Red",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "Brief",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "Epsilon",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "Pe",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "Lapis",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "LEXX",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "O26",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "STET",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "Eddie",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "Univac Text Editor",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "Apostrophe",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brackets",
+    "b": "Red",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "Brief",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "Epsilon",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "Pe",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "E (1970s text editor)",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "Lapis",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "LEXX",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "O26",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "STET",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "Eddie",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "Univac Text Editor",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "DEC SED",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "Apostrophe",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ne",
+    "b": "Red",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "Brief",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "Epsilon",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "Pe",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "E (1970s text editor)",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "Lapis",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "LEXX",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "O26",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "STET",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "Eddie",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "Univac Text Editor",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "DEC SED",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "Apostrophe",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zed",
+    "b": "Red",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jEdit",
+    "b": "Jedit X",
+    "score": 1.31,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "Brief",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "Epsilon",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "Pe",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "Lapis",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "LEXX",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "O26",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "STET",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "Eddie",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "Univac Text Editor",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "Apostrophe",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SciTE",
+    "b": "Red",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MS-DOS Editor",
+    "b": "MS-DOS EDIT",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "MS-DOS Editor",
+    "b": "DR-DOS EDIT",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MS-DOS Editor",
+    "b": "DeforaOS Editor",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "Brief",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "Epsilon",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "Pe",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "Lapis",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "LEXX",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "O26",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "STET",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "Eddie",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "Univac Text Editor",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "Apostrophe",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pluma",
+    "b": "Red",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "Brief",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "Epsilon",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "Pe",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "Lapis",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "LEXX",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "O26",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "STET",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "Eddie",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "Univac Text Editor",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "Apostrophe",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAKURA Editor",
+    "b": "Red",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "Brief",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "Epsilon",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "Pe",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "Lapis",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "LEXX",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "O26",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "STET",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "Eddie",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "Univac Text Editor",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "Apostrophe",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Text Editor",
+    "b": "Red",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XEDIT",
+    "b": "Xeditor",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PSPad",
+    "b": "Pe",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "Brief",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "Epsilon",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "Pe",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "EDT (Digital)",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "E (1970s text editor)",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "Lapis",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "LEXX",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "O26",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "STET",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "Eddie",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "Univac Text Editor",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "DEC SED",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "Apostrophe",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "ED (CP/M)",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ed",
+    "b": "Red",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "THE",
+    "b": "The SemWare Editor",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "Brief",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "Epsilon",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "Pe",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "E (1970s text editor)",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "Lapis",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "LEXX",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "O26",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "STET",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "Eddie",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "Univac Text Editor",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "DEC SED",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "Apostrophe",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elvis",
+    "b": "Red",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "Brief",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "Epsilon",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "Pe",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "E (1970s text editor)",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "Lapis",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "LEXX",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "O26",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "STET",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "Eddie",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "Univac Text Editor",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "DEC SED",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "Apostrophe",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QED",
+    "b": "Red",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "Brief",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "Epsilon",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "Pe",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "Lapis",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "LEXX",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "O26",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "STET",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "Eddie",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "Univac Text Editor",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "Apostrophe",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "HTE",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hemlock",
+    "b": "Red",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "Brief",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "Epsilon",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "Pe",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "Lapis",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "LEXX",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "O26",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "STET",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "Eddie",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "Univac Text Editor",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "Apostrophe",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wily",
+    "b": "Red",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "Brief",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "Epsilon",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "Pe",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "E (1970s text editor)",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "Lapis",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "LEXX",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "O26",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "STET",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "Eddie",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "Univac Text Editor",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "DEC SED",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "Apostrophe",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEA",
+    "b": "Red",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "Brief",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "Epsilon",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "Pe",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "Lapis",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "LEXX",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "O26",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "STET",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "Eddie",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "Univac Text Editor",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "DEC SED",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "Apostrophe",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stevie",
+    "b": "Red",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedit Ω",
+    "b": "Jedit X",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "pico",
+    "b": "Pe",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Edlin",
+    "b": "MS-DOS EDIT",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ex",
+    "b": "Pe",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ex",
+    "b": "O26",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ex",
+    "b": "Red",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConTEXT",
+    "b": "Edinburgh Compatible Context Editor",
+    "score": 1.51,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "Brief",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "Epsilon",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "Pe",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "Lapis",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "LEXX",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "O26",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "STET",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "Eddie",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "Univac Text Editor",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "DEC SED",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "Apostrophe",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TECO",
+    "b": "Red",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "Brief",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "Epsilon",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "Pe",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "E (1970s text editor)",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "Lapis",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "LEXX",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "O26",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "STET",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "Eddie",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "Univac Text Editor",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "DEC SED",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "Apostrophe",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sam",
+    "b": "Red",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "Brief",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "Epsilon",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "Pe",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "Lapis",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "LEXX",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "O26",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "STET",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "Eddie",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "Univac Text Editor",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "Apostrophe",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nvi",
+    "b": "Red",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "Brief",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "Epsilon",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "Pe",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "Lapis",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "LEXX",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "O26",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "STET",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "Eddie",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "Univac Text Editor",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "Apostrophe",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vile",
+    "b": "Red",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "Brief",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "Epsilon",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "Pe",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "Lapis",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "LEXX",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "O26",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "STET",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "Eddie",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "Univac Text Editor",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "DEC SED",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "Apostrophe",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mined",
+    "b": "Red",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "Brief",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "Epsilon",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "Pe",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "E (1970s text editor)",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "Lapis",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "LEXX",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "O26",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "STET",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "Eddie",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "Univac Text Editor",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "DEC SED",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "Apostrophe",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "le",
+    "b": "Red",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "Brief",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "Epsilon",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "Pe",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "E (1970s text editor)",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "Lapis",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "LEXX",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "O26",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "STET",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "Eddie",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "Univac Text Editor",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "DEC SED",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "Apostrophe",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "The SemWare Editor",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "se",
+    "b": "Red",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "Brief",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "Epsilon",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "Pe",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "E (1970s text editor)",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "Lapis",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "LEXX",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "O26",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "STET",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "Eddie",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "Univac Text Editor",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "DEC SED",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "Apostrophe",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EVE",
+    "b": "Extensible Versatile Editor",
+    "score": 1.79,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "EVE",
+    "b": "Red",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "Brief",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "Epsilon",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "Pe",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "Lapis",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "LEXX",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "O26",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "STET",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "Eddie",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "Univac Text Editor",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "DEC SED",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "Apostrophe",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Acme",
+    "b": "Red",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EDT",
+    "b": "EDT (Digital)",
+    "score": 1.9,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "EDT",
+    "b": "EDT (Univac)",
+    "score": 1.77,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "Brief",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "Epsilon",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "Pe",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "E (1970s text editor)",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "Lapis",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "LEXX",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "O26",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "STET",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "Eddie",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "Univac Text Editor",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "DEC SED",
+    "score": 1.49,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "Apostrophe",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jed",
+    "b": "Red",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MS-DOS EDIT",
+    "b": "DR-DOS EDIT",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "Epsilon",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "Pe",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "Lapis",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "LEXX",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "O26",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "STET",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "Eddie",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "Univac Text Editor",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "Apostrophe",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brief",
+    "b": "Red",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epsilon",
+    "b": "Pe",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Epsilon",
+    "b": "Lapis",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epsilon",
+    "b": "LEXX",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epsilon",
+    "b": "O26",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epsilon",
+    "b": "STET",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epsilon",
+    "b": "Eddie",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epsilon",
+    "b": "Univac Text Editor",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epsilon",
+    "b": "Apostrophe",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epsilon",
+    "b": "Red",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "E (1970s text editor)",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "Lapis",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "LEXX",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "O26",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "STET",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "Eddie",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "Univac Text Editor",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "DEC SED",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "Apostrophe",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pe",
+    "b": "Red",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E (1970s text editor)",
+    "b": "DEC SED",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E (1970s text editor)",
+    "b": "Red",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapis",
+    "b": "LEXX",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapis",
+    "b": "O26",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapis",
+    "b": "STET",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapis",
+    "b": "Eddie",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapis",
+    "b": "Univac Text Editor",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapis",
+    "b": "Apostrophe",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapis",
+    "b": "Red",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LEXX",
+    "b": "O26",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LEXX",
+    "b": "STET",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LEXX",
+    "b": "Eddie",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LEXX",
+    "b": "Univac Text Editor",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LEXX",
+    "b": "Apostrophe",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LEXX",
+    "b": "Red",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "O26",
+    "b": "STET",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "O26",
+    "b": "Eddie",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "O26",
+    "b": "Univac Text Editor",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "O26",
+    "b": "Apostrophe",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "O26",
+    "b": "Red",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STET",
+    "b": "Eddie",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STET",
+    "b": "Univac Text Editor",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STET",
+    "b": "DEC SED",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STET",
+    "b": "Apostrophe",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STET",
+    "b": "Red",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eddie",
+    "b": "Univac Text Editor",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eddie",
+    "b": "DEC SED",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eddie",
+    "b": "Apostrophe",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eddie",
+    "b": "Red",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Univac Text Editor",
+    "b": "Apostrophe",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Univac Text Editor",
+    "b": "Red",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DEC SED",
+    "b": "Red",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apostrophe",
+    "b": "Red",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "text-editor": [
    "text editor",

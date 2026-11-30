@@ -1,0 +1,514 @@
+[
+ {
+  "name": "MOR",
+  "a": {
+   "name": "MOR",
+   "aliases": [
+    "Multipath On-demand Routing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multipath On-demand Routing (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ODR",
+  "a": {
+   "name": "ODR",
+   "aliases": [
+    "On Demand Routing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multipath On-demand Routing (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VMPS",
+  "a": {
+   "name": "VMPS",
+   "aliases": [
+    "VLAN Management Policy Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VLAN Management Policy Server (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VRR",
+  "a": {
+   "name": "VRR",
+   "aliases": [
+    "Vehicular Reactive Routing protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vehicular Reactive Routing protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BIER",
+  "a": {
+   "name": "BIER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-bier (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GFP",
+  "a": {
+   "name": "GFP",
+   "aliases": [
+    "Generic Framing Procedure"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-gfp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "APRS",
+  "a": {
+   "name": "APRS",
+   "aliases": [
+    "Automatic Packet Reporting System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-aprs (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ACN",
+  "a": {
+   "name": "ACN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-acn (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EGD",
+  "a": {
+   "name": "EGD",
+   "aliases": [
+    "Ethernet Global Data"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-egd (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ELMI",
+  "a": {
+   "name": "ELMI",
+   "aliases": [
+    "Ethernet Local Management Interface"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-elmi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FTAM",
+  "a": {
+   "name": "FTAM",
+   "aliases": [
+    "File Transfer, Access and Management"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ftam (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "COSEM",
+  "a": {
+   "name": "COSEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-cosem (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EDHOC",
+  "a": {
+   "name": "EDHOC",
+   "aliases": [
+    "Ephemeral Diffie-Hellman Over COSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-edhoc (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DECT",
+  "a": {
+   "name": "DECT",
+   "aliases": [
+    "Digital Enhanced Cordless Telecommunications"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dect (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bundle Protocol",
+  "a": {
+   "name": "Bundle Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TCP",
+  "a": null,
+  "b": {
+   "name": "TCP",
+   "aliases": [
+    "tcp"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BACnet",
+  "a": null,
+  "b": {
+   "name": "BACnet",
+   "aliases": [
+    "bacnet"
+   ],
+   "judge": "race",
+   "evidence": "data-bacnet (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Interlaken",
+  "a": null,
+  "b": {
+   "name": "Interlaken",
+   "aliases": [
+    "Interlaken (networking)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Interlaken (networking) (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cisco Discovery Protocol",
+  "a": null,
+  "b": {
+   "name": "Cisco Discovery Protocol",
+   "aliases": [
+    "cdp"
+   ],
+   "judge": "race",
+   "evidence": "packet-cdp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BFCP",
+  "a": null,
+  "b": {
+   "name": "BFCP",
+   "aliases": [
+    "bfcp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bfcp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BJNP",
+  "a": null,
+  "b": {
+   "name": "BJNP",
+   "aliases": [
+    "bjnp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bjnp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AOE",
+  "a": null,
+  "b": {
+   "name": "AOE",
+   "aliases": [
+    "aoe",
+    "ATA over Ethernet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-aoe (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AgentX",
+  "a": null,
+  "b": {
+   "name": "AgentX",
+   "aliases": [
+    "agentx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-agentx (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AMT",
+  "a": null,
+  "b": {
+   "name": "AMT",
+   "aliases": [
+    "amt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-amt (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ANCP",
+  "a": null,
+  "b": {
+   "name": "ANCP",
+   "aliases": [
+    "ancp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ancp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ASAP",
+  "a": null,
+  "b": {
+   "name": "ASAP",
+   "aliases": [
+    "asap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-asap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ENRP",
+  "a": null,
+  "b": {
+   "name": "ENRP",
+   "aliases": [
+    "enrp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-asap+enrp-common (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BPv6",
+  "a": null,
+  "b": {
+   "name": "BPv6",
+   "aliases": [
+    "bpv6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bpv6 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BPv7",
+  "a": null,
+  "b": {
+   "name": "BPv7",
+   "aliases": [
+    "bpv7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bpv7 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bitcoin",
+  "a": null,
+  "b": {
+   "name": "Bitcoin",
+   "aliases": [
+    "bitcoin"
+   ],
+   "judge": "race",
+   "evidence": "packet-bitcoin (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DPNSS",
+  "a": null,
+  "b": {
+   "name": "DPNSS",
+   "aliases": [
+    "dpnss"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dpnss (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FLIP",
+  "a": null,
+  "b": {
+   "name": "FLIP",
+   "aliases": [
+    "flip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-flip (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GUE",
+  "a": null,
+  "b": {
+   "name": "GUE",
+   "aliases": [
+    "gue",
+    "Generic UDP Encapsulation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-gue (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GVCP",
+  "a": null,
+  "b": {
+   "name": "GVCP",
+   "aliases": [
+    "gvcp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-gvcp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GVSP",
+  "a": null,
+  "b": {
+   "name": "GVSP",
+   "aliases": [
+    "gvsp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-gvsp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hpfeeds",
+  "a": null,
+  "b": {
+   "name": "hpfeeds",
+   "aliases": [
+    "hpfeeds"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-hpfeeds (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IEEE 802.1ah",
+  "a": null,
+  "b": {
+   "name": "IEEE 802.1ah",
+   "aliases": [
+    "ieee8021ah"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ieee8021ah (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IEEE 802.1CB",
+  "a": null,
+  "b": {
+   "name": "IEEE 802.1CB",
+   "aliases": [
+    "ieee8021cb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ieee8021cb (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Git",
+  "a": null,
+  "b": {
+   "name": "Git",
+   "aliases": [
+    "git"
+   ],
+   "judge": "race",
+   "evidence": "packet-git (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gobbled",
+  "a": null,
+  "b": {
+   "name": "Gobbled",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

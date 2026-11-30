@@ -1,75 +1,514 @@
 {
-  "text-editor": [
-    {"name": "vim", "aliases": [], "judge": "off-by-one", "evidence": "vim", "why": "ubiquitous modal terminal text editor"},
-    {"name": "emacs", "aliases": [], "judge": "off-by-one", "evidence": "emacs", "why": "classic extensible Lisp-based text editor"},
-    {"name": "neovim", "aliases": ["nvim"], "judge": "off-by-one", "evidence": "neovim", "why": "widely used modern fork of vim"},
-    {"name": "VS Code", "aliases": ["vscode", "Visual Studio Code"], "judge": "off-by-one", "evidence": "vscode", "why": "dominant GUI code and text editor"},
-    {"name": "Sublime Text", "aliases": ["sublime"], "judge": "off-by-one", "evidence": "sublime", "why": "well-known fast GUI text editor"},
-    {"name": "nano", "aliases": ["GNU nano"], "judge": "off-by-one", "evidence": "nano", "why": "default beginner-friendly terminal editor"},
-    {"name": "vi", "aliases": [], "judge": "off-by-one", "evidence": "2bsd-vi", "why": "classic POSIX and BSD visual editor"},
-    {"name": "Helix", "aliases": [], "judge": "npe", "evidence": "helix", "why": "popular Rust-based modal text editor"},
-    {"name": "Zed", "aliases": [], "judge": "npe", "evidence": "zed", "why": "modern GPU-accelerated collaborative text editor"},
-    {"name": "micro", "aliases": [], "judge": "npe", "evidence": "micro", "why": "modern terminal text editor with standard keybindings"},
-    {"name": "gedit", "aliases": [], "judge": "npe", "evidence": "gedit", "why": "classic GNOME GUI text editor"},
-    {"name": "Kate", "aliases": [], "judge": "npe", "evidence": "kate", "why": "KDE advanced text editor"},
-    {"name": "pico", "aliases": [], "judge": "npe", "evidence": "pico-alpine", "why": "classic Pine/Alpine terminal text editor"},
-    {"name": "GNOME Text Editor", "aliases": [], "judge": "npe", "evidence": "gnome-text-editor", "why": "modern default GNOME text editor"},
-    {"name": "MS-DOS Editor", "aliases": ["microsoft-edit"], "judge": "npe", "evidence": "microsoft-edit", "why": "classic Microsoft console text editor"},
-    {"name": "Kakoune", "aliases": [], "judge": "leak", "evidence": "kakoune", "why": "selection-first modal terminal editor"},
-    {"name": "JOE", "aliases": ["Joe's Own Editor"], "judge": "leak", "evidence": "joe", "why": "classic WordStar-style Unix terminal editor"},
-    {"name": "jed", "aliases": [], "judge": "leak", "evidence": "jed", "why": "S-Lang extensible terminal text editor"},
-    {"name": "TECO", "aliases": [], "judge": "leak", "evidence": "teco", "why": "historic tape editor and corrector"},
-    {"name": "Mousepad", "aliases": [], "judge": "leak", "evidence": "mousepad", "why": "Xfce lightweight GUI text editor"},
-    {"name": "Leafpad", "aliases": [], "judge": "leak", "evidence": "leafpad", "why": "lightweight GTK+ text editor"},
-    {"name": "Pluma", "aliases": [], "judge": "leak", "evidence": "pluma", "why": "MATE desktop text editor"},
-    {"name": "Xed", "aliases": [], "judge": "leak", "evidence": "xed", "why": "Linux Mint default text editor"},
-    {"name": "NEdit", "aliases": [], "judge": "leak", "evidence": "nedit", "why": "classic Motif X11 text editor"},
-    {"name": "jEdit", "aliases": [], "judge": "leak", "evidence": "jedit", "why": "Java-based programmer's text editor"},
-    {"name": "SciTE", "aliases": [], "judge": "leak", "evidence": "scite", "why": "Scintilla-based lightweight text editor"},
-    {"name": "Lapce", "aliases": [], "judge": "leak", "evidence": "lapce", "why": "Rust-based GUI code and text editor"},
-    {"name": "Komodo Edit", "aliases": [], "judge": "leak", "evidence": "komodo-edit", "why": "open-source ActiveState text editor"},
-    {"name": "nvi", "aliases": ["nvi2"], "judge": "leak", "evidence": "nvi2", "why": "BSD bug-for-bug compatible vi implementation"},
-    {"name": "JOVE", "aliases": ["Jonathan's Own Version of Emacs"], "judge": "race", "evidence": "jove", "why": "lightweight Emacs-like terminal editor"},
-    {"name": "sam", "aliases": [], "judge": "race", "evidence": "sam", "why": "Rob Pike's Plan 9 structural text editor"},
-    {"name": "FeatherPad", "aliases": [], "judge": "race", "evidence": "featherpad", "why": "lightweight Qt plain-text editor"},
-    {"name": "Textadept", "aliases": [], "judge": "race", "evidence": "textadept", "why": "Lua-extensible minimalist text editor"},
-    {"name": "Lite XL", "aliases": ["lite"], "judge": "race", "evidence": "lite-xl", "why": "lightweight Lua-based GUI text editor"},
-    {"name": "CudaText", "aliases": [], "judge": "race", "evidence": "cudatext", "why": "cross-platform Lazarus-built text editor"},
-    {"name": "NotepadNext", "aliases": [], "judge": "race", "evidence": "notepadnext", "why": "cross-platform reimplementation of Notepad++"},
-    {"name": "amp", "aliases": [], "judge": "race", "evidence": "amp", "why": "Rust terminal text editor inspired by vim"},
-    {"name": "vis", "aliases": [], "judge": "race", "evidence": "vis", "why": "vim-like editor with sam structural regexes"},
-    {"name": "vile", "aliases": ["xvile"], "judge": "race", "evidence": "vile", "why": "vi-like Emacs hybrid text editor"},
-    {"name": "mg", "aliases": ["MicroGnuEmacs"], "judge": "race", "evidence": "mg", "why": "OpenBSD tiny Emacs-like editor"},
-    {"name": "MicroEMACS", "aliases": ["uemacs"], "judge": "race", "evidence": "uemacs", "why": "classic small Emacs-like editor"},
-    {"name": "Zile", "aliases": [], "judge": "race", "evidence": "zile", "why": "lightweight GNU Emacs clone"},
-    {"name": "ne", "aliases": ["nice editor"], "judge": "race", "evidence": "ne", "why": "POSIX terminal editor with intuitive menus"},
-    {"name": "Vigor", "aliases": [], "judge": "race", "evidence": "vigor", "why": "parody vi clone featuring Clippy"},
-    {"name": "Gobby", "aliases": [], "judge": "race", "evidence": "gobby", "why": "collaborative plain-text editor"},
-    {"name": "Pragtical", "aliases": [], "judge": "heisenbug", "evidence": "pragtical", "why": "fork of Lite XL text editor"},
-    {"name": "dte", "aliases": [], "judge": "heisenbug", "evidence": "dte", "why": "small console text editor in C"},
-    {"name": "kibi", "aliases": [], "judge": "heisenbug", "evidence": "kibi", "why": "tiny Rust text editor under 1024 lines"},
-    {"name": "mle", "aliases": [], "judge": "heisenbug", "evidence": "mle", "why": "flexible terminal text editor in C"},
-    {"name": "ox", "aliases": [], "judge": "heisenbug", "evidence": "ox", "why": "independent Rust terminal text editor"},
-    {"name": "e3", "aliases": [], "judge": "heisenbug", "evidence": "e3", "why": "tiny assembly-language multi-mode text editor"},
-    {"name": "le", "aliases": [], "judge": "heisenbug", "evidence": "le", "why": "Norton-Editor-inspired Unix text editor"},
-    {"name": "mined", "aliases": [], "judge": "heisenbug", "evidence": "mined", "why": "Unicode-capable terminal text editor"},
-    {"name": "THE", "aliases": ["The Hessling Editor"], "judge": "heisenbug", "evidence": "the", "why": "XEDIT/KEDIT-style full-screen text editor"},
-    {"name": "Yudit", "aliases": [], "judge": "heisenbug", "evidence": "yudit", "why": "Unicode X11 plain-text editor"},
-    {"name": "Cooledit", "aliases": [], "judge": "heisenbug", "evidence": "cooledit", "why": "full-featured X11 plain-text editor"},
-    {"name": "Diakonos", "aliases": [], "judge": "heisenbug", "evidence": "diakonos", "why": "Ruby-based customizable console text editor"},
-    {"name": "xcoral", "aliases": [], "judge": "heisenbug", "evidence": "xcoral", "why": "multi-window X11 mouse-based text editor"},
-    {"name": "SciTECO", "aliases": [], "judge": "heisenbug", "evidence": "sciteco", "why": "Scintilla-based interactive TECO editor"},
-    {"name": "ved", "aliases": [], "judge": "heisenbug", "evidence": "ved", "why": "Schily fast screen-oriented text editor"},
-    {"name": "se", "aliases": ["screen editor"], "judge": "heisenbug", "evidence": "se", "why": "Software Tools screen-oriented text editor"}
-  ],
-  "womm_candidates": [
-    "Kakoune",
-    "TECO",
-    "sam"
-  ],
-  "bitflip_candidates": [
-    "Vigor",
-    "SciTECO",
-    "e3"
-  ]
+ "text-editor": [
+  {
+   "name": "GNU Emacs",
+   "aliases": [
+    "emacs-devel"
+   ],
+   "judge": "off-by-one",
+   "evidence": "emacs-devel (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "Vim",
+   "aliases": [
+    "vim-classic"
+   ],
+   "judge": "off-by-one",
+   "evidence": "py-vim-bridge (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "vi",
+   "aliases": [
+    "2bsd-vi"
+   ],
+   "judge": "npe",
+   "evidence": "2bsd-vi (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "nvi",
+   "aliases": [
+    "nvi-m17n"
+   ],
+   "judge": "leak",
+   "evidence": "nvi-m17n (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "ex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ex (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Elvis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elvis (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "vile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vile (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Notepad",
+   "aliases": [
+    "Microsoft Notepad"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Notepad+ (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Notepad++",
+   "aliases": [
+    "Notepad+"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Notepad+ (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Sublime Text",
+   "aliases": [
+    "linux-sublime-text4",
+    "linux-sublime3"
+   ],
+   "judge": "off-by-one",
+   "evidence": "linux-sublime-text4 (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "Atom",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Atom (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Zed",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zed (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Kate",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Kate (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "nano",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Nano (text editor) (refs/wikipedia-lists/Comparison_of_text_editors.links.txt (registry lines))"
+  },
+  {
+   "name": "ed",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ed (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Mousepad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mousepad (software) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "jed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JED (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "TECO",
+   "aliases": [
+    "Text Editor and Corrector"
+   ],
+   "judge": "leak",
+   "evidence": "TECO (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Pico",
+   "aliases": [
+    "pico-alpine"
+   ],
+   "judge": "leak",
+   "evidence": "pico-alpine (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "Pluma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pluma-plugins (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "MS-DOS EDIT",
+   "aliases": [
+    "EDIT (MS-DOS)"
+   ],
+   "judge": "leak",
+   "evidence": "EDIT (MS-DOS) (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  {
+   "name": "DR-DOS EDIT",
+   "aliases": [
+    "EDIT (DR-DOS)",
+    "EDITOR (DR-DOS)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EDIT (DR-DOS) (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  {
+   "name": "Acme",
+   "aliases": [
+    "Acme (Plan 9)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Acme (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "sam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sam (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Stevie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stevie (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Brief",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brief (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Epsilon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Epsilon (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "QED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QED (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Bluefish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bluefish (software) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Brackets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brackets (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Light Table",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Light Table (software) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Wily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wily (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Mined",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mined (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Ne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "libreoffice-ne (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "Se",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Se (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Pe",
+   "aliases": [
+    "Personal Editor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pe (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "The SemWare Editor",
+   "aliases": [
+    "TSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The SemWare Editor (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "EINE",
+   "aliases": [
+    "ZWEI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EINE and ZWEI (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "EDT (Digital)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EDT (Digital) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "EDT (Univac)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EDT (Univac) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "E (1970s text editor)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E (1970s text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "E (PC DOS)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E (PC DOS) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "EVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EVE (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Hemlock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hemlock (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Lapis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lapis (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "LEXX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LEXX (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "LE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LE (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "O26",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "O26 (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "STET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STET (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Sakura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sakura (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "SETEDIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SETEDIT (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "TEA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TEA (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "PolyEdit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PolyEdit (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Tex-Edit Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tex-Edit Plus (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Xeditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xeditor (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Eddie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eddie (text editor) (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  {
+   "name": "EDIX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EDIX (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  {
+   "name": "ED (CP/M)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ED (CP/M) (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  {
+   "name": "Univac Text Editor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Univac Text Editor (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "QUED/M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUED/M (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "KEDIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KEDIT (refs/wikipedia-lists/Comparison_of_text_editors.links.txt (registry lines))"
+  },
+  {
+   "name": "mcedit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mcedit (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  {
+   "name": "Edinburgh Compatible Context Editor",
+   "aliases": [
+    "ecce"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ecce (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "DEC SED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DEC SED (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Freemacs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Freemacs (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Scribes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scribes (software) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "MarkEdit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MarkEdit (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Apostrophe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apostrophe (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  {
+   "name": "Xedit",
+   "aliases": [
+    "X11 Xedit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "X11 Xedit (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  {
+   "name": "Fresh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fresh (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "FXite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fxite (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "HTE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hte (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "GoMate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gomate (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "EncryptPad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "encryptpad (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "Aewan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "aewan (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "Cream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cream (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "CPEditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cpeditor (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "elementary Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "elementary-code (freebsd/freebsd-ports/editors (dir names))"
+  },
+  {
+   "name": "DeforaOS Editor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "deforaos-editor (freebsd/freebsd-ports/editors (dir names))"
+  }
+ ]
 }

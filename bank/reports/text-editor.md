@@ -6,159 +6,80 @@ Counts only rows that also mention: text editor, editor.
 
 ## text-editor
 
-64 candidates; 44 with no evidence.
+51 candidates; 45 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| THE ⚠ counts said off-by-one | 41 | 4768 | 1528 | 1.00 | heisenbug | judge (override) | heisenbug | — |
-| se ⚠ counts said npe | 12 | 6 | 6 | 0.83 | heisenbug | judge (override) | heisenbug | — |
-| mined ⚠ counts said npe | 0 | 31 | 24 | 0.80 | heisenbug | judge (override) | heisenbug | — |
-| vis ⚠ counts said npe | 6 | 10 | 2 | 0.75 | race | judge (override) | race | — |
-| vi | 6 | 10 | 2 | 0.75 | npe | counts | off-by-one | — |
-| emacs | 8 | 4 | 5 | 0.75 | off-by-one | judge | off-by-one | — |
-| micro | 0 | 7 | 8 | 0.69 | npe | judge | npe | — |
-| vim | 3 | 4 | 4 | 0.65 | off-by-one | judge | off-by-one | — |
-| le | 8 | 4 | 2 | 0.64 | heisenbug | judge | heisenbug | — |
-| nano | 0 | 2 | 12 | 0.58 | npe | counts | off-by-one | — |
-| VS Code ⚠ counts said leak | 2 | 0 | 12 | 0.50 | off-by-one | judge (override) | off-by-one | — |
-| sam | 0 | 3 | 4 | 0.48 | race | judge | race | — |
-| amp | 0 | 4 | 2 | 0.44 | race | judge | race | — |
-| gedit | 0 | 0 | 7 | 0.32 | npe | judge | npe | — |
-| jEdit | 0 | 0 | 6 | 0.30 | leak | judge | leak | — |
-| Sublime Text | 2 | 0 | 1 | 0.21 | off-by-one | judge | off-by-one | — |
-| Helix | 2 | 0 | 1 | 0.21 | womm | pin | npe | — |
-| Kate | 0 | 2 | 0 | 0.18 | npe | judge | npe | — |
-| JOE | 6 | 0 | 0 | 0.18 | leak | judge | leak | — |
-| NEdit | 0 | 1 | 0 | 0.12 | leak | judge | leak | — |
-| Zed | 0 | 1 | 0 | 0.12 | npe | judge | npe | — |
-| ne | 0 | 0 | 1 | 0.11 | race | judge | race | — |
-| Vigor | 0 | 0 | 1 | 0.11 | race | judge | race | — |
-| neovim ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
-| pico ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| GNOME Text Editor ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| MS-DOS Editor ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| JOVE ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| FeatherPad ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Textadept ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Lite XL ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| CudaText ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| NotepadNext ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| vile ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| mg ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| MicroEMACS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Zile ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Gobby ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Pragtical ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| dte ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| kibi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Yudit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Diakonos ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SciTECO | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
-| Kakoune | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
-| jed ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| TECO ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Mousepad ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Leafpad ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Pluma ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Xed ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| SciTE ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Lapce ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Komodo Edit ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| nvi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| mle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ox ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| e3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Cooledit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| xcoral ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ved ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| retext ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ghostwriter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| orbiton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Brief ⚠ counts said npe | 0 | 5 | 12 | 0.80 | race | judge (override) | race | — |
+| Fresh | 0 | 2 | 7 | 0.80 | heisenbug | judge | heisenbug | — |
+| Red | 0 | 1 | 2 | 0.65 | heisenbug | judge | heisenbug | — |
+| Pe | 1 | 1 | 1 | 0.50 | heisenbug | judge | heisenbug | — |
+| Eddie | 0 | 3 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| Epsilon | 0 | 0 | 1 | 0.25 | race | judge | race | — |
+| LEXX | 0 | 1 | 0 | 0.25 | heisenbug | judge | heisenbug | — |
+| DR-DOS EDIT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Light Table ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| E (1970s text editor) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lapis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| O26 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| STET ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SETEDIT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PolyEdit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EDIX ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Univac Text Editor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edinburgh Compatible Context Editor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DEC SED ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Freemacs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MarkEdit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Apostrophe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FXite ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HTE ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EncryptPad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| elementary Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DeforaOS Editor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| The SemWare Editor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EDT (Univac) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| E (PC DOS) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ED (CP/M) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| QUED/M ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| KEDIT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| mcedit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GoMate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aewan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MINCE ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MoonEdit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WinEdt ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TED Notepad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Source Program Maintenance Online II ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| bvi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| aee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tex-Edit Plus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Xeditor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cream ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CPEditor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Xerlin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jedit X ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| e93 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ecrire ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): VS Code (counts said leak, now off-by-one), vis (counts said npe, now race), mined (counts said npe, now heisenbug), THE (counts said off-by-one, now heisenbug), se (counts said npe, now heisenbug)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Brief (counts said npe, now race)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: acme, alpha, alphatk, amp, aquamacs, atom, bbedit, bluefish, brackets, context, cooledit, coteditor, crimson editor, cudatext, cygnused, deepin-editor, diakonos, dte, e3, ed, editpad, editplus, editra, edlin, edt, ee, efte, eine, elvis, emacs, emeditor, enki, eve, ex, featherpad, fte, geany, gedit, ghostwriter, gnome text editor, gnu moe, gobby, gosling emacs, gphpedit, helix, hemlock, jed, jedit, jedit ω, joe, jove, juffed, jupp, kakoune, kate, kibi, kilo, komodo edit, kwrite, l3afpad, language-sensitive editor, lapce, le, leafpad, levee, lite xl, macvim, meadow, metapad, mg, micro, microemacs, mined, mle, mousepad, ms-dos editor, multi-edit, multics emacs, nano, ne, neatvi, nedit, neovim, notepad, notepad++, notepadnext, notepadqq, notetab, nvi, orbiton, ox, panic nova, phoenix code, pico, pluma, pragtical, programmer's file editor, programmer's notepad, pspad, pulsar, qed, qemacs, retext, rj texted, sakura editor, sam, scite, sciteco, scribes, se, simpletext, slickedit, smultron, spfpc, stevie, subethaedit, sublime text, tea, teachtext, teco, textadept, textedit, textmate, textpad, textwrangler, the, tilde, ultraedit, ved, vedit, vi, vigor, vile, vim, vimr, vis, vs code, vz editor, wily, xcoral, xed, xedit, xemacs, xnedit, yi, yudit, zed, zile, zmacs, zwei
 
+## Re-source report
 
-## Precision sample
+2026-11-30 16:00 UTC, scripts/bank/resource.py (pipeline v1, 567a81a). Everything added is `(auto)`: skim it, flagged lines first.
 
-18/20 sampled answers are members (90%); 14/20 also have an acceptable tier. Not members: ox (Unsure a Unix editor named 'ox' exists in any source; too uncertain to keep. Tier would fit an obscure entry if it were real.), ved (Unsure a text editor named 'ved' exists in any source; too uncertain to keep.).
+- Answers: 150 -> 201 (51 added). Scope: existing.
+- Head recall (probe of 58): 56 -> 57 playable. Still missed (no source names them; add by hand if they belong): SOS.
+- Precision on added answers: 10/10 members.
+- Sources added to the plan: Category:Text editors, refs/wikipedia-lists/Comparison_of_text_editors.links.txt, refs/wikipedia-lists/List_of_text_editors.links.txt; scope Main sources written: freebsd/freebsd-ports/editors, Text editors, List of text editors, Comparison of text editors, NixOS/nixpkgs/pkgs/applications/editors.
+- Cost: 7 calls, 46,435 tokens in, 54,995 out; 186 s wall (memory 34s, sources 5s, pipeline 109s, names 26s, precision 12s).
 
-## Pipeline report
+### Added, by tier
 
-Generated 2026-11-27 19:06 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-Needs a human look:
-- scripts/bank/plans/text-editor.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (SciTECO; Kakoune, Helix): the owner vets them
-- scripts/bank/obvious-draft/text-editor.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| obvious coverage | PASS | 32/32 obvious answers accepted |
-| duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | PASS | 54/76 answers have a verified link (71%); prompt link yes |
-| precision | PASS | 18/20 sampled answers are members (90%), 14/20 with acceptable tier |
-| answer count | PASS | 76 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 8 | 8 |
-| Works on my machine | 2 | 0 |
-| Null pointer exception | 18 | 18 |
-| Memory leak | 13 | 13 |
-| Race condition | 16 | 16 |
-| Heisenbug | 18 | 18 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 1.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
-## text-editor
-_Name a text editor_
-
-Works on my machine:
-- [ ] Kakoune
-- [ ] TECO
-- [ ] sam
-- [ ] kakoune
-- [ ] helix
-- [ ] other: 
-
-Bit Flip:
-- [ ] Vigor
-- [ ] SciTECO
-- [ ] e3
-- [ ] teco
-- [ ] jove
-- [ ] yudit
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 9 |
-| harvest | done | 4 |
-| filter | done | 63 |
-| compare | done | 0 |
-| escalate | done | 34 |
-| merge | done | 8 |
-| obvious | done | 19 |
-| dupes | done | 0 |
-| links | done | 35 |
-| precision | done | 21 |
-| report | running |  |
+- **Memory leak** (2): Brief, Light Table
+- **Race condition** (5): Epsilon, KEDIT, mcedit, TED Notepad, The SemWare Editor
+- **Heisenbug** (44): Red, Tex-Edit Plus, WinEdt, DR-DOS EDIT, Pe, E (1970s text editor), Lapis, LEXX, O26, STET, SETEDIT, PolyEdit, Eddie, EDIX, Univac Text Editor, Edinburgh Compatible Context Editor, DEC SED, Freemacs, MarkEdit, Apostrophe, Fresh, FXite, HTE, EncryptPad, elementary Code, DeforaOS Editor, EDT (Univac), E (PC DOS), ED (CP/M), QUED/M, GoMate, Aewan, MINCE, MoonEdit, Source Program Maintenance Online II, bvi, aee, Xeditor, Cream, CPEditor, Xerlin, Jedit X, e93, ecrire

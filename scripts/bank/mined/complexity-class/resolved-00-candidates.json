@@ -1,0 +1,33 @@
+{
+ "complexity-class": [
+  {
+   "name": "CC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Single pass; abbreviation ambiguous, unverified"
+  },
+  {
+   "name": "Delta_2P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "P^NP, relativized class in Zoo"
+  },
+  {
+   "name": "MIP",
+   "aliases": [
+    "multi-prover interactive proof"
+   ],
+   "judge": "npe",
+   "why": "Named interactive proof class, IP-like"
+  },
+  {
+   "name": "PH",
+   "aliases": [
+    "polynomial-time hierarchy"
+   ],
+   "judge": "heisenbug",
+   "why": "Named hierarchy in Zoo listing"
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "subkinds": [
+  {
+   "name": "deterministic time and space",
+   "answers": [
+    {
+     "name": "P",
+     "aliases": [
+      "PTIME",
+      "P-time",
+      "Polynomial time"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PSPACE",
+     "aliases": [
+      "POLYSPACE",
+      "Polynomial space"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "EXP",
+     "aliases": [
+      "EXPTIME",
+      "Exponential time"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "L",
+     "aliases": [
+      "LOGSPACE",
+      "LOG SPACE"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "E",
+     "aliases": [
+      "ETIME",
+      "E-time"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EXPSPACE",
+     "aliases": [
+      "EXP SPACE",
+      "Exponential space"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LINSPACE",
+     "aliases": [
+      "DSPACE(n)",
+      "Linear space"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DTIME(n log n)",
+     "aliases": [
+      "DTIME(n*log n)",
+      "DTIME(nlogn)"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "path": "data/classes.txt",
+     "why": "Zoo class lines enumerate the deterministic time and space classes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists",
+     "path": "List_of_complexity_classes.json",
+     "why": "Wikipedia list of complexity classes includes the deterministic hierarchy"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Complexity classes",
+     "why": "Wikipedia category of named complexity classes"
+    }
+   ]
+  },
+  {
+   "name": "nondeterministic and alternating",
+   "answers": [
+    {
+     "name": "NP",
+     "aliases": [
+      "NPTIME",
+      "Nondeterministic polynomial time"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "coNP",
+     "aliases": [
+      "co-NP",
+      "CONP"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NL",
+     "aliases": [
+      "NLOGSPACE",
+      "Nondeterministic log space"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NEXP",
+     "aliases": [
+      "NEXPTIME",
+      "Nondeterministic exponential time"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NPSPACE",
+     "aliases": [
+      "Nondeterministic polynomial space"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PH",
+     "aliases": [
+      "Polynomial hierarchy",
+      "POLYNOMIAL HIERARCHY"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Σ₂P",
+     "aliases": [
+      "Sigma2P",
+      "SIGMA2P",
+      "Σ2P"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Π₂P",
+     "aliases": [
+      "Pi2P",
+      "PI2P",
+      "Π2P"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AC",
+     "aliases": [
+      "AC class",
+      "Alternating circuit class"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ATIME",
+     "aliases": [
+      "Alternating time",
+      "ALTIME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UP",
+     "aliases": [
+      "Unambiguous polynomial time",
+      "Unambiguous NP"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "path": "data/classes.txt",
+     "why": "Zoo class lines enumerate the nondeterministic and alternating classes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists",
+     "path": "List_of_complexity_classes.json",
+     "why": "Wikipedia list of complexity classes includes the polynomial hierarchy and nondeterministic classes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Complexity classes",
+     "why": "Wikipedia category of named complexity classes"
+    }
+   ]
+  },
+  {
+   "name": "probabilistic",
+   "answers": [
+    {
+     "name": "BPP",
+     "aliases": [
+      "Bounded-error probabilistic polynomial time",
+      "BPTIME"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IP",
+     "aliases": [
+      "Interactive polynomial time",
+      "Interactive proofs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AM",
+     "aliases": [
+      "Arthur-Merlin",
+      "Arthur Merlin"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MA",
+     "aliases": [
+      "Merlin-Arthur",
+      "Merlin Arthur"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RP",
+     "aliases": [
+      "Randomized polynomial time",
+      "Random P"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "coRP",
+     "aliases": [
+      "co-RP",
+      "CORP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZPP",
+     "aliases": [
+      "Zero-error probabilistic polynomial time",
+      "Zero error"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PP",
+     "aliases": [
+      "Probabilistic polynomial time",
+      "Probabilistic P"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BPL",
+     "aliases": [
+      "Bounded-error probabilistic log space",
+      "BPLOGSPACE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MIP",
+     "aliases": [
+      "Multiprover interactive proofs",
+      "Multi-prover interactive"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "path": "data/classes.txt",
+     "why": "Zoo class lines enumerate the probabilistic classes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists",
+     "path": "List_of_complexity_classes.json",
+     "why": "Wikipedia list of complexity classes includes the randomized and interactive classes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Complexity classes",
+     "why": "Wikipedia category of named complexity classes"
+    }
+   ]
+  },
+  {
+   "name": "nonuniform and advice",
+   "answers": [
+    {
+     "name": "P/poly",
+     "aliases": [
+      "P/POLY",
+      "Polynomial advice"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NC",
+     "aliases": [
+      "Nick's class",
+      "NICK'S CLASS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AC0",
+     "aliases": [
+      "AC^0",
+      "Constant-depth circuits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TC0",
+     "aliases": [
+      "TC^0",
+      "Threshold circuits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SIZE(n²)",
+     "aliases": [
+      "SIZE(n^2)",
+      "SIZE(n2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NP/poly",
+     "aliases": [
+      "NP/POLY",
+      "NP with advice"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "P/log",
+     "aliases": [
+      "P/LOG",
+      "Logarithmic advice"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NC1",
+     "aliases": [
+      "NC^1",
+      "NC-one"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BQP/qpoly",
+     "aliases": [
+      "BQP/QPOLY",
+      "Quantum polynomial advice"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "path": "data/classes.txt",
+     "why": "Zoo class lines enumerate the nonuniform and advice classes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists",
+     "path": "List_of_complexity_classes.json",
+     "why": "Wikipedia list of complexity classes includes the circuit and advice classes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Complexity classes",
+     "why": "Wikipedia category of named complexity classes"
+    }
+   ]
+  },
+  {
+   "name": "quantum",
+   "answers": [
+    {
+     "name": "BQP",
+     "aliases": [
+      "Bounded-error quantum polynomial time",
+      "Quantum P"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "QMA",
+     "aliases": [
+      "Quantum Merlin-Arthur",
+      "Quantum MA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "QMA(2)",
+     "aliases": [
+      "QMA2",
+      "Two-prover QMA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QIP",
+     "aliases": [
+      "Quantum interactive proofs",
+      "QIP class"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MIP*",
+     "aliases": [
+      "MIP star",
+      "Multiprover interactive proofs with entanglement"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QCMA",
+     "aliases": [
+      "Quantum-classical Merlin-Arthur",
+      "QCMA class"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BQNC",
+     "aliases": [
+      "Bounded-error quantum NC",
+      "BQNC class"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EQP",
+     "aliases": [
+      "Exact quantum polynomial time",
+      "Exact quantum P"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "path": "data/classes.txt",
+     "why": "Zoo class lines enumerate the quantum classes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists",
+     "path": "List_of_complexity_classes.json",
+     "why": "Wikipedia list of complexity classes includes the quantum classes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Complexity classes",
+     "why": "Wikipedia category of named complexity classes"
+    }
+   ]
+  },
+  {
+   "name": "oracle-relative and special",
+   "answers": [
+    {
+     "name": "P^NP",
+     "aliases": [
+      "Delta2P",
+      "Δ2P",
+      "P with NP oracle"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RP^NP",
+     "aliases": [
+      "RP with NP oracle",
+      "RP relative to NP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "A_0PP",
+     "aliases": [
+      "A0PP",
+      "A_0 PP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PromiseBPP",
+     "aliases": [
+      "Promise BPP",
+      "PROMISE-BPP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PromiseBQP",
+     "aliases": [
+      "Promise BQP",
+      "PROMISE-BQP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PromiseQMA",
+     "aliases": [
+      "Promise QMA",
+      "PROMISE-QMA"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/complexity-zoology",
+     "path": "data/classes.txt",
+     "why": "Zoo class lines enumerate the oracle-relative and promise classes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists",
+     "path": "List_of_complexity_classes.json",
+     "why": "Wikipedia list of complexity classes includes the relativized classes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Complexity classes",
+     "why": "Wikipedia category of named complexity classes"
+    }
+   ]
+  }
+ ]
+}

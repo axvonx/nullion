@@ -1,75 +1,49 @@
 # Source audit: lock (Name a type of lock)
 
-Status approved, 108 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 108 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## Spinlocks and atomic-primitive locks · ~13 in bank · 6 verified missing
+## spin locks · ~6 in bank · 0 verified missing
 
-Missing: compare-and-swap lock, load-linked/store-conditional lock, hardware lock elision, speculative lock elision, transactional lock elision, pthread spinlock
+- ✗ local `src/linux/kernel/locking`: no such path under ~/nullion-corpora
+- ~ wiki `Category:Synchronization`: 313 entries, 11 already in the bank, 302 new, 4% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: ACID, ALS162 time signal, AMD PowerTune, ActiveSync, Advanced Synchronization Facility, Allouis longwave transmitter, Anisochronous, Anthorn Radio Station, Aqualillies, Armenian Synchronized Swimming Federation
 
-- ✓ github `torvalds/linux kernel/locking`: 32 entries, 12 already in the bank, 20 new. New: irqflag debug, lock events, lock events, lock events list, lockdep, lockdep internals, lockdep proc, lockdep states, locktorture, mcs spinlock
-- ✓ local `kernel/linux-src/kernel/locking`: 21 entries, 9 already in the bank, 12 new. New: lock events, spinlock debug, test ww mutex, rtmutex api, irqflag debug, rwbase rt, locktorture, ww rt mutex, lockdep, lockdep proc
+## blocking mutexes and semaphores · ~8 in bank · 0 verified missing
 
-## Database concurrency-control protocols · ~3 in bank · 6 verified missing
+- ✗ local `src/linux/kernel/locking`: no such path under ~/nullion-corpora
+- ✓ local `refs/wikipedia-lists/Lock_(computer_science).json`: 188 entries, 12 already in the bank, 176 new, 6% of it already in the tiers. New: Lock, Barrier, .NET, Abstract factory pattern, Action–domain–responder, Active object, Active record pattern, Ada, Adapter pattern, Anti pattern
 
-Missing: strict two-phase locking, rigorous two-phase locking, conservative two-phase locking, wait-die scheme, wound-wait scheme, multiversion two-phase locking
+## reader-writer and read-mostly schemes · ~7 in bank · 0 verified missing
 
-- ✓ url `https://en.wikipedia.org/wiki/Two-phase_locking`: HTTP 200, 93360 bytes, naming 3 of the missing (strict two-phase locking, rigorous two-phase locking, conservative two-phase locking): needs fetching (fetch-references.py) and an extract
-- ~ github `postgres/postgres src/backend/storage/lmgr`: 14 entries, 2 already in the bank, 12 new (shares almost nothing with the bank: probably not a list of this category). New: .gitignore, README, README SSI, README.barrier, condition variable, deadlock, generate lwlocknames, lmgr, lock, meson
+- ✗ local `src/linux/kernel/locking`: no such path under ~/nullion-corpora
+- ✓ wiki `Category:Concurrency control`: 175 entries, 16 already in the bank, 159 new, 9% of it already in the tiers. New: ACID, Advanced Synchronization Facility, Array Based Queuing Locks, Asynchronous I/O, Atomic commit, Atomic semantics, Atomicity, Banker's algorithm, Barrier, Big data
 
-## Software-only mutual exclusion algorithms · ~4 in bank · 5 verified missing
+## software-only mutual exclusion · ~4 in bank · 0 verified missing
 
-Missing: Lamport's fast mutex algorithm, Szymanski's algorithm, Burns's algorithm, Kessels's algorithm, tournament lock
+- ✓ local `refs/wikipedia-lists/Lock_(computer_science).json`: 188 entries, 12 already in the bank, 176 new, 6% of it already in the tiers. New: Lock, Barrier, .NET, Abstract factory pattern, Action–domain–responder, Active object, Active record pattern, Ada, Adapter pattern, Anti pattern
+- ✓ wiki `Category:Concurrency control`: 175 entries, 16 already in the bank, 159 new, 9% of it already in the tiers. New: ACID, Advanced Synchronization Facility, Array Based Queuing Locks, Asynchronous I/O, Atomic commit, Atomic semantics, Atomicity, Banker's algorithm, Barrier, Big data
 
-- ✓ local `refs/wikipedia-lists/Lock_(computer_science).json`: a file (35223 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ url `https://en.wikipedia.org/wiki/Mutual_exclusion`: HTTP 200, 158579 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
+## NUMA-aware and scalable locks · ~5 in bank · 0 verified missing
 
-## Reader-writer, sequence locks and RCU · ~14 in bank · 5 verified missing
+- ✓ wiki `Category:Concurrency control`: 175 entries, 16 already in the bank, 159 new, 9% of it already in the tiers. New: ACID, Advanced Synchronization Facility, Array Based Queuing Locks, Asynchronous I/O, Atomic commit, Atomic semantics, Atomicity, Banker's algorithm, Barrier, Big data
+- ✓ local `refs/wikipedia-lists/Lock_(computer_science).json`: 188 entries, 12 already in the bank, 176 new, 6% of it already in the tiers. New: Lock, Barrier, .NET, Abstract factory pattern, Action–domain–responder, Active object, Active record pattern, Ada, Adapter pattern, Anti pattern
 
-Missing: pthread rwlock, ReentrantReadWriteLock, seqcount lock, hazard pointers, userspace RCU
+## database and transaction locks · ~11 in bank · 0 verified missing
 
-- ~ local `kernel/linux-src/kernel/rcu`: 12 entries, 0 already in the bank, 12 new (shares almost nothing with the bank: probably not a list of this category). New: rcuscale, Kconfig, srcutiny, tiny, Kconfig, update, refscale, rcutorture, srcutree, rcu segcblist
-- ✓ github `torvalds/linux kernel/locking`: 32 entries, 12 already in the bank, 20 new. New: irqflag debug, lock events, lock events, lock events list, lockdep, lockdep internals, lockdep proc, lockdep states, locktorture, mcs spinlock
+- ~ github `postgres/postgres src/backend/storage/lmgr`: 13 entries, 2 already in the bank, 10 new, 15% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: README, README SSI, condition variable, deadlock, generate lwlocknames, lmgr, lock, meson, predicate, proc
+- ✓ wiki `Category:Concurrency control`: 175 entries, 16 already in the bank, 159 new, 9% of it already in the tiers. New: ACID, Advanced Synchronization Facility, Array Based Queuing Locks, Asynchronous I/O, Atomic commit, Atomic semantics, Atomicity, Banker's algorithm, Barrier, Big data
 
-## Database lock modes and granularity · ~28 in bank · 5 verified missing
+## lock modes · ~6 in bank · 0 verified missing
 
-Missing: tuple lock, metadata lock, key lock, RangeS-S lock, transaction lock
+- ~ github `postgres/postgres src/backend/storage/lmgr`: 13 entries, 2 already in the bank, 10 new, 15% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: README, README SSI, condition variable, deadlock, generate lwlocknames, lmgr, lock, meson, predicate, proc
+- ✓ local `refs/wikipedia-lists/Lock_(computer_science).json`: 188 entries, 12 already in the bank, 176 new, 6% of it already in the tiers. New: Lock, Barrier, .NET, Abstract factory pattern, Action–domain–responder, Active object, Active record pattern, Ada, Adapter pattern, Anti pattern
 
-- ~ local `src/postgres/src/backend/storage/lmgr`: 14 entries, 2 already in the bank, 12 new (shares almost nothing with the bank: probably not a list of this category). New: generate lwlocknames, lmgr, Makefile, predicate, README.barrier, README, meson, condition variable, proc, deadlock
-- ~ github `postgres/postgres src/backend/storage/lmgr`: 14 entries, 2 already in the bank, 12 new (shares almost nothing with the bank: probably not a list of this category). New: .gitignore, README, README SSI, README.barrier, condition variable, deadlock, generate lwlocknames, lmgr, lock, meson
+## OS, file and kernel-global locks · ~10 in bank · 0 verified missing
 
-## Distributed locks · ~2 in bank · 5 verified missing
+- ~ github `torvalds/linux fs`: 77 entries, 0 already in the bank, 77 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Kconfig, aio, anon inodes, attr, backing file, bad inode, binfmt elf, binfmt elf fdpic, binfmt flat, binfmt misc
+- ~ github `freebsd/freebsd-src sys/kern`: 247 entries, 0 already in the bank, 247 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Make, bus if, clock if, coredump vnode, cpufreq if, device if, firmw, genassym, genoffset, imgact aout
 
-Missing: Chubby, Ricart-Agrawala algorithm, Maekawa's algorithm, Suzuki-Kasami algorithm, Raymond's tree-based algorithm
+## runtime and distributed locks · ~7 in bank · 0 verified missing
 
-- ✓ url `https://en.wikipedia.org/wiki/Distributed_lock_manager`: HTTP 200, 120647 bytes, naming 1 of the missing (Chubby): needs fetching (fetch-references.py) and an extract
-- ✓ url `https://en.wikipedia.org/wiki/Mutual_exclusion`: HTTP 200, 158579 bytes, naming 1 of the missing (Maekawa's algorithm): needs fetching (fetch-references.py) and an extract
-
-## Mutexes and runtime monitors · ~16 in bank · 4 verified missing
-
-Missing: sync.Mutex, fat lock, global VM lock, Hoare monitor
-
-- ~ github `golang/go src/sync`: 34 entries, 1 already in the bank, 33 new (shares almost nothing with the bank: probably not a list of this category). New: atomic, cond, cond test, counter, counter bench test, counter block, counter block test, counter stripe, counter stripe test, counter test
-- ✓ local `kernel/linux-src/kernel/locking`: 21 entries, 9 already in the bank, 12 new. New: lock events, spinlock debug, test ww mutex, rtmutex api, irqflag debug, rwbase rt, locktorture, ww rt mutex, lockdep, lockdep proc
-- ✓ url `https://en.wikipedia.org/wiki/Monitor_(synchronization)`: HTTP 200, 357296 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
-
-## Queue-based fair spin locks · ~17 in bank · 4 verified missing
-
-Missing: Graunke-Thakkar lock, Oyama lock, array-based queueing lock, flat combining
-
-- ✓ local `refs/wikipedia-lists/Lock_(computer_science).json`: a file (35223 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ url `https://en.wikipedia.org/wiki/Lock_(computer_science)`: HTTP 200, 231533 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
-
-## File and byte-range locks · ~3 in bank · 4 verified missing
-
-Missing: lockf, oplock, file lease, byte-range lock
-
-- ~ local `kernel/linux-src/fs`: 151 entries, 0 already in the bank, 151 new (shares almost nothing with the bank: probably not a list of this category). New: super, xfs, proc, eventpoll, btrfs, orangefs, 9p, verity, omfs, bpf fs kfuncs
-- ~ github `torvalds/linux fs`: 154 entries, 0 already in the bank, 154 new (shares almost nothing with the bank: probably not a list of this category). New: 9p, Kconfig, Kconfig.binfmt, adfs, affs, afs, aio, anon inodes, attr, autofs
-
-## Semaphores and eventcounts · ~3 in bank · 2 verified missing
-
-Missing: eventcount, sequencer
-
-- ✓ github `torvalds/linux kernel/locking`: 32 entries, 12 already in the bank, 20 new. New: irqflag debug, lock events, lock events, lock events list, lockdep, lockdep internals, lockdep proc, lockdep states, locktorture, mcs spinlock
-- ✓ url `https://en.wikipedia.org/wiki/Semaphore_(programming)`: HTTP 200, 260357 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
+- ✗ local `src/cpython/Python`: no such path under ~/nullion-corpora
+- ~ github `openjdk/jdk src/hotspot/share/runtime`: 134 entries, 2 already in the bank, 132 new, 2% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: abstract vm version, arguments, atomic, atomicAccess, basicLock, basicLock.inline, continuation, continuationEntry, continuationEntry.inline, continuationFreezeThaw

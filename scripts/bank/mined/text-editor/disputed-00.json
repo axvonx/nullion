@@ -1,0 +1,372 @@
+[
+ {
+  "name": "GNU Emacs",
+  "a": {
+   "name": "GNU Emacs",
+   "aliases": [
+    "emacs-devel"
+   ],
+   "judge": "off-by-one",
+   "evidence": "emacs-devel (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ex",
+  "a": {
+   "name": "ex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ex (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sublime Text",
+  "a": {
+   "name": "Sublime Text",
+   "aliases": [
+    "linux-sublime-text4",
+    "linux-sublime3"
+   ],
+   "judge": "off-by-one",
+   "evidence": "linux-sublime-text4 (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nano",
+  "a": {
+   "name": "nano",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Nano (text editor) (refs/wikipedia-lists/Comparison_of_text_editors.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Brackets",
+  "a": {
+   "name": "Brackets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brackets (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  "b": {
+   "name": "Brackets",
+   "aliases": [
+    "Brackets (text editor)"
+   ],
+   "judge": "leak",
+   "evidence": "Brackets (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The SemWare Editor",
+  "a": {
+   "name": "The SemWare Editor",
+   "aliases": [
+    "TSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The SemWare Editor (Wikipedia Category:Text editors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EDT (Univac)",
+  "a": {
+   "name": "EDT (Univac)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EDT (Univac) (Wikipedia Category:Text editors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "E (PC DOS)",
+  "a": {
+   "name": "E (PC DOS)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E (PC DOS) (Wikipedia Category:Text editors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tex-Edit Plus",
+  "a": {
+   "name": "Tex-Edit Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tex-Edit Plus (Wikipedia Category:Text editors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xeditor",
+  "a": {
+   "name": "Xeditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xeditor (Wikipedia Category:Text editors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ED (CP/M)",
+  "a": {
+   "name": "ED (CP/M)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ED (CP/M) (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QUED/M",
+  "a": {
+   "name": "QUED/M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUED/M (Wikipedia Category:Text editors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KEDIT",
+  "a": {
+   "name": "KEDIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KEDIT (refs/wikipedia-lists/Comparison_of_text_editors.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mcedit",
+  "a": {
+   "name": "mcedit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mcedit (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GoMate",
+  "a": {
+   "name": "GoMate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gomate (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aewan",
+  "a": {
+   "name": "Aewan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "aewan (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cream",
+  "a": {
+   "name": "Cream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cream (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CPEditor",
+  "a": {
+   "name": "CPEditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cpeditor (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Leo",
+  "a": null,
+  "b": {
+   "name": "Leo",
+   "aliases": [
+    "Leo (text editor)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Leo (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Red",
+  "a": null,
+  "b": {
+   "name": "Red",
+   "aliases": [
+    "Red (text editor)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Red (text editor) (Wikipedia Category:Text editors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MINCE",
+  "a": null,
+  "b": {
+   "name": "MINCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MINCE (Wikipedia Category:Text editors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MoonEdit",
+  "a": null,
+  "b": {
+   "name": "MoonEdit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MoonEdit (Wikipedia Category:Text editors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Extensible Versatile Editor",
+  "a": null,
+  "b": {
+   "name": "Extensible Versatile Editor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Extensible Versatile Editor (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WinEdt",
+  "a": null,
+  "b": {
+   "name": "WinEdt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WinEdt (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xerlin",
+  "a": null,
+  "b": {
+   "name": "Xerlin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xerlin (Wikipedia Category:Text editors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TED Notepad",
+  "a": null,
+  "b": {
+   "name": "TED Notepad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TED Notepad (refs/wikipedia-lists/List_of_text_editors.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jedit X",
+  "a": null,
+  "b": {
+   "name": "Jedit X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jedit X (Wikipedia Category:Text editors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Source Program Maintenance Online II",
+  "a": null,
+  "b": {
+   "name": "Source Program Maintenance Online II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Source Program Maintenance Online II (Wikipedia Category:Text editors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "aee",
+  "a": null,
+  "b": {
+   "name": "aee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "aee (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bvi",
+  "a": null,
+  "b": {
+   "name": "bvi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bvi (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "e93",
+  "a": null,
+  "b": {
+   "name": "e93",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "e93 (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ecrire",
+  "a": null,
+  "b": {
+   "name": "ecrire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ecrire (freebsd/freebsd-ports/editors (dir names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

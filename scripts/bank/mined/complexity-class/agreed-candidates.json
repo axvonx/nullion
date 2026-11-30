@@ -1,94 +1,78 @@
 {
  "complexity-class": [
   {
-   "name": "P",
-   "aliases": [
-    "polynomial time",
-    "polynomial-time"
-   ],
-   "judge": "off-by-one"
+   "name": "2-EXPTIME",
+   "aliases": [],
+   "judge": "race"
   },
   {
-   "name": "NP",
-   "aliases": [
-    "non-deterministic polynomial time",
-    "non-deterministic polynomial-time"
-   ],
-   "judge": "off-by-one"
+   "name": "AC",
+   "aliases": [],
+   "judge": "leak"
   },
   {
-   "name": "PSPACE",
-   "aliases": [
-    "polynomial space",
-    "polynomial-space"
-   ],
-   "judge": "off-by-one"
+   "name": "ACC0",
+   "aliases": [],
+   "judge": "race"
   },
   {
-   "name": "EXP",
+   "name": "ALL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arithmetical hierarchy",
    "aliases": [
-    "EXPTIME",
-    "exponential time",
-    "exponential-time"
+    "arithmetic hierarchy"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BPL",
+   "aliases": [],
+   "judge": "race"
   },
   {
    "name": "BPP",
    "aliases": [
-    "bounded-error probabilistic polynomial time",
     "bounded error probabilistic polynomial-time"
    ],
-   "judge": "npe"
+   "judge": "off-by-one"
   },
   {
-   "name": "P/poly",
-   "aliases": [
-    "P with advice"
-   ],
-   "judge": "npe"
+   "name": "DLIN",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
-   "name": "RP",
-   "aliases": [
-    "randomized polynomial time",
-    "randomized polynomial-time"
-   ],
-   "judge": "npe"
+   "name": "DLOGTIME",
+   "aliases": [],
+   "judge": "race"
   },
   {
-   "name": "ZPP",
-   "aliases": [
-    "zero-error probabilistic polynomial time",
-    "cocap-RP"
-   ],
-   "judge": "npe"
+   "name": "DSPACE",
+   "aliases": [],
+   "judge": "race"
   },
   {
-   "name": "PH",
-   "aliases": [
-    "polynomial hierarchy",
-    "polynomial-time hierarchy"
-   ],
-   "judge": "npe"
+   "name": "DTIME",
+   "aliases": [],
+   "judge": "race"
   },
   {
-   "name": "RE",
-   "aliases": [
-    "recursively enumerable",
-    "Recursively Enumerable Languages"
-   ],
-   "judge": "npe"
+   "name": "E",
+   "aliases": [],
+   "judge": "leak"
   },
   {
-   "name": "R",
-   "aliases": [
-    "recursive languages",
-    "cocap-RE",
-    "Recursive languages",
-    "Computable languages"
-   ],
-   "judge": "npe"
+   "name": "ELEMENTARY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESPACE",
+   "aliases": [],
+   "judge": "race"
   },
   {
    "name": "IP",
@@ -98,247 +82,160 @@
    "judge": "npe"
   },
   {
+   "name": "L",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "L/poly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LOGCFL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NLIN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NP",
+   "aliases": [
+    "non-deterministic polynomial-time"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NSPACE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NTIME",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "P",
+   "aliases": [
+    "polynomial-time"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
    "name": "PP",
    "aliases": [
-    "probabilistic polynomial time",
     "probabilistic polynomial-time"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PolyL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QIP",
+   "aliases": [
+    "quantum IP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RE",
+   "aliases": [
+    "Recursively Enumerable Languages"
    ],
    "judge": "npe"
   },
   {
-   "name": "AM",
-   "aliases": [
-    "Arthur-Merlin"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "MA",
-   "aliases": [
-    "Merlin-Arthur"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "QMA",
-   "aliases": [
-    "quantum Merlin-Arthur",
-    "quantum MA"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "MIP",
-   "aliases": [
-    "multi-prover interactive proof"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "NPSPACE",
-   "aliases": [
-    "non-deterministic PSPACE"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "AP",
-   "aliases": [
-    "alternating polynomial time"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "MAEXP",
-   "aliases": [
-    "Exponential MA"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "IPP",
-   "aliases": [
-    "unbounded interactive proof"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "NBPP",
-   "aliases": [
-    "non-deterministic BPP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "NEXP/poly",
-   "aliases": [
-    "NEXP with advice"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "PP/poly",
-   "aliases": [
-    "PP with advice"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "PSPACE/poly",
-   "aliases": [
-    "PSPACE with advice"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "PEXP",
-   "aliases": [
-    "probabilistic EXP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "PPSPACE",
-   "aliases": [
-    "probabilistic PSPACE"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "BQPSPACE",
-   "aliases": [
-    "bounded error quantum PSPACE"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "BQP/poly",
-   "aliases": [
-    "BQP with polynomial advice"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "BQP/qpoly",
+   "name": "RL",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "QCMA",
+   "name": "RP",
    "aliases": [
-    "quantum classical MA"
+    "randomized polynomial-time"
    ],
-   "judge": "race"
+   "judge": "leak"
   },
   {
-   "name": "QAM",
-   "aliases": [
-    "quantum AM"
-   ],
-   "judge": "race"
+   "name": "S2P",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
-   "name": "QMIP",
-   "aliases": [
-    "quantum MIP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "QMA(2)",
-   "aliases": [
-    "QMA with multiple certificates"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "QIP(2)",
-   "aliases": [
-    "two-message QIP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "QIP(3)",
-   "aliases": [
-    "three-message QIP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "NISZK",
-   "aliases": [
-    "non-interactive SZK"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "NIQSZK",
-   "aliases": [
-    "non-interactive QSZK"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "QRG",
-   "aliases": [
-    "Quantum Refereed Games"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "RG",
-   "aliases": [
-    "Refereed Games"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "SBP",
-   "aliases": [
-    "Small Bounded-Error Probability"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "SBQP",
-   "aliases": [
-    "small bounded-error quantum polynomial-time"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "SPP",
-   "aliases": [
-    "stoic PP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "AWPP",
-   "aliases": [
-    "almost wide PP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "S_2P",
+   "name": "SC",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "ER",
-   "aliases": [
-    "iterated exponential time"
-   ],
+   "name": "SL",
+   "aliases": [],
    "judge": "race"
+  },
+  {
+   "name": "TC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZPP",
+   "aliases": [
+    "zero-error probabilistic polynomial-time"
+   ],
+   "judge": "leak"
   },
   {
    "name": "(NP-cap-coNP)/poly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "+EXP",
    "aliases": [
-    "NP cap coNP with advice"
+    "parity-EXP"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "+P",
@@ -348,28 +245,36 @@
    "judge": "race"
   },
   {
-   "name": "+EXP",
-   "aliases": [
-    "parity-EXP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "MP",
-   "aliases": [
-    "middle-bit P"
-   ],
-   "judge": "race"
-  },
-  {
    "name": "AH_plo",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
+   "name": "AM",
+   "aliases": [
+    "Arthur-Merlin"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AWPP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
    "name": "A_0PP",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
+  },
+  {
+   "name": "BQP",
+   "aliases": [],
+   "judge": "race"
   },
   {
    "name": "BQP/mpoly",
@@ -377,11 +282,79 @@
    "judge": "heisenbug"
   },
   {
-   "name": "EXP_plo",
-   "aliases": [
-    "limited oracle EXP"
-   ],
+   "name": "BQP/poly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BQP/qpoly",
+   "aliases": [],
    "judge": "heisenbug"
+  },
+  {
+   "name": "BQPSPACE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CH",
+   "aliases": [
+    "counting hierarchy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Delta_3P",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EXP",
+   "aliases": [
+    "exponential-time"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EXP^NP",
+   "aliases": [
+    "Sigma_2EXP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EXP_plo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MA",
+   "aliases": [
+    "Merlin-Arthur"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MAEXP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MIP*",
+   "aliases": [
+    "MIP with quantum provers"
+   ],
+   "judge": "race"
   },
   {
    "name": "MIP*_cme",
@@ -394,16 +367,148 @@
    "judge": "heisenbug"
   },
   {
+   "name": "MP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NBPP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NEXP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NEXP/poly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
    "name": "NEXP_plo",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "QCMA/qpoly",
+   "name": "NIQSZK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NISZK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NP/poly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NPSPACE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "P/poly",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PEXP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PP/poly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PPSPACE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PSPACE",
    "aliases": [
-    "QCMA with polynomial-size quantum advice"
+    "polynomial-space"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PSPACE/poly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "P^PP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "P^Sharp-P",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PostBPP",
+   "aliases": [
+    "BPP_path"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PostBQP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QAM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QCMA",
+   "aliases": [
+    "quantum classical MA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "QCMA/qpoly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QIP(2)",
+   "aliases": [
+    "two-message QIP"
    ],
    "judge": "heisenbug"
+  },
+  {
+   "name": "QIP(3)",
+   "aliases": [
+    "three-message QIP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QMA",
+   "aliases": [
+    "quantum MA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "QMA(2)",
+   "aliases": [
+    "QMA with multiple certificates"
+   ],
+   "judge": "race"
   },
   {
    "name": "QMA/mpoly",
@@ -413,6 +518,13 @@
   {
    "name": "QMA/qpoly",
    "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QMIP",
+   "aliases": [
+    "quantum MIP"
+   ],
    "judge": "heisenbug"
   },
   {
@@ -436,38 +548,84 @@
    "judge": "heisenbug"
   },
   {
-   "name": "QRG(1)",
+   "name": "QRG",
    "aliases": [
-    "one-turn quantum refereed games"
+    "Quantum Refereed Games"
    ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QRG(1)",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
    "name": "QRG(2)",
-   "aliases": [
-    "two-turn quantum refereed games"
-   ],
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QSZK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RG",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
    "name": "RG(1)",
-   "aliases": [
-    "one-turn refereed games"
-   ],
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
    "name": "RG(2)",
-   "aliases": [
-    "two-turn refereed games"
-   ],
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
    "name": "RG(3)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SBP",
    "aliases": [
-    "three-turn refereed games"
+    "Small Bounded-Error Probability"
    ],
+   "judge": "race"
+  },
+  {
+   "name": "SBQP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SPP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SZK",
+   "aliases": [
+    "statistical zero knowledge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sigma_2P",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cocap-RE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cocap-RP",
+   "aliases": [],
    "judge": "heisenbug"
   }
  ]

@@ -1,843 +1,719 @@
 {
  "complexity-class": [
   {
-   "name": "P",
-   "aliases": [
-    "polynomial-time"
-   ],
-   "judge": "off-by-one",
-   "evidence": "P - polynomial-time",
-   "why": "core class, nearly everyone knows"
-  },
-  {
-   "name": "NP",
-   "aliases": [
-    "non-deterministic polynomial-time"
-   ],
-   "judge": "off-by-one",
-   "evidence": "NP - non-deterministic polynomial-time",
-   "why": "core class, nearly everyone knows"
-  },
-  {
-   "name": "PSPACE",
-   "aliases": [
-    "polynomial-space"
-   ],
-   "judge": "npe",
-   "evidence": "PSPACE - polynomial-space",
-   "why": "standard class many know"
-  },
-  {
-   "name": "EXP",
-   "aliases": [
-    "exponential-time"
-   ],
-   "judge": "npe",
-   "evidence": "EXP - exponential-time",
-   "why": "standard class many know"
-  },
-  {
-   "name": "BPP",
-   "aliases": [
-    "bounded error probabilistic polynomial-time"
-   ],
-   "judge": "npe",
-   "evidence": "BPP - bounded error probabilistic polynomial-time",
-   "why": "randomized class many know"
-  },
-  {
-   "name": "ZPP",
-   "aliases": [
-    "zero-error probabilistic polynomial time"
-   ],
-   "judge": "leak",
-   "evidence": "ZPP - zero-error probabilistic polynomial time",
-   "why": "randomized class systems people know"
-  },
-  {
-   "name": "RP",
-   "aliases": [
-    "randomized polynomial-time"
-   ],
-   "judge": "leak",
-   "evidence": "RP - randomized polynomial-time",
-   "why": "randomized class systems people know"
-  },
-  {
-   "name": "PH",
-   "aliases": [
-    "polynomial-time hierarchy"
-   ],
-   "judge": "leak",
-   "evidence": "PH - polynomial-time hierarchy",
-   "why": "hierarchy domain people know"
-  },
-  {
-   "name": "PP",
-   "aliases": [
-    "probabilistic polynomial-time"
-   ],
-   "judge": "leak",
-   "evidence": "PP - probabilistic polynomial-time",
-   "why": "named class theorists use"
-  },
-  {
-   "name": "IP",
-   "aliases": [
-    "interactive proof"
-   ],
-   "judge": "leak",
-   "evidence": "IP - interactive proof",
-   "why": "proof-system class known to some"
-  },
-  {
-   "name": "RE",
-   "aliases": [
-    "Recursively Enumerable Languages"
-   ],
-   "judge": "leak",
-   "evidence": "RE - Recursively Enumerable Languages",
-   "why": "computability class CS people know"
-  },
-  {
-   "name": "Recursive languages",
-   "aliases": [
-    "Computable languages"
-   ],
-   "judge": "leak",
-   "evidence": "R - Recursive (Computable) Languages",
-   "why": "computability class CS people know"
-  },
-  {
-   "name": "P/poly",
-   "aliases": [
-    "P with advice"
-   ],
-   "judge": "leak",
-   "evidence": "P/poly - P with advice",
-   "why": "advice class known to theorists"
-  },
-  {
-   "name": "NP/poly",
-   "aliases": [
-    "NP with advice"
-   ],
-   "judge": "race",
-   "evidence": "NP/poly - NP with advice",
-   "why": "advice class specialists know"
-  },
-  {
-   "name": "NPSPACE",
-   "aliases": [
-    "non-deterministic PSPACE"
-   ],
-   "judge": "race",
-   "evidence": "NPSPACE - non-deterministic PSPACE",
-   "why": "complexity specialists know"
-  },
-  {
-   "name": "NEXP",
-   "aliases": [
-    "non-deterministic EXP"
-   ],
-   "judge": "race",
-   "evidence": "NEXP - non-deterministic EXP",
-   "why": "complexity specialists know"
-  },
-  {
-   "name": "AM",
-   "aliases": [
-    "Arthur-Merlin"
-   ],
-   "judge": "race",
-   "evidence": "AM - Arthur-Merlin",
-   "why": "interactive proof class specialists know"
-  },
-  {
-   "name": "MA",
-   "aliases": [
-    "Merlin-Arthur"
-   ],
-   "judge": "race",
-   "evidence": "MA - Merlin-Arthur",
-   "why": "interactive proof class specialists know"
-  },
-  {
-   "name": "AP",
-   "aliases": [
-    "alternating polynomial time"
-   ],
-   "judge": "race",
-   "evidence": "AP - alternating polynomial time",
-   "why": "alternation class specialists know"
-  },
-  {
-   "name": "MIP",
-   "aliases": [
-    "multi-prover interactive proof"
-   ],
-   "judge": "race",
-   "evidence": "MIP - multi-prover interactive proof",
-   "why": "proof-system class specialists know"
-  },
-  {
-   "name": "QMA",
-   "aliases": [
-    "quantum MA"
-   ],
-   "judge": "race",
-   "evidence": "QMA - quantum MA",
-   "why": "quantum class specialists know"
-  },
-  {
-   "name": "BQP",
+   "name": "2-EXPTIME",
    "aliases": [],
    "judge": "race",
-   "evidence": "BQP - bounded error quantum polyomial-time",
-   "why": "quantum class specialists know"
+   "evidence": "2-EXPTIME (Wikipedia Category:Complexity classes (article titles))"
   },
   {
-   "name": "CH",
-   "aliases": [
-    "counting hierarchy"
-   ],
-   "judge": "heisenbug",
-   "evidence": "CH - counting hierarchy",
-   "why": "hierarchy for deep internals"
-  },
-  {
-   "name": "AH",
-   "aliases": [
-    "arithmetic hierarchy"
-   ],
-   "judge": "heisenbug",
-   "evidence": "AH - arithmetic hierarchy",
-   "why": "logic hierarchy, deep internals"
-  },
-  {
-   "name": "AH_plo",
+   "name": "AC",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AH_plo - AH with polynomial-length limited oracles",
-   "why": "zoo variant, deep internals"
+   "judge": "leak",
+   "evidence": "AC (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "ACC0",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACC0 (Wikipedia Category:Complexity classes (article titles))"
   },
   {
    "name": "ALL",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "ALL - every language",
-   "why": "zoo class, deep internals"
+   "evidence": "ALL (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "AH",
+   "aliases": [
+    "Arithmetical hierarchy",
+    "arithmetic hierarchy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Arithmetical hierarchy (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "BPL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BPL (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "BPP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "BPP (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "DLIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DLIN (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "DLOGTIME",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DLOGTIME (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "DSPACE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DSPACE (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "DTIME",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DTIME (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "E (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "ELEMENTARY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELEMENTARY (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "ESPACE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ESPACE (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "IP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IP (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "L",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "L (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "L/poly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "L/poly (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "LOGCFL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LOGCFL (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "NC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NC (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "NE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NE (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "NL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NL (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "NLIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NLIN (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "NP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Co-NP-complete (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "NSPACE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NSPACE (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "NTIME",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NTIME (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "GapP (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "PL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PL (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "PP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PP (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "PR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PR (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "PolyL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PolyL (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "QIP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QIP (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "R (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "RE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RE (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "RL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RL (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "RP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RP (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "S2P",
+   "aliases": [
+    "S_2P"
+   ],
+   "judge": "heisenbug",
+   "evidence": "S2P (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "SC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SC (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "SL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SL (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "TC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TC (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "UP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UP (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "ZPP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ZPP (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "(NP-cap-coNP)/poly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "(NP-cap-coNP)/poly - NP-cap-coNP with advice (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "+EXP",
+   "aliases": [
+    "parity-EXP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "+EXP - parity-EXP (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "+P",
+   "aliases": [
+    "parity-P"
+   ],
+   "judge": "race",
+   "evidence": "GapP (Wikipedia Category:Complexity classes (article titles))"
+  },
+  {
+   "name": "AH_plo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AH_plo - AH with polynomial-length limited oracles (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "AM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AM - Arthur-Merlin (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "AP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AP - alternating polynomial time (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "AWPP",
-   "aliases": [
-    "almost wide PP"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "AWPP - almost wide PP",
-   "why": "zoo class, deep internals"
+   "evidence": "AWPP - almost wide PP (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "A_0PP",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "A_0PP - One-sided analog of AWPP",
-   "why": "zoo class, deep internals"
+   "judge": "race",
+   "evidence": "A_0PP - One-sided analog of AWPP (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "BQP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BQP - bounded error quantum polyomial-time (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "BQP/mpoly",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "BQP/mpoly - BQP with polynomial-size deterministic Merlin-like advice",
-   "why": "zoo advice variant, deep internals"
+   "evidence": "BQP/mpoly - BQP with polynomial-size deterministic Merlin-like advice (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "BQP/poly",
-   "aliases": [
-    "BQP with polynomial advice"
-   ],
-   "judge": "heisenbug",
-   "evidence": "BQP/poly - BQP with polynomial advice",
-   "why": "zoo advice variant, deep internals"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BQP/poly - BQP with polynomial advice (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "BQP/qpoly",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "BQP/qpoly - BQP with quantum polynomial advice",
-   "why": "zoo advice variant, deep internals"
+   "evidence": "BQP/qpoly - BQP with quantum polynomial advice (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "BQPSPACE",
-   "aliases": [
-    "bounded error quantum PSPACE"
-   ],
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BQPSPACE - bounded error quantum PSPACE (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "CH",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "BQPSPACE - bounded error quantum PSPACE",
-   "why": "zoo class, deep internals"
+   "evidence": "CH - counting hierarchy (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "Delta_2P",
-   "aliases": [
-    "P with NP oracle"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Delta_2P - P With NP Oracle",
-   "why": "oracle class, deep internals"
+   "evidence": "Delta_2P - P With NP Oracle (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "Delta_3P",
-   "aliases": [
-    "P with Sigma_2P oracle"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Delta_3P - P with Sigma_2P oracle",
-   "why": "oracle class, deep internals"
-  },
-  {
-   "name": "Sigma_2P",
-   "aliases": [
-    "NP with NP oracle"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Sigma_2P - NP With NP Oracle",
-   "why": "oracle class, deep internals"
+   "evidence": "Delta_3P - P with Sigma_2P oracle (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "ER",
-   "aliases": [
-    "iterated exponential time"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "ER - iterated exponential time",
-   "why": "zoo class, deep internals"
+   "evidence": "ER - iterated exponential time (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "EXP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "+EXP - parity-EXP (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "EXP^NP",
    "aliases": [
-    "Sigma_2EXP",
-    "EXP with NP oracle"
+    "Sigma_2EXP"
    ],
    "judge": "heisenbug",
-   "evidence": "Sigma_2EXP - alternate name for EXP^NP",
-   "why": "oracle class, deep internals"
+   "evidence": "EXP^NP - EXP with NP oracle (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "EXP_plo",
-   "aliases": [
-    "limited oracle EXP"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "EXP_plo - limited oracle EXP",
-   "why": "zoo variant, deep internals"
+   "evidence": "EXP_plo - limited oracle EXP (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "IPP",
-   "aliases": [
-    "unbounded interactive proof"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "IPP - unbounded interactive proof",
-   "why": "zoo class, deep internals"
+   "evidence": "IPP - unbounded interactive proof (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "MA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MA - Merlin-Arthur (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "MAEXP",
-   "aliases": [
-    "Exponential MA"
-   ],
-   "judge": "heisenbug",
-   "evidence": "MAEXP - Exponential MA",
-   "why": "zoo class, deep internals"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MAEXP - Exponential MA (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "MIP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MIP - multi-prover interactive proof (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "MIP*",
-   "aliases": [
-    "MIP with quantum provers"
-   ],
-   "judge": "heisenbug",
-   "evidence": "MIP* - MIP with quantum provers",
-   "why": "quantum proof-system class, deep internals"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MIP - multi-prover interactive proof (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "MIP*_cme",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "MIP*_cme - MIP with quantum provers (commuting measure entanglement)",
-   "why": "zoo variant, deep internals"
+   "evidence": "MIP*_cme - MIP with quantum provers (commuting measure entanglement) (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "MIP*_fe",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "MIP*_fe - MIP with quantum provers (finite entanglement)",
-   "why": "zoo variant, deep internals"
+   "evidence": "MIP*_fe - MIP with quantum provers (finite entanglement) (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "MP",
-   "aliases": [
-    "middle-bit P"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "MP - middle-bit P",
-   "why": "zoo class, deep internals"
+   "evidence": "MP - middle-bit P (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "NBPP",
-   "aliases": [
-    "non-deterministic BPP"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "NBPP - non-deterministic BPP",
-   "why": "zoo class, deep internals"
+   "evidence": "NBPP - non-deterministic BPP (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "NEXP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NEXP - non-deterministic EXP (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "NEXP/poly",
-   "aliases": [
-    "NEXP with advice"
-   ],
-   "judge": "heisenbug",
-   "evidence": "NEXP/poly - NEXP with advice",
-   "why": "zoo advice class, deep internals"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NEXP/poly - NEXP with advice (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "NEXP_plo",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "NEXP_plo - NEXP with polynomial-length limited oracles",
-   "why": "zoo variant, deep internals"
+   "evidence": "NEXP_plo - NEXP with polynomial-length limited oracles (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "NIQSZK",
-   "aliases": [
-    "non-interactive QSZK"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "NIQSZK - non-interactive QSZK",
-   "why": "zoo class, deep internals"
+   "evidence": "NIQSZK - non-interactive QSZK (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "NISZK",
-   "aliases": [
-    "non-interactive SZK"
-   ],
-   "judge": "heisenbug",
-   "evidence": "NISZK - non-interactive SZK",
-   "why": "zoo class, deep internals"
-  },
-  {
-   "name": "(NP cap coNP)/poly",
-   "aliases": [
-    "NP cap coNP with advice"
-   ],
-   "judge": "heisenbug",
-   "evidence": "(NP-cap-coNP)/poly - NP-cap-coNP with advice",
-   "why": "zoo advice class, deep internals"
-  },
-  {
-   "name": "parity-EXP",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "+EXP - parity-EXP",
-   "why": "zoo class, deep internals"
+   "evidence": "NISZK - non-interactive SZK (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
-   "name": "parity-P",
+   "name": "NP/poly",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "+P - parity-P",
-   "why": "zoo class, deep internals"
+   "judge": "race",
+   "evidence": "(NP-cap-coNP)/poly - NP-cap-coNP with advice (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
-   "name": "PEXP",
-   "aliases": [
-    "probabilistic EXP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "PEXP - probabilistic EXP",
-   "why": "zoo class, deep internals"
+   "name": "NPSPACE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NPSPACE - non-deterministic PSPACE (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
-   "name": "PP/poly",
-   "aliases": [
-    "PP with advice"
-   ],
-   "judge": "heisenbug",
-   "evidence": "PP/poly - PP with advice",
-   "why": "zoo advice class, deep internals"
-  },
-  {
-   "name": "PPSPACE",
-   "aliases": [
-    "probabilistic PSPACE"
-   ],
-   "judge": "heisenbug",
-   "evidence": "PPSPACE - probabilistic PSPACE",
-   "why": "zoo class, deep internals"
-  },
-  {
-   "name": "PR",
-   "aliases": [
-    "primitive recursive languages"
-   ],
-   "judge": "heisenbug",
-   "evidence": "PR - primitive recursive languages",
-   "why": "zoo class, deep internals"
-  },
-  {
-   "name": "PSPACE/poly",
-   "aliases": [
-    "PSPACE with advice"
-   ],
-   "judge": "heisenbug",
-   "evidence": "PSPACE/poly - PSPACE with advice",
-   "why": "zoo advice class, deep internals"
+   "name": "P/poly",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "P/poly - P with advice (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "P^PP",
-   "aliases": [
-    "P with PP oracle"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "P^PP - P with PP oracle",
-   "why": "oracle class, deep internals"
+   "evidence": "P^PP - P with PP oracle (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "P^Sharp-P",
-   "aliases": [
-    "P with Sharp-P oracle"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "P^Sharp-P - P with Sharp-P oracle",
-   "why": "oracle class, deep internals"
+   "evidence": "P^Sharp-P - P with Sharp-P oracle (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "PEXP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PEXP - probabilistic EXP (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "PP/poly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PP/poly - PP with advice (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "PPSPACE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PPSPACE - probabilistic PSPACE (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "PSPACE/poly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PSPACE/poly - PSPACE with advice (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "PSPACE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "PSPACE-complete (Wikipedia Category:Complexity classes (article titles))"
   },
   {
    "name": "PostBPP",
    "aliases": [
-    "BPP with postselection",
     "BPP_path"
    ],
-   "judge": "heisenbug",
-   "evidence": "PostBPP - BPP with postselection",
-   "why": "zoo class, deep internals"
+   "judge": "race",
+   "evidence": "BPP_path - alternate name for PostBPP (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "PostBQP",
-   "aliases": [
-    "BQP with postselection"
-   ],
-   "judge": "heisenbug",
-   "evidence": "PostBQP - BQP with postselection",
-   "why": "zoo class, deep internals"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PostBQP - BQP with postselection (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QAM",
-   "aliases": [
-    "quantum AM"
-   ],
-   "judge": "heisenbug",
-   "evidence": "QAM - quantum AM",
-   "why": "quantum class, deep internals"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QAM - quantum AM (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QCMA",
-   "aliases": [
-    "quantum classical MA"
-   ],
-   "judge": "heisenbug",
-   "evidence": "QCMA - quantum classical MA",
-   "why": "quantum class, deep internals"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QCMA - quantum classical MA (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QCMA/qpoly",
-   "aliases": [
-    "QCMA with polynomial-size quantum advice"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QCMA/qpoly - QCMA with polynomial-size quantum advice",
-   "why": "quantum advice class, deep internals"
-  },
-  {
-   "name": "QIP",
-   "aliases": [
-    "quantum IP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "QIP - quantum IP",
-   "why": "quantum class, deep internals"
+   "evidence": "QCMA/qpoly - QCMA with polynomial-size quantum advice (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QIP(2)",
-   "aliases": [
-    "two-message QIP"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QIP(2) - two-message QIP",
-   "why": "quantum class, deep internals"
+   "evidence": "QIP(2) - two-message QIP (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QIP(3)",
-   "aliases": [
-    "three-message QIP"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QIP(3) - three-message QIP",
-   "why": "quantum class, deep internals"
+   "evidence": "QIP(3) - three-message QIP (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "QMA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "QMA - quantum MA (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QMA(2)",
-   "aliases": [
-    "QMA with multiple certificates"
-   ],
-   "judge": "heisenbug",
-   "evidence": "QMA(2) - QMA with multiple certificates",
-   "why": "quantum class, deep internals"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QMA(2) - QMA with multiple certificates (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QMA/mpoly",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QMA/mpoly - QMA with polynomial-size Merlin-like advice",
-   "why": "quantum advice class, deep internals"
+   "evidence": "QMA/mpoly - QMA with polynomial-size Merlin-like advice (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QMA/qpoly",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QMA/qpoly - QMA with polynomial-size quantum advice",
-   "why": "quantum advice class, deep internals"
+   "evidence": "QMA/qpoly - QMA with polynomial-size quantum advice (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QMIP",
-   "aliases": [
-    "quantum MIP"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QMIP - quantum MIP",
-   "why": "quantum class, deep internals"
+   "evidence": "QMIP - quantum MIP (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QMIP_cme",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QMIP_cme - quantum MIP (commuting measure entanglement)",
-   "why": "zoo variant, deep internals"
+   "evidence": "QMIP_cme - quantum MIP (commuting measure entanglement) (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QMIP_fe",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QMIP_fe - quantum MIP (finite entanglement)",
-   "why": "zoo variant, deep internals"
+   "evidence": "QMIP_fe - quantum MIP (finite entanglement) (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QMIP_le",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QMIP_le - quantum MIP (limited prior entanglement)",
-   "why": "zoo variant, deep internals"
+   "evidence": "QMIP_le - quantum MIP (limited prior entanglement) (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QMIP_ne",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QMIP_ne - quantum MIP (no entanglement)",
-   "why": "zoo variant, deep internals"
+   "evidence": "QMIP_ne - quantum MIP (no entanglement) (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QRG",
-   "aliases": [
-    "Quantum Refereed Games"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QRG - Quantum Refereed Games [Gut05]",
-   "why": "zoo class, deep internals"
+   "evidence": "QRG - Quantum Refereed Games [Gut05] (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QRG(1)",
-   "aliases": [
-    "one-turn quantum refereed games"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QRG(1) - one-turn quantum refereed games",
-   "why": "zoo class, deep internals"
+   "evidence": "QRG(1) - one-turn quantum refereed games (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QRG(2)",
-   "aliases": [
-    "two-turn quantum refereed games"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "QRG(2) - two-turn quantum refereed games",
-   "why": "zoo class, deep internals"
+   "evidence": "QRG(2) - two-turn quantum refereed games (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "QSZK",
-   "aliases": [
-    "quantum SZK"
-   ],
-   "judge": "heisenbug",
-   "evidence": "QSZK - quantum SZK",
-   "why": "zoo class, deep internals"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NIQSZK - non-interactive QSZK (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "RG",
-   "aliases": [
-    "Refereed Games"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "RG - Refereed Games",
-   "why": "zoo class, deep internals"
+   "evidence": "RG - Refereed Games (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "RG(1)",
-   "aliases": [
-    "one-turn refereed games"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "RG(1) - one-turn refereed games",
-   "why": "zoo class, deep internals"
+   "evidence": "RG(1) - one-turn refereed games (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "RG(2)",
-   "aliases": [
-    "two-turn refereed games"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "RG(2) - two-turn refereed games",
-   "why": "zoo class, deep internals"
+   "evidence": "RG(2) - two-turn refereed games (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "RG(3)",
-   "aliases": [
-    "three-turn refereed games"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "RG(3) - three-turn refereed games",
-   "why": "zoo class, deep internals"
+   "evidence": "RG(3) - three-turn refereed games (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "SBP",
-   "aliases": [
-    "Small Bounded-Error Probability"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "SBP - Small Bounded-Error Probability",
-   "why": "zoo class, deep internals"
+   "evidence": "SBP - Small Bounded-Error Probability [BGM02] (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "SBQP",
-   "aliases": [
-    "small bounded-error quantum polynomial-time"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "SBQP - small bounded-error quantum polynomial-time",
-   "why": "zoo class, deep internals"
+   "evidence": "SBQP - small bounded-error quantum polynomial-time (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "SPP",
-   "aliases": [
-    "stoic PP"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "SPP - stoic PP",
-   "why": "zoo class, deep internals"
+   "evidence": "SPP - stoic PP (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
    "name": "SZK",
-   "aliases": [
-    "statistical zero knowledge"
-   ],
-   "judge": "heisenbug",
-   "evidence": "SZK - statistical zero knowledge",
-   "why": "proof class, deep internals"
-  },
-  {
-   "name": "S_2P",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "S_2P - second level of the symmetric hierarchy",
-   "why": "symmetric hierarchy, deep internals"
-  },
-  {
-   "name": "UP",
-   "aliases": [
-    "unambiguous polynomial time"
-   ],
-   "judge": "heisenbug",
-   "evidence": "UP - unambiguous polynomial time",
-   "why": "zoo class, deep internals"
-  },
-  {
-   "name": "RE cap co-RE",
-   "aliases": [
-    "cocap-RE"
-   ],
-   "judge": "heisenbug",
-   "evidence": "cocap-RE - RE cap co-RE",
-   "why": "intersection class, deep internals"
-  },
-  {
-   "name": "RP cap co-RP",
-   "aliases": [
-    "cocap-RP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "cocap-RP - RP cap co-RP",
-   "why": "intersection class, deep internals"
-  }
- ],
- "womm_candidates": [
-  {
-   "name": "BQP",
    "aliases": [],
    "judge": "race",
-   "evidence": "BQP - bounded error quantum polyomial-time",
-   "why": "quantum pick everyone reaches for"
+   "evidence": "NISZK - non-interactive SZK (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
-   "name": "ZPP",
-   "aliases": [
-    "zero-error probabilistic polynomial time"
-   ],
-   "judge": "leak",
-   "evidence": "ZPP - zero-error probabilistic polynomial time",
-   "why": "randomness pick that sounds clever"
+   "name": "Sigma_2P",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Delta_3P - P with Sigma_2P oracle (src/complexity-zoology/data/classes.txt (registry lines))"
   },
   {
-   "name": "MIP*",
-   "aliases": [
-    "MIP with quantum provers"
-   ],
-   "judge": "heisenbug",
-   "evidence": "MIP* - MIP with quantum provers",
-   "why": "sounds exotic, a common reach"
-  }
- ],
- "bitflip_candidates": [
-  {
-   "name": "MP",
-   "aliases": [
-    "middle-bit P"
-   ],
-   "judge": "heisenbug",
-   "evidence": "MP - middle-bit P",
-   "why": "obscure, delightfully odd deep cut"
-  },
-  {
-   "name": "ER",
-   "aliases": [
-    "iterated exponential time"
-   ],
-   "judge": "heisenbug",
-   "evidence": "ER - iterated exponential time",
-   "why": "vivid, deep, rarely named"
-  },
-  {
-   "name": "A_0PP",
+   "name": "cocap-RE",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "A_0PP - One-sided analog of AWPP",
-   "why": "deep cut with a clean story"
+   "evidence": "cocap-RE - RE cap co-RE (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "cocap-RP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cocap-RP - RP cap co-RP (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  {
+   "name": "PH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PH - polynomial-time hierarchy (src/complexity-zoology/data/classes.txt (registry lines))"
   }
  ]
 }

@@ -75,5 +75,19 @@
 "loop distribution\tloop peeling": 0.94,
 "loop interchange\tloop rotation": 0.96,
 "constant merging\tfunction merging": 0.88,
-"induction variable simplification\tinstruction simplification": 0.89
+"induction variable simplification\tinstruction simplification": 0.89,
+"Dead global elimination\tdead store elimination": 0.96,
+"code motion\tloop-invariant code motion": 1.28,
+"common subexpression elimination\tpartial redundancy elimination": 1.0,
+"dead code elimination\tunreachable code elimination": 1.71,
+"Dead global elimination\tdead code elimination": 1.12,
+"Dead global elimination\ttail call optimization": 0.53,
+"link-time optimization\tloop nest optimization": 0.91,
+"loop nest optimization\tloop vectorization": 0.96,
+"code motion\tlazy code motion": 1.04,
+"global value numbering\tvalue numbering": 1.32,
+"Dead global elimination\tdead argument elimination": 0.9,
+"Dead global elimination\tglobal dead code elimination": 1.97,
+"loop nest optimization\tloop rotation": 0.92,
+"loop nest optimization\tmemcpy optimization": 0.59
 }

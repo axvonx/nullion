@@ -7,36 +7,6 @@
    "seconds": 17,
    "finished": "2026-11-27T18:59:23+00:00"
   },
-  "harvest": {
-   "status": "done",
-   "started": "2026-11-27T18:59:23+00:00",
-   "seconds": 3,
-   "finished": "2026-11-27T18:59:26+00:00"
-  },
-  "filter": {
-   "status": "done",
-   "started": "2026-11-27T18:59:26+00:00",
-   "seconds": 123,
-   "finished": "2026-11-27T19:01:28+00:00"
-  },
-  "compare": {
-   "status": "done",
-   "started": "2026-11-27T19:01:28+00:00",
-   "seconds": 0,
-   "finished": "2026-11-27T19:01:28+00:00"
-  },
-  "escalate": {
-   "status": "done",
-   "started": "2026-11-27T19:01:28+00:00",
-   "seconds": 30,
-   "finished": "2026-11-27T19:01:58+00:00"
-  },
-  "merge": {
-   "status": "done",
-   "started": "2026-11-27T19:01:58+00:00",
-   "seconds": 11,
-   "finished": "2026-11-27T19:02:09+00:00"
-  },
   "obvious": {
    "status": "done",
    "started": "2026-11-27T19:02:09+00:00",
@@ -49,23 +19,69 @@
    "seconds": 0,
    "finished": "2026-11-27T19:02:31+00:00"
   },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T15:59:28+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:59:37+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T15:59:37+00:00",
+   "seconds": 227,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:03:24+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T16:03:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:03:24+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T16:03:24+00:00",
+   "seconds": 279,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:08:04+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T16:08:04+00:00",
+   "seconds": 20,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:08:24+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T16:08:26+00:00",
+   "seconds": 150,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:10:57+00:00"
+  },
   "links": {
    "status": "done",
-   "started": "2026-11-27T19:02:31+00:00",
-   "seconds": 37,
-   "finished": "2026-11-27T19:03:08+00:00"
+   "started": "2026-11-30T16:10:57+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:10:57+00:00"
   },
-  "precision": {
+  "search": {
    "status": "done",
-   "started": "2026-11-27T19:03:08+00:00",
-   "seconds": 26,
-   "finished": "2026-11-27T19:03:34+00:00"
-  },
-  "report": {
-   "status": "done",
-   "started": "2026-11-27T19:03:34+00:00",
+   "started": "2026-11-30T16:10:57+00:00",
    "seconds": 0,
-   "finished": "2026-11-27T19:03:34+00:00"
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:10:58+00:00"
   }
  },
  "gates": {
@@ -79,15 +95,25 @@
    "level": "warn",
    "detail": "1 likely duplicate pairs: 'HTTPS' duplicates 'HTTP'"
   },
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 564, pass B kept 505 of 2209 harvested lines"
+  },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "135/150 answers have a verified link (90%); prompt link yes"
+   "detail": "448/543 answers have an article (314 found now) (83%); score.py looks up the rest itself"
   },
-  "precision": {
-   "stage": "precision",
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
    "level": "pass",
-   "detail": "20/20 sampled answers are members (100%), 20/20 with acceptable tier"
+   "detail": "33/56 -> 49/56 probe answers playable; misses: SPX, NNTP, WebSocket, SLIP, HDLC, RIP, NetBEUI"
+  },
+  "precision (added answers)": {
+   "stage": "precision",
+   "level": "fail",
+   "detail": "8/10 sampled additions are members; below 90%: the bank file was restored from the snapshot. Not members: IEEE 1722 (The name is a standard document number, which is out of scope. The protocol is Audio Video Transport Protocol (AVTP), and the article found is for the broader Audio Video Bridging namesake.); WebTorrent (Primarily the name of a JavaScript client library and implementation, which is out of scope. It appears in the Network protocols category, but the protocol it implements is BitTorrent over WebRTC.)"
   }
  },
  "warnings": [
@@ -96,26 +122,24 @@
    "text": "scripts/bank/plans/network-protocol.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
   },
   {
-   "stage": "merge",
-   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (EtherIP; Gopher, Chaosnet, SCTP): the owner vets them"
-  },
-  {
    "stage": "obvious",
    "text": "scripts/bank/obvious-draft/network-protocol.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
  "plan_origin": "llm-drafted",
  "harvest": {
-  "batches": 1,
-  "lines": 930,
-  "summary": "network-protocol: 928 mined lines from 3 sources -> 1 batches in scripts/bank/mined/network-protocol"
+  "batches": 2,
+  "lines": 2209,
+  "summary": "network-protocol: 2204 mined lines from 6 sources -> 2 batches in scripts/bank/mined/network-protocol"
  },
  "filter": [
-  "batch-00.a: 75 kept",
-  "batch-00.b: 122 kept"
+  "batch-00.a: 238 kept (6 batch lines already in the bank)",
+  "batch-00.b: 173 kept (6 batch lines already in the bank)",
+  "batch-01.a: 326 kept (49 batch lines already in the bank)",
+  "batch-01.b: 332 kept (49 batch lines already in the bank)"
  ],
- "compare": "network-protocol: 53 agreed, 89 disputed (63%) across 1 batches",
- "escalate": "89 disputes -> 88 kept (7 low-confidence -> Inbox), 1 dropped",
+ "compare": "network-protocol: 395 agreed, 249 disputed (39%) across 2 batches",
+ "escalate": "249 disputes in 7 calls -> 201 kept (31 low-confidence -> Inbox), 48 dropped",
  "pins": {
   "bitflip": "EtherIP",
   "womm": [
@@ -124,16 +148,15 @@
    "SCTP"
   ]
  },
- "merge": "133 tiered answers, 7 in the Inbox",
+ "merge": "156 tiered answers, 451 in the Inbox",
  "obvious_origin": "llm-drafted",
  "obvious": "network-protocol: 19 aliases, 17 new answers, 0 promoted from the Inbox",
  "dupes": [
   "network-protocol: 'HTTPS' duplicates 'HTTP'"
  ],
- "links": [
-  "135/150 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 7}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/network-protocol.md"
+ "links": "448/543 answers have an article (314 found now)",
+ "report": "bank/reports/network-protocol.md",
+ "samename": "312 look-alike pairs asked; 1 lines took new aliases, 1 candidates joined",
+ "aliases": "1 categories: 0 entries got aliases, 75 proposals",
+ "search": "network-protocol: 543 answers, 0 asked, 0 stale dropped"
 }

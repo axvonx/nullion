@@ -1,80 +1,407 @@
 {
  "network-protocol": [
   {
-   "name": "TCP",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "IP",
-   "aliases": [
-    "Internet Protocol"
-   ],
-   "judge": "off-by-one"
-  },
-  {
    "name": "HTTP",
    "aliases": [],
    "judge": "off-by-one"
   },
   {
+   "name": "HTTP/2",
+   "aliases": [
+    "HTTP2",
+    "http2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FTP",
+   "aliases": [
+    "File Transfer Protocol"
+   ],
+   "judge": "off-by-one"
+  },
+  {
    "name": "DNS",
-   "aliases": [],
+   "aliases": [
+    "Domain Name System"
+   ],
    "judge": "off-by-one"
   },
   {
    "name": "DHCP",
-   "aliases": [],
+   "aliases": [
+    "Dynamic Host Configuration Protocol"
+   ],
    "judge": "off-by-one"
   },
   {
-   "name": "FTP",
+   "name": "DHCPv6",
    "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "SSH",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "ARP",
-   "aliases": [],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
    "name": "ICMP",
-   "aliases": [],
+   "aliases": [
+    "Internet Control Message Protocol"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ICMPv6",
+   "aliases": [
+    "ICMP6"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ARP",
+   "aliases": [
+    "Address Resolution Protocol"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ethernet",
+   "aliases": [
+    "IEEE 802.3",
+    "ieee8023"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IGMP",
+   "aliases": [
+    "Internet Group Management Protocol"
+   ],
    "judge": "npe"
   },
   {
    "name": "BGP",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "gRPC",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "IPv6",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "NFS",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "SMB",
    "aliases": [
-    "CIFS",
-    "SMB3",
-    "Server Message Block"
+    "Border Gateway Protocol"
    ],
    "judge": "npe"
+  },
+  {
+   "name": "RIP",
+   "aliases": [
+    "Routing Information Protocol"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IS-IS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EIGRP",
+   "aliases": [
+    "Enhanced Interior Gateway Routing Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IGRP",
+   "aliases": [
+    "Interior Gateway Routing Protocol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HSRP",
+   "aliases": [
+    "Hot Standby Router Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VRRP",
+   "aliases": [
+    "Virtual Router Redundancy Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VTP",
+   "aliases": [
+    "VLAN Trunking Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DTP",
+   "aliases": [
+    "Dynamic Trunking Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PIM",
+   "aliases": [
+    "Protocol-Independent Multicast"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DVMRP",
+   "aliases": [
+    "Distance Vector Multicast Routing Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSDP",
+   "aliases": [
+    "Multicast Source Discovery Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CGMP",
+   "aliases": [
+    "Cisco Group Management Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDP",
+   "aliases": [
+    "Cisco Discovery Protocol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PAgP",
+   "aliases": [
+    "Port Aggregation Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cisco Inter-Switch Link",
+   "aliases": [
+    "ISL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GVRP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GRE",
+   "aliases": [
+    "Generic Routing Encapsulation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EtherIP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "L2F",
+   "aliases": [
+    "Layer 2 Forwarding Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEAP",
+   "aliases": [
+    "Lightweight Extensible Authentication Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EAP",
+   "aliases": [
+    "Extensible Authentication Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EAPOL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NetFlow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CHARGEN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Discard",
+   "aliases": [
+    "Discard Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Echo",
+   "aliases": [
+    "Echo Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daytime",
+   "aliases": [
+    "Daytime Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICQ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AIM",
+   "aliases": [
+    "AOL Instant Messenger"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AppleTalk",
+   "aliases": [
+    "atalk"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AARP",
+   "aliases": [
+    "AppleTalk Address Resolution Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AFP",
+   "aliases": [
+    "Apple Filing Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CLNP",
+   "aliases": [
+    "Connectionless Network Protocol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ES-IS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IDRP",
+   "aliases": [
+    "Inter-Domain Routing Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fibre Channel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FCoE",
+   "aliases": [
+    "Fibre Channel over Ethernet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "iFCP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FDDI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Frame Relay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ATM",
+   "aliases": [
+    "Asynchronous Transfer Mode"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AX.25",
+   "aliases": [
+    "AX25",
+    "ax25"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IEEE 802.15.4",
+   "aliases": [
+    "ieee802154"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IEEE 802.11",
+   "aliases": [
+    "ieee80211"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IEEE 1722",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEEE 1905.1",
+   "aliases": [
+    "ieee1905"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RPL",
+   "aliases": [
+    "IPv6 Routing Protocol for Low-Power and Lossy Networks",
+    "Routing protocol RPL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DCCP",
+   "aliases": [
+    "Datagram Congestion Control Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "uTP",
+   "aliases": [
+    "Micro Transport Protocol",
+    "BitTorrent uTP",
+    "bt-utp"
+   ],
+   "judge": "heisenbug"
   },
   {
    "name": "BitTorrent",
@@ -82,162 +409,36 @@
    "judge": "npe"
   },
   {
-   "name": "IEEE 802.11",
+   "name": "Gnutella",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "H.323",
    "aliases": [
-    "802.11"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "SCTP",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AMQP",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "CoAP",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "IGMP",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "GRE",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "DTLS",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "EAP",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "CDP",
-   "aliases": [
-    "Cisco Discovery Protocol"
+    "h323"
    ],
    "judge": "leak"
   },
   {
-   "name": "EIGRP",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "FIX",
+   "name": "H.225",
    "aliases": [
-    "FIX Protocol"
+    "h225"
    ],
-   "judge": "leak"
+   "judge": "heisenbug"
   },
   {
-   "name": "Gopher",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "PTP",
+   "name": "H.245",
    "aliases": [
-    "Precision Time Protocol"
+    "h245"
    ],
-   "judge": "leak"
-  },
-  {
-   "name": "Netlink",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "DCCP",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "BFD",
-   "aliases": [
-    "Bidirectional Forwarding Detection"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "HSRP",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "GLBP",
-   "aliases": [
-    "Gateway Load Balancing Protocol"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "DVMRP",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Geneve",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "9P",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "AX.25",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Babel",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "BACnet",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "CAPWAP",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "DNP3",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "FCoE",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "GIOP",
-   "aliases": [
-    "General Inter-ORB Protocol"
-   ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
    "name": "IAX2",
-   "aliases": [],
+   "aliases": [
+    "Inter-Asterisk eXchange"
+   ],
    "judge": "race"
   },
   {
@@ -245,28 +446,408 @@
    "aliases": [
     "Internet Content Adaptation Protocol"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "RFB",
+   "name": "WCCP",
    "aliases": [
-    "Remote Framebuffer Protocol"
+    "Web Cache Communication Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GTP",
+   "aliases": [
+    "GPRS Tunnelling Protocol"
    ],
    "judge": "leak"
   },
   {
-   "name": "CMIP",
+   "name": "CoAP",
+   "aliases": [
+    "Constrained Application Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "gRPC",
    "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GIOP",
+   "aliases": [
+    "General Inter-ORB Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMIP",
+   "aliases": [
+    "Common Management Information Protocol"
+   ],
    "judge": "race"
   },
   {
    "name": "COPS",
+   "aliases": [
+    "Common Open Policy Service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HiSLIP",
    "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FIX",
+   "aliases": [
+    "Financial Information eXchange"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DIS",
+   "aliases": [
+    "Distributed Interactive Simulation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIP",
+   "aliases": [
+    "Common Industrial Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EtherNet/IP",
+   "aliases": [
+    "EtherNet IP",
+    "ENIP",
+    "enip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DNP3",
+   "aliases": [
+    "dnp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GOOSE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DoIP",
+   "aliases": [
+    "Diagnostics over Internet Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CFDP",
+   "aliases": [
+    "CCSDS File Delivery Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AFS",
+   "aliases": [
+    "Andrew File System"
+   ],
    "judge": "race"
   },
   {
-   "name": "ES-IS",
+   "name": "Gearman",
    "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Etch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tinc",
+   "aliases": [
+    "Tinc (protocol)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AJP",
+   "aliases": [
+    "Apache JServ Protocol",
+    "ajp13"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BEEP",
+   "aliases": [
+    "Blocks Extensible Exchange Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMQP",
+   "aliases": [
+    "Advanced Message Queuing Protocol"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dynamic Source Routing",
+   "aliases": [
+    "DSR",
+    "dsr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Babel",
+   "aliases": [
+    "Babel (protocol)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AODV",
+   "aliases": [
+    "Ad hoc On-Demand Distance Vector Routing"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DSDV",
+   "aliases": [
+    "Destination-Sequenced Distance Vector routing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DYMO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DREAM",
+   "aliases": [
+    "DREAM (protocol)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSRFLOW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ExOR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EraMobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HSLS",
+   "aliases": [
+    "Hazy Sighted Link State Routing Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HNAP",
+   "aliases": [
+    "Home Network Administration Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLSR",
+   "aliases": [
+    "Optimized Link State Routing Protocol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ODMRP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ONP",
+   "aliases": [
+    "Order One Network Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Narada",
+   "aliases": [
+    "Narada multicast protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CBRP",
+   "aliases": [
+    "Cluster Based Routing Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backhaul Adaptation Protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BGMP",
+   "aliases": [
+    "Border Gateway Multicast Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Collection Tree Protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FSR",
+   "aliases": [
+    "Fisheye State Routing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GPSR",
+   "aliases": [
+    "Greedy Perimeter Stateless Routing",
+    "Greedy Perimeter Stateless Routing in Wireless Networks"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NHRP",
+   "aliases": [
+    "Next Hop Resolution Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PNNI",
+   "aliases": [
+    "Private Network-to-Network Interface"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRP",
+   "aliases": [
+    "Spatial Reuse Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCCP",
+   "aliases": [
+    "Skinny Client Control Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TORA",
+   "aliases": [
+    "Temporally ordered routing algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TBRPF",
+   "aliases": [
+    "Topology dissemination based on reverse-path forwarding"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UDLD",
+   "aliases": [
+    "Unidirectional Link Detection"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wireless Routing Protocol",
+   "aliases": [
+    "WRP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZHLS-GF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZRP",
+   "aliases": [
+    "Zone Routing Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scalable Source Routing",
+   "aliases": [
+    "SSR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Associativity-based routing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Augmented tree-based routing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EGP",
+   "aliases": [
+    "Exterior Gateway Protocol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VSRP",
+   "aliases": [
+    "Virtual Switch Redundancy Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BFD",
+   "aliases": [
+    "Bidirectional Forwarding Detection"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BMP",
+   "aliases": [
+    "BGP Monitoring Protocol"
+   ],
    "judge": "race"
   },
   {
@@ -274,26 +855,1715 @@
    "aliases": [
     "Host Identity Protocol"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "PRP",
+   "name": "HSR",
    "aliases": [
-    "Parallel Redundancy Protocol"
+    "High-availability Seamless Redundancy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POWERLINK",
+   "aliases": [
+    "Ethernet POWERLINK",
+    "EPL",
+    "epl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gQUIC",
+   "aliases": [
+    "Google QUIC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DTLS",
+   "aliases": [
+    "Datagram Transport Layer Security"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CMPP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIMD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IAPP",
+   "aliases": [
+    "Inter-Access Point Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CAPWAP",
+   "aliases": [
+    "Control And Provisioning of Wireless Access Points"
    ],
    "judge": "race"
   },
   {
-   "name": "MRP",
+   "name": "ANSI C12.22",
    "aliases": [
-    "Media Redundancy Protocol"
+    "C12.22",
+    "c1222"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEC 60870-5-104",
+   "aliases": [
+    "IEC 104",
+    "iec104"
    ],
    "judge": "race"
+  },
+  {
+   "name": "eCPRI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HART-IP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DTCP-IP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATM Adaptation Layer 5",
+   "aliases": [
+    "AAL5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATM Adaptation Layer 2",
+   "aliases": [
+    "AAL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AES47",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AES50",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AES67",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMX192",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Babel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BatiBUS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Binkp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bolt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bootstrap Protocol",
+   "aliases": [
+    "BOOTP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Border Gateway Multicast Protocol",
+   "aliases": [
+    "BGMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIMD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Certificate Management Protocol",
+   "aliases": [
+    "CMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Certificate Management over CMS",
+   "aliases": [
+    "CMC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Challenge-Handshake Authentication Protocol",
+   "aliases": [
+    "CHAP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cisco Inter-Switch Link",
+   "aliases": [
+    "ISL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CobraNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Collection Tree Protocol",
+   "aliases": [
+    "CTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Common Management Information Protocol",
+   "aliases": [
+    "CMIP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Common Open Policy Service",
+   "aliases": [
+    "COPS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Constraint-based Routing Label Distribution Protocol",
+   "aliases": [
+    "CR-LDP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ControlNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyphal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCE/RPC",
+   "aliases": [
+    "DCE RPC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DECnet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DICT",
+   "aliases": [
+    "Dictionary Server Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DMX512",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DNS over HTTPS",
+   "aliases": [
+    "DoH"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DNS over TLS",
+   "aliases": [
+    "DoT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DNSCrypt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DREAM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dante",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data-Link Switching",
+   "aliases": [
+    "DLSw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Datagram Transport Layer Security",
+   "aliases": [
+    "DTLS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Datakit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diameter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Digital Audio Access Protocol",
+   "aliases": [
+    "DAAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Data Communications Message Protocol",
+   "aliases": [
+    "DDCMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Private Network Signalling System",
+   "aliases": [
+    "DPNSS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Directory Access Protocol",
+   "aliases": [
+    "DAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Distributed Universal Number Discovery",
+   "aliases": [
+    "DUNDi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dynamic Packet Transport",
+   "aliases": [
+    "DPT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enhanced Interior Gateway Routing Protocol",
+   "aliases": [
+    "EIGRP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "EtherSound",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ethernet VPN",
+   "aliases": [
+    "EVPN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Home Systems Protocol",
+   "aliases": [
+    "EHS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Factory Interface Network Service",
+   "aliases": [
+    "FINS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fast Local Internet Protocol",
+   "aliases": [
+    "FLIP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fast and Secure Protocol",
+   "aliases": [
+    "FASP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Financial Information eXchange",
+   "aliases": [
+    "FIX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Frame Relay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GPRS Tunnelling Protocol",
+   "aliases": [
+    "GTP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gemini",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Generalized Multi-Protocol Label Switching",
+   "aliases": [
+    "GMPLS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Generic routing encapsulation",
+   "aliases": [
+    "GRE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HTTP Live Streaming",
+   "aliases": [
+    "HLS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Handle System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Home Network Administration Protocol",
+   "aliases": [
+    "HNAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Host Monitoring Protocol",
+   "aliases": [
+    "HMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hot Standby Router Protocol",
+   "aliases": [
+    "HSRP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hybrid Wireless Mesh Protocol",
+   "aliases": [
+    "HWMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM LU6.2",
+   "aliases": [
+    "LU 6.2",
+    "LU6.2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICMP Router Discovery Protocol",
+   "aliases": [
+    "IRDP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICMP",
+   "aliases": [
+    "Internet Control Message Protocol"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ICMPv6",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IF-MAP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IP Flow Information Export",
+   "aliases": [
+    "IPFIX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IP-HTTPS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPX/SPX",
+   "aliases": [
+    "IPX",
+    "Internetwork Packet Exchange"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPv6 Routing Protocol for Low-Power and Lossy Networks",
+   "aliases": [
+    "RPL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IS-IS",
+   "aliases": [
+    "Intermediate System to Intermediate System"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "iWARP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ident",
+   "aliases": [
+    "Identification Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Identifier-Locator Network Protocol",
+   "aliases": [
+    "ILNP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Independent Computing Architecture",
+   "aliases": [
+    "ICA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IndieAuth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InterPlanetary File System",
+   "aliases": [
+    "IPFS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet Fibre Channel Protocol",
+   "aliases": [
+    "iFCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Group Management Protocol",
+   "aliases": [
+    "IGMP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet Imaging Protocol",
+   "aliases": [
+    "IIP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Open Trading Protocol",
+   "aliases": [
+    "IOTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Printing Protocol",
+   "aliases": [
+    "IPP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet Protocol Control Protocol",
+   "aliases": [
+    "IPCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Protocol Device Control",
+   "aliases": [
+    "IPDC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Storage Name Service",
+   "aliases": [
+    "iSNS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Stream Protocol",
+   "aliases": [
+    "ST-II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kerberos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Layer 2 Tunneling Protocol",
+   "aliases": [
+    "L2TP",
+    "L2TPv3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Layer 2 Forwarding Protocol",
+   "aliases": [
+    "L2F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Label Distribution Protocol",
+   "aliases": [
+    "LDP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lightweight Access Point Protocol",
+   "aliases": [
+    "LWAPP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lightweight Extensible Authentication Protocol",
+   "aliases": [
+    "LEAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Line Printer Daemon protocol",
+   "aliases": [
+    "LPD",
+    "Line Printer Daemon"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Link Layer Topology Discovery",
+   "aliases": [
+    "LLTD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Link-Local Multicast Name Resolution",
+   "aliases": [
+    "LLMNR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Local Area Transport",
+   "aliases": [
+    "LAT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LocalTalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LAPB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LonTalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M3UA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MS-CHAP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacIP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mapping of Airline Traffic over Internet Protocol",
+   "aliases": [
+    "MATIP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Media Resource Control Protocol",
+   "aliases": [
+    "MRCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Media Transfer Protocol",
+   "aliases": [
+    "MTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micro Transport Protocol",
+   "aliases": [
+    "uTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microcom Networking Protocol",
+   "aliases": [
+    "MNP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft RPC",
+   "aliases": [
+    "MSRPC",
+    "MS-RPC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Modbus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FLEX",
+   "aliases": [
+    "Motorola FLEX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multi-Drop Bus / Internal Communication Protocol",
+   "aliases": [
+    "MDB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multicast Listener Discovery",
+   "aliases": [
+    "MLD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multicast Source Discovery Protocol",
+   "aliases": [
+    "MSDP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multiple Spanning Tree Protocol",
+   "aliases": [
+    "MSTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multiprotocol Label Switching",
+   "aliases": [
+    "MPLS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NAT Port Mapping Protocol",
+   "aliases": [
+    "NAT-PMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NDMP",
+   "aliases": [
+    "Network Data Management Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NETCONF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NISO Circulation Interchange Protocol",
+   "aliases": [
+    "NCIP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Narada",
+   "aliases": [
+    "Narada multicast protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetBIOS",
+   "aliases": [
+    "NBT",
+    "NetBIOS over TCP/IP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NetFlow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NetWare Core Protocol",
+   "aliases": [
+    "NCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetWare Link Services Protocol",
+   "aliases": [
+    "NLSP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Network Virtualization using Generic Routing Encapsulation",
+   "aliases": [
+    "NVGRE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Network Voice Protocol",
+   "aliases": [
+    "NVP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Next Hop Resolution Protocol",
+   "aliases": [
+    "NHRP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Next Steps in Signaling",
+   "aliases": [
+    "NSIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nortel Discovery Protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OFTP",
+   "aliases": [
+    "Odette File Transfer Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "On Demand Routing",
+   "aliases": [
+    "ODR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenFlow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenWire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PARC Universal Packet",
+   "aliases": [
+    "PUP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PFCP",
+   "aliases": [
+    "Packet Forwarding Control Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Packet Layer Protocol",
+   "aliases": [
+    "PLP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Password Authentication Protocol",
+   "aliases": [
+    "PAP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Peer Name Resolution Protocol",
+   "aliases": [
+    "PNRP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Photuris",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Point-to-Point Protocol over ATM",
+   "aliases": [
+    "PPPoA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Point-to-Point Protocol over Ethernet",
+   "aliases": [
+    "PPPoE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Point-to-Point Tunneling Protocol",
+   "aliases": [
+    "PPTP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Port Aggregation Protocol",
+   "aliases": [
+    "PAgP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Port Control Protocol",
+   "aliases": [
+    "PCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Private Network-to-Network Interface",
+   "aliases": [
+    "PNNI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protected Extensible Authentication Protocol",
+   "aliases": [
+    "PEAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protocol-Independent Multicast",
+   "aliases": [
+    "PIM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Proximity-1 Space Link Protocol",
+   "aliases": [
+    "Proximity-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Proxy Mobile IPv6",
+   "aliases": [
+    "PMIPv6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QOTD",
+   "aliases": [
+    "Quote of the Day"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RADIUS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RANAP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RDM",
+   "aliases": [
+    "Remote Device Management"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RNSAP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RTP Control Protocol",
+   "aliases": [
+    "RTCP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Real-Time Messaging Protocol",
+   "aliases": [
+    "RTMP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Real-time Transport Protocol",
+   "aliases": [
+    "RTP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Registration Data Access Protocol",
+   "aliases": [
+    "RDAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reliable Data Protocol",
+   "aliases": [
+    "RDP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reliable Event Logging Protocol",
+   "aliases": [
+    "RELP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reliable Internet Stream Transport",
+   "aliases": [
+    "RIST"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reliable User Datagram Protocol",
+   "aliases": [
+    "RUDP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Remote Audio Output Protocol",
+   "aliases": [
+    "RAOP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Remote job entry",
+   "aliases": [
+    "RJE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Resilient Ethernet Protocol",
+   "aliases": [
+    "REP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Resource Reservation Protocol",
+   "aliases": [
+    "RSVP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Reverse Address Resolution Protocol",
+   "aliases": [
+    "RARP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Routing Information Protocol",
+   "aliases": [
+    "RIP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Server-based Certificate Validation Protocol",
+   "aliases": [
+    "SCVP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SDES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Subnetwork Dependent Convergence Protocol",
+   "aliases": [
+    "SNDCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOCKS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SPDY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Secure Neighbor Discovery",
+   "aliases": [
+    "SEND"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Secure Socket Tunneling Protocol",
+   "aliases": [
+    "SSTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Service Advertising Protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Service Location Protocol",
+   "aliases": [
+    "SLP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Session Announcement Protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Signalling System No. 7",
+   "aliases": [
+    "SS7"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Simple Authentication and Security Layer",
+   "aliases": [
+    "SASL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple Certificate Enrollment Protocol",
+   "aliases": [
+    "SCEP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple Gateway Monitoring Protocol",
+   "aliases": [
+    "SGMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple Loop Prevention Protocol",
+   "aliases": [
+    "SLPP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple Network Paging Protocol",
+   "aliases": [
+    "SNPP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skinny Client Control Protocol",
+   "aliases": [
+    "SCCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sockets Direct Protocol",
+   "aliases": [
+    "SDP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Space Communications Protocol Specifications",
+   "aliases": [
+    "SCPS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spanning Tree Protocol",
+   "aliases": [
+    "STP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Spatial Reuse Protocol",
+   "aliases": [
+    "SRP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Structured Stream Transport",
+   "aliases": [
+    "SST"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Systems Network Architecture",
+   "aliases": [
+    "SNA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "T.38",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TCP Port Service Multiplexer",
+   "aliases": [
+    "TCPMUX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TCP",
+   "aliases": [
+    "Transmission Control Protocol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UDP",
+   "aliases": [
+    "User Datagram Protocol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Telehash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telenet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telocator Alphanumeric Protocol",
+   "aliases": [
+    "TAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Teredo",
+   "aliases": [
+    "Teredo tunneling"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trivial File Transfer Protocol",
+   "aliases": [
+    "TFTP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tsunami UDP Protocol",
+   "aliases": [
+    "TSUNAMI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tunnel Setup Protocol",
+   "aliases": [
+    "TSP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UDP-based Data Transfer Protocol",
+   "aliases": [
+    "UDT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNIStim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UUCP",
+   "aliases": [
+    "Unix-to-Unix Copy Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "UniPro",
+   "aliases": [
+    "UniPro protocol stack"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unidirectional Link Detection",
+   "aliases": [
+    "UDLD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal 2nd Factor",
+   "aliases": [
+    "U2F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal Plug and Play",
+   "aliases": [
+    "UPnP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VLAN Trunking Protocol",
+   "aliases": [
+    "VTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WHOIS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WHOIS++",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Application Messaging Protocol",
+   "aliases": [
+    "WAMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Cache Communication Protocol",
+   "aliases": [
+    "WCCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Services for Devices",
+   "aliases": [
+    "WSD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebDAV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WebFinger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebNFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebTorrent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wide Area Information Server",
+   "aliases": [
+    "WAIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wireless Application Protocol",
+   "aliases": [
+    "WAP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wireless Session Protocol",
+   "aliases": [
+    "WSP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X.25",
+   "aliases": [
+    "X25"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "X.32",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X.400",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X.75",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XML-RPC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XOT",
+   "aliases": [
+    "X.25 over TCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xcast",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xpress Transport Protocol",
+   "aliases": [
+    "XTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NFS",
+   "aliases": [
+    "Network File System",
+    "NFSv4"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SMB",
+   "aliases": [
+    "CIFS",
+    "Server Message Block",
+    "SMB3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NLM",
+   "aliases": [
+    "Network Lock Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleTalk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ARP",
+   "aliases": [
+    "Address Resolution Protocol"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ethernet",
+   "aliases": [
+    "IEEE 802.3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PPP",
+   "aliases": [
+    "Point-to-Point Protocol"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SSH",
+   "aliases": [
+    "Secure Shell"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "npe"
   },
   {
    "name": "RxRPC",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phonet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARCNET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CAIF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPsec",
+   "aliases": [
+    "IP Security"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DCBX",
+   "aliases": [
+    "Data Center Bridging Exchange"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TIPC",
+   "aliases": [
+    "Transparent Inter-Process Communication"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "J1939",
+   "aliases": [
+    "SAE J1939"
+   ],
+   "judge": "heisenbug"
   }
  ]
 }

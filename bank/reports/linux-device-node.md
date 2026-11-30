@@ -207,3 +207,16 @@ Bit Flip:
 | links | done | 34 |
 | precision | done | 31 |
 | report | running |  |
+
+## Re-source report
+
+2026-11-30 15:58 UTC, scripts/bank/resource.py (pipeline v1, 567a81a). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 112 -> 112 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 60): 43 -> 43 playable. Still missed (no source names them; add by hand if they belong): /dev/vcsu, /dev/ublk-control, /dev/vsock, /dev/gpiomem, /dev/zfs, /dev/vmci, /dev/vboxguest, /dev/cpu_dma_latency, /dev/sgx_enclave, /dev/kfd, /dev/vga_arbiter, /dev/nvidia-uvm, /dev/sequencer, /dev/snd/seq, /dev/dri/renderD128, /dev/snd/timer, /dev/xen/evtchn.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 5,148 tokens in, 16,382 out; 90 s wall (scope 25s, memory 63s, sources 2s).
+
+### Added, by tier
+

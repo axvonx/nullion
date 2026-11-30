@@ -1,0 +1,132 @@
+[
+ {
+  "name": "automatic parallelization",
+  "a": {
+   "name": "automatic parallelization",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Automatic parallelization (Wikipedia Category:Compiler optimizations (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bounds-checking elimination",
+  "a": {
+   "name": "bounds-checking elimination",
+   "aliases": [
+    "bounds check elimination"
+   ],
+   "judge": "leak",
+   "evidence": "Bounds-checking elimination (Wikipedia Category:Compiler optimizations (article titles))"
+  },
+  "b": {
+   "name": "Bounds-checking elimination",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bounds-checking elimination (Wikipedia Category:Compiler optimizations (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "loop optimization",
+  "a": {
+   "name": "loop optimization",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Loop optimization (Wikipedia Category:Compiler optimizations (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "partial evaluation",
+  "a": {
+   "name": "partial evaluation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Partial evaluation (Wikipedia Category:Compiler optimizations (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "call promotion",
+  "a": {
+   "name": "call promotion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CallPromotionUtils (llvm/llvm-project/llvm/lib/Transforms/Utils (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "shrink wrapping",
+  "a": {
+   "name": "shrink wrapping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Compile-time function execution",
+  "a": null,
+  "b": {
+   "name": "Compile-time function execution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compile-time function execution (Wikipedia Category:Compiler optimizations (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Loop fission",
+  "a": null,
+  "b": {
+   "name": "Loop fission",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Loop fission and fusion (Wikipedia Category:Compiler optimizations (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dead argument elimination",
+  "a": null,
+  "b": {
+   "name": "Dead argument elimination",
+   "aliases": [
+    "argument elimination"
+   ],
+   "judge": "race",
+   "evidence": "2  argument elimination (src/llvm (head nouns: elimination, propagation, inlining, unrolling, hoisting, vectorization, optimization))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dead global elimination",
+  "a": null,
+  "b": {
+   "name": "Dead global elimination",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  dead global elimination (src/llvm (head nouns: elimination, propagation, inlining, unrolling, hoisting, vectorization, optimization))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Loop versioning",
+  "a": null,
+  "b": {
+   "name": "Loop versioning",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LoopVersioningLICM (llvm/llvm-project/llvm/lib/Transforms/Scalar (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

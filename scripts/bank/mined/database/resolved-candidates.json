@@ -1,40 +1,375 @@
 {
-  "database": [
-    {
-      "name": "Cloudflare D1",
-      "aliases": [],
-      "judge": "race",
-      "why": "Cloudflare serverless SQLite database"
-    },
-    {
-      "name": "Google Cloud Datastore",
-      "aliases": [
-        "Cloud Datastore",
-        "Datastore"
-      ],
-      "judge": "leak",
-      "why": "Google Cloud NoSQL document database"
-    },
-    {
-      "name": "MariaDB",
-      "aliases": [],
-      "judge": "npe",
-      "why": "open-source relational DBMS (MySQL fork)"
-    },
-    {
-      "name": "Apache Solr",
-      "aliases": [
-        "Solr"
-      ],
-      "judge": "leak",
-      "confidence": "low",
-      "why": "enterprise search platform and document store; borderline DBMS"
-    },
-    {
-      "name": "Prometheus",
-      "aliases": [],
-      "judge": "npe",
-      "why": "time-series database and monitoring system"
-    }
-  ]
+ "database": [
+  {
+   "name": "MySQL Cluster",
+   "aliases": [],
+   "judge": "leak",
+   "why": "MySQL's distributed clustered DBMS"
+  },
+  {
+   "name": "Oracle Rdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical Oracle relational DBMS"
+  },
+  {
+   "name": "IBM IS1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical IBM relational DBMS"
+  },
+  {
+   "name": "Advantage Database Server",
+   "aliases": [
+    "ADS"
+   ],
+   "judge": "leak",
+   "why": "Commercial embedded and server DBMS"
+  },
+  {
+   "name": "ADABAS",
+   "aliases": [
+    "Adabas"
+   ],
+   "judge": "leak",
+   "why": "Software AG mainframe DBMS"
+  },
+  {
+   "name": "Amazon SimpleDB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "AWS hosted NoSQL database service"
+  },
+  {
+   "name": "CUBRID",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Open-source relational DBMS"
+  },
+  {
+   "name": "Dynamo",
+   "aliases": [
+    "Dynamo (storage system)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Amazon paper key-value store, name ambiguous"
+  },
+  {
+   "name": "Drizzle",
+   "aliases": [
+    "Drizzle (database server)"
+   ],
+   "judge": "leak",
+   "why": "MySQL-derived lightweight DBMS fork"
+  },
+  {
+   "name": "Infobright",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Columnar analytical DBMS, MySQL-based"
+  },
+  {
+   "name": "InfiniteGraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Objectivity distributed graph database"
+  },
+  {
+   "name": "Keyspace",
+   "aliases": [
+    "Keyspace (distributed data store)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Distributed store; name ambiguous"
+  },
+  {
+   "name": "MUMPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Language-and-database system, historically DBMS"
+  },
+  {
+   "name": "NexusDB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Embedded and server relational DBMS"
+  },
+  {
+   "name": "OpenEdge Database",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Progress OpenEdge relational DBMS"
+  },
+  {
+   "name": "SequoiaDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Distributed NewSQL and NoSQL DBMS"
+  },
+  {
+   "name": "System 2000",
+   "aliases": [
+    "System 2000 (software)"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical MRI hierarchical DBMS"
+  },
+  {
+   "name": "Lightning Memory-Mapped Database",
+   "aliases": [
+    "LMDB"
+   ],
+   "judge": "leak",
+   "why": "Embedded key-value store library"
+  },
+  {
+   "name": "Essbase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Oracle OLAP multidimensional database server"
+  },
+  {
+   "name": "D1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cloudflare hosted SQLite service; ambiguous"
+  },
+  {
+   "name": "4th Dimension",
+   "aliases": [
+    "4th Dimension (software)"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical 4D integrated database system"
+  },
+  {
+   "name": "Amazon Redshift",
+   "aliases": [
+    "Redshift"
+   ],
+   "judge": "leak",
+   "why": "AWS hosted analytical data warehouse"
+  },
+  {
+   "name": "Apache Cassandra",
+   "aliases": [
+    "Cassandra"
+   ],
+   "judge": "npe",
+   "why": "Wide-column distributed NoSQL DBMS"
+  },
+  {
+   "name": "BaseX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XML native database engine"
+  },
+  {
+   "name": "Basis Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical Basis DBMS product"
+  },
+  {
+   "name": "Butler SQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical relational DBMS product"
+  },
+  {
+   "name": "DBOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical DBMS, obscure"
+  },
+  {
+   "name": "ELDIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical DBMS product, obscure"
+  },
+  {
+   "name": "IBM Business System 12",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical IBM DBMS product"
+  },
+  {
+   "name": "IdeaList",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Historical database product, unclear"
+  },
+  {
+   "name": "Kirix Strata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Desktop data tool, DBMS-like"
+  },
+  {
+   "name": "LibreOffice Base",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Desktop database app in LibreOffice"
+  },
+  {
+   "name": "Linter SQL RDBMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical named RDBMS product"
+  },
+  {
+   "name": "MySQL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Major named relational server"
+  },
+  {
+   "name": "MariaDB",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named MySQL fork DBMS"
+  },
+  {
+   "name": "MongoDB",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Named document DBMS"
+  },
+  {
+   "name": "Redis",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Named key-value store server"
+  },
+  {
+   "name": "PostgreSQL",
+   "aliases": [
+    "Postgres"
+   ],
+   "judge": "off-by-one",
+   "why": "Named relational server"
+  },
+  {
+   "name": "Oracle Database",
+   "aliases": [
+    "Oracle"
+   ],
+   "judge": "race",
+   "why": "Named commercial relational DBMS"
+  },
+  {
+   "name": "Microsoft SQL Server",
+   "aliases": [
+    "Microsoft SQL Server Express"
+   ],
+   "judge": "npe",
+   "why": "Named commercial relational server"
+  },
+  {
+   "name": "NoSQLz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named obscure NoSQL DBMS"
+  },
+  {
+   "name": "QuickDex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named historical desktop DBMS"
+  },
+  {
+   "name": "WebScaleSQL",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named MySQL fork distribution"
+  },
+  {
+   "name": "Windows Internal Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named embedded SQL Server variant"
+  },
+  {
+   "name": "Teradata",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named MPP analytical DBMS"
+  },
+  {
+   "name": "Snowflake",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named hosted cloud data service"
+  },
+  {
+   "name": "SingleStore",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named distributed SQL database"
+  },
+  {
+   "name": "ClickHouse",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named analytical column-store DBMS"
+  },
+  {
+   "name": "DuckDB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named embedded analytical library"
+  },
+  {
+   "name": "Apache OpenOffice Base",
+   "aliases": [
+    "OpenOffice.org Base"
+   ],
+   "judge": "race",
+   "why": "Named desktop database application"
+  },
+  {
+   "name": "LibreOffice Base",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named desktop database application"
+  },
+  {
+   "name": "MaxDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named SAP relational DBMS"
+  },
+  {
+   "name": "Sybase SQL Server",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named historical relational server"
+  },
+  {
+   "name": "Vectorwise",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named analytical DBMS, Actian Vector"
+  },
+  {
+   "name": "Dataphor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named DBMS with D4"
+  },
+  {
+   "name": "Extensible Storage Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Embedded database engine, unsure scope"
+  }
+ ]
 }

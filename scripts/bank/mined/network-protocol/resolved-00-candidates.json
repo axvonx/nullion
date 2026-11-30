@@ -1,0 +1,160 @@
+{
+ "network-protocol": [
+  {
+   "name": "HTTP/3",
+   "aliases": [
+    "HTTP3"
+   ],
+   "judge": "npe",
+   "why": "IETF RFC 9114 application protocol"
+  },
+  {
+   "name": "GLBP",
+   "aliases": [
+    "Gateway Load Balancing Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "Cisco first-hop redundancy protocol, wireshark dissector"
+  },
+  {
+   "name": "CARP",
+   "aliases": [
+    "Common Address Redundancy Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "Redundancy protocol, wireshark dissector"
+  },
+  {
+   "name": "Auto-RP",
+   "aliases": [
+    "AutoRP"
+   ],
+   "judge": "heisenbug",
+   "why": "Cisco multicast routing protocol, wireshark dissector"
+  },
+  {
+   "name": "GMRP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IEEE 802.1D multicast registration protocol"
+  },
+  {
+   "name": "TACACS",
+   "aliases": [
+    "Terminal Access Controller Access-Control System"
+   ],
+   "judge": "leak",
+   "why": "RFC 1492 documented historic protocol"
+  },
+  {
+   "name": "Gopher",
+   "aliases": [],
+   "judge": "leak",
+   "why": "RFC 1436 application protocol, wireshark dissector"
+  },
+  {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "leak",
+   "why": "RFC 1288 protocol, wireshark dissector"
+  },
+  {
+   "name": "DSI",
+   "aliases": [
+    "Data Stream Interface"
+   ],
+   "judge": "heisenbug",
+   "why": "AppleTalk protocol, wireshark dissector"
+  },
+  {
+   "name": "XNS",
+   "aliases": [
+    "Xerox Network Systems"
+   ],
+   "judge": "heisenbug",
+   "why": "Historic Xerox protocol suite, wireshark dissector"
+  },
+  {
+   "name": "FCIP",
+   "aliases": [
+    "Fibre Channel over IP"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 3821 storage tunnelling protocol, wireshark dissector"
+  },
+  {
+   "name": "FIP",
+   "aliases": [
+    "FCoE Initialization Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "FC-BB-5 standard protocol, wireshark dissector"
+  },
+  {
+   "name": "ARCNET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic ANSI link-layer protocol, wireshark dissector"
+  },
+  {
+   "name": "Cisco HDLC",
+   "aliases": [
+    "CHDLC"
+   ],
+   "judge": "heisenbug",
+   "why": "Cisco vendor link protocol, wireshark dissector"
+  },
+  {
+   "name": "6LoWPAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RFC 4944 IPv6 over low-power links"
+  },
+  {
+   "name": "eDonkey",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Documented P2P application protocol, wireshark dissector"
+  },
+  {
+   "name": "Diameter",
+   "aliases": [],
+   "judge": "leak",
+   "why": "RFC 6733 AAA protocol, wireshark dissector"
+  },
+  {
+   "name": "H.248",
+   "aliases": [
+    "Megaco"
+   ],
+   "judge": "race",
+   "why": "ITU-T H.248 gateway control protocol, wireshark dissector"
+  },
+  {
+   "name": "ICP",
+   "aliases": [
+    "Internet Cache Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 2186 cache protocol, wireshark dissector"
+  },
+  {
+   "name": "Gadu-Gadu",
+   "aliases": [
+    "Gadu Gadu"
+   ],
+   "judge": "heisenbug",
+   "why": "Polish IM protocol, wireshark dissector",
+   "confidence": "low"
+  },
+  {
+   "name": "AWDL",
+   "aliases": [
+    "Apple Wireless Direct Link"
+   ],
+   "judge": "heisenbug",
+   "why": "Apple proprietary link protocol, reverse-engineered",
+   "confidence": "low"
+  }
+ ]
+}

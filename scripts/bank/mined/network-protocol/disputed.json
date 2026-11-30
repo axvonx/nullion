@@ -1,100 +1,33 @@
 [
  {
-  "name": "HTTP/2",
-  "a": {
-   "name": "HTTP/2",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "packet-http2",
-   "why": "Hypertext Transfer Protocol Version 2 (RFC 9113)"
-  },
-  "b": {
-   "name": "HTTP/2",
-   "aliases": [
-    "HTTP2"
-   ],
-   "judge": "race",
-   "evidence": "packet-http2",
-   "why": "binary HTTP successor"
-  },
-  "batch": "batch-00.txt"
- },
- {
   "name": "HTTP/3",
   "a": {
-   "name": "HTTP/3",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "packet-http3",
-   "why": "Hypertext Transfer Protocol Version 3 (RFC 9114)"
-  },
-  "b": {
    "name": "HTTP/3",
    "aliases": [
     "HTTP3"
    ],
+   "judge": "npe",
+   "evidence": "packet-http3 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "HTTP/3",
+   "aliases": [
+    "http3"
+   ],
    "judge": "race",
-   "evidence": "packet-http3",
-   "why": "HTTP over QUIC"
+   "evidence": "packet-http3 (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "I2C",
+  "name": "GLBP",
   "a": {
-   "name": "I2C",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "17  i2c protocol",
-   "why": "Inter-Integrated Circuit serial bus protocol"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SPI",
-  "a": {
-   "name": "SPI",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "5  spi protocol",
-   "why": "Serial Peripheral Interface bus protocol"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "H.323",
-  "a": {
-   "name": "H.323",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-h323",
-   "why": "ITU-T multimedia communications protocol"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Finger",
-  "a": {
-   "name": "Finger",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-finger",
-   "why": "Finger user information protocol (RFC 1288)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SMBus",
-  "a": {
-   "name": "SMBus",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "6  smbus protocol",
-   "why": "System Management Bus protocol"
+   "name": "GLBP",
+   "aliases": [
+    "Gateway Load Balancing Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-glbp (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
@@ -103,46 +36,165 @@
   "name": "CARP",
   "a": {
    "name": "CARP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-carp",
-   "why": "Common Address Redundancy Protocol"
+   "aliases": [
+    "Common Address Redundancy Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-carp (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "6LoWPAN",
+  "name": "Auto-RP",
   "a": {
-   "name": "6LoWPAN",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-6lowpan",
-   "why": "IPv6 over Low-Power Wireless Personal Area Networks (RFC 4944)"
+   "name": "Auto-RP",
+   "aliases": [
+    "AutoRP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-auto_rp (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "AODV",
+  "name": "GMRP",
   "a": {
-   "name": "AODV",
+   "name": "GMRP",
    "aliases": [],
-   "judge": "race",
-   "evidence": "packet-aodv",
-   "why": "Ad hoc On-Demand Distance Vector routing (RFC 3561)"
+   "judge": "heisenbug",
+   "evidence": "packet-gmrp (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "AoE",
+  "name": "TACACS",
   "a": {
-   "name": "AoE",
+   "name": "TACACS",
    "aliases": [],
+   "judge": "leak",
+   "evidence": "TACACS (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": {
+   "name": "TACACS",
+   "aliases": [
+    "Terminal Access Controller Access-Control System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TACACS (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gopher",
+  "a": {
+   "name": "Gopher",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "packet-gopher (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "Gopher",
+   "aliases": [
+    "gopher"
+   ],
    "judge": "race",
-   "evidence": "packet-aoe",
-   "why": "ATA over Ethernet storage protocol"
+   "evidence": "packet-gopher (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Finger",
+  "a": {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-finger (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "Finger",
+   "aliases": [
+    "finger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-finger (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gadu-Gadu",
+  "a": {
+   "name": "Gadu-Gadu",
+   "aliases": [
+    "Gadu Gadu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-gadu-gadu (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DSI",
+  "a": {
+   "name": "DSI",
+   "aliases": [
+    "Data Stream Interface"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dsi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XNS",
+  "a": {
+   "name": "XNS",
+   "aliases": [
+    "Xerox Network Systems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-3com-xns (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DECnet",
+  "a": {
+   "name": "DECnet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FCIP",
+  "a": {
+   "name": "FCIP",
+   "aliases": [
+    "Fibre Channel over IP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-fcip (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FIP",
+  "a": {
+   "name": "FIP",
+   "aliases": [
+    "FCoE Initialization Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-fip (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
@@ -152,9 +204,202 @@
   "a": {
    "name": "ARCNET",
    "aliases": [],
-   "judge": "race",
-   "evidence": "packet-arcnet",
-   "why": "Attached Resource Computer NETwork protocol"
+   "judge": "heisenbug",
+   "evidence": "packet-arcnet (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "L2CAP",
+  "a": {
+   "name": "L2CAP",
+   "aliases": [
+    "Logical Link Control and Adaptation Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RFCOMM",
+  "a": {
+   "name": "RFCOMM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SDP",
+  "a": {
+   "name": "SDP",
+   "aliases": [
+    "Service Discovery Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ATT",
+  "a": {
+   "name": "ATT",
+   "aliases": [
+    "Attribute Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMP",
+  "a": {
+   "name": "SMP",
+   "aliases": [
+    "Security Manager Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BNEP",
+  "a": {
+   "name": "BNEP",
+   "aliases": [
+    "Bluetooth Network Encapsulation Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AVDTP",
+  "a": {
+   "name": "AVDTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AVCTP",
+  "a": {
+   "name": "AVCTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AVRCP",
+  "a": {
+   "name": "AVRCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LMP",
+  "a": {
+   "name": "LMP",
+   "aliases": [
+    "Link Manager Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MCAP",
+  "a": {
+   "name": "MCAP",
+   "aliases": [
+    "Multi-Channel Adaptation Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bluetooth Mesh",
+  "a": {
+   "name": "Bluetooth Mesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AWDL",
+  "a": {
+   "name": "AWDL",
+   "aliases": [
+    "Apple Wireless Direct Link"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-awdl (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cisco HDLC",
+  "a": {
+   "name": "Cisco HDLC",
+   "aliases": [
+    "CHDLC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-chdlc (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "6LoWPAN",
+  "a": {
+   "name": "6LoWPAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-6lowpan (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eDonkey",
+  "a": {
+   "name": "eDonkey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-edonkey (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
@@ -164,400 +409,831 @@
   "a": {
    "name": "Diameter",
    "aliases": [],
-   "judge": "race",
-   "evidence": "packet-diameter",
-   "why": "Diameter AAA protocol (RFC 6733)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "EAPOL",
-  "a": {
-   "name": "EAPOL",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-eapol",
-   "why": "EAP over LAN (IEEE 802.1X)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FDDI",
-  "a": {
-   "name": "FDDI",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-fddi",
-   "why": "Fiber Distributed Data Interface"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "GTP",
-  "a": {
-   "name": "GTP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-gtp",
-   "why": "GPRS Tunneling Protocol"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "CHARGEN",
-  "a": {
-   "name": "CHARGEN",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-chargen",
-   "why": "Character Generator Protocol (RFC 864)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Daytime",
-  "a": {
-   "name": "Daytime",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-daytime",
-   "why": "Daytime Protocol (RFC 867)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Discard",
-  "a": {
-   "name": "Discard",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-discard",
-   "why": "Discard Protocol (RFC 863)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "BEEP",
-  "a": {
-   "name": "BEEP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-beep",
-   "why": "Blocks Extensible Exchange Protocol (RFC 3080)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "CLNP",
-  "a": {
-   "name": "CLNP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-clnp",
-   "why": "Connectionless-mode Network Protocol (ISO 8473)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "EtherIP",
-  "a": {
-   "name": "EtherIP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-etherip",
-   "why": "Tunneling Ethernet frames in IP (RFC 3378)"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "UDP",
-  "a": null,
-  "b": {
-   "name": "UDP",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)",
-   "why": "core transport protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Ethernet",
-  "a": null,
-  "b": {
-   "name": "Ethernet",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "packet-eth",
-   "why": "link-layer protocol everyone knows"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "AppleTalk",
-  "a": null,
-  "b": {
-   "name": "AppleTalk",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-atalk",
-   "why": "Apple network stack"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "CIFS",
-  "a": null,
-  "b": {
-   "name": "CIFS",
-   "aliases": [],
    "judge": "leak",
-   "evidence": "cifs protocol (kernel)",
-   "why": "SMB dialect, Windows file sharing"
+   "evidence": "packet-diameter (wireshark/wireshark/epan/dissectors (file names))"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Bitcoin protocol",
-  "a": null,
-  "b": {
-   "name": "Bitcoin protocol",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-bitcoin",
-   "why": "peer-to-peer node protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "eDonkey",
-  "a": null,
-  "b": {
-   "name": "eDonkey",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-edonkey",
-   "why": "P2P file sharing network"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Gnutella",
-  "a": null,
-  "b": {
-   "name": "Gnutella",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-gnutella",
-   "why": "early P2P protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ATM",
-  "a": null,
-  "b": {
-   "name": "ATM",
+  "name": "H.248",
+  "a": {
+   "name": "H.248",
    "aliases": [
-    "Asynchronous Transfer Mode"
+    "Megaco"
    ],
    "judge": "leak",
-   "evidence": "packet-atm",
-   "why": "cell-switched network protocol"
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": {
+   "name": "H.248",
+   "aliases": [
+    "h248",
+    "Megaco"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-h248 (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "HL7",
-  "a": null,
-  "b": {
-   "name": "HL7",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-hl7",
-   "why": "healthcare messaging standard"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "XTP",
-  "a": null,
-  "b": {
-   "name": "XTP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "memory (no source)",
-   "why": "Xpress Transfer Protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ZMODEM",
-  "a": null,
-  "b": {
-   "name": "ZMODEM",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)",
-   "why": "BBS-era file transfer protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Chaosnet",
-  "a": null,
-  "b": {
-   "name": "Chaosnet",
+  "name": "H.223",
+  "a": {
+   "name": "H.223",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "memory (no source)",
-   "why": "MIT Chaos network protocol"
+   "evidence": "unverified: the filter says batch, no line names it"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "USB/IP",
-  "a": null,
-  "b": {
-   "name": "USB/IP",
+  "name": "H.224",
+  "a": {
+   "name": "H.224",
    "aliases": [],
-   "judge": "race",
-   "evidence": "usbip_protocol (kernel)",
-   "why": "USB over network protocol"
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "NC-SI",
-  "a": null,
-  "b": {
-   "name": "NC-SI",
+  "name": "H.235",
+  "a": {
+   "name": "H.235",
    "aliases": [],
-   "judge": "race",
-   "evidence": "data-ncsi",
-   "why": "DMTF sideband management protocol"
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "ISOBUS",
-  "a": null,
-  "b": {
-   "name": "ISOBUS",
+  "name": "H.450",
+  "a": {
+   "name": "H.450",
    "aliases": [],
-   "judge": "race",
-   "evidence": "data-isobus",
-   "why": "ISO 11783 vehicle bus protocol"
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "L2CAP",
-  "a": null,
-  "b": {
-   "name": "L2CAP",
+  "name": "H.460",
+  "a": {
+   "name": "H.460",
    "aliases": [],
-   "judge": "race",
-   "evidence": "packet-btl2cap",
-   "why": "Bluetooth logical link protocol"
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "AFP",
-  "a": null,
-  "b": {
-   "name": "AFP",
+  "name": "H.501",
+  "a": {
+   "name": "H.501",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ICP",
+  "a": {
+   "name": "ICP",
    "aliases": [
-    "Apple Filing Protocol"
+    "Internet Cache Protocol"
    ],
-   "judge": "race",
-   "evidence": "packet-afp",
-   "why": "Apple network file protocol"
+   "judge": "heisenbug",
+   "evidence": "packet-icp (wireshark/wireshark/epan/dissectors (file names))"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "AJP",
-  "a": null,
-  "b": {
-   "name": "AJP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-ajp13",
-   "why": "Apache JServ wire protocol"
+  "name": "CAMEL",
+  "a": {
+   "name": "CAMEL",
+   "aliases": [
+    "Customised Applications for Mobile network Enhanced Logic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-camel (wireshark/wireshark/epan/dissectors (file names))"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "ATA over Ethernet",
-  "a": null,
-  "b": {
-   "name": "ATA over Ethernet",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-aoe",
-   "why": "AoE block storage protocol"
+  "name": "MAP",
+  "a": {
+   "name": "MAP",
+   "aliases": [
+    "Mobile Application Part"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ansi_map (wireshark/wireshark/epan/dissectors (file names))"
   },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BSSAP",
+  "a": {
+   "name": "BSSAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-bssap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BSSGP",
+  "a": {
+   "name": "BSSGP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-bssgp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HNBAP",
+  "a": {
+   "name": "HNBAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-hnbap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "E1AP",
+  "a": {
+   "name": "E1AP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-e1ap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "F1AP",
+  "a": {
+   "name": "F1AP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-f1ap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "E2AP",
+  "a": {
+   "name": "E2AP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-e2ap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ALCAP",
+  "a": {
+   "name": "ALCAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-alcap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BICC",
+  "a": {
+   "name": "BICC",
+   "aliases": [
+    "Bearer Independent Call Control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bicc_mst (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TCAP",
+  "a": {
+   "name": "TCAP",
+   "aliases": [
+    "Transaction Capabilities Application Part"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ansi_tcap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DCE/RPC",
+  "a": {
+   "name": "DCE/RPC",
+   "aliases": [
+    "DCERPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dcerpc (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DCOM",
+  "a": {
+   "name": "DCOM",
+   "aliases": [
+    "Distributed Component Object Model"
+   ],
+   "judge": "leak",
+   "evidence": "packet-dcom (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DAP",
+  "a": {
+   "name": "DAP",
+   "aliases": [
+    "Directory Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ACAP",
+  "a": {
+   "name": "ACAP",
+   "aliases": [
+    "Application Configuration Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-acap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CMP",
+  "a": {
+   "name": "CMP",
+   "aliases": [
+    "Certificate Management Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-asam-cmp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ForCES",
+  "a": {
+   "name": "ForCES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-forces (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HSMS",
+  "a": {
+   "name": "HSMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-hsms (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DeviceNet",
+  "a": {
+   "name": "DeviceNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-devicenet (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CANopen",
+  "a": {
+   "name": "CANopen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-canopen (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FlexRay",
+  "a": {
+   "name": "FlexRay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-flexray (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DMX512",
+  "a": {
+   "name": "DMX512",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
   "name": "Art-Net",
-  "a": null,
-  "b": {
+  "a": {
    "name": "Art-Net",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-artnet",
-   "why": "lighting control over Ethernet"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ASTERIX",
-  "a": null,
-  "b": {
-   "name": "ASTERIX",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-asterix",
-   "why": "air traffic surveillance format"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "AgentX",
-  "a": null,
-  "b": {
-   "name": "AgentX",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-agentx",
-   "why": "SNMP subagent protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "BMP",
-  "a": null,
-  "b": {
-   "name": "BMP",
    "aliases": [
-    "BGP Monitoring Protocol"
+    "ArtNet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-artnet (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CIGI",
+  "a": {
+   "name": "CIGI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-cigi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CITP",
+  "a": {
+   "name": "CITP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-citp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CCSDS",
+  "a": {
+   "name": "CCSDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-ccsds-sp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "9P",
+  "a": {
+   "name": "9P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-9p (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ceph",
+  "a": {
+   "name": "Ceph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-ceph (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FastCGI",
+  "a": {
+   "name": "FastCGI",
+   "aliases": [
+    "FCGI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-fcgi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HL7",
+  "a": {
+   "name": "HL7",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-hl7 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Banana",
+  "a": {
+   "name": "Banana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-banana (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DRDA",
+  "a": {
+   "name": "DRDA",
+   "aliases": [
+    "Distributed Relational Database Architecture"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-drda (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "D-Bus",
+  "a": {
+   "name": "D-Bus",
+   "aliases": [
+    "DBus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dbus (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Totem",
+  "a": {
+   "name": "Totem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SCION",
+  "a": {
+   "name": "SCION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCION (Internet architecture) (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DLEP",
+  "a": {
+   "name": "DLEP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-dlep (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DLSw",
+  "a": {
+   "name": "DLSw",
+   "aliases": [
+    "Data Link Switching"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dlsw (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DXL",
+  "a": {
+   "name": "DXL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-dxl (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DAAP",
+  "a": {
+   "name": "DAAP",
+   "aliases": [
+    "Digital Audio Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-daap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Abiding Geocast",
+  "a": {
+   "name": "Abiding Geocast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Abiding Geocast / Stored Geocast (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MOR",
+  "a": {
+   "name": "MOR",
+   "aliases": [
+    "Multipath On-demand Routing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multipath On-demand Routing (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ODR",
+  "a": {
+   "name": "ODR",
+   "aliases": [
+    "On Demand Routing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multipath On-demand Routing (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VMPS",
+  "a": {
+   "name": "VMPS",
+   "aliases": [
+    "VLAN Management Policy Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VLAN Management Policy Server (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VRR",
+  "a": {
+   "name": "VRR",
+   "aliases": [
+    "Vehicular Reactive Routing protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vehicular Reactive Routing protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BIER",
+  "a": {
+   "name": "BIER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-bier (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GFP",
+  "a": {
+   "name": "GFP",
+   "aliases": [
+    "Generic Framing Procedure"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-gfp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "APRS",
+  "a": {
+   "name": "APRS",
+   "aliases": [
+    "Automatic Packet Reporting System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-aprs (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ACN",
+  "a": {
+   "name": "ACN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-acn (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EGD",
+  "a": {
+   "name": "EGD",
+   "aliases": [
+    "Ethernet Global Data"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-egd (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ELMI",
+  "a": {
+   "name": "ELMI",
+   "aliases": [
+    "Ethernet Local Management Interface"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-elmi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FTAM",
+  "a": {
+   "name": "FTAM",
+   "aliases": [
+    "File Transfer, Access and Management"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ftam (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "COSEM",
+  "a": {
+   "name": "COSEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-cosem (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EDHOC",
+  "a": {
+   "name": "EDHOC",
+   "aliases": [
+    "Ephemeral Diffie-Hellman Over COSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-edhoc (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DECT",
+  "a": {
+   "name": "DECT",
+   "aliases": [
+    "Digital Enhanced Cordless Telecommunications"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dect (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bundle Protocol",
+  "a": {
+   "name": "Bundle Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TCP",
+  "a": null,
+  "b": {
+   "name": "TCP",
+   "aliases": [
+    "tcp"
    ],
    "judge": "race",
-   "evidence": "packet-bmp",
-   "why": "BGP route monitoring protocol"
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BACnet",
+  "a": null,
+  "b": {
+   "name": "BACnet",
+   "aliases": [
+    "bacnet"
+   ],
+   "judge": "race",
+   "evidence": "data-bacnet (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Interlaken",
+  "a": null,
+  "b": {
+   "name": "Interlaken",
+   "aliases": [
+    "Interlaken (networking)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Interlaken (networking) (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cisco Discovery Protocol",
+  "a": null,
+  "b": {
+   "name": "Cisco Discovery Protocol",
+   "aliases": [
+    "cdp"
+   ],
+   "judge": "race",
+   "evidence": "packet-cdp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BFCP",
+  "a": null,
+  "b": {
+   "name": "BFCP",
+   "aliases": [
+    "bfcp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bfcp (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
@@ -566,254 +1242,142 @@
   "a": null,
   "b": {
    "name": "BJNP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-bjnp",
-   "why": "Canon printer network protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "BIER",
-  "a": null,
-  "b": {
-   "name": "BIER",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-bier",
-   "why": "bit-indexed multicast forwarding"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "BPSec",
-  "a": null,
-  "b": {
-   "name": "BPSec",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-bpsec",
-   "why": "bundle protocol security"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Bundle Protocol version 7",
-  "a": null,
-  "b": {
-   "name": "Bundle Protocol version 7",
    "aliases": [
-    "BPv7"
-   ],
-   "judge": "race",
-   "evidence": "packet-bpv7",
-   "why": "delay-tolerant networking protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "B.A.T.M.A.N.",
-  "a": null,
-  "b": {
-   "name": "B.A.T.M.A.N.",
-   "aliases": [
-    "BATMAN"
+    "bjnp"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-batadv",
-   "why": "mesh routing protocol"
+   "evidence": "packet-bjnp (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "CANopen",
+  "name": "AOE",
   "a": null,
   "b": {
-   "name": "CANopen",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-canopen",
-   "why": "CAN-based industrial protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "CCSDS File Delivery Protocol",
-  "a": null,
-  "b": {
-   "name": "CCSDS File Delivery Protocol",
+   "name": "AOE",
    "aliases": [
-    "CFDP"
+    "aoe",
+    "ATA over Ethernet"
    ],
-   "judge": "race",
-   "evidence": "packet-cfdp",
-   "why": "space file transfer protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Common Industrial Protocol",
-  "a": null,
-  "b": {
-   "name": "Common Industrial Protocol",
-   "aliases": [
-    "CIP"
-   ],
-   "judge": "race",
-   "evidence": "packet-cip",
-   "why": "industrial automation protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Totem Single Ring Protocol",
-  "a": null,
-  "b": {
-   "name": "Totem Single Ring Protocol",
-   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "packet-corosync-totemsrp",
-   "why": "cluster membership protocol"
+   "evidence": "packet-aoe (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "DoIP",
+  "name": "AgentX",
   "a": null,
   "b": {
-   "name": "DoIP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-doip",
-   "why": "automotive diagnostics over IP"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "DOCSIS",
-  "a": null,
-  "b": {
-   "name": "DOCSIS",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-docsis",
-   "why": "cable modem protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Dynamic Trunking Protocol",
-  "a": null,
-  "b": {
-   "name": "Dynamic Trunking Protocol",
+   "name": "AgentX",
    "aliases": [
-    "DTP"
+    "agentx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-agentx (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AMT",
+  "a": null,
+  "b": {
+   "name": "AMT",
+   "aliases": [
+    "amt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-amt (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ANCP",
+  "a": null,
+  "b": {
+   "name": "ANCP",
+   "aliases": [
+    "ancp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ancp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ASAP",
+  "a": null,
+  "b": {
+   "name": "ASAP",
+   "aliases": [
+    "asap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-asap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ENRP",
+  "a": null,
+  "b": {
+   "name": "ENRP",
+   "aliases": [
+    "enrp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-asap+enrp-common (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BPv6",
+  "a": null,
+  "b": {
+   "name": "BPv6",
+   "aliases": [
+    "bpv6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bpv6 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BPv7",
+  "a": null,
+  "b": {
+   "name": "BPv7",
+   "aliases": [
+    "bpv7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bpv7 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bitcoin",
+  "a": null,
+  "b": {
+   "name": "Bitcoin",
+   "aliases": [
+    "bitcoin"
    ],
    "judge": "race",
-   "evidence": "packet-dtp",
-   "why": "Cisco switch trunk negotiation"
+   "evidence": "packet-bitcoin (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "eCPRI",
+  "name": "DPNSS",
   "a": null,
   "b": {
-   "name": "eCPRI",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-ecpri",
-   "why": "radio fronthaul protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Ethernet POWERLINK",
-  "a": null,
-  "b": {
-   "name": "Ethernet POWERLINK",
+   "name": "DPNSS",
    "aliases": [
-    "EPL"
+    "dpnss"
    ],
-   "judge": "race",
-   "evidence": "packet-epl",
-   "why": "real-time industrial Ethernet"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "EtherNet/IP",
-  "a": null,
-  "b": {
-   "name": "EtherNet/IP",
-   "aliases": [
-    "ENIP"
-   ],
-   "judge": "race",
-   "evidence": "packet-enip",
-   "why": "industrial Ethernet protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Fibre Channel Protocol",
-  "a": null,
-  "b": {
-   "name": "Fibre Channel Protocol",
-   "aliases": [
-    "FCP"
-   ],
-   "judge": "race",
-   "evidence": "packet-fcp",
-   "why": "SCSI over Fibre Channel"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FCIP",
-  "a": null,
-  "b": {
-   "name": "FCIP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-fcip",
-   "why": "Fibre Channel over IP"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FMTP",
-  "a": null,
-  "b": {
-   "name": "FMTP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-fmtp",
-   "why": "flight message transfer protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FTAM",
-  "a": null,
-  "b": {
-   "name": "FTAM",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-ftam",
-   "why": "OSI file transfer protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FlexRay",
-  "a": null,
-  "b": {
-   "name": "FlexRay",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-flexray",
-   "why": "automotive deterministic bus protocol"
+   "judge": "heisenbug",
+   "evidence": "packet-dpnss (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
@@ -822,126 +1386,51 @@
   "a": null,
   "b": {
    "name": "FLIP",
-   "aliases": [],
+   "aliases": [
+    "flip"
+   ],
    "judge": "heisenbug",
-   "evidence": "packet-flip",
-   "why": "Amoeba distributed OS protocol"
+   "evidence": "packet-flip (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "GELF",
+  "name": "GUE",
   "a": null,
   "b": {
-   "name": "GELF",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-gelf",
-   "why": "Graylog log transport format"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Generic Framing Procedure",
-  "a": null,
-  "b": {
-   "name": "Generic Framing Procedure",
+   "name": "GUE",
    "aliases": [
-    "GFP"
+    "gue",
+    "Generic UDP Encapsulation"
    ],
-   "judge": "race",
-   "evidence": "packet-gfp",
-   "why": "ITU transport framing protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "GARP Multicast Registration Protocol",
-  "a": null,
-  "b": {
-   "name": "GARP Multicast Registration Protocol",
-   "aliases": [
-    "GMRP"
-   ],
-   "judge": "race",
-   "evidence": "packet-gmrp",
-   "why": "multicast registration over GARP"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "GARP VLAN Registration Protocol",
-  "a": null,
-  "b": {
-   "name": "GARP VLAN Registration Protocol",
-   "aliases": [
-    "GVRP"
-   ],
-   "judge": "race",
-   "evidence": "packet-gvrp",
-   "why": "VLAN registration over GARP"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "GOOSE",
-  "a": null,
-  "b": {
-   "name": "GOOSE",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-goose",
-   "why": "IEC 61850 substation messaging"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "gQUIC",
-  "a": null,
-  "b": {
-   "name": "gQUIC",
-   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "packet-gquic",
-   "why": "Google's original QUIC"
+   "evidence": "packet-gue (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "HART-IP",
+  "name": "GVCP",
   "a": null,
   "b": {
-   "name": "HART-IP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-hartip",
-   "why": "HART industrial protocol over IP"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "HiSLIP",
-  "a": null,
-  "b": {
-   "name": "HiSLIP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-hislip",
-   "why": "instrument control over TCP"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "High-Speed SECS Message Service",
-  "a": null,
-  "b": {
-   "name": "High-Speed SECS Message Service",
+   "name": "GVCP",
    "aliases": [
-    "HSMS"
+    "gvcp"
    ],
-   "judge": "race",
-   "evidence": "packet-hsms",
-   "why": "semiconductor equipment messaging"
+   "judge": "heisenbug",
+   "evidence": "packet-gvcp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GVSP",
+  "a": null,
+  "b": {
+   "name": "GVSP",
+   "aliases": [
+    "gvsp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-gvsp (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
@@ -950,181 +1439,1787 @@
   "a": null,
   "b": {
    "name": "hpfeeds",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-hpfeeds",
-   "why": "honeypot feed protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Inter-Access Point Protocol",
-  "a": null,
-  "b": {
-   "name": "Inter-Access Point Protocol",
    "aliases": [
-    "IAPP"
+    "hpfeeds"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-iapp",
-   "why": "802.11 access point handover protocol"
+   "evidence": "packet-hpfeeds (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Internet Cache Protocol",
+  "name": "IEEE 802.1ah",
   "a": null,
   "b": {
-   "name": "Internet Cache Protocol",
+   "name": "IEEE 802.1ah",
    "aliases": [
-    "ICP"
-   ],
-   "judge": "race",
-   "evidence": "packet-icp",
-   "why": "inter-cache query protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Inter-Domain Routing Protocol",
-  "a": null,
-  "b": {
-   "name": "Inter-Domain Routing Protocol",
-   "aliases": [
-    "IDRP"
+    "ieee8021ah"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-idrp",
-   "why": "OSI inter-domain routing protocol"
+   "evidence": "packet-ieee8021ah (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "IEC 60870-5-104",
+  "name": "IEEE 802.1CB",
   "a": null,
   "b": {
-   "name": "IEC 60870-5-104",
+   "name": "IEEE 802.1CB",
    "aliases": [
-    "IEC 104"
+    "ieee8021cb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ieee8021cb (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Git",
+  "a": null,
+  "b": {
+   "name": "Git",
+   "aliases": [
+    "git"
    ],
    "judge": "race",
-   "evidence": "packet-iec104",
-   "why": "SCADA telecontrol protocol"
+   "evidence": "packet-git (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "IEEE 802.15.4",
+  "name": "Gobbled",
   "a": null,
   "b": {
-   "name": "IEEE 802.15.4",
-   "aliases": [
-    "802.15.4"
-   ],
-   "judge": "race",
-   "evidence": "packet-ieee802154",
-   "why": "low-power wireless standard"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "iFCP",
-  "a": null,
-  "b": {
-   "name": "iFCP",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-ifcp",
-   "why": "Fibre Channel over IP gateway protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "High-availability Seamless Redundancy",
-  "a": null,
-  "b": {
-   "name": "High-availability Seamless Redundancy",
-   "aliases": [
-    "HSR"
-   ],
-   "judge": "race",
-   "evidence": "packet-hsr",
-   "why": "IEC 62439-3 redundancy protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Data Center Bridging Exchange",
-  "a": null,
-  "b": {
-   "name": "Data Center Bridging Exchange",
-   "aliases": [
-    "DCBX"
-   ],
-   "judge": "race",
-   "evidence": "dcbx protocol (kernel)",
-   "why": "data center Ethernet negotiation"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Witness protocol",
-  "a": null,
-  "b": {
-   "name": "Witness protocol",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "witness protocol (kernel)",
-   "why": "Windows cluster witness protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FUSE protocol",
-  "a": null,
-  "b": {
-   "name": "FUSE protocol",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "fuse protocol (kernel)",
-   "why": "userspace filesystem request protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Banana",
-  "a": null,
-  "b": {
-   "name": "Banana",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "packet-banana",
-   "why": "Twisted serialization protocol"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "AYIYA",
-  "a": null,
-  "b": {
-   "name": "AYIYA",
+   "name": "Gobbled",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "packet-ayiya",
-   "why": "anything-in-anything tunnel protocol"
+   "evidence": "memory (no source)"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "HyperSCSI",
-  "a": null,
-  "b": {
-   "name": "HyperSCSI",
+  "name": "3+Share",
+  "a": {
+   "name": "3+Share",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "packet-hyperscsi",
-   "why": "SCSI over Ethernet protocol"
+   "evidence": "3+Share (Wikipedia Category:Network protocols (article titles))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Association Control Service Element",
+  "a": {
+   "name": "Association Control Service Element",
+   "aliases": [
+    "ACSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Association Control Service Element (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Alternating bit protocol",
+  "a": {
+   "name": "Alternating bit protocol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Alternating bit protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Asynchronous Layered Coding",
+  "a": {
+   "name": "Asynchronous Layered Coding",
+   "aliases": [
+    "ALC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Asynchronous Layered Coding (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Automatic Certificate Management Environment",
+  "a": {
+   "name": "Automatic Certificate Management Environment",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Automatic Certificate Management Environment (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "ACME",
+   "aliases": [
+    "Automatic Certificate Management Environment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Automatic Certificate Management Environment (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Backhaul Adaptation Protocol",
+  "a": {
+   "name": "Backhaul Adaptation Protocol",
+   "aliases": [
+    "BAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Backhaul Adaptation Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Banyan VINES",
+  "a": {
+   "name": "Banyan VINES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Banyan VINES (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bearer-Independent Call Control",
+  "a": {
+   "name": "Bearer-Independent Call Control",
+   "aliases": [
+    "BICC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bearer-Independent Call Control (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CcTalk",
+  "a": {
+   "name": "CcTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CcTalk (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Central Authentication Service",
+  "a": {
+   "name": "Central Authentication Service",
+   "aliases": [
+    "CAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Central Authentication Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "Central Authentication Service",
+   "aliases": [
+    "CAS"
+   ],
+   "judge": "leak",
+   "evidence": "Central Authentication Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cisco Compatible EXtensions",
+  "a": {
+   "name": "Cisco Compatible EXtensions",
+   "aliases": [
+    "CCX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cisco Compatible EXtensions (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Coloured Book protocols",
+  "a": {
+   "name": "Coloured Book protocols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coloured Book protocols (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Commercial Internet Protocol Security Option",
+  "a": {
+   "name": "Commercial Internet Protocol Security Option",
+   "aliases": [
+    "CIPSO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Commercial Internet Protocol Security Option (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Common Indexing Protocol",
+  "a": {
+   "name": "Common Indexing Protocol",
+   "aliases": [
+    "CIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Indexing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Content Vectoring Protocol",
+  "a": {
+   "name": "Content Vectoring Protocol",
+   "aliases": [
+    "CVP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Content Vectoring Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DIXIE",
+  "a": {
+   "name": "DIXIE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIXIE (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Devices Profile for Web Services",
+  "a": {
+   "name": "Devices Profile for Web Services",
+   "aliases": [
+    "DPWS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Devices Profile for Web Services (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Digital Media Access Protocol",
+  "a": {
+   "name": "Digital Media Access Protocol",
+   "aliases": [
+    "DMAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Media Access Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Distance Vector Multicast Routing Protocol",
+  "a": {
+   "name": "Distance Vector Multicast Routing Protocol",
+   "aliases": [
+    "DVMRP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Distance Vector Multicast Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "DVMRP",
+   "aliases": [
+    "Distance Vector Multicast Routing Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Distance Vector Multicast Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EMI",
+  "a": {
+   "name": "EMI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EMI (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Echo",
+  "a": {
+   "name": "Echo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Echo (communications protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "Echo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Echo (communications protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Endpoint Handlespace Redundancy Protocol",
+  "a": {
+   "name": "Endpoint Handlespace Redundancy Protocol",
+   "aliases": [
+    "EHRP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Endpoint Handlespace Redundancy Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Etch",
+  "a": {
+   "name": "Etch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Etch (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ethernet in the first mile",
+  "a": {
+   "name": "Ethernet in the first mile",
+   "aliases": [
+    "EFM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ethernet in the first mile (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Exterior Gateway Protocol",
+  "a": {
+   "name": "Exterior Gateway Protocol",
+   "aliases": [
+    "EGP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exterior Gateway Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "EGP",
+   "aliases": [
+    "Exterior Gateway Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Exterior Gateway Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FUDI",
+  "a": {
+   "name": "FUDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FUDI (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fibre Channel over Ethernet",
+  "a": {
+   "name": "Fibre Channel over Ethernet",
+   "aliases": [
+    "FCoE"
+   ],
+   "judge": "leak",
+   "evidence": "Fibre Channel over Ethernet (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "G.hn",
+  "a": {
+   "name": "G.hn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.hn (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Highway Addressable Remote Transducer Protocol",
+  "a": {
+   "name": "Highway Addressable Remote Transducer Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Highway Addressable Remote Transducer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "HART",
+   "aliases": [
+    "Highway Addressable Remote Transducer Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Highway Addressable Remote Transducer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM Advanced Peer-to-Peer Networking",
+  "a": {
+   "name": "IBM Advanced Peer-to-Peer Networking",
+   "aliases": [
+    "APPN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Advanced Peer-to-Peer Networking (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "APPN",
+   "aliases": [
+    "Advanced Peer-to-Peer Networking"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Advanced Peer-to-Peer Networking (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM Advanced Program-to-Program Communication",
+  "a": {
+   "name": "IBM Advanced Program-to-Program Communication",
+   "aliases": [
+    "APPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Advanced Program-to-Program Communication (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "APPC",
+   "aliases": [
+    "Advanced Program-to-Program Communication"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Advanced Program-to-Program Communication (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IEEE 802.1X",
+  "a": {
+   "name": "IEEE 802.1X",
+   "aliases": [
+    "802.1X"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.1X (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "IEEE 802.1X",
+   "aliases": [
+    "802.1X"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE 802.1X (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ISDN",
+  "a": {
+   "name": "ISDN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ISDN (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Interior Gateway Routing Protocol",
+  "a": {
+   "name": "Interior Gateway Routing Protocol",
+   "aliases": [
+    "IGRP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced Interior Gateway Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "IGRP",
+   "aliases": [
+    "Interior Gateway Routing Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "Enhanced Interior Gateway Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Interlaken",
+  "a": {
+   "name": "Interlaken",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interlaken (networking) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Internet Protocol",
+  "a": {
+   "name": "Internet Protocol",
+   "aliases": [
+    "IP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Audio over IP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "JXTA",
+  "a": {
+   "name": "JXTA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JXTA (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "JXTA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JXTA (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Link Capacity Adjustment Scheme",
+  "a": {
+   "name": "Link Capacity Adjustment Scheme",
+   "aliases": [
+    "LCAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Link Capacity Adjustment Scheme (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NTLM",
+  "a": {
+   "name": "NTLM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NTLM (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "NTLM",
+   "aliases": [
+    "NTLMSSP"
+   ],
+   "judge": "leak",
+   "evidence": "NTLM (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Needham–Schroeder protocol",
+  "a": {
+   "name": "Needham–Schroeder protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Needham–Schroeder protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Neighbor Discovery Protocol",
+  "a": {
+   "name": "Neighbor Discovery Protocol",
+   "aliases": [
+    "NDP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Neighbor Discovery Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "NDP",
+   "aliases": [
+    "Neighbor Discovery Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Neighbor Discovery Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Network Control Protocol",
+  "a": {
+   "name": "Network Control Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network Control Protocol (ARPANET) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Non-access stratum",
+  "a": {
+   "name": "Non-access stratum",
+   "aliases": [
+    "NAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Non-access stratum (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OAuth",
+  "a": {
+   "name": "OAuth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OAuth (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "OAuth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OAuth (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Online Certificate Status Protocol",
+  "a": {
+   "name": "Online Certificate Status Protocol",
+   "aliases": [
+    "OCSP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OCSP stapling (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "OCSP",
+   "aliases": [
+    "Online Certificate Status Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "OCSP stapling (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenID",
+  "a": {
+   "name": "OpenID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenID (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "OpenID",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenID (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenVPN",
+  "a": {
+   "name": "OpenVPN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenVPN (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Optimized Link State Routing Protocol",
+  "a": {
+   "name": "Optimized Link State Routing Protocol",
+   "aliases": [
+    "OLSR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Optimized Link State Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "OLSR",
+   "aliases": [
+    "Optimized Link State Routing Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Optimized Link State Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Otway–Rees protocol",
+  "a": {
+   "name": "Otway–Rees protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Otway–Rees protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Parallel Line Internet Protocol",
+  "a": {
+   "name": "Parallel Line Internet Protocol",
+   "aliases": [
+    "PLIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Parallel Line Internet Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Picture Transfer Protocol",
+  "a": {
+   "name": "Picture Transfer Protocol",
+   "aliases": [
+    "PTP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Picture Transfer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RFB",
+  "a": {
+   "name": "RFB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RFB (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "VNC",
+   "aliases": [
+    "RFB",
+    "Remote Framebuffer"
+   ],
+   "judge": "leak",
+   "evidence": "RFB (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RadSec",
+  "a": {
+   "name": "RadSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RadSec (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Realm-Specific IP",
+  "a": {
+   "name": "Realm-Specific IP",
+   "aliases": [
+    "RSIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Realm-Specific IP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Remote Database Access",
+  "a": {
+   "name": "Remote Database Access",
+   "aliases": [
+    "RDA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Remote Database Access (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Remote Shell",
+  "a": {
+   "name": "Remote Shell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Remote Shell (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SILC",
+  "a": {
+   "name": "SILC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SILC (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Serial Line Internet Protocol",
+  "a": {
+   "name": "Serial Line Internet Protocol",
+   "aliases": [
+    "SLIP"
+   ],
+   "judge": "leak",
+   "evidence": "Serial Line Internet Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Short Message Peer-to-Peer",
+  "a": {
+   "name": "Short Message Peer-to-Peer",
+   "aliases": [
+    "SMPP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Short Message Peer-to-Peer (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "SMPP",
+   "aliases": [
+    "Short Message Peer-to-Peer"
+   ],
+   "judge": "leak",
+   "evidence": "Short Message Peer-to-Peer (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Streaming Text Oriented Messaging Protocol",
+  "a": {
+   "name": "Streaming Text Oriented Messaging Protocol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Streaming Text Oriented Messaging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "STOMP",
+   "aliases": [
+    "Streaming Text Oriented Messaging Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Streaming Text Oriented Messaging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Systat",
+  "a": {
+   "name": "Systat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Systat (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TACACS",
+  "a": {
+   "name": "TACACS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TACACS (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "TACACS",
+   "aliases": [
+    "TACACS+"
+   ],
+   "judge": "leak",
+   "evidence": "TACACS (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Traversal Using Relays around NAT",
+  "a": {
+   "name": "Traversal Using Relays around NAT",
+   "aliases": [
+    "TURN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Traversal Using Relays around NAT (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "TURN",
+   "aliases": [
+    "Traversal Using Relays around NAT"
+   ],
+   "judge": "leak",
+   "evidence": "Traversal Using Relays around NAT (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VNC",
+  "a": {
+   "name": "VNC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VNC (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VXLAN",
+  "a": {
+   "name": "VXLAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VXLAN (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "VXLAN",
+   "aliases": [
+    "Virtual eXtensible Local Area Network"
+   ],
+   "judge": "leak",
+   "evidence": "VXLAN (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Virtual Router Redundancy Protocol",
+  "a": {
+   "name": "Virtual Router Redundancy Protocol",
+   "aliases": [
+    "VRRP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Virtual Router Redundancy Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "VRRP",
+   "aliases": [
+    "Virtual Router Redundancy Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Virtual Router Redundancy Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wide Mouth Frog protocol",
+  "a": {
+   "name": "Wide Mouth Frog protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wide Mouth Frog protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WireGuard",
+  "a": {
+   "name": "WireGuard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WireGuard (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "X Window System protocol",
+  "a": {
+   "name": "X Window System protocol",
+   "aliases": [
+    "X11"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  system protocol (kernel (head nouns: protocol))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Xerox Network Systems",
+  "a": {
+   "name": "Xerox Network Systems",
+   "aliases": [
+    "XNS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xerox Network Systems (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "XNS",
+   "aliases": [
+    "Xerox Network Systems"
+   ],
+   "judge": "leak",
+   "evidence": "Xerox Network Systems (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yahalom",
+  "a": {
+   "name": "Yahalom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yahalom (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "I2C",
+  "a": {
+   "name": "I2C",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "17  i2c protocol (kernel (head nouns: protocol))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SMBus",
+  "a": {
+   "name": "SMBus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "6  smbus protocol (kernel (head nouns: protocol))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IPSec cookie exchange",
+  "a": {
+   "name": "IPSec cookie exchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FTP",
+  "a": null,
+  "b": {
+   "name": "FTP",
+   "aliases": [
+    "File Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HTTP",
+  "a": null,
+  "b": {
+   "name": "HTTP",
+   "aliases": [
+    "Hypertext Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Dynamic Adaptive Streaming over HTTP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SMTP",
+  "a": null,
+  "b": {
+   "name": "SMTP",
+   "aliases": [
+    "Simple Mail Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "POP before SMTP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DNS",
+  "a": null,
+  "b": {
+   "name": "DNS",
+   "aliases": [
+    "Domain Name System"
+   ],
+   "judge": "off-by-one",
+   "evidence": "DNS over HTTPS (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NNTP",
+  "a": null,
+  "b": {
+   "name": "NNTP",
+   "aliases": [
+    "Network News Transfer Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IRC",
+  "a": null,
+  "b": {
+   "name": "IRC",
+   "aliases": [
+    "Internet Relay Chat"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Telnet",
+  "a": null,
+  "b": {
+   "name": "Telnet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Reverse telnet (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gopher",
+  "a": null,
+  "b": {
+   "name": "Gopher",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IPv4",
+  "a": null,
+  "b": {
+   "name": "IPv4",
+   "aliases": [
+    "Internet Protocol version 4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "4  ipv4 protocol (kernel (head nouns: protocol))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IPv6",
+  "a": null,
+  "b": {
+   "name": "IPv6",
+   "aliases": [
+    "Internet Protocol version 6"
+   ],
+   "judge": "npe",
+   "evidence": "IPv6 Routing Protocol for Low-Power and Lossy Networks (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "L2TPv3",
+  "a": null,
+  "b": {
+   "name": "L2TPv3",
+   "aliases": [
+    "L2TP version 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "L2TPv3 (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "6in4",
+  "a": null,
+  "b": {
+   "name": "6in4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "6in4 (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "4in6",
+  "a": null,
+  "b": {
+   "name": "4in6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4in6 (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IPOP",
+  "a": null,
+  "b": {
+   "name": "IPOP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IPOP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SPNEGO",
+  "a": null,
+  "b": {
+   "name": "SPNEGO",
+   "aliases": [
+    "Simple and Protected GSSAPI Negotiation Mechanism"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPNEGO (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DHCP",
+  "a": null,
+  "b": {
+   "name": "DHCP",
+   "aliases": [
+    "Dynamic Host Configuration Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LAN Manager",
+  "a": null,
+  "b": {
+   "name": "LAN Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LAN Manager (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tymnet",
+  "a": null,
+  "b": {
+   "name": "Tymnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tymnet (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VPLS",
+  "a": null,
+  "b": {
+   "name": "VPLS",
+   "aliases": [
+    "Virtual Private LAN Service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Virtual Private LAN Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LLDP",
+  "a": null,
+  "b": {
+   "name": "LLDP",
+   "aliases": [
+    "Link Layer Discovery Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "2  discovery protocol (kernel (head nouns: protocol))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ravenna",
+  "a": null,
+  "b": {
+   "name": "Ravenna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ravenna (networking) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Audio Video Bridging",
+  "a": null,
+  "b": {
+   "name": "Audio Video Bridging",
+   "aliases": [
+    "AVB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Audio Video Bridging (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IEC 60870-5",
+  "a": null,
+  "b": {
+   "name": "IEC 60870-5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEC 60870-5 (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SIP",
+  "a": null,
+  "b": {
+   "name": "SIP",
+   "aliases": [
+    "Session Initiation Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "SIP URI scheme (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TSIG",
+  "a": null,
+  "b": {
+   "name": "TSIG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TSIG (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TLS",
+  "a": null,
+  "b": {
+   "name": "TLS",
+   "aliases": [
+    "Transport Layer Security"
+   ],
+   "judge": "npe",
+   "evidence": "DNS over TLS (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "tinc",
+  "a": null,
+  "b": {
+   "name": "tinc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tinc (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SCTP",
+  "a": null,
+  "b": {
+   "name": "SCTP",
+   "aliases": [
+    "Stream Control Transmission Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "SCTP packet structure (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BGP",
+  "a": null,
+  "b": {
+   "name": "BGP",
+   "aliases": [
+    "Border Gateway Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OSPF",
+  "a": null,
+  "b": {
+   "name": "OSPF",
+   "aliases": [
+    "Open Shortest Path First"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MPLS-TP",
+  "a": null,
+  "b": {
+   "name": "MPLS-TP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPLS-TP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "T-MPLS",
+  "a": null,
+  "b": {
+   "name": "T-MPLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T-MPLS (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IGD",
+  "a": null,
+  "b": {
+   "name": "IGD",
+   "aliases": [
+    "Internet Gateway Device Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Gateway Device Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "JetDirect",
+  "a": null,
+  "b": {
+   "name": "JetDirect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JetDirect (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AirPrint",
+  "a": null,
+  "b": {
+   "name": "AirPrint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AirPrint (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OAI-PMH",
+  "a": null,
+  "b": {
+   "name": "OAI-PMH",
+   "aliases": [
+    "Open Archives Initiative Protocol for Metadata Harvesting"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Open Archives Initiative Protocol for Metadata Harvesting (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TZSP",
+  "a": null,
+  "b": {
+   "name": "TZSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TZSP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pfsync",
+  "a": null,
+  "b": {
+   "name": "Pfsync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pfsync (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "File eXchange Protocol",
+  "a": null,
+  "b": {
+   "name": "File eXchange Protocol",
+   "aliases": [
+    "FXP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "File eXchange Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ID-MM7",
+  "a": null,
+  "b": {
+   "name": "ID-MM7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ID-MM7 (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BSSGP",
+  "a": null,
+  "b": {
+   "name": "BSSGP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BSSGP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Syslog",
+  "a": null,
+  "b": {
+   "name": "Syslog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Syslog (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tor",
+  "a": null,
+  "b": {
+   "name": "Tor",
+   "aliases": [
+    "The Onion Router"
+   ],
+   "judge": "leak",
+   "evidence": "Tor (network) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TransferJet",
+  "a": null,
+  "b": {
+   "name": "TransferJet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TransferJet (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "USB/IP",
+  "a": null,
+  "b": {
+   "name": "USB/IP",
+   "aliases": [
+    "usbip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  usbip_protocol (kernel (head nouns: protocol))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "KIP",
+  "a": null,
+  "b": {
+   "name": "KIP",
+   "aliases": [
+    "Kinetics Internet Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kinetics Internet Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DCC",
+  "a": null,
+  "b": {
+   "name": "DCC",
+   "aliases": [
+    "Direct Client-to-Client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Direct Client-to-Client (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DTM",
+  "a": null,
+  "b": {
+   "name": "DTM",
+   "aliases": [
+    "Dynamic synchronous transfer mode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamic synchronous transfer mode (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "S-MAC",
+  "a": null,
+  "b": {
+   "name": "S-MAC",
+   "aliases": [
+    "Sensor Media Access Control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sensor Media Access Control (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SSI",
+  "a": null,
+  "b": {
+   "name": "SSI",
+   "aliases": [
+    "Simple Sensor Interface protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Sensor Interface protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SPICE",
+  "a": null,
+  "b": {
+   "name": "SPICE",
+   "aliases": [
+    "Simple Protocol for Independent Computing Environments"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Protocol for Independent Computing Environments (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SCHC",
+  "a": null,
+  "b": {
+   "name": "SCHC",
+   "aliases": [
+    "Static Context Header Compression"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Static Context Header Compression (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ONVIF",
+  "a": null,
+  "b": {
+   "name": "ONVIF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ONVIF (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DCCA",
+  "a": null,
+  "b": {
+   "name": "DCCA",
+   "aliases": [
+    "Diameter Credit-Control Application"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Diameter Credit-Control Application (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SNMP",
+  "a": null,
+  "b": {
+   "name": "SNMP",
+   "aliases": [
+    "Simple Network Management Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "Net-SNMP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
  }
 ]

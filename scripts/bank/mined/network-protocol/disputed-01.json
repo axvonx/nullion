@@ -1,0 +1,472 @@
+[
+ {
+  "name": "CAMEL",
+  "a": {
+   "name": "CAMEL",
+   "aliases": [
+    "Customised Applications for Mobile network Enhanced Logic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-camel (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MAP",
+  "a": {
+   "name": "MAP",
+   "aliases": [
+    "Mobile Application Part"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ansi_map (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BSSAP",
+  "a": {
+   "name": "BSSAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-bssap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BSSGP",
+  "a": {
+   "name": "BSSGP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-bssgp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HNBAP",
+  "a": {
+   "name": "HNBAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-hnbap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "E1AP",
+  "a": {
+   "name": "E1AP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-e1ap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "F1AP",
+  "a": {
+   "name": "F1AP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-f1ap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "E2AP",
+  "a": {
+   "name": "E2AP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-e2ap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ALCAP",
+  "a": {
+   "name": "ALCAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-alcap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BICC",
+  "a": {
+   "name": "BICC",
+   "aliases": [
+    "Bearer Independent Call Control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bicc_mst (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TCAP",
+  "a": {
+   "name": "TCAP",
+   "aliases": [
+    "Transaction Capabilities Application Part"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-ansi_tcap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DCE/RPC",
+  "a": {
+   "name": "DCE/RPC",
+   "aliases": [
+    "DCERPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dcerpc (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DCOM",
+  "a": {
+   "name": "DCOM",
+   "aliases": [
+    "Distributed Component Object Model"
+   ],
+   "judge": "leak",
+   "evidence": "packet-dcom (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DAP",
+  "a": {
+   "name": "DAP",
+   "aliases": [
+    "Directory Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ACAP",
+  "a": {
+   "name": "ACAP",
+   "aliases": [
+    "Application Configuration Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-acap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CMP",
+  "a": {
+   "name": "CMP",
+   "aliases": [
+    "Certificate Management Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-asam-cmp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ForCES",
+  "a": {
+   "name": "ForCES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-forces (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HSMS",
+  "a": {
+   "name": "HSMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-hsms (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DeviceNet",
+  "a": {
+   "name": "DeviceNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-devicenet (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CANopen",
+  "a": {
+   "name": "CANopen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-canopen (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FlexRay",
+  "a": {
+   "name": "FlexRay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-flexray (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DMX512",
+  "a": {
+   "name": "DMX512",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Art-Net",
+  "a": {
+   "name": "Art-Net",
+   "aliases": [
+    "ArtNet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-artnet (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CIGI",
+  "a": {
+   "name": "CIGI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-cigi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CITP",
+  "a": {
+   "name": "CITP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-citp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CCSDS",
+  "a": {
+   "name": "CCSDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-ccsds-sp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "9P",
+  "a": {
+   "name": "9P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-9p (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ceph",
+  "a": {
+   "name": "Ceph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-ceph (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FastCGI",
+  "a": {
+   "name": "FastCGI",
+   "aliases": [
+    "FCGI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-fcgi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HL7",
+  "a": {
+   "name": "HL7",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-hl7 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Banana",
+  "a": {
+   "name": "Banana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-banana (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DRDA",
+  "a": {
+   "name": "DRDA",
+   "aliases": [
+    "Distributed Relational Database Architecture"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-drda (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "D-Bus",
+  "a": {
+   "name": "D-Bus",
+   "aliases": [
+    "DBus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dbus (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Totem",
+  "a": {
+   "name": "Totem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SCION",
+  "a": {
+   "name": "SCION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCION (Internet architecture) (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DLEP",
+  "a": {
+   "name": "DLEP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-dlep (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DLSw",
+  "a": {
+   "name": "DLSw",
+   "aliases": [
+    "Data Link Switching"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dlsw (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DXL",
+  "a": {
+   "name": "DXL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-dxl (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DAAP",
+  "a": {
+   "name": "DAAP",
+   "aliases": [
+    "Digital Audio Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-daap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Abiding Geocast",
+  "a": {
+   "name": "Abiding Geocast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Abiding Geocast / Stored Geocast (Wikipedia Category:Routing protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

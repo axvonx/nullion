@@ -7,36 +7,6 @@
    "seconds": 9,
    "finished": "2026-11-27T19:03:43+00:00"
   },
-  "harvest": {
-   "status": "done",
-   "started": "2026-11-27T19:03:43+00:00",
-   "seconds": 4,
-   "finished": "2026-11-27T19:03:46+00:00"
-  },
-  "filter": {
-   "status": "done",
-   "started": "2026-11-27T19:03:46+00:00",
-   "seconds": 63,
-   "finished": "2026-11-27T19:04:50+00:00"
-  },
-  "compare": {
-   "status": "done",
-   "started": "2026-11-27T19:04:50+00:00",
-   "seconds": 0,
-   "finished": "2026-11-27T19:04:50+00:00"
-  },
-  "escalate": {
-   "status": "done",
-   "started": "2026-11-27T19:04:50+00:00",
-   "seconds": 34,
-   "finished": "2026-11-27T19:05:24+00:00"
-  },
-  "merge": {
-   "status": "done",
-   "started": "2026-11-27T19:05:24+00:00",
-   "seconds": 8,
-   "finished": "2026-11-27T19:05:32+00:00"
-  },
   "obvious": {
    "status": "done",
    "started": "2026-11-27T19:05:32+00:00",
@@ -49,23 +19,69 @@
    "seconds": 0,
    "finished": "2026-11-27T19:05:51+00:00"
   },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T15:58:17+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:58:26+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T15:58:26+00:00",
+   "seconds": 69,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:59:35+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T15:59:35+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:59:35+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T15:59:35+00:00",
+   "seconds": 23,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:59:58+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T15:59:58+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:00:05+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T16:00:06+00:00",
+   "seconds": 25,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:00:31+00:00"
+  },
   "links": {
    "status": "done",
-   "started": "2026-11-27T19:05:51+00:00",
-   "seconds": 35,
-   "finished": "2026-11-27T19:06:26+00:00"
-  },
-  "precision": {
-   "status": "done",
-   "started": "2026-11-27T19:06:26+00:00",
-   "seconds": 21,
-   "finished": "2026-11-27T19:06:47+00:00"
-  },
-  "report": {
-   "status": "done",
-   "started": "2026-11-27T19:06:47+00:00",
+   "started": "2026-11-30T16:00:31+00:00",
    "seconds": 0,
-   "finished": "2026-11-27T19:06:47+00:00"
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:00:31+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T16:00:31+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T16:00:32+00:00"
   }
  },
  "gates": {
@@ -79,25 +95,31 @@
    "level": "pass",
    "detail": "0 likely duplicate pairs"
   },
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 79, pass B kept 76 of 1117 harvested lines"
+  },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "54/76 answers have a verified link (71%); prompt link yes"
+   "detail": "130/201 answers have an article (76 found now) (65%); score.py looks up the rest itself"
   },
-  "precision": {
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "56/58 -> 57/58 probe answers playable; misses: SOS"
+  },
+  "precision (added answers)": {
    "stage": "precision",
    "level": "pass",
-   "detail": "18/20 sampled answers are members (90%), 14/20 with acceptable tier"
+   "detail": "10/10 sampled additions are members"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/text-editor.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
-  },
-  {
-   "stage": "merge",
-   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (SciTECO; Kakoune, Helix): the owner vets them"
   },
   {
    "stage": "obvious",
@@ -107,15 +129,15 @@
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 352,
-  "summary": "text-editor: 349 mined lines from 4 sources -> 1 batches in scripts/bank/mined/text-editor"
+  "lines": 1117,
+  "summary": "text-editor: 1111 mined lines from 7 sources -> 1 batches in scripts/bank/mined/text-editor"
  },
  "filter": [
-  "batch-00.a: 61 kept",
-  "batch-00.b: 49 kept"
+  "batch-00.a: 79 kept (224 batch lines already in the bank)",
+  "batch-00.b: 76 kept (224 batch lines already in the bank)"
  ],
- "compare": "text-editor: 35 agreed, 29 disputed (45%) across 1 batches",
- "escalate": "29 disputes -> 29 kept (0 low-confidence -> Inbox), 0 dropped",
+ "compare": "text-editor: 61 agreed, 32 disputed (34%) across 1 batches",
+ "escalate": "32 disputes in 1 calls -> 31 kept (9 low-confidence -> Inbox), 1 dropped",
  "pins": {
   "bitflip": "SciTECO",
   "womm": [
@@ -123,14 +145,13 @@
    "Helix"
   ]
  },
- "merge": "64 tiered answers, 1 in the Inbox",
+ "merge": "150 tiered answers, 61 in the Inbox",
  "obvious_origin": "llm-drafted",
  "obvious": "text-editor: 18 aliases, 12 new answers, 0 promoted from the Inbox",
  "dupes": [],
- "links": [
-  "54/76 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia disambiguation': 1, 'wikipedia missing': 3}",
-  "15 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/text-editor.md"
+ "links": "130/201 answers have an article (76 found now)",
+ "report": "bank/reports/text-editor.md",
+ "samename": "422 look-alike pairs asked; 3 lines took new aliases, 0 candidates joined",
+ "aliases": "1 categories: 0 entries got aliases, 7 proposals",
+ "search": "text-editor: 201 answers, 0 asked, 0 stale dropped"
 }

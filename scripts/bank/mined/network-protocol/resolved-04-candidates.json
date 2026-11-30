@@ -1,0 +1,227 @@
+{
+ "network-protocol": [
+  {
+   "name": "NDP",
+   "aliases": [
+    "Neighbor Discovery Protocol"
+   ],
+   "judge": "leak",
+   "why": "IPv6 neighbour discovery, RFC 4861"
+  },
+  {
+   "name": "Network Control Protocol",
+   "aliases": [],
+   "judge": "race",
+   "why": "ARPANET host protocol, historic"
+  },
+  {
+   "name": "Non-access stratum",
+   "aliases": [
+    "NAS"
+   ],
+   "judge": "race",
+   "why": "3GPP core signalling protocol layer"
+  },
+  {
+   "name": "OAuth",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Authorization framework over HTTP; borderline"
+  },
+  {
+   "name": "OCSP",
+   "aliases": [
+    "Online Certificate Status Protocol"
+   ],
+   "judge": "leak",
+   "why": "Certificate revocation status, RFC 6960"
+  },
+  {
+   "name": "OpenID",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Web authentication spec; borderline"
+  },
+  {
+   "name": "OLSR",
+   "aliases": [
+    "Optimized Link State Routing Protocol"
+   ],
+   "judge": "race",
+   "why": "Mobile ad hoc routing, RFC 3626"
+  },
+  {
+   "name": "PLIP",
+   "aliases": [
+    "Parallel Line Internet Protocol"
+   ],
+   "judge": "race",
+   "why": "Historic parallel-port link protocol"
+  },
+  {
+   "name": "Picture Transfer Protocol",
+   "aliases": [
+    "PTP"
+   ],
+   "judge": "race",
+   "why": "ISO 15740 camera image transfer"
+  },
+  {
+   "name": "RadSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RADIUS over TLS, RFC 6614"
+  },
+  {
+   "name": "RSIP",
+   "aliases": [
+    "Realm-Specific IP"
+   ],
+   "judge": "heisenbug",
+   "why": "NAT realm-specific IP, RFC 3103"
+  },
+  {
+   "name": "RDA",
+   "aliases": [
+    "Remote Database Access"
+   ],
+   "judge": "heisenbug",
+   "why": "ISO 9579 remote database access"
+  },
+  {
+   "name": "SILC",
+   "aliases": [
+    "Secure Internet Live Conferencing"
+   ],
+   "judge": "heisenbug",
+   "why": "Secure chat conferencing protocol, IETF draft"
+  },
+  {
+   "name": "SLIP",
+   "aliases": [
+    "Serial Line Internet Protocol"
+   ],
+   "judge": "leak",
+   "why": "Serial line IP, RFC 1055, historic"
+  },
+  {
+   "name": "SMPP",
+   "aliases": [
+    "Short Message Peer-to-Peer"
+   ],
+   "judge": "race",
+   "why": "SMS gateway protocol, industry spec"
+  },
+  {
+   "name": "STOMP",
+   "aliases": [
+    "Streaming Text Oriented Messaging Protocol"
+   ],
+   "judge": "race",
+   "why": "Text messaging protocol, community spec"
+  },
+  {
+   "name": "TACACS",
+   "aliases": [],
+   "judge": "race",
+   "why": "Historic AAA protocol, RFC 1492"
+  },
+  {
+   "name": "TURN",
+   "aliases": [
+    "Traversal Using Relays around NAT"
+   ],
+   "judge": "race",
+   "why": "NAT traversal relay protocol, RFC 8656"
+  },
+  {
+   "name": "VNC",
+   "aliases": [
+    "RFB",
+    "Remote Framebuffer"
+   ],
+   "judge": "leak",
+   "why": "Remote desktop protocol; RFB underneath"
+  },
+  {
+   "name": "VXLAN",
+   "aliases": [
+    "Virtual eXtensible Local Area Network"
+   ],
+   "judge": "race",
+   "why": "Overlay tunnelling protocol, RFC 7348"
+  },
+  {
+   "name": "VRRP",
+   "aliases": [
+    "Virtual Router Redundancy Protocol"
+   ],
+   "judge": "race",
+   "why": "Router redundancy protocol, RFC 5798"
+  },
+  {
+   "name": "WireGuard",
+   "aliases": [],
+   "judge": "leak",
+   "why": "VPN protocol with published specification"
+  },
+  {
+   "name": "XNS",
+   "aliases": [
+    "Xerox Network Systems"
+   ],
+   "judge": "race",
+   "why": "Xerox network protocol suite, historic"
+  },
+  {
+   "name": "FTP",
+   "aliases": [
+    "File Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "why": "File transfer protocol, RFC 959"
+  },
+  {
+   "name": "HTTP",
+   "aliases": [
+    "Hypertext Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "why": "Web transfer protocol, RFC 9110"
+  },
+  {
+   "name": "SMTP",
+   "aliases": [
+    "Simple Mail Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "why": "Mail transfer protocol, RFC 5321"
+  },
+  {
+   "name": "DNS",
+   "aliases": [
+    "Domain Name System"
+   ],
+   "judge": "off-by-one",
+   "why": "Name resolution protocol, RFC 1035"
+  },
+  {
+   "name": "NNTP",
+   "aliases": [
+    "Network News Transfer Protocol"
+   ],
+   "judge": "npe",
+   "why": "Usenet news transfer protocol, RFC 3977"
+  },
+  {
+   "name": "IRC",
+   "aliases": [
+    "Internet Relay Chat"
+   ],
+   "judge": "npe",
+   "why": "Chat protocol, RFC 1459"
+  }
+ ]
+}

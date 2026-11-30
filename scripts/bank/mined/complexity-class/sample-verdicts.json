@@ -1,102 +1,52 @@
 {
- "QMA": {
+ "ELEMENTARY": {
   "member": true,
   "tier_ok": true,
-  "why": "Quantum Merlin-Arthur, a standard Zoo class. Batch line not checked: the batch file was not readable from this session."
+  "why": "Named class in the Complexity Zoo and Wikipedia Category:Complexity classes; specialist-level, so race fits."
  },
- "PSPACE": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Real and resource-defined, but far from 'nearly everyone names it first'. Off-by-one is too shallow; Memory leak or Null pointer exception fits better. Batch line not checked."
- },
- "NISZK": {
+ "AC": {
   "member": true,
   "tier_ok": true,
-  "why": "Non-interactive statistical zero knowledge, a specialist class. The alias is just the expanded abbreviation. Batch line not checked."
+  "why": "Alternating circuit class AC, listed in the scope's nondeterministic and alternating sub-kind; npe-level familiarity is reasonable."
  },
- "RP": {
+ "PolyL": {
   "member": true,
   "tier_ok": true,
-  "why": "Randomized polynomial time, a standard Zoo class. Memory leak is reasonable for a theory-aware player. Batch line not checked."
+  "why": "Zoo and Wikipedia class for polylogarithmic space, distinct from L; deep-internals tier fits."
  },
- "QMIP_fe": {
+ "NSPACE": {
   "member": true,
   "tier_ok": true,
-  "why": "Quantum MIP with fully entangled provers, a Zoo-style class. Heisenbug suits deep quantum-complexity detail. Batch line not checked."
+  "why": "Bare family name for nondeterministic space classes, a kind like NTIME; Wikipedia article and category line. Race is plausible for specialists."
  },
- "QMIP_le": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Not certain this Zoo-style name exists, and the rule says to reject when unsure. Batch line not checked."
- },
- "AP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Alternating polynomial time, a real alternation class. Memory leak is plausible for specialists. Batch line not checked."
- },
- "SBQP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Small bounded-error quantum polynomial time, a real Zoo class. Race condition fits specialists. Batch line not checked."
- },
- "Delta_2P": {
-  "member": true,
-  "tier_ok": true,
-  "why": "P^NP, a real polynomial-hierarchy level. Heisenbug is right for deep-cut hierarchy detail. Batch line not checked."
- },
- "PP/poly": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Probabilistic polynomial time with advice, a standard nonuniform class. Race condition fits. Batch line not checked."
- },
- "Sigma_2P": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Second level of the polynomial hierarchy, NP^NP. Race condition is slightly deep for a common level but acceptable. Batch line not checked."
- },
- "+P": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Parity-P (⊕P), a real Zoo class. Race condition fits. Batch line not checked."
- },
- "RE": {
+ "LOGCFL": {
   "member": true,
   "tier_ok": false,
-  "why": "Recursively enumerable languages, a real class defined by a Turing-machine model. Off-by-one is too shallow for a class most players meet after P and NP; Null pointer exception fits better. Batch line not checked."
+  "why": "Real class (LOGCFL, Zoo and Wikipedia), but it is deep specialist knowledge, closer to race or heisenbug than memory leak."
  },
- "BQP/mpoly": {
+ "SL": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Symmetric logspace class (SL, Zoo and Wikipedia), a specialist name; memory leak overstates how widely known it is."
+ },
+ "NTIME": {
   "member": true,
   "tier_ok": true,
-  "why": "BQP with multiple-prover-style advice, a real Zoo-style class. Heisenbug fits deep quantum detail. Batch line not checked."
+  "why": "Bare family name for nondeterministic time classes, the kind NP is defined from; Wikipedia article and category line."
  },
- "ALL": {
-  "member": false,
-  "tier_ok": true,
-  "why": "The class of all languages is not defined by a resource bound or model, so the Accepts line excludes it. Tier is moot. Batch line not checked."
- },
- "NBPP": {
+ "ACC0": {
   "member": true,
   "tier_ok": true,
-  "why": "Non-deterministic BPP, a real Zoo class. Race condition fits. Batch line not checked."
+  "why": "Real circuit class ACC^0 in the Zoo and Wikipedia category; specialist tier fits."
  },
- "R": {
+ "2-EXPTIME": {
   "member": true,
   "tier_ok": true,
-  "why": "Recursive languages (decidable), a real class defined by a model. Null pointer exception is plausible. The aliases 'recursive' and 'decidable' are common English words and should be dropped under the alias rule. Batch line not checked."
+  "why": "Doubly exponential time class with a standard name in the Zoo and Wikipedia; deep-internals tier fits."
  },
- "MIP": {
+ "SC": {
   "member": true,
   "tier_ok": true,
-  "why": "Multi-prover interactive proofs, a standard class. Memory leak is plausible for domain people. Batch line not checked."
- },
- "SZK": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Statistical zero knowledge, a standard class. Race condition fits. Batch line not checked."
- },
- "QP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Quasipolynomial time, a standard class. Null pointer exception fits many-know-it. Batch line not checked."
+  "why": "Steve's Class SC, a named class in the Zoo and Wikipedia category; specialist tier fits."
  }
 }

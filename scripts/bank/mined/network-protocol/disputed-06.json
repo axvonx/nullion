@@ -1,0 +1,117 @@
+[
+ {
+  "name": "DCC",
+  "a": null,
+  "b": {
+   "name": "DCC",
+   "aliases": [
+    "Direct Client-to-Client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Direct Client-to-Client (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DTM",
+  "a": null,
+  "b": {
+   "name": "DTM",
+   "aliases": [
+    "Dynamic synchronous transfer mode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamic synchronous transfer mode (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "S-MAC",
+  "a": null,
+  "b": {
+   "name": "S-MAC",
+   "aliases": [
+    "Sensor Media Access Control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sensor Media Access Control (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SSI",
+  "a": null,
+  "b": {
+   "name": "SSI",
+   "aliases": [
+    "Simple Sensor Interface protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Sensor Interface protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SPICE",
+  "a": null,
+  "b": {
+   "name": "SPICE",
+   "aliases": [
+    "Simple Protocol for Independent Computing Environments"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Protocol for Independent Computing Environments (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SCHC",
+  "a": null,
+  "b": {
+   "name": "SCHC",
+   "aliases": [
+    "Static Context Header Compression"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Static Context Header Compression (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ONVIF",
+  "a": null,
+  "b": {
+   "name": "ONVIF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ONVIF (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DCCA",
+  "a": null,
+  "b": {
+   "name": "DCCA",
+   "aliases": [
+    "Diameter Credit-Control Application"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Diameter Credit-Control Application (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SNMP",
+  "a": null,
+  "b": {
+   "name": "SNMP",
+   "aliases": [
+    "Simple Network Management Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "Net-SNMP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

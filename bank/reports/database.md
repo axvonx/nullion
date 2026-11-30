@@ -6,151 +6,183 @@ Counts only rows that also mention: database.
 
 ## database
 
-56 candidates; 14 with no evidence.
+153 candidates; 93 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| MySQL | 0 | 50 | 139 | 0.80 | npe | counts | off-by-one | — |
-| Oracle Database | 0 | 143 | 205 | 0.80 | npe | counts | off-by-one | — |
-| PostgreSQL | 0 | 37 | 222 | 0.79 | npe | counts | off-by-one | — |
-| MongoDB | 0 | 41 | 64 | 0.74 | npe | counts | off-by-one | — |
-| SQLite | 0 | 23 | 83 | 0.70 | npe | counts | off-by-one | — |
-| Microsoft SQL Server | 0 | 32 | 45 | 0.68 | npe | counts | off-by-one | — |
-| Amazon Aurora | 0 | 25 | 20 | 0.60 | npe | counts | npe | — |
-| Apache Cassandra | 0 | 19 | 23 | 0.58 | npe | counts | npe | — |
-| Redis ⚠ counts said leak | 0 | 12 | 31 | 0.56 | off-by-one | judge (override) | off-by-one | — |
-| SAP HANA | 0 | 19 | 12 | 0.53 | leak | counts | leak | — |
-| DuckDB | 0 | 3 | 51 | 0.47 | womm | pin | npe | — |
-| Snowflake | 0 | 3 | 19 | 0.39 | leak | counts | npe | — |
-| MariaDB | 0 | 3 | 14 | 0.37 | leak | counts | npe | — |
-| OceanBase | 0 | 5 | 7 | 0.36 | race | judge | race | — |
-| Google BigQuery | 0 | 2 | 19 | 0.36 | leak | counts | npe | — |
-| Vertica | 0 | 9 | 3 | 0.36 | leak | judge | leak | — |
-| Greenplum | 0 | 6 | 4 | 0.34 | leak | judge | leak | — |
-| MonetDB | 0 | 2 | 14 | 0.34 | leak | counts | race | — |
-| Amazon Redshift | 0 | 3 | 9 | 0.33 | npe | judge | npe | — |
-| CockroachDB | 0 | 2 | 12 | 0.33 | womm | pin | leak | — |
-| IBM Db2 | 0 | 5 | 4 | 0.32 | npe | judge | npe | — |
-| Amazon DynamoDB | 0 | 3 | 7 | 0.32 | npe | judge | npe | — |
-| Couchbase | 0 | 3 | 6 | 0.31 | leak | judge | leak | — |
-| Google Cloud Datastore | 0 | 1 | 15 | 0.30 | race | counts | leak | — |
-| Elasticsearch ⚠ counts said race | 0 | 1 | 14 | 0.29 | npe | judge (override) | npe | — |
-| Prometheus | 0 | 5 | 2 | 0.28 | npe | judge | npe | — |
-| ClickHouse | 0 | 1 | 11 | 0.28 | race | counts | leak | — |
-| Apache Phoenix | 0 | 4 | 2 | 0.26 | race | judge | race | — |
-| Apache Ignite | 0 | 1 | 8 | 0.25 | race | judge | race | — |
-| Apache IoTDB | 0 | 3 | 2 | 0.24 | race | judge | race | — |
-| SingleStore | 0 | 4 | 1 | 0.23 | race | judge | race | — |
-| Teradata | 0 | 6 | 0 | 0.21 | leak | judge | leak | — |
-| TimescaleDB | 0 | 0 | 7 | 0.17 | leak | judge | leak | — |
-| Firebird | 0 | 1 | 1 | 0.13 | womm | pin | leak | — |
-| StarRocks | 0 | 0 | 3 | 0.11 | race | judge | race | — |
-| OpenSearch | 0 | 0 | 3 | 0.11 | leak | judge | leak | — |
-| MaxCompute | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
-| Apache Pinot | 0 | 0 | 2 | 0.09 | race | judge | race | — |
-| Exasol | 0 | 1 | 0 | 0.07 | race | judge | race | — |
-| Ocient | 0 | 1 | 0 | 0.07 | bitflip | pin | heisenbug | — |
-| RisingWave | 0 | 1 | 0 | 0.07 | race | judge | race | — |
-| Apache Doris | 0 | 0 | 1 | 0.06 | race | judge | race | — |
-| Apache Kylin | 0 | 0 | 1 | 0.06 | race | judge | race | — |
-| Sybase | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
-| CrateDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Databend ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Apache Druid ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Firebolt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Hologres ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Azure Data Explorer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| IBM Netezza ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| TDengine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| YDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| YugabyteDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Cloudflare D1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Apache Solr ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| EXist ⚠ counts said npe | 1 | 86 | 4711 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| IMAGE ⚠ counts said npe | 0 | 1878 | 3918 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| UniVerse ⚠ counts said npe | 0 | 282 | 575 | 0.80 | race | judge (override) | race | — |
+| Realm | 0 | 6 | 48 | 0.42 | leak | counts | leak | — |
+| Paradox ⚠ counts said leak | 0 | 7 | 23 | 0.39 | heisenbug | judge (override) | heisenbug | — |
+| Panorama | 0 | 6 | 11 | 0.33 | leak | counts | race | — |
+| Elliptics ⚠ counts said leak | 0 | 4 | 18 | 0.33 | heisenbug | judge (override) | heisenbug | — |
+| Cdb | 0 | 8 | 4 | 0.30 | heisenbug | judge | heisenbug | — |
+| SciDB | 0 | 3 | 12 | 0.29 | race | counts | race | — |
+| GaussDB | 0 | 5 | 6 | 0.28 | race | judge | race | — |
+| Bigtable | 0 | 3 | 6 | 0.25 | leak | judge | leak | — |
+| Apache Accumulo | 0 | 1 | 15 | 0.24 | race | counts | leak | — |
+| GUN | 0 | 2 | 4 | 0.20 | heisenbug | judge | heisenbug | — |
+| IBM System R | 0 | 3 | 2 | 0.19 | heisenbug | judge | heisenbug | — |
+| OrientDB | 0 | 3 | 2 | 0.19 | leak | judge | leak | — |
+| IDMS | 0 | 3 | 2 | 0.19 | race | judge | race | — |
+| Rasdaman | 0 | 3 | 1 | 0.17 | heisenbug | judge | heisenbug | — |
+| Palo | 0 | 2 | 2 | 0.17 | heisenbug | judge | heisenbug | — |
+| Milvus ⚠ counts said heisenbug | 0 | 0 | 13 | 0.17 | leak | judge (override) | leak | — |
+| ObjectStore | 0 | 4 | 0 | 0.14 | race | judge | race | — |
+| MSQL | 0 | 4 | 0 | 0.14 | leak | judge | leak | — |
+| StarBase | 0 | 4 | 0 | 0.14 | race | judge | race | — |
+| C-Store | 0 | 2 | 1 | 0.14 | heisenbug | judge | heisenbug | — |
+| BaseX | 0 | 1 | 2 | 0.13 | heisenbug | judge | heisenbug | — |
+| NonStop SQL | 0 | 3 | 0 | 0.12 | race | judge | race | — |
+| Objectivity/DB | 0 | 0 | 5 | 0.11 | race | judge | race | — |
+| InterBase | 0 | 1 | 1 | 0.11 | npe | judge | npe | — |
+| Comdb2 | 0 | 1 | 1 | 0.11 | heisenbug | judge | heisenbug | — |
+| Sedna | 0 | 1 | 1 | 0.11 | heisenbug | judge | heisenbug | — |
+| 4th Dimension | 0 | 1 | 1 | 0.11 | race | judge | race | — |
+| Db4o | 0 | 2 | 0 | 0.10 | leak | judge | leak | — |
+| R:Base | 0 | 2 | 0 | 0.10 | race | judge | race | — |
+| TimesTen | 0 | 2 | 0 | 0.10 | leak | judge | leak | — |
+| MUMPS | 0 | 2 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| Amazon Neptune | 0 | 0 | 3 | 0.09 | leak | judge | leak | — |
+| MySQL Cluster | 0 | 0 | 3 | 0.09 | leak | judge | leak | — |
+| Actian Vector | 0 | 0 | 2 | 0.07 | leak | judge | leak | — |
+| Berkeley DB | 0 | 0 | 2 | 0.07 | leak | judge | leak | — |
+| IdeaList | 0 | 0 | 2 | 0.07 | heisenbug | judge | heisenbug | — |
+| Oracle NoSQL Database | 0 | 1 | 0 | 0.06 | leak | judge | leak | — |
+| ArcSDE | 0 | 1 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
+| FileMaker | 0 | 1 | 0 | 0.06 | leak | judge | leak | — |
+| SolidDB | 0 | 1 | 0 | 0.06 | race | judge | race | — |
+| SQLBase | 0 | 1 | 0 | 0.06 | race | judge | race | — |
+| SQL Anywhere | 0 | 1 | 0 | 0.06 | leak | judge | leak | — |
+| Voldemort | 0 | 1 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
+| DataFlex | 0 | 1 | 0 | 0.06 | race | judge | race | — |
+| Google Fusion Tables | 0 | 1 | 0 | 0.06 | race | judge | race | — |
+| Infobright | 0 | 1 | 0 | 0.06 | leak | judge | leak | — |
+| NexusDB | 0 | 1 | 0 | 0.06 | leak | judge | leak | — |
+| SQL Azure | 0 | 1 | 0 | 0.06 | leak | judge | leak | — |
+| Transbase | 0 | 1 | 0 | 0.06 | race | judge | race | — |
+| ADABAS | 0 | 1 | 0 | 0.06 | leak | judge | leak | — |
+| InfiniteGraph | 0 | 1 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
+| HSQLDB | 0 | 0 | 1 | 0.04 | leak | judge | leak | — |
+| Aerospike | 0 | 0 | 1 | 0.04 | leak | judge | leak | — |
+| Amazon DocumentDB | 0 | 0 | 1 | 0.04 | leak | judge | leak | — |
+| EXtremeDB | 0 | 0 | 1 | 0.04 | race | judge | race | — |
+| RavenDB | 0 | 0 | 1 | 0.04 | leak | judge | leak | — |
+| REAL Server | 0 | 0 | 1 | 0.04 | heisenbug | judge | heisenbug | — |
+| UniData | 0 | 0 | 1 | 0.04 | race | judge | race | — |
+| SESAM | 0 | 0 | 1 | 0.04 | heisenbug | judge | heisenbug | — |
+| Valkey | 0 | 0 | 1 | 0.04 | leak | judge | leak | — |
+| Percona Server for MySQL | 0 | 0 | 1 | 0.04 | leak | judge | leak | — |
+| Oracle Rdb | 0 | 0 | 1 | 0.04 | race | judge | race | — |
+| Basis Database | 0 | 0 | 1 | 0.04 | heisenbug | judge | heisenbug | — |
+| Postgres-XL ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| H2 Database Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| InterSystems Caché ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| IBM SQL/DS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Peterlee Relational Test Vehicle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Actian NoSQL Object Database ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Actian Zen (PSQL) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Altibase ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Adabas D ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Borland Database Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Borland Reflex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Btrieve ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bento ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Clusterpoint ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| CA Datacom ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Clustrix ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Empress Embedded Database ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| FrontBase ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Fluidinfo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GemStone/S ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hypertable ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| InfinityDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| InfiniDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Integrated Data Store ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LucidDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IBM Lotus Approach ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| MaxDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Visual FoxPro ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Mimer SQL ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Multics Relational Data Store ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| NitrosBase ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NuoDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| ObjectDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ObjectDatabase++ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Odaba ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Virtuoso Universal Server ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Perst ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PointBase ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Polyhedra DBMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Prevayler ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rocket U2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SQream DB ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SQL Server Compact ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Starcounter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Superbase ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tarantool ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| TerminusDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tkrzw ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Truviso ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Xeround ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zope Object Database ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Strozzi NoSQL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MarkLogic Server ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Access Database Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| XLeratorDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GPUdb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Advantage Database Server ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Airtable ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Business System 12 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| CUBRID ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| IBM IS1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Linter SQL RDBMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MICRO Relational Database Management System ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PRTV ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Postgres Plus Advanced Server ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SAND CDBMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SAP IQ ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Trafodion ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Amazon SimpleDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Drizzle ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Keyspace ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OpenEdge Database ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SequoiaDB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| System 2000 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Essbase ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Butler SQL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DBOMP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ELDIS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kirix Strata ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LibreOffice Base ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| NoSQLz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| QuickDex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WebScaleSQL ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Windows Internal Database ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Apache OpenOffice Base ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Dataphor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Extensible Storage Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Elasticsearch (counts said race, now npe), Redis (counts said leak, now off-by-one)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): EXist (counts said npe, now heisenbug), Elliptics (counts said leak, now heisenbug), IMAGE (counts said npe, now heisenbug), UniVerse (counts said npe, now race), Paradox (counts said leak, now heisenbug), Milvus (counts said heisenbug, now leak)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: amazon aurora, amazon dynamodb, amazon redshift, apache cassandra, apache derby, apache doris, apache druid, apache hbase, apache ignite, apache iotdb, apache kylin, apache phoenix, apache pinot, apache solr, arangodb, azure cosmos db, azure data explorer, clickhouse, cloud spanner, cloudflare d1, cockroachdb, couchbase, couchdb, cratedb, databend, datomic, dbase, duckdb, elasticsearch, etcd, exasol, firebird, firebolt, firestore, foundationdb, foxpro, google bigquery, google cloud datastore, greenplum, hologres, ibm db2, ibm netezza, ims, influxdb, informix, ingres, leveldb, lmdb, mariadb, maxcompute, microsoft access, microsoft excel, microsoft sql server, monetdb, mongodb, mysql, neo4j, oceanbase, ocient, opensearch, oracle database, postgresql, prometheus, redis, rethinkdb, riak, risingwave, rocksdb, sap hana, scylladb, singlestore, snowflake, sqlite, starrocks, sybase, tdengine, teradata, tidb, timescaledb, umbra, vertica, voltdb, ydb, yugabytedb
 
+## Re-source report
 
-## Precision sample
+2026-11-30 15:59 UTC, scripts/bank/resource.py (pipeline v1, 567a81a). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.
+- Answers: 84 -> 239 (155 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 61): 43 -> 58 playable. Still missed (no source names them; add by hand if they belong): InterSystems IRIS, Google Sheets, Lotus Approach.
+- Precision on added answers: 10/10 members; tier questionable: Paradox, Advantage Database Server, ADABAS.
+- Sources added to the plan: Category:Database management systems, Category:NoSQL, Category:Relational database management systems, refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt, refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt; scope Main sources written: Database management systems, Comparison of relational database management systems, List of relational database management systems, Relational database management systems, NoSQL.
+- Cost: 12 calls, 81,275 tokens in, 115,806 out; 321 s wall (scope 15s, memory 37s, sources 2s, pipeline 149s, names 105s, precision 12s).
 
-## Pipeline report
+### Added, by tier
 
-Generated 2026-11-27 18:56 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-Needs a human look:
-- scripts/bank/plans/database.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (Ocient; DuckDB, CockroachDB, Firebird): the owner vets them
-- scripts/bank/obvious-draft/database.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| obvious coverage | PASS | 32/32 obvious answers accepted |
-| duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | PASS | 56/66 answers have a verified link (85%); prompt link yes |
-| precision | PASS | 20/20 sampled answers are members (100%), 17/20 with acceptable tier |
-| answer count | PASS | 66 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 1 | 1 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 24 | 24 |
-| Memory leak | 13 | 13 |
-| Race condition | 22 | 22 |
-| Heisenbug | 2 | 2 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 4.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
-## database
-_Name a database_
-
-Works on my machine:
-- [ ] DuckDB
-- [ ] CockroachDB
-- [ ] ClickHouse
-- [ ] Firebird
-- [ ] MonetDB
-- [ ] other: 
-
-Bit Flip:
-- [ ] MonetDB
-- [ ] TDengine
-- [ ] YDB
-- [ ] Apache Kylin
-- [ ] Ocient
-- [ ] Apache Phoenix
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 18 |
-| harvest | done | 5 |
-| filter | done | 60 |
-| compare | done | 0 |
-| escalate | done | 24 |
-| merge | done | 6 |
-| obvious | done | 23 |
-| dupes | done | 0 |
-| links | done | 19 |
-| precision | done | 28 |
-| report | running |  |
+- **Null pointer exception** (4): Airtable, FileMaker Pro, H2, Azure SQL Database
+- **Memory leak** (36): HSQLDB, IBM System R, Access Database Engine, Microsoft Visual FoxPro, mSQL, NuoDB, Oracle Rdb, Paradox, R:Base, SQL Anywhere, TimesTen, Postgres-XL, Oracle NoSQL Database, Aerospike, Amazon DocumentDB, Amazon Neptune, Bigtable, Berkeley DB, Clusterpoint, Db4o, Hypertable, OrientDB, RavenDB, Realm, SQL Server Compact, Tarantool, Valkey, MarkLogic Server, Milvus, Percona Server for MySQL, Advantage Database Server, MySQL Cluster, ADABAS, Amazon SimpleDB, Drizzle, OpenEdge Database
+- **Race condition** (38): Google Fusion Tables, IBM SQL/DS, 4th Dimension, Actian Vector, Altibase, CUBRID, GaussDB, InterBase, MaxDB, Mimer SQL, NexusDB, NonStop SQL, OpenLink Virtuoso, solidDB, SQLBase, SQream DB, UniData, UniVerse, Vectorwise, DataFlex, Apache OpenOffice Base, LibreOffice Base, OpenOffice.org Base, Apache Accumulo, Empress Embedded Database, GemStone/S, Multics Relational Data Store, ObjectStore, Objectivity/DB, Polyhedra DBMS, SciDB, IBM IS1, IDMS, MICRO Relational Database Management System, Postgres Plus Advanced Server, SAND CDBMS, SAP IQ, WebScaleSQL
+- **Heisenbug** (77): IBM Business System 12, PRTV, Actian Zen, Adabas D, CA Datacom/DB, Clustrix, Dataphor, eXtremeDB, FrontBase, IBM Lotus Approach, Infobright, InterSystems Caché, Linter SQL RDBMS, Apache Trafodion, Transbase, Panorama, StarBase, IBM Peterlee Relational Test Vehicle, Actian NoSQL Object Database, ArcSDE, Borland Database Engine, Borland Reflex, Btrieve, Bento, C-Store, Comdb2, EXist, Elliptics, Fluidinfo, GUN, IMAGE, InfinityDB, InfiniDB, Integrated Data Store, LucidDB, NitrosBase, ObjectDB, ObjectDatabase++, Odaba, Palo, Perst, PointBase, Prevayler, REAL Server, Rocket U2, Rasdaman, Sedna, SESAM, Starcounter, Superbase, TerminusDB, Tkrzw, Truviso, Voldemort, Xeround, Zope Object Database, Strozzi NoSQL, XLeratorDB, Cdb, GPUdb, InfiniteGraph, Keyspace, MUMPS, SequoiaDB, System 2000, Essbase, BaseX, Basis Database, Butler SQL, DBOMP, ELDIS, IdeaList, Kirix Strata, NoSQLz, QuickDex, Windows Internal Database, Extensible Storage Engine

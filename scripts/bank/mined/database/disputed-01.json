@@ -1,0 +1,303 @@
+[
+ {
+  "name": "Linter SQL RDBMS",
+  "a": null,
+  "b": {
+   "name": "Linter SQL RDBMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linter SQL RDBMS (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MySQL",
+  "a": null,
+  "b": {
+   "name": "MySQL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "trino-mysql (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MariaDB",
+  "a": null,
+  "b": {
+   "name": "MariaDB",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "trino-mariadb (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MongoDB",
+  "a": null,
+  "b": {
+   "name": "MongoDB",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "trino-mongodb (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Redis",
+  "a": null,
+  "b": {
+   "name": "Redis",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "trino-redis (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PostgreSQL",
+  "a": null,
+  "b": {
+   "name": "PostgreSQL",
+   "aliases": [
+    "Postgres"
+   ],
+   "judge": "off-by-one",
+   "evidence": "trino-postgresql (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Oracle Database",
+  "a": null,
+  "b": {
+   "name": "Oracle Database",
+   "aliases": [
+    "Oracle"
+   ],
+   "judge": "race",
+   "evidence": "trino-oracle (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microsoft SQL Server",
+  "a": null,
+  "b": {
+   "name": "Microsoft SQL Server",
+   "aliases": [
+    "SQL Server"
+   ],
+   "judge": "npe",
+   "evidence": "SQL Server Compact (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NoSQLz",
+  "a": null,
+  "b": {
+   "name": "NoSQLz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NoSQLz (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QuickDex",
+  "a": null,
+  "b": {
+   "name": "QuickDex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QuickDex (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WebScaleSQL",
+  "a": null,
+  "b": {
+   "name": "WebScaleSQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebScaleSQL (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Internal Database",
+  "a": null,
+  "b": {
+   "name": "Windows Internal Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Internal Database (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XBase",
+  "a": null,
+  "b": {
+   "name": "XBase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XBase (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Teradata",
+  "a": null,
+  "b": {
+   "name": "Teradata",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "trino-teradata-functions (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snowflake",
+  "a": null,
+  "b": {
+   "name": "Snowflake",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "trino-snowflake (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SingleStore",
+  "a": null,
+  "b": {
+   "name": "SingleStore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trino-singlestore (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ClickHouse",
+  "a": null,
+  "b": {
+   "name": "ClickHouse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trino-clickhouse (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DuckDB",
+  "a": null,
+  "b": {
+   "name": "DuckDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "trino-duckdb (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apache OpenOffice Base",
+  "a": {
+   "name": "Apache OpenOffice Base",
+   "aliases": [
+    "OpenOffice.org Base"
+   ],
+   "judge": "race",
+   "evidence": "Apache OpenOffice Base (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LibreOffice Base",
+  "a": {
+   "name": "LibreOffice Base",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LibreOffice Base (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MaxDB",
+  "a": {
+   "name": "MaxDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MaxDB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "MaxDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MaxDB (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sybase SQL Server",
+  "a": {
+   "name": "Sybase SQL Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sybase SQL Server (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Vectorwise",
+  "a": {
+   "name": "Vectorwise",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vectorwise (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dataphor",
+  "a": null,
+  "b": {
+   "name": "Dataphor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dataphor (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Extensible Storage Engine",
+  "a": null,
+  "b": {
+   "name": "Extensible Storage Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Extensible Storage Engine (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft SQL Server",
+  "a": null,
+  "b": {
+   "name": "Microsoft SQL Server",
+   "aliases": [
+    "Microsoft SQL Server Express"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft SQL Server Express (refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

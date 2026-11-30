@@ -1,201 +1,411 @@
 {
  "text-editor": [
   {
-   "name": "vim",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "emacs",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "neovim",
+   "name": "Vim",
    "aliases": [
-    "nvim"
+    "vim-classic",
+    "Vim (text editor)"
    ],
    "judge": "off-by-one"
   },
   {
-   "name": "VS Code",
+   "name": "vi",
    "aliases": [
-    "Visual Studio Code"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Sublime Text",
-   "aliases": [
-    "sublime"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "nano",
-   "aliases": [
-    "GNU nano"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "micro",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "gedit",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Kate",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "pico",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "GNOME Text Editor",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "MS-DOS Editor",
-   "aliases": [
-    "microsoft-edit"
+    "2bsd-vi",
+    "Vi (text editor)"
    ],
    "judge": "npe"
   },
   {
-   "name": "JOE",
+   "name": "nvi",
    "aliases": [
-    "Joe's Own Editor"
+    "nvi-m17n",
+    "Nvi (text editor)"
    ],
    "judge": "leak"
   },
   {
-   "name": "NEdit",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "JOVE",
+   "name": "Elvis",
    "aliases": [
-    "Jonathan's Own Version of Emacs"
+    "Elvis (text editor)"
    ],
-   "judge": "race"
-  },
-  {
-   "name": "sam",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "FeatherPad",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Textadept",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Lite XL",
-   "aliases": [
-    "lite"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "CudaText",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "NotepadNext",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "vis",
-   "aliases": [],
    "judge": "race"
   },
   {
    "name": "vile",
    "aliases": [
-    "xvile"
+    "Vile (text editor)"
    ],
    "judge": "race"
   },
   {
-   "name": "mg",
+   "name": "Notepad",
    "aliases": [
-    "MicroGnuEmacs"
+    "Microsoft Notepad"
    ],
-   "judge": "race"
+   "judge": "off-by-one"
   },
   {
-   "name": "MicroEMACS",
+   "name": "Notepad++",
    "aliases": [
-    "uemacs"
+    "Notepad+"
    ],
-   "judge": "race"
+   "judge": "off-by-one"
   },
   {
-   "name": "Zile",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ne",
+   "name": "Atom",
    "aliases": [
-    "nice editor"
+    "Atom (text editor)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zed",
+   "aliases": [
+    "Zed (text editor)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Kate",
+   "aliases": [
+    "Kate (text editor)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ed",
+   "aliases": [
+    "Ed (text editor)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mousepad",
+   "aliases": [
+    "Mousepad (software)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "jed",
+   "aliases": [
+    "JED (text editor)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TECO",
+   "aliases": [
+    "Text Editor and Corrector",
+    "TECO (text editor)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pico",
+   "aliases": [
+    "pico-alpine",
+    "Pico (text editor)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pluma",
+   "aliases": [
+    "Pluma (text editor)"
    ],
    "judge": "race"
   },
   {
-   "name": "Gobby",
-   "aliases": [],
+   "name": "MS-DOS EDIT",
+   "aliases": [
+    "EDIT (MS-DOS)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DR-DOS EDIT",
+   "aliases": [
+    "EDIT (DR-DOS)",
+    "EDITOR (DR-DOS)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Acme",
+   "aliases": [
+    "Acme (Plan 9)",
+    "Acme (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sam",
+   "aliases": [
+    "Sam (text editor)"
+   ],
    "judge": "race"
   },
   {
-   "name": "Pragtical",
+   "name": "Stevie",
+   "aliases": [
+    "Stevie (text editor)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Brief",
+   "aliases": [
+    "Brief (text editor)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Epsilon",
+   "aliases": [
+    "Epsilon (text editor)",
+    "Epsilon text editor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "QED",
+   "aliases": [
+    "QED (text editor)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bluefish",
+   "aliases": [
+    "Bluefish (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Light Table",
+   "aliases": [
+    "Light Table (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wily",
+   "aliases": [
+    "Wily (text editor)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mined",
+   "aliases": [
+    "Mined (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ne",
+   "aliases": [
+    "Ne (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Se",
+   "aliases": [
+    "Se (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pe",
+   "aliases": [
+    "Personal Editor",
+    "Pe (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EINE",
+   "aliases": [
+    "ZWEI",
+    "EINE and ZWEI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EDT (Digital)",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "dte",
+   "name": "E (1970s text editor)",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "kibi",
+   "name": "EVE",
+   "aliases": [
+    "EVE (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hemlock",
+   "aliases": [
+    "Hemlock (text editor)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lapis",
+   "aliases": [
+    "Lapis (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEXX",
+   "aliases": [
+    "LEXX (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LE",
+   "aliases": [
+    "LE (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "O26",
+   "aliases": [
+    "O26 (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STET",
+   "aliases": [
+    "STET (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sakura",
+   "aliases": [
+    "Sakura (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SETEDIT",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "mined",
+   "name": "TEA",
+   "aliases": [
+    "TEA (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PolyEdit",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Yudit",
+   "name": "Eddie",
+   "aliases": [
+    "Eddie (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EDIX",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Diakonos",
+   "name": "Univac Text Editor",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "SciTECO",
+   "name": "Edinburgh Compatible Context Editor",
+   "aliases": [
+    "ecce"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC SED",
+   "aliases": [
+    "DEC SED (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freemacs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scribes",
+   "aliases": [
+    "Scribes (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MarkEdit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apostrophe",
+   "aliases": [
+    "Apostrophe (text editor)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xedit",
+   "aliases": [
+    "X11 Xedit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fresh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FXite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EncryptPad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "elementary Code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DeforaOS Editor",
    "aliases": [],
    "judge": "heisenbug"
   }

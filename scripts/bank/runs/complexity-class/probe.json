@@ -1,0 +1,473 @@
+[
+ {
+  "name": "P",
+  "aliases": [
+   "PTIME",
+   "P-time",
+   "Polynomial time"
+  ],
+  "sub_kind": "deterministic time and space",
+  "depth": "common"
+ },
+ {
+  "name": "PSPACE",
+  "aliases": [
+   "POLYSPACE",
+   "Polynomial space"
+  ],
+  "sub_kind": "deterministic time and space",
+  "depth": "common"
+ },
+ {
+  "name": "EXP",
+  "aliases": [
+   "EXPTIME",
+   "Exponential time"
+  ],
+  "sub_kind": "deterministic time and space",
+  "depth": "common"
+ },
+ {
+  "name": "L",
+  "aliases": [
+   "LOGSPACE",
+   "LOG SPACE"
+  ],
+  "sub_kind": "deterministic time and space",
+  "depth": "common"
+ },
+ {
+  "name": "E",
+  "aliases": [
+   "ETIME",
+   "E-time"
+  ],
+  "sub_kind": "deterministic time and space",
+  "depth": "deep"
+ },
+ {
+  "name": "EXPSPACE",
+  "aliases": [
+   "EXP SPACE",
+   "Exponential space"
+  ],
+  "sub_kind": "deterministic time and space",
+  "depth": "deep"
+ },
+ {
+  "name": "LINSPACE",
+  "aliases": [
+   "DSPACE(n)",
+   "Linear space"
+  ],
+  "sub_kind": "deterministic time and space",
+  "depth": "deep"
+ },
+ {
+  "name": "DTIME(n log n)",
+  "aliases": [
+   "DTIME(n*log n)",
+   "DTIME(nlogn)"
+  ],
+  "sub_kind": "deterministic time and space",
+  "depth": "deep"
+ },
+ {
+  "name": "NP",
+  "aliases": [
+   "NPTIME",
+   "Nondeterministic polynomial time"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "common"
+ },
+ {
+  "name": "coNP",
+  "aliases": [
+   "co-NP",
+   "CONP"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "common"
+ },
+ {
+  "name": "NL",
+  "aliases": [
+   "NLOGSPACE",
+   "Nondeterministic log space"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "common"
+ },
+ {
+  "name": "NEXP",
+  "aliases": [
+   "NEXPTIME",
+   "Nondeterministic exponential time"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "mid"
+ },
+ {
+  "name": "NPSPACE",
+  "aliases": [
+   "Nondeterministic polynomial space"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "mid"
+ },
+ {
+  "name": "PH",
+  "aliases": [
+   "Polynomial hierarchy",
+   "POLYNOMIAL HIERARCHY"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "mid"
+ },
+ {
+  "name": "Σ₂P",
+  "aliases": [
+   "Sigma2P",
+   "SIGMA2P",
+   "Σ2P"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "mid"
+ },
+ {
+  "name": "Π₂P",
+  "aliases": [
+   "Pi2P",
+   "PI2P",
+   "Π2P"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "mid"
+ },
+ {
+  "name": "AC",
+  "aliases": [
+   "AC class",
+   "Alternating circuit class"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "deep"
+ },
+ {
+  "name": "ATIME",
+  "aliases": [
+   "Alternating time",
+   "ALTIME"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "deep"
+ },
+ {
+  "name": "UP",
+  "aliases": [
+   "Unambiguous polynomial time",
+   "Unambiguous NP"
+  ],
+  "sub_kind": "nondeterministic and alternating",
+  "depth": "deep"
+ },
+ {
+  "name": "BPP",
+  "aliases": [
+   "Bounded-error probabilistic polynomial time",
+   "BPTIME"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "common"
+ },
+ {
+  "name": "IP",
+  "aliases": [
+   "Interactive polynomial time",
+   "Interactive proofs"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "common"
+ },
+ {
+  "name": "AM",
+  "aliases": [
+   "Arthur-Merlin",
+   "Arthur Merlin"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "common"
+ },
+ {
+  "name": "MA",
+  "aliases": [
+   "Merlin-Arthur",
+   "Merlin Arthur"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "mid"
+ },
+ {
+  "name": "RP",
+  "aliases": [
+   "Randomized polynomial time",
+   "Random P"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "mid"
+ },
+ {
+  "name": "coRP",
+  "aliases": [
+   "co-RP",
+   "CORP"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "mid"
+ },
+ {
+  "name": "ZPP",
+  "aliases": [
+   "Zero-error probabilistic polynomial time",
+   "Zero error"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "mid"
+ },
+ {
+  "name": "PP",
+  "aliases": [
+   "Probabilistic polynomial time",
+   "Probabilistic P"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "mid"
+ },
+ {
+  "name": "BPL",
+  "aliases": [
+   "Bounded-error probabilistic log space",
+   "BPLOGSPACE"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "mid"
+ },
+ {
+  "name": "MIP",
+  "aliases": [
+   "Multiprover interactive proofs",
+   "Multi-prover interactive"
+  ],
+  "sub_kind": "probabilistic",
+  "depth": "mid"
+ },
+ {
+  "name": "P/poly",
+  "aliases": [
+   "P/POLY",
+   "Polynomial advice"
+  ],
+  "sub_kind": "nonuniform and advice",
+  "depth": "common"
+ },
+ {
+  "name": "NC",
+  "aliases": [
+   "Nick's class",
+   "NICK'S CLASS"
+  ],
+  "sub_kind": "nonuniform and advice",
+  "depth": "common"
+ },
+ {
+  "name": "AC0",
+  "aliases": [
+   "AC^0",
+   "Constant-depth circuits"
+  ],
+  "sub_kind": "nonuniform and advice",
+  "depth": "mid"
+ },
+ {
+  "name": "TC0",
+  "aliases": [
+   "TC^0",
+   "Threshold circuits"
+  ],
+  "sub_kind": "nonuniform and advice",
+  "depth": "mid"
+ },
+ {
+  "name": "SIZE(n²)",
+  "aliases": [
+   "SIZE(n^2)",
+   "SIZE(n2)"
+  ],
+  "sub_kind": "nonuniform and advice",
+  "depth": "mid"
+ },
+ {
+  "name": "NP/poly",
+  "aliases": [
+   "NP/POLY",
+   "NP with advice"
+  ],
+  "sub_kind": "nonuniform and advice",
+  "depth": "mid"
+ },
+ {
+  "name": "P/log",
+  "aliases": [
+   "P/LOG",
+   "Logarithmic advice"
+  ],
+  "sub_kind": "nonuniform and advice",
+  "depth": "deep"
+ },
+ {
+  "name": "NC1",
+  "aliases": [
+   "NC^1",
+   "NC-one"
+  ],
+  "sub_kind": "nonuniform and advice",
+  "depth": "deep"
+ },
+ {
+  "name": "BQP/qpoly",
+  "aliases": [
+   "BQP/QPOLY",
+   "Quantum polynomial advice"
+  ],
+  "sub_kind": "nonuniform and advice",
+  "depth": "deep"
+ },
+ {
+  "name": "BQP",
+  "aliases": [
+   "Bounded-error quantum polynomial time",
+   "Quantum P"
+  ],
+  "sub_kind": "quantum",
+  "depth": "common"
+ },
+ {
+  "name": "QMA",
+  "aliases": [
+   "Quantum Merlin-Arthur",
+   "Quantum MA"
+  ],
+  "sub_kind": "quantum",
+  "depth": "common"
+ },
+ {
+  "name": "QMA(2)",
+  "aliases": [
+   "QMA2",
+   "Two-prover QMA"
+  ],
+  "sub_kind": "quantum",
+  "depth": "deep"
+ },
+ {
+  "name": "QIP",
+  "aliases": [
+   "Quantum interactive proofs",
+   "QIP class"
+  ],
+  "sub_kind": "quantum",
+  "depth": "deep"
+ },
+ {
+  "name": "MIP*",
+  "aliases": [
+   "MIP star",
+   "Multiprover interactive proofs with entanglement"
+  ],
+  "sub_kind": "quantum",
+  "depth": "mid"
+ },
+ {
+  "name": "QCMA",
+  "aliases": [
+   "Quantum-classical Merlin-Arthur",
+   "QCMA class"
+  ],
+  "sub_kind": "quantum",
+  "depth": "deep"
+ },
+ {
+  "name": "BQNC",
+  "aliases": [
+   "Bounded-error quantum NC",
+   "BQNC class"
+  ],
+  "sub_kind": "quantum",
+  "depth": "deep"
+ },
+ {
+  "name": "EQP",
+  "aliases": [
+   "Exact quantum polynomial time",
+   "Exact quantum P"
+  ],
+  "sub_kind": "quantum",
+  "depth": "deep"
+ },
+ {
+  "name": "P^NP",
+  "aliases": [
+   "Delta2P",
+   "Δ2P",
+   "P with NP oracle"
+  ],
+  "sub_kind": "oracle-relative and special",
+  "depth": "mid"
+ },
+ {
+  "name": "RP^NP",
+  "aliases": [
+   "RP with NP oracle",
+   "RP relative to NP"
+  ],
+  "sub_kind": "oracle-relative and special",
+  "depth": "deep"
+ },
+ {
+  "name": "A_0PP",
+  "aliases": [
+   "A0PP",
+   "A_0 PP"
+  ],
+  "sub_kind": "oracle-relative and special",
+  "depth": "deep"
+ },
+ {
+  "name": "PromiseBPP",
+  "aliases": [
+   "Promise BPP",
+   "PROMISE-BPP"
+  ],
+  "sub_kind": "oracle-relative and special",
+  "depth": "deep"
+ },
+ {
+  "name": "PromiseBQP",
+  "aliases": [
+   "Promise BQP",
+   "PROMISE-BQP"
+  ],
+  "sub_kind": "oracle-relative and special",
+  "depth": "mid"
+ },
+ {
+  "name": "PromiseQMA",
+  "aliases": [
+   "Promise QMA",
+   "PROMISE-QMA"
+  ],
+  "sub_kind": "oracle-relative and special",
+  "depth": "deep"
+ }
+]

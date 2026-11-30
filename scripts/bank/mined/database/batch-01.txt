@@ -1,0 +1,417 @@
+## source: refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt (registry lines)
+4th Dimension (software)
+ACID
+Access Database Engine
+Actian Vector
+Actian Zen
+Adabas D
+Adaptive Server Enterprise
+Advantage Database Server
+Airtable
+Altibase
+Amazon Aurora
+Apache Derby
+Apache Ignite
+Apache OpenOffice Base
+Armstrong's axioms
+Aster Data Systems
+Basis database
+Britton Lee, Inc.
+Business System 12
+CA Datacom
+CAP theorem
+CUBRID
+Candidate key
+Clarion (programming language)
+ClickHouse
+Cloud database
+Clustrix
+CockroachDB
+Codd's 12 rules
+Column (database)
+Column-oriented DBMS
+Comparison of database administration tools
+Comparison of multi-model databases
+Comparison of object database management systems
+Comparison of object–relational database management systems
+Comparison of relational database management systems
+Concurrency control
+Cornerstone (software)
+CrateDB
+Create, read, update and delete
+Cursor (databases)
+DB-Engines ranking
+DBase
+Data dictionary
+Data orientation
+DataEase
+DataFlex
+Database
+Database administration
+Database index
+Database model
+Database normalization
+Database transaction
+Database trigger
+Dataphor
+Distributed database
+Document-oriented database
+DuckDB
+EXtremeDB
+Empress Embedded Database
+EnterpriseDB
+Exasol
+Extensible Storage Engine
+Federated database system
+FileMaker Pro
+Firebird (database server)
+Foreign key
+FoundationDB
+FrontBase
+GaussDB
+Google Fusion Tables
+Graph database
+Greenplum
+H2 (DBMS)
+HSQLDB
+Helix (database)
+IBM
+IBM Business System 12
+IBM Db2
+IBM IS1
+IBM Lotus Approach
+IBM SQL/DS
+IBM System R
+IDMS
+In-memory database
+Infobright
+Informix
+Ingres (database)
+InterBase
+InterSystems
+InterSystems Caché
+Java Database Connectivity
+Key–value database
+LibreOffice Base
+Linter SQL RDBMS
+List of SQL software and tools
+List of column-oriented DBMSes
+List of data science software
+List of in-memory databases
+MICRO Relational Database Management System
+MSQL
+MariaDB
+MaxDB
+Microsoft Access
+Microsoft SQL Server
+Microsoft SQL Server Express
+Microsoft Visual FoxPro
+Mimer SQL
+MonetDB
+Multi-model database
+Multics Relational Data Store
+MySQL
+Netezza
+NewSQL
+NexusDB
+NoSQL
+NonStop SQL
+Null (SQL)
+NuoDB
+Object database
+Object–relational database
+Omnis Studio
+Open Database Connectivity
+Open-source software
+OpenEdge Advanced Business Language
+OpenLinkVirtuoso
+OpenOffice.org Base
+OpenVMS
+Oracle Rdb
+Oracle database
+Outline of databases
+PACELC design principle
+PRTV
+Panorama (database engine)
+Paradox (database)
+Partition (database)
+Percona
+Percona Server for MySQL
+Pick Operating system
+Polyhedra DBMS
+PostgreSQL
+Postgres Plus Advanced Server
+Proprietary software
+Query Rewriting
+Query by Example
+Query language
+Query optimization
+Query plan
+R:Base
+Referential integrity
+Relation (database)
+Relational algebra
+Relational calculus
+Relational database
+Relational database management system
+Relational model
+Replication (computing)
+RethinkDB
+Row (database)
+SAND CDBMS
+SAP HANA
+SAP IQ
+SQL Anywhere
+SQL Azure
+SQLBase
+SQLite
+SQream DB
+Shard (database architecture)
+SingleStore
+Snowflake Computing
+SolidDB
+Spanner (database)
+StarBase
+Stored procedure
+Superkey
+Surrogate key
+Sybase SQL Server
+Table (database)
+Teradata
+TiDB
+TimesTen
+TimescaleDB
+Trafodion
+Transaction log
+Transaction processing
+Transbase
+UniData
+UniVerse
+Unique key
+Unisys OS 2200 databases
+Vectorwise
+Vertica
+View (SQL)
+Virtuoso Universal Server
+VoltDB
+Wide-column store
+XQuery API for Java
+YDB (database)
+YugabyteDB
+## source: src/postgres (head nouns: database)
+    68  current database
+    25  create database
+    24  within database
+    20  alter database
+    18  particular database
+    18  into database
+    16  pg_database
+    15  default database
+    12  than database
+    11  sql database
+    11  entire database
+    11  template database
+    11  created database
+    10  target database
+    10  relational database
+    10  existing database
+     9  access database
+     8  many database
+     8  individual database
+     7  allows database
+     7  across database
+     7  different database
+     7  list database
+     7  where database
+     7  restoring database
+     6  pg_stat_database
+     6  system database
+     6  initialize database
+     6  about database
+     6  creating database
+     6  change database
+     6  production database
+     6  remove database
+     5  object-relational database
+     5  managing database
+     5  at database
+     5  user database
+     5  since database
+     5  modify database
+     5  cause database
+     5  set database
+     5  dumped database
+     5  collection database
+     4  remote database
+     4  connect database
+     4  inside database
+     4  most database
+     4  privileges database
+     4  once database
+     4  large database
+     4  dump database
+     4  during database
+     4  information about database
+     4  subsequently created database
+     4  normal database
+     4  containing database
+     4  type database
+     4  start database
+     4  specifies database
+     4  original database
+     4  restore database
+     4  control database
+     3  postgresql database
+     3  local database
+     3  connected database
+     3  current_database
+     3  available database
+     3  perform database
+     3  outside database
+     3  monitoring database
+     3  read-only database
+     3  another database
+     3  query database
+     3  initialized database
+     3  source database
+     3  matching database
+     3  time zone database
+     3  zone database
+     3  active database
+     3  between database
+     3  role database
+     3  users database
+     3  caused database
+     3  are database
+     3  accessing database
+     3  specify database
+     3  newly created database
+     3  dropping database
+     3  properties database
+     3  causes database
+     3  test database
+     3  update database
+     3  affect database
+     3  main database
+     3  old database
+     3  what database
+     3  but database
+     3  damaged database
+     3  starting database
+     3  fresh database
+     3  empty database
+     3  subsequently-created database
+     3  associated database
+     3  specified database
+     3  lists database
+     3  clean database
+     3  analyze database
+     2  server database
+     2  establish database
+     2  switch database
+     2  select database
+     2  manipulate database
+     2  how many database
+     2  identify database
+     2  publisher database
+     2  complex database
+     2  named database
+     2  creates database
+     2  subsequent database
+     2  write database
+     2  object database
+     2  provide database
+     2  initial database
+     2  match database
+     2  shared database
+     2  whether database
+     2  populate database
+     2  enhance database
+     2  usually database
+     2  modifying database
+     2  functions database
+     2  originating database
+     2  unprivileged database
+     2  separate database
+     2  manages database
+     2  createDatabase
+     2  dropDatabase
+     2  alterDatabase
+     2  make database
+     2  additional database
+     2  standard system database
+     2  copy database
+     2  ordinary database
+     2  pristine database
+     2  whenever database
+     2  primary database
+     2  reports database
+     2  restores database
+     2  performed database
+     2  object-oriented database
+     2  locks database
+     2  running database
+     2  oid database
+     2  regression test database
+     2  been database
+     2  concurrent database
+     2  against database
+     2  severely damaged database
+     2  provider database
+     2  allowed database
+     2  my database
+     2  down database
+     2  matter database
+     2  up database
+     2  tables database
+     2  under database
+     2  execute database
+     2  either database
+     2  impact database
+     2  become database
+     2  live production database
+     2  reindex database
+     2  my_database
+     2  reconstruct database
+     2  destination database
+     2  rebuild database
+     2  mention database
+     2  truly empty database
+     2  exclude database
+     2  call database
+     2  non-standard sql database
+     2  alter_database
+     2  override database
+     2  wrong database
+     2  drop_database
+     2  create_database
+     2  dumping database
+## source: src/redis (head nouns: database)
+     6  redis database
+     5  current database
+     4  loading database
+     3  specified database
+     2  flushed database
+     2  repldatabuf database
+     2  selected database
+     2  cron_dbs_per_call database
+     2  old database
+     2  save database
+     2  main database
+## source: src/freebsd (head nouns: database)
+## source: kernel (head nouns: database)
+     6  forwarding database
+     4  multicast database
+     4  video mode database
+     4  mode database
+     3  cell database
+     3  cscope database
+     2  configuration database
+     2  rpcbind database
+     2  regulatory database
+     2  character database
+     2  unicode character database
+     2  ldm database
+     2  key database
+     2  hardware database
+     2  id database

@@ -1,0 +1,577 @@
+{
+ "subkinds": [
+  {
+   "name": "memory and kernel pseudo-devices",
+   "answers": [
+    {
+     "name": "/dev/null",
+     "aliases": [
+      "devnull",
+      "dev null",
+      "null"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "/dev/zero",
+     "aliases": [
+      "devzero",
+      "zero"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "/dev/random",
+     "aliases": [
+      "devrandom",
+      "random"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "/dev/urandom",
+     "aliases": [
+      "devurandom",
+      "urandom"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "/dev/full",
+     "aliases": [
+      "full",
+      "dev full"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/kmsg",
+     "aliases": [
+      "kmsg",
+      "kernel message",
+      "kernel log"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/mem",
+     "aliases": [
+      "mem",
+      "physical memory",
+      "dev mem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/kmem",
+     "aliases": [
+      "kmem",
+      "kernel memory"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/port",
+     "aliases": [
+      "port",
+      "io ports",
+      "i/o port"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/drivers/char",
+     "why": "mem.c, random.c and misc.c create the memory and random nodes"
+    }
+   ]
+  },
+  {
+   "name": "terminals and pseudo-terminals",
+   "answers": [
+    {
+     "name": "/dev/tty",
+     "aliases": [
+      "tty",
+      "dev tty"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "/dev/console",
+     "aliases": [
+      "console",
+      "system console"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "/dev/ptmx",
+     "aliases": [
+      "ptmx",
+      "pty master",
+      "pseudo terminal multiplexer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "/dev/vcs",
+     "aliases": [
+      "vcs",
+      "virtual console screen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/vcsa",
+     "aliases": [
+      "vcsa",
+      "virtual console screen attributes"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/vcsu",
+     "aliases": [
+      "vcsu",
+      "virtual console unicode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/ttyprintk",
+     "aliases": [
+      "ttyprintk",
+      "tty printk"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/drivers/tty",
+     "why": "tty core and pty drivers create the terminal nodes"
+    }
+   ]
+  },
+  {
+   "name": "block and mapper control nodes",
+   "answers": [
+    {
+     "name": "/dev/loop-control",
+     "aliases": [
+      "loop-control",
+      "loop control",
+      "loopcontrol"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "/dev/mapper/control",
+     "aliases": [
+      "mapper/control",
+      "mapper control",
+      "device mapper control"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/btrfs-control",
+     "aliases": [
+      "btrfs-control",
+      "btrfs control"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/snapshot",
+     "aliases": [
+      "snapshot",
+      "hibernation snapshot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/ublk-control",
+     "aliases": [
+      "ublk-control",
+      "ublk control"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/drivers/md",
+     "why": "device-mapper creates the mapper control node"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/fs/btrfs",
+     "why": "btrfs creates the btrfs-control node"
+    }
+   ]
+  },
+  {
+   "name": "hardware and platform nodes",
+   "answers": [
+    {
+     "name": "/dev/uinput",
+     "aliases": [
+      "uinput",
+      "user input"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "/dev/watchdog",
+     "aliases": [
+      "watchdog",
+      "watchdog timer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "/dev/nvram",
+     "aliases": [
+      "nvram",
+      "nonvolatile ram"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "/dev/kvm",
+     "aliases": [
+      "kvm",
+      "kernel virtual machine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "/dev/fuse",
+     "aliases": [
+      "fuse",
+      "filesystem in userspace"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "/dev/rtc",
+     "aliases": [
+      "rtc",
+      "real time clock",
+      "real-time clock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/rfkill",
+     "aliases": [
+      "rfkill",
+      "radio kill switch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/psaux",
+     "aliases": [
+      "psaux",
+      "ps/2 mouse",
+      "ps2 mouse"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/dsp",
+     "aliases": [
+      "dsp",
+      "oss dsp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/mixer",
+     "aliases": [
+      "mixer",
+      "oss mixer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/audio",
+     "aliases": [
+      "audio",
+      "oss audio"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/ppp",
+     "aliases": [
+      "ppp",
+      "point-to-point protocol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/nvidiactl",
+     "aliases": [
+      "nvidiactl",
+      "nvidia control"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/vsock",
+     "aliases": [
+      "vsock",
+      "virtio sockets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/gpiomem",
+     "aliases": [
+      "gpiomem",
+      "gpio mem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/uhid",
+     "aliases": [
+      "uhid",
+      "user-space hid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/zfs",
+     "aliases": [
+      "zfs",
+      "openzfs control"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/vmci",
+     "aliases": [
+      "vmci",
+      "vmware vmci"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/vboxguest",
+     "aliases": [
+      "vboxguest",
+      "virtualbox guest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/hpet",
+     "aliases": [
+      "hpet",
+      "high precision event timer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/hwrng",
+     "aliases": [
+      "hwrng",
+      "hardware rng",
+      "hardware random number generator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/cpu_dma_latency",
+     "aliases": [
+      "cpu_dma_latency",
+      "cpu dma latency"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/userfaultfd",
+     "aliases": [
+      "userfaultfd",
+      "userfault fd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/vhost-net",
+     "aliases": [
+      "vhost-net",
+      "vhost net"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/sgx_enclave",
+     "aliases": [
+      "sgx_enclave",
+      "sgx enclave"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/kfd",
+     "aliases": [
+      "kfd",
+      "kernel fusion driver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/cuse",
+     "aliases": [
+      "cuse",
+      "character device in userspace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/vga_arbiter",
+     "aliases": [
+      "vga_arbiter",
+      "vga arbiter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/nvidia-uvm",
+     "aliases": [
+      "nvidia-uvm",
+      "nvidia uvm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/sequencer",
+     "aliases": [
+      "sequencer",
+      "oss sequencer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/drivers/watchdog",
+     "why": "watchdog driver creates the watchdog node"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/misc",
+     "why": "misc character device drivers create many fixed-name nodes"
+    }
+   ]
+  },
+  {
+   "name": "subsystem and vendor subdirectories",
+   "answers": [
+    {
+     "name": "/dev/input/mice",
+     "aliases": [
+      "input/mice",
+      "mice",
+      "mice device"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "/dev/net/tun",
+     "aliases": [
+      "net/tun",
+      "tun",
+      "tun device",
+      "tun/tap"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "/dev/snd/seq",
+     "aliases": [
+      "snd/seq",
+      "alsa sequencer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/cpu/microcode",
+     "aliases": [
+      "cpu/microcode",
+      "microcode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "/dev/dri/renderD128",
+     "aliases": [
+      "renderD128",
+      "dri render node",
+      "render node"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/scanners/cuecat",
+     "aliases": [
+      "cuecat",
+      "scanners/cuecat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/vfio/vfio",
+     "aliases": [
+      "vfio",
+      "vfio/vfio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/snd/timer",
+     "aliases": [
+      "snd/timer",
+      "alsa timer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "/dev/xen/evtchn",
+     "aliases": [
+      "xen/evtchn",
+      "evtchn",
+      "xen event channel"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/input",
+     "why": "input subsystem creates the input/mice node"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/gpu/drm",
+     "why": "DRM creates render nodes under /dev/dri"
+    }
+   ]
+  }
+ ]
+}

@@ -1,102 +1,52 @@
 {
- "ES-IS": {
+ "Service Location Protocol": {
   "member": true,
-  "tier_ok": true,
-  "why": "OSI End System to Intermediate System routing protocol (ISO 9542), a documented historic protocol. evidence: memory (no source)"
+  "tier_ok": false,
+  "why": "Real protocol specified in RFC 2608 and listed in the Network protocols category. Known mainly to network administrators, so it fits race rather than heisenbug."
  },
- "BACnet": {
+ "Backhaul Adaptation Protocol": {
   "member": true,
   "tier_ok": true,
-  "why": "Building-automation protocol published as ASHRAE 135 / ISO 16484-5. Specialist tier fits. evidence: memory (no source)"
+  "why": "Named in both the Routing protocols and Network protocols category listings. A specialist protocol in 3GPP integrated access and backhaul, so a deep tier fits."
  },
- "AMQP": {
+ "DRDA": {
   "member": true,
-  "tier_ok": true,
-  "why": "OASIS-standardised messaging protocol, widely used. Race condition is a reasonable tier for specialists. evidence: memory (no source)"
+  "tier_ok": false,
+  "why": "Distributed Relational Database Architecture is an Open Group protocol, with a Wireshark dissector and an article. Known to database and mainframe people, so leak or race fits better than heisenbug."
  },
- "HTTP/3": {
+ "CAIF": {
   "member": true,
   "tier_ok": true,
-  "why": "Specified in RFC 9114. Developers know it, so a null-pointer tier fits. Aliases HTTP3 and HTTP version 3 are phrasings of the same name. evidence: memory (no source)"
+  "why": "Named as a protocol in the Linux kernel source (caif protocol). A vendor-specified, deep-internals protocol, so heisenbug fits."
  },
- "High-Speed SECS Message Service": {
+ "S-MAC": {
   "member": true,
   "tier_ok": true,
-  "why": "SEMI E37 standard for semiconductor equipment communication. HSMS is an abbreviation alias. evidence: memory (no source)"
+  "why": "Sensor Media Access Control is a wireless sensor network MAC protocol, listed in the Network protocols category with its own article. Deep specialist knowledge, so heisenbug fits."
  },
- "POP3": {
-  "member": true,
+ "IEEE 1722": {
+  "member": false,
   "tier_ok": true,
-  "why": "RFC 1939, known by nearly everyone, so off-by-one fits. Alias 'POP' is a common English word and is too generic; it should be dropped. evidence: memory (no source)"
+  "why": "The name is a standard document number, which is out of scope. The protocol is Audio Video Transport Protocol (AVTP), and the article found is for the broader Audio Video Bridging namesake."
  },
- "Telnet": {
-  "member": true,
+ "WebTorrent": {
+  "member": false,
   "tier_ok": true,
-  "why": "RFC 854, well known, so off-by-one fits. Alias 'telnet protocol' is a case and generic-noun variant, which is fine. evidence: memory (no source)"
+  "why": "Primarily the name of a JavaScript client library and implementation, which is out of scope. It appears in the Network protocols category, but the protocol it implements is BitTorrent over WebRTC."
  },
- "Daytime": {
+ "Needham–Schroeder protocol": {
   "member": true,
-  "tier_ok": true,
-  "why": "RFC 867 daytime protocol (port 13). Obscure but a named, specified protocol, so memory-leak tier for systems people fits. evidence: memory (no source)"
+  "tier_ok": false,
+  "why": "A classic authentication and key-exchange protocol listed in the Network protocols category with an article. Known to security specialists, so race fits better than heisenbug."
  },
- "gRPC": {
+ "EGP": {
   "member": true,
   "tier_ok": true,
-  "why": "Google's RPC framework with a documented protocol spec on grpc.io. Null-pointer tier fits. Alias 'Google RPC' is doubtful: it is not a clear plain binding of gRPC and could mean Google's internal RPC. evidence: memory (no source)"
+  "why": "Exterior Gateway Protocol (RFC 904) is a historic routing protocol listed in the Routing protocols category. Known to networking and systems people, so leak fits."
  },
- "FTAM": {
+ "VRR": {
   "member": true,
-  "tier_ok": true,
-  "why": "OSI File Transfer, Access and Management, ISO 8571. Documented historic protocol, so race tier fits. evidence: memory (no source)"
- },
- "TCP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "RFC 793, universally known, so off-by-one fits. Alias 'Transmission Control Protocol' is the expansion. evidence: memory (no source)"
- },
- "IEEE 802.15.4": {
-  "member": true,
-  "tier_ok": true,
-  "why": "IEEE standard for low-rate wireless PANs. Alias 802.15.4 is the short form. Specialist tier fits. evidence: memory (no source)"
- },
- "EIGRP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Cisco routing protocol, documented in vendor docs and RFC 7868. Networking specialists know it, so race tier fits. evidence: memory (no source)"
- },
- "AFP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Apple Filing Protocol, documented by Apple as a vendor protocol. Alias is the expansion. Specialist tier fits. evidence: memory (no source)"
- },
- "Diameter": {
-  "member": true,
-  "tier_ok": true,
-  "why": "RFC 6733, the AAA protocol. Telecom specialists know it, so race tier fits. evidence: memory (no source)"
- },
- "9P": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Plan 9 file protocol, documented in Plan 9 manuals. Specialist tier fits. evidence: memory (no source)"
- },
- "AYIYA": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Anything In Anything IPv6 tunnelling protocol with a published spec and implementations. Very obscure, so heisenbug tier fits. evidence: memory (no source)"
- },
- "GIOP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "OMG CORBA General Inter-ORB Protocol. Alias is the expansion. Specialist tier fits. evidence: memory (no source)"
- },
- "EtherNet/IP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "ODVA industrial protocol. ENIP is the standard abbreviation. Specialist tier fits. evidence: memory (no source)"
- },
- "eDonkey": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Documented (reverse-engineered) historic P2P protocol, the eDonkey2000 network. Memory-leak tier for domain people fits. evidence: memory (no source)"
+  "tier_ok": false,
+  "why": "Vehicular Reactive Routing is a niche MANET/VANET routing protocol listed in both the Routing and Network protocols categories. Specialists know it, so race fits better than heisenbug."
  }
 }

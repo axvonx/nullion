@@ -1,0 +1,525 @@
+[
+ {
+  "name": "MySQL Cluster",
+  "a": {
+   "name": "MySQL Cluster",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MySQL Cluster (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Oracle Rdb",
+  "a": {
+   "name": "Oracle Rdb",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Oracle Rdb (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Oracle Rdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oracle Rdb (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM IS1",
+  "a": {
+   "name": "IBM IS1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM IS1 (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Advantage Database Server",
+  "a": {
+   "name": "Advantage Database Server",
+   "aliases": [
+    "Advantage Database Server (ADS)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Advantage Database Server (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Advantage Database Server",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Advantage Database Server (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ADABAS",
+  "a": {
+   "name": "ADABAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adabas D (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": {
+   "name": "ADABAS",
+   "aliases": [
+    "Adabas"
+   ],
+   "judge": "leak",
+   "evidence": "Adabas D (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amazon SimpleDB",
+  "a": {
+   "name": "Amazon SimpleDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amazon SimpleDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": {
+   "name": "Amazon SimpleDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amazon SimpleDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CUBRID",
+  "a": {
+   "name": "CUBRID",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CUBRID (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "b": {
+   "name": "CUBRID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CUBRID (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dynamo",
+  "a": {
+   "name": "Dynamo",
+   "aliases": [
+    "Dynamo (storage system)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamo (storage system) (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Drizzle",
+  "a": {
+   "name": "Drizzle",
+   "aliases": [
+    "Drizzle (database server)"
+   ],
+   "judge": "leak",
+   "evidence": "Drizzle (database server) (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "b": {
+   "name": "Drizzle",
+   "aliases": [
+    "Drizzle (database server)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Drizzle (database server) (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Extensible Storage Engine",
+  "a": {
+   "name": "Extensible Storage Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Extensible Storage Engine (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hekaton",
+  "a": {
+   "name": "Hekaton",
+   "aliases": [
+    "Hekaton (database)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hekaton (database) (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Infobright",
+  "a": {
+   "name": "Infobright",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infobright (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "b": {
+   "name": "Infobright",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infobright (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "InfiniteGraph",
+  "a": {
+   "name": "InfiniteGraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InfiniteGraph (Wikipedia Category:NoSQL (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Keyspace",
+  "a": {
+   "name": "Keyspace",
+   "aliases": [
+    "Keyspace (distributed data store)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Keyspace (distributed data store) (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mondrian",
+  "a": {
+   "name": "Mondrian",
+   "aliases": [
+    "Mondrian OLAP server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mondrian OLAP server (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MUMPS",
+  "a": {
+   "name": "MUMPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MUMPS (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NexusDB",
+  "a": {
+   "name": "NexusDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NexusDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": {
+   "name": "NexusDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NexusDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenEdge Database",
+  "a": {
+   "name": "OpenEdge Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenEdge Database (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "OpenEdge Database",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenEdge Database (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SequoiaDB",
+  "a": {
+   "name": "SequoiaDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SequoiaDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": {
+   "name": "SequoiaDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SequoiaDB (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "System 2000",
+  "a": {
+   "name": "System 2000",
+   "aliases": [
+    "System 2000 (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "System 2000 (software) (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lightning Memory-Mapped Database",
+  "a": {
+   "name": "Lightning Memory-Mapped Database",
+   "aliases": [
+    "LMDB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lightning Memory-Mapped Database (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": {
+   "name": "Lightning Memory-Mapped Database",
+   "aliases": [
+    "LMDB"
+   ],
+   "judge": "leak",
+   "evidence": "Lightning Memory-Mapped Database (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Memcached",
+  "a": {
+   "name": "Memcached",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Memcached (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Essbase",
+  "a": {
+   "name": "Essbase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Essbase (Wikipedia Category:Database management systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "D1",
+  "a": {
+   "name": "D1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "d1 (apache/superset/superset/db_engine_specs (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "4th Dimension",
+  "a": null,
+  "b": {
+   "name": "4th Dimension",
+   "aliases": [
+    "4th Dimension (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4th Dimension (software) (Wikipedia Category:Relational database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amazon Redshift",
+  "a": null,
+  "b": {
+   "name": "Amazon Redshift",
+   "aliases": [
+    "Redshift"
+   ],
+   "judge": "leak",
+   "evidence": "trino-redshift (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apache Druid",
+  "a": null,
+  "b": {
+   "name": "Apache Druid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apache Ignite",
+  "a": null,
+  "b": {
+   "name": "Apache Ignite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apache Pinot",
+  "a": null,
+  "b": {
+   "name": "Apache Pinot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apache Cassandra",
+  "a": null,
+  "b": {
+   "name": "Apache Cassandra",
+   "aliases": [
+    "Cassandra"
+   ],
+   "judge": "npe",
+   "evidence": "trino-cassandra (trinodb/trino/plugin (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BaseX",
+  "a": null,
+  "b": {
+   "name": "BaseX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BaseX (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Basis Database",
+  "a": null,
+  "b": {
+   "name": "Basis Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Basis database (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Butler SQL",
+  "a": null,
+  "b": {
+   "name": "Butler SQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Butler SQL (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DBOMP",
+  "a": null,
+  "b": {
+   "name": "DBOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DBOMP (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DataEase",
+  "a": null,
+  "b": {
+   "name": "DataEase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DataEase (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ELDIS",
+  "a": null,
+  "b": {
+   "name": "ELDIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELDIS (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM Business System 12",
+  "a": null,
+  "b": {
+   "name": "IBM Business System 12",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM Business System 12 (refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IdeaList",
+  "a": null,
+  "b": {
+   "name": "IdeaList",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IdeaList (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kirix Strata",
+  "a": null,
+  "b": {
+   "name": "Kirix Strata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kirix Strata (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LibreOffice Base",
+  "a": null,
+  "b": {
+   "name": "LibreOffice Base",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LibreOffice Base (Wikipedia Category:Database management systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -13,7 +13,7 @@
 | color-space | Name a color space | data-graphics-algorithms | draft | 73 | 71 | 1 |
 | column-encoding-scheme | Name a column encoding scheme | data-graphics-algorithms | draft | 51 | 50 | 0 |
 | combinatorial-optimization-heuristic | Name a combinatorial optimization heuristic | data-graphics-algorithms | draft | 82 | 81 | 0 |
-| complexity-class | Name a complexity class | data-graphics-algorithms | approved | 102 | 98 | 89 |
+| complexity-class | Name a complexity class | data-graphics-algorithms | approved | 125 | 121 | 84 |
 | computational-geometry-algorithm | Name a computational geometry algorithm | data-graphics-algorithms | draft | 78 | 76 | 0 |
 | computational-model | Name a computational model | data-graphics-algorithms | draft | 185 | 183 | 0 |
 | concurrency-control-protocol | Name a concurrency control protocol | data-graphics-algorithms | draft | 61 | 60 | 1 |
@@ -21,7 +21,7 @@
 | consensus-protocol | Name a consensus protocol | data-graphics-algorithms | draft | 68 | 67 | 0 |
 | cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | draft | 62 | 61 | 0 |
 | data-structure | Name a data structure | data-graphics-algorithms | approved | 181 | 2 | 95 |
-| database | Name a database | data-graphics-algorithms | approved | 84 | 79 | 68 |
+| database | Name a database | data-graphics-algorithms | approved | 239 | 234 | 12 |
 | distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | draft | 59 | 58 | 1 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 60 | 59 | 2 |
 | fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | draft | 57 | 56 | 0 |
@@ -118,7 +118,7 @@
 | code-formatter | Name a code formatter | languages-tools | draft | 142 | 141 | 10 |
 | code-smell | Name a code smell | languages-tools | draft | 91 | 89 | 20 |
 | compiler | Name a compiler | languages-tools | approved | 157 | 152 | 99 |
-| compiler-optimization | Name a compiler optimization | languages-tools | approved | 90 | 88 | 14 |
+| compiler-optimization | Name a compiler optimization | languages-tools | approved | 106 | 104 | 5 |
 | css-framework | Name a CSS framework | languages-tools | draft | 67 | 66 | 3 |
 | debugger | Name a debugger | languages-tools | draft | 84 | 82 | 0 |
 | dependency-injection-framework | Name a dependency injection framework | languages-tools | draft | 150 | 149 | 0 |
@@ -153,7 +153,7 @@
 | terminal-emulator | Name a terminal emulator | languages-tools | draft | 77 | 75 | 0 |
 | test-framework | Name a test framework | languages-tools | draft | 79 | 78 | 0 |
 | testing-technique | Name a software testing technique | languages-tools | draft | 110 | 109 | 1 |
-| text-editor | Name a text editor | languages-tools | approved | 150 | 147 | 20 |
+| text-editor | Name a text editor | languages-tools | approved | 201 | 198 | 10 |
 | version-control-system | Name a version control system | languages-tools | draft | 57 | 55 | 0 |
 | vim-plugin | Name a Vim plugin | languages-tools | draft | 0 | 0 | 7 |
 | web-framework | Name a web framework | languages-tools | draft | 126 | 125 | 4 |

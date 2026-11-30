@@ -1,0 +1,280 @@
+{
+ "network-protocol": [
+  {
+   "name": "3+Share",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "vendor network OS; protocol status unclear"
+  },
+  {
+   "name": "Association Control Service Element",
+   "aliases": [
+    "ACSE"
+   ],
+   "judge": "heisenbug",
+   "why": "ITU-T X.227 OSI application protocol"
+  },
+  {
+   "name": "Alternating bit protocol",
+   "aliases": [],
+   "judge": "race",
+   "why": "textbook link protocol, named kind"
+  },
+  {
+   "name": "Asynchronous Layered Coding",
+   "aliases": [
+    "ALC"
+   ],
+   "judge": "heisenbug",
+   "why": "IETF RFC 5775 multicast protocol"
+  },
+  {
+   "name": "ACME",
+   "aliases": [
+    "Automatic Certificate Management Environment"
+   ],
+   "judge": "leak",
+   "why": "RFC 8555 certificate protocol"
+  },
+  {
+   "name": "Backhaul Adaptation Protocol",
+   "aliases": [
+    "BAP"
+   ],
+   "judge": "heisenbug",
+   "why": "standards-documented backhaul link protocol"
+  },
+  {
+   "name": "Banyan VINES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "historic vendor network protocol suite"
+  },
+  {
+   "name": "Bearer-Independent Call Control",
+   "aliases": [
+    "BICC"
+   ],
+   "judge": "heisenbug",
+   "why": "ITU-T Q.1902 call control protocol"
+  },
+  {
+   "name": "CcTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "documented coin-changer serial protocol"
+  },
+  {
+   "name": "Central Authentication Service",
+   "aliases": [
+    "CAS"
+   ],
+   "judge": "leak",
+   "why": "SSO protocol, widely deployed"
+  },
+  {
+   "name": "Cisco Compatible EXtensions",
+   "aliases": [
+    "CCX"
+   ],
+   "judge": "heisenbug",
+   "why": "vendor wireless protocol extensions"
+  },
+  {
+   "name": "Coloured Book protocols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "protocol family, not one protocol"
+  },
+  {
+   "name": "Common Indexing Protocol",
+   "aliases": [
+    "CIP"
+   ],
+   "judge": "heisenbug",
+   "why": "IETF RFC 2651 indexing protocol"
+  },
+  {
+   "name": "Content Vectoring Protocol",
+   "aliases": [
+    "CVP"
+   ],
+   "judge": "heisenbug",
+   "why": "vendor content inspection protocol"
+  },
+  {
+   "name": "DIXIE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RFC 1249 directory protocol"
+  },
+  {
+   "name": "Devices Profile for Web Services",
+   "aliases": [
+    "DPWS"
+   ],
+   "judge": "heisenbug",
+   "why": "OASIS web services device profile"
+  },
+  {
+   "name": "Digital Media Access Protocol",
+   "aliases": [
+    "DMAP"
+   ],
+   "judge": "heisenbug",
+   "why": "Apple media-sharing protocol, documented"
+  },
+  {
+   "name": "Distance Vector Multicast Routing Protocol",
+   "aliases": [
+    "DVMRP"
+   ],
+   "judge": "leak",
+   "why": "RFC 1075 multicast routing protocol"
+  },
+  {
+   "name": "EMI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SMS gateway protocol; name ambiguous"
+  },
+  {
+   "name": "Echo",
+   "aliases": [],
+   "judge": "leak",
+   "why": "RFC 862 echo protocol"
+  },
+  {
+   "name": "Endpoint Handlespace Redundancy Protocol",
+   "aliases": [
+    "EHRP"
+   ],
+   "judge": "heisenbug",
+   "why": "vendor redundancy protocol, documented"
+  },
+  {
+   "name": "Etch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "RPC framework; protocol status unclear"
+  },
+  {
+   "name": "Ethernet in the first mile",
+   "aliases": [
+    "EFM"
+   ],
+   "judge": "heisenbug",
+   "why": "IEEE 802.3ah standard"
+  },
+  {
+   "name": "Exterior Gateway Protocol",
+   "aliases": [
+    "EGP"
+   ],
+   "judge": "leak",
+   "why": "RFC 904 historic routing protocol"
+  },
+  {
+   "name": "FUDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "message format; protocol status unclear"
+  },
+  {
+   "name": "Fibre Channel over Ethernet",
+   "aliases": [
+    "FCoE"
+   ],
+   "judge": "leak",
+   "why": "INCITS T11 standard protocol"
+  },
+  {
+   "name": "G.hn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ITU-T G.9960 home networking"
+  },
+  {
+   "name": "HART",
+   "aliases": [
+    "Highway Addressable Remote Transducer Protocol"
+   ],
+   "judge": "leak",
+   "why": "industrial fieldbus protocol, documented"
+  },
+  {
+   "name": "APPN",
+   "aliases": [
+    "IBM Advanced Peer-to-Peer Networking",
+    "Advanced Peer-to-Peer Networking"
+   ],
+   "judge": "leak",
+   "why": "IBM SNA networking protocol"
+  },
+  {
+   "name": "APPC",
+   "aliases": [
+    "IBM Advanced Program-to-Program Communication",
+    "Advanced Program-to-Program Communication"
+   ],
+   "judge": "leak",
+   "why": "IBM SNA program communication protocol"
+  },
+  {
+   "name": "IEEE 802.1X",
+   "aliases": [
+    "802.1X"
+   ],
+   "judge": "leak",
+   "why": "IEEE port-based access control standard"
+  },
+  {
+   "name": "ISDN",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "ITU network standard; access technology"
+  },
+  {
+   "name": "Interlaken",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "chip interconnect spec; not network"
+  },
+  {
+   "name": "JXTA",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Sun P2P protocol suite"
+  },
+  {
+   "name": "Link Capacity Adjustment Scheme",
+   "aliases": [
+    "LCAS"
+   ],
+   "judge": "heisenbug",
+   "why": "ITU-T G.7042 protocol"
+  },
+  {
+   "name": "NTLM",
+   "aliases": [
+    "NTLMSSP"
+   ],
+   "judge": "leak",
+   "why": "Microsoft authentication protocol, documented"
+  },
+  {
+   "name": "Needham–Schroeder protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "key-exchange protocol; not networking"
+  }
+ ]
+}

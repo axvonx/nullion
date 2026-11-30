@@ -1,0 +1,583 @@
+{
+ "subkinds": [
+  {
+   "name": "local rewrites",
+   "answers": [
+    {
+     "name": "Constant folding",
+     "aliases": [
+      "const folding",
+      "constant fold"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Peephole optimization",
+     "aliases": [
+      "peephole",
+      "peephole opt"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Algebraic simplification",
+     "aliases": [
+      "algebraic simplify",
+      "alg simplification"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Strength reduction",
+     "aliases": [
+      "strength reduce",
+      "reduction in strength"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Reassociation",
+     "aliases": [
+      "reassociate",
+      "expression reassociation"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Transforms/InstCombine",
+     "why": "instruction combining and algebraic rewrites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Compiler optimizations",
+     "why": "general optimization transformations"
+    }
+   ]
+  },
+  {
+   "name": "redundancy elimination",
+   "answers": [
+    {
+     "name": "Common subexpression elimination",
+     "aliases": [
+      "CSE",
+      "common subexpression",
+      "common subexpr elimination"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Copy propagation",
+     "aliases": [
+      "copy prop",
+      "copy propagate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Constant propagation",
+     "aliases": [
+      "const propagation",
+      "constant prop"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Global value numbering",
+     "aliases": [
+      "GVN",
+      "global value number"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Partial redundancy elimination",
+     "aliases": [
+      "PRE",
+      "partial redundancy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sparse conditional constant propagation",
+     "aliases": [
+      "SCCP",
+      "sparse conditional constant"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Code hoisting",
+     "aliases": [
+      "hoisting",
+      "code hoist"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Code sinking",
+     "aliases": [
+      "sinking",
+      "code sink"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lazy code motion",
+     "aliases": [
+      "LCM",
+      "lazy code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Morel-Renvoise partial redundancy elimination",
+     "aliases": [
+      "Morel-Renvoise",
+      "Morel Renvoise PRE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Superlocal value numbering",
+     "aliases": [
+      "superlocal numbering",
+      "SVN"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Transforms/Scalar",
+     "why": "GVN, PRE, SCCP and copy propagation passes"
+    }
+   ]
+  },
+  {
+   "name": "dead code removal",
+   "answers": [
+    {
+     "name": "Dead code elimination",
+     "aliases": [
+      "DCE",
+      "dead code removal",
+      "dead code"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dead store elimination",
+     "aliases": [
+      "DSE",
+      "dead store removal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Unreachable code elimination",
+     "aliases": [
+      "unreachable code removal",
+      "unreachable elimination"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Transforms/Utils",
+     "why": "shared dead-code and block-removal utilities"
+    }
+   ]
+  },
+  {
+   "name": "control-flow transformations",
+   "answers": [
+    {
+     "name": "Inlining",
+     "aliases": [
+      "function inlining",
+      "inline expansion"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Jump threading",
+     "aliases": [
+      "DFA jump threading",
+      "jump thread"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Branch chaining",
+     "aliases": [
+      "branch chain",
+      "jump chaining"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Block layout",
+     "aliases": [
+      "basic block layout",
+      "block placement"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "If-conversion",
+     "aliases": [
+      "if conversion",
+      "predication"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tail duplication",
+     "aliases": [
+      "tail dup",
+      "tail duplicate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shrink wrapping",
+     "aliases": [
+      "shrinkwrap",
+      "shrink-wrap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hot/cold splitting",
+     "aliases": [
+      "hot cold splitting",
+      "function splitting"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tail merging",
+     "aliases": [
+      "cross-jumping",
+      "tail merge"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/CodeGen",
+     "why": "block layout, tail duplication and shrink wrapping"
+    }
+   ]
+  },
+  {
+   "name": "loop transformations",
+   "answers": [
+    {
+     "name": "Loop unrolling",
+     "aliases": [
+      "loop unroll",
+      "unrolling"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Loop-invariant code motion",
+     "aliases": [
+      "LICM",
+      "loop invariant code motion"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Loop interchange",
+     "aliases": [
+      "loop swap",
+      "loop interchanging"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Loop fusion",
+     "aliases": [
+      "loop merging",
+      "loop jamming"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Loop peeling",
+     "aliases": [
+      "loop peel",
+      "peeling"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Loop distribution",
+     "aliases": [
+      "loop fission",
+      "loop splitting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Software pipelining",
+     "aliases": [
+      "software pipeline",
+      "modulo scheduling"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Loop tiling",
+     "aliases": [
+      "loop blocking",
+      "cache tiling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Loop skewing",
+     "aliases": [
+      "loop skew",
+      "skewing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Loop reversal",
+     "aliases": [
+      "loop reverse",
+      "reverse loop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Loop unswitching",
+     "aliases": [
+      "loop unswitch",
+      "unswitching"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Strip mining",
+     "aliases": [
+      "loop strip mining",
+      "strip-mining"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Linear function test replacement",
+     "aliases": [
+      "LFTR",
+      "linear function test"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Loop versioning",
+     "aliases": [
+      "loop version",
+      "versioning"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Transforms/Scalar",
+     "why": "loop passes such as LICM, unrolling and LFTR"
+    }
+   ]
+  },
+  {
+   "name": "interprocedural transformations",
+   "answers": [
+    {
+     "name": "Tail call optimization",
+     "aliases": [
+      "TCO",
+      "tail call elimination",
+      "tail-call optimization"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Devirtualization",
+     "aliases": [
+      "devirtualize",
+      "speculative devirtualization"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Interprocedural constant propagation",
+     "aliases": [
+      "IPCP",
+      "interprocedural constant prop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Partial inlining",
+     "aliases": [
+      "partial inline",
+      "partial inlining pass"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Link-time inlining",
+     "aliases": [
+      "LTO inlining",
+      "link time inlining"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Procedure cloning",
+     "aliases": [
+      "function cloning",
+      "procedure specialization"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Transforms/IPO",
+     "why": "interprocedural passes including inlining and devirtualization"
+    }
+   ]
+  },
+  {
+   "name": "memory and scheduling",
+   "answers": [
+    {
+     "name": "Instruction scheduling",
+     "aliases": [
+      "instruction sched",
+      "list scheduling"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mem2reg",
+     "aliases": [
+      "mem to reg",
+      "promote memory to register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Store-to-load forwarding",
+     "aliases": [
+      "store forwarding",
+      "store load forwarding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Scalar replacement",
+     "aliases": [
+      "scalar replacement of memory",
+      "scalar promotion"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Auto-vectorization",
+     "aliases": [
+      "autovectorization",
+      "loop vectorization"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Superword-level parallelism",
+     "aliases": [
+      "SLP vectorization",
+      "SLP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Software prefetching",
+     "aliases": [
+      "prefetch insertion",
+      "software prefetch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Redundant load elimination",
+     "aliases": [
+      "load elimination",
+      "redundant load removal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bounds check elimination",
+     "aliases": [
+      "BCE",
+      "array bounds check elimination"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scalar replacement of aggregates",
+     "aliases": [
+      "SRA",
+      "scalar replacement aggregates"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trace scheduling",
+     "aliases": [
+      "trace schedule",
+      "trace scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Superblock scheduling",
+     "aliases": [
+      "superblock schedule",
+      "superblock scheduler"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Transforms/Vectorize",
+     "why": "vectorizers including loop and SLP"
+    }
+   ]
+  }
+ ]
+}

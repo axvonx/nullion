@@ -88,6 +88,11 @@
    "stage": "precision",
    "level": "pass",
    "detail": "19/20 sampled answers are members (95%), 17/20 with acceptable tier"
+  },
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "43/60 -> 43/60 probe answers playable; misses: /dev/vcsu, /dev/ublk-control, /dev/vsock, /dev/gpiomem, /dev/zfs, /dev/vmci, /dev/vboxguest, /dev/cpu_dma_latency, /dev/sgx_enclave, /dev/kfd, /dev/vga_arbiter, /dev/nvidia-uvm"
   }
  },
  "warnings": [

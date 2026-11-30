@@ -31,5 +31,63 @@
    "Category:Graph databases"
   ],
   "by": "llm"
+ },
+ "wiki": [
+  "Category:Relational database management systems",
+  "Category:Database management systems",
+  "Category:NoSQL"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt",
+   "regex": "^(.+)$"
+  },
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_relational_database_management_systems.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "Database management systems": [
+   "Category:Database management systems"
+  ],
+  "Comparison of relational database management systems": [
+   "refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt"
+  ],
+  "List of relational database management systems": [
+   "refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt"
+  ],
+  "Relational database management systems": [
+   "Category:Relational database management systems"
+  ],
+  "NoSQL": [
+   "Category:NoSQL"
+  ]
+ },
+ "covers": {
+  "relational servers": [
+   "Category:NoSQL",
+   "Category:Relational database management systems",
+   "refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt",
+   "refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt"
+  ],
+  "embedded libraries": [
+   "Category:Database management systems",
+   "refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt"
+  ],
+  "analytical and MPP engines": [
+   "apache/superset/superset/db_engine_specs"
+  ],
+  "non-relational stores": [
+   "Category:NoSQL",
+   "Category:Relational database management systems",
+   "refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt",
+   "refs/wikipedia-lists/List_of_relational_database_management_systems.links.txt"
+  ],
+  "desktop and spreadsheet data tools": [
+   "refs/wikipedia-lists/Comparison_of_relational_database_management_systems.links.txt"
+  ]
  }
 }

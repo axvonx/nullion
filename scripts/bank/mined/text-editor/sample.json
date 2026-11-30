@@ -1,120 +1,55 @@
 [
  {
-  "name": "Bluefish",
-  "aliases": [
-   "Bluefish editor"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "ox",
+  "name": "Xeditor",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "mg",
-  "aliases": [
-   "MicroGnuEmacs"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "vi",
-  "aliases": [
-   "Visual editor",
-   "vi editor"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "dte",
+  "name": "ecrire",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "ghostwriter",
+  "name": "Pe",
+  "aliases": [
+   "Personal Editor",
+   "Pe (text editor)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "elementary Code",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Lapce",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Notepad++",
-  "aliases": [
-   "npp"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "retext",
+  "name": "MINCE",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "TECO",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Pluma",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Brackets",
-  "aliases": [
-   "Adobe Brackets"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "BBEdit",
-  "aliases": [
-   "Bare Bones BBEdit"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "nano",
-  "aliases": [
-   "GNU nano"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "e3",
+  "name": "Freemacs",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Sublime Text",
-  "aliases": [
-   "sublime",
-   "subl"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "FeatherPad",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "ved",
+  "name": "Red",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "xcoral",
+  "name": "FXite",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Komodo Edit",
+  "name": "Xerlin",
   "aliases": [],
-  "tier": "Memory leak"
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EDT (Univac)",
+  "aliases": [],
+  "tier": "Heisenbug"
  }
 ]

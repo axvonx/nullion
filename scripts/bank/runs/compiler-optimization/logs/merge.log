@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py compiler-optimization /Users/axvon/nullion/scripts/bank/mined/compiler-optimization/final.json /Users/axvon/nullion/scripts/bank/mined/compiler-optimization/agreed /Users/axvon/nullion/scripts/bank/mined/compiler-optimization/resolved  [0s, exit 0]
+compiler-optimization: 18 new candidates -> /Users/axvon/nullion/scripts/bank/mined/compiler-optimization/final.json; 12 aliases added to bank/languages-tools/compiler-optimization.md
+
+--- haiku call, 5s, exit 0, prompt 992 chars, stdout 116 chars
+{"0": "same", "1": "same", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different"}
+stderr: usage: 1635 in, 640 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/compiler-optimization/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+compiler-optimization: 10 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  09:57:07
+   Duration  202ms (transform 51%, tests 28%, import 20%, worker 1%)
+
+

@@ -1,0 +1,555 @@
+{
+ "subkinds": [
+  {
+   "name": "vi family and modal editors",
+   "answers": [
+    {
+     "name": "Vim",
+     "aliases": [
+      "vim",
+      "Vi IMproved"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "vi",
+     "aliases": [
+      "visual editor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Neovim",
+     "aliases": [
+      "nvim",
+      "neo vim"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Helix",
+     "aliases": [
+      "hx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kakoune",
+     "aliases": [
+      "kak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "nvi",
+     "aliases": [
+      "New vi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "elvis",
+     "aliases": [
+      "Elvis vi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vile",
+     "aliases": [
+      "vi like emacs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vis",
+     "aliases": [
+      "vis editor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/applications/editors",
+     "why": "Packages editors including vi-family programs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_text_editors.json",
+     "why": "Enumerates text editors with vi-family members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Text editors",
+     "why": "Broad category of text editors"
+    }
+   ]
+  },
+  {
+   "name": "Emacs family",
+   "answers": [
+    {
+     "name": "GNU Emacs",
+     "aliases": [
+      "Emacs",
+      "gnu emacs"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "XEmacs",
+     "aliases": [
+      "Lucid Emacs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mg",
+     "aliases": [
+      "MicroGNU Emacs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zile",
+     "aliases": [
+      "Zile Is Lossy Emacs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JOVE",
+     "aliases": [
+      "Jonathan's Oh-so-Vile Emacs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MicroEMACS",
+     "aliases": [
+      "micro emacs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Epsilon",
+     "aliases": [
+      "Epsilon editor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-ports",
+     "path": "editors",
+     "why": "Ports tree lists Emacs-family editors"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_text_editors.json",
+     "why": "Comparison table with Emacs-family entries"
+    }
+   ]
+  },
+  {
+   "name": "modeless terminal editors",
+   "answers": [
+    {
+     "name": "nano",
+     "aliases": [
+      "GNU nano"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pico",
+     "aliases": [
+      "Pine composer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "micro",
+     "aliases": [
+      "micro editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JOE",
+     "aliases": [
+      "Joe's Own Editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "jed",
+     "aliases": [
+      "jed editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ne",
+     "aliases": [
+      "nice editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dte",
+     "aliases": [
+      "Diet Text Editor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/applications/editors",
+     "why": "Packages terminal editors such as nano and micro"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_text_editors.json",
+     "why": "Comparison table with terminal editors"
+    }
+   ]
+  },
+  {
+   "name": "line and historical editors",
+   "answers": [
+    {
+     "name": "ed",
+     "aliases": [
+      "GNU ed"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ex",
+     "aliases": [
+      "ex mode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Edlin",
+     "aliases": [
+      "DOS Edlin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MS-DOS Editor",
+     "aliases": [
+      "DOS Edit",
+      "edit.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QED",
+     "aliases": [
+      "Quick Editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TECO",
+     "aliases": [
+      "Text Editor and Corrector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SOS",
+     "aliases": [
+      "SOS editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XEDIT",
+     "aliases": [
+      "XEDIT editor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_text_editors.json",
+     "why": "Enumerates historical and line editors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Text editors",
+     "why": "Broad category covering historical editors"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-ports",
+     "path": "editors",
+     "why": "Ports tree includes classic line editors"
+    }
+   ]
+  },
+  {
+   "name": "desktop GUI editors",
+   "answers": [
+    {
+     "name": "Notepad",
+     "aliases": [
+      "notepad.exe"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TextEdit",
+     "aliases": [
+      "Text Edit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "gedit",
+     "aliases": [
+      "gEdit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kate",
+     "aliases": [
+      "KDE Advanced Text Editor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mousepad",
+     "aliases": [
+      "mousepad editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GNOME Text Editor",
+     "aliases": [
+      "gnome-text-editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NEdit",
+     "aliases": [
+      "Nirvana Editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Leafpad",
+     "aliases": [
+      "leafpad editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pluma",
+     "aliases": [
+      "MATE Text Editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xed",
+     "aliases": [
+      "xed editor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/applications/editors",
+     "why": "Packages GUI editors such as gedit and Kate"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Text editors",
+     "why": "Broad category covering GUI editors"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_text_editors.json",
+     "why": "Enumerates GUI text editors"
+    }
+   ]
+  },
+  {
+   "name": "programmer's and code editors",
+   "answers": [
+    {
+     "name": "VS Code",
+     "aliases": [
+      "Visual Studio Code",
+      "vscode"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sublime Text",
+     "aliases": [
+      "Sublime"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Notepad++",
+     "aliases": [
+      "Notepad plus plus"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Atom",
+     "aliases": [
+      "GitHub Atom"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TextMate",
+     "aliases": [
+      "Text Mate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Geany",
+     "aliases": [
+      "geany editor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zed",
+     "aliases": [
+      "Zed editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BBEdit",
+     "aliases": [
+      "Bare Bones Edit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SciTE",
+     "aliases": [
+      "Scintilla Text Editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brackets",
+     "aliases": [
+      "Adobe Brackets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Textadept",
+     "aliases": [
+      "textadept editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lite XL",
+     "aliases": [
+      "lite-xl"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "jEdit",
+     "aliases": [
+      "j Edit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UltraEdit",
+     "aliases": [
+      "IDM UltraEdit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/applications/editors",
+     "why": "Packages code editors such as VS Code and Atom"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_text_editors.json",
+     "why": "Comparison table with code editors"
+    }
+   ]
+  },
+  {
+   "name": "Plan 9 and research editors",
+   "answers": [
+    {
+     "name": "acme",
+     "aliases": [
+      "Acme editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sam",
+     "aliases": [
+      "sam editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wily",
+     "aliases": [
+      "Wily editor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_text_editors.json",
+     "why": "Enumerates research and Plan 9 editors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Text editors",
+     "why": "Broad category covering research editors"
+    }
+   ]
+  }
+ ]
+}

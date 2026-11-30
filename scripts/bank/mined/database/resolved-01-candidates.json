@@ -1,0 +1,157 @@
+{
+ "database": [
+  {
+   "name": "Linter SQL RDBMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical named RDBMS product"
+  },
+  {
+   "name": "MySQL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Major named relational server"
+  },
+  {
+   "name": "MariaDB",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named MySQL fork DBMS"
+  },
+  {
+   "name": "MongoDB",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Named document DBMS"
+  },
+  {
+   "name": "Redis",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Named key-value store server"
+  },
+  {
+   "name": "PostgreSQL",
+   "aliases": [
+    "Postgres"
+   ],
+   "judge": "off-by-one",
+   "why": "Named relational server"
+  },
+  {
+   "name": "Oracle Database",
+   "aliases": [
+    "Oracle"
+   ],
+   "judge": "race",
+   "why": "Named commercial relational DBMS"
+  },
+  {
+   "name": "Microsoft SQL Server",
+   "aliases": [
+    "Microsoft SQL Server Express"
+   ],
+   "judge": "npe",
+   "why": "Named commercial relational server"
+  },
+  {
+   "name": "NoSQLz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named obscure NoSQL DBMS"
+  },
+  {
+   "name": "QuickDex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named historical desktop DBMS"
+  },
+  {
+   "name": "WebScaleSQL",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named MySQL fork distribution"
+  },
+  {
+   "name": "Windows Internal Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named embedded SQL Server variant"
+  },
+  {
+   "name": "Teradata",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named MPP analytical DBMS"
+  },
+  {
+   "name": "Snowflake",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named hosted cloud data service"
+  },
+  {
+   "name": "SingleStore",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named distributed SQL database"
+  },
+  {
+   "name": "ClickHouse",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named analytical column-store DBMS"
+  },
+  {
+   "name": "DuckDB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named embedded analytical library"
+  },
+  {
+   "name": "Apache OpenOffice Base",
+   "aliases": [
+    "OpenOffice.org Base"
+   ],
+   "judge": "race",
+   "why": "Named desktop database application"
+  },
+  {
+   "name": "LibreOffice Base",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named desktop database application"
+  },
+  {
+   "name": "MaxDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named SAP relational DBMS"
+  },
+  {
+   "name": "Sybase SQL Server",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named historical relational server"
+  },
+  {
+   "name": "Vectorwise",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named analytical DBMS, Actian Vector"
+  },
+  {
+   "name": "Dataphor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named DBMS with D4"
+  },
+  {
+   "name": "Extensible Storage Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Embedded database engine, unsure scope"
+  }
+ ]
+}

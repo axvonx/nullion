@@ -13,6 +13,13 @@ system. Source-code editors count; full IDEs, word processors and note apps do n
 - programmer's and code editors: VS Code, Sublime Text, Notepad++, Atom, Zed, BBEdit, TextMate, UltraEdit, Geany, jEdit
 - Plan 9 and research editors: sam, acme, Wily
 
+## Main sources
+- freebsd/freebsd-ports/editors: Ports tree lists Emacs-family editors (250 names new to the bank)
+- Text editors: Broad category of text editors (182 names new to the bank)
+- List of text editors: Enumerates text editors with vi-family members (174 names new to the bank)
+- Comparison of text editors: Comparison table with Emacs-family entries (141 names new to the bank)
+- NixOS/nixpkgs/pkgs/applications/editors: Packages editors including vi-family programs (6 names new to the bank)
+
 ## In
 - Any operating system, current or historical: Windows, macOS, DOS, Plan 9, mainframes, Unix.
 - Source-code editors whose main job is editing text files (VS Code, Sublime Text, Zed), even with plugins.

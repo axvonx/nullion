@@ -767,164 +767,95 @@ packet-ieee802a
 packet-ifcp
 packet-igap
 packet-igmp
-## source: kernel (head nouns: protocol)
-    17  i2c protocol
-    16  transport protocol
-    16  network protocol
-    14  layer protocol
-    10  ip protocol
-     8  communication protocol
-     8  upper layer protocol
-     8  boot protocol
-     7  scsi protocol
-     7  control protocol
-     6  following protocol
-     6  based protocol
-     6  serial protocol
-     6  device protocol
-     6  smbus protocol
-     5  are protocol
-     5  time protocol
-     5  spi protocol
-     5  ir protocol
-     5  netlink protocol
-     4  level protocol
-     4  different protocol
-     4  tcp protocol
-     4  hid protocol
-     4  management protocol
-     4  socket protocol
-     4  current protocol
-     4  precision time protocol
-     4  mem protocol
-     4  usb protocol
-     3  rpc protocol
-     3  legacy protocol
-     3  interface protocol
-     3  networking protocol
-     3  touchpad protocol
-     3  standard protocol
-     3  encapsulation protocol
-     3  higher layer protocol
-     3  additional protocol
-     3  implements protocol
-     3  redundancy protocol
-     3  l3 protocol
-     3  packet protocol
-     3  ingress protocol
-     3  dcbx protocol
-     3  implement protocol
-     3  nec protocol
-     3  wire protocol
-     3  kernel protocol
-     3  test anything protocol
-     3  anything protocol
-     3  nfs protocol
-     2  message protocol
-     2  register protocol
-     2  certain protocol
-     2  controlled protocol
-     2  key-agreement protocol
-     2  upper-layer protocol
-     2  many protocol
-     2  display protocol
-     2  compression protocol
-     2  component transport protocol
-     2  select protocol
-     2  include protocol
-     2  system trace protocol
-     2  trace protocol
-     2  public-standard network protocol
-     2  uefi protocol
-     2  special protocol
-     2  nfsv4 protocol
-     2  witness protocol
-     2  cifs protocol
-     2  smb3 protocol
-     2  sdram protocol
-     2  cxl protocol
-     2  storage protocol
-     2  handle protocol
-     2  switch protocol
-     2  EFI_TCG2_PROTOCOL
-     2  follow protocol
-     2  mt protocol
-     2  input protocol
-     2  type protocol
-     2  synchronous serial protocol
-     2  describing protocol
-     2  alert protocol
-     2  smbus alert protocol
-     2  custom protocol
-     2  supported protocol
-     2  can_ucan_protocol
-     2  reliable transport protocol
-     2  sctp protocol
-     2  core protocol
-     2  transmission protocol
-     2  perform protocol
-     2  reliable protocol
-     2  independent protocol
-     2  security protocol
-     2  routing protocol
-     2  set protocol
-     2  indicates protocol
-     2  existing protocol
-     2  raw protocol
-     2  provide protocol
-     2  parallel redundancy protocol
-     2  contains protocol
-     2  message based protocol
-     2  application layer protocol
-     2  link layer protocol
-     2  tree protocol
-     2  media redundancy protocol
-     2  nfc protocol
-     2  internet protocol
-     2  transfer protocol
-     2  l4 protocol
-     2  underlying protocol
-     2  multi-frame protocol
-     2  ipv6 protocol
-     2  tunnel protocol
-     2  programs protocol
-     2  than protocol
-     2  available protocol
-     2  rxrpc protocol
-     2  linux network protocol
-     2  authentication protocol
-     2  coalesce protocol
-     2  mbim protocol
-     2  bus protocol
-     2  command protocol
-     2  soundwire protocol
-     2  addition protocol
-     2  ssh protocol
-     2  wakeup protocol
-     2  through protocol
-     2  related protocol
-     2  low level protocol
-     2  vmbus protocol
-     2  link protocol
-     2  usbip_protocol
-     2  midi protocol
-     2  default midi protocol
-     2  bDeviceProtocol
-     2  nnc protocol
-     2  controller protocol
-     2  bit boot protocol
-     2  handover protocol
-     2  RISCV_EFI_BOOT_PROTOCOL
-     2  remote framebuffer protocol
-     2  framebuffer protocol
-     2  high-level protocol
-     2  hardware protocol
-     2  fuse protocol
-     2  filesystem protocol
-     2  remote filesystem protocol
-## source: src/freebsd (head nouns: protocol)
-     2  int protocol
-     2  restrict protocol
-     2  network protocol
-     2  layer protocol
-     2  ss protocol
+## source: Wikipedia Category:Routing protocols (article titles)
+Abiding Geocast / Stored Geocast
+Acknowledgement (data networks)
+Ad hoc On-Demand Distance Vector Routing
+Ad hoc wireless distribution service
+Associativity-based routing
+Augmented tree-based routing
+B.A.T.M.A.N.
+Babel (protocol)
+Backhaul Adaptation Protocol
+Border Gateway Multicast Protocol
+Border Gateway Protocol
+CBRP
+Cisco Compatible EXtensions
+Cisco Discovery Protocol
+Cisco Inter-Switch Link
+Collection Tree Protocol
+Constrained Shortest Path First
+DREAM (protocol)
+DSRFLOW
+DYMO
+Destination-Sequenced Distance Vector routing
+Diffusing update algorithm
+Distance Vector Multicast Routing Protocol
+Distance-vector routing protocol
+Dynamic Multipoint Virtual Private Network
+Dynamic Source Routing
+Dynamic Trunking Protocol
+Enhanced Interior Gateway Routing Protocol
+EraMobile
+Etch (protocol)
+ExOR
+Exterior Gateway Protocol
+Exterior gateway protocol
+Fisheye State Routing
+Fuzzy routing
+Gateway Load Balancing Protocol
+Geocast
+Geographic routing
+Greedy Perimeter Stateless Routing in Wireless Networks
+Hazy Sighted Link State Routing Protocol
+Holddown
+Home Network Administration Protocol
+Hot Standby Router Protocol
+IPv6 Routing Protocol for Low-Power and Lossy Networks
+IS-IS
+Interior Gateway Routing Protocol
+Interior gateway protocol
+Interlaken (networking)
+Layer 2 Forwarding Protocol
+Lightweight Extensible Authentication Protocol
+Link-state routing protocol
+Lollipop sequence numbering
+Long Reach Ethernet
+Longest prefix match
+Multicast Source Discovery Protocol
+Multipath On-demand Routing
+Narada multicast protocol
+NetFlow
+Next Hop Resolution Protocol
+ODMRP
+On Demand Routing
+Open Shortest Path First
+Optimized Link State Routing Protocol
+Order One Network Protocol
+Path-vector routing protocol
+Port Aggregation Protocol
+Private Network-to-Network Interface
+Protocol-Independent Multicast
+Resource Public Key Infrastructure
+Route poisoning
+Routing Information Protocol
+Routing protocol
+SCION (Internet architecture)
+Scalable Source Routing
+Skinny Client Control Protocol
+Spatial Reuse Protocol
+Split horizon route advertisement
+TACACS
+Temporally ordered routing algorithm
+Tinc (protocol)
+Topology dissemination based on reverse-path forwarding
+Unidirectional Link Detection
+VLAN Management Policy Server
+VLAN Trunking Protocol
+Vehicular Reactive Routing protocol
+Virtual Router Redundancy Protocol
+Virtual Switch Redundancy Protocol
+Web Cache Communication Protocol
+Wireless Routing Protocol
+ZHLS-GF
+Zone Routing Protocol

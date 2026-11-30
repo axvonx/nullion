@@ -16,5 +16,48 @@
  "context": [
   "network",
   "protocol"
- ]
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Lists_of_network_protocols.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "wiki": [
+  "Category:Routing protocols",
+  "Category:Network protocols"
+ ],
+ "main": {
+  "Network protocols": [
+   "Category:Network protocols"
+  ],
+  "Routing protocols": [
+   "Category:Routing protocols"
+  ],
+  "Lists of network protocols": [
+   "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
+  ]
+ },
+ "covers": {
+  "transport protocols": [
+   "kernel",
+   "src/freebsd",
+   "wireshark/wireshark/epan/dissectors"
+  ],
+  "application protocols": [
+   "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
+  ],
+  "link and tunnelling protocols": [
+   "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
+  ],
+  "routing protocols": [
+   "Category:Routing protocols",
+   "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
+  ],
+  "historic and vendor protocols": [
+   "Category:Network protocols",
+   "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
+  ]
+ }
 }

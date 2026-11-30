@@ -1,0 +1,222 @@
+{
+ "database": [
+  {
+   "name": "MySQL Cluster",
+   "aliases": [],
+   "judge": "leak",
+   "why": "MySQL's distributed clustered DBMS"
+  },
+  {
+   "name": "Oracle Rdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical Oracle relational DBMS"
+  },
+  {
+   "name": "IBM IS1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical IBM relational DBMS"
+  },
+  {
+   "name": "Advantage Database Server",
+   "aliases": [
+    "ADS"
+   ],
+   "judge": "leak",
+   "why": "Commercial embedded and server DBMS"
+  },
+  {
+   "name": "ADABAS",
+   "aliases": [
+    "Adabas"
+   ],
+   "judge": "leak",
+   "why": "Software AG mainframe DBMS"
+  },
+  {
+   "name": "Amazon SimpleDB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "AWS hosted NoSQL database service"
+  },
+  {
+   "name": "CUBRID",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Open-source relational DBMS"
+  },
+  {
+   "name": "Dynamo",
+   "aliases": [
+    "Dynamo (storage system)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Amazon paper key-value store, name ambiguous"
+  },
+  {
+   "name": "Drizzle",
+   "aliases": [
+    "Drizzle (database server)"
+   ],
+   "judge": "leak",
+   "why": "MySQL-derived lightweight DBMS fork"
+  },
+  {
+   "name": "Infobright",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Columnar analytical DBMS, MySQL-based"
+  },
+  {
+   "name": "InfiniteGraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Objectivity distributed graph database"
+  },
+  {
+   "name": "Keyspace",
+   "aliases": [
+    "Keyspace (distributed data store)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Distributed store; name ambiguous"
+  },
+  {
+   "name": "MUMPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Language-and-database system, historically DBMS"
+  },
+  {
+   "name": "NexusDB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Embedded and server relational DBMS"
+  },
+  {
+   "name": "OpenEdge Database",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Progress OpenEdge relational DBMS"
+  },
+  {
+   "name": "SequoiaDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Distributed NewSQL and NoSQL DBMS"
+  },
+  {
+   "name": "System 2000",
+   "aliases": [
+    "System 2000 (software)"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical MRI hierarchical DBMS"
+  },
+  {
+   "name": "Lightning Memory-Mapped Database",
+   "aliases": [
+    "LMDB"
+   ],
+   "judge": "leak",
+   "why": "Embedded key-value store library"
+  },
+  {
+   "name": "Essbase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Oracle OLAP multidimensional database server"
+  },
+  {
+   "name": "D1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cloudflare hosted SQLite service; ambiguous"
+  },
+  {
+   "name": "4th Dimension",
+   "aliases": [
+    "4th Dimension (software)"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical 4D integrated database system"
+  },
+  {
+   "name": "Amazon Redshift",
+   "aliases": [
+    "Redshift"
+   ],
+   "judge": "leak",
+   "why": "AWS hosted analytical data warehouse"
+  },
+  {
+   "name": "Apache Cassandra",
+   "aliases": [
+    "Cassandra"
+   ],
+   "judge": "npe",
+   "why": "Wide-column distributed NoSQL DBMS"
+  },
+  {
+   "name": "BaseX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XML native database engine"
+  },
+  {
+   "name": "Basis Database",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical Basis DBMS product"
+  },
+  {
+   "name": "Butler SQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical relational DBMS product"
+  },
+  {
+   "name": "DBOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical DBMS, obscure"
+  },
+  {
+   "name": "ELDIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical DBMS product, obscure"
+  },
+  {
+   "name": "IBM Business System 12",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical IBM DBMS product"
+  },
+  {
+   "name": "IdeaList",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Historical database product, unclear"
+  },
+  {
+   "name": "Kirix Strata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Desktop data tool, DBMS-like"
+  },
+  {
+   "name": "LibreOffice Base",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Desktop database app in LibreOffice"
+  }
+ ]
+}

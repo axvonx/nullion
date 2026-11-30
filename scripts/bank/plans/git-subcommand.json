@@ -8,5 +8,19 @@
  ],
  "context": [
   "git"
- ]
+ ],
+ "covers": {
+  "porcelain": [
+   "git/git/Documentation"
+  ],
+  "plumbing manipulators": [
+   "git/git/Documentation"
+  ],
+  "plumbing interrogators": [
+   "git/git/Documentation"
+  ],
+  "plumbing transfer": [
+   "git/git/Documentation"
+  ]
+ }
 }

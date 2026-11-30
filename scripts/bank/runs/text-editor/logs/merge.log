@@ -24,3 +24,24 @@ $ npm run bank:index  [1s, exit 0]
    Duration  250ms (transform 68%, import 17%, tests 14%, worker 1%)
 
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py text-editor /Users/axvon/nullion/scripts/bank/mined/text-editor/final.json /Users/axvon/nullion/scripts/bank/mined/text-editor/agreed /Users/axvon/nullion/scripts/bank/mined/text-editor/resolved  [0s, exit 0]
+text-editor: 54 new candidates -> /Users/axvon/nullion/scripts/bank/mined/text-editor/final.json; 42 aliases added to bank/languages-tools/text-editor.md
+
+--- haiku call, 6s, exit 0, prompt 1498 chars, stdout 279 chars
+{"0": "same", "1": "same", "2": "same", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different"}
+stderr: usage: 1998 in, 997 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/text-editor/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+text-editor: 41 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  10:00:05
+   Duration  247ms (transform 62%, tests 22%, import 15%, worker 1%)
+
+

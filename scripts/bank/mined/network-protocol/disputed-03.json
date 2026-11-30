@@ -1,0 +1,566 @@
+[
+ {
+  "name": "3+Share",
+  "a": {
+   "name": "3+Share",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3+Share (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Association Control Service Element",
+  "a": {
+   "name": "Association Control Service Element",
+   "aliases": [
+    "ACSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Association Control Service Element (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Alternating bit protocol",
+  "a": {
+   "name": "Alternating bit protocol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Alternating bit protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Asynchronous Layered Coding",
+  "a": {
+   "name": "Asynchronous Layered Coding",
+   "aliases": [
+    "ALC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Asynchronous Layered Coding (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Automatic Certificate Management Environment",
+  "a": {
+   "name": "Automatic Certificate Management Environment",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Automatic Certificate Management Environment (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "ACME",
+   "aliases": [
+    "Automatic Certificate Management Environment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Automatic Certificate Management Environment (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Backhaul Adaptation Protocol",
+  "a": {
+   "name": "Backhaul Adaptation Protocol",
+   "aliases": [
+    "BAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Backhaul Adaptation Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Banyan VINES",
+  "a": {
+   "name": "Banyan VINES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Banyan VINES (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bearer-Independent Call Control",
+  "a": {
+   "name": "Bearer-Independent Call Control",
+   "aliases": [
+    "BICC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bearer-Independent Call Control (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CcTalk",
+  "a": {
+   "name": "CcTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CcTalk (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Central Authentication Service",
+  "a": {
+   "name": "Central Authentication Service",
+   "aliases": [
+    "CAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Central Authentication Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "Central Authentication Service",
+   "aliases": [
+    "CAS"
+   ],
+   "judge": "leak",
+   "evidence": "Central Authentication Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cisco Compatible EXtensions",
+  "a": {
+   "name": "Cisco Compatible EXtensions",
+   "aliases": [
+    "CCX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cisco Compatible EXtensions (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Coloured Book protocols",
+  "a": {
+   "name": "Coloured Book protocols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coloured Book protocols (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Commercial Internet Protocol Security Option",
+  "a": {
+   "name": "Commercial Internet Protocol Security Option",
+   "aliases": [
+    "CIPSO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Commercial Internet Protocol Security Option (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Common Indexing Protocol",
+  "a": {
+   "name": "Common Indexing Protocol",
+   "aliases": [
+    "CIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Indexing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Content Vectoring Protocol",
+  "a": {
+   "name": "Content Vectoring Protocol",
+   "aliases": [
+    "CVP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Content Vectoring Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DIXIE",
+  "a": {
+   "name": "DIXIE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIXIE (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Devices Profile for Web Services",
+  "a": {
+   "name": "Devices Profile for Web Services",
+   "aliases": [
+    "DPWS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Devices Profile for Web Services (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Digital Media Access Protocol",
+  "a": {
+   "name": "Digital Media Access Protocol",
+   "aliases": [
+    "DMAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Media Access Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Distance Vector Multicast Routing Protocol",
+  "a": {
+   "name": "Distance Vector Multicast Routing Protocol",
+   "aliases": [
+    "DVMRP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Distance Vector Multicast Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "DVMRP",
+   "aliases": [
+    "Distance Vector Multicast Routing Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Distance Vector Multicast Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EMI",
+  "a": {
+   "name": "EMI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EMI (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Echo",
+  "a": {
+   "name": "Echo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Echo (communications protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "Echo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Echo (communications protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Endpoint Handlespace Redundancy Protocol",
+  "a": {
+   "name": "Endpoint Handlespace Redundancy Protocol",
+   "aliases": [
+    "EHRP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Endpoint Handlespace Redundancy Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Etch",
+  "a": {
+   "name": "Etch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Etch (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ethernet in the first mile",
+  "a": {
+   "name": "Ethernet in the first mile",
+   "aliases": [
+    "EFM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ethernet in the first mile (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Exterior Gateway Protocol",
+  "a": {
+   "name": "Exterior Gateway Protocol",
+   "aliases": [
+    "EGP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exterior Gateway Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "EGP",
+   "aliases": [
+    "Exterior Gateway Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Exterior Gateway Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FUDI",
+  "a": {
+   "name": "FUDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FUDI (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fibre Channel over Ethernet",
+  "a": {
+   "name": "Fibre Channel over Ethernet",
+   "aliases": [
+    "FCoE"
+   ],
+   "judge": "leak",
+   "evidence": "Fibre Channel over Ethernet (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "G.hn",
+  "a": {
+   "name": "G.hn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.hn (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Highway Addressable Remote Transducer Protocol",
+  "a": {
+   "name": "Highway Addressable Remote Transducer Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Highway Addressable Remote Transducer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "HART",
+   "aliases": [
+    "Highway Addressable Remote Transducer Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Highway Addressable Remote Transducer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM Advanced Peer-to-Peer Networking",
+  "a": {
+   "name": "IBM Advanced Peer-to-Peer Networking",
+   "aliases": [
+    "APPN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Advanced Peer-to-Peer Networking (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "APPN",
+   "aliases": [
+    "Advanced Peer-to-Peer Networking"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Advanced Peer-to-Peer Networking (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM Advanced Program-to-Program Communication",
+  "a": {
+   "name": "IBM Advanced Program-to-Program Communication",
+   "aliases": [
+    "APPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Advanced Program-to-Program Communication (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "APPC",
+   "aliases": [
+    "Advanced Program-to-Program Communication"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Advanced Program-to-Program Communication (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IEEE 802.1X",
+  "a": {
+   "name": "IEEE 802.1X",
+   "aliases": [
+    "802.1X"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.1X (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "IEEE 802.1X",
+   "aliases": [
+    "802.1X"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE 802.1X (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ISDN",
+  "a": {
+   "name": "ISDN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ISDN (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Interior Gateway Routing Protocol",
+  "a": {
+   "name": "Interior Gateway Routing Protocol",
+   "aliases": [
+    "IGRP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced Interior Gateway Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "IGRP",
+   "aliases": [
+    "Interior Gateway Routing Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "Enhanced Interior Gateway Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Interlaken",
+  "a": {
+   "name": "Interlaken",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interlaken (networking) (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Internet Protocol",
+  "a": {
+   "name": "Internet Protocol",
+   "aliases": [
+    "IP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Audio over IP (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "JXTA",
+  "a": {
+   "name": "JXTA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JXTA (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "JXTA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JXTA (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Link Capacity Adjustment Scheme",
+  "a": {
+   "name": "Link Capacity Adjustment Scheme",
+   "aliases": [
+    "LCAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Link Capacity Adjustment Scheme (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NTLM",
+  "a": {
+   "name": "NTLM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NTLM (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": {
+   "name": "NTLM",
+   "aliases": [
+    "NTLMSSP"
+   ],
+   "judge": "leak",
+   "evidence": "NTLM (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Needham–Schroeder protocol",
+  "a": {
+   "name": "Needham–Schroeder protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Needham–Schroeder protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

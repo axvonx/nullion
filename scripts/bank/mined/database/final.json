@@ -1,341 +1,1194 @@
 {
  "database": [
   {
-   "name": "Amazon Aurora",
-   "aliases": [
-    "Aurora"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Google BigQuery",
-   "aliases": [
-    "BigQuery"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "ClickHouse",
+   "name": "Postgres-XL",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "CockroachDB",
-   "aliases": [],
-   "judge": "leak",
-   "pin": "womm"
-  },
-  {
-   "name": "Couchbase",
+   "name": "Oracle NoSQL Database",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "CrateDB",
+   "name": "H2 Database Engine",
    "aliases": [
-    "Crate"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Databend",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "IBM Db2",
-   "aliases": [
-    "Db2"
+    "H2 (DBMS)",
+    "H2"
    ],
    "judge": "npe"
   },
   {
-   "name": "Apache Doris",
-   "aliases": [
-    "Doris"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Apache Druid",
-   "aliases": [
-    "Druid"
-   ],
+   "name": "HSQLDB",
+   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "DuckDB",
-   "aliases": [],
-   "judge": "npe",
-   "pin": "womm"
-  },
-  {
-   "name": "Amazon DynamoDB",
-   "aliases": [
-    "DynamoDB"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Elasticsearch",
+   "name": "InterBase",
    "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "Exasol",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Firebird",
-   "aliases": [],
-   "judge": "leak",
-   "pin": "womm"
-  },
-  {
-   "name": "Firebolt",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Greenplum",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SAP HANA",
+   "name": "InterSystems Caché",
    "aliases": [
-    "HANA"
+    "Caché"
    ],
    "judge": "leak"
   },
   {
-   "name": "Hologres",
+   "name": "IBM SQL/DS",
+   "aliases": [
+    "SQL/DS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System R",
+   "aliases": [
+    "System R"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Peterlee Relational Test Vehicle",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Apache IoTDB",
+   "name": "Actian Vector",
    "aliases": [
-    "IoTDB"
+    "Vectorwise"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Actian NoSQL Object Database",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Actian Zen (PSQL)",
+   "aliases": [
+    "Actian Zen"
    ],
    "judge": "race"
   },
   {
-   "name": "Azure Data Explorer",
+   "name": "Altibase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Adabas D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ArcSDE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aerospike",
    "aliases": [
-    "Kusto"
+    "Aerospike (database)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon DocumentDB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Neptune",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apache Accumulo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bigtable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Berkeley DB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Borland Database Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Borland Reflex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Btrieve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bento",
+   "aliases": [
+    "Bento (database)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clusterpoint",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "C-Store",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comdb2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CA Datacom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clustrix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Db4o",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EXist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EXtremeDB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elliptics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Empress Embedded Database",
+   "aliases": [
+    "Empress database"
    ],
    "judge": "race"
   },
   {
-   "name": "Apache Kylin",
+   "name": "FileMaker",
    "aliases": [
-    "Kylin"
+    "FileMaker Pro"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FrontBase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fluidinfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GemStone/S",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GaussDB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GUN",
+   "aliases": [
+    "GUN (graph database)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hypertable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IMAGE",
+   "aliases": [
+    "IMAGE (database)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InfinityDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InfiniDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Integrated Data Store",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LucidDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Lotus Approach",
+   "aliases": [
+    "Lotus Approach"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MaxDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual FoxPro",
+   "aliases": [
+    "Microsoft Visual FoxPro"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mimer SQL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Multics Relational Data Store",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NitrosBase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NuoDB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ObjectDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ObjectDatabase++",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ObjectStore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Objectivity/DB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Odaba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OrientDB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtuoso Universal Server",
+   "aliases": [
+    "OpenLink Virtuoso"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Palo",
+   "aliases": [
+    "Palo (OLAP database)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panorama",
+   "aliases": [
+    "Panorama (database engine)"
    ],
    "judge": "race"
   },
   {
-   "name": "MonetDB",
+   "name": "Perst",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PointBase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polyhedra DBMS",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "MongoDB",
+   "name": "Prevayler",
    "aliases": [],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "Microsoft SQL Server",
+   "name": "R:Base",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RavenDB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Realm",
    "aliases": [
-    "SQL Server",
-    "MSSQL"
+    "Realm (database)"
    ],
-   "judge": "off-by-one"
+   "judge": "leak"
   },
   {
-   "name": "MySQL",
+   "name": "REAL Server",
    "aliases": [],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "IBM Netezza",
+   "name": "Rocket U2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rasdaman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UniData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UniVerse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sedna",
    "aliases": [
-    "Netezza"
+    "Sedna (database)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SciDB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SESAM",
+   "aliases": [
+    "SESAM (database)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SolidDB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQLBase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQream DB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQL Anywhere",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SQL Server Compact",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Starcounter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superbase",
+   "aliases": [
+    "Superbase database",
+    "Superbase (database)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tarantool",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TerminusDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TimesTen",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tkrzw",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Truviso",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Valkey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Voldemort",
+   "aliases": [
+    "Voldemort (distributed data store)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xeround",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zope Object Database",
+   "aliases": [
+    "ZODB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strozzi NoSQL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paradox",
+   "aliases": [
+    "Paradox (database)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MarkLogic Server",
+   "aliases": [
+    "MarkLogic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Milvus",
+   "aliases": [
+    "Milvus (vector database)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Percona Server for MySQL",
+   "aliases": [
+    "Percona Server"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Access Database Engine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "XLeratorDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cdb",
+   "aliases": [
+    "Cdb (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GPUdb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSQL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NonStop SQL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "4th Dimension",
+   "aliases": [
+    "4th Dimension (software)"
    ],
    "judge": "race"
   },
   {
-   "name": "OceanBase",
+   "name": "Advantage Database Server",
+   "aliases": [
+    "ADS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Airtable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Business System 12",
+   "aliases": [
+    "IBM Business System 12"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CUBRID",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DataFlex",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Ocient",
+   "name": "Google Fusion Tables",
    "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM IS1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IDMS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Infobright",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Linter SQL RDBMS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MICRO Relational Database Management System",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NexusDB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Oracle Rdb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PRTV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Postgres Plus Advanced Server",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SAND CDBMS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SAP IQ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQL Azure",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StarBase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trafodion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Transbase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MySQL Cluster",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ADABAS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon SimpleDB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Drizzle",
+   "aliases": [
+    "Drizzle (database server)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "InfiniteGraph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keyspace",
+   "aliases": [
+    "Keyspace (distributed data store)"
+   ],
    "judge": "heisenbug",
-   "pin": "bitflip"
-  },
-  {
-   "name": "MaxCompute",
-   "aliases": [
-    "ODPS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Oracle Database",
-   "aliases": [
-    "Oracle"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Apache Phoenix",
-   "aliases": [
-    "Phoenix"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Apache Pinot",
-   "aliases": [
-    "Pinot"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "PostgreSQL",
-   "aliases": [
-    "Postgres"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Amazon Redshift",
-   "aliases": [
-    "Redshift"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "RisingWave",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "SingleStore",
-   "aliases": [
-    "MemSQL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Snowflake",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "SQLite",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "StarRocks",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Sybase",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "TDengine",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Teradata",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "TimescaleDB",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Vertica",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "YDB",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "YugabyteDB",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Apache Cassandra",
-   "aliases": [
-    "Cassandra"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Apache Ignite",
-   "aliases": [
-    "Ignite"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "OpenSearch",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Redis",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Cloudflare D1",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Google Cloud Datastore",
-   "aliases": [
-    "Cloud Datastore",
-    "Datastore"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "MariaDB",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Apache Solr",
-   "aliases": [
-    "Solr"
-   ],
-   "judge": "leak",
    "confidence": "low"
   },
   {
-   "name": "Prometheus",
+   "name": "MUMPS",
    "aliases": [],
-   "judge": "npe"
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "OpenEdge Database",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SequoiaDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System 2000",
+   "aliases": [
+    "System 2000 (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Essbase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BaseX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Basis Database",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Butler SQL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DBOMP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELDIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IdeaList",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Kirix Strata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "LibreOffice Base",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NoSQLz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QuickDex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebScaleSQL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Internal Database",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache OpenOffice Base",
+   "aliases": [
+    "OpenOffice.org Base"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dataphor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extensible Storage Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {
+   "Cloudflare D1": [
+    "D1"
+   ],
+   "Sybase": [
+    "Adaptive Server Enterprise",
+    "ASE",
+    "Sybase SQL Server"
+   ]
+  },
+  "joined": [
+   "IBM Lotus Approach ← Lotus Approach"
+  ],
+  "decisions": [
+   {
+    "a": "Microsoft SQL Server",
+    "b": "Adaptive Server Enterprise",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft SQL Server",
+    "b": "SQL Server Compact",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MySQL",
+    "b": "Percona Server for MySQL",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MySQL",
+    "b": "MySQL Cluster",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Oracle Database",
+    "b": "Oracle NoSQL Database",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oracle Database",
+    "b": "Realm",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oracle Database",
+    "b": "Oracle Rdb",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PostgreSQL",
+    "b": "Postgres-XL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PostgreSQL",
+    "b": "Postgres Plus Advanced Server",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Firebird",
+    "b": "Adaptive Server Enterprise",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Firebird",
+    "b": "Advantage Database Server",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Firebird",
+    "b": "Drizzle",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cloud Spanner",
+    "b": "Superbase",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Access",
+    "b": "Access Database Engine",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FoxPro",
+    "b": "Visual FoxPro",
+    "score": 1.64,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Couchbase",
+    "b": "Adaptive Server Enterprise",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sybase",
+    "b": "Adaptive Server Enterprise",
+    "score": 1.82,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Ingres",
+    "b": "Empress Embedded Database",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ingres",
+    "b": "IMAGE",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "YDB",
+    "b": "Bento",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "YDB",
+    "b": "Sedna",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "YDB",
+    "b": "Basis Database",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cloudflare D1",
+    "b": "D1",
+    "score": 1.91,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "H2 Database Engine",
+    "b": "Borland Database Engine",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "H2 Database Engine",
+    "b": "Panorama",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "H2 Database Engine",
+    "b": "Access Database Engine",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM System R",
+    "b": "R:Base",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adaptive Server Enterprise",
+    "b": "SQL Server Compact",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adaptive Server Enterprise",
+    "b": "Percona Server for MySQL",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adaptive Server Enterprise",
+    "b": "Advantage Database Server",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adaptive Server Enterprise",
+    "b": "Drizzle",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adabas D",
+    "b": "ADABAS",
+    "score": 1.88,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Borland Database Engine",
+    "b": "Panorama",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Borland Database Engine",
+    "b": "Access Database Engine",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bento",
+    "b": "Sedna",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InfinityDB",
+    "b": "InfiniDB",
+    "score": 1.65,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Lotus Approach",
+    "b": "IBM Lotus Approach",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "ObjectDB",
+    "b": "Objectivity/DB",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Panorama",
+    "b": "Access Database Engine",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Realm",
+    "b": "Sedna",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Realm",
+    "b": "SESAM",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sedna",
+    "b": "SESAM",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SESAM",
+    "b": "Basis Database",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Voldemort",
+    "b": "Keyspace",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Cdb",
+    "b": "System 2000",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "4th Dimension",
+    "b": "System 2000",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Advantage Database Server",
+    "b": "Drizzle",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "database": [
    "database"

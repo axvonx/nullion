@@ -1,102 +1,52 @@
 {
- "full unrolling": {
+ "Partial evaluation": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named program specialization transformation; listed in Wikipedia Category:Compiler optimizations and has its own article. Race tier suits a specialist-known technique."
  },
- "loop sinking": {
+ "rematerialization": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named technique of recomputing values instead of spilling them; listed in Wikipedia Category:Compiler optimizations. Heisenbug tier fits a backend-internals term."
  },
- "instruction combining": {
+ "code layout": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named block-layout transformation (the scope's block layout sub-kind); CodeLayout appears in llvm Transforms/Utils file names. Block layout is only an alias, so it is not a second entry. Heisenbug tier fits."
  },
- "whole-program devirtualization": {
+ "Compile-time function execution": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named technique of evaluating functions at compile time; listed in Wikipedia Category:Compiler optimizations with its own article. Heisenbug tier is plausible for this niche term."
  },
- "load-store vectorization": {
+ "flattening transformation": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named control-flow transformation (control-flow flattening); appears as FlattenCFG in llvm Scalar and Utils file names and has a Wikipedia article. FlattenCFG is a pass name and only an alias. Race tier fits a specialist term."
  },
- "straight-line strength reduction": {
+ "Superoptimization": {
   "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "tier_ok": false,
+  "why": "Named optimization technique with a Wikipedia article and in the Category:Compiler optimizations source line. It is more niche than partial redundancy elimination, so the Memory leak tier is too shallow; Race or Heisenbug fits better."
  },
- "expression reassociation": {
+ "Partial redundancy elimination": {
   "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "tier_ok": false,
+  "why": "Named redundancy-elimination transformation and a scope sub-kind. The Wikipedia source (Partial-redundancy elimination) is a hyphenation variant of the same name. The scope spec places this exact name at the race tier, not memory leak."
  },
- "strength reduction": {
+ "trace scheduling": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named instruction-scheduling technique (Fisher); listed in Wikipedia Category:Compiler optimizations with an article. Heisenbug tier fits a backend term."
  },
- "jump threading": {
+ "code motion": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named transformation family (Wikipedia article 'Code motion'; loop-invariant code motion is a scope kind). Family names are allowed as answers. Memory leak tier is a reasonable fit."
  },
- "function merging": {
+ "copy elision": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "sparse conditional constant propagation": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "library call simplification": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "memcpy optimization": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "loop rotation": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "induction variable simplification": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "loop unswitching": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "dead code elimination": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "merged load-store motion": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "loop fusion": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "unroll-and-jam": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named transformation removing unnecessary copies (C++ copy elision/RVO); listed in Wikipedia Category:Compiler optimizations with an article. Null pointer exception tier is plausible for C++-aware players."
  }
 }

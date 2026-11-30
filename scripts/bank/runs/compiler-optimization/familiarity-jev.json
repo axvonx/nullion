@@ -350,5 +350,69 @@
  "shrink wrapping": {
   "score": 0.91,
   "confidence": 0.56
+ },
+ "copy elision": {
+  "score": 1.95,
+  "confidence": 0.72
+ },
+ "Automatic parallelization": {
+  "score": 2.11,
+  "confidence": 0.7
+ },
+ "Superoptimization": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "Partial redundancy elimination": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "code motion": {
+  "score": 2.63,
+  "confidence": 0.62
+ },
+ "deforestation": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "Loop nest optimization": {
+  "score": 1.79,
+  "confidence": 0.66
+ },
+ "Software pipelining": {
+  "score": 1.47,
+  "confidence": 0.67
+ },
+ "Partial evaluation": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "flattening transformation": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "value numbering": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "rematerialization": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "trace scheduling": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "code layout": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "bypass slow division": {
+  "score": 2.38,
+  "confidence": 0.28
+ },
+ "Compile-time function execution": {
+  "score": 1.59,
+  "confidence": 0.64
  }
 }

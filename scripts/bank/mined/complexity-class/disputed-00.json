@@ -1,0 +1,65 @@
+[
+ {
+  "name": "CC",
+  "a": {
+   "name": "CC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CC (complexity) (Wikipedia Category:Complexity classes (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Delta_2P",
+  "a": {
+   "name": "Delta_2P",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Delta_2P - P With NP Oracle (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  "b": {
+   "name": "Delta_2P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delta_2P - P With NP Oracle (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIP",
+  "a": {
+   "name": "MIP",
+   "aliases": [
+    "multi-prover interactive proof"
+   ],
+   "judge": "npe",
+   "evidence": "MIP - multi-prover interactive proof (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  "b": {
+   "name": "MIP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MIP - multi-prover interactive proof (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PH",
+  "a": {
+   "name": "PH",
+   "aliases": [
+    "polynomial-time hierarchy"
+   ],
+   "judge": "npe",
+   "evidence": "PH - polynomial-time hierarchy (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  "b": {
+   "name": "PH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PH - polynomial-time hierarchy (src/complexity-zoology/data/classes.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

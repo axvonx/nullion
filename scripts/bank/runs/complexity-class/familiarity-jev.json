@@ -390,5 +390,97 @@
  "PPAD": {
   "score": 0.84,
   "confidence": 0.78
+ },
+ "AC": {
+  "score": 0.99,
+  "confidence": 0.71
+ },
+ "DSPACE": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "DTIME": {
+  "score": 1.83,
+  "confidence": 0.52
+ },
+ "BPL": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "E": {
+  "score": 1.4,
+  "confidence": 0.6
+ },
+ "LOGCFL": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "NE": {
+  "score": 1.03,
+  "confidence": 0.73
+ },
+ "SL": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "ELEMENTARY": {
+  "score": 1.32,
+  "confidence": 0.34
+ },
+ "ACC0": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "DLOGTIME": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "ESPACE": {
+  "score": 2.24,
+  "confidence": 0.45
+ },
+ "NSPACE": {
+  "score": 1.56,
+  "confidence": 0.62
+ },
+ "NTIME": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "SC": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "TC": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "⊕L/poly": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "2-EXPTIME": {
+  "score": 1.41,
+  "confidence": 0.69
+ },
+ "DLIN": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "NLIN": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "PL": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "PolyL": {
+  "score": 3.05,
+  "confidence": 0.0
+ },
+ "CC": {
+  "score": 0.96,
+  "confidence": 0.72
  }
 }

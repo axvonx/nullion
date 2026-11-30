@@ -1,0 +1,2457 @@
+{
+ "network-protocol": [
+  {
+   "name": "TCP",
+   "aliases": [
+    "Transmission Control Protocol"
+   ],
+   "judge": "race",
+   "evidence": "NetBIOS over TCP/IP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "UDP",
+   "aliases": [
+    "User Datagram Protocol"
+   ],
+   "judge": "race",
+   "evidence": "Reliable User Datagram Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "FTP",
+   "aliases": [
+    "File Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "HTTP",
+   "aliases": [
+    "Hypertext Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Dynamic Adaptive Streaming over HTTP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SMTP",
+   "aliases": [
+    "Simple Mail Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "POP before SMTP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DNS",
+   "aliases": [
+    "Domain Name System"
+   ],
+   "judge": "off-by-one",
+   "evidence": "DNS over HTTPS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NNTP",
+   "aliases": [
+    "Network News Transfer Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IRC",
+   "aliases": [
+    "Internet Relay Chat"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Telnet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Reverse telnet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Gopher",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SSH",
+   "aliases": [
+    "Secure Shell"
+   ],
+   "judge": "leak",
+   "evidence": "2  ssh protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "IPv4",
+   "aliases": [
+    "Internet Protocol version 4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "4  ipv4 protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "IPv6",
+   "aliases": [
+    "Internet Protocol version 6"
+   ],
+   "judge": "npe",
+   "evidence": "IPv6 Routing Protocol for Low-Power and Lossy Networks (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ICMP",
+   "aliases": [
+    "Internet Control Message Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "ICMP Router Discovery Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ICMPv6",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ICMPv6 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ARP",
+   "aliases": [
+    "Address Resolution Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "Proxy ARP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RARP",
+   "aliases": [
+    "Reverse Address Resolution Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Reverse Address Resolution Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Ethernet",
+   "aliases": [
+    "IEEE 802.3"
+   ],
+   "judge": "npe",
+   "evidence": "Distributed Overlay Virtual Ethernet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IEEE 802.1X",
+   "aliases": [
+    "802.1X"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE 802.1X (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PPP",
+   "aliases": [
+    "Point-to-Point Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Point-to-Point Protocol over ATM (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PPPoE",
+   "aliases": [
+    "Point-to-Point Protocol over Ethernet"
+   ],
+   "judge": "leak",
+   "evidence": "Point-to-Point Protocol over Ethernet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PPPoA",
+   "aliases": [
+    "Point-to-Point Protocol over ATM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Point-to-Point Protocol over ATM (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PPTP",
+   "aliases": [
+    "Point-to-Point Tunneling Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Point-to-Point Tunneling Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "L2TP",
+   "aliases": [
+    "Layer 2 Tunneling Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Layer 2 Tunneling Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "L2TPv3",
+   "aliases": [
+    "L2TP version 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "L2TPv3 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "L2F",
+   "aliases": [
+    "Layer 2 Forwarding Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Layer 2 Forwarding Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "GRE",
+   "aliases": [
+    "Generic Routing Encapsulation"
+   ],
+   "judge": "leak",
+   "evidence": "Generic routing encapsulation (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NVGRE",
+   "aliases": [
+    "Network Virtualization using Generic Routing Encapsulation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Network Virtualization using Generic Routing Encapsulation (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "VXLAN",
+   "aliases": [
+    "Virtual eXtensible Local Area Network"
+   ],
+   "judge": "leak",
+   "evidence": "VXLAN (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "6in4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "6in4 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "4in6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4in6 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Teredo",
+   "aliases": [
+    "Teredo tunneling"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Teredo tunneling (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IP-HTTPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IP-HTTPS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IPOP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IPOP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Modbus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Modbus (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SOCKS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SOCKS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RADIUS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RADIUS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TACACS",
+   "aliases": [
+    "TACACS+"
+   ],
+   "judge": "leak",
+   "evidence": "TACACS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Diameter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Diameter (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Kerberos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kerberos (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NTLM",
+   "aliases": [
+    "NTLMSSP"
+   ],
+   "judge": "leak",
+   "evidence": "NTLM (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SPNEGO",
+   "aliases": [
+    "Simple and Protected GSSAPI Negotiation Mechanism"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPNEGO (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SASL",
+   "aliases": [
+    "Simple Authentication and Security Layer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Authentication and Security Layer (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "CHAP",
+   "aliases": [
+    "Challenge-Handshake Authentication Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Challenge-Handshake Authentication Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MS-CHAP",
+   "aliases": [
+    "MSCHAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MS-CHAP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PAP",
+   "aliases": [
+    "Password Authentication Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Password Authentication Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PEAP",
+   "aliases": [
+    "Protected Extensible Authentication Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Protected Extensible Authentication Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LEAP",
+   "aliases": [
+    "Lightweight Extensible Authentication Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lightweight Extensible Authentication Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "OAuth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OAuth (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "OpenID",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenID (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IndieAuth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndieAuth (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Central Authentication Service",
+   "aliases": [
+    "CAS"
+   ],
+   "judge": "leak",
+   "evidence": "Central Authentication Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WHOIS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shared Whois Project (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WHOIS++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shared Whois Project (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Finger (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Ident",
+   "aliases": [
+    "Identification Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ident protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DICT",
+   "aliases": [
+    "Dictionary Server Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DICT (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "QOTD",
+   "aliases": [
+    "Quote of the Day"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QOTD (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Echo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Echo (communications protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "BOOTP",
+   "aliases": [
+    "Bootstrap Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Bootstrap Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DHCP",
+   "aliases": [
+    "Dynamic Host Configuration Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "TFTP",
+   "aliases": [
+    "Trivial File Transfer Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Trivial File Transfer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "UUCP",
+   "aliases": [
+    "Unix-to-Unix Copy Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "UUCP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NFS",
+   "aliases": [
+    "Network File System",
+    "NFSv4"
+   ],
+   "judge": "leak",
+   "evidence": "WebNFS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SMB",
+   "aliases": [
+    "Server Message Block",
+    "CIFS",
+    "SMB3"
+   ],
+   "judge": "leak",
+   "evidence": "4  cifs_negotiate_protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "NetWare Core Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetWare Core Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NetWare Link Services Protocol",
+   "aliases": [
+    "NLSP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NetWare Link Services Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IPX",
+   "aliases": [
+    "Internetwork Packet Exchange",
+    "IPX/SPX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IPX/SPX (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "AppleTalk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  appletalk protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "LocalTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LocalTalk (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MacIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacIP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DECnet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DECnet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DDCMP",
+   "aliases": [
+    "Digital Data Communications Message Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Data Communications Message Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LAT",
+   "aliases": [
+    "Local Area Transport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Local Area Transport (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LAN Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LAN Manager (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NetBIOS",
+   "aliases": [
+    "NetBIOS over TCP/IP"
+   ],
+   "judge": "leak",
+   "evidence": "NetBIOS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SNA",
+   "aliases": [
+    "Systems Network Architecture"
+   ],
+   "judge": "leak",
+   "evidence": "Systems Network Architecture (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "APPN",
+   "aliases": [
+    "Advanced Peer-to-Peer Networking"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Advanced Peer-to-Peer Networking (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "APPC",
+   "aliases": [
+    "Advanced Program-to-Program Communication"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Advanced Program-to-Program Communication (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LU 6.2",
+   "aliases": [
+    "LU6.2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM LU6.2 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "XNS",
+   "aliases": [
+    "Xerox Network Systems"
+   ],
+   "judge": "leak",
+   "evidence": "Xerox Network Systems (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PUP",
+   "aliases": [
+    "PARC Universal Packet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PARC Universal Packet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "XTP",
+   "aliases": [
+    "Xpress Transport Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xpress Transport Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Datakit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Datakit (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Telenet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telenet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Tymnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tymnet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "X.25",
+   "aliases": [
+    "X25"
+   ],
+   "judge": "leak",
+   "evidence": "X.25 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "X.75",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "X.75 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "X.32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "X.32 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "X.400",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "X.400 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "XOT",
+   "aliases": [
+    "X.25 over TCP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XOT (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Frame Relay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Frame Relay (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LAPB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LAPB (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Packet Layer Protocol",
+   "aliases": [
+    "PLP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Packet Layer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SS7",
+   "aliases": [
+    "Signalling System No. 7"
+   ],
+   "judge": "leak",
+   "evidence": "Signalling System No. 7 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DPNSS",
+   "aliases": [
+    "Digital Private Network Signalling System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Private Network Signalling System (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "AAL5",
+   "aliases": [
+    "ATM Adaptation Layer 5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ATM Adaptation Layer 5 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "AAL2",
+   "aliases": [
+    "ATM Adaptation Layer 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ATM Adaptation Layer 2 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PNNI",
+   "aliases": [
+    "Private Network-to-Network Interface"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Private Network-to-Network Interface (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DPT",
+   "aliases": [
+    "Dynamic Packet Transport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamic Packet Transport (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Resilient Ethernet Protocol",
+   "aliases": [
+    "REP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Resilient Ethernet Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "EVPN",
+   "aliases": [
+    "Ethernet VPN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ethernet VPN (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "VPLS",
+   "aliases": [
+    "Virtual Private LAN Service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Virtual Private LAN Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Spanning Tree Protocol",
+   "aliases": [
+    "STP"
+   ],
+   "judge": "leak",
+   "evidence": "Multiple Spanning Tree Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MSTP",
+   "aliases": [
+    "Multiple Spanning Tree Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multiple Spanning Tree Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "VTP",
+   "aliases": [
+    "VLAN Trunking Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VLAN Trunking Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ISL",
+   "aliases": [
+    "Cisco Inter-Switch Link"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cisco Inter-Switch Link (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PAgP",
+   "aliases": [
+    "Port Aggregation Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Port Aggregation Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "VRRP",
+   "aliases": [
+    "Virtual Router Redundancy Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Virtual Router Redundancy Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "HSRP",
+   "aliases": [
+    "Hot Standby Router Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Hot Standby Router Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LLTD",
+   "aliases": [
+    "Link Layer Topology Discovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Link Layer Topology Discovery (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LLDP",
+   "aliases": [
+    "Link Layer Discovery Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "2  discovery protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "Nortel Discovery Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nortel Discovery Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Cyphal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyphal (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ControlNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ControlNet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LonTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LonTalk (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "CobraNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CobraNet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "EtherSound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EtherSound (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Dante",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dante (networking) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Ravenna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ravenna (networking) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "AES67",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AES67 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "AES50",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AES50 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "AES47",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AES47 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "AMX192",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMX192 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Audio Video Bridging",
+   "aliases": [
+    "AVB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Audio Video Bridging (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IEC 60870-5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEC 60870-5 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DMX512",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DMX512 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RDM",
+   "aliases": [
+    "Remote Device Management"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RDM (lighting) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C-Bus (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "BatiBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BatiBUS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "HART",
+   "aliases": [
+    "Highway Addressable Remote Transducer Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Highway Addressable Remote Transducer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Skinny Client Control Protocol",
+   "aliases": [
+    "SCCP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skinny Client Control Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SIP",
+   "aliases": [
+    "Session Initiation Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "SIP URI scheme (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RTP",
+   "aliases": [
+    "Real-time Transport Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "RTP Control Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RTCP",
+   "aliases": [
+    "RTP Control Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "RTP Control Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RTMP",
+   "aliases": [
+    "Real-Time Messaging Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Real-Time Messaging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "HLS",
+   "aliases": [
+    "HTTP Live Streaming"
+   ],
+   "judge": "leak",
+   "evidence": "HTTP Live Streaming (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MRCP",
+   "aliases": [
+    "Media Resource Control Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Media Resource Control Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "T.38",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T.38 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TSIG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TSIG (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DNS over HTTPS",
+   "aliases": [
+    "DoH"
+   ],
+   "judge": "leak",
+   "evidence": "DNS over HTTPS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DNS over TLS",
+   "aliases": [
+    "DoT"
+   ],
+   "judge": "leak",
+   "evidence": "DNS over TLS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DNSCrypt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DNSCrypt (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TLS",
+   "aliases": [
+    "Transport Layer Security"
+   ],
+   "judge": "npe",
+   "evidence": "DNS over TLS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DTLS",
+   "aliases": [
+    "Datagram Transport Layer Security"
+   ],
+   "judge": "leak",
+   "evidence": "Datagram Transport Layer Security (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SSTP",
+   "aliases": [
+    "Secure Socket Tunneling Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Secure Socket Tunneling Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "tinc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tinc (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IPsec",
+   "aliases": [
+    "IP Security"
+   ],
+   "judge": "leak",
+   "evidence": "IPsec cookie exchange (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SCTP",
+   "aliases": [
+    "Stream Control Transmission Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "SCTP packet structure (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TCPMUX",
+   "aliases": [
+    "TCP Port Service Multiplexer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TCP Port Service Multiplexer (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "UDT",
+   "aliases": [
+    "UDP-based Data Transfer Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UDP-based Data Transfer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RUDP",
+   "aliases": [
+    "Reliable User Datagram Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Reliable User Datagram Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Reliable Data Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reliable Data Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RIST",
+   "aliases": [
+    "Reliable Internet Stream Transport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Reliable Internet Stream Transport (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TSUNAMI",
+   "aliases": [
+    "Tsunami UDP Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tsunami UDP Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SST",
+   "aliases": [
+    "Structured Stream Transport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Structured Stream Transport (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Micro Transport Protocol",
+   "aliases": [
+    "uTP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro Transport Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "FASP",
+   "aliases": [
+    "Fast and Secure Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fast and Secure Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "FLIP",
+   "aliases": [
+    "Fast Local Internet Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fast Local Internet Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IL (network protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Xcast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xcast (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PIM",
+   "aliases": [
+    "Protocol-Independent Multicast"
+   ],
+   "judge": "leak",
+   "evidence": "Protocol-Independent Multicast (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IGMP",
+   "aliases": [
+    "Internet Group Management Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "IGMP snooping (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MLD",
+   "aliases": [
+    "Multicast Listener Discovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multicast Listener Discovery (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MSDP",
+   "aliases": [
+    "Multicast Source Discovery Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multicast Source Discovery Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DVMRP",
+   "aliases": [
+    "Distance Vector Multicast Routing Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Distance Vector Multicast Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Narada",
+   "aliases": [
+    "Narada multicast protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Narada multicast protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "BGMP",
+   "aliases": [
+    "Border Gateway Multicast Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Border Gateway Multicast Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IGRP",
+   "aliases": [
+    "Interior Gateway Routing Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "Enhanced Interior Gateway Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "EIGRP",
+   "aliases": [
+    "Enhanced Interior Gateway Routing Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "Enhanced Interior Gateway Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "EGP",
+   "aliases": [
+    "Exterior Gateway Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Exterior Gateway Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "BGP",
+   "aliases": [
+    "Border Gateway Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "OSPF",
+   "aliases": [
+    "Open Shortest Path First"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "RIP",
+   "aliases": [
+    "Routing Information Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "Routing Information Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IS-IS",
+   "aliases": [
+    "Intermediate System to Intermediate System"
+   ],
+   "judge": "npe",
+   "evidence": "IS-IS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "OLSR",
+   "aliases": [
+    "Optimized Link State Routing Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Optimized Link State Routing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Babel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Babel (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RPL",
+   "aliases": [
+    "IPv6 Routing Protocol for Low-Power and Lossy Networks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IPv6 Routing Protocol for Low-Power and Lossy Networks (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "CTP",
+   "aliases": [
+    "Collection Tree Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Collection Tree Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DREAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DREAM (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "HWMP",
+   "aliases": [
+    "Hybrid Wireless Mesh Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hybrid Wireless Mesh Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ODR",
+   "aliases": [
+    "On Demand Routing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "On Demand Routing (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NHRP",
+   "aliases": [
+    "Next Hop Resolution Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Next Hop Resolution Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RSVP",
+   "aliases": [
+    "Resource Reservation Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Resource Reservation Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NSIS",
+   "aliases": [
+    "Next Steps in Signaling"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Next Steps in Signaling (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LDP",
+   "aliases": [
+    "Label Distribution Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Constraint-based Routing Label Distribution Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "CR-LDP",
+   "aliases": [
+    "Constraint-based Routing Label Distribution Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Constraint-based Routing Label Distribution Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MPLS",
+   "aliases": [
+    "Multiprotocol Label Switching"
+   ],
+   "judge": "leak",
+   "evidence": "MPLS-TP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "GMPLS",
+   "aliases": [
+    "Generalized Multi-Protocol Label Switching"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized Multi-Protocol Label Switching (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MPLS-TP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPLS-TP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "T-MPLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T-MPLS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PFCP",
+   "aliases": [
+    "Packet Forwarding Control Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PFCP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PMIPv6",
+   "aliases": [
+    "Proxy Mobile IPv6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Proxy Mobile IPv6 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PCP",
+   "aliases": [
+    "Port Control Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Port Control Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NAT-PMP",
+   "aliases": [
+    "NAT Port Mapping Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NAT Port Mapping Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IGD",
+   "aliases": [
+    "Internet Gateway Device Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Gateway Device Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "UPnP",
+   "aliases": [
+    "Universal Plug and Play"
+   ],
+   "judge": "leak",
+   "evidence": "Universal Plug and Play (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WSD",
+   "aliases": [
+    "Web Services for Devices"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Web Services for Devices (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SLP",
+   "aliases": [
+    "Service Location Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Service Location Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Service Advertising Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Service Advertising Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Session Announcement Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Session Announcement Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "PNRP",
+   "aliases": [
+    "Peer Name Resolution Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peer Name Resolution Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LLMNR",
+   "aliases": [
+    "Link-Local Multicast Name Resolution"
+   ],
+   "judge": "leak",
+   "evidence": "Link-Local Multicast Name Resolution (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IPP",
+   "aliases": [
+    "Internet Printing Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Internet Printing Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LPD",
+   "aliases": [
+    "Line Printer Daemon protocol",
+    "Line Printer Daemon"
+   ],
+   "judge": "leak",
+   "evidence": "Line Printer Daemon protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "JetDirect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JetDirect (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "AirPrint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AirPrint (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DAAP",
+   "aliases": [
+    "Digital Audio Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Audio Access Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RAOP",
+   "aliases": [
+    "Remote Audio Output Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Remote Audio Output Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Internet Imaging Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Internet Imaging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "OAI-PMH",
+   "aliases": [
+    "Open Archives Initiative Protocol for Metadata Harvesting"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Open Archives Initiative Protocol for Metadata Harvesting (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "XML-RPC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "XML-RPC (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WebDAV",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WebDAV (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WebFinger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebFinger (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WebNFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebNFS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WebTorrent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebTorrent (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Gemini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gemini (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SPDY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SPDY (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IPFS",
+   "aliases": [
+    "InterPlanetary File System"
+   ],
+   "judge": "leak",
+   "evidence": "InterPlanetary File System (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Handle System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Handle System (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RDAP",
+   "aliases": [
+    "Registration Data Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Registration Data Access Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SCEP",
+   "aliases": [
+    "Simple Certificate Enrollment Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Certificate Enrollment Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "CMP",
+   "aliases": [
+    "Certificate Management Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Certificate Management Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "CMC",
+   "aliases": [
+    "Certificate Management over CMS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Certificate Management over CMS (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "OCSP",
+   "aliases": [
+    "Online Certificate Status Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "OCSP stapling (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SCVP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCVP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SDES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SDES (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SEND",
+   "aliases": [
+    "Secure Neighbor Discovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Message Send Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NDP",
+   "aliases": [
+    "Neighbor Discovery Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Neighbor Discovery Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IRDP",
+   "aliases": [
+    "ICMP Router Discovery Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICMP Router Discovery Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ILNP",
+   "aliases": [
+    "Identifier-Locator Network Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Identifier-Locator Network Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IPFIX",
+   "aliases": [
+    "IP Flow Information Export"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IP Flow Information Export (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NetFlow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NetFlow (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TZSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TZSP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Pfsync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pfsync (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NDMP",
+   "aliases": [
+    "Network Data Management Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NDMP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NETCONF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETCONF (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "OpenFlow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenFlow (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "NCIP",
+   "aliases": [
+    "NISO Circulation Interchange Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NISO Circulation Interchange Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "OFTP",
+   "aliases": [
+    "Odette File Transfer Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OFTP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Binkp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Binkp (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "File eXchange Protocol",
+   "aliases": [
+    "FXP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "File eXchange Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Bolt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bolt (network protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "OpenWire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenWire (binary protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "STOMP",
+   "aliases": [
+    "Streaming Text Oriented Messaging Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Streaming Text Oriented Messaging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WAMP",
+   "aliases": [
+    "Web Application Messaging Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Web Application Messaging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SMPP",
+   "aliases": [
+    "Short Message Peer-to-Peer"
+   ],
+   "judge": "leak",
+   "evidence": "Short Message Peer-to-Peer (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "CIMD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CIMD (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SNPP",
+   "aliases": [
+    "Simple Network Paging Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Network Paging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TAP",
+   "aliases": [
+    "Telocator Alphanumeric Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Telocator Alphanumeric Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WAP",
+   "aliases": [
+    "Wireless Application Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Wireless Application Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WSP",
+   "aliases": [
+    "Wireless Session Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wireless Session Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Motorola FLEX",
+   "aliases": [
+    "FLEX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Motorola FLEX (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "UNIStim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNIStim (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ID-MM7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ID-MM7 (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RANAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RANAP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RNSAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RNSAP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "BSSGP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BSSGP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SNDCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SNDCP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "GTP",
+   "aliases": [
+    "GPRS Tunnelling Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "GPRS Tunnelling Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "M3UA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M3UA (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IF-MAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IF-MAP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "iWARP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IWARP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Independent Computing Architecture",
+   "aliases": [
+    "ICA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Independent Computing Architecture (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "VNC",
+   "aliases": [
+    "RFB",
+    "Remote Framebuffer"
+   ],
+   "judge": "leak",
+   "evidence": "RFB (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Syslog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Syslog (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RELP",
+   "aliases": [
+    "Reliable Event Logging Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Reliable Event Logging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WAIS",
+   "aliases": [
+    "Wide Area Information Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wide Area Information Server (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Tor",
+   "aliases": [
+    "The Onion Router"
+   ],
+   "judge": "leak",
+   "evidence": "Tor (network) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Telehash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telehash (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TURN",
+   "aliases": [
+    "Traversal Using Relays around NAT"
+   ],
+   "judge": "leak",
+   "evidence": "Traversal Using Relays around NAT (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TransferJet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TransferJet (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Z-Wave (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bluetooth (refs/wikipedia-lists/Lists_of_network_protocols.links.txt (registry lines))"
+  },
+  {
+   "name": "U2F",
+   "aliases": [
+    "Universal 2nd Factor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Universal 2nd Factor (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "USB/IP",
+   "aliases": [
+    "usbip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  usbip_protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "ARCnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  arcnet protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "CAIF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  caif protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "Phonet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  phonet_protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "RxRPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  rxrpc protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "TIPC",
+   "aliases": [
+    "Transparent Inter-Process Communication"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  tipc protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "J1939",
+   "aliases": [
+    "SAE J1939"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  j1939 protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "DCBX",
+   "aliases": [
+    "Data Center Bridging Exchange"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  dcbx protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "Network Lock Manager",
+   "aliases": [
+    "NLM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4  nlm protocol (kernel (head nouns: protocol))"
+  },
+  {
+   "name": "Microsoft RPC",
+   "aliases": [
+    "MSRPC",
+    "MS-RPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft RPC (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DCE/RPC",
+   "aliases": [
+    "DCE RPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DCE/RPC (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MATIP",
+   "aliases": [
+    "Mapping of Airline Traffic over Internet Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mapping of Airline Traffic over Internet Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Network Voice Protocol",
+   "aliases": [
+    "NVP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Network Voice Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Host Monitoring Protocol",
+   "aliases": [
+    "HMP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Host Monitoring Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Internet Stream Protocol",
+   "aliases": [
+    "ST-II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Stream Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IOTP",
+   "aliases": [
+    "Internet Open Trading Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Open Trading Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "iSNS",
+   "aliases": [
+    "Internet Storage Name Service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Storage Name Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "iFCP",
+   "aliases": [
+    "Internet Fibre Channel Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Fibre Channel Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IPDC",
+   "aliases": [
+    "Internet Protocol Device Control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Protocol Device Control (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "IPCP",
+   "aliases": [
+    "Internet Protocol Control Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Protocol Control Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "KIP",
+   "aliases": [
+    "Kinetics Internet Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kinetics Internet Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "LWAPP",
+   "aliases": [
+    "Lightweight Access Point Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lightweight Access Point Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "HNAP",
+   "aliases": [
+    "Home Network Administration Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Home Network Administration Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "EHS",
+   "aliases": [
+    "European Home Systems Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "European Home Systems Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "FINS",
+   "aliases": [
+    "Factory Interface Network Service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Factory Interface Network Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MNP",
+   "aliases": [
+    "Microcom Networking Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microcom Networking Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Multi-Drop Bus / Internal Communication Protocol",
+   "aliases": [
+    "MDB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multi-Drop Bus / Internal Communication Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "FIX",
+   "aliases": [
+    "Financial Information eXchange"
+   ],
+   "judge": "leak",
+   "evidence": "Financial Information eXchange (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DLSw",
+   "aliases": [
+    "Data-Link Switching"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data-Link Switching (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "CMIP",
+   "aliases": [
+    "Common Management Information Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Management Information Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DAP",
+   "aliases": [
+    "Directory Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Directory Access Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "COPS",
+   "aliases": [
+    "Common Open Policy Service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Open Policy Service (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DCC",
+   "aliases": [
+    "Direct Client-to-Client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Direct Client-to-Client (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DUNDi",
+   "aliases": [
+    "Distributed Universal Number Discovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Distributed Universal Number Discovery (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DTM",
+   "aliases": [
+    "Dynamic synchronous transfer mode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamic synchronous transfer mode (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "MTP",
+   "aliases": [
+    "Media Transfer Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Media Transfer Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "RJE",
+   "aliases": [
+    "Remote job entry"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Remote job entry (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "S-MAC",
+   "aliases": [
+    "Sensor Media Access Control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sensor Media Access Control (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SSI",
+   "aliases": [
+    "Simple Sensor Interface protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Sensor Interface protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SGMP",
+   "aliases": [
+    "Simple Gateway Monitoring Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Gateway Monitoring Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SLPP",
+   "aliases": [
+    "Simple Loop Prevention Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Loop Prevention Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SPICE",
+   "aliases": [
+    "Simple Protocol for Independent Computing Environments"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Protocol for Independent Computing Environments (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SDP",
+   "aliases": [
+    "Sockets Direct Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sockets Direct Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SRP",
+   "aliases": [
+    "Spatial Reuse Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spatial Reuse Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SCPS",
+   "aliases": [
+    "Space Communications Protocol Specifications"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Space Communications Protocol Specifications (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SCHC",
+   "aliases": [
+    "Static Context Header Compression"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Static Context Header Compression (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "TSP",
+   "aliases": [
+    "Tunnel Setup Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tunnel Setup Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "UniPro",
+   "aliases": [
+    "UniPro protocol stack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UniPro (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "UDLD",
+   "aliases": [
+    "Unidirectional Link Detection"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unidirectional Link Detection (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "WCCP",
+   "aliases": [
+    "Web Cache Communication Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Web Cache Communication Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ACME",
+   "aliases": [
+    "Automatic Certificate Management Environment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Automatic Certificate Management Environment (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "ONVIF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ONVIF (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "DCCA",
+   "aliases": [
+    "Diameter Credit-Control Application"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Diameter Credit-Control Application (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Proximity-1 Space Link Protocol",
+   "aliases": [
+    "Proximity-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Proximity-1 Space Link Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "Photuris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Photuris (protocol) (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "SNMP",
+   "aliases": [
+    "Simple Network Management Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "Net-SNMP (Wikipedia Category:Network protocols (article titles))"
+  },
+  {
+   "name": "JXTA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JXTA (Wikipedia Category:Network protocols (article titles))"
+  }
+ ]
+}

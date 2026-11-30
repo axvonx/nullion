@@ -1,0 +1,579 @@
+{
+ "subkinds": [
+  {
+   "name": "relational servers",
+   "answers": [
+    {
+     "name": "PostgreSQL",
+     "aliases": [
+      "Postgres",
+      "postgresql"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MySQL",
+     "aliases": [
+      "My SQL",
+      "mysql server"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Oracle Database",
+     "aliases": [
+      "Oracle",
+      "Oracle DB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft SQL Server",
+     "aliases": [
+      "MSSQL",
+      "SQL Server"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MariaDB",
+     "aliases": [
+      "Maria DB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Firebird",
+     "aliases": [
+      "Firebird SQL",
+      "InterBase"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CockroachDB",
+     "aliases": [
+      "Cockroach",
+      "Cockroach DB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Db2",
+     "aliases": [
+      "DB2",
+      "Db2 LUW"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Informix",
+     "aliases": [
+      "Informix"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TiDB",
+     "aliases": [
+      "TiDB Database"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Amazon Aurora",
+     "aliases": [
+      "Aurora",
+      "AWS Aurora"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "POSTGRES",
+     "aliases": [
+      "Berkeley POSTGRES",
+      "Postgres95"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ingres",
+     "aliases": [
+      "INGRES",
+      "Ingres DBMS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System R",
+     "aliases": [
+      "IBM System R",
+      "SystemR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Oracle Rdb",
+     "aliases": [
+      "DEC Rdb",
+      "Rdb/VMS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Postgres-XL",
+     "aliases": [
+      "PostgresXL",
+      "Postgres XL"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Relational database management systems",
+     "why": "lists relational DBMS products by name"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_relational_database_management_systems.json",
+     "why": "tabulated relational DBMS comparison"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_relational_database_management_systems.json",
+     "why": "enumerated relational DBMS list"
+    }
+   ]
+  },
+  {
+   "name": "embedded libraries",
+   "answers": [
+    {
+     "name": "SQLite",
+     "aliases": [
+      "sqlite3",
+      "SQLite DB"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "H2",
+     "aliases": [
+      "H2 Database",
+      "H2 DB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DuckDB",
+     "aliases": [
+      "Duck DB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HSQLDB",
+     "aliases": [
+      "HyperSQL",
+      "Hsql DB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apache Derby",
+     "aliases": [
+      "Derby",
+      "IBM Derby"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Berkeley DB",
+     "aliases": [
+      "BerkeleyDB",
+      "Berkeley Database"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Realm",
+     "aliases": [
+      "Realm Database",
+      "Realm DB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Oracle TimesTen",
+     "aliases": [
+      "TimesTen",
+      "TimesTen In-Memory Database"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Database management systems",
+     "why": "general DBMS category including embedded systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_relational_database_management_systems.json",
+     "why": "lists embedded engines such as SQLite and H2"
+    }
+   ]
+  },
+  {
+   "name": "analytical and MPP engines",
+   "answers": [
+    {
+     "name": "Snowflake",
+     "aliases": [
+      "Snowflake DB",
+      "Snowflake Data Cloud"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ClickHouse",
+     "aliases": [
+      "Click House",
+      "ClickHouse DB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vertica",
+     "aliases": [
+      "HP Vertica",
+      "Vertica DB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google BigQuery",
+     "aliases": [
+      "BigQuery",
+      "Big Query"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Amazon Redshift",
+     "aliases": [
+      "Redshift",
+      "AWS Redshift"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Greenplum",
+     "aliases": [
+      "Greenplum Database",
+      "Pivotal Greenplum"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ocient",
+     "aliases": [
+      "Ocient Hyperscale",
+      "Ocient DB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apache Druid",
+     "aliases": [
+      "Druid",
+      "Apache Druid DB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apache Pinot",
+     "aliases": [
+      "Pinot",
+      "Apache Pinot DB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MonetDB",
+     "aliases": [
+      "Monet DB",
+      "MonetDB Database"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Column-oriented DBMS",
+     "why": "column-store and analytical DBMS articles"
+    },
+    {
+     "kind": "github",
+     "ref": "apache/superset",
+     "path": "superset/db_engine_specs",
+     "why": "per-engine specs for analytical databases"
+    }
+   ]
+  },
+  {
+   "name": "non-relational stores",
+   "answers": [
+    {
+     "name": "MongoDB",
+     "aliases": [
+      "Mongo",
+      "Mongo DB"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Redis",
+     "aliases": [
+      "Remote Dictionary Server",
+      "Redis DB"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Apache Cassandra",
+     "aliases": [
+      "Cassandra",
+      "Cassandra DB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Neo4j",
+     "aliases": [
+      "Neo4J",
+      "Neo4j DB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Amazon DynamoDB",
+     "aliases": [
+      "DynamoDB",
+      "Dynamo DB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apache HBase",
+     "aliases": [
+      "HBase",
+      "Hadoop HBase"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Couchbase",
+     "aliases": [
+      "Couchbase Server",
+      "Couch Base"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ArangoDB",
+     "aliases": [
+      "Arango DB",
+      "Arango"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "InfluxDB",
+     "aliases": [
+      "Influx DB",
+      "Influx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Amazon Neptune",
+     "aliases": [
+      "Neptune",
+      "AWS Neptune"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apache CouchDB",
+     "aliases": [
+      "CouchDB",
+      "Couch DB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Riak",
+     "aliases": [
+      "Riak KV",
+      "Basho Riak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM IMS",
+     "aliases": [
+      "IMS",
+      "Information Management System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Adabas",
+     "aliases": [
+      "ADABAS",
+      "Software AG Adabas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Datomic",
+     "aliases": [
+      "Datomic DB",
+      "Datomic Database"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FoundationDB",
+     "aliases": [
+      "Foundation DB",
+      "Apple FoundationDB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "InterSystems IRIS",
+     "aliases": [
+      "IRIS",
+      "Caché"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tarantool",
+     "aliases": [
+      "Tarantool DB",
+      "Tarantool Database"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:NoSQL",
+     "why": "NoSQL database system articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graph databases",
+     "why": "graph database products"
+    }
+   ]
+  },
+  {
+   "name": "desktop and spreadsheet data tools",
+   "answers": [
+    {
+     "name": "Microsoft Excel",
+     "aliases": [
+      "Excel",
+      "MS Excel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft Access",
+     "aliases": [
+      "MS Access",
+      "Access"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FileMaker",
+     "aliases": [
+      "FileMaker Pro",
+      "Claris FileMaker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Sheets",
+     "aliases": [
+      "Sheets",
+      "Google Spreadsheets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LibreOffice Base",
+     "aliases": [
+      "Base",
+      "OpenOffice Base"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dBASE",
+     "aliases": [
+      "dBase",
+      "dBASE IV"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Paradox",
+     "aliases": [
+      "Borland Paradox",
+      "Paradox DB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lotus Approach",
+     "aliases": [
+      "Approach",
+      "Lotus Approach DB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "R:Base",
+     "aliases": [
+      "RBase",
+      "R Base"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Spreadsheet software",
+     "why": "spreadsheet products that act as data tools"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_relational_database_management_systems.json",
+     "why": "lists desktop DBMS products such as Access and FileMaker"
+    }
+   ]
+  }
+ ]
+}

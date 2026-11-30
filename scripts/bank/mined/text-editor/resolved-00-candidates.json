@@ -1,0 +1,208 @@
+{
+ "text-editor": [
+  {
+   "name": "GNU Emacs",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Core Emacs family editor"
+  },
+  {
+   "name": "ex",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named vi-family mode, own program name"
+  },
+  {
+   "name": "Sublime Text",
+   "aliases": [
+    "linux-sublime-text4",
+    "linux-sublime3"
+   ],
+   "judge": "off-by-one",
+   "why": "Major code editor, port dirs fold"
+  },
+  {
+   "name": "nano",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Standard modeless terminal editor"
+  },
+  {
+   "name": "Brackets",
+   "aliases": [
+    "Brackets (text editor)"
+   ],
+   "judge": "leak",
+   "why": "Web code editor, disambiguator folds"
+  },
+  {
+   "name": "The SemWare Editor",
+   "aliases": [
+    "TSE"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical DOS text editor"
+  },
+  {
+   "name": "EDT (Univac)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical mainframe text editor"
+  },
+  {
+   "name": "E (PC DOS)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical PC DOS full-screen editor"
+  },
+  {
+   "name": "ED (CP/M)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical CP/M line editor"
+  },
+  {
+   "name": "QUED/M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical multi-user text editor"
+  },
+  {
+   "name": "KEDIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical IBM VM editor"
+  },
+  {
+   "name": "mcedit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Midnight Commander terminal editor"
+  },
+  {
+   "name": "GoMate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ports-listed text editor"
+  },
+  {
+   "name": "Aewan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ports-listed text editor"
+  },
+  {
+   "name": "MINCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Emacs-style CP/M editor"
+  },
+  {
+   "name": "MoonEdit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed text editor"
+  },
+  {
+   "name": "Extensible Versatile Editor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed text editor"
+  },
+  {
+   "name": "WinEdt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows GUI text editor"
+  },
+  {
+   "name": "TED Notepad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows text editor, listed"
+  },
+  {
+   "name": "Source Program Maintenance Online II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical mainframe source editor"
+  },
+  {
+   "name": "bvi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Binary-mode vi-family editor"
+  },
+  {
+   "name": "aee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ports-listed terminal text editor"
+  },
+  {
+   "name": "Tex-Edit Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mac text editor, membership unclear"
+  },
+  {
+   "name": "Xeditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed editor, little evidence"
+  },
+  {
+   "name": "Cream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Vim-based distribution, maybe config"
+  },
+  {
+   "name": "CPEditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear editor, ports dir only"
+  },
+  {
+   "name": "Red",
+   "aliases": [
+    "Red (text editor)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed editor, unclear scope"
+  },
+  {
+   "name": "Xerlin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed editor, obscure"
+  },
+  {
+   "name": "Jedit X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possible jEdit variant, unverified"
+  },
+  {
+   "name": "e93",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ports dir only, unclear"
+  },
+  {
+   "name": "ecrire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ports dir only, unclear"
+  }
+ ]
+}

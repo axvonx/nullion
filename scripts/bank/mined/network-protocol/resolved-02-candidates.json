@@ -1,0 +1,240 @@
+{
+ "network-protocol": [
+  {
+   "name": "MOR",
+   "aliases": [
+    "Multipath On-demand Routing"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MANET routing protocol, category-listed"
+  },
+  {
+   "name": "VRR",
+   "aliases": [
+    "Vehicular Reactive Routing protocol"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Vehicular MANET routing protocol, category-listed"
+  },
+  {
+   "name": "BIER",
+   "aliases": [
+    "Bit Index Explicit Replication"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 8279 multicast forwarding protocol"
+  },
+  {
+   "name": "GFP",
+   "aliases": [
+    "Generic Framing Procedure"
+   ],
+   "judge": "heisenbug",
+   "why": "ITU-T G.7041 framing protocol"
+  },
+  {
+   "name": "APRS",
+   "aliases": [
+    "Automatic Packet Reporting System"
+   ],
+   "judge": "heisenbug",
+   "why": "Amateur radio packet protocol, documented spec"
+  },
+  {
+   "name": "ACN",
+   "aliases": [
+    "Architecture for Control Networks"
+   ],
+   "judge": "heisenbug",
+   "why": "ANSI E1.17 control networking protocol"
+  },
+  {
+   "name": "EGD",
+   "aliases": [
+    "Ethernet Global Data"
+   ],
+   "judge": "heisenbug",
+   "why": "Vendor industrial Ethernet protocol"
+  },
+  {
+   "name": "ELMI",
+   "aliases": [
+    "Ethernet Local Management Interface"
+   ],
+   "judge": "heisenbug",
+   "why": "MEF Ethernet management protocol"
+  },
+  {
+   "name": "FTAM",
+   "aliases": [
+    "File Transfer, Access and Management"
+   ],
+   "judge": "heisenbug",
+   "why": "ISO 8571 OSI file access protocol"
+  },
+  {
+   "name": "COSEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IEC 62056 metering application protocol"
+  },
+  {
+   "name": "EDHOC",
+   "aliases": [
+    "Ephemeral Diffie-Hellman Over COSE"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 9528 key-exchange protocol"
+  },
+  {
+   "name": "DECT",
+   "aliases": [
+    "Digital Enhanced Cordless Telecommunications"
+   ],
+   "judge": "heisenbug",
+   "why": "ETSI cordless telephony air protocol"
+  },
+  {
+   "name": "Bundle Protocol",
+   "aliases": [
+    "BPv6",
+    "BPv7"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DTN protocol, RFC 9171; no line"
+  },
+  {
+   "name": "TCP",
+   "aliases": [],
+   "judge": "race",
+   "why": "RFC 793 transport protocol; no line"
+  },
+  {
+   "name": "BACnet",
+   "aliases": [],
+   "judge": "race",
+   "why": "ASHRAE/ISO building automation protocol"
+  },
+  {
+   "name": "Interlaken",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chip interconnect protocol specification"
+  },
+  {
+   "name": "Cisco Discovery Protocol",
+   "aliases": [
+    "CDP"
+   ],
+   "judge": "race",
+   "why": "Cisco vendor link-discovery protocol"
+  },
+  {
+   "name": "BFCP",
+   "aliases": [
+    "Binary Floor Control Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 8855 floor control protocol"
+  },
+  {
+   "name": "BJNP",
+   "aliases": [
+    "Bubble Jet Network Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "Canon network printing protocol"
+  },
+  {
+   "name": "AOE",
+   "aliases": [
+    "ATA over Ethernet"
+   ],
+   "judge": "heisenbug",
+   "why": "Coraid ATA-over-Ethernet protocol spec"
+  },
+  {
+   "name": "AgentX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RFC 2741 SNMP subagent protocol"
+  },
+  {
+   "name": "AMT",
+   "aliases": [
+    "Automatic Multicast Tunneling"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 7450 multicast tunneling protocol"
+  },
+  {
+   "name": "ANCP",
+   "aliases": [
+    "Access Node Control Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 6320 access node control"
+  },
+  {
+   "name": "ASAP",
+   "aliases": [
+    "Aggregate Server Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 5352 server access protocol"
+  },
+  {
+   "name": "ENRP",
+   "aliases": [
+    "Endpoint Name Resolution Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 5353 name resolution protocol"
+  },
+  {
+   "name": "DPNSS",
+   "aliases": [
+    "Digital Private Network Signalling System"
+   ],
+   "judge": "heisenbug",
+   "why": "ETSI private telephony signalling protocol"
+  },
+  {
+   "name": "FLIP",
+   "aliases": [
+    "Fast Local Internet Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "Amoeba historic network protocol"
+  },
+  {
+   "name": "GUE",
+   "aliases": [
+    "Generic UDP Encapsulation"
+   ],
+   "judge": "heisenbug",
+   "why": "IETF Generic UDP Encapsulation protocol"
+  },
+  {
+   "name": "GVCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AIA GigE Vision control protocol"
+  },
+  {
+   "name": "GVSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AIA GigE Vision stream protocol"
+  },
+  {
+   "name": "hpfeeds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Honeynet feed distribution protocol"
+  }
+ ]
+}

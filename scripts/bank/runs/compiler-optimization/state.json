@@ -1,0 +1,113 @@
+{
+ "id": "compiler-optimization",
+ "stages": {
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T15:55:43+00:00",
+   "seconds": 4,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:55:47+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T15:55:47+00:00",
+   "seconds": 42,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:56:29+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T15:56:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:56:29+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T15:56:29+00:00",
+   "seconds": 16,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:56:45+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T15:56:45+00:00",
+   "seconds": 22,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:57:07+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T15:57:07+00:00",
+   "seconds": 15,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:57:23+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T15:57:23+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:57:23+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T15:57:23+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "567a81a",
+   "finished": "2026-11-30T15:57:23+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 33, pass B kept 33 of 469 harvested lines"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "47/106 answers have an article (10 found now) (44%); score.py looks up the rest itself"
+  },
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "38/60 -> 44/60 probe answers playable; misses: Algebraic simplification, Morel-Renvoise partial redundancy elimination, Superlocal value numbering, Branch chaining, Tail merging, Loop skewing, Loop reversal, Strip mining, Linear function test replacement, Interprocedural constant propagation, Link-time inlining, Procedure cloning"
+  },
+  "precision (added answers)": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "10/10 sampled additions are members"
+  }
+ },
+ "warnings": [],
+ "harvest": {
+  "batches": 1,
+  "lines": 469,
+  "summary": "compiler-optimization: 462 mined lines from 7 sources -> 1 batches in scripts/bank/mined/compiler-optimization"
+ },
+ "filter": [
+  "batch-00.a: 33 kept (96 batch lines already in the bank)",
+  "batch-00.b: 33 kept (96 batch lines already in the bank)"
+ ],
+ "compare": "compiler-optimization: 27 agreed, 11 disputed (29%) across 1 batches",
+ "escalate": "11 disputes in 1 calls -> 10 kept (3 low-confidence -> Inbox), 1 dropped",
+ "samename": "14 look-alike pairs asked; 2 lines took new aliases, 0 candidates joined",
+ "inbox_dropped": [
+  "Automatic vectorization (suggested: npe)",
+  "Loop inversion (suggested: leak)",
+  "Bounds-checking elimination (suggested: race)"
+ ],
+ "merge": "90 tiered answers, 21 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 6 proposals",
+ "links": "47/106 answers have an article (10 found now)",
+ "search": "compiler-optimization: 106 answers, 0 asked, 0 stale dropped"
+}

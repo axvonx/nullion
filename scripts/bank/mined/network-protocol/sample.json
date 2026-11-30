@@ -1,124 +1,64 @@
 [
  {
-  "name": "ES-IS",
+  "name": "Service Location Protocol",
+  "aliases": [
+   "SLP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Backhaul Adaptation Protocol",
+  "aliases": [
+   "BAP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DRDA",
+  "aliases": [
+   "Distributed Relational Database Architecture"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CAIF",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "BACnet",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "AMQP",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "HTTP/3",
+  "name": "S-MAC",
   "aliases": [
-   "HTTP3",
-   "HTTP version 3"
+   "Sensor Media Access Control"
   ],
-  "tier": "Null pointer exception"
+  "tier": "Heisenbug"
  },
  {
-  "name": "High-Speed SECS Message Service",
-  "aliases": [
-   "HSMS"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "POP3",
-  "aliases": [
-   "Post Office Protocol",
-   "POP"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "Telnet",
-  "aliases": [
-   "telnet protocol"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "Daytime",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "gRPC",
-  "aliases": [
-   "Google RPC"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "FTAM",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "TCP",
-  "aliases": [
-   "Transmission Control Protocol"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "IEEE 802.15.4",
-  "aliases": [
-   "802.15.4"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "EIGRP",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "AFP",
-  "aliases": [
-   "Apple Filing Protocol"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "Diameter",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "9P",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "AYIYA",
+  "name": "IEEE 1722",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "GIOP",
-  "aliases": [
-   "General Inter-ORB Protocol"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "EtherNet/IP",
-  "aliases": [
-   "ENIP"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "eDonkey",
+  "name": "WebTorrent",
   "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Needham–Schroeder protocol",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EGP",
+  "aliases": [
+   "Exterior Gateway Protocol"
+  ],
   "tier": "Memory leak"
+ },
+ {
+  "name": "VRR",
+  "aliases": [
+   "Vehicular Reactive Routing protocol"
+  ],
+  "tier": "Heisenbug"
  }
 ]

@@ -1,0 +1,543 @@
+[
+ {
+  "name": "null pointer dereference",
+  "aliases": [
+   "null pointer",
+   "null deref",
+   "null dereference",
+   "NPE"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "common"
+ },
+ {
+  "name": "memory leak",
+  "aliases": [
+   "leak",
+   "heap leak"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "common"
+ },
+ {
+  "name": "use-after-free",
+  "aliases": [
+   "use after free",
+   "UAF"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "common"
+ },
+ {
+  "name": "buffer overflow",
+  "aliases": [
+   "buffer overrun",
+   "overrun"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "common"
+ },
+ {
+  "name": "stack overflow",
+  "aliases": [
+   "stack exhaustion",
+   "stack overrun"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "common"
+ },
+ {
+  "name": "segfault",
+  "aliases": [
+   "seg fault",
+   "segmentation fault"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "common"
+ },
+ {
+  "name": "double free",
+  "aliases": [
+   "double-free",
+   "double free bug"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "mid"
+ },
+ {
+  "name": "dangling pointer",
+  "aliases": [
+   "dangling reference",
+   "stale pointer"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "mid"
+ },
+ {
+  "name": "buffer over-read",
+  "aliases": [
+   "over-read",
+   "out-of-bounds read"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "mid"
+ },
+ {
+  "name": "uninitialized memory read",
+  "aliases": [
+   "uninitialised read",
+   "uninit read"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "mid"
+ },
+ {
+  "name": "memory corruption",
+  "aliases": [
+   "heap corruption",
+   "corruption"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "mid"
+ },
+ {
+  "name": "heap overflow",
+  "aliases": [
+   "heap overrun",
+   "heap buffer overflow"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "mid"
+ },
+ {
+  "name": "out-of-bounds write",
+  "aliases": [
+   "OOB write",
+   "out-of-bounds store"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "mid"
+ },
+ {
+  "name": "wild pointer",
+  "aliases": [
+   "wild pointer bug",
+   "wild pointer dereference"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "deep"
+ },
+ {
+  "name": "type confusion",
+  "aliases": [
+   "type confusion bug",
+   "type-confusion"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "deep"
+ },
+ {
+  "name": "use-after-return",
+  "aliases": [
+   "stack use-after-return",
+   "use after return"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "deep"
+ },
+ {
+  "name": "use-after-scope",
+  "aliases": [
+   "use after scope",
+   "stack use-after-scope"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "deep"
+ },
+ {
+  "name": "uninitialized pointer",
+  "aliases": [
+   "uninit pointer",
+   "uninitialised pointer"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "deep"
+ },
+ {
+  "name": "off-by-one",
+  "aliases": [
+   "off by one",
+   "OBO",
+   "off-by-1"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "common"
+ },
+ {
+  "name": "integer overflow",
+  "aliases": [
+   "int overflow",
+   "wraparound"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "common"
+ },
+ {
+  "name": "Y2K",
+  "aliases": [
+   "Y2K bug",
+   "Year 2000 problem",
+   "millennium bug"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "common"
+ },
+ {
+  "name": "division by zero",
+  "aliases": [
+   "divide by zero",
+   "div by zero",
+   "zero division"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "common"
+ },
+ {
+  "name": "Y2038",
+  "aliases": [
+   "Y2038 problem",
+   "Year 2038 problem",
+   "Unix 2038"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "mid"
+ },
+ {
+  "name": "bit flip",
+  "aliases": [
+   "bit-flip",
+   "bit rot"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "mid"
+ },
+ {
+  "name": "integer underflow",
+  "aliases": [
+   "int underflow",
+   "unsigned underflow"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "mid"
+ },
+ {
+  "name": "integer truncation",
+  "aliases": [
+   "int truncation",
+   "truncation bug"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "mid"
+ },
+ {
+  "name": "catastrophic cancellation",
+  "aliases": [
+   "cancellation",
+   "precision loss"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "mid"
+ },
+ {
+  "name": "sign extension error",
+  "aliases": [
+   "sign extension bug",
+   "sign extension"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "mid"
+ },
+ {
+  "name": "sign extension defect",
+  "aliases": [
+   "sign-extension defect",
+   "signedness error"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "deep"
+ },
+ {
+  "name": "infinite loop",
+  "aliases": [
+   "endless loop",
+   "infinite loop bug",
+   "loop forever"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "common"
+ },
+ {
+  "name": "logic error",
+  "aliases": [
+   "logic bug",
+   "logic defect"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "common"
+ },
+ {
+  "name": "fencepost error",
+  "aliases": [
+   "fence-post error",
+   "fencepost"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "mid"
+ },
+ {
+  "name": "moth",
+  "aliases": [
+   "first bug",
+   "Harvard moth"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "mid"
+ },
+ {
+  "name": "boundary condition error",
+  "aliases": [
+   "boundary bug",
+   "edge case bug"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "mid"
+ },
+ {
+  "name": "Bohrbug",
+  "aliases": [
+   "Bohr bug",
+   "Bohr"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "deep"
+ },
+ {
+  "name": "Mandelbug",
+  "aliases": [
+   "Mandel bug",
+   "Mandelbug defect"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "deep"
+ },
+ {
+  "name": "Schrödinbug",
+  "aliases": [
+   "Schrodinbug",
+   "Schrödinger bug"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "deep"
+ },
+ {
+  "name": "Hindenbug",
+  "aliases": [
+   "Hindenburg bug",
+   "Hindenburg"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "deep"
+ },
+ {
+  "name": "race condition",
+  "aliases": [
+   "race",
+   "data race",
+   "race bug"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "common"
+ },
+ {
+  "name": "deadlock",
+  "aliases": [
+   "dead lock",
+   "deadly embrace"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "common"
+ },
+ {
+  "name": "livelock",
+  "aliases": [
+   "live lock",
+   "livelock bug"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "mid"
+ },
+ {
+  "name": "starvation",
+  "aliases": [
+   "thread starvation",
+   "lock starvation"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "mid"
+ },
+ {
+  "name": "priority inversion",
+  "aliases": [
+   "priority-inversion",
+   "inversion"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "mid"
+ },
+ {
+  "name": "lost update",
+  "aliases": [
+   "lost write",
+   "lost update bug"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "mid"
+ },
+ {
+  "name": "ABA problem",
+  "aliases": [
+   "ABA",
+   "ABA bug"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "TOCTOU",
+  "aliases": [
+   "time of check time of use",
+   "time-of-check to time-of-use",
+   "TOCTTOU"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "torn write",
+  "aliases": [
+   "torn read",
+   "torn write bug"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "false sharing",
+  "aliases": [
+   "false-sharing",
+   "cache line false sharing"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "lock convoy",
+  "aliases": [
+   "convoy",
+   "lock convoying"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "memory ordering bug",
+  "aliases": [
+   "reordering bug",
+   "memory reordering bug"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "lost wakeup",
+  "aliases": [
+   "missed wakeup",
+   "missed signal"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "double fetch",
+  "aliases": [
+   "double-fetch",
+   "double fetch bug"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "double-checked locking",
+  "aliases": [
+   "DCL",
+   "double checked locking bug"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "lock-order inversion",
+  "aliases": [
+   "lock order inversion",
+   "lock ordering violation"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "double unlock",
+  "aliases": [
+   "double-unlock",
+   "unlock twice"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "reentrancy bug",
+  "aliases": [
+   "re-entrancy bug",
+   "non-reentrant"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "deep"
+ },
+ {
+  "name": "heisenbug",
+  "aliases": [
+   "Heisen bug",
+   "heisen-bug",
+   "Heisenberg bug"
+  ],
+  "sub_kind": "heisenbug",
+  "depth": "mid"
+ },
+ {
+  "name": "probe effect",
+  "aliases": [
+   "probe-effect",
+   "observation effect"
+  ],
+  "sub_kind": "heisenbug",
+  "depth": "deep"
+ },
+ {
+  "name": "observer effect",
+  "aliases": [
+   "observer-effect bug",
+   "observation-induced bug"
+  ],
+  "sub_kind": "heisenbug",
+  "depth": "deep"
+ }
+]

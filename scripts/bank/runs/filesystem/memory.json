@@ -1,0 +1,603 @@
+{
+ "subkinds": [
+  {
+   "name": "on-disk general-purpose",
+   "answers": [
+    {
+     "name": "ext4",
+     "aliases": [
+      "Fourth Extended",
+      "extfs4"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FAT",
+     "aliases": [
+      "FAT32",
+      "FAT16",
+      "File Allocation Table"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "NTFS",
+     "aliases": [
+      "New Technology File System"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HFS+",
+     "aliases": [
+      "HFS Plus",
+      "Mac OS Extended"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "UFS",
+     "aliases": [
+      "Unix File System",
+      "FFS",
+      "Fast File System"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "XFS",
+     "aliases": [
+      "SGI XFS",
+      "X File System"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Btrfs",
+     "aliases": [
+      "B-tree File System",
+      "Butter FS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ZFS",
+     "aliases": [
+      "Zettabyte File System",
+      "OpenZFS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "APFS",
+     "aliases": [
+      "Apple File System"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JFS",
+     "aliases": [
+      "Journaled File System",
+      "JFS2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ext2",
+     "aliases": [
+      "Second Extended",
+      "extfs2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ext3",
+     "aliases": [
+      "Third Extended",
+      "extfs3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ReiserFS",
+     "aliases": [
+      "Reiser File System",
+      "Reiser3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "exFAT",
+     "aliases": [
+      "Extended FAT",
+      "FAT64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UDF",
+     "aliases": [
+      "Universal Disk Format",
+      "Universal Disc Format"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HFS",
+     "aliases": [
+      "Hierarchical File System",
+      "Mac HFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bcachefs",
+     "aliases": [
+      "B-cache File System",
+      "bcache fs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HAMMER",
+     "aliases": [
+      "HAMMER FS",
+      "DragonFly HAMMER"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HAMMER2",
+     "aliases": [
+      "HAMMER2 FS",
+      "DragonFly HAMMER2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AdvFS",
+     "aliases": [
+      "Advanced File System",
+      "Tru64 AdvFS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VxFS",
+     "aliases": [
+      "Veritas File System",
+      "Veritas VxFS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reiser4",
+     "aliases": [
+      "ReiserFS v4",
+      "Reiser 4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NILFS2",
+     "aliases": [
+      "NILFS",
+      "New Implementation of a Log-structured File System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tux3",
+     "aliases": [
+      "TUX3 FS",
+      "Tux3 file system"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "zonefs",
+     "aliases": [
+      "zone FS",
+      "Zoned Storage FS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Disk file systems",
+     "why": "Wikipedia category of disk-based file system implementations"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_file_systems.json",
+     "why": "Wikipedia comparison table of file system implementations"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/fs",
+     "why": "Linux kernel fs directory listing every in-tree on-disk implementation"
+    }
+   ]
+  },
+  {
+   "name": "flash and embedded",
+   "answers": [
+    {
+     "name": "JFFS2",
+     "aliases": [
+      "Journalling Flash File System 2",
+      "JFFS 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UBIFS",
+     "aliases": [
+      "Unsorted Block Image File System",
+      "UBI FS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "YAFFS",
+     "aliases": [
+      "Yet Another Flash File System",
+      "YAFFS2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "F2FS",
+     "aliases": [
+      "Flash-Friendly File System",
+      "Flash Friendly FS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LittleFS",
+     "aliases": [
+      "Little File System",
+      "littlefs"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Flash file systems",
+     "why": "Wikipedia category of flash-based file systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_systems.json",
+     "why": "Wikipedia list including flash and embedded file systems"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/fs",
+     "why": "Linux kernel fs directory containing jffs2, ubifs and f2fs"
+    }
+   ]
+  },
+  {
+   "name": "read-only and archive",
+   "answers": [
+    {
+     "name": "SquashFS",
+     "aliases": [
+      "Squash FS",
+      "squashfs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CramFS",
+     "aliases": [
+      "Compressed ROM File System",
+      "Compressed RAM FS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISO 9660",
+     "aliases": [
+      "ISO9660",
+      "ISOFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ROMFS",
+     "aliases": [
+      "ROM File System",
+      "romfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EROFS",
+     "aliases": [
+      "Enhanced Read-Only File System",
+      "erofs"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual file systems",
+     "why": "Wikipedia category covering read-only and image file systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_file_systems.json",
+     "why": "Comparison table listing read-only and archive file systems"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/fs",
+     "why": "Linux kernel fs directory with squashfs, cramfs, isofs and erofs"
+    }
+   ]
+  },
+  {
+   "name": "in-memory and pseudo",
+   "answers": [
+    {
+     "name": "tmpfs",
+     "aliases": [
+      "temporary file system",
+      "TMPFS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "procfs",
+     "aliases": [
+      "proc filesystem",
+      "/proc FS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "sysfs",
+     "aliases": [
+      "sys filesystem",
+      "SysFS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "devtmpfs",
+     "aliases": [
+      "device tmpfs",
+      "dev tmpfs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ramfs",
+     "aliases": [
+      "RAM file system",
+      "RAM FS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "configfs",
+     "aliases": [
+      "config FS",
+      "config filesystem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "spufs",
+     "aliases": [
+      "SPU file system",
+      "Cell SPU FS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "debugfs",
+     "aliases": [
+      "debug file system",
+      "debug FS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hugetlbfs",
+     "aliases": [
+      "huge TLB file system",
+      "hugetlb FS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "devpts",
+     "aliases": [
+      "device pseudo terminal FS",
+      "dev pts"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bpffs",
+     "aliases": [
+      "BPF file system",
+      "bpf fs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "securityfs",
+     "aliases": [
+      "security file system",
+      "security FS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pstore",
+     "aliases": [
+      "pstorefs",
+      "persistent storage FS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual file systems",
+     "why": "Wikipedia category of virtual and pseudo file systems"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux/fs",
+     "why": "Linux kernel fs directory containing proc, sysfs, configfs, debugfs and pstore"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_file_systems",
+     "why": "Wikipedia list covering in-memory and pseudo file systems"
+    }
+   ]
+  },
+  {
+   "name": "historic",
+   "answers": [
+    {
+     "name": "Minix FS",
+     "aliases": [
+      "MINIX file system",
+      "Minix filesystem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Amiga FFS",
+     "aliases": [
+      "AmigaFFS",
+      "Amiga Fast File System",
+      "AFFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Acorn ADFS",
+     "aliases": [
+      "Advanced Disc Filing System",
+      "ADFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MFS",
+     "aliases": [
+      "Macintosh File System",
+      "classic MFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xenix fs",
+     "aliases": [
+      "Xenix file system",
+      "XENIX FS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HPFS",
+     "aliases": [
+      "High Performance File System",
+      "OS/2 HPFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QNX6",
+     "aliases": [
+      "QNX6 FS",
+      "QNX6 file system"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System V file system",
+     "aliases": [
+      "SysV FS",
+      "sysv fs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LFS",
+     "aliases": [
+      "Log-structured File System",
+      "BSD LFS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Files-11",
+     "aliases": [
+      "ODS-2",
+      "VMS Files-11"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RT-11 file system",
+     "aliases": [
+      "RT11 FS",
+      "RT-11 FS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BFS",
+     "aliases": [
+      "Be File System",
+      "BeOS FS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Plan 9 kfs",
+     "aliases": [
+      "Plan 9 kernel file system",
+      "kfs"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Disk file systems",
+     "why": "Wikipedia category includes discontinued disk file systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_systems.json",
+     "why": "Wikipedia list of historic and discontinued file systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_file_systems",
+     "why": "Wikipedia list of file systems including historic implementations"
+    }
+   ]
+  }
+ ]
+}

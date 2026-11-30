@@ -41,5 +41,53 @@
  "context": [
   "compiler",
   "optimization"
- ]
+ ],
+ "wiki": [
+  "Category:Compiler optimizations"
+ ],
+ "main": {
+  "llvm/llvm-project/llvm/lib/Transforms/Utils": [
+   "llvm/llvm-project/llvm/lib/Transforms/Utils"
+  ],
+  "llvm/llvm-project/llvm/lib/Transforms/Scalar": [
+   "llvm/llvm-project/llvm/lib/Transforms/Scalar"
+  ],
+  "llvm/llvm-project/llvm/lib/Transforms/IPO": [
+   "llvm/llvm-project/llvm/lib/Transforms/IPO"
+  ],
+  "Compiler optimizations": [
+   "Category:Compiler optimizations"
+  ],
+  "llvm/llvm-project/llvm/lib/Transforms/Vectorize": [
+   "llvm/llvm-project/llvm/lib/Transforms/Vectorize"
+  ]
+ },
+ "covers": {
+  "local rewrites": [
+   "Category:Compiler optimizations"
+  ],
+  "redundancy elimination": [
+   "llvm/llvm-project/llvm/lib/Transforms/Scalar"
+  ],
+  "dead code removal": [
+   "llvm/llvm-project/llvm/lib/Transforms/Utils"
+  ],
+  "control-flow transformations": [
+   "llvm/llvm-project/llvm/lib/Transforms/IPO",
+   "llvm/llvm-project/llvm/lib/Transforms/InstCombine",
+   "llvm/llvm-project/llvm/lib/Transforms/Scalar",
+   "llvm/llvm-project/llvm/lib/Transforms/Utils",
+   "llvm/llvm-project/llvm/lib/Transforms/Vectorize",
+   "src/llvm"
+  ],
+  "loop transformations": [
+   "llvm/llvm-project/llvm/lib/Transforms/Scalar"
+  ],
+  "interprocedural transformations": [
+   "llvm/llvm-project/llvm/lib/Transforms/IPO"
+  ],
+  "memory and scheduling": [
+   "llvm/llvm-project/llvm/lib/Transforms/Vectorize"
+  ]
+ }
 }
