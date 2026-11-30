@@ -267,29 +267,92 @@ tftp-proxy
 tftpd
 ulog-helper
 ypxfr
+## source: refs/wikipedia-lists/List_of_Unix_daemons.links.txt (registry lines)
+Computer font
+Computer storage
+Cron
+Daemon (computing)
+Dynamic Host Configuration Protocol
+File Transfer Protocol
+File system
+Finger (protocol)
+HTTP
+ISBN (identifier)
+Inetd
+Init
+Job scheduler
+Kernel (operating system)
+Line Printer Daemon protocol
+List of POSIX commands
+Memory paging
+Network File System
+Network Information Service
+Network Time Protocol
+Operating system
+Portmap
+Secure Shell
+Sendmail
+Simple Mail Transfer Protocol
+Sun RPC
+Syslog
+Systemd
+Unix-like
+Virtual memory
+Web server
+X Font Server
+X Window System
+Xinetd
 ## source: src/freebsd (head nouns: daemon)
-     2  buf_daemon
      2  dq internal daemon
      2  internal daemon
+     2  buf_daemon
 ## source: kernel (head nouns: daemon)
-     8  userspace daemon
+    17  userspace daemon
+     9  user space daemon
+     9  space daemon
+     6  fuse daemon
+     5  monitoring daemon
      5  user-space daemon
-     3  monitoring daemon
+     4  routing daemon
+     4  kernel daemon
+     4  filesystem daemon
+     3  user level daemon
+     3  level daemon
+     3  sync daemon
+     3  mode daemon
+     3  user mode daemon
+     3  system daemon
+     3  sleeping system daemon
      3  dbus-activated daemon
      3  management daemon
-     3  user space daemon
-     3  space daemon
      3  watchdog daemon
+     2  IPVS_CMD_DEL_DAEMON
+     2  IPVS_CMD_GET_DAEMON
+     2  IPVS_CMD_NEW_DAEMON
+     2  IP_VS_SO_GET_DAEMON
+     2  IPVS_CMD_ATTR_DAEMON
+     2  mroute daemon
+     2  keying daemon
+     2  rpcbind daemon
+     2  upcall daemon
+     2  user daemon
+     2  audit daemon
+     2  ntp daemon
+     2  independent daemon
+     2  UBLK_F_PER_IO_DAEMON
+     2  network daemon
+     2  acls daemon
+     2  nilfs_cleanerd daemon
+     2  control daemon
+     2  ecryptfs_spawn_daemon
+     2  ecryptfs_exorcise_daemon
+     2  ecryptfs_daemon
+     2  ecryptfs daemon
      2  event_daemon
      2  o daemon
      2  klogd daemon
      2  tools daemon
-     2  routing daemon
      2  but daemon
-     2  user mode daemon
-     2  mode daemon
-     2  policy daemon
      2  userspace policy daemon
-     2  kernel daemon
-     2  filesystem daemon
+     2  policy daemon
      2  fuse filesystem daemon

@@ -21,5 +21,69 @@
  "context": [
   "daemon",
   "service"
- ]
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_Unix_daemons.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "freebsd/freebsd-src/usr.sbin": [
+   "freebsd/freebsd-src/usr.sbin"
+  ],
+  "List of Unix daemons": [
+   "refs/wikipedia-lists/List_of_Unix_daemons.links.txt"
+  ],
+  "freebsd/freebsd-src/libexec": [
+   "freebsd/freebsd-src/libexec"
+  ]
+ },
+ "covers": {
+  "init and service managers": [
+   "refs/wikipedia-lists/List_of_Unix_daemons.links.txt"
+  ],
+  "network services": [
+   "freebsd/freebsd-src/usr.sbin",
+   "refs/wikipedia-lists/List_of_Unix_daemons.links.txt"
+  ],
+  "mail": [
+   "freebsd/freebsd-src/libexec",
+   "refs/wikipedia-lists/List_of_Unix_daemons.links.txt"
+  ],
+  "scheduling": [
+   "refs/wikipedia-lists/List_of_Unix_daemons.links.txt"
+  ],
+  "logging and auditing": [
+   "refs/wikipedia-lists/List_of_Unix_daemons.links.txt"
+  ],
+  "hardware and devices": [
+   "freebsd/freebsd-src/usr.sbin"
+  ],
+  "printing": [
+   "refs/wikipedia-lists/List_of_Unix_daemons.links.txt"
+  ],
+  "desktop and IPC": [
+   "refs/wikipedia-lists/List_of_Unix_daemons.links.txt"
+  ],
+  "macOS": [
+   "freebsd/freebsd-src/libexec",
+   "freebsd/freebsd-src/usr.sbin",
+   "kernel",
+   "src/freebsd"
+  ],
+  "kernel daemons": [
+   "freebsd/freebsd-src/libexec",
+   "freebsd/freebsd-src/usr.sbin",
+   "kernel",
+   "src/freebsd"
+  ],
+  "servers run as daemons": [
+   "freebsd/freebsd-src/libexec",
+   "freebsd/freebsd-src/usr.sbin",
+   "kernel",
+   "src/freebsd"
+  ]
+ }
 }

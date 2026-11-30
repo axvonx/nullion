@@ -1,0 +1,563 @@
+{
+ "subkinds": [
+  {
+   "name": "general-purpose Unix-like",
+   "answers": [
+    {
+     "name": "Linux",
+     "aliases": [
+      "GNU/Linux",
+      "GNU Linux",
+      "Linux kernel"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Unix",
+     "aliases": [
+      "UNIX"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FreeBSD",
+     "aliases": [
+      "Free BSD",
+      "BSD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Solaris",
+     "aliases": [
+      "Sun Solaris",
+      "SunOS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "OpenBSD",
+     "aliases": [
+      "Open BSD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NetBSD",
+     "aliases": [
+      "Net BSD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AIX",
+     "aliases": [
+      "IBM AIX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HP-UX",
+     "aliases": [
+      "HPUX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "illumos",
+     "aliases": [
+      "Illumos OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xenix",
+     "aliases": [
+      "Microsoft Xenix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ultrix",
+     "aliases": [
+      "DEC Ultrix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "386BSD",
+     "aliases": [
+      "386 BSD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix variants",
+     "why": "Enumerates Unix-derived systems."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "Curated list of operating systems with families."
+    }
+   ]
+  },
+  {
+   "name": "desktop and personal",
+   "answers": [
+    {
+     "name": "Windows",
+     "aliases": [
+      "Microsoft Windows",
+      "MS Windows"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "macOS",
+     "aliases": [
+      "Mac OS X",
+      "OS X",
+      "Mac OS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MS-DOS",
+     "aliases": [
+      "MSDOS",
+      "DOS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Chrome OS",
+     "aliases": [
+      "ChromeOS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Haiku",
+     "aliases": [
+      "Haiku OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BeOS",
+     "aliases": [
+      "Be OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AmigaOS",
+     "aliases": [
+      "Amiga OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OS/2",
+     "aliases": [
+      "OS2",
+      "OS/2 Warp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CP/M",
+     "aliases": [
+      "CPM",
+      "Control Program for Microcomputers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NEXTSTEP",
+     "aliases": [
+      "NeXTSTEP",
+      "NeXT Step"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atari TOS",
+     "aliases": [
+      "TOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RISC OS",
+     "aliases": [
+      "RISCOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Classic Mac OS",
+     "aliases": [
+      "System 7",
+      "Mac OS 9"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Desktop operating systems",
+     "why": "Enumerates desktop and personal systems."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "Curated list including desktop systems."
+    }
+   ]
+  },
+  {
+   "name": "mobile",
+   "answers": [
+    {
+     "name": "Android",
+     "aliases": [
+      "Google Android"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iOS",
+     "aliases": [
+      "iPhone OS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Symbian",
+     "aliases": [
+      "Symbian OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "webOS",
+     "aliases": [
+      "Palm webOS",
+      "HP webOS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlackBerry OS",
+     "aliases": [
+      "BlackBerry",
+      "RIM OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Phone",
+     "aliases": [
+      "Windows Phone OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HarmonyOS",
+     "aliases": [
+      "Harmony OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tizen",
+     "aliases": [
+      "Samsung Tizen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fuchsia",
+     "aliases": [
+      "Google Fuchsia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Palm OS",
+     "aliases": [
+      "PalmOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KaiOS",
+     "aliases": [
+      "Kai OS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile operating systems",
+     "why": "Enumerates mobile operating systems."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "Curated list including mobile systems."
+    }
+   ]
+  },
+  {
+   "name": "mainframe and batch",
+   "answers": [
+    {
+     "name": "Multics",
+     "aliases": [
+      "MULTICS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OS/360",
+     "aliases": [
+      "OS 360",
+      "IBM OS/360"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VMS",
+     "aliases": [
+      "OpenVMS",
+      "VAX/VMS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "THE multiprogramming system",
+     "aliases": [
+      "THE system"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ITS",
+     "aliases": [
+      "Incompatible Timesharing System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atlas Supervisor",
+     "aliases": [
+      "Atlas supervisor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CTSS",
+     "aliases": [
+      "Compatible Time-Sharing System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RSTS/E",
+     "aliases": [
+      "RSTS E"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TOPS-20",
+     "aliases": [
+      "TOPS 20"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mainframe operating systems",
+     "why": "Enumerates mainframe operating systems."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "Curated list including historical batch systems."
+    }
+   ]
+  },
+  {
+   "name": "research and microkernel",
+   "answers": [
+    {
+     "name": "Plan 9",
+     "aliases": [
+      "Plan 9 from Bell Labs",
+      "Plan9"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Minix",
+     "aliases": [
+      "MINIX"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mach",
+     "aliases": [
+      "CMU Mach",
+      "GNU Mach"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GNU Hurd",
+     "aliases": [
+      "Hurd",
+      "GNU/Hurd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "seL4",
+     "aliases": [
+      "L4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Barrelfish",
+     "aliases": [
+      "Barrelfish OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Singularity",
+     "aliases": [
+      "Singularity OS",
+      "Microsoft Singularity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SPIN",
+     "aliases": [
+      "SPIN OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nemesis",
+     "aliases": [
+      "Nemesis OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Oberon",
+     "aliases": [
+      "Oberon System",
+      "Oberon OS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microkernels",
+     "why": "Enumerates microkernel and research kernels."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "Curated list including research systems."
+    }
+   ]
+  },
+  {
+   "name": "hobby and teaching",
+   "answers": [
+    {
+     "name": "TempleOS",
+     "aliases": [
+      "Temple OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SerenityOS",
+     "aliases": [
+      "Serenity OS",
+      "Serenity"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xv6",
+     "aliases": [
+      "XV6"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pintos",
+     "aliases": [
+      "PintOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nachos",
+     "aliases": [
+      "NachOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MenuetOS",
+     "aliases": [
+      "Menuet OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KolibriOS",
+     "aliases": [
+      "Kolibri OS",
+      "Kolibri"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hobby operating systems",
+     "why": "Enumerates hobby operating systems."
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "Curated list including teaching and hobby systems."
+    }
+   ]
+  }
+ ]
+}

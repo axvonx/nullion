@@ -89,7 +89,9 @@ def probe_recall(run: P.Run, probe: list[dict]) -> tuple[int, list[str]]:
 
 
 def bank_index() -> None:
-    subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, check=True, capture_output=True)
+    r = subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, capture_output=True, text=True)
+    if r.returncode:  # the output is the only clue to why (it was captured and dropped before)
+        raise ResourceError(f"npm run bank:index failed (exit {r.returncode}):\n{(r.stdout + r.stderr)[-3000:]}")
 
 
 class Resource:

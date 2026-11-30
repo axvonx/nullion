@@ -144,6 +144,7 @@
  "snmptrapd": "snmptrapd SNMP trap receiver daemon net-snmp",
  "systemd-timesyncd": "systemd-timesyncd SNTP client",
  "swupdate": "SWUpdate embedded Linux software update",
+ "X Font Server": "X Font Server xfs X Window System",
  "sympa": "Sympa mailing list manager",
  "notification-daemon": "notification-daemon GNOME desktop notifications",
  "sshguard": "SSHGuard brute force protection daemon",
@@ -1171,5 +1172,8 @@
  "znc": "ZNC IRC bouncer daemon",
  "gpm": "GPM general purpose mouse Linux console daemon",
  "iwd": "iwd iNet wireless daemon Linux",
+ "nilfs_cleanerd": "nilfs_cleanerd NILFS2 log-structured filesystem cleaner daemon",
+ "buf_daemon": "buf_daemon kernel buffer cache flush daemon",
+ "prometheus_sysctl_exporter": "prometheus sysctl exporter",
  "rpc.sprayd": "rpc.sprayd RPC spray daemon Unix"
 }

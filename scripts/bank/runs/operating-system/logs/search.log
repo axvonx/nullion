@@ -1,0 +1,7 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py operating-system  [0s, exit 0]
+operating-system: 2239 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py operating-system  [0s, exit 0]
+operating-system: Wikipedia 1274/2239
+

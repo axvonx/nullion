@@ -1,0 +1,1927 @@
+{
+ "programming-language": [
+  {
+   "name": "ATS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Action!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C",
+   "aliases": [
+    "ANSI C"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CS-4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cybil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Euclid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Go",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hume",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mesa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oberon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ParaSail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rust",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SAIL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPARK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zig",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cangjie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cuneiform",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EGL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gleam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Io",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lasso",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lingo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Luau",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MIIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mirah",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oriel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pike",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raku",
+   "aliases": [
+    "Perl 6"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Source",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squirrel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tea",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TACL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ballerina",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Actor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Agora",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amber Smalltalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Axum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BETA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C#",
+   "aliases": [
+    "C Sharp"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CLU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cecil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Citrine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Claire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cobra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crystal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eiffel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Emerald",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Etoys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F#",
+   "aliases": [
+    "F Sharp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "F*",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fantom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flavors",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gosu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Java",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "JADE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Little b",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Magik",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Newspeak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oxygene",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prolog++",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Python",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Racket",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Reason",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scratch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Self",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Squeak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Telescript",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vala",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual Basic",
+   "aliases": [
+    "Visual Basic (classic)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CHIP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ciao",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Curry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F-logic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flora-2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gödel",
+   "aliases": [
+    "Godel",
+    "Goedel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Janus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Planner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProbLog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Soufflé",
+   "aliases": [
+    "Souffle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strand",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vadalog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ana",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chapel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fortress",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Futhark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IDL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "J",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Vector Pascal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X10",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yorick",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FACT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GEORGE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lisp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Short Code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beatnik",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whitespace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A Sharp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A-0 System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Action!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Actor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adenine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Agda",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Agora",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alef",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Argus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Axum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BETA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bend",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boomerang",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bosque",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C",
+   "aliases": [
+    "ANSI C"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "C Sharp",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "C*",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLIPS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMS EXEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMS-2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cayenne",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cecil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ceylon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chapel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Charm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Claire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clarion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clean",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clipper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cobra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crystal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cuneiform",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Curl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Curry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cybil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyclone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Céu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DBase",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DYNAMO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Darwin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delphi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Draco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dylan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EGL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELAN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ease",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Easytrieve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eiffel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Elixir",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Emerald",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Epigram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erlang",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Escher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Etoys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Euclid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Euler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Euphoria",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ezhil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F Sharp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F*",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FAUST",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FFP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FOCAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FOIL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Factor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fantom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fjölnir",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Focus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Forth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fortress",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FoxPro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Futhark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GEORGE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GRASS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GLBasic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GraphTalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gleam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Go",
+   "aliases": [
+    "Go!"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Golo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gosu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gödel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Halide",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harbour",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hermes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hollywood",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hope",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hopscotch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hume",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1401 Symbolic Programming System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IDL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Icon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Idris",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inform",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Io",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "J",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JADE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JASS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Janus (concurrent constraint programming language)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Janus (time-reversible computing programming language)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Java",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jess",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KRL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaleidoscope",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Karel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kojo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LPC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LSE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LabVIEW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lasso",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Legoscript",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Limbo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lingo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lisp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lithe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Little b",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LiveScript",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Logo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Luau",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lucid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lustre",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MARK IV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MDL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MIIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Magik",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mary",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mesa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mirah",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Miranda",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mortran",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mouse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXT-G",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neko",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Newspeak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oberon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Occam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Opa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Opal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oriel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orwell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oxygene",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "P4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PEARL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLEX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ParaSail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pict",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pike",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pizza",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Planner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pony",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerBuilder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Powerhouse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Programming language for Computable Functions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Promela",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Python",
+   "aliases": [
+    "Jython"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qalb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RPL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Racket",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raku",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ratfiv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reason",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rust",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S-Lang",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S/SL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAIL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAKO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SASL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIGNAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SLIP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPARK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sawzall",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scheme",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Scratch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Self",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Short Code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snap!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snowball",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Source",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squeak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squirrel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strand",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Subtext",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TACL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TMG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TTM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TXL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tea",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transcript",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNITY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unicon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Uniface",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vala",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Verse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual Basic",
+   "aliases": [
+    "Visual Basic (classic)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Visual DataFlex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whiley",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wyvern",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X10",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XOD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yorick",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZPL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zig",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Аналитик",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

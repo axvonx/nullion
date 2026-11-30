@@ -1,0 +1,1642 @@
+{
+ "programming-language": [
+  {
+   "name": "A Sharp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A Sharp (.NET) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "A-0 System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A-0 System (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "ACC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACC (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "APL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "APT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APT (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "ATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATS (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Accent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Accent (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Action!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Action! (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Actor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Actor (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Adenine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adenine (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Agda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agda (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Agora",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agora (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Alef",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alef (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alice (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Apex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apex (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Arc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arc (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Argus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Argus (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Axum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Axum (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "B (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "BETA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BETA (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Ballerina",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ballerina (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Bc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bc (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Bend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bend (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Boo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boo (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Boomerang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boomerang (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Bosque",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bosque (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "C",
+   "aliases": [
+    "ANSI C"
+   ],
+   "judge": "off-by-one",
+   "evidence": "C (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "C Sharp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "C Sharp (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "C*",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "CLIPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLIPS (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "CLU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLU (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "CMS EXEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMS EXEC (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "CMS-2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMS-2 (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "CPL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CPL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Calcpad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Calcpad (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Cayenne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cayenne (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Cecil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cecil (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Ceylon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ceylon (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Cg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cg (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Ch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ch (computer programming) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Chapel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chapel (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Charm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Charm (language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Claire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Claire (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Clarion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clarion (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Clean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clean (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Clipper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clipper (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Cobra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cobra (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "ColdFusion",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ColdFusion (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Crystal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystal (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Cuneiform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cuneiform (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Curl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Curl (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Curry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Curry (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Cybil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cybil (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Cyclone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyclone (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Céu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Céu (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "D (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "DBase",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DBase (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "DYNAMO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DYNAMO (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Dart",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dart (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Darwin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Darwin (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Dc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dc (computer program) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Delphi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Delphi (software) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Dog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dog (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Draco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Draco (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Dylan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dylan (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "EGL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EGL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "ELAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELAN (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Ease",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ease (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Easytrieve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Easytrieve (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Eiffel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Eiffel (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Elixir",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elixir (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Elm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elm (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Emerald",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emerald (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Epigram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Epigram (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Erlang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Erlang (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Escher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Escher (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Etoys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Etoys (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Euclid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Euclid (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Euler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Euler (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Euphoria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Euphoria (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Ezhil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ezhil (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "F Sharp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "F Sharp (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "F*",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "FAUST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FAUST (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "FFP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FFP (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "FL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "FOCAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FOCAL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "FOIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FOIL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "FP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FP (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Factor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Factor (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Fantom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fantom (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Fjölnir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fjölnir (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Flex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flex (language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Flix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flix (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Focus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Focus (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Forth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forth (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Fortress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fortress (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "FoxPro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FoxPro (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Futhark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Futhark (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "GEORGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEORGE (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "GRASS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GRASS (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "GLBasic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GLBasic (refs/wikipedia-lists/Comparison_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "GraphTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GraphTalk (refs/wikipedia-lists/Comparison_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Gleam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gleam (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Go",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Go (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Go!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Go (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Golo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Golo (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Gosu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gosu (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Gödel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gödel (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hack (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Halide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Halide (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Harbour",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harbour (software) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Hermes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hermes (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Hollywood",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hollywood (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Hop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hop (software) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Hope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hope (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Hopscotch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hopscotch (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Hume",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hume (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Hy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hy (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "IBM 1401 Symbolic Programming System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM 1401 Symbolic Programming System (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "IDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IDL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Icon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Icon (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Idris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Idris (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Inform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inform (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Io",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Io (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "J",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "J (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "JADE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JADE (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "JASS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JASS (scripting language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "JScript .NET",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JScript .NET (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Janus (concurrent constraint programming language)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Janus (concurrent constraint programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Janus (time-reversible computing programming language)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Janus (time-reversible computing programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Java",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Java (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Jess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jess (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Joule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joule (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Joy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joy (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "K (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "KRL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KRL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Kaleidoscope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaleidoscope (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Karel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karel (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Kojo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kojo (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "LIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LIS (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "LPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LPC (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "LSE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LSE (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "LabVIEW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LabVIEW (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Lasso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lasso (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Lean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lean (proof assistant) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Legoscript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Legoscript (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Limbo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Limbo (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Lingo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lingo (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Lisp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lisp (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Lithe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lithe (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Little b",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Little b (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "LiveScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LiveScript (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Logo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Logo (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Luau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luau (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Lucid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lucid (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Lustre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lustre (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "M Formula language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M Formula language (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "M4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M4 (computer language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "MAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MAD (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "MARK IV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MARK IV (software) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "MDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MDL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "MIIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIIS (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "ML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ML (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "MOO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOO (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "MPD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPD (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Magik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magik (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Mary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mary (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Mesa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mesa (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Mirah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mirah (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Miranda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Miranda (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Mortran",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mortran (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Mouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mouse (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "NXT-G",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NXT-G (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Neko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neko (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Newspeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Newspeak (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Nu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nu (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Oak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oak (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Oberon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oberon (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Occam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Occam (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Opa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Opa (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Opal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Opal (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Orc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orc (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Oriel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oriel (scripting language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Orwell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orwell (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Oxygene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oxygene (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Oz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oz (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "P (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "P4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "P4 (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "PEARL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PEARL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "PLEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PLEX (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "ParaSail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ParaSail (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Pict",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pict (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Pike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pike (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Pizza",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pizza (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Planner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Planner (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plus (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Pony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pony (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "PostScript",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PostScript (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "PowerBuilder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PowerBuilder (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Powerhouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Powerhouse (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Programming language for Computable Functions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming language for Computable Functions (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Promela",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Promela (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Pure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pure (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Python",
+   "aliases": [
+    "Jython"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Jython (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Q (programming language from Kx Systems) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Qalb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qalb (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "R (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "RPL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RPL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Racket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Racket (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Raku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Raku (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Ratfiv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ratfiv (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Reason",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reason (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Red",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Red (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Rust",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rust (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "S-Lang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S-Lang (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "S/SL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S/SL programming language (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "S2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S2 (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "S3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S3 (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "SAIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ParaSail (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "SAKO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAKO (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "SASL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SASL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "SIGNAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGNAL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "SLIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SLIP (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "SOPHAEROS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOPHAEROS (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "SPARK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPARK (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "SR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SR (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Sawzall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sawzall (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Scheme",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chicken (Scheme implementation) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Scratch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Scratch (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Self",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Self (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Short Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Short Code (computer language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Snap!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snap! (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Snowball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snowball programming language (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Source",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "List of open-source programming languages (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Squeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Squeak (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Squirrel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Squirrel (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Strand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strand (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Subtext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Subtext (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Swift (parallel scripting language)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swift (parallel scripting language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "TACL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TACL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "TMG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TMG (language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "TRAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRAC (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "TTM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TTM (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "TXL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TXL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tcl (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Tea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tea (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Tom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tom (pattern matching language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Transcript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Transcript (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Turing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turing (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "UNITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNITY (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Unicon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unicon (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Uniface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uniface (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "V (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Vala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vala (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Verse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Verse (coding) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Visual Basic",
+   "aliases": [
+    "Visual Basic (classic)"
+   ],
+   "judge": "npe",
+   "evidence": "Visual Basic (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Visual DataFlex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual DataFlex (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Whiley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whiley (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Wyvern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wyvern (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "X10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "X10 (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "XC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XC (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "XL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "XOD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XOD (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Yorick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yorick (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "ZPL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZPL (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Zig",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zig (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  {
+   "name": "Аналитик",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ]
+}

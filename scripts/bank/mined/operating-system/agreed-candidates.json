@@ -1,0 +1,500 @@
+{
+ "operating-system": [
+  {
+   "name": "Linux",
+   "aliases": [
+    "Linux kernel"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Android",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iOS",
+   "aliases": [
+    "IPhone OS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Solaris",
+   "aliases": [
+    "Oracle Solaris"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Darwin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Coherent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Idris",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kylin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vino",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRIX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Redox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenServer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Amoeba",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EROS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GNU Mach",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Harmony",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helios",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Integrity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "L4",
+   "aliases": [
+    "L4 microkernel family"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RIOT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Singularity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spring",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thoth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vanguard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Verve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wombat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XNU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HongMeng Kernel",
+   "aliases": [
+    "HongMeng"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EKA1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EKA2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EPOC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bada",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nura",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Replicant",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Aurora OS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HarmonyOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BlackBerry OS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "webOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Plan 9",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "A2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amdahl UTS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AmigaOS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Android",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bada",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Barrelfish",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coherent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Copland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cosmos",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP/M",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DOS/360",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OS/360",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DR DOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Darwin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EPOC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EROS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FLEX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FlexOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fuchsia",
+   "aliases": [
+    "Google Fuchsia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GEORGE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HarmonyOS",
+   "aliases": [
+    "Harmony"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Haiku",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISIS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inferno",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Integrity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "L4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MP/M",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MS-DOS",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Midori",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nemesis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pilot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PSOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RIOT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Redox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rhapsody",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SONiC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Singularity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Solaris",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Spring",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sprite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SteamOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Syllable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symbian",
+   "aliases": [
+    "Symbian platform"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TENEX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRON",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Thoth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zephyr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ésope",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

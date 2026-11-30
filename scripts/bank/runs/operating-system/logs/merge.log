@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py operating-system /Users/axvon/nullion/scripts/bank/mined/operating-system/final.json /Users/axvon/nullion/scripts/bank/mined/operating-system/agreed /Users/axvon/nullion/scripts/bank/mined/operating-system/resolved  [0s, exit 0]
+operating-system: 20 new candidates -> /Users/axvon/nullion/scripts/bank/mined/operating-system/final.json; 7 aliases added to bank/os-systems/operating-system.md
+
+--- haiku call, 6s, exit 0, prompt 827 chars, stdout 127 chars
+{"0": "same", "1": "same", "2": "same", "3": "same", "4": "same", "5": "same", "6": "same", "7": "different", "8": "different"}
+stderr: usage: 1664 in, 928 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/operating-system/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+operating-system: 12 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  10:45:47
+   Duration  232ms (transform 55%, tests 26%, import 17%, worker 1%)
+
+

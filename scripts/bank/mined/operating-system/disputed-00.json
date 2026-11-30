@@ -1,0 +1,420 @@
+[
+ {
+  "name": "MNOS",
+  "a": {
+   "name": "MNOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MNOS (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MOS",
+  "a": {
+   "name": "MOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOS (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amdahl UTS",
+  "a": {
+   "name": "Amdahl UTS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amdahl UTS (Wikipedia Category:Unix variants (article titles))"
+  },
+  "b": {
+   "name": "Amdahl UTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amdahl UTS (Wikipedia Category:Unix variants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sprite",
+  "a": {
+   "name": "Sprite",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sprite (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  "b": {
+   "name": "Sprite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sprite (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hydra",
+  "a": {
+   "name": "Hydra",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hydra (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  "b": {
+   "name": "Hydra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hydra (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Midori",
+  "a": {
+   "name": "Midori",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Midori (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  "b": {
+   "name": "Midori",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Midori (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nukernel",
+  "a": {
+   "name": "Nukernel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nukernel (Wikipedia Category:Microkernels (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SPIN",
+  "a": {
+   "name": "SPIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPIN (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WarpOS",
+  "a": {
+   "name": "WarpOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WarpOS (Wikipedia Category:Microkernels (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Copland",
+  "a": {
+   "name": "Copland",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Copland (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARX",
+  "a": {
+   "name": "ARX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ARX (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Exec",
+  "a": {
+   "name": "Exec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Exec Shield (Wikipedia Category:Unix variants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GEOS",
+  "a": {
+   "name": "GEOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GEOS (16-bit operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": {
+   "name": "GEOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEOS (16-bit operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XOS",
+  "a": {
+   "name": "XOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XOS (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rhapsody",
+  "a": {
+   "name": "Rhapsody",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rhapsody (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SONiC",
+  "a": {
+   "name": "SONiC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SONiC (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SOX",
+  "a": {
+   "name": "SOX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOX (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Check Point IPSO",
+  "a": {
+   "name": "Check Point IPSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Check Point IPSO (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony NEWS",
+  "a": null,
+  "b": {
+   "name": "Sony NEWS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony NEWS (Wikipedia Category:Unix variants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Barrelfish",
+  "a": null,
+  "b": {
+   "name": "Barrelfish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Barrelfish (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SHR",
+  "a": null,
+  "b": {
+   "name": "SHR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHR (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "/e/ OS",
+  "a": null,
+  "b": {
+   "name": "/e/ OS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apollo Domain",
+  "a": {
+   "name": "Apollo Domain",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apollo/Domain (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Aurora OS",
+  "a": {
+   "name": "Aurora OS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aurora OS (Eeebuntu) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Aurora OS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Aurora OS (Eeebuntu) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GEOS",
+  "a": {
+   "name": "GEOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEOS (8-bit operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "GEOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GEOS (8-bit operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Oberon",
+  "a": {
+   "name": "Oberon",
+   "aliases": [
+    "Oberon operating system"
+   ],
+   "judge": "leak",
+   "evidence": "Oberon (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Oberon",
+   "aliases": [
+    "Oberon operating system"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oberon (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Toshiba 4690 OS",
+  "a": {
+   "name": "Toshiba 4690 OS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Toshiba 4690 OS (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Windows Embedded Compact",
+  "a": {
+   "name": "Windows Embedded Compact",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Embedded Compact 2013 (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GEOS-SE",
+  "a": null,
+  "b": {
+   "name": "GEOS-SE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEOS-SE (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OS/VS2",
+  "a": null,
+  "b": {
+   "name": "OS/VS2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OS/VS2 (SVS) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Replicant",
+  "a": null,
+  "b": {
+   "name": "Replicant",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Replicant (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RMX",
+  "a": null,
+  "b": {
+   "name": "RMX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RMX (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Verve",
+  "a": null,
+  "b": {
+   "name": "Verve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Verve (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wombat",
+  "a": null,
+  "b": {
+   "name": "Wombat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wombat (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

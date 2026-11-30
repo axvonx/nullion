@@ -1,0 +1,51 @@
+{
+ "wiki": [
+  "Category:Unix variants",
+  "Category:Mobile operating systems",
+  "Category:Microkernels"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_operating_systems.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "List of operating systems": [
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+  ],
+  "Mobile operating systems": [
+   "Category:Mobile operating systems"
+  ],
+  "Unix variants": [
+   "Category:Unix variants"
+  ],
+  "Microkernels": [
+   "Category:Microkernels"
+  ]
+ },
+ "covers": {
+  "general-purpose Unix-like": [
+   "Category:Unix variants",
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+  ],
+  "desktop and personal": [
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+  ],
+  "mobile": [
+   "Category:Mobile operating systems",
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+  ],
+  "mainframe and batch": [
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+  ],
+  "research and microkernel": [
+   "Category:Microkernels",
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+  ],
+  "hobby and teaching": [
+   "refs/wikipedia-lists/List_of_operating_systems.links.txt"
+  ]
+ }
+}

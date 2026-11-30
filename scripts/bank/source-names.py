@@ -487,10 +487,8 @@ def attribute(p, cid: str) -> tuple[dict[tuple[str, str], int], int]:
 # Used INSTEAD of attribution, and raising if attribution could handle the category (an override never masks a real one).
 # Each entry cites its evidence.
 OVERRIDES: dict[str, list[tuple[str, str]]] = {
-    # commit d90ba3b "Repair today's 5 placeholder categories: Wikidata (languages, OSes, sorting)": the lists were
-    # hand-written, then extended from Wikidata (scripts/wikidata-merge.py). (sorting-algorithm left this table when
-    # its 2026-11-30 re-source gave it a plan whose harvest attribution can read; filesystem likewise.)
-    "programming-language": [WIKIDATA],
+    # (programming-language, sorting-algorithm and filesystem left this table when their 2026-11-30 re-sources gave
+    # them plans whose harvest attribution can read.)
     # plan source riscv/riscv-isa-manual (design/source-audit/riscv-extension.md); the extensions are defined by the
     # RISC-V specifications. The filter kept the names from memory, so no line-level evidence exists.
     "riscv-extension": [S("RISC-V specifications", "https://riscv.org/specifications/")],

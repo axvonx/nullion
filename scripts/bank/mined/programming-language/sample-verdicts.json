@@ -1,0 +1,52 @@
+{
+ "Janus (time-reversible computing programming language)": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real reversible language; registry source line in List_of_programming_languages and a Wikipedia article (Janus reversible computing programming language)."
+ },
+ "Flora-2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real logic programming language; listed in Wikipedia Category:Logic programming languages. Niche, so Heisenbug is plausible."
+ },
+ "Q": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real array language from Kx Systems; source lines in the array-languages category and List_of_programming_languages. Known mainly to finance and kdb+ people, so leak fits."
+ },
+ "Eiffel": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real OO language; source lines in the OO category and the registry. It is known mainly to CS students and specialists, which is narrower than the NPE tier implies."
+ },
+ "Transcript": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named programming language with a source line in List_of_programming_languages and a disambiguation entry. Very obscure, so Heisenbug fits."
+ },
+ "B": {
+  "member": true,
+  "tier_ok": false,
+  "why": "B was a real language (Ken Thompson's C predecessor). The cited source line is for Little b, a different language, but B itself exists. Known mainly to historians and systems people, so leak fits better than NPE."
+ },
+ "GraphTalk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named language with a source line in Comparison_of_programming_languages. Obscure, so Heisenbug fits."
+ },
+ "Fish": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Fish is the name of a Unix shell program, which is an interpreter/tool, not a language name. Out of scope under the interpreter and tooling rule."
+ },
+ "Prolog++": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real object-oriented Prolog extension; source line in Wikipedia Category:Object-oriented programming languages and a Wikipedia article. Niche, so Heisenbug fits."
+ },
+ "C*": {
+  "member": false,
+  "tier_ok": true,
+  "why": "C* is a parallel dialect of C, and the scope says dialects answer as their base language. It is therefore a variant of the C entry, and the cited source lines are for ANSI C, not C*."
+ }
+}

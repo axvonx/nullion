@@ -75,7 +75,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - haproxy (auto)
 - apache2 | apache2-bin (auto)
 - dnsmasq | dnsmasq-base (auto)
-- rpcbind | portmap | portmapper (auto)
+- rpcbind | portmap | portmapper | rpcbind daemon (auto)
 - tcpd (auto)
 - udevd (auto)
 - syslog-ng (auto)
@@ -148,7 +148,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - incrond | incron (auto)
 - connmand | connman (auto)
 - imapd | courier-imap (auto)
-- auditd (auto)
+- auditd | audit daemon (auto)
 - runit (auto)
 - prometheus-pushgateway (auto)
 - keyd (auto)
@@ -1177,7 +1177,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - udevmon | interception-tools (auto)
 - mcstransd | mcstrans (auto)
 - Upstart (auto)
-- klogd (auto)
+- klogd | klogd daemon (auto)
 - lxc-monitord | lxc (auto)
 - nsd (auto)
 - wdm (auto)
@@ -1188,6 +1188,10 @@ id: unix-daemon · domain: os-systems · status: approved
 - znc (auto)
 - gpm (auto)
 - iwd | iNet wireless daemon (auto)
+- nilfs_cleanerd | nilfs_cleanerd daemon (auto)
+- buf_daemon (auto)
+- prometheus_sysctl_exporter (auto)
+- X Font Server | xfs (auto)
 
 ## Bit Flip
 - rpc.sprayd

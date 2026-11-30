@@ -1,0 +1,68 @@
+{
+ "wiki": [
+  "Category:Systems programming languages",
+  "Category:Scripting languages",
+  "Category:Object-oriented programming languages",
+  "Category:Logic programming languages",
+  "Category:Array programming languages",
+  "Category:Programming languages created in the 1950s",
+  "Category:Esoteric programming languages"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_programming_languages.links.txt",
+   "regex": "^(.+)$"
+  },
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Comparison_of_programming_languages.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "Object-oriented programming languages": [
+   "Category:Object-oriented programming languages"
+  ],
+  "Comparison of programming languages": [
+   "refs/wikipedia-lists/Comparison_of_programming_languages.links.txt"
+  ],
+  "Scripting languages": [
+   "Category:Scripting languages"
+  ],
+  "Systems programming languages": [
+   "Category:Systems programming languages"
+  ],
+  "List of programming languages": [
+   "refs/wikipedia-lists/List_of_programming_languages.links.txt"
+  ]
+ },
+ "covers": {
+  "systems": [
+   "Category:Systems programming languages",
+   "refs/wikipedia-lists/List_of_programming_languages.links.txt"
+  ],
+  "general-purpose and scripting": [
+   "Category:Object-oriented programming languages",
+   "Category:Scripting languages",
+   "refs/wikipedia-lists/Comparison_of_programming_languages.links.txt"
+  ],
+  "functional": [
+   "refs/wikipedia-lists/List_of_programming_languages.links.txt"
+  ],
+  "logic": [
+   "Category:Logic programming languages"
+  ],
+  "array and stack": [
+   "Category:Array programming languages"
+  ],
+  "historical and business": [
+   "Category:Programming languages created in the 1950s",
+   "refs/wikipedia-lists/List_of_programming_languages.links.txt"
+  ],
+  "esoteric": [
+   "Category:Esoteric programming languages",
+   "refs/wikipedia-lists/List_of_programming_languages.links.txt"
+  ]
+ }
+}

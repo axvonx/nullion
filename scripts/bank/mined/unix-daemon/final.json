@@ -1,290 +1,261 @@
 {
  "unix-daemon": [
   {
-   "name": "cron",
+   "name": "X Font Server",
    "aliases": [
-    "crond"
+    "xfs"
    ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "sendmail",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "syslogd",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "inetd",
-   "aliases": [],
-   "judge": "npe",
-   "pin": "womm"
-  },
-  {
-   "name": "nfsd",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "tftpd",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "unbound",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "fingerd",
-   "aliases": [],
-   "judge": "leak",
-   "pin": "womm"
-  },
-  {
-   "name": "klogd",
-   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "mountd",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "nscd",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "rpcbind",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "auditd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "blacklistd",
+   "name": "nilfs_cleanerd",
    "aliases": [
-    "blocklistd"
+    "nilfs_cleanerd daemon"
    ],
-   "judge": "race"
+   "judge": "heisenbug"
   },
   {
-   "name": "bootpd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ftp-proxy",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "gssd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "powerd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "rarpd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "rpc.lockd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "rpc.statd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "rtadvd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "rtsold",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "rwhod",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ypbind",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ypserv",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "auditdistd",
+   "name": "buf_daemon",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "bootparamd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "bsnmpd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "comsat",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ctld",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "nfscbd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "nfsuserd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "pppoed",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rbootd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "route6d",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rpc.rquotad",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rpc.rstatd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rpc.rusersd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rpc.rwalld",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rpc.sprayd",
-   "aliases": [],
-   "judge": "heisenbug",
-   "pin": "bitflip"
-  },
-  {
-   "name": "rpc.tlsclntd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rpc.tlsservd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rpc.yppasswdd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rpc.ypupdated",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rpc.ypxfrd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rrenumd",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "tftp-proxy",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ypldap",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "iscsid",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "talkd",
-   "aliases": [],
-   "judge": "race",
-   "pin": "womm"
-  },
-  {
-   "name": "watchdogd",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "moused",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "tcpd",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "dma",
+   "name": "prometheus_sysctl_exporter",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "nfsd",
+    "b": "buf_daemon",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dbus-daemon",
+    "b": "buf_daemon",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-node-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-blackbox-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ibus-daemon",
+    "b": "buf_daemon",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-postgres-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-haproxy-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-dnsmasq-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-squid-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-mqtt-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-phpfpm-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-pgbouncer-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-mongodb-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ha_cluster_exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-process-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-exporter-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-nginx-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-postfix-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-snmp-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-varnish-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-libvirt-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-bind-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-bird-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-mysqld-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-ipmi-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-redis-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-elasticsearch-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-nextcloud-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prometheus-apache-exporter",
+    "b": "prometheus_sysctl_exporter",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nats-server",
+    "b": "X Font Server",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "conserver",
+    "b": "X Font Server",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "unix-daemon": [
    "daemon",

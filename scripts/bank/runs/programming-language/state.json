@@ -1,0 +1,119 @@
+{
+ "id": "programming-language",
+ "stages": {
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T16:42:33+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:42:33+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T16:42:33+00:00",
+   "seconds": 82,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:43:55+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T16:43:55+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:43:55+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T16:43:55+00:00",
+   "seconds": 90,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:45:25+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T16:45:25+00:00",
+   "seconds": 32,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:45:58+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T16:50:53+00:00",
+   "seconds": 216,
+   "pipeline": 1,
+   "commit": "f4707cb+dirty",
+   "finished": "2026-11-30T16:54:29+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T16:54:29+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "f4707cb+dirty",
+   "finished": "2026-11-30T16:54:31+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T16:54:31+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "f4707cb+dirty",
+   "finished": "2026-11-30T16:54:31+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 410, pass B kept 397 of 2071 harvested lines"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "1153/1914 answers have an article (0 found now) (60%); score.py looks up the rest itself"
+  },
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "54/59 -> 59/59 probe answers playable; misses: none"
+  },
+  "precision (added answers)": {
+   "stage": "precision",
+   "level": "fail",
+   "detail": "8/10 sampled additions are members; below 90%: the bank file was restored from the snapshot. Not members: Fish (Fish is the name of a Unix shell program, which is an interpreter/tool, not a language name. Out of scope under the interpreter and tooling rule.); C* (C* is a parallel dialect of C, and the scope says dialects answer as their base language. It is therefore a variant of the C entry, and the cited source lines are for ANSI C, not C*.)"
+  }
+ },
+ "warnings": [],
+ "harvest": {
+  "batches": 2,
+  "lines": 2071,
+  "summary": "programming-language: 2062 mined lines from 9 sources -> 2 batches in scripts/bank/mined/programming-language"
+ },
+ "filter": [
+  "batch-00.a: 138 kept (318 batch lines already in the bank)",
+  "batch-00.b: 127 kept (318 batch lines already in the bank)",
+  "batch-01.a: 272 kept (422 batch lines already in the bank)",
+  "batch-01.b: 270 kept (422 batch lines already in the bank)"
+ ],
+ "compare": "programming-language: 380 agreed, 40 disputed (10%) across 2 batches",
+ "escalate": "40 disputes in 1 calls -> 29 kept (8 low-confidence -> Inbox), 11 dropped",
+ "samename": "138 look-alike pairs asked; 5 lines took new aliases, 0 candidates joined",
+ "inbox_dropped": [
+  "ColdFusion (suggested: npe)",
+  "JScript .NET (suggested: leak)",
+  "Jython (suggested: npe)",
+  "Power Query M | M Formula language (suggested: race)",
+  "QtScript (suggested: race)",
+  "P (suggested: heisenbug)",
+  "A Sharp (suggested: heisenbug)"
+ ],
+ "merge": "1857 tiered answers, 94 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 65 proposals",
+ "links": "1153/1914 answers have an article (0 found now)",
+ "search": "programming-language: 1914 answers, 0 asked, 0 stale dropped"
+}

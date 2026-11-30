@@ -1,0 +1,491 @@
+{
+ "subkinds": [
+  {
+   "name": "systems",
+   "answers": [
+    {
+     "name": "C",
+     "aliases": [
+      "ANSI C"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "C++",
+     "aliases": [
+      "Cpp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rust",
+     "aliases": [
+      "rustlang"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zig",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Ada",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "D",
+     "aliases": [
+      "Dlang"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nim",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "BCPL",
+     "aliases": [
+      "Basic Combined Programming Language"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Modula-2",
+     "aliases": [
+      "Modula2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Oberon",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Mesa",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Systems programming languages",
+     "path": "",
+     "why": "Wikipedia's own enumeration of systems languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_programming_languages.json",
+     "path": "",
+     "why": "curated list of programming languages, filterable to systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "programming language database with type metadata"
+    }
+   ]
+  },
+  {
+   "name": "general-purpose and scripting",
+   "answers": [
+    {
+     "name": "Python",
+     "aliases": [
+      "Python3"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "JavaScript",
+     "aliases": [
+      "ECMAScript"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Java",
+     "aliases": [
+      "Java SE"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Go",
+     "aliases": [
+      "Golang"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ruby",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "PHP",
+     "aliases": [
+      "PHP: Hypertext Preprocessor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "C#",
+     "aliases": [
+      "CSharp",
+      "C-Sharp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kotlin",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Swift",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "TypeScript",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Perl",
+     "aliases": [
+      "Perl 5"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lua",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Smalltalk",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Icon",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Scripting languages",
+     "path": "",
+     "why": "Wikipedia's enumeration of scripting languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Object-oriented programming languages",
+     "path": "",
+     "why": "covers most general-purpose languages in use"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_programming_languages.json",
+     "path": "",
+     "why": "comparison table listing general-purpose languages"
+    }
+   ]
+  },
+  {
+   "name": "functional",
+   "answers": [
+    {
+     "name": "Haskell",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "OCaml",
+     "aliases": [
+      "Objective Caml"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Erlang",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Lisp",
+     "aliases": [
+      "Common Lisp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Standard ML",
+     "aliases": [
+      "SML"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scheme",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Miranda",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Clean",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Hope",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Functional programming languages",
+     "path": "",
+     "why": "Wikipedia's enumeration of functional languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_programming_languages.json",
+     "path": "",
+     "why": "curated list of programming languages, filterable to functional"
+    }
+   ]
+  },
+  {
+   "name": "logic",
+   "answers": [
+    {
+     "name": "Prolog",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Datalog",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Mercury",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Logic programming languages",
+     "path": "",
+     "why": "Wikipedia's enumeration of logic languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "programming language database with paradigm metadata"
+    }
+   ]
+  },
+  {
+   "name": "array and stack",
+   "answers": [
+    {
+     "name": "APL",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Forth",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "J",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "K",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Factor",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "PostScript",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Array programming languages",
+     "path": "",
+     "why": "Wikipedia's enumeration of array languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Stack-based programming languages",
+     "path": "",
+     "why": "Wikipedia's enumeration of stack languages"
+    }
+   ]
+  },
+  {
+   "name": "historical and business",
+   "answers": [
+    {
+     "name": "COBOL",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Fortran",
+     "aliases": [
+      "FORTRAN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ALGOL",
+     "aliases": [
+      "ALGOL 60"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pascal",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "BASIC",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Simula",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Plankalkül",
+     "aliases": [
+      "Plankalkul"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RPG",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "PL/I",
+     "aliases": [
+      "PL1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JOVIAL",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SNOBOL",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming languages created in the 1950s",
+     "path": "",
+     "why": "Wikipedia's enumeration of early languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_programming_languages.json",
+     "path": "",
+     "why": "curated list including historical languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "programming language database with first-appearance years"
+    }
+   ]
+  },
+  {
+   "name": "esoteric",
+   "answers": [
+    {
+     "name": "Brainfuck",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "INTERCAL",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Whitespace",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Befunge",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Malbolge",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Esoteric programming languages",
+     "path": "",
+     "why": "Wikipedia's enumeration of esoteric languages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_programming_languages.json",
+     "path": "",
+     "why": "curated list that includes esoteric languages"
+    }
+   ]
+  }
+ ]
+}

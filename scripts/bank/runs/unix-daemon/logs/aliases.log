@@ -25,3 +25,28 @@ stderr: usage: 15284 in, 13367 out
 --- haiku call, 8s, exit 0, prompt 24387 chars, stdout 148 chars
 {"aliases":{"dma":["DragonFly Mail Agent"],"kdc":["Key Distribution Center"],"gpm":["General Purpose Mouse"],"mds":["Metadata Server"]},"merges":[]}
 stderr: usage: 14281 in, 1373 out
+--- haiku call, 25s, exit 0, prompt 6820 chars, stdout 1301 chars
+{"aliases": {"docker-registry": ["registry", "Docker Distribution"], "mpd": ["Music Player Daemon"], "snmpd": ["Net-SNMP"], "gdm3": ["GDM", "GNOME Display Manager"], "xdm": ["X Display Manager"], "tcpd": ["TCP Wrappers"], "prometheus-node-exporter": ["node exporter"], "udevd": ["systemd-udevd"], "systemd-journald": ["journald"], "hastd": ["HAST"], "master": ["postfix master"], "lighttpd": ["lighty"], "mosquitto": ["Eclipse Mosquitto"], "freeradius": ["radiusd"], "sddm": ["Simple Desktop Display Manager"], "coturn": ["turnserver"], "slapd": ["OpenLDAP"], "kamailio": ["OpenSER"], "prometheus-blackbox-exporter": ["blackbox exporter"], "lsyncd": ["Live Syncing Daemon"], "radvd": ["Router Advertisement Daemon"], "prometheus-pushgateway": ["pushgateway"], "fwupd": ["firmware update daemon"], "fprintd": ["fingerprint daemon"], "thermald": ["thermal daemon"], "cyrus-imapd": ["Cyrus IMAP"], "pdns_recursor": ["PowerDNS Recursor"], "psad": ["Port Scan Attack Detector"], "prometheus-postgres-exporter": ["postgres exporter"]}, "queries": {"X Font Server": "X Font Server xfs X Window System", "nilfs_cleanerd": "nilfs_cleanerd NILFS2 log-structured filesystem cleaner daemon", "buf_daemon": "buf_daemon kernel buffer cache flush daemon", "prometheus_sysctl_exporter": "prometheus sysctl exporter"}}
+stderr: usage: 4364 in, 6228 out
+--- haiku call, 14s, exit 0, prompt 5811 chars, stdout 255 chars
+{"aliases": {"afpd": ["AFP daemon"], "sogod": ["SOGo"], "hfaxd": ["HylaFAX"], "nutcracker": ["twemproxy"], "atheme-services": ["atheme"], "LCDd": ["lcdproc"], "varnishd": ["Varnish"], "innd": ["INN"], "myproxy-server": ["MyProxy"], "pmacctd": ["pmacct"]}}
+stderr: usage: 4022 in, 3102 out
+--- haiku call, 13s, exit 0, prompt 6139 chars, stdout 77 chars
+{"aliases": {"AssetCache": ["Content Caching"], "backupd": ["Time Machine"]}}
+stderr: usage: 4079 in, 2633 out
+--- haiku call, 16s, exit 0, prompt 5985 chars, stdout 186 chars
+{"aliases": {"opendirectoryd": ["OpenDirectory"], "securityd": ["Security Server"], "tccd": ["TCC", "Transparency Consent and Control"], "xprotectd": ["XProtect"], "kdamond": ["DAMON"]}}
+stderr: usage: 3993 in, 3698 out
+--- haiku call, 21s, exit 0, prompt 5639 chars, stdout 557 chars
+{"aliases": {"pcscd": ["pcsc-lite"], "prometheus-process-exporter": ["process-exporter"], "kswapd": ["kernel swap daemon"], "zfs-fuse": ["zfs on fuse"], "clamav-daemon": ["clamd"], "clamd": ["clamav-daemon"], "inetutils-inetd": ["inetd"], "openbsd-inetd": ["inetd"], "inetutils-syslogd": ["syslogd"], "rpc.lockd": ["lockd"], "rpc.statd": ["statd"], "smartd": ["smartmontools"], "nfs-idmapd": ["idmapd"], "rpc.idmapd": ["idmapd"], "ceph-mon": ["ceph monitor"], "bacula-fd": ["bacula file daemon"], "bacula-sd": ["bacula storage daemon"], "krb5kdc": ["kdc"]}}
+stderr: usage: 3984 in, 5159 out
+--- haiku call, 14s, exit 0, prompt 5625 chars, stdout 154 chars
+{"aliases": {"valkey-sentinel": ["redis-sentinel"], "pdns_server": ["pdns", "PowerDNS"], "nats-server": ["gnatsd", "NATS"], "mDNSResponder": ["Bonjour"]}}
+stderr: usage: 3955 in, 3089 out
+--- haiku call, 11s, exit 0, prompt 4335 chars, stdout 312 chars
+{"aliases": {"openbgpd": ["bgpd"], "vdr": ["Video Disk Recorder"], "nsca": ["Nagios Service Check Acceptor"], "ndppd": ["NDP Proxy Daemon"], "nsd": ["Name Server Daemon"], "dma": ["DragonFly Mail Agent"], "kdc": ["Key Distribution Center", "krb5kdc"], "gpm": ["General Purpose Mouse"], "rpc.sprayd": ["sprayd"]}}
+stderr: usage: 3192 in, 2430 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py unix-daemon --bare-only --with-search  [114s, exit 0]
+unix-daemon: {'cid': 'unix-daemon', 'applied': 0, 'proposed': 58, 'dropped': 21}
+1 categories: 0 entries got aliases, 58 proposals
+

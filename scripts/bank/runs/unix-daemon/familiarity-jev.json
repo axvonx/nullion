@@ -4814,5 +4814,21 @@
  "zfsd": {
   "score": 0.68,
   "confidence": 0.67
+ },
+ "X Font Server": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "nilfs_cleanerd": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "buf_daemon": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "prometheus_sysctl_exporter": {
+  "score": 0.88,
+  "confidence": 0.66
  }
 }

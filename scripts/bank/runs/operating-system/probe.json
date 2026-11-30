@@ -1,0 +1,521 @@
+[
+ {
+  "name": "Linux",
+  "aliases": [
+   "GNU/Linux",
+   "GNU Linux",
+   "Linux kernel"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "common"
+ },
+ {
+  "name": "Unix",
+  "aliases": [
+   "UNIX"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "common"
+ },
+ {
+  "name": "FreeBSD",
+  "aliases": [
+   "Free BSD",
+   "BSD"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "common"
+ },
+ {
+  "name": "Solaris",
+  "aliases": [
+   "Sun Solaris",
+   "SunOS"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "common"
+ },
+ {
+  "name": "OpenBSD",
+  "aliases": [
+   "Open BSD"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "common"
+ },
+ {
+  "name": "NetBSD",
+  "aliases": [
+   "Net BSD"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "mid"
+ },
+ {
+  "name": "AIX",
+  "aliases": [
+   "IBM AIX"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "mid"
+ },
+ {
+  "name": "HP-UX",
+  "aliases": [
+   "HPUX"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "mid"
+ },
+ {
+  "name": "illumos",
+  "aliases": [
+   "Illumos OS"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "deep"
+ },
+ {
+  "name": "Xenix",
+  "aliases": [
+   "Microsoft Xenix"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "deep"
+ },
+ {
+  "name": "Ultrix",
+  "aliases": [
+   "DEC Ultrix"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "deep"
+ },
+ {
+  "name": "386BSD",
+  "aliases": [
+   "386 BSD"
+  ],
+  "sub_kind": "general-purpose Unix-like",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows",
+  "aliases": [
+   "Microsoft Windows",
+   "MS Windows"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "common"
+ },
+ {
+  "name": "macOS",
+  "aliases": [
+   "Mac OS X",
+   "OS X",
+   "Mac OS"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "common"
+ },
+ {
+  "name": "MS-DOS",
+  "aliases": [
+   "MSDOS",
+   "DOS"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "common"
+ },
+ {
+  "name": "Chrome OS",
+  "aliases": [
+   "ChromeOS"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "common"
+ },
+ {
+  "name": "Haiku",
+  "aliases": [
+   "Haiku OS"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "mid"
+ },
+ {
+  "name": "BeOS",
+  "aliases": [
+   "Be OS"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "mid"
+ },
+ {
+  "name": "AmigaOS",
+  "aliases": [
+   "Amiga OS"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "mid"
+ },
+ {
+  "name": "OS/2",
+  "aliases": [
+   "OS2",
+   "OS/2 Warp"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "mid"
+ },
+ {
+  "name": "CP/M",
+  "aliases": [
+   "CPM",
+   "Control Program for Microcomputers"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "mid"
+ },
+ {
+  "name": "NEXTSTEP",
+  "aliases": [
+   "NeXTSTEP",
+   "NeXT Step"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "deep"
+ },
+ {
+  "name": "Atari TOS",
+  "aliases": [
+   "TOS"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "deep"
+ },
+ {
+  "name": "RISC OS",
+  "aliases": [
+   "RISCOS"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "deep"
+ },
+ {
+  "name": "Classic Mac OS",
+  "aliases": [
+   "System 7",
+   "Mac OS 9"
+  ],
+  "sub_kind": "desktop and personal",
+  "depth": "deep"
+ },
+ {
+  "name": "Android",
+  "aliases": [
+   "Google Android"
+  ],
+  "sub_kind": "mobile",
+  "depth": "common"
+ },
+ {
+  "name": "iOS",
+  "aliases": [
+   "iPhone OS"
+  ],
+  "sub_kind": "mobile",
+  "depth": "common"
+ },
+ {
+  "name": "Symbian",
+  "aliases": [
+   "Symbian OS"
+  ],
+  "sub_kind": "mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "webOS",
+  "aliases": [
+   "Palm webOS",
+   "HP webOS"
+  ],
+  "sub_kind": "mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "BlackBerry OS",
+  "aliases": [
+   "BlackBerry",
+   "RIM OS"
+  ],
+  "sub_kind": "mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Phone",
+  "aliases": [
+   "Windows Phone OS"
+  ],
+  "sub_kind": "mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "HarmonyOS",
+  "aliases": [
+   "Harmony OS"
+  ],
+  "sub_kind": "mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "Tizen",
+  "aliases": [
+   "Samsung Tizen"
+  ],
+  "sub_kind": "mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "Fuchsia",
+  "aliases": [
+   "Google Fuchsia"
+  ],
+  "sub_kind": "mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "Palm OS",
+  "aliases": [
+   "PalmOS"
+  ],
+  "sub_kind": "mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "KaiOS",
+  "aliases": [
+   "Kai OS"
+  ],
+  "sub_kind": "mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "Multics",
+  "aliases": [
+   "MULTICS"
+  ],
+  "sub_kind": "mainframe and batch",
+  "depth": "mid"
+ },
+ {
+  "name": "OS/360",
+  "aliases": [
+   "OS 360",
+   "IBM OS/360"
+  ],
+  "sub_kind": "mainframe and batch",
+  "depth": "mid"
+ },
+ {
+  "name": "VMS",
+  "aliases": [
+   "OpenVMS",
+   "VAX/VMS"
+  ],
+  "sub_kind": "mainframe and batch",
+  "depth": "mid"
+ },
+ {
+  "name": "THE multiprogramming system",
+  "aliases": [
+   "THE system"
+  ],
+  "sub_kind": "mainframe and batch",
+  "depth": "deep"
+ },
+ {
+  "name": "ITS",
+  "aliases": [
+   "Incompatible Timesharing System"
+  ],
+  "sub_kind": "mainframe and batch",
+  "depth": "deep"
+ },
+ {
+  "name": "Atlas Supervisor",
+  "aliases": [
+   "Atlas supervisor"
+  ],
+  "sub_kind": "mainframe and batch",
+  "depth": "deep"
+ },
+ {
+  "name": "CTSS",
+  "aliases": [
+   "Compatible Time-Sharing System"
+  ],
+  "sub_kind": "mainframe and batch",
+  "depth": "deep"
+ },
+ {
+  "name": "RSTS/E",
+  "aliases": [
+   "RSTS E"
+  ],
+  "sub_kind": "mainframe and batch",
+  "depth": "deep"
+ },
+ {
+  "name": "TOPS-20",
+  "aliases": [
+   "TOPS 20"
+  ],
+  "sub_kind": "mainframe and batch",
+  "depth": "deep"
+ },
+ {
+  "name": "Plan 9",
+  "aliases": [
+   "Plan 9 from Bell Labs",
+   "Plan9"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "mid"
+ },
+ {
+  "name": "Minix",
+  "aliases": [
+   "MINIX"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "common"
+ },
+ {
+  "name": "Mach",
+  "aliases": [
+   "CMU Mach",
+   "GNU Mach"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "deep"
+ },
+ {
+  "name": "GNU Hurd",
+  "aliases": [
+   "Hurd",
+   "GNU/Hurd"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "deep"
+ },
+ {
+  "name": "seL4",
+  "aliases": [
+   "L4"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "deep"
+ },
+ {
+  "name": "Barrelfish",
+  "aliases": [
+   "Barrelfish OS"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "deep"
+ },
+ {
+  "name": "Singularity",
+  "aliases": [
+   "Singularity OS",
+   "Microsoft Singularity"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "deep"
+ },
+ {
+  "name": "SPIN",
+  "aliases": [
+   "SPIN OS"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "deep"
+ },
+ {
+  "name": "Nemesis",
+  "aliases": [
+   "Nemesis OS"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "deep"
+ },
+ {
+  "name": "Oberon",
+  "aliases": [
+   "Oberon System",
+   "Oberon OS"
+  ],
+  "sub_kind": "research and microkernel",
+  "depth": "deep"
+ },
+ {
+  "name": "TempleOS",
+  "aliases": [
+   "Temple OS"
+  ],
+  "sub_kind": "hobby and teaching",
+  "depth": "deep"
+ },
+ {
+  "name": "SerenityOS",
+  "aliases": [
+   "Serenity OS",
+   "Serenity"
+  ],
+  "sub_kind": "hobby and teaching",
+  "depth": "mid"
+ },
+ {
+  "name": "xv6",
+  "aliases": [
+   "XV6"
+  ],
+  "sub_kind": "hobby and teaching",
+  "depth": "mid"
+ },
+ {
+  "name": "Pintos",
+  "aliases": [
+   "PintOS"
+  ],
+  "sub_kind": "hobby and teaching",
+  "depth": "deep"
+ },
+ {
+  "name": "Nachos",
+  "aliases": [
+   "NachOS"
+  ],
+  "sub_kind": "hobby and teaching",
+  "depth": "deep"
+ },
+ {
+  "name": "MenuetOS",
+  "aliases": [
+   "Menuet OS"
+  ],
+  "sub_kind": "hobby and teaching",
+  "depth": "deep"
+ },
+ {
+  "name": "KolibriOS",
+  "aliases": [
+   "Kolibri OS",
+   "Kolibri"
+  ],
+  "sub_kind": "hobby and teaching",
+  "depth": "deep"
+ }
+]

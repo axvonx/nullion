@@ -1,0 +1,56 @@
+[
+ {
+  "name": "Sony NEWS",
+  "aliases": [
+   "NEWS-OS"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Vanguard",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apollo Domain",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "XNU",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nukernel",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Quark",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HongMeng Kernel",
+  "aliases": [
+   "HongMeng"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TRON",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "GNU Mach",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SteamOS",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

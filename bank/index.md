@@ -189,7 +189,7 @@
 | monitoring-system | Name a monitoring system | os-systems | draft | 67 | 66 | 0 |
 | network-protocol | Name a network protocol | os-systems | approved | 184 | 180 | 67 |
 | nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
-| operating-system | Name an operating system | os-systems | approved | 2226 | 2205 | 33 |
+| operating-system | Name an operating system | os-systems | approved | 2239 | 2218 | 31 |
 | routing-protocol | Name a routing protocol | os-systems | draft | 76 | 74 | 1 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 100 | 98 | 33 |
 | socket-address-family | Name a socket address family | os-systems | draft | 61 | 60 | 0 |
@@ -197,7 +197,7 @@
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 34 | 32 | 14 |
 | tls-extension | Name a TLS extension | os-systems | draft | 0 | 0 | 7 |
 | unix-command | Name a Unix command | os-systems | approved | 419 | 417 | 46 |
-| unix-daemon | Name a Unix daemon | os-systems | approved | 1173 | 1169 | 0 |
+| unix-daemon | Name a Unix daemon | os-systems | approved | 1177 | 1173 | 0 |
 | unix-shell | Name a Unix shell | os-systems | draft | 41 | 39 | 12 |
 | unix-signal | Name a Unix signal | os-systems | draft | 56 | 54 | 2 |
 | window-manager | Name a window manager | os-systems | draft | 80 | 78 | 1 |

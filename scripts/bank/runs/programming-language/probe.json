@@ -1,0 +1,397 @@
+[
+ {
+  "name": "C",
+  "aliases": [
+   "ANSI C"
+  ],
+  "sub_kind": "systems",
+  "depth": "common"
+ },
+ {
+  "name": "C++",
+  "aliases": [
+   "Cpp"
+  ],
+  "sub_kind": "systems",
+  "depth": "common"
+ },
+ {
+  "name": "Rust",
+  "aliases": [
+   "rustlang"
+  ],
+  "sub_kind": "systems",
+  "depth": "common"
+ },
+ {
+  "name": "Zig",
+  "aliases": [],
+  "sub_kind": "systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Ada",
+  "aliases": [],
+  "sub_kind": "systems",
+  "depth": "mid"
+ },
+ {
+  "name": "D",
+  "aliases": [
+   "Dlang"
+  ],
+  "sub_kind": "systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Nim",
+  "aliases": [],
+  "sub_kind": "systems",
+  "depth": "mid"
+ },
+ {
+  "name": "BCPL",
+  "aliases": [
+   "Basic Combined Programming Language"
+  ],
+  "sub_kind": "systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Modula-2",
+  "aliases": [
+   "Modula2"
+  ],
+  "sub_kind": "systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Oberon",
+  "aliases": [],
+  "sub_kind": "systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Mesa",
+  "aliases": [],
+  "sub_kind": "systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Python",
+  "aliases": [
+   "Python3"
+  ],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "JavaScript",
+  "aliases": [
+   "ECMAScript"
+  ],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "Java",
+  "aliases": [
+   "Java SE"
+  ],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "Go",
+  "aliases": [
+   "Golang"
+  ],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "Ruby",
+  "aliases": [],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "PHP",
+  "aliases": [
+   "PHP: Hypertext Preprocessor"
+  ],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "C#",
+  "aliases": [
+   "CSharp",
+   "C-Sharp"
+  ],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "Kotlin",
+  "aliases": [],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "Swift",
+  "aliases": [],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "TypeScript",
+  "aliases": [],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "Perl",
+  "aliases": [
+   "Perl 5"
+  ],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "Lua",
+  "aliases": [],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "common"
+ },
+ {
+  "name": "Smalltalk",
+  "aliases": [],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "mid"
+ },
+ {
+  "name": "Icon",
+  "aliases": [],
+  "sub_kind": "general-purpose and scripting",
+  "depth": "deep"
+ },
+ {
+  "name": "Haskell",
+  "aliases": [],
+  "sub_kind": "functional",
+  "depth": "mid"
+ },
+ {
+  "name": "OCaml",
+  "aliases": [
+   "Objective Caml"
+  ],
+  "sub_kind": "functional",
+  "depth": "mid"
+ },
+ {
+  "name": "Erlang",
+  "aliases": [],
+  "sub_kind": "functional",
+  "depth": "mid"
+ },
+ {
+  "name": "Lisp",
+  "aliases": [
+   "Common Lisp"
+  ],
+  "sub_kind": "functional",
+  "depth": "mid"
+ },
+ {
+  "name": "Standard ML",
+  "aliases": [
+   "SML"
+  ],
+  "sub_kind": "functional",
+  "depth": "deep"
+ },
+ {
+  "name": "Scheme",
+  "aliases": [],
+  "sub_kind": "functional",
+  "depth": "deep"
+ },
+ {
+  "name": "Miranda",
+  "aliases": [],
+  "sub_kind": "functional",
+  "depth": "deep"
+ },
+ {
+  "name": "Clean",
+  "aliases": [],
+  "sub_kind": "functional",
+  "depth": "deep"
+ },
+ {
+  "name": "Hope",
+  "aliases": [],
+  "sub_kind": "functional",
+  "depth": "deep"
+ },
+ {
+  "name": "Prolog",
+  "aliases": [],
+  "sub_kind": "logic",
+  "depth": "mid"
+ },
+ {
+  "name": "Datalog",
+  "aliases": [],
+  "sub_kind": "logic",
+  "depth": "deep"
+ },
+ {
+  "name": "Mercury",
+  "aliases": [],
+  "sub_kind": "logic",
+  "depth": "deep"
+ },
+ {
+  "name": "APL",
+  "aliases": [],
+  "sub_kind": "array and stack",
+  "depth": "mid"
+ },
+ {
+  "name": "Forth",
+  "aliases": [],
+  "sub_kind": "array and stack",
+  "depth": "mid"
+ },
+ {
+  "name": "J",
+  "aliases": [],
+  "sub_kind": "array and stack",
+  "depth": "deep"
+ },
+ {
+  "name": "K",
+  "aliases": [],
+  "sub_kind": "array and stack",
+  "depth": "deep"
+ },
+ {
+  "name": "Factor",
+  "aliases": [],
+  "sub_kind": "array and stack",
+  "depth": "deep"
+ },
+ {
+  "name": "PostScript",
+  "aliases": [],
+  "sub_kind": "array and stack",
+  "depth": "deep"
+ },
+ {
+  "name": "COBOL",
+  "aliases": [],
+  "sub_kind": "historical and business",
+  "depth": "mid"
+ },
+ {
+  "name": "Fortran",
+  "aliases": [
+   "FORTRAN"
+  ],
+  "sub_kind": "historical and business",
+  "depth": "mid"
+ },
+ {
+  "name": "ALGOL",
+  "aliases": [
+   "ALGOL 60"
+  ],
+  "sub_kind": "historical and business",
+  "depth": "mid"
+ },
+ {
+  "name": "Pascal",
+  "aliases": [],
+  "sub_kind": "historical and business",
+  "depth": "mid"
+ },
+ {
+  "name": "BASIC",
+  "aliases": [],
+  "sub_kind": "historical and business",
+  "depth": "mid"
+ },
+ {
+  "name": "Simula",
+  "aliases": [],
+  "sub_kind": "historical and business",
+  "depth": "deep"
+ },
+ {
+  "name": "Plankalkül",
+  "aliases": [
+   "Plankalkul"
+  ],
+  "sub_kind": "historical and business",
+  "depth": "deep"
+ },
+ {
+  "name": "RPG",
+  "aliases": [],
+  "sub_kind": "historical and business",
+  "depth": "deep"
+ },
+ {
+  "name": "PL/I",
+  "aliases": [
+   "PL1"
+  ],
+  "sub_kind": "historical and business",
+  "depth": "deep"
+ },
+ {
+  "name": "JOVIAL",
+  "aliases": [],
+  "sub_kind": "historical and business",
+  "depth": "deep"
+ },
+ {
+  "name": "SNOBOL",
+  "aliases": [],
+  "sub_kind": "historical and business",
+  "depth": "deep"
+ },
+ {
+  "name": "Brainfuck",
+  "aliases": [],
+  "sub_kind": "esoteric",
+  "depth": "mid"
+ },
+ {
+  "name": "INTERCAL",
+  "aliases": [],
+  "sub_kind": "esoteric",
+  "depth": "mid"
+ },
+ {
+  "name": "Whitespace",
+  "aliases": [],
+  "sub_kind": "esoteric",
+  "depth": "deep"
+ },
+ {
+  "name": "Befunge",
+  "aliases": [],
+  "sub_kind": "esoteric",
+  "depth": "deep"
+ },
+ {
+  "name": "Malbolge",
+  "aliases": [],
+  "sub_kind": "esoteric",
+  "depth": "deep"
+ }
+]

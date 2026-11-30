@@ -6,150 +6,32 @@ Counts only rows that also mention: daemon, service.
 
 ## unix-daemon
 
-55 candidates; 42 with no evidence.
+4 candidates; 4 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| moused | 3 | 1 | 8 | 0.95 | race | judge | race | — |
-| unbound | 0 | 7 | 66 | 0.80 | npe | counts | npe | — |
-| cron | 2 | 1 | 1 | 0.65 | off-by-one | judge | off-by-one | — |
-| dma ⚠ counts said npe | 17 | 0 | 12 | 0.60 | heisenbug | judge (override) | heisenbug | — |
-| syslogd | 1 | 0 | 1 | 0.20 | off-by-one | judge | off-by-one | — |
-| klogd | 6 | 0 | 0 | 0.20 | leak | judge | leak | — |
-| mountd | 5 | 0 | 0 | 0.20 | leak | judge | leak | — |
-| nfsd | 4 | 0 | 0 | 0.18 | npe | judge | npe | — |
-| sendmail | 0 | 0 | 1 | 0.13 | off-by-one | judge | off-by-one | — |
-| comsat | 0 | 0 | 1 | 0.13 | heisenbug | judge | heisenbug | — |
-| inetd | 0 | 0 | 0 | 0.00 | womm | pin | npe | — |
-| tftpd ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| fingerd | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
-| nscd ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| rpcbind ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| auditd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| blacklistd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| bootpd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| ftp-proxy ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| gssd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| powerd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| rarpd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| rpc.lockd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| rpc.statd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| rtadvd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| rtsold ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| rwhod ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| ypbind ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| ypserv ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| auditdistd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| bootparamd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| bsnmpd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ctld ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| nfscbd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| nfsuserd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| pppoed ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rbootd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| route6d ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rpc.rquotad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rpc.rstatd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rpc.rusersd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rpc.rwalld ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rpc.sprayd | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
-| rpc.tlsclntd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rpc.tlsservd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rpc.yppasswdd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rpc.ypupdated ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rpc.ypxfrd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rrenumd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| tftp-proxy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ypldap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| iscsid ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| talkd | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
-| watchdogd ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| tcpd ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| X Font Server ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| nilfs_cleanerd ⚠ no evidence | 8 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| buf_daemon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| prometheus_sysctl_exporter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): dma (counts said npe, now heisenbug)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: accounts-daemon, acpi_fakekeyd, acpid, adbd, afpd, afsd, airplayxpchelper, airportd, akd, alertmanager-irc-relay, alwaysonexclavesd, amfid, amidxtaped, amindexd, ampr-ripd, amsaccountsd, amsengagementd, amsondevicestoraged, amuled, anacron, analyticsd, anope, anytun, apache2, apcupsd, apfsd, appinstalld, applecredentialmanagerdaemon, appleeventsd, appleh13camerad, appleh16camerad, appleidsetupd, applekeystored, applessdstatistics, approx, appstorecomponentsd, aprsdigi, aprx, apsd, apt-cacher-ng, argus, armagetronad-dedicated, arpalert, arpon, arpwatch, askpermissiond, assetcache, assetcachelocatorservice, assetcachemanagerservice, assetcachetetheratorservice, assistant_cdmd, assistantd, at-spi2-registryd, atalkd, atd, atftpd, atheme-services, atmarpd, atmsigd, atopacctd, attentionawarenessd, audioaccessoryd, audiocomponentregistrar, audiomxd, auditd, auditdistd, authdaemond, autofsd, automountd, autounmountd, avahi-autoipd, avahi-daemon, avahi-dnsconfd, avatarsd, avbdeviced, avconferenced, axassetsd, axfrdns, ayatana-indicator-keyboard, ayatana-indicator-sound, babeld, backgroundtaskmanagementd, backupd, bacula-fd, bacula-sd, bamfdaemon, bandwidthd, batmand, bbackupd, bbstored, bcron-sched, bdflush, beanstalkd, betaenrollmentd, bfdd, bgpd, biboumi, binkd, biomesyncd, biometrickitd, biometryd, bip, bird, bitlbee, blacklistd, blahpd_daemon, blkmapd, bluealsa, bluetoothaudiod, bluetoothd, bluetoothuiservice, bluetoothuserd, boltd, bookassetd, bookdatastored, bootinstalld, bootparamd, bootpd, bpftune, brltty, bsnmpd, bthidd, btleserver, btpand, budgie-extras-daemon, bumblebeed, burp, businessservicesd, c-icap, caddy, calaccessd, callhistoryd, callintelligenced, callservicesd, cameracaptured, captiveagent, carbon-c-relay, cdemu-daemon, cdpd, ceph-crash, ceph-mon, certmonger, cf-execd, cf-monitord, cf-serverd, cfingerd, cfnetworkagent, cfprefsd, charon-systemd, chasquid, chronod, chronyd, ckb-next-daemon, ckdiscretionaryd, clamav-daemon, clamav-milter, clamd, clamsmtpd, cloudd, cloudphotod, cnid_dbd, cnid_metad, collectd, colord, colorsyncd, com.apple.cmio.registerassistantservice, com.apple.ifdreader, com.apple.speech.speechsynthesisd, communicationtrustd, companiond, comsat, condor_credd, condor_had, condor_procd, condor_schedd, condor_startd, configd, conman, conmand, connman-vpnd, connmand, conntrackd, conserver, contactsd, containerd, containermanagerd, containermanagerd_system, contentlinkingd, contextstored, coreaudiod, coreauthd, corebrightnessd, corecaptured, coredatad, coreduetd, coreidvd, coreimportd, coreservicesd, corespeechd, corespotlightd, corestoraged, coresymbolicationd, corosync, corosync-notifyd, corosync-qdevice, corosync-qnetd, coturn, countryd, courier-authdaemon, courieresmtpd, courierldapaliasd, couriertcpd, cron, crossfire-server, crowdsec, crowdsec-firewall-bouncer, cryptexd, ctdb, ctkahp, ctkd, ctld, cups-browsed, cups-lpd, cupsd, curvedns, cvsd, cwdaemon, cyclades-serial-client, cyrus, cyrus-imapd, darkstat, dasd, dataaccessd, datadetectorssourceaccess, dbskkd-cdb, dbus-broker, dbus-daemon, deepin-log-viewer-daemon, devd, devicecheckd, dhcp-helper, dhcpd, dibbler-relay, dibbler-server, dicod, dictd, digest-service, direvent, dirhelper, dirmngr, diskarbitrationd, diskd, diskimagesiod, distcc, distnoted, dlm_controld, dlm_recoverd, dlt-daemon, dlt-dbus, dlt-system, dma, dmeventd, dnscache, dnscrypt-proxy, dnsdist, dnsmasq, dnsproxy, dnssec-triggerd, docker-registry, dockerd, donotdisturbd, dovecot, dprivacyd, duetexpertd, dunst, dynamic_pager, e2guardian, earlyoom, ecryptfs-kthread, efingerd, eg25-manager, eigrpd, eiskaltdcpp-daemon, ejabberd, ekeyd, endlessh, endpointsecurityd, enhancedloggingd, epmd, ergochat, espeakup, etcd, evinced, evremap, exchangesyncd, exim, f2fs_discard, fabricd, facetimemessagestored, fairplayd, familycircled, familynotificationd, fapolicyd, farpd, fastnetmon, fcgiwrap, feedbackd, fence_virtd, filecoordinationd, fileproviderd, filevaultd, financed, findmybeaconingd, findmydeviced, fingerd, firmwaresyncd, fnott, followupd, fprintd, fprobe, frauddefensed, freeradius, fseventsd, fskitd, ftp-proxy, ftpd, fwcheck_psad, fwknopd, fwlogwatch, fwupd, g15daemon, gamecontrolleragentd, gamecontrollerd, gamed, gamemoded, gamepolicyd, gammu-smsd, garagemq, garbd, gdm3, gdnsd, gdomap, gearmand, generativeexperiencesd, geoanalyticsd, gerbera, getty, gfmd, gfs2_logd, gfs2_quotad, ggated, gkrellmd, glacier2router, glewlwyd, globus-gatekeeper, glusterd, glustereventsd, gnome-keyring-daemon, gnome-remote-desktop-daemon, gnupg-pkcs11-scd-proxy, goa-daemon, gobgpd, goiardi, gotd, gpg-agent, gpm, gpsd, gputoolsserviced, greetd, gsd-keyboard, gsd-smartcard, gsd-sound, gsscred, gssd, gssproxy, gvfs-daemon, gvfsd-dnssd, gvfsd-wsdd, ha_cluster_exporter, ha_logd, haproxy, hastd, haveged, hcsecd, hd-idle, hdapsd, helpd, hexagonrpcd, hfaxd, hidd, hitch, homeenergyd, homeeventsd, hostapd, httpd, hv-kvp-daemon, hv-vss-daemon, hwlatd, i2pd, i8kmon, ibacm, ibus-daemon, iceccd, icegridnode, icegridregistry, icinga2, icingadb, icloudusernotificationsd, iconservicesd, identityservicesd, iiod, iked, ilmid, imap4d, imapd, in.nnrpd, in.ntalkd, in.uucpd, incrond, inetd, inetutils-inetd, inetutils-syslogd, infnoise, init, innd, inputanalyticsd, inputlircd, inspircd, installcoordinationd, installd, internetsharing, iodine, ipmidetectd, ipmievd, ipmiseld, ipp-usb, ipwatchd, ircd, ircd-hybrid, ircd-ircu, irqbalance, iscsid, iscsiuio, isisd, isnsd, isnsdd, istgt, iwd, iwpmd, ixfrdist, j1939acd, jabberd, jackd, jffs2_gcd_mtd, jitterentropy-rngd, kadmind, kamailio, kauditd, kbnepd, kcompactd, kdamond, kdc, kea-ctrl-agent, kea-dhcp-ddns, kea-dhcp4, kea-dhcp6, keepalived, kerneleventagent, kernelmanagerd, keyboardservicesd, keyboxd, keychainsharingmessagingd, keyd, khidpd, khugepaged, khungtaskd, klogd, kmmpd, kmsgsd, knockd, knotd, knowledgeconstructiond, knxd, kpasswdd, kpktgend, krb5-kpropd, krb5kdc, kresd, krfcommd, krxrpcio, ksmbd, ksmbd-durable-scavenger, ksmbd.mountd, ksmd, ksmtuned, ksoftirqd, kswapd, kthreadd, ktimers, kupdated, l2tpns, ladvd, languageassetd, launchd, launchservicesd, lcd4linux, lcdd, lcdproc, ldpd, leafnode, ledmon, libvirtd, lightdm, lighttpd, lircd, lircmd, lldpad, lldpd, localizationswitcherd, locationaccessstored, locationd, lockdownmoded, logd, logd_helper, logid, logind, loginitemregisterd, loginwindow, lomiri-history-daemon, lomiri-location-service-trust-stored, lomiri-telephony-service-approver, lomiri-telephony-service-handler, lomiri-url-dispatcher, lpd, lpsched, lrmd, lsyncd, lttng-sessiond, lvmlockd, lvmpolld, lxc-monitord, lxcfs, lxd, lxd-agent, lxdm, lxsettings-daemon, lyskomd, mactelnetd, mailfromd, mailutils-pop3d, mako, managedappdistributiond, managedclient, mapspushd, mapssyncd, master, mate-settings-daemon, mbpfan, mcstransd, mdmclient, mdnsd, mdnsresponder, mdnsresponderhelper, mds, mds_stores, mdworker, mdworker_shared, mediaanalysisd, mediacontinuityd, mediaremoted, mediasharingd, memcached, merecat, mgmtd, milter-greylist, mimedefang, mimedefang-multiplexor, mini-httpd, minidlnad, miniflux, minissdpd, miredo, miredo-server, mirrorbits, misagent, mlhostd, mobile_obliterator, mobile_storage_proxy, mobileactivationd, mobileassetd, mobilegestalthelper, mobilestoragemounter, mobiletimerd, modemmanager, mon, monit, monopd, mosquitto, motion, mountd, moused, mpcd, mpd, mpdscribble, mpris-proxy, mptcpd, mtail, multipathd, munge, munged, myproxy-server, mysqld, named, natd, nats-server, naturallanguaged, nbd-server, ndppd, nearbyd, nehelper, nesessionmanager, netatalk, netauthagent, netauthsysagent, netplugd, networkmanager, nextcloud-spreed-signaling-proxy, nfacctd, nfcapd, nfcd, nfpcapd, nfs-idmapd, nfscbd, nfsd, nfsdcld, nfsuserd, nftlb, ngetty, nginx, ngircd, nhrpd, nmbd, nodm, notification-daemon, notify-osd, notifyd, ns-slapd, nsca, nsca-ng, nscd, nsd, nslcd, nsurlsessiond, ntfy, ntpd, nullidentd, nullmailer-send, nullmailer-smtpd, numad, nutcracker, oahd, oahd-root-helper, oar-server, oar_meta_sched, ocserv, ocspd, oddjobd, odproxyd, ofonod, oidentd, olad, onak, online-auth-agent, openbgpd, openbsd-inetd, opendirectoryd, opendkim, opendmarc, openhpid, openiked, opennds, openntpd, opensm, opensmtpd, opentracker, openvpn, openvpn3-autoload, orthanc, osanalyticshelper, osmo-bsc, osmo-ggsn, osmo-gtphub, osmo-hlr, osmo-mgw, osmo-msc, osmo-pcu, osmo-sgsn, osmo-stp, ospf6d, ospfd, ospredictiond, osspd, ovn-controller, ovn-controller-vtep, ovn-ic, ovn-northd, ovs-vswitchd, owftpd, owhttpd, owserver, oxenstored, p910nd, pacemaker-attrd, pacemaker-based, pacemaker-controld, pacemaker-execd, pacemaker-fenced, pacemaker-remoted, pacemaker-schedulerd, pacemakerd, packagekitd, papd, parentalcontrolsd, parsec, partimaged, passd, pathd, pboard, pbrd, pcapd, pcscd, pd-mapper, pdflush, pdns_recursor, pdns_server, peakpowermanagerd, peopled, perdition, perfpowermetricd, perfpowerservices, perfpowerservicesextended, pflogd, pgagroal, pgbouncer, pgpool, pgqd, photoanalysisd, photolibraryd, pim6d, pimd, pipewire, pipewire-pulse, pkcs11-daemon, plasma-kactivitymanagerd, plasma-kded, plymouth, pmacctd, pmbgpd, pmbmpd, pmcd, pmie, pmlogger, pmtelemetryd, polkitd, pommed, popa3d, poppassd, portsentry, postfix, postgres, postsrsd, pound, power-profiles-daemon, powerd, powerexperienced, powerline-daemon, powerloghelperd, powermand, poweruiagent, pppd, pppoed, pptpd, preload, privoxy, proactived, proactiveeventtrackerd, proftpd, progressd, prometheus, prometheus-alertmanager, prometheus-apache-exporter, prometheus-bind-exporter, prometheus-bird-exporter, prometheus-blackbox-exporter, prometheus-dnsmasq-exporter, prometheus-elasticsearch-exporter, prometheus-exporter-exporter, prometheus-haproxy-exporter, prometheus-ipmi-exporter, prometheus-libvirt-exporter, prometheus-mongodb-exporter, prometheus-mqtt-exporter, prometheus-mysqld-exporter, prometheus-nextcloud-exporter, prometheus-nginx-exporter, prometheus-node-exporter, prometheus-pgbouncer-exporter, prometheus-phpfpm-exporter, prometheus-postfix-exporter, prometheus-postgres-exporter, prometheus-process-exporter, prometheus-pushgateway, prometheus-redis-exporter, prometheus-smokeping-prober, prometheus-snmp-exporter, prometheus-squid-exporter, prometheus-varnish-exporter, promotedcontentd, prosody, psad, psadwatchd, ptpcamerad, ptpd, pulseaudio, pure-authd, pure-certd, pure-ftpd, pure-ftpd-ldap, pure-ftpd-mysql, qemu-vmsr-helper, qmail, qrtr-ns, quasselcore, quicklookd, quota_nld, racoon, radsecproxy, radvd, rapportd, rarpd, rasdaemon, ratbagd, rbldns, rblsmtpd, rbootd, rdma-ndd, rdnssd, readsb, realmd, recentsd, receptor, redis-sentinel, redis-server, redsocks, remctld, remindd, remotemanagementd, renderd, replayd, reportcrash, reportmemoryexception, repowerd, restic-rest-server, restorecond, revisiond, rinetd, ripd, ripngd, rmtfs, rngd, robustirc-bridge, route6d, routined, rpc-svcgssd, rpc.idmapd, rpc.lockd, rpc.rquotad, rpc.rstatd, rpc.rusersd, rpc.rwalld, rpc.sprayd, rpc.statd, rpc.tlsclntd, rpc.tlsservd, rpc.yppasswdd, rpc.ypupdated, rpc.ypxfrd, rpcbind, rplayd, rrdcached, rrenumd, rspamd, rsyslogd, rtadvd, rtcreportingd, rtkit-daemon, rtpengine, rtpengine-recording, rtsold, runit, runningboardd, rwhod, rygel, s6-svscan, sackd, samhain, sandboxd, saned, sanlock, saslauthd, sbd, scanbd, scanlogd, screensharingd, sddm, sdpd, seaf-daemon, seahorse-daemon, searchpartyd, seatd, secd, secinitd, securityd, securityuploadd, sendmail, ser2net, serf, sfacctd, shairport-sync, sharedfilelistd, sharingd, shibd, shiny-server, siriactionsd, siridb-server, siriinferenced, siriknowledged, sirittsd, slapd, slcand, slim, slurmctld, slurmd, slurmdbd, slurmrestd, smartd, smartdns, smbd, smcrouted, smsd, smtpd, snapd, snapperd, snapserver, sndiod, sniproxy, snmpd, snmptrapd, snowflake-proxy, socklog, softflowd, softwareupdated, sogod, soju, solid-pop3d, spacenavd, spamass-milter, speakersafetyd, speech-dispatcher, spice-vdagent, spice-webdavd, sportsd, spotlightknowledged, squid, srcpd, srp-mdns-proxy, srp_daemon, ssh-agent, sshd, sshguard, sslh, sssd, staticd, stayrtr, stenographer, storagekitd, storeaccountd, storeassetd, storedownloadd, stubby, sudo_logsrvd, suggestd, supervise-daemon, suricata, svc.configd, svc.startd, svlogd, svxlink, svxreflector, swapspace, swaync, swayosd-libinput-backend, swcd, swtransparencyd, swupdate, sxmo_daemons.sh, sympa, sympa-archived, sympa-bounced, symptomsd, syncthing, sysdiagnosed, sysextd, syslog-ng, syslogd, sysmond, syspolicyd, sysprofd, system_installd, systemd, systemd-homed, systemd-hostnamed, systemd-importd, systemd-journal-gatewayd, systemd-journal-upload, systemd-journald, systemd-localed, systemd-machined, systemd-mountfsd, systemd-networkd, systemd-nsresourced, systemd-oomd, systemd-portabled, systemd-resolved, systemd-socket-proxyd, systemd-timedated, systemd-timesyncd, systemd-userdbd, systemsoundserverd, talkd, taskgated, taskgated-helper, tayga, tccd, tcmu-runner, tcpd, tcpsvd, tcsd, telnetd, testmanagerd, tftp-proxy, tftpd, tgtd, thermald, thermalmonitord, thinkfan, threadradiod, timed, tincd, tiny-dfr, tinydns, tirex-backend-manager, tirex-master, tlshd, tmate-ssh-server, tntnet, tor, touchbarserver, tpm2-abrmd, tqftpserv, tracd, translationd, transmission-daemon, transparencyd, triald, trustd, trustevaluationagent, tumblerd, uacctd, uarpassetmanagerd, uarpd, udevd, udevmon, udpsvd, ukui-settings-daemon, ulogd, unbound, unicorn, universalaccessd, unlinkd, unscd, update, upower, upsd, upstart, uptimed, usbguard-daemon, usbguard-notifier, usbmuxd, usbsmartcardreaderd, useractivityd, usereventagent, usernoted, uuidd, uusched, v2ray, v86d, valkey-sentinel, valkey-server, varnishd, varnishncsa, vblade, vdcassistant, vdr, victoria-metrics, videosubscriptionsd, vip-manager, virtlockd, virtlogd, virtual_oss, vnstatd, vrrpd, vsftpd, vzlogger, walldns, watchdog, wdm, wdmd, webdis, webfsd, webinspectord, winbind, windowserver, wireplumber, wpa_supplicant, wsdd2, xartstorageremoted, xdm, xen-kdd, xen-lowmemd, xenconsoled, xenpmd, xenstored, xenwatchdogd, xfce4-notifyd, xfconfd, xfsaild, xinetd, xmms2d, xpcroleaccountd, xprotectd, xrdp, xsand, xscertd, xscreensaver, xsettingsd, yadifad, yggdrasil, ypbind, ypldap, ypserv, yubihsm-connector, yubikey-agent, yubikey-touch-detector, zabbix_agent2, zabbix_agentd, zabbix_web_service, zeitgeist-daemon, zephyrd, zfs-fuse, zfsd, ziproxy, znc
 
+## Re-source report
 
-## Precision sample
+2026-11-30 16:45 UTC, scripts/bank/resource.py (pipeline v1, f4707cb). Everything added is `(auto)`: skim it, flagged lines first.
 
-19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: tcpd (TCP wrapper: inetd runs it per connection as an access-control shim that then execs the service. It is not a background service in its own right.).
+- Answers: 1173 -> 1177 (4 added). Scope: existing.
+- Head recall (probe of 71): 71 -> 71 playable. Still missed (no source names them; add by hand if they belong): none.
+- Precision on added answers: 4/4 members.
+- Sources added to the plan: refs/wikipedia-lists/List_of_Unix_daemons.links.txt; scope Main sources written: freebsd/freebsd-src/usr.sbin, List of Unix daemons, freebsd/freebsd-src/libexec.
+- Cost: 13 calls, 58,072 tokens in, 57,656 out; 242 s wall (memory 67s, sources 3s, pipeline 48s, names 114s, precision 8s).
 
-## Pipeline report
+### Added, by tier
 
-Generated 2026-11-27 19:07 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-Needs a human look:
-- scripts/bank/plans/unix-daemon.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (rpc.sprayd; inetd, fingerd, talkd): the owner vets them
-- scripts/bank/obvious-draft/unix-daemon.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| obvious coverage | PASS | 33/33 obvious answers accepted |
-| duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | PASS | 77/79 answers have a verified link (97%); prompt link yes |
-| precision | PASS | 19/20 sampled answers are members (95%), 18/20 with acceptable tier |
-| answer count | PASS | 79 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 6 | 6 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 25 | 25 |
-| Memory leak | 7 | 7 |
-| Race condition | 15 | 15 |
-| Heisenbug | 22 | 22 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 1.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
-## unix-daemon
-_Name a Unix daemon_
-
-Works on my machine:
-- [ ] inetd
-- [ ] fingerd
-- [ ] talkd
-- [ ] comsat
-- [ ] rwhod
-- [ ] other: 
-
-Bit Flip:
-- [ ] comsat
-- [ ] rbootd
-- [ ] rpc.sprayd
-- [ ] rrenumd
-- [ ] bootparamd
-- [ ] pppoed
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 10 |
-| harvest | done | 3 |
-| filter | done | 53 |
-| compare | done | 0 |
-| escalate | done | 23 |
-| merge | done | 7 |
-| obvious | done | 25 |
-| dupes | done | 0 |
-| links | done | 31 |
-| precision | done | 23 |
-| report | running |  |
+- **Memory leak** (1): X Font Server
+- **Heisenbug** (3): nilfs_cleanerd, buf_daemon, prometheus_sysctl_exporter

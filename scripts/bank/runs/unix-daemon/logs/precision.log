@@ -8,3 +8,9 @@ on, named in its man page. Deep-internals tier fits."}, "comsat": {"member": tru
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-daemon score  [0s, exit 0]
 unix-daemon: precision 95% (19/20), tier ok 18/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-daemon sample 10 --names /Users/axvon/nullion/scripts/bank/runs/unix-daemon/resource-added.json  [0s, exit 0]
+unix-daemon: sampled 4 of 4 unconfirmed answers -> scripts/bank/mined/unix-daemon/sample.json
+
+--- haiku call, 8s, exit 0, prompt 6623 chars, stdout 926 chars
+{"buf_daemon": {"member": true, "tier_ok": true, "why": "FreeBSD kernel buffer-cache flush daemon; the source line from freebsd-src head nouns shows it is named as a daemon, and kernel threads documented as daemons are in scope."}, "prometheus_sysctl_exporter": {"member": true, "tier_ok": true, "why": "Program name taken from a freebsd-src/usr.sbin directory name, a long-running HTTP exporter daemon. Niche, so heisenbug is a reasonable tier."}, "nilfs_cleanerd": {"member": true, "tier_ok": true, "why": "Named NILFS2 cleaner daemon, shown by the kernel source line. The trailing 'daemon' in the listed alias is a generic word, not a separate entry. Filesystem internals fit heisenbug."}, "X Font Server": {"member": true, "tier_ok": true, "why": "Listed in the List of Unix daemons source line and has a Wikipedia article. 'xfs' is its abbreviation, already recorded as its alias. Memory-leak tier fits X-domain users."}}
+stderr: usage: 3923 in, 1478 out

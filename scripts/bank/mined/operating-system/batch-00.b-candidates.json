@@ -1,0 +1,326 @@
+{
+ "operating-system": [
+  {
+   "name": "Linux",
+   "aliases": [
+    "Linux kernel"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AIX Toolbox for Linux Applications (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Android",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Android (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "iOS",
+   "aliases": [
+    "IOS"
+   ],
+   "judge": "npe",
+   "evidence": "IOS 10 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Oracle Solaris",
+   "aliases": [
+    "Solaris"
+   ],
+   "judge": "npe",
+   "evidence": "Oracle Solaris (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Darwin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Darwin (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "XNU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "XNU (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Coherent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coherent (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Helios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Helios (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Idris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Idris (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Kylin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kylin (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "OpenServer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenServer (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Sprite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sprite (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "TRIX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRIX (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "UNOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNOS (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Vino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vino (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Amdahl UTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amdahl UTS (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Sony NEWS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony NEWS (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Plan 9",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Plan 9 from User Space (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Amoeba",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amoeba (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Barrelfish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Barrelfish (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Redox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Redox (operating system) (Wikipedia Category:Unix variants (article titles))"
+  },
+  {
+   "name": "Spring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spring (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Singularity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Singularity (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Midori",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Midori (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Integrity",
+   "aliases": [
+    "INTEGRITY"
+   ],
+   "judge": "leak",
+   "evidence": "Integrity (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "EROS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EROS (microkernel) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "GNU Mach",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GNU Mach (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "L4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "L4 microkernel family (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hydra (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Harmony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HarmonyOS 5 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "JX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JX (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "RIOT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RIOT (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Thoth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thoth (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Verve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Verve (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Vanguard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vanguard (microkernel) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Wombat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wombat (operating system) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "Quark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quark (kernel) (Wikipedia Category:Microkernels (article titles))"
+  },
+  {
+   "name": "HongMeng",
+   "aliases": [
+    "HongMeng Kernel"
+   ],
+   "judge": "race",
+   "evidence": "HongMeng Kernel (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "EKA1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EKA1 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "EKA2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EKA2 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "EPOC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EPOC (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Bada",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bada (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "HarmonyOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HarmonyOS 5 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "webOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WebOS version history (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "BlackBerry OS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Index of articles related to BlackBerry OS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "My Windows Phone (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Aurora OS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aurora OS (Russian mobile platform) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Replicant",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Replicant (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Nura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nura (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "SHR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHR (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEOS (16-bit operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "/e/ OS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ]
+}

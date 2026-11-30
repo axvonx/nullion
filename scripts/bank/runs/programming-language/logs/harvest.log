@@ -1,0 +1,4 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py programming-language  [0s, exit 0]
+programming-language: 2062 mined lines from 9 sources -> 2 batches in scripts/bank/mined/programming-language
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

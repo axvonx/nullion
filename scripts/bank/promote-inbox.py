@@ -156,6 +156,12 @@ def main() -> None:
         ids = args
     else:
         raise SystemExit(__doc__)
+    with pipeline.global_lock("bank"):  # parallel re-sources write other bank files and rebuild the index
+        total = run_all(ids, dry, do_demote, any_source, kept_only)
+    print(f"{total} lines {'demoted' if do_demote else 'promoted'}{' (dry run: nothing written)' if dry else ''}")
+
+
+def run_all(ids: list[str], dry: bool, do_demote: bool, any_source: bool, kept_only: bool) -> int:
     total = 0
     for cid in ids:
         f = misses.bank_file(cid)
@@ -169,9 +175,11 @@ def main() -> None:
             print(f"{cid}: {n} {'demoted' if do_demote else 'promoted'}")
             for x in notes:
                 print(f"  {x}")
-    print(f"{total} lines {'demoted' if do_demote else 'promoted'}{' (dry run: nothing written)' if dry else ''}")
     if not dry and total:
-        subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, check=True, capture_output=True)
+        r = subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, capture_output=True, text=True)
+        if r.returncode:
+            raise SystemExit(f"npm run bank:index failed (exit {r.returncode}):\n{(r.stdout + r.stderr)[-3000:]}")
+    return total
 
 
 if __name__ == "__main__":

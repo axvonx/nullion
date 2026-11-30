@@ -1,0 +1,382 @@
+{
+ "operating-system": [
+  {
+   "name": "A2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A2 (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Aurora OS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Aurora OS (Eeebuntu) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Bada",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bada (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Barrelfish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Barrelfish (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Coherent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coherent (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Copland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Copland (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Cosmos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cosmos (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "CP/M",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CP/M 2.2 (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Darwin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Darwin (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "DOS/360",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DOS/360 and successors (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "DR-DOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DR DOS \"StarTrek\" (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "EPOC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EPOC (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "EROS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EROS (microkernel) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Ésope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ésope (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "FLEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FLEX (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "FlexOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FlexOS 186 (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Fuchsia",
+   "aliases": [
+    "Google Fuchsia"
+   ],
+   "judge": "race",
+   "evidence": "Fuchsia (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "GEORGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEORGE (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GEOS (8-bit operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "GEOS-SE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEOS-SE (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Harmony",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Harmony (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Haiku",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Haiku (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hydra (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Integrity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Integrity (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "ISIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISIS (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Inferno",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inferno (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "JX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JX (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "L4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "L4 microkernel family (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "MP/M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MP/M II (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "MS-DOS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MS-DOS 4.0 (multitasking) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Midori",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Midori (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "NOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOS (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Nemesis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nemesis (computing) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "OS/360",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OS/360 and successors (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "OS/VS2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OS/VS2 (SVS) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Oberon",
+   "aliases": [
+    "Oberon operating system"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oberon (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Pilot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pilot (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "PSOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PSOS (real-time operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Redox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Redox (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Replicant",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Replicant (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Rhapsody",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rhapsody (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "RIOT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RIOT (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "RMX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RMX (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Singularity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Singularity (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SONiC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SONiC (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Sprite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sprite (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Spring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spring (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Syllable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Syllable Desktop (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Symbian",
+   "aliases": [
+    "Symbian platform"
+   ],
+   "judge": "leak",
+   "evidence": "Symbian platform (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "TENEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TENEX (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Thoth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thoth (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Tock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tock (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "TRON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRON Project (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Verve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Verve (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "VM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "VM (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Wombat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wombat (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Zephyr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zephyr (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Android",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Android (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Solaris",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Solaris (operating system) (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "AmigaOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AmigaOS versions (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Amdahl UTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amdahl UTS (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "SteamOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SteamOS (refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines))"
+  }
+ ]
+}

@@ -46,3 +46,40 @@ stderr: usage: 35894 in, 9599 out
 --- haiku call, 8s, exit 0, prompt 58509 chars, stdout 116 chars
 {"aliases": {"MQX": ["MQX RTOS"], "OS/360 MVT": ["Multiprogramming with a Variable number of Tasks"]}, "merges": []}
 stderr: usage: 34735 in, 1434 out
+--- haiku call, 32s, exit 0, prompt 6607 chars, stdout 1339 chars
+{"aliases": {"Windows 10": ["Win10"], "Windows 8": ["Win8"], "Fedora Linux": ["Fedora"], "CentOS": ["Community ENTerprise Operating System"], "Windows Server 2008": ["Win2k8"], "Windows Server 2012 R2": ["Win2012R2"], "IBM i": ["OS/400", "i5/OS"], "QNX": ["QNX Neutrino"], "z/OS": ["OS/390"], "LineageOS": ["CyanogenMod"], "GNO/ME": ["GNO"], "Raspbian": ["Raspberry Pi OS"], "RouterOS": ["MikroTik RouterOS"], "Puppy Linux": ["Puppy"], "Junos": ["Junos OS"], "ThreadX": ["Azure RTOS"], "Kylin": ["Kylin OS"], "GEOS": ["Geoworks Ensemble"], "Contiki": ["Contiki OS"], "Apollo Domain": ["Domain/OS", "Aegis"], "Möbius": ["Mobius"], "TRON": ["The Real-time Operating system Nucleus"]}, "queries": {"TRON": "TRON The Real-time Operating system Nucleus", "GNU Mach": "GNU Mach microkernel", "SteamOS": "SteamOS Valve operating system", "Apollo Domain": "Apollo Domain Domain/OS workstation operating system", "XNU": "XNU X is Not Unix kernel Apple", "HongMeng Kernel": "HongMeng Kernel Huawei microkernel", "Quark": "Quark operating system kernel", "Vanguard": "Vanguard operating system kernel", "EKA1": "EKA1 operating system kernel", "EKA2": "EKA2 operating system kernel", "Nukernel": "Nukernel microkernel operating system", "WarpOS": "WarpOS Amiga PowerPC operating system", "Sony NEWS": "Sony NEWS workstation NEWS-OS operating system"}}
+stderr: usage: 4300 in, 7531 out
+--- haiku call, 27s, exit 0, prompt 5339 chars, stdout 622 chars
+{"aliases": {"Mac OS X Panther": ["Mac OS X 10.3"], "Mac OS X 10.1": ["Puma"], "OpenHarmony": ["OHOS"], "Android Donut": ["Android 1.6"], "IRIX": ["SGI IRIX"], "eCos": ["embedded Configurable Operating System"], "ScreenOS": ["Juniper ScreenOS"], "Pick operating system": ["Pick OS"], "Fedora CoreOS": ["FCOS"], "SUSE Linux Enterprise": ["SLE"], "XNU": ["X is Not Unix"], "Univention Corporate Server": ["UCS"], "OS/400": ["AS/400"], "UNIX System Services": ["USS"], "Caldera OpenLinux": ["OpenLinux"], "Damn Vulnerable Linux": ["DVL"], "EROS": ["Extremely Reliable Operating System"], "EnGarde Secure Linux": ["EnGarde"]}}
+stderr: usage: 11818 in, 6224 out
+--- haiku call, 24s, exit 0, prompt 5360 chars, stdout 676 chars
+{"aliases": {"UNIX/32V": ["32V"], "System Software 5": ["System 5"], "White Box Enterprise Linux": ["WBEL"], "Trinity Rescue Kit": ["TRK"], "RT-Thread": ["RTT"], "TurnKey Linux Virtual Appliance Library": ["TurnKey Linux"], "A2": ["Bluebottle"], "DG/UX": ["Data General UNIX"], "Debian GNU/NetBSD": ["Debian NetBSD"], "DEC BATCH-11/DOS-11": ["DOS-11", "DOS/BATCH-11"], "IBM TopView": ["TopView"], "LEAF Project": ["LEAF"], "Openwall Project": ["Openwall"], "SHARE Operating System": ["SHARE OS"], "SONiC": ["Software for Open Networking in the Cloud"], "Control Program Facility": [], "Conversational Monitor System": ["CMS"], "SMSQ/E": ["SMSQ"], "3CX Phone System": ["3CX"]}}
+stderr: usage: 3810 in, 5690 out
+--- haiku call, 20s, exit 0, prompt 5357 chars, stdout 507 chars
+{"aliases": {"BOS/360": ["Basic Operating System/360"], "Operating System Embedded": ["OSE", "Enea OSE"], "PenPoint OS": ["PenPoint"], "Stratus VOS": ["VOS"], "OSF/1": ["Digital UNIX"], "TSS/360": ["Time Sharing System/360"], "Batocera.linux": ["Batocera"], "Linux Kodachi": ["Kodachi"], "Soft Hard Real-Time Kernel": ["SHaRK"], "Linux Router Project": ["LRP"], "MaRTE OS": ["MaRTE"], "CNK operating system": ["CNK", "Compute Node Kernel"], "CP-67": ["Control Program/67"], "Citrix WinFrame": ["WinFrame"]}}
+stderr: usage: 3829 in, 4580 out
+--- haiku call, 21s, exit 0, prompt 5573 chars, stdout 237 chars
+{"aliases": {"RC 4000 Multiprogramming System": ["RC 4000"], "UNIVAC EXEC II": ["EXEC II"], "NonStop OS": ["Guardian"], "UCSD p-System": ["p-System"], "I5 OS": ["IBM i"], "Photon OS": ["VMware Photon"], "Kondara MNU/Linux": ["Kondara"]}}
+stderr: usage: 3927 in, 5018 out
+--- haiku call, 18s, exit 0, prompt 5400 chars, stdout 367 chars
+{"aliases": {"Fortran Monitor System": ["FMS"], "Fully Automated Nagios": ["FAN"], "DEFT Linux": ["DEFT"], "Microsoft Daytona": ["Daytona"], "ExtremeXOS": ["EXOS"], "Fabric OS": ["FOS"], "TiMOS": ["SR OS"], "Micro T-Kernel": ["μT-Kernel"], "Livermore Time Sharing System": ["LTSS"], "RTXC Quadros": ["RTXC"], "Wireless identification and sensing platform": ["WISP"]}}
+stderr: usage: 3829 in, 4450 out
+--- haiku call, 15s, exit 0, prompt 5333 chars, stdout 184 chars
+{"aliases": {"Unics": ["Unix"], "NonStop Kernel": ["NSK", "Guardian", "Tandem NonStop"], "Linux Mobile System": ["LiMo"], "Cisco IOS XE": ["IOS XE"], "GNU/Hurd": ["Hurd", "GNU Hurd"]}}
+stderr: usage: 3866 in, 3730 out
+--- haiku call, 14s, exit 0, prompt 5364 chars, stdout 149 chars
+{"aliases": {"Interactive Application System": ["IAS"], "Ubuntu Core": ["Snappy Ubuntu Core"], "AOSC OS": ["AOSC"], "BSD Router Project": ["BSDRP"]}}
+stderr: usage: 3827 in, 3237 out
+--- haiku call, 20s, exit 0, prompt 5341 chars, stdout 394 chars
+{"aliases": {"webOS Open Source Edition": ["webOS OSE"], "Wind River Linux": ["WRL"], "Linux Kamarada": ["Kamarada"], "UOS": ["UnionTech OS"], "MEPIS": ["SimplyMEPIS"], "Moblin": ["Moblin Linux"], "CrunchBang Linux": ["CrunchBang"], "Mac OS X Public Beta": ["Kodiak"], "Peppermint Linux OS": ["Peppermint OS"], "aptosid": ["sidux"], "A/UX": ["Apple Unix"], "Softlanding Linux System": ["SLS"]}}
+stderr: usage: 3824 in, 4665 out
+--- haiku call, 28s, exit 0, prompt 5387 chars, stdout 542 chars
+{"aliases": {"BLAG Linux and GNU": ["BLAG"], "Debian GNU/kFreeBSD": ["Debian kFreeBSD"], "EPOC": ["Symbian OS"], "OS/360": ["IBM OS/360"], "Qt Extended": ["Qtopia"], "Funtoo Linux": ["Funtoo"], "Frugalware Linux": ["Frugalware"], "Foresight Linux": ["Foresight"], "Linpus Linux": ["Linpus"], "Calculate Linux": ["Calculate"], "Familiar Linux": ["Familiar"], "ChorusOS": ["Chorus"], "Nucleus RTOS": ["Nucleus"], "ChibiOS/RT": ["ChibiOS"], "S60": ["Series 60"], "Darik's Boot and Nuke": ["DBAN"], "LEDE": ["OpenWrt"], "Ultrix": ["DEC Ultrix"]}}
+stderr: usage: 3811 in, 6378 out
+--- haiku call, 5s, exit 0, prompt 3592 chars, stdout 37 chars
+{"aliases": {"MQX": ["Precise/MQX"]}}
+stderr: usage: 2684 in, 830 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py operating-system --bare-only --with-search  [225s, exit 0]
+operating-system: {'cid': 'operating-system', 'applied': 0, 'proposed': 89, 'dropped': 47}
+1 categories: 0 entries got aliases, 89 proposals
+

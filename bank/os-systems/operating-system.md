@@ -3,11 +3,11 @@ id: operating-system · domain: os-systems · status: approved
 > Any operating system or OS kernel, current or historical.
 
 ## Off-by-one
-- Linux | GNU/Linux
+- Linux | GNU/Linux | Linux kernel
 - Windows | Microsoft Windows | MS Win
 - macOS | os x | mac os | Mac OS X
 - Android
-- iOS
+- iOS | IPhone OS
 - Ubuntu | Canonical Ubuntu | Ubuntu GNU/linux | Ubuntu Linux operating system | Ubuntu OS | Ubuntu Project (auto)
 - Windows 10 (auto)
 - Windows 11 | Win11 | Microsoft Windows 11 (auto)
@@ -138,7 +138,7 @@ id: operating-system · domain: os-systems · status: approved
 
 ## Memory leak
 - OpenBSD
-- Solaris
+- Solaris | Oracle Solaris
 - Haiku | beos
 - elementary OS | elementary (auto)
 - Windows 10 Mobile | Microsoft Windows 10 Mobile | Windows Phone 10 | Windows Phone 8.2 | Windows Phone 9 (auto)
@@ -174,7 +174,7 @@ id: operating-system · domain: os-systems · status: approved
 - GrapheneOS (auto)
 - Windows IoT Core | Windows 10 IoT Core (auto)
 - Windows RT | Microsoft Windows RT | Windows 8 RT (auto)
-- Symbian | Symbian OS (auto)
+- Symbian | Symbian OS | Symbian platform (auto)
 - Darwin | Apple Darwin | Darwin OS (auto)
 - LineageOS (auto)
 - Mach | Mach kernel | Mach microkernel | CMU Mach (auto)
@@ -343,12 +343,14 @@ id: operating-system · domain: os-systems · status: approved
 - Nura | pmOS | Postmarket OS (auto)
 - IBM AIX | AIX (auto)
 - visionOS | rOS (auto)
+- SteamOS (auto)
+- XNU (auto)
 
 ## Race condition
 - Minix
 - seL4
 - Multics
-- Fuchsia
+- Fuchsia | Google Fuchsia
 - Mac OS 8 | Classic 8 | classic Mac OS 8 (auto)
 - OxygenOS (auto)
 - Astra Linux (auto)
@@ -432,7 +434,7 @@ id: operating-system · domain: os-systems · status: approved
 - 386BSD | Jolix (auto)
 - RISC OS (auto)
 - DR-DOS | Digital Research Disk Operating System | Digital Research DOS | Novell DOS 7 | Novell DOS (auto)
-- Xinuos OpenServer | SCO OpenServer | SCO UNIX (auto)
+- Xinuos OpenServer | SCO OpenServer | SCO UNIX | OpenServer (auto)
 - TWRP (auto)
 - Windows XP Professional x64 Edition (auto)
 - CRUX (auto)
@@ -448,7 +450,7 @@ id: operating-system · domain: os-systems · status: approved
 - Mac OS X Server 1.0 (auto)
 - CalyxOS (auto)
 - Copland (auto)
-- Oberon (auto)
+- Oberon | Oberon operating system (auto)
 - SmoothWall (auto)
 - AmigaOS 4 (auto)
 - Android XR (auto)
@@ -466,6 +468,7 @@ id: operating-system · domain: os-systems · status: approved
 - Windows 10 Version 1703 | RS2 | Creators Update | Redstone 2 | Windows 10 Creators Update | Windows 10 Redstone 2 | Windows 10 RS2 | Windows 10.0.15063 (auto)
 - Damn Small Linux | DSL (auto)
 - Tiny Core Linux | TCL (auto)
+- L4 | L4 microkernel | L4 kernel | L4 microkernel family (auto)
 
 ## Heisenbug
 - THE multiprogramming system | the os
@@ -665,7 +668,7 @@ id: operating-system · domain: os-systems · status: approved
 - DG/UX (auto)
 - MEDINA (auto)
 - IS-DOS (auto)
-- Nokia IPSO (auto)
+- Nokia IPSO | Check Point IPSO | IPSO (auto)
 - Adamantix (auto)
 - ContactOffice (auto)
 - Freeduc-cd (auto)
@@ -880,7 +883,7 @@ id: operating-system · domain: os-systems · status: approved
 - PlayStation 5 system software | PS5 system software (auto)
 - Qimo | Qimo For Kids | Qimo 4 Kids (auto)
 - ArtistX | Mediainlinux (auto)
-- IBM 4690 OS | 4690 Operating System | 4690 OS (auto)
+- IBM 4690 OS | 4690 Operating System | 4690 OS | Toshiba 4690 OS (auto)
 - IBM Basic Programming Support | BPS | IBM Basic Programming Support/360 (BPS) (auto)
 - OS2000 | Baget (auto)
 - Acorn MOS | Acorn's Machine Operating System | MOS (auto)
@@ -985,7 +988,7 @@ id: operating-system · domain: os-systems · status: approved
 - Plurix (auto)
 - PowerLinux (auto)
 - RC 4000 Multiprogramming System (auto)
-- SOX Unix (auto)
+- SOX Unix | SOX (auto)
 - SharpOS (auto)
 - Sintran III (auto)
 - Smartisan OS (auto)
@@ -1319,7 +1322,7 @@ id: operating-system · domain: os-systems · status: approved
 - TSX-32 (auto)
 - Think Blue Linux (auto)
 - TrueCookPlus (auto)
-- UTS (auto)
+- UTS | Amdahl UTS (auto)
 - VM/386 (auto)
 - VM-CP (auto)
 - VP/CSS (auto)
@@ -1329,7 +1332,7 @@ id: operating-system · domain: os-systems · status: approved
 - Verve (auto)
 - Whitix (auto)
 - Wireless identification and sensing platform (auto)
-- Wombat OS (auto)
+- Wombat OS | Wombat (auto)
 - Woof (auto)
 - xB Machine (auto)
 - Zapple Monitor (auto)
@@ -1910,7 +1913,7 @@ id: operating-system · domain: os-systems · status: approved
 - Ubuntu Kylin (auto)
 - Linux Lite (auto)
 - gNewSense (auto)
-- Syllable Desktop (auto)
+- Syllable Desktop | Syllable (auto)
 - Xandros (auto)
 - SkyOS (auto)
 - MEPIS (auto)
@@ -1921,7 +1924,6 @@ id: operating-system · domain: os-systems · status: approved
 - DOS/360 | IBM DOS/360 | DOS/360/RJE (auto)
 - EXEC 8 | Sperry EXEC 8 | UNIVAC EXEC 8 (auto)
 - Genode | Genode OS | Genode OS Framework (auto)
-- L4 | L4 microkernel | L4 kernel (auto)
 - MVS/ESA | IBM MVS/ESA | MVS/ESA SP (auto)
 - MVS/XA | IBM MVS/XA (auto)
 - OS/2 Warp | IBM OS/2 Warp (auto)
@@ -2239,6 +2241,17 @@ id: operating-system · domain: os-systems · status: approved
 - OpenMandriva | OMA | OMLx | OpenMandriva Lx | OpenMandriva ROME (auto)
 - MQX (auto)
 - OS/360 MVT | MVT | IBM MVT (auto)
+- Quark (auto)
+- Vanguard (auto)
+- EKA1 (auto)
+- EKA2 (auto)
+- Nukernel (auto)
+- WarpOS (auto)
+- Sony NEWS | NEWS-OS (auto)
+- TRON (auto)
+- GNU Mach (auto)
+- Apollo Domain (auto)
+- HongMeng Kernel | HongMeng (auto)
 
 ## Bit Flip
 - Atlas Supervisor
@@ -2263,10 +2276,8 @@ id: operating-system · domain: os-systems · status: approved
 - Windows Embedded Compact 2013 (suggested: leak)
 - Xbox Series X/S system software (suggested: leak)
 - MontaVista Mobilinux (suggested: heisenbug)
-- TRON (suggested: leak)
 - EXEC II (suggested: race)
 - PERQ Operating System (suggested: race)
-- Google Fuchsia (suggested: leak)
 - Accent (suggested: race)
 - Croquet OS | Croquet (suggested: heisenbug)
 - V (suggested: heisenbug)

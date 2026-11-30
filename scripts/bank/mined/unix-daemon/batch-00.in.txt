@@ -1,0 +1,291 @@
+## source: freebsd/freebsd-src/usr.sbin (dir names)
+ac
+accton
+acpi
+adduser
+apm
+arp
+audit
+auditreduce
+authpf
+autofs
+bhyve
+bhyvectl
+bhyveload
+binmiscctl
+blacklistctl
+blocklistctl
+bluetooth
+boot0cfg
+boottrace
+bsdconfig
+bsdinstall
+btxld
+camdd
+cdcontrol
+certctl
+chkgrp
+chown
+chroot
+ckdist
+clear_locks
+config
+cpucontrol
+crashinfo
+crunch
+ctladm
+cxgbetool
+daemon
+dconschat
+devctl
+devinfo
+diskinfo
+dumpcis
+editmap
+edquota
+efibootmgr
+efidp
+efisign
+efitable
+efivar
+efiwake
+etcupdate
+extattr
+extattrctl
+fdcontrol
+fdformat
+fdread
+fdwrite
+fifolog
+flowctl
+freebsd-update
+fstyp
+fwcontrol
+fwget
+getfmac
+getpmac
+gpioctl
+gstat
+hyperv
+i2c
+ifmcstat
+iostat
+iovctl
+ip6addrctl
+ipfwpcap
+jail
+jexec
+jls
+kbdcontrol
+kbdmap
+kldxref
+lastlogin
+lpr
+lptcontrol
+mailstats
+mailwrapper
+makefs
+makemap
+manctl
+memcontrol
+mfiutil
+mixer
+mld6query
+mlx5tool
+mlxcontrol
+mount_smbfs
+mpsutil
+mptable
+mptutil
+mtest
+ndp
+newsyslog
+nfsdtop
+nfsdumpstate
+nfsrevoke
+ngctl
+nghook
+nmtree
+nologin
+nvram
+ofwdump
+pciconf
+periodic
+pkg
+pmc
+pmcannotate
+pmccontrol
+pmcstat
+pmcstudy
+pnfsdscopymr
+pnfsdsfile
+pnfsdskill
+pnpinfo
+pppctl
+praliases
+praudit
+prometheus_sysctl_exporter
+pstat
+pw
+pwd_mkdb
+pwm
+quot
+quotaon
+repquota
+rip6query
+rmt
+rpc.umntall
+rtadvctl
+rtprio
+sa
+service
+services_mkdb
+sesutil
+setaudit
+setfib
+setfmac
+setpmac
+smart
+smbmsg
+snapinfo
+sndctl
+spi
+spkrtest
+spray
+sysconf
+sysrc
+tcpdchk
+tcpdmatch
+tcpdrop
+tcpdump
+tcpsso
+tests
+traceroute
+traceroute6
+trim
+tzsetup
+uathload
+ugidfw
+uhsoctl
+usbconfig
+usbdump
+utx
+valectl
+vidcontrol
+vigr
+vipw
+wake
+watch
+wlandebug
+wlanstat
+wpa
+yp_mkdb
+yppoll
+yppush
+ypset
+zdump
+zic
+zonectl
+zzz
+## source: freebsd/freebsd-src/libexec (dir names)
+atf
+atrun
+blocklistd-helper
+flua
+hyperv
+mail.local
+makewhatis.local
+mknetid
+nuageinit
+phttpget
+pkg-serve
+rc
+revnetgroup
+rtld-elf
+rtld-elf32
+save-entropy
+smrsh
+tests
+ulog-helper
+ypxfr
+## source: refs/wikipedia-lists/List_of_Unix_daemons.links.txt (registry lines)
+Computer font
+Computer storage
+Daemon (computing)
+Dynamic Host Configuration Protocol
+File Transfer Protocol
+File system
+Finger (protocol)
+HTTP
+ISBN (identifier)
+Job scheduler
+Kernel (operating system)
+Line Printer Daemon protocol
+List of POSIX commands
+Memory paging
+Network File System
+Network Information Service
+Network Time Protocol
+Operating system
+Secure Shell
+Simple Mail Transfer Protocol
+Sun RPC
+Syslog
+Unix-like
+Virtual memory
+Web server
+X Font Server
+X Window System
+## source: src/freebsd (head nouns: daemon)
+2  dq internal daemon
+2  internal daemon
+2  buf_daemon
+## source: kernel (head nouns: daemon)
+17  userspace daemon
+9  user space daemon
+9  space daemon
+6  fuse daemon
+5  monitoring daemon
+5  user-space daemon
+4  routing daemon
+4  kernel daemon
+4  filesystem daemon
+3  user level daemon
+3  level daemon
+3  sync daemon
+3  mode daemon
+3  user mode daemon
+3  system daemon
+3  sleeping system daemon
+3  dbus-activated daemon
+3  management daemon
+3  watchdog daemon
+2  IPVS_CMD_DEL_DAEMON
+2  IPVS_CMD_GET_DAEMON
+2  IPVS_CMD_NEW_DAEMON
+2  IP_VS_SO_GET_DAEMON
+2  IPVS_CMD_ATTR_DAEMON
+2  mroute daemon
+2  keying daemon
+2  rpcbind daemon
+2  upcall daemon
+2  user daemon
+2  audit daemon
+2  independent daemon
+2  UBLK_F_PER_IO_DAEMON
+2  network daemon
+2  acls daemon
+2  nilfs_cleanerd daemon
+2  control daemon
+2  ecryptfs_spawn_daemon
+2  ecryptfs_exorcise_daemon
+2  ecryptfs_daemon
+2  ecryptfs daemon
+2  event_daemon
+2  o daemon
+2  klogd daemon
+2  tools daemon
+2  but daemon
+2  userspace policy daemon
+2  policy daemon
+2  fuse filesystem daemon

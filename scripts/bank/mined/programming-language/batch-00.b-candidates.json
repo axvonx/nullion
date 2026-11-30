@@ -1,0 +1,774 @@
+{
+ "programming-language": [
+  {
+   "name": "C",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ANSI C (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Java",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Embedded JavaScript (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Python",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Python (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "C++",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Go",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Go (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Rust",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rust (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Zig",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zig (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "D (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Forth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Forth (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "ATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATS (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Action!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Action! (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "CS-4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CS-4 (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Cybil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cybil (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Euclid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Euclid (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Hume",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hume (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "IMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IMP (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Mesa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mesa (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Oberon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oberon (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "P (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "ParaSail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ParaSail (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plus (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Red",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Red (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "SAIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ParaSail (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "SPARK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SPARK (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "V (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Mentat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mentat (computing) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Ballerina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ballerina (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Cangjie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cangjie (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Ciao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ciao (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Cuneiform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cuneiform (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Dart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dart (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "EGL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EGL (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Frink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frink (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Gleam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gleam (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lexer hack (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Io",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Io (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Lasso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lasso (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Lingo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lingo (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Luau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luau (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "MIIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIIS (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Mirah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mirah (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Oriel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oriel (scripting language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Pike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pike (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Qore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qore (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Raku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Raku (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Source",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Source (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Squirrel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Squirrel (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tcl (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Tea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tea (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "TACL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TACL (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Actor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Actor (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Agora",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agora (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alice (programming language) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Amber Smalltalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amber Smalltalk (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Axum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Axum (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "BETA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BETA (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Boo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boo (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Cecil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cecil (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Chapel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chapel (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Citrine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Citrine (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Claire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Claire (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Cobra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cobra (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Crystal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystal (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "CLU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLU (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "C#",
+   "aliases": [
+    "C Sharp"
+   ],
+   "judge": "leak",
+   "evidence": "ANSI C (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  {
+   "name": "Eiffel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eiffel (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E (PC DOS) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "Emerald",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emerald (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Etoys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Etoys (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "F#",
+   "aliases": [
+    "F Sharp"
+   ],
+   "judge": "leak",
+   "evidence": "F Sharp (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "F*",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F Sharp (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Fantom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fantom (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Flavors",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flavors (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Gosu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gosu (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Joule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joule (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "JADE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JADE (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Little b",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Little b (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Magik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magik (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Newspeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Newspeak (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Nu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nu (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Oak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oak (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Oxygene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oxygene (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Oz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oz (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Prolog++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prolog++ (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Racket",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Racket (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Reason",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reason (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Scratch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Scratch (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Self",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Self (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Snap!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snap! (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Squeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Squeak (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Telescript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telescript (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Vala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vala (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "XLISP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XLISP (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Visual Basic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Visual Basic (classic) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Ana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ana (programming language) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "ELI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELI (programming language) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "Fortress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fortress (programming language) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "Futhark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Futhark (programming language) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "IDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IDL (programming language) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Java 4K Game Programming Contest (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Q (programming language from Kx Systems) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "R (programming language) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "Vector Pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vector Pascal (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "X10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "X10 (programming language) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "Yorick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yorick (programming language) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "APL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APL (programming language) (Wikipedia Category:Array programming languages (article titles))"
+  },
+  {
+   "name": "J",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JRuby (Wikipedia Category:Scripting languages (article titles))"
+  },
+  {
+   "name": "CHIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CHIP (programming language) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Curry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Curry (programming language) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "F-logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F-logic (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Flix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flix (programming language) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Flora-2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flora-2 (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Gödel",
+   "aliases": [
+    "Goedel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gödel (programming language) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Janus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Janus (concurrent constraint programming language) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Planner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Planner (programming language) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "ProbLog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProbLog (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Soufflé",
+   "aliases": [
+    "Souffle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Soufflé (programming language) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Strand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strand (programming language) (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "Vadalog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vadalog (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  {
+   "name": "FACT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FACT (computer language) (Wikipedia Category:Programming languages created in the 1950s (article titles))"
+  },
+  {
+   "name": "GEORGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GEORGE (programming language) (Wikipedia Category:Programming languages created in the 1950s (article titles))"
+  },
+  {
+   "name": "Lisp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lisp (programming language) (Wikipedia Category:Programming languages created in the 1950s (article titles))"
+  },
+  {
+   "name": "MAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MAD (programming language) (Wikipedia Category:Programming languages created in the 1950s (article titles))"
+  },
+  {
+   "name": "Short Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Short Code (computer language) (Wikipedia Category:Programming languages created in the 1950s (article titles))"
+  },
+  {
+   "name": "Beatnik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beatnik (programming language) (Wikipedia Category:Esoteric programming languages (article titles))"
+  },
+  {
+   "name": "Leet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leet (programming language) (Wikipedia Category:Esoteric programming languages (article titles))"
+  },
+  {
+   "name": "Whitespace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whitespace (programming language) (Wikipedia Category:Esoteric programming languages (article titles))"
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+[
+ {
+  "name": "Forth",
+  "a": {
+   "name": "Forth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forth (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  "b": {
+   "name": "Forth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Forth (programming language) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bash",
+  "a": {
+   "name": "Bash",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bash (Unix shell) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Z shell",
+  "a": {
+   "name": "Z shell",
+   "aliases": [
+    "zsh"
+   ],
+   "judge": "leak",
+   "evidence": "Z shell (Wikipedia Category:Scripting languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fish",
+  "a": {
+   "name": "Fish",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fish (Unix shell) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rc",
+  "a": {
+   "name": "Rc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rc (Unix shell) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scsh",
+  "a": {
+   "name": "Scsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scsh (Wikipedia Category:Scripting languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CMS EXEC",
+  "a": {
+   "name": "CMS EXEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMS EXEC (Wikipedia Category:Scripting languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "COFFEE",
+  "a": {
+   "name": "COFFEE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COFFEE (Cinema 4D) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Operational Control Language",
+  "a": {
+   "name": "Operational Control Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Operational Control Language (Wikipedia Category:Scripting languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Installer",
+  "a": {
+   "name": "Installer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Installer (programming language) (Wikipedia Category:Scripting languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "A Sharp",
+  "a": {
+   "name": "A Sharp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A Sharp (.NET) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BLIS/COBOL",
+  "a": {
+   "name": "BLIS/COBOL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BLIS/COBOL (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FortranM",
+  "a": {
+   "name": "FortranM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FortranM (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OTcl",
+  "a": {
+   "name": "OTcl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OTcl (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HiLog",
+  "a": {
+   "name": "HiLog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HiLog (Wikipedia Category:Logic programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Z-level",
+  "a": {
+   "name": "Z-level",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Z-level programming language (Wikipedia Category:Array programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "C++",
+  "a": null,
+  "b": {
+   "name": "C++",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mentat",
+  "a": null,
+  "b": {
+   "name": "Mentat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mentat (computing) (Wikipedia Category:Systems programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snap!",
+  "a": null,
+  "b": {
+   "name": "Snap!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snap! (programming language) (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XLISP",
+  "a": null,
+  "b": {
+   "name": "XLISP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XLISP (Wikipedia Category:Object-oriented programming languages (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ballerina",
+  "a": {
+   "name": "Ballerina",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ballerina (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Ballerina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ballerina (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Calcpad",
+  "a": {
+   "name": "Calcpad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Calcpad (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ColdFusion",
+  "a": {
+   "name": "ColdFusion",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ColdFusion (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "ColdFusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ColdFusion (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "D",
+  "a": {
+   "name": "D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "D (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "D",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "D (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dc",
+  "a": {
+   "name": "Dc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dc (computer program) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Go!",
+  "a": {
+   "name": "Go!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Go (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hop",
+  "a": {
+   "name": "Hop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hop (software) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "JScript .NET",
+  "a": {
+   "name": "JScript .NET",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JScript .NET (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "JScript .NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JScript .NET (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Lean",
+  "a": {
+   "name": "Lean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lean (proof assistant) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "M Formula language",
+  "a": {
+   "name": "M Formula language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M Formula language (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ML",
+  "a": {
+   "name": "ML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ML (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "ML",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ML (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PostScript",
+  "a": {
+   "name": "PostScript",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PostScript (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "PostScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PostScript (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SOPHAEROS",
+  "a": {
+   "name": "SOPHAEROS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOPHAEROS (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Swift (parallel scripting language)",
+  "a": {
+   "name": "Swift (parallel scripting language)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swift (parallel scripting language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "COMPASS",
+  "a": null,
+  "b": {
+   "name": "COMPASS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COMPASS (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Jq",
+  "a": null,
+  "b": {
+   "name": "Jq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jq (programming language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Macsyma",
+  "a": null,
+  "b": {
+   "name": "Macsyma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macsyma (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "QtScript",
+  "a": null,
+  "b": {
+   "name": "QtScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QtScript (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Swift",
+  "a": null,
+  "b": {
+   "name": "Swift",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swift (parallel scripting language) (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tynker",
+  "a": null,
+  "b": {
+   "name": "Tynker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tynker (refs/wikipedia-lists/List_of_programming_languages.links.txt (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

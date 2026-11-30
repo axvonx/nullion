@@ -1,0 +1,1300 @@
+{
+ "programming-language": [
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eiffel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Prolog++",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F-logic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flora-2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProbLog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vadalog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "J",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vector Pascal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A Sharp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A-0 System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bend",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C*",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMS EXEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DBase",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Easytrieve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Euler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ezhil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FFP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GLBasic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GraphTalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1401 Symbolic Programming System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Janus (concurrent constraint programming language)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Janus (time-reversible computing programming language)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LabVIEW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Legoscript",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mortran",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NXT-G",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerBuilder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Promela",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ratfiv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S-Lang",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scheme",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transcript",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual DataFlex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Аналитик",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bash",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Z shell",
+   "aliases": [
+    "zsh"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fish",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Scsh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Operational Control Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "BLIS/COBOL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HiLog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Z-level",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Mentat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PostScript",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SOPHAEROS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Swift (parallel scripting language)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COMPASS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Macsyma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {
+   "Programming Computable Functions": [
+    "Programming language for Computable Functions"
+   ],
+   "Classic Visual Basic": [
+    "Visual Basic",
+    "Visual Basic (classic)"
+   ],
+   "Amber": [
+    "Amber Smalltalk"
+   ],
+   "ColdFusion Markup Language": [
+    "ColdFusion"
+   ],
+   "M language": [
+    "M Formula language"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "C",
+    "b": "C*",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "C#",
+    "b": "A Sharp",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "C#",
+    "b": "C*",
+    "score": 1.42,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "COBOL",
+    "b": "BLIS/COBOL",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BASIC",
+    "b": "Visual Basic",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Swift",
+    "b": "Swift (parallel scripting language)",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Visual Basic .NET",
+    "b": "Visual Basic",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pascal",
+    "b": "Vector Pascal",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Visual Basic for Applications",
+    "b": "Visual Basic",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "x86 assembly language",
+    "b": "T",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Transact-SQL",
+    "b": "T",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Embedded C",
+    "b": "C*",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shell Programming/Introduction",
+    "b": "Z shell",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Visual Basic Script",
+    "b": "Visual Basic",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "F#",
+    "b": "F-logic",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F#",
+    "b": "A Sharp",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F#",
+    "b": "F",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Object Pascal",
+    "b": "Vector Pascal",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Smalltalk",
+    "b": "Amber Smalltalk",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Objective-C",
+    "b": "C*",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "C shell",
+    "b": "C*",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "C shell",
+    "b": "Z shell",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Prolog",
+    "b": "Prolog++",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Turbo C++",
+    "b": "C*",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "C++/CLI",
+    "b": "C*",
+    "score": 1.36,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SWI-Prolog",
+    "b": "Prolog++",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ColdFusion Markup Language",
+    "b": "ColdFusion",
+    "score": 1.61,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "C++/CX",
+    "b": "C*",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNU Prolog",
+    "b": "Prolog++",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Managed Extensions for C++",
+    "b": "C*",
+    "score": 1.69,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pro*C",
+    "b": "C*",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LEGO",
+    "b": "Legoscript",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Janus",
+    "b": "Janus (concurrent constraint programming language)",
+    "score": 1.94,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Janus",
+    "b": "Janus (time-reversible computing programming language)",
+    "score": 1.96,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SICStus Prolog",
+    "b": "Prolog++",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ESC/POS",
+    "b": "P",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "J#",
+    "b": "J",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Visual Prolog",
+    "b": "Prolog++",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Objective-J",
+    "b": "J",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Classic Visual Basic",
+    "b": "Visual Basic",
+    "score": 1.75,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Control Language",
+    "b": "Operational Control Language",
+    "score": 1.65,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "F*",
+    "b": "F-logic",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAS Language",
+    "b": "S-Lang",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gambit",
+    "b": "C*",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S-PLUS",
+    "b": "S",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DataFlex",
+    "b": "Visual DataFlex",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "λProlog",
+    "b": "Prolog++",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-Prolog",
+    "b": "Prolog++",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-Prolog",
+    "b": "B",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FLOW-MATIC",
+    "b": "A-0 System",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FLOW-MATIC",
+    "b": "B",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PL/0",
+    "b": "A-0 System",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HAL/S",
+    "b": "S",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Not Quite C",
+    "b": "C*",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FL",
+    "b": "F-logic",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIBOL",
+    "b": "S",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BASIC A+",
+    "b": "Visual Basic",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Handel-C",
+    "b": "C*",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft C",
+    "b": "C*",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Programming Language for Business",
+    "b": "B",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MC#",
+    "b": "C*",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Embedded Visual Basic",
+    "b": "Visual Basic",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Alma-0",
+    "b": "A-0 System",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hamilton C shell",
+    "b": "C*",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Visual Basic types",
+    "b": "Visual Basic",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "C Intermediate Language",
+    "b": "C*",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Formula language",
+    "b": "M Formula language",
+    "score": 1.85,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ETamil",
+    "b": "E",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DASL",
+    "b": "S",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DASL",
+    "b": "S-Lang",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Visual Basic 6",
+    "b": "Visual Basic",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Visual Basic 6",
+    "b": "A-0 System",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "THINK C",
+    "b": "C*",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GNU E",
+    "b": "E",
+    "score": 1.55,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Impulse C",
+    "b": "C*",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Little b",
+    "b": "B",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nato.0+55+3d",
+    "b": "A-0 System",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Concurrent C",
+    "b": "C*",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Concurrent C",
+    "b": "Janus (concurrent constraint programming language)",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Feckfeck",
+    "b": "F",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Polyphonic C#",
+    "b": "C*",
+    "score": 1.86,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FP84",
+    "b": "IBM 1401 Symbolic Programming System",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FP84",
+    "b": "Janus (concurrent constraint programming language)",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FP84",
+    "b": "Janus (time-reversible computing programming language)",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FP84",
+    "b": "Programming language for Computable Functions",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "KL0",
+    "b": "A-0 System",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BASIC 8",
+    "b": "A-0 System",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CHIP",
+    "b": "Prolog++",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Profile Scripting Language",
+    "b": "Swift (parallel scripting language)",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SA-C",
+    "b": "C*",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNR Prolog",
+    "b": "Prolog++",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eC",
+    "b": "C*",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINC",
+    "b": "C*",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PROMAL",
+    "b": "Promela",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PROMAL",
+    "b": "S",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Céu",
+    "b": "C*",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lite-C",
+    "b": "C*",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Visual T#",
+    "b": "T",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Interactive C",
+    "b": "C*",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Joe-E",
+    "b": "E",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PL/P",
+    "b": "P",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S-algol",
+    "b": "S",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SP/k",
+    "b": "K",
+    "score": 1.34,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Split-C",
+    "b": "C*",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Kid’s Programming Language",
+    "b": "S",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Concurrent Prolog",
+    "b": "Prolog++",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazy K",
+    "b": "K",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dataparallel C",
+    "b": "C*",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Z++",
+    "b": "Z shell",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Z++",
+    "b": "Z-level",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M language",
+    "b": "M Formula language",
+    "score": 1.6,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Checked C",
+    "b": "C*",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RISC-V assembly language",
+    "b": "V",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "C with Classes",
+    "b": "C*",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SPARQL 1.0",
+    "b": "A-0 System",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amber",
+    "b": "Amber Smalltalk",
+    "score": 1.66,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "F-Script",
+    "b": "F",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "L Sharp",
+    "b": "A Sharp",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BASIC-F",
+    "b": "F",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Visual J++",
+    "b": "J",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amiga E",
+    "b": "E",
+    "score": 1.75,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Grap",
+    "b": "GraphTalk",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CLIPS",
+    "b": "C*",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NEAT",
+    "b": "S",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Scheme Scribe",
+    "b": "Scheme",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pawn",
+    "b": "C*",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bc",
+    "b": "BLIS/COBOL",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cg",
+    "b": "C*",
+    "score": 1.76,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rc",
+    "b": "Z shell",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "C/AL",
+    "b": "C*",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Programming Computable Functions",
+    "b": "Programming language for Computable Functions",
+    "score": 1.91,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "S/SL",
+    "b": "S",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PL/C",
+    "b": "C*",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM PL/S",
+    "b": "S",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Not eXactly C",
+    "b": "C*",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unified Parallel C",
+    "b": "C*",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-logic",
+    "b": "F",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S",
+    "b": "S-Lang",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ }
+}

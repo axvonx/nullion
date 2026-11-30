@@ -1,0 +1,764 @@
+{
+ "subkinds": [
+  {
+   "name": "init and service managers",
+   "answers": [
+    {
+     "name": "init",
+     "aliases": [
+      "sysvinit",
+      "init process",
+      "PID 1"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "systemd",
+     "aliases": [
+      "systemd daemon",
+      "systemd init"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "launchd",
+     "aliases": [
+      "launch daemon",
+      "macOS launchd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "upstart",
+     "aliases": [
+      "Ubuntu upstart",
+      "upstart init"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "runit",
+     "aliases": [
+      "runit init",
+      "runsvdir"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "s6",
+     "aliases": [
+      "s6-svscan",
+      "skarnet s6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "svc.startd",
+     "aliases": [
+      "svc startd",
+      "Solaris svc.startd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "supervise-daemon",
+     "aliases": [
+      "OpenRC supervise-daemon",
+      "openrc supervisor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "",
+     "why": "systemd source tree enumerates its own service manager daemons"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_Unix_daemons.json",
+     "path": "",
+     "why": "curated list of Unix daemons including init systems"
+    }
+   ]
+  },
+  {
+   "name": "network services",
+   "answers": [
+    {
+     "name": "sshd",
+     "aliases": [
+      "OpenSSH daemon",
+      "ssh daemon"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "httpd",
+     "aliases": [
+      "Apache httpd",
+      "apache daemon"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "nginx",
+     "aliases": [
+      "engine x",
+      "nginx server"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "named",
+     "aliases": [
+      "BIND named",
+      "bind daemon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ntpd",
+     "aliases": [
+      "NTP daemon",
+      "network time daemon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "chronyd",
+     "aliases": [
+      "chrony daemon",
+      "chrony"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dhcpd",
+     "aliases": [
+      "ISC dhcpd",
+      "DHCP daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xinetd",
+     "aliases": [
+      "extended inetd",
+      "xinetd daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "smbd",
+     "aliases": [
+      "Samba daemon",
+      "samba server"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "inetd",
+     "aliases": [
+      "internet daemon",
+      "inetd superserver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "nfsd",
+     "aliases": [
+      "NFS daemon",
+      "nfs server"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rpcbind",
+     "aliases": [
+      "portmapper",
+      "rpc portmapper"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "usr.sbin",
+     "why": "BSD network daemons such as named, ntpd, dhcpd, inetd"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_Unix_daemons.json",
+     "path": "",
+     "why": "curated list of Unix network daemons"
+    }
+   ]
+  },
+  {
+   "name": "mail",
+   "answers": [
+    {
+     "name": "sendmail",
+     "aliases": [
+      "sendmail daemon",
+      "Sendmail MTA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "postfix master",
+     "aliases": [
+      "postfix",
+      "master process"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "exim",
+     "aliases": [
+      "Exim MTA",
+      "exim4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dovecot",
+     "aliases": [
+      "Dovecot IMAP",
+      "dovecot daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "qmail",
+     "aliases": [
+      "qmail-send",
+      "qmail MTA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "comsat",
+     "aliases": [
+      "biff daemon",
+      "comsat daemon"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_Unix_daemons.json",
+     "path": "",
+     "why": "curated list including mail transfer agents"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "libexec",
+     "why": "BSD mail-related and legacy daemons"
+    }
+   ]
+  },
+  {
+   "name": "scheduling",
+   "answers": [
+    {
+     "name": "cron",
+     "aliases": [
+      "vixie cron",
+      "cron daemon"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "crond",
+     "aliases": [
+      "crond daemon",
+      "cron daemon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "atd",
+     "aliases": [
+      "at daemon",
+      "atd scheduler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "anacron",
+     "aliases": [
+      "anacron daemon",
+      "anacron scheduler"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_Unix_daemons.json",
+     "path": "",
+     "why": "curated list including cron-family schedulers"
+    }
+   ]
+  },
+  {
+   "name": "logging and auditing",
+   "answers": [
+    {
+     "name": "syslogd",
+     "aliases": [
+      "syslog daemon",
+      "BSD syslogd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "rsyslogd",
+     "aliases": [
+      "rsyslog",
+      "rsyslog daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "syslog-ng",
+     "aliases": [
+      "syslog ng",
+      "syslog-ng daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "systemd-journald",
+     "aliases": [
+      "journald",
+      "systemd journal daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "auditd",
+     "aliases": [
+      "Linux audit daemon",
+      "audit daemon"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "",
+     "why": "systemd source includes journald"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_Unix_daemons.json",
+     "path": "",
+     "why": "curated list of logging daemons"
+    }
+   ]
+  },
+  {
+   "name": "hardware and devices",
+   "answers": [
+    {
+     "name": "udevd",
+     "aliases": [
+      "systemd-udevd",
+      "udev daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "acpid",
+     "aliases": [
+      "ACPI daemon",
+      "acpi daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bluetoothd",
+     "aliases": [
+      "bluez daemon",
+      "Bluetooth daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "devd",
+     "aliases": [
+      "FreeBSD devd",
+      "device daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "moused",
+     "aliases": [
+      "mouse daemon",
+      "BSD moused"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "gpm",
+     "aliases": [
+      "general purpose mouse",
+      "gpm daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "upowerd",
+     "aliases": [
+      "UPower daemon",
+      "upower"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "smartd",
+     "aliases": [
+      "smartmontools daemon",
+      "S.M.A.R.T. daemon"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "usr.sbin",
+     "why": "BSD device-handling daemons such as devd and moused"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/bluetooth",
+     "path": "",
+     "why": "Bluetooth stack with bluetoothd-related code"
+    }
+   ]
+  },
+  {
+   "name": "printing",
+   "answers": [
+    {
+     "name": "cupsd",
+     "aliases": [
+      "CUPS daemon",
+      "cups scheduler"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "lpd",
+     "aliases": [
+      "line printer daemon",
+      "BSD lpd"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_Unix_daemons.json",
+     "path": "",
+     "why": "curated list including printing daemons"
+    }
+   ]
+  },
+  {
+   "name": "desktop and IPC",
+   "answers": [
+    {
+     "name": "dbus-daemon",
+     "aliases": [
+      "D-Bus daemon",
+      "dbus daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "avahi-daemon",
+     "aliases": [
+      "Avahi daemon",
+      "avahi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "polkitd",
+     "aliases": [
+      "polkit daemon",
+      "PolicyKit daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetworkManager",
+     "aliases": [
+      "network manager daemon",
+      "NM daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pulseaudio",
+     "aliases": [
+      "PulseAudio daemon",
+      "pulse audio server"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pipewire",
+     "aliases": [
+      "PipeWire daemon",
+      "pipewire server"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_Unix_daemons.json",
+     "path": "",
+     "why": "curated list of desktop and IPC daemons"
+    },
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "",
+     "why": "systemd-adjacent desktop and session daemons"
+    }
+   ]
+  },
+  {
+   "name": "macOS",
+   "answers": [
+    {
+     "name": "mDNSResponder",
+     "aliases": [
+      "mDNSResponder daemon",
+      "Bonjour daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WindowServer",
+     "aliases": [
+      "Window Server",
+      "macOS WindowServer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "configd",
+     "aliases": [
+      "SystemConfiguration daemon",
+      "macOS configd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "coreaudiod",
+     "aliases": [
+      "core audio daemon",
+      "CoreAudio daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cfprefsd",
+     "aliases": [
+      "cfprefs daemon",
+      "preferences daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mds",
+     "aliases": [
+      "Spotlight daemon",
+      "metadata server"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/xnu",
+     "path": "",
+     "why": "XNU kernel and macOS system components"
+    }
+   ]
+  },
+  {
+   "name": "kernel daemons",
+   "answers": [
+    {
+     "name": "kthreadd",
+     "aliases": [
+      "kernel thread daemon",
+      "kthread daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kswapd",
+     "aliases": [
+      "kernel swap daemon",
+      "swap daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "khugepaged",
+     "aliases": [
+      "huge page daemon",
+      "hugepage khugepaged"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kcompactd",
+     "aliases": [
+      "kernel compaction daemon",
+      "memory compaction daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ksoftirqd",
+     "aliases": [
+      "softirq daemon",
+      "kernel softirq daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pdflush",
+     "aliases": [
+      "page dirty flush",
+      "pdflush daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bdflush",
+     "aliases": [
+      "buffer dirty flush",
+      "bdflush daemon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "update",
+     "aliases": [
+      "sync daemon",
+      "update daemon"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/kernel",
+     "path": "",
+     "why": "Linux kernel thread sources"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "man page names including kernel and sync daemons"
+    }
+   ]
+  },
+  {
+   "name": "servers run as daemons",
+   "answers": [
+    {
+     "name": "mysqld",
+     "aliases": [
+      "MySQL daemon",
+      "mysql server"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "postgres",
+     "aliases": [
+      "PostgreSQL daemon",
+      "postmaster"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "redis-server",
+     "aliases": [
+      "Redis daemon",
+      "redis server"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "memcached",
+     "aliases": [
+      "memcache daemon",
+      "memcached server"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dockerd",
+     "aliases": [
+      "Docker daemon",
+      "docker engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "containerd",
+     "aliases": [
+      "container daemon",
+      "containerd runtime"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "",
+     "why": "PostgreSQL server source"
+    },
+    {
+     "kind": "local",
+     "ref": "src/redis",
+     "path": "",
+     "why": "Redis server source"
+    }
+   ]
+  }
+ ]
+}

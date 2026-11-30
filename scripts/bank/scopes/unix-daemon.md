@@ -17,6 +17,11 @@ Solaris/illumos, AIX, historical Unix. Not only FreeBSD's base system.
 - kernel daemons: kernel threads documented as daemons (kswapd, kthreadd, khugepaged, kcompactd, ksoftirqd, pdflush, bdflush, update)
 - servers run as daemons: mysqld, postgres, redis-server, memcached, dockerd, containerd
 
+## Main sources
+- freebsd/freebsd-src/usr.sbin: BSD network daemons such as named, ntpd, dhcpd, inetd (188 names new to the bank)
+- List of Unix daemons: curated list of Unix daemons including init systems (27 names new to the bank)
+- freebsd/freebsd-src/libexec: BSD mail-related and legacy daemons (20 names new to the bank)
+
 ## In
 - Any Unix-like system, current or historical: Linux and macOS daemons count as much as BSD ones.
 - Kernel threads the kernel's own docs or man pages call a daemon or name like one (kswapd, the "kernel swap daemon").

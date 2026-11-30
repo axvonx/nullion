@@ -1,0 +1,113 @@
+{
+ "id": "operating-system",
+ "stages": {
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T16:42:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:42:29+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T16:42:29+00:00",
+   "seconds": 46,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:43:15+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T16:43:15+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:43:15+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T16:43:15+00:00",
+   "seconds": 30,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:43:46+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T16:43:46+00:00",
+   "seconds": 122,
+   "pipeline": 1,
+   "commit": "f4707cb",
+   "finished": "2026-11-30T16:45:48+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T16:54:29+00:00",
+   "seconds": 225,
+   "pipeline": 1,
+   "commit": "f4707cb+dirty",
+   "finished": "2026-11-30T16:58:14+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T16:58:14+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "f4707cb+dirty",
+   "finished": "2026-11-30T16:58:15+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T16:58:15+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "f4707cb+dirty",
+   "finished": "2026-11-30T16:58:15+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 120, pass B kept 114 of 1625 harvested lines"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "1364/2239 answers have an article (62 found now) (61%); score.py looks up the rest itself"
+  },
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "61/62 -> 61/62 probe answers playable; misses: Pintos"
+  },
+  "precision (added answers)": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "10/10 sampled additions are members"
+  }
+ },
+ "warnings": [],
+ "harvest": {
+  "batches": 2,
+  "lines": 1625,
+  "summary": "operating-system: 1621 mined lines from 4 sources -> 2 batches in scripts/bank/mined/operating-system"
+ },
+ "filter": [
+  "batch-00.a: 61 kept (268 batch lines already in the bank)",
+  "batch-00.b: 52 kept (268 batch lines already in the bank)",
+  "batch-01.a: 59 kept (503 batch lines already in the bank)",
+  "batch-01.b: 62 kept (503 batch lines already in the bank)"
+ ],
+ "compare": "operating-system: 96 agreed, 34 disputed (26%) across 2 batches",
+ "escalate": "34 disputes in 1 calls -> 30 kept (8 low-confidence -> Inbox), 4 dropped",
+ "samename": "15 look-alike pairs asked; 7 lines took new aliases, 0 candidates joined",
+ "inbox_dropped": [
+  "Google Fuchsia (suggested: leak)"
+ ],
+ "merge": "2226 tiered answers, 44 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 89 proposals",
+ "links": "1364/2239 answers have an article (62 found now)",
+ "search": "operating-system: 2239 answers, 0 asked, 0 stale dropped"
+}

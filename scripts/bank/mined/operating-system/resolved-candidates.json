@@ -1,0 +1,200 @@
+{
+ "operating-system": [
+  {
+   "name": "MNOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unix variant; identity unclear"
+  },
+  {
+   "name": "MOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure OS; identity unclear"
+  },
+  {
+   "name": "Amdahl UTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Amdahl mainframe Unix variant"
+  },
+  {
+   "name": "Sprite",
+   "aliases": [],
+   "judge": "race",
+   "why": "Berkeley research distributed OS"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [],
+   "judge": "race",
+   "why": "CMU microkernel research OS"
+  },
+  {
+   "name": "Midori",
+   "aliases": [],
+   "judge": "race",
+   "why": "Microsoft research OS prototype"
+  },
+  {
+   "name": "Nukernel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Microkernel; identity unclear"
+  },
+  {
+   "name": "SPIN",
+   "aliases": [],
+   "judge": "race",
+   "why": "University of Washington extensible research OS"
+  },
+  {
+   "name": "WarpOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PowerPC Amiga real-time OS"
+  },
+  {
+   "name": "Copland",
+   "aliases": [],
+   "judge": "race",
+   "why": "Cancelled Apple successor to Mac OS"
+  },
+  {
+   "name": "ARX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real-time kernel; identity uncertain"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [],
+   "judge": "leak",
+   "why": "GeoWorks GUI OS family"
+  },
+  {
+   "name": "XOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile OS; identity uncertain"
+  },
+  {
+   "name": "Rhapsody",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apple NeXT-based OS precursor"
+  },
+  {
+   "name": "SONiC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Microsoft Linux-based network OS"
+  },
+  {
+   "name": "SOX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real-time OS; identity uncertain"
+  },
+  {
+   "name": "Check Point IPSO",
+   "aliases": [
+    "IPSO"
+   ],
+   "judge": "heisenbug",
+   "why": "Nokia firewall OS, FreeBSD-based"
+  },
+  {
+   "name": "Sony NEWS",
+   "aliases": [
+    "NEWS-OS"
+   ],
+   "judge": "heisenbug",
+   "why": "Sony workstation Unix (NEWS-OS)"
+  },
+  {
+   "name": "Barrelfish",
+   "aliases": [],
+   "judge": "race",
+   "why": "ETH Zurich multikernel research OS"
+  },
+  {
+   "name": "SHR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux mobile OS for Neo"
+  },
+  {
+   "name": "Apollo Domain",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apollo workstation OS"
+  },
+  {
+   "name": "Aurora OS",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Russian mobile OS"
+  },
+  {
+   "name": "Oberon",
+   "aliases": [
+    "Oberon operating system"
+   ],
+   "judge": "race",
+   "why": "Wirth's minimal research OS"
+  },
+  {
+   "name": "Toshiba 4690 OS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retail POS terminal OS"
+  },
+  {
+   "name": "Windows Embedded Compact",
+   "aliases": [
+    "Windows CE"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows CE embedded OS line"
+  },
+  {
+   "name": "OS/VS2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IBM mainframe OS, SVS release"
+  },
+  {
+   "name": "Replicant",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Free Android-based mobile OS"
+  },
+  {
+   "name": "RMX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Intel real-time OS"
+  },
+  {
+   "name": "Verve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure OS; identity uncertain"
+  },
+  {
+   "name": "Wombat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure OS; identity uncertain"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "unix-daemon": [
+  {
+   "name": "prometheus_sysctl_exporter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Exporter daemon; membership unclear, dir name"
+  },
+  {
+   "name": "auditd",
+   "aliases": [
+    "audit daemon"
+   ],
+   "judge": "leak",
+   "why": "Named logging daemon in scope spec"
+  }
+ ]
+}

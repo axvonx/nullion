@@ -1,0 +1,208 @@
+{
+ "operating-system": [
+  {
+   "name": "GNU Mach",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Quark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vanguard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XNU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HongMeng Kernel",
+   "aliases": [
+    "HongMeng"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EKA1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EKA2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SteamOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TRON",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nukernel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "WarpOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sony NEWS",
+   "aliases": [
+    "NEWS-OS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apollo Domain",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_samename": {
+  "folded": {
+   "Xinuos OpenServer": [
+    "OpenServer"
+   ],
+   "Wombat OS": [
+    "Wombat"
+   ],
+   "IBM 4690 OS": [
+    "Toshiba 4690 OS"
+   ],
+   "Nokia IPSO": [
+    "Check Point IPSO",
+    "IPSO"
+   ],
+   "Syllable Desktop": [
+    "Syllable"
+   ],
+   "UTS": [
+    "Amdahl UTS"
+   ],
+   "SOX Unix": [
+    "SOX"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "GNU",
+    "b": "GNU Mach",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mach",
+    "b": "GNU Mach",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Xinuos OpenServer",
+    "b": "OpenServer",
+    "score": 1.95,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "THE multiprogramming system",
+    "b": "Sony NEWS",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "THE multiprogramming system",
+    "b": "Toshiba 4690 OS",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nokia IPSO",
+    "b": "Check Point IPSO",
+    "score": 1.7,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "GeckOS",
+    "b": "Sony NEWS",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GeckOS",
+    "b": "Toshiba 4690 OS",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BTRON",
+    "b": "TRON",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IBM 4690 OS",
+    "b": "Toshiba 4690 OS",
+    "score": 1.75,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "SOX Unix",
+    "b": "SOX",
+    "score": 1.51,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "UTS",
+    "b": "Amdahl UTS",
+    "score": 1.56,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Wombat OS",
+    "b": "Wombat",
+    "score": 1.86,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Open School Server",
+    "b": "OpenServer",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Syllable Desktop",
+    "b": "Syllable",
+    "score": 1.66,
+    "vetted": "same",
+    "same": true
+   }
+  ]
+ }
+}

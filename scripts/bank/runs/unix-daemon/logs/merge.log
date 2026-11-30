@@ -24,3 +24,21 @@ $ npm run bank:index  [1s, exit 0]
    Duration  197ms (transform 61%, import 20%, tests 18%, worker 2%)
 
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py unix-daemon /Users/axvon/nullion/scripts/bank/mined/unix-daemon/final.json /Users/axvon/nullion/scripts/bank/mined/unix-daemon/agreed /Users/axvon/nullion/scripts/bank/mined/unix-daemon/resolved  [0s, exit 0]
+unix-daemon: 4 new candidates -> /Users/axvon/nullion/scripts/bank/mined/unix-daemon/final.json; 3 aliases added to bank/os-systems/unix-daemon.md
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/unix-daemon/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+unix-daemon: 4 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  10:43:43
+   Duration  248ms (transform 57%, tests 28%, import 14%, worker 1%)
+
+

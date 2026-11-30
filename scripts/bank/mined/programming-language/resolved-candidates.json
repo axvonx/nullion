@@ -1,0 +1,188 @@
+{
+ "programming-language": [
+  {
+   "name": "Forth",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Stack-based language, historically important"
+  },
+  {
+   "name": "Bash",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Shell scripting language, widely used"
+  },
+  {
+   "name": "Z shell",
+   "aliases": [
+    "zsh"
+   ],
+   "judge": "leak",
+   "why": "Unix shell with scripting language"
+  },
+  {
+   "name": "Fish",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Unix shell scripting language"
+  },
+  {
+   "name": "Rc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Plan 9 shell scripting language"
+  },
+  {
+   "name": "Scsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scheme-based shell scripting language"
+  },
+  {
+   "name": "CMS EXEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IBM VM/CMS scripting language"
+  },
+  {
+   "name": "COFFEE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cinema 4D scripting language"
+  },
+  {
+   "name": "Operational Control Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed scripting language, obscure"
+  },
+  {
+   "name": "Installer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Installer package scripting language"
+  },
+  {
+   "name": "A Sharp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": ".NET object-oriented language"
+  },
+  {
+   "name": "BLIS/COBOL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "COBOL-derived language, own syntax"
+  },
+  {
+   "name": "HiLog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Higher-order logic programming language"
+  },
+  {
+   "name": "Z-level",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Array programming language"
+  },
+  {
+   "name": "C++",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Systems language with manual memory"
+  },
+  {
+   "name": "Mentat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Object-oriented language, Mentat system"
+  },
+  {
+   "name": "Snap!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Block-based Scheme-derived teaching language"
+  },
+  {
+   "name": "Ballerina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cloud-oriented integration programming language"
+  },
+  {
+   "name": "ColdFusion",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CFML web scripting language"
+  },
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Systems language, C-family"
+  },
+  {
+   "name": "Hop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scheme-based web programming language"
+  },
+  {
+   "name": "Lean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Proof assistant and functional language"
+  },
+  {
+   "name": "M Formula language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Power Query functional formula language"
+  },
+  {
+   "name": "ML",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Functional language family, Standard ML"
+  },
+  {
+   "name": "PostScript",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Page description programming language"
+  },
+  {
+   "name": "SOPHAEROS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure registered programming language"
+  },
+  {
+   "name": "Swift (parallel scripting language)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Parallel scripting language, Swift/T"
+  },
+  {
+   "name": "COMPASS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Assembly-style language, CDC systems"
+  },
+  {
+   "name": "Macsyma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Computer algebra system language"
+  }
+ ]
+}

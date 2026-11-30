@@ -1,17 +1,4 @@
 {
- "womm_candidates": [
-  "inetd",
-  "fingerd",
-  "talkd",
-  "comsat",
-  "rwhod"
- ],
- "bitflip_candidates": [
-  "comsat",
-  "rbootd",
-  "rpc.sprayd",
-  "rrenumd",
-  "bootparamd",
-  "pppoed"
- ]
+ "womm_candidates": [],
+ "bitflip_candidates": []
 }
