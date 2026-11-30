@@ -6,80 +6,38 @@ Counts only rows that also mention: hash.
 
 ## non-cryptographic-hash-function
 
-62 candidates; 41 with no evidence.
+9 candidates; 8 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| MD5 | 5 | 35 | 28 | 1.00 | off-by-one | counts | off-by-one | — |
-| SHA-1 | 4 | 33 | 19 | 0.98 | off-by-one | counts | off-by-one | — |
-| SHA-3 | 1 | 33 | 20 | 0.88 | npe | counts | off-by-one | — |
-| tabulation hashing | 0 | 19 | 19 | 0.74 | npe | counts | leak | — |
-| BLAKE2 | 2 | 4 | 5 | 0.54 | npe | judge | npe | — |
-| RIPEMD | 1 | 11 | 2 | 0.51 | leak | counts | leak | — |
-| Rainbow | 0 | 6 | 4 | 0.44 | heisenbug | judge | heisenbug | — |
-| SipHash | 8 | 0 | 1 | 0.29 | npe | judge | npe | — |
-| fasthash | 0 | 1 | 2 | 0.23 | race | judge | race | — |
-| MUM | 0 | 1 | 2 | 0.23 | race | judge | race | — |
-| HalftimeHash | 0 | 2 | 1 | 0.22 | heisenbug | judge | heisenbug | — |
-| CRC32 | 6 | 0 | 0 | 0.20 | off-by-one | judge | off-by-one | — |
-| aHash | 5 | 0 | 0 | 0.20 | leak | judge | leak | — |
-| Edon-R | 0 | 3 | 0 | 0.16 | heisenbug | judge | heisenbug | — |
-| MurmurHash | 0 | 0 | 2 | 0.15 | womm | pin | — | — |
-| CLHash | 0 | 0 | 2 | 0.15 | race | judge | race | — |
-| CityHash | 0 | 0 | 1 | 0.09 | npe | judge | npe | — |
-| HighwayHash | 0 | 0 | 1 | 0.09 | leak | judge | leak | — |
-| UMASH | 0 | 0 | 1 | 0.09 | race | judge | race | — |
-| lookup3 | 0 | 1 | 0 | 0.08 | leak | judge | leak | — |
-| xxHash ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
-| CRC64 ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| FarmHash ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| SpookyHash ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| wyhash ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| SeaHash ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| SuperFastHash ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| MetroHash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| MeowHash | 0 | 0 | 0 | 0.00 | bitflip | pin | — | — |
-| GxHash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| rapidhash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| t1ha ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| komihash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| VMAC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Chaskey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| a5hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Discohash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| falkhash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FARSH ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| fhtw ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| floppsyhash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| hasshe2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| jodyhash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| k-hashv ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| khash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| LaneHash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| mir-hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| mx3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| o1hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| pengyhash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Pippip ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| PMP_Multilinear ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| polymur-hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| prvhash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Rainstorm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| silicium_hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| tifuhash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| tsip ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| w1hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| xmsx ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| aesni-hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| beamsplitter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CRC-8 ⚠ no evidence | 0 | 1 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CRC-16 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| BSD checksum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SYSV checksum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cksum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Longitudinal redundancy check ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Toeplitz Hash Algorithm ⚠ no evidence | 0 | 1 | 0 | 0.00 | race | judge | race | — |
+| Rabin fingerprint ⚠ no evidence | 0 | 0 | 5 | 0.00 | race | judge | race | — |
+| SimHash | 0 | 0 | 11 | 0.00 | heisenbug | counts | race | — |
 
 Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: a5hash, adler-32, aesni-hash, ahash, beamsplitter, blake2, buzhash, chaskey, cityhash, clhash, crc32, crc64, discohash, djb2, edon-r, falkhash, farmhash, farsh, fasthash, fhtw, fletcher's checksum, floppsyhash, fnv-1, fnv-1a, fxhash, gxhash, halftimehash, hasshe2, highwayhash, jodyhash, k-hashv, khash, komihash, lanehash, lookup3, md5, meowhash, metrohash, mir-hash, mum, murmurhash, mx3, o1hash, pearson hashing, pengyhash, pippip, pjw hash, pmp_multilinear, polymur-hash, prvhash, rabin-karp rolling hash, rainbow, rainstorm, rapidhash, ripemd, sdbm, seahash, sha-1, sha-256, sha-3, silicium_hash, siphash, spookyhash, superfasthash, t1ha, tabulation hashing, tifuhash, tsip, umash, vmac, w1hash, wyhash, xmsx, xxhash, zobrist hashing
 
+## Re-source report
 
-## Precision sample
+2026-11-30 08:49 UTC, scripts/bank/resource.py (pipeline v1, 4ac4f77+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+- Answers: 75 -> 84 (9 added). Scope: existing.
+- Head recall (probe of 56): 33 -> 35 playable. Still missed (no source names them; add by hand if they belong): FNV-0, Jenkins lookup2, BKDR hash, DEK hash, AP hash, RS hash, JS hash, Kernighan-Ritchie hash, CRC-16-CCITT, CRC-64-ISO, CRC-64-ECMA, CRC-64-WE, CRC-16-Modbus, CRC-32Q, CRC-32-BZIP2, CRC-24-OpenPGP, CRC-15-CAN, CRC-5-USB, CRC-4-ITU, CRC-8-Maxim, Fletcher-64.
+- Precision on added answers: 9/9 members; tier questionable: Longitudinal redundancy check.
+- Sources added to the plan: Category:Checksum algorithms, Category:Hash functions, refs/wikipedia-lists/List_of_hash_functions.links.txt; scope Main sources written: Hash functions, List of hash functions, Checksum algorithms.
+- Cost: 7 calls, 32,734 tokens in, 36,487 out; 144 s wall (memory 57s, sources 3s, pipeline 54s, names 18s, precision 10s).
+
+### Added, by tier
+
+- **Memory leak** (3): cksum, CRC-8, CRC-16
+- **Race condition** (4): BSD checksum, SYSV checksum, Toeplitz Hash Algorithm, Rabin fingerprint
+- **Heisenbug** (2): Longitudinal redundancy check, SimHash

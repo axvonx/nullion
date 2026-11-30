@@ -4,6 +4,7 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - C | Compressed | Compressed Instructions | RVC | C extension (auto)
+- A | Atomic | Atomic Instructions | RV32A | RV64A (auto)
 
 ## Works on my machine
 - V extension | V | Vector | RVV | Vector Extension
@@ -11,7 +12,6 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 
 ## Null pointer exception
 - M | Integer Multiplication and Division | RV32M | RV64M | M extension (auto)
-- A | Atomic | Atomic Instructions | RV32A | RV64A (auto)
 - F | Single-Precision Floating-Point | RV32F | RV64F | F extension (auto)
 - D | Double-Precision Floating-Point | RV32D | RV64D | D extension (auto)
 - B | Bit Manipulation | Bitmanip | B extension (auto)

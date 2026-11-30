@@ -1,59 +1,62 @@
 {
  "non-cryptographic-hash-function": [
   {
-   "name": "aesni-hash",
+   "name": "Cyclic redundancy check",
    "aliases": [
-    "aesnihash-peterrk"
+    "CRC"
    ],
-   "judge": "heisenbug",
-   "why": "AES-NI hash in SMHasher",
-   "evidence": "aesni-hash"
+   "judge": "npe",
+   "why": "Checksum family presented as hash"
   },
   {
-   "name": "beamsplitter",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "SMHasher hash",
-   "evidence": "beamsplitter"
-  },
-  {
-   "name": "CRC32C",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Castagnoli CRC",
-   "evidence": "crc32c"
-  },
-  {
-   "name": "HalfSipHash",
-   "aliases": [],
-   "judge": "race",
-   "why": "32-bit SipHash variant",
-   "evidence": "halfsiphash"
-  },
-  {
-   "name": "hassh64",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "SSE-based 64-bit hash",
-   "evidence": "hassh64"
-  },
-  {
-   "name": "RIPEMD-160",
+   "name": "CRC-32",
    "aliases": [
-    "rmd160"
-   ],
-   "judge": "leak",
-   "why": "crypto hash",
-   "evidence": "rmd160"
-  },
-  {
-   "name": "RIPEMD-256",
-   "aliases": [
-    "rmd256"
+    "crc32"
    ],
    "judge": "race",
-   "why": "crypto hash",
-   "evidence": "rmd256"
+   "why": "Named in scope examples"
+  },
+  {
+   "name": "CityHash",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "No batch line; in-scope wide-word hash"
+  },
+  {
+   "name": "FarmHash",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named wide-word hash in scope"
+  },
+  {
+   "name": "Spooky",
+   "aliases": [
+    "SpookyHash"
+   ],
+   "judge": "leak",
+   "why": "Named Jenkins-family hash, smhasher test"
+  },
+  {
+   "name": "RainStorm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named hash in smhasher suite"
+  },
+  {
+   "name": "falkhash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure smhasher hash, build-artifact evidence"
+  },
+  {
+   "name": "MetroHash",
+   "aliases": [
+    "cmetrohash"
+   ],
+   "judge": "heisenbug",
+   "why": "Named hash, C binding alias"
   }
  ]
 }

@@ -1,61 +1,393 @@
 {
  "game-engine": [
   {
-   "name": "SCUMM",
+   "name": "Unity",
+   "aliases": [
+    "Unity (game engine)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Unreal Engine",
+   "aliases": [
+    "Unreal Engine 1",
+    "Unreal Engine 2",
+    "Unreal Engine 3",
+    "Unreal Engine 4",
+    "Unreal Engine 5"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Godot",
+   "aliases": [
+    "Godot (game engine)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Source",
+   "aliases": [
+    "Source (game engine)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Quake engine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Doom engine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Twine",
+   "aliases": [
+    "Twine (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GoldSrc",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Adventure Game Studio",
+   "name": "id Tech",
    "aliases": [
-    "AGS"
+    "Id Tech 3",
+    "Id Tech 5",
+    "Id Tech 6",
+    "Id Tech 8"
    ],
    "judge": "leak"
   },
   {
-   "name": "SCI",
+   "name": "Frostbite",
    "aliases": [
-    "Sierra's Creative Interpreter",
-    "Sierra Creative Interpreter"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "AGI",
-   "aliases": [
-    "Adventure Game Interpreter"
+    "Frostbite (game engine)"
    ],
    "judge": "leak"
   },
   {
-   "name": "Wintermute Engine",
+   "name": "Unigine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RE Engine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fox Engine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Build",
    "aliases": [
-    "Wintermute"
+    "Build (game engine)"
    ],
    "judge": "race"
   },
   {
-   "name": "Freescape",
+   "name": "LithTech",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Groovie",
+   "name": "Snowdrop",
+   "aliases": [
+    "Snowdrop (game engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Decima",
+   "aliases": [
+    "Decima (game engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dark Engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Divinity Engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IW engine",
+   "aliases": [
+    "IW (game engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Messiah Engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Luminous Engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Essence Engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bitsquid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HeroEngine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jedi",
+   "aliases": [
+    "Jedi (game engine)",
+    "Jedi engine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SAGE",
+   "aliases": [
+    "SAGE (game engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Construct",
+   "aliases": [
+    "Construct (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anvil",
+   "aliases": [
+    "Ubisoft Anvil",
+    "Anvil (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jade",
+   "aliases": [
+    "Jade (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stride",
+   "aliases": [
+    "Stride (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chrome Engine",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Z-Vision",
+   "name": "Dagor Engine",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "SAGA",
+   "name": "Vengeance Engine",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "qdEngine",
+   "name": "Vicious Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gold Box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Filmation",
+   "aliases": [
+    "Filmation (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ignite",
+   "aliases": [
+    "Ignite (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pie in the Sky",
+   "aliases": [
+    "Pie in the Sky (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MT Framework",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Katana Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Odyssey Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iron Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enigma Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genie Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mugen",
+   "aliases": [
+    "Mugen (game engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kinetica",
+   "aliases": [
+    "Kinetica (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plasma",
+   "aliases": [
+    "Plasma (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enforce",
+   "aliases": [
+    "Enforce (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cobra",
+   "aliases": [
+    "Cobra (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shark 3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silent Storm engine",
+   "aliases": [
+    "Silent Storm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panta Rhei",
+   "aliases": [
+    "Panta Rhei (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EGO",
+   "aliases": [
+    "EGO (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vision",
+   "aliases": [
+    "Vision (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual Pinball",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crystal Space",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leadwerks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wolfenstein 3D engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turbulenz",
+   "aliases": [
+    "Turbulenz (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PlayCanvas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LayaBox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OHRRPGCE",
+   "aliases": [
+    "Official Hamster Republic Role Playing Game Construction Engine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stratagus",
    "aliases": [],
    "judge": "heisenbug"
   }

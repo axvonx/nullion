@@ -7,36 +7,6 @@
    "seconds": 14,
    "finished": "2026-11-27T18:53:42+00:00"
   },
-  "harvest": {
-   "status": "done",
-   "started": "2026-11-27T18:53:42+00:00",
-   "seconds": 1,
-   "finished": "2026-11-27T18:53:43+00:00"
-  },
-  "filter": {
-   "status": "done",
-   "started": "2026-11-27T18:53:43+00:00",
-   "seconds": 41,
-   "finished": "2026-11-27T18:54:24+00:00"
-  },
-  "compare": {
-   "status": "done",
-   "started": "2026-11-27T18:54:24+00:00",
-   "seconds": 0,
-   "finished": "2026-11-27T18:54:24+00:00"
-  },
-  "escalate": {
-   "status": "done",
-   "started": "2026-11-27T18:54:24+00:00",
-   "seconds": 13,
-   "finished": "2026-11-27T18:54:37+00:00"
-  },
-  "merge": {
-   "status": "done",
-   "started": "2026-11-27T18:54:37+00:00",
-   "seconds": 7,
-   "finished": "2026-11-27T18:54:44+00:00"
-  },
   "obvious": {
    "status": "done",
    "started": "2026-11-27T18:54:44+00:00",
@@ -49,23 +19,69 @@
    "seconds": 0,
    "finished": "2026-11-27T18:55:06+00:00"
   },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T08:42:59+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:00+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T08:43:00+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:10+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T08:43:10+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:10+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T08:43:10+00:00",
+   "seconds": 5,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:15+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T08:43:15+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:16+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T08:43:16+00:00",
+   "seconds": 16,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:32+00:00"
+  },
   "links": {
    "status": "done",
-   "started": "2026-11-27T18:55:06+00:00",
-   "seconds": 24,
-   "finished": "2026-11-27T18:55:31+00:00"
-  },
-  "precision": {
-   "status": "done",
-   "started": "2026-11-27T18:55:31+00:00",
-   "seconds": 25,
-   "finished": "2026-11-27T18:55:55+00:00"
-  },
-  "report": {
-   "status": "done",
-   "started": "2026-11-27T18:55:55+00:00",
+   "started": "2026-11-30T08:43:32+00:00",
    "seconds": 0,
-   "finished": "2026-11-27T18:55:55+00:00"
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:32+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T08:43:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:32+00:00"
   }
  },
  "gates": {
@@ -79,15 +95,20 @@
    "level": "pass",
    "detail": "0 likely duplicate pairs"
   },
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 10, pass B kept 9 of 147 harvested lines"
+  },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "62/68 answers have a verified link (91%); prompt link yes"
+   "detail": "62/68 answers have an article (0 found now) (91%); score.py looks up the rest itself"
   },
-  "precision": {
-   "stage": "precision",
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
    "level": "pass",
-   "detail": "19/20 sampled answers are members (95%), 18/20 with acceptable tier"
+   "detail": "50/62 -> 50/62 probe answers playable; misses: A6, MD, MF, MR, MB, MG, MINFO, NULL, NB, NBSTAT, NXT, TA"
   }
  },
  "warnings": [
@@ -96,26 +117,26 @@
    "text": "scripts/bank/plans/dns-record-type.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
   },
   {
-   "stage": "merge",
-   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (X25; HINFO, NAPTR, LOC): the owner vets them"
-  },
-  {
    "stage": "obvious",
    "text": "scripts/bank/obvious-draft/dns-record-type.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  },
+  {
+   "stage": "merge",
+   "text": "no new candidates to merge: later stages check the answers already in the bank"
   }
  ],
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 72,
-  "summary": "dns-record-type: 70 mined lines from 2 sources -> 1 batches in scripts/bank/mined/dns-record-type"
+  "lines": 147,
+  "summary": "dns-record-type: 144 mined lines from 3 sources -> 1 batches in scripts/bank/mined/dns-record-type"
  },
  "filter": [
-  "batch-00.a: 68 kept",
-  "batch-00.b: 68 kept"
+  "batch-00.a: 10 kept (79 batch lines already in the bank)",
+  "batch-00.b: 9 kept (79 batch lines already in the bank)"
  ],
- "compare": "dns-record-type: 61 agreed, 7 disputed (10%) across 1 batches",
- "escalate": "7 disputes -> 7 kept (0 low-confidence -> Inbox), 0 dropped",
+ "compare": "dns-record-type: 9 agreed, 1 disputed (10%) across 1 batches",
+ "escalate": "1 disputes in 1 calls -> 1 kept (0 low-confidence -> Inbox), 0 dropped",
  "pins": {
   "bitflip": "X25",
   "womm": [
@@ -124,14 +145,12 @@
    "LOC"
   ]
  },
- "merge": "68 tiered answers, 0 in the Inbox",
+ "merge": "68 tiered answers, 28 in the Inbox",
  "obvious_origin": "llm-drafted",
  "obvious": "dns-record-type: 64 aliases, 0 new answers, 0 promoted from the Inbox",
  "dupes": [],
- "links": [
-  "62/68 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/dns-record-type.md"
+ "links": "62/68 answers have an article (0 found now)",
+ "report": "bank/reports/dns-record-type.md",
+ "aliases": "1 categories: 0 entries got aliases, 15 proposals",
+ "search": "dns-record-type: 68 answers, 0 asked, 0 stale dropped"
 }

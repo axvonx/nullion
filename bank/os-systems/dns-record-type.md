@@ -4,10 +4,10 @@ id: dns-record-type · domain: os-systems · status: approved
 
 ## Off-by-one
 - A | address | IPv4 address | IPv4 address record | address record (auto)
-- CNAME | canonical name | alias | alias record (auto)
+- CNAME | canonical name | alias | alias record | CNAME record | Canonical name record (auto)
 
 ## Works on my machine
-- LOC | location | geo location
+- LOC | location | geo location | LOC record
   note: RFC 1876's record for a host's latitude, longitude and altitude.
 - HINFO | host info | host information
   note: Names a host's CPU and OS; nearly unused until RFC 8482 recycled it for minimal ANY answers.
@@ -15,25 +15,25 @@ id: dns-record-type · domain: os-systems · status: approved
   note: Rewrites names with regular expressions; ENUM uses it to turn phone numbers into SIP addresses.
 
 ## Null pointer exception
-- SOA | start of authority | start of authority record (auto)
-- SRV | service | service locator | service record (auto)
+- SOA | start of authority | start of authority record | SOA record (auto)
+- SRV | service | service locator | service record | SRV record (auto)
 - AAAA | IPv6 address | quad A | IPv6 address record (auto)
-- MX | mail exchange | mail exchanger | mail exchange record (auto)
+- MX | mail exchange | mail exchanger | mail exchange record | MX record (auto)
 - NS | name server | name server record (auto)
 - PTR | pointer | reverse | reverse pointer (auto)
-- TXT | text | text record (auto)
+- TXT | text | text record | TXT record (auto)
 - SPF | sender policy framework | SPF record (auto)
 
 ## Memory leak
 - HTTPS | HTTPS binding | HTTPS RR | HTTPS record (auto)
 - EUI48 | MAC address (auto)
-- TLSA | TLS association | DANE (auto)
+- TLSA | TLS association | DANE | DNS-based Authentication of Named Entities (auto)
 - CDS | child DS | child delegation signer (auto)
 - URI | uniform resource identifier | URI record (auto)
 - APL (auto)
 - RT (auto)
 - LP (auto)
-- CAA | certification authority authorization | CA authorization (auto)
+- CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization (auto)
 
 ## Race condition
 - CERT | certificate | CERT record (auto)
@@ -63,7 +63,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - SIG (auto)
 - OPT (auto)
 - TSIG (auto)
-- TKEY (auto)
+- TKEY | TKEY record (auto)
 - CDNSKEY (auto)
 - NSEC3PARAM | NSEC3 parameters | NSEC3 params (auto)
 - OPENPGPKEY | OpenPGP public key (auto)
@@ -73,7 +73,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - ZONEMD (auto)
 - CSYNC (auto)
 - RP (auto)
-- SSHFP | SSH fingerprint | SSH host key fingerprint (auto)
+- SSHFP | SSH fingerprint | SSH host key fingerprint | SSHFP record (auto)
 - WALLET (auto)
 - KEY (auto)
 - DNSKEY | DNS public key (auto)

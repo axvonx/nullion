@@ -1,32 +1,33 @@
 {
  "instruction-set-architecture": [
   {
-   "name": "NEC Vector Engine",
+   "name": "PowerPC",
    "aliases": [
-    "SX-Aurora",
-    "SX-Aurora VE"
+    "Ppc64"
+   ],
+   "judge": "off-by-one",
+   "why": "Named general-purpose ISA; scope example"
+  },
+  {
+   "name": "Elbrus 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Could be a chip line, not ISA"
+  },
+  {
+   "name": "Nova",
+   "aliases": [
+    "Data General Nova"
    ],
    "judge": "heisenbug",
-   "why": "SX-Aurora TSUBASA vector ISA",
-   "evidence": "VE"
+   "why": "Named minicomputer ISA family"
   },
   {
-   "name": "eBPF",
-   "aliases": [
-    "BPF"
-   ],
-   "judge": "leak",
-   "why": "Linux extended BPF VM ISA",
-   "evidence": "BPF"
-  },
-  {
-   "name": "PTX",
-   "aliases": [
-    "NVPTX"
-   ],
-   "judge": "leak",
-   "why": "NVIDIA virtual GPU ISA",
-   "evidence": "NVPTX"
+   "name": "PDP-5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named minicomputer ISA, like PDP-11"
   }
  ]
 }

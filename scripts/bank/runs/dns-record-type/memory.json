@@ -1,0 +1,672 @@
+{
+ "subkinds": [
+  {
+   "name": "address and alias",
+   "answers": [
+    {
+     "name": "A",
+     "aliases": [
+      "A record",
+      "address record",
+      "IPv4 address record"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CNAME",
+     "aliases": [
+      "CNAME record",
+      "canonical name",
+      "alias record"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AAAA",
+     "aliases": [
+      "AAAA record",
+      "quad A",
+      "IPv6 address record"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PTR",
+     "aliases": [
+      "PTR record",
+      "pointer record",
+      "reverse DNS record"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DNAME",
+     "aliases": [
+      "DNAME record",
+      "delegation name"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "A6",
+     "aliases": [
+      "A6 record",
+      "chained IPv6 address"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdtypes/IN",
+     "why": "address-class rdata modules"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "why": "Wikipedia list of DNS record types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "why": "registered TYPE numbers"
+    }
+   ]
+  },
+  {
+   "name": "zone and authority",
+   "answers": [
+    {
+     "name": "SOA",
+     "aliases": [
+      "SOA record",
+      "start of authority",
+      "start of authority record"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NS",
+     "aliases": [
+      "NS record",
+      "name server record",
+      "nameserver record"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ZONEMD",
+     "aliases": [
+      "ZONEMD record",
+      "zone message digest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RP",
+     "aliases": [
+      "RP record",
+      "responsible person"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CSYNC",
+     "aliases": [
+      "CSYNC record",
+      "child-to-parent sync"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdtypes/ANY",
+     "why": "rdata modules for ANY-class types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "why": "Wikipedia list of DNS record types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "why": "registered TYPE numbers"
+    }
+   ]
+  },
+  {
+   "name": "mail",
+   "answers": [
+    {
+     "name": "MX",
+     "aliases": [
+      "MX record",
+      "mail exchanger",
+      "mail exchange record"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TXT",
+     "aliases": [
+      "TXT record",
+      "text record"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SPF",
+     "aliases": [
+      "SPF record",
+      "sender policy framework"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KX",
+     "aliases": [
+      "KX record",
+      "key exchanger"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdtypes/ANY",
+     "why": "rdata modules for ANY-class types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "why": "Wikipedia list of DNS record types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "why": "registered TYPE numbers"
+    }
+   ]
+  },
+  {
+   "name": "service location",
+   "answers": [
+    {
+     "name": "SRV",
+     "aliases": [
+      "SRV record",
+      "service record",
+      "service locator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NAPTR",
+     "aliases": [
+      "NAPTR record",
+      "naming authority pointer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HTTPS",
+     "aliases": [
+      "HTTPS record",
+      "HTTPS RR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AFSDB",
+     "aliases": [
+      "AFSDB record",
+      "AFS database"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "URI",
+     "aliases": [
+      "URI record",
+      "uniform resource identifier record"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SVCB",
+     "aliases": [
+      "SVCB record",
+      "service binding record",
+      "service binding"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdtypes/IN",
+     "why": "service-class rdata modules"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "why": "Wikipedia list of DNS record types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "why": "registered TYPE numbers"
+    }
+   ]
+  },
+  {
+   "name": "security and keys",
+   "answers": [
+    {
+     "name": "DNSKEY",
+     "aliases": [
+      "DNSKEY record",
+      "DNS key record",
+      "DNS public key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CAA",
+     "aliases": [
+      "CAA record",
+      "certification authority authorization"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DS",
+     "aliases": [
+      "DS record",
+      "delegation signer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CDS",
+     "aliases": [
+      "CDS record",
+      "child DS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CDNSKEY",
+     "aliases": [
+      "CDNSKEY record",
+      "child DNSKEY"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CERT",
+     "aliases": [
+      "CERT record",
+      "certificate record"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "KEY",
+     "aliases": [
+      "KEY record",
+      "DNS KEY record"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NSEC3PARAM",
+     "aliases": [
+      "NSEC3PARAM record",
+      "NSEC3 parameters"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HIP",
+     "aliases": [
+      "HIP record",
+      "host identity protocol record"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IPSECKEY",
+     "aliases": [
+      "IPSECKEY record",
+      "IPsec key record"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SMIMEA",
+     "aliases": [
+      "SMIMEA record",
+      "S/MIME certificate association"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OPENPGPKEY",
+     "aliases": [
+      "OPENPGPKEY record",
+      "OpenPGP key record"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RRSIG",
+     "aliases": [
+      "RRSIG record",
+      "resource record signature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NSEC",
+     "aliases": [
+      "NSEC record",
+      "next secure record"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NSEC3",
+     "aliases": [
+      "NSEC3 record",
+      "hashed next secure record"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TLSA",
+     "aliases": [
+      "TLSA record",
+      "DANE record"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SSHFP",
+     "aliases": [
+      "SSHFP record",
+      "SSH fingerprint record"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SIG",
+     "aliases": [
+      "SIG record",
+      "signature record"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdtypes/ANY",
+     "why": "rdata modules for ANY-class types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "why": "Wikipedia list of DNS record types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "why": "registered TYPE numbers"
+    }
+   ]
+  },
+  {
+   "name": "host, location and network address",
+   "answers": [
+    {
+     "name": "HINFO",
+     "aliases": [
+      "HINFO record",
+      "host info",
+      "host information"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LOC",
+     "aliases": [
+      "LOC record",
+      "location record"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EUI48",
+     "aliases": [
+      "EUI48 record",
+      "EUI-48 address"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EUI64",
+     "aliases": [
+      "EUI64 record",
+      "EUI-64 address"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DHCID",
+     "aliases": [
+      "DHCID record",
+      "DHCP identifier"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "X25",
+     "aliases": [
+      "X25 record",
+      "X.25 address"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISDN",
+     "aliases": [
+      "ISDN record",
+      "ISDN address"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GPOS",
+     "aliases": [
+      "GPOS record",
+      "geographical position"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NSAP",
+     "aliases": [
+      "NSAP record",
+      "network service access point"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "why": "Wikipedia list of DNS record types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "why": "registered TYPE numbers"
+    },
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdtypes/IN",
+     "why": "address-class rdata modules"
+    }
+   ]
+  },
+  {
+   "name": "obsolete and experimental",
+   "answers": [
+    {
+     "name": "MD",
+     "aliases": [
+      "MD record",
+      "mail destination"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MF",
+     "aliases": [
+      "MF record",
+      "mail forwarder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MR",
+     "aliases": [
+      "MR record",
+      "mail rename"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MB",
+     "aliases": [
+      "MB record",
+      "mailbox record"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MG",
+     "aliases": [
+      "MG record",
+      "mail group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MINFO",
+     "aliases": [
+      "MINFO record",
+      "mailbox information"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WKS",
+     "aliases": [
+      "WKS record",
+      "well known services"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NULL",
+     "aliases": [
+      "NULL record",
+      "null RR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NB",
+     "aliases": [
+      "NB record",
+      "NetBIOS name record"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NBSTAT",
+     "aliases": [
+      "NBSTAT record",
+      "NetBIOS node status"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RT",
+     "aliases": [
+      "RT record",
+      "route through"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NXT",
+     "aliases": [
+      "NXT record",
+      "next record"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DLV",
+     "aliases": [
+      "DLV record",
+      "DNSSEC lookaside validation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TA",
+     "aliases": [
+      "TA record",
+      "trust anchor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_DNS_record_types.json",
+     "why": "Wikipedia list of DNS record types"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "why": "registered TYPE numbers, including obsolete and experimental"
+    },
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdtypes/ANY",
+     "why": "rdata modules for ANY-class types"
+    }
+   ]
+  }
+ ]
+}

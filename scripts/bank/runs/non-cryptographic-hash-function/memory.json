@@ -1,0 +1,562 @@
+{
+ "subkinds": [
+  {
+   "name": "byte-at-a-time table hashes",
+   "answers": [
+    {
+     "name": "djb2",
+     "aliases": [
+      "DJB2",
+      "djb2 hash",
+      "Bernstein hash",
+      "Dan Bernstein hash",
+      "times 33"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FNV-1a",
+     "aliases": [
+      "FNV1a",
+      "FNV-1a hash",
+      "Fowler-Noll-Vo 1a",
+      "FNV"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FNV-1",
+     "aliases": [
+      "FNV1",
+      "Fowler-Noll-Vo 1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FNV-0",
+     "aliases": [
+      "FNV0",
+      "Fowler-Noll-Vo 0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jenkins one-at-a-time",
+     "aliases": [
+      "one-at-a-time",
+      "OAAT",
+      "Jenkins OAAT",
+      "Bob Jenkins one-at-a-time"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jenkins lookup2",
+     "aliases": [
+      "lookup2",
+      "Bob Jenkins lookup2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jenkins lookup3",
+     "aliases": [
+      "lookup3",
+      "Bob Jenkins lookup3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pearson hashing",
+     "aliases": [
+      "Pearson hash",
+      "Pearson"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sdbm",
+     "aliases": [
+      "SDBM",
+      "sdbm hash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BKDR hash",
+     "aliases": [
+      "BKDR",
+      "BKDRHash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ELF hash",
+     "aliases": [
+      "ELFHash",
+      "ELF hash function"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DEK hash",
+     "aliases": [
+      "DEKHash",
+      "Knuth DEK hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AP hash",
+     "aliases": [
+      "APHash",
+      "Arash Partow hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RS hash",
+     "aliases": [
+      "RSHash",
+      "Robert Sedgwick hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JS hash",
+     "aliases": [
+      "JSHash",
+      "Justin Sobel hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PJW hash",
+     "aliases": [
+      "PJW",
+      "Peter J. Weinberger hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kernighan-Ritchie hash",
+     "aliases": [
+      "K&R hash",
+      "Kernighan and Ritchie hash",
+      "K&R"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hash_functions",
+     "why": "Enumerates named hash functions including table hashes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_hash_functions.json",
+     "why": "Curated list of hash functions with their names"
+    },
+    {
+     "kind": "github",
+     "ref": "rurban/smhasher",
+     "path": "",
+     "why": "Hash test-suite repo listing many hash implementations"
+    }
+   ]
+  },
+  {
+   "name": "Murmur family",
+   "answers": [
+    {
+     "name": "MurmurHash",
+     "aliases": [
+      "Murmur",
+      "Murmur hash"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MurmurHash1",
+     "aliases": [
+      "Murmur1",
+      "MurmurHash 1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MurmurHash2",
+     "aliases": [
+      "Murmur2",
+      "MurmurHash 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MurmurHash3",
+     "aliases": [
+      "Murmur3",
+      "MurmurHash 3",
+      "Murmur3 hash"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aappleby/smhasher",
+     "path": "",
+     "why": "Author's hash test suite containing the Murmur implementations"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_hash_functions.json",
+     "why": "Curated list of hash functions with their names"
+    }
+   ]
+  },
+  {
+   "name": "wide-word fast hashes",
+   "answers": [
+    {
+     "name": "xxHash",
+     "aliases": [
+      "xxhash",
+      "XXHash",
+      "XXH",
+      "xxHash64"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "XXH3",
+     "aliases": [
+      "xxh3",
+      "XXH3 hash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CityHash",
+     "aliases": [
+      "City hash",
+      "CityHash64",
+      "Google CityHash"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FarmHash",
+     "aliases": [
+      "Farm hash",
+      "FarmHash64",
+      "Google FarmHash"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "wyhash",
+     "aliases": [
+      "wy hash",
+      "WyHash"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HighwayHash",
+     "aliases": [
+      "Highway hash",
+      "HighwayHash64",
+      "Google HighwayHash"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SpookyHash",
+     "aliases": [
+      "Spooky",
+      "SpookyV2",
+      "Spooky hash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MetroHash",
+     "aliases": [
+      "Metro hash",
+      "MetroHash64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SeaHash",
+     "aliases": [
+      "Sea hash",
+      "SeaHash64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SuperFastHash",
+     "aliases": [
+      "Super Fast Hash",
+      "Paul Hsieh hash",
+      "Hsieh hash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MeowHash",
+     "aliases": [
+      "Meow hash",
+      "MeowHash64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "t1ha",
+     "aliases": [
+      "T1HA",
+      "t1ha hash",
+      "Fast Positive Hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GxHash",
+     "aliases": [
+      "gxhash",
+      "GX hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "komihash",
+     "aliases": [
+      "komi hash",
+      "KomiHash"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Cyan4973/xxHash",
+     "path": "",
+     "why": "Reference repo for the xxHash family"
+    },
+    {
+     "kind": "github",
+     "ref": "google/highwayhash",
+     "path": "",
+     "why": "Reference repo for HighwayHash"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hash_functions",
+     "why": "Enumerates named hash functions including wide-word designs"
+    }
+   ]
+  },
+  {
+   "name": "checksum codes used as hashes",
+   "answers": [
+    {
+     "name": "CRC-32",
+     "aliases": [
+      "CRC32",
+      "CRC-32 hash",
+      "CRC"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Adler-32",
+     "aliases": [
+      "Adler32",
+      "Adler hash",
+      "Adler"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Fletcher-16",
+     "aliases": [
+      "Fletcher16",
+      "Fletcher checksum"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CRC-16",
+     "aliases": [
+      "CRC16",
+      "CRC-16 hash"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CRC-32C",
+     "aliases": [
+      "CRC32C",
+      "Castagnoli",
+      "CRC-32 Castagnoli"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CRC-8",
+     "aliases": [
+      "CRC8",
+      "CRC-8 hash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CRC-64",
+     "aliases": [
+      "CRC64",
+      "CRC-64 hash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fletcher-32",
+     "aliases": [
+      "Fletcher32"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CRC-16-CCITT",
+     "aliases": [
+      "CRC16-CCITT",
+      "CCITT CRC",
+      "CRC-CCITT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CRC-64-ISO",
+     "aliases": [
+      "CRC64-ISO",
+      "ISO CRC-64"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-64-ECMA",
+     "aliases": [
+      "CRC64-ECMA",
+      "ECMA-182 CRC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-64-WE",
+     "aliases": [
+      "CRC64-WE",
+      "CRC-64 WE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-16-Modbus",
+     "aliases": [
+      "CRC16 Modbus",
+      "Modbus CRC",
+      "CRC-16/MODBUS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-32Q",
+     "aliases": [
+      "CRC32Q",
+      "CRC-32 AIXM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-32-BZIP2",
+     "aliases": [
+      "CRC32-BZIP2",
+      "BZIP2 CRC",
+      "CRC-32/BZIP2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-24-OpenPGP",
+     "aliases": [
+      "CRC24",
+      "OpenPGP CRC-24"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-15-CAN",
+     "aliases": [
+      "CRC15",
+      "CAN CRC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-5-USB",
+     "aliases": [
+      "CRC5",
+      "USB CRC-5"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-4-ITU",
+     "aliases": [
+      "CRC4",
+      "ITU CRC-4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CRC-8-Maxim",
+     "aliases": [
+      "CRC8-Maxim",
+      "Dallas CRC-8",
+      "CRC-8 Dallas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fletcher-64",
+     "aliases": [
+      "Fletcher64"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Checksum_algorithms",
+     "why": "Enumerates checksum and CRC algorithms"
+    },
+    {
+     "kind": "github",
+     "ref": "madler/zlib",
+     "path": "",
+     "why": "Reference implementations of CRC-32 and Adler-32"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_hash_functions.json",
+     "why": "Curated list including checksum-style hashes"
+    }
+   ]
+  }
+ ]
+}

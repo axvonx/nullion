@@ -1,204 +1,763 @@
 {
  "game-engine": [
   {
+   "name": "Unreal Engine",
+   "aliases": [
+    "Unreal Engine 1",
+    "Unreal Engine 2",
+    "Unreal Engine 3",
+    "Unreal Engine 4",
+    "Unreal Engine 5"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Unreal Engine 1 (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Unity",
+   "aliases": [
+    "Unity (game engine)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Unity (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Godot",
+   "aliases": [
+    "Godot (game engine)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Godot (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Source",
+   "aliases": [
+    "Source (game engine)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Source (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "GameMaker",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "id Tech",
+   "aliases": [
+    "Id Tech 3",
+    "Id Tech 5",
+    "Id Tech 6",
+    "Id Tech 8"
+   ],
+   "judge": "leak",
+   "evidence": "Id Tech 3 (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Frostbite",
+   "aliases": [
+    "Frostbite (game engine)"
+   ],
+   "judge": "leak",
+   "evidence": "Frostbite (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Creation Engine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Dunia",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Build",
+   "aliases": [
+    "Build (game engine)"
+   ],
+   "judge": "race",
+   "evidence": "Build (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Infinity Engine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "LithTech",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LithTech (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Snowdrop",
+   "aliases": [
+    "Snowdrop (game engine)"
+   ],
+   "judge": "race",
+   "evidence": "Snowdrop (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Decima",
+   "aliases": [
+    "Decima (game engine)"
+   ],
+   "judge": "race",
+   "evidence": "Decima (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Anvil",
+   "aliases": [
+    "Ubisoft Anvil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ubisoft Anvil (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Jade",
+   "aliases": [
+    "Jade (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jade (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Construct",
+   "aliases": [
+    "Construct (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Construct (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Glacier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Twine",
+   "aliases": [
+    "Twine (software)"
+   ],
+   "judge": "npe",
+   "evidence": "Twine (software) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Ren'Py",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Adventure Game Studio",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
    "name": "SCUMM",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "scumm (dir)",
-   "why": "Named LucasArts adventure engine"
-  },
-  {
-   "name": "AGI",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "agi (dir)",
-   "why": "Named Sierra adventure engine"
-  },
-  {
-   "name": "SCI",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "sci (dir)",
-   "why": "Named Sierra adventure engine"
-  },
-  {
-   "name": "AGOS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "agos (dir)",
-   "why": "Named Revolution adventure engine"
-  },
-  {
-   "name": "AGS",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "ags (dir)",
-   "why": "Adventure Game Studio engine"
-  },
-  {
-   "name": "GRIM",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "grim (dir)",
-   "why": "Named LucasArts 3D adventure engine"
-  },
-  {
-   "name": "Freescape",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "freescape (dir)",
-   "why": "Named Incentive 3D engine"
-  },
-  {
-   "name": "Groovie",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "groovie (dir)",
-   "why": "Named FMV adventure engine"
-  },
-  {
-   "name": "Kyra",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "kyra (dir)",
-   "why": "Named Westwood adventure engine"
-  },
-  {
-   "name": "GOB",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "gob (dir)",
-   "why": "Named Coktel Vision engine"
-  },
-  {
-   "name": "HUGO",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "hugo (dir)",
-   "why": "Named text adventure engine"
-  },
-  {
-   "name": "Parallaction",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "parallaction (dir)",
-   "why": "Named Italian adventure engine"
+   "judge": "npe",
+   "evidence": "memory (no source)"
   },
   {
    "name": "Tinsel",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "tinsel (dir)",
-   "why": "Named Discworld adventure engine"
+   "judge": "npe",
+   "evidence": "memory (no source)"
   },
   {
-   "name": "Sherlock",
+   "name": "RPG Maker",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "sherlock (dir)",
-   "why": "Named Sherlock Holmes engine"
+   "evidence": "memory (no source)"
   },
   {
-   "name": "Tetraedge",
+   "name": "CryEngine",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "tetraedge (dir)",
-   "why": "Named Microids adventure engine"
+   "judge": "npe",
+   "evidence": "memory (no source)"
   },
   {
-   "name": "ZVision",
+   "name": "GoldSrc",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "zvision (dir)",
-   "why": "Named Zork Nemesis engine"
+   "judge": "leak",
+   "evidence": "GoldSrc (Wikipedia Category:Video game engines (article titles))"
   },
   {
-   "name": "Wintermute",
+   "name": "Quake engine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Quake engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Quake II engine",
    "aliases": [],
    "judge": "race",
-   "evidence": "wintermute (dir)",
-   "why": "Named open-source 2D engine"
+   "evidence": "Quake II engine (Wikipedia Category:Video game engines (article titles))"
   },
   {
-   "name": "QDEngine",
+   "name": "Doom engine",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "qdengine (dir)",
-   "why": "Named Nival engine"
+   "judge": "leak",
+   "evidence": "Doom engine (Wikipedia Category:Video game engines (article titles))"
   },
   {
-   "name": "NGI",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ngi (dir)",
-   "why": "Named LucasArts Next Generation Interface"
-  },
-  {
-   "name": "DGDS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "dgds (dir)",
-   "why": "Named Dynamix game development system"
-  },
-  {
-   "name": "Sword25",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "sword25 (dir)",
-   "why": "Named Broken Sword 2.5 engine"
-  },
-  {
-   "name": "SAGA",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "saga (dir)",
-   "why": "Named Inherit the Earth engine"
-  }
- ],
- "womm_candidates": [
-  {
-   "name": "Freescape",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "freescape (dir)",
-   "why": "Obscure-sounding 3D engine pick"
-  },
-  {
-   "name": "Wintermute",
+   "name": "Wolfenstein 3D engine",
    "aliases": [],
    "judge": "race",
-   "evidence": "wintermute (dir)",
-   "why": "Sounds clever, widely reached for"
+   "evidence": "Wolfenstein 3D engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
   },
   {
-   "name": "ZVision",
+   "name": "Blender Game Engine",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "zvision (dir)",
-   "why": "Cool-sounding obscure adventure engine"
-  }
- ],
- "bitflip_candidates": [
-  {
-   "name": "Tinsel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "tinsel (dir)",
-   "why": "Discworld's little-known internal engine"
+   "judge": "race",
+   "evidence": "Blender Game Engine (Wikipedia Category:Video game engines (article titles))"
   },
   {
-   "name": "DGDS",
+   "name": "Luanti",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "dgds (dir)",
-   "why": "Dynamix's own development system"
+   "judge": "race",
+   "evidence": "Luanti (Wikipedia Category:Video game engines (article titles))"
   },
   {
-   "name": "Sword25",
+   "name": "Mugen",
+   "aliases": [
+    "Mugen (game engine)"
+   ],
+   "judge": "race",
+   "evidence": "Mugen (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Unigine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Unigine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "PlayCanvas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PlayCanvas (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "RenderWare",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RenderWare (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Roblox",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Roblox (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Bitsquid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bitsquid (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Gold Box",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gold Box (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Jedi engine",
+   "aliases": [
+    "Jedi (game engine)"
+   ],
+   "judge": "race",
+   "evidence": "Jedi (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Divinity Engine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Divinity Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Fox Engine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fox Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "RE Engine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RE Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "MT Framework",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "sword25 (dir)",
-   "why": "Fan-built Broken Sword engine"
+   "evidence": "MT Framework (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "StepMania",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StepMania (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Virtual Theatre",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Virtual Theatre (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Sherlock engine",
+   "aliases": [
+    "Sherlock"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sherlock (scummvm/scummvm/engines (dir names))"
+  },
+  {
+   "name": "Sword2 engine",
+   "aliases": [
+    "Sword2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sword2 (scummvm/scummvm/engines (dir names))"
+  },
+  {
+   "name": "CGE engine",
+   "aliases": [
+    "CGE2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cge2 (scummvm/scummvm/engines (dir names))"
+  },
+  {
+   "name": "LURE engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lure (scummvm/scummvm/engines (dir names))"
+  },
+  {
+   "name": "Stencyl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stencyl (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "GDevelop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GDevelop (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Crystal Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystal Space (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Crystal Tools",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystal Tools (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "3D GameStudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D GameStudio (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "DX Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DX Studio (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Shark 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shark 3D (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "C4 Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C4 Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Buildbox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buildbox (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "CraftStudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CraftStudio (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "GameSalad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GameSalad (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Dim3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dim3 (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "DimensioneX Multiplayer Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DimensioneX Multiplayer Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Katana Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Katana Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Leadwerks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leadwerks (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "LayaBox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LayaBox (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Flare3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flare3D (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Filmation",
+   "aliases": [
+    "Filmation (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Filmation (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Ignite",
+   "aliases": [
+    "Ignite (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ignite (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Messiah Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Messiah Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Luminous Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luminous Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Dark Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dark Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "HeroEngine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HeroEngine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Chrome Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chrome Engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Silent Storm engine",
+   "aliases": [
+    "Silent Storm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silent Storm engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Vision",
+   "aliases": [
+    "Vision (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vision (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Stride",
+   "aliases": [
+    "Stride (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stride (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Turbulenz",
+   "aliases": [
+    "Turbulenz (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Turbulenz (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Blend4Web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blend4Web (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Delta3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delta3D (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Qfusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qfusion (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "ORX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ORX (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Aleph One",
+   "aliases": [
+    "Aleph One (game engine)"
+   ],
+   "judge": "race",
+   "evidence": "Aleph One (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Genie Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genie Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Thousand Parsec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thousand Parsec (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Xconq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xconq (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Stratagus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stratagus (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Pie in the Sky",
+   "aliases": [
+    "Pie in the Sky (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pie in the Sky (game engine) (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Pixel Game Maker MV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pixel Game Maker MV (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Visual Pinball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Pinball (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "NScripter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NScripter (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "OHRRPGCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OHRRPGCE (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Official Hamster Republic Role Playing Game Construction Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Official Hamster Republic Role Playing Game Construction Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Bork3D Game Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bork3D Game Engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Cobra",
+   "aliases": [
+    "Cobra (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cobra (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Kinetica",
+   "aliases": [
+    "Kinetica (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kinetica (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "EGO",
+   "aliases": [
+    "EGO (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EGO (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Enforce",
+   "aliases": [
+    "Enforce (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enforce (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Enigma Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Enigma Engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Essence Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Essence Engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Iron Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iron Engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Odyssey Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odyssey Engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Panta Rhei",
+   "aliases": [
+    "Panta Rhei (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Panta Rhei (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Plasma",
+   "aliases": [
+    "Plasma (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Plasma (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "SAGE",
+   "aliases": [
+    "SAGE (game engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAGE (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Vengeance Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vengeance Engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Vicious Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vicious Engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "Dagor Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dagor Engine (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "PhyreEngine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PhyreEngine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "S&box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S&box (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Solar2D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Solar2D (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "Visual3D Game Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual3D Game Engine (Wikipedia Category:Video game engines (article titles))"
+  },
+  {
+   "name": "IW engine",
+   "aliases": [
+    "IW (game engine)"
+   ],
+   "judge": "race",
+   "evidence": "IW (game engine) (refs/wikipedia-lists/List_of_game_engines.links.txt (registry lines))"
+  },
+  {
+   "name": "UbiArt Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UbiArt Framework (Wikipedia Category:Video game engines (article titles))"
   }
  ]
 }

@@ -26,7 +26,7 @@
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 60 | 59 | 2 |
 | fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | draft | 57 | 56 | 0 |
 | game-ai-technique | Name a game AI technique | data-graphics-algorithms | draft | 87 | 85 | 0 |
-| game-engine | Name a game engine | data-graphics-algorithms | approved | 64 | 60 | 103 |
+| game-engine | Name a game engine | data-graphics-algorithms | approved | 152 | 148 | 40 |
 | gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 67 | 65 | 7 |
 | graph-algorithm | Name a graph algorithm | data-graphics-algorithms | approved | 77 | 75 | 4 |
 | graphics-api | Name a graphics API | data-graphics-algorithms | draft | 32 | 30 | 1 |
@@ -38,7 +38,7 @@
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 65 | 0 |
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | draft | 61 | 59 | 1 |
-| non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 75 | 73 | 36 |
+| non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 84 | 82 | 31 |
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | draft | 64 | 63 | 0 |
 | numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | draft | 57 | 56 | 5 |
 | ode-solver | Name an ODE solver | data-graphics-algorithms | draft | 73 | 72 | 0 |
@@ -86,7 +86,7 @@
 | historical-cipher | Name a historical cipher | hardware-security-history | approved | 75 | 71 | 9 |
 | home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | draft | 69 | 67 | 0 |
 | hypervisor | Name a hypervisor | hardware-security-history | draft | 61 | 60 | 0 |
-| instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 61 | 59 | 95 |
+| instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 86 | 84 | 90 |
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | draft | 65 | 64 | 0 |
 | interconnect-topology | Name an interconnect topology | hardware-security-history | retired | 28 | 24 | 42 |
 | key-derivation-function | Name a key derivation function | hardware-security-history | draft | 0 | 0 | 7 |

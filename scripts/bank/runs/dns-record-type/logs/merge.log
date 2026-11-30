@@ -24,3 +24,21 @@ $ npm run bank:index  [0s, exit 0]
    Duration  215ms (transform 69%, import 16%, tests 14%, worker 1%)
 
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py dns-record-type /Users/axvon/nullion/scripts/bank/mined/dns-record-type/final.json /Users/axvon/nullion/scripts/bank/mined/dns-record-type/agreed /Users/axvon/nullion/scripts/bank/mined/dns-record-type/resolved  [0s, exit 0]
+dns-record-type: 0 new candidates -> /Users/axvon/nullion/scripts/bank/mined/dns-record-type/final.json; 12 aliases added to bank/os-systems/dns-record-type.md
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  02:43:15
+   Duration  270ms (transform 64%, tests 21%, import 14%, worker 1%)
+
+

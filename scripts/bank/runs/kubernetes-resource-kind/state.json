@@ -1,0 +1,12 @@
+{
+ "id": "kubernetes-resource-kind",
+ "stages": {},
+ "gates": {
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "55/55 -> 55/55 probe answers playable; misses: none"
+  }
+ },
+ "warnings": []
+}

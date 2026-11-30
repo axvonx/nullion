@@ -6,3 +6,6 @@ Resolved all 7 disputes for `dns-record-type` in [resolved-candidates.json](file
 - **dropped:** 0
 
 
+--- gemini via claude:claude-haiku-5-5 call, 5s, exit 0, prompt 3548 chars, stdout 309 chars
+{"files": {"scripts/bank/mined/dns-record-type/resolved-00-candidates.json": {"dns-record-type": [{"name": "TLSA", "aliases": ["DNS-based Authentication of Named Entities"], "judge": "leak", "why": "Registered RR type, security category"}]}, "scripts/bank/mined/dns-record-type/resolved-00-aliases.json": {}}}
+stderr: usage: 4506 in, 731 out

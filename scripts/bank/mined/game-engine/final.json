@@ -1,184 +1,3220 @@
 {
  "game-engine": [
   {
-   "name": "SCUMM",
+   "name": "Quake engine",
    "aliases": [],
-   "judge": "leak",
-   "pin": "womm"
+   "judge": "npe"
   },
   {
-   "name": "Adventure Game Studio",
-   "aliases": [
-    "AGS"
-   ],
-   "judge": "leak",
-   "pin": "womm"
+   "name": "Doom engine",
+   "aliases": [],
+   "judge": "npe"
   },
   {
-   "name": "SCI",
-   "aliases": [
-    "Sierra's Creative Interpreter",
-    "Sierra Creative Interpreter"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "AGI",
-   "aliases": [
-    "Adventure Game Interpreter"
-   ],
+   "name": "GoldSrc",
+   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Wintermute Engine",
-   "aliases": [
-    "Wintermute"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Freescape",
+   "name": "Unigine",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Groovie",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Z-Vision",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SAGA",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "qdEngine",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Twine",
-   "aliases": [],
-   "judge": "leak",
-   "pin": "womm"
-  },
-  {
-   "name": "Macromedia Director",
-   "aliases": [
-    "Director",
-    "Adobe Director"
-   ],
    "judge": "leak"
   },
   {
-   "name": "HPL1 Engine",
+   "name": "RE Engine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fox Engine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Build",
    "aliases": [
-    "HPL1",
-    "HPL Engine"
+    "Build (game engine)"
    ],
    "judge": "race"
   },
   {
-   "name": "SLUDGE",
+   "name": "LithTech",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "GrimE",
+   "name": "Dark Engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Divinity Engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IW engine",
    "aliases": [
-    "GRIM"
+    "IW (game engine)"
    ],
    "judge": "race"
   },
   {
-   "name": "Mohawk",
+   "name": "Messiah Engine",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
-   "name": "MADE",
+   "name": "Luminous Engine",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
-   "name": "MADS",
+   "name": "Essence Engine",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
   },
   {
-   "name": "WAGE",
+   "name": "HeroEngine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jedi",
    "aliases": [
-    "World Adventure Game Engine"
+    "Jedi (game engine)",
+    "Jedi engine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SAGE",
+   "aliases": [
+    "SAGE (game engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jade",
+   "aliases": [
+    "Jade (game engine)"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "mTropolis",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Cryo Omni3D",
+   "name": "Chrome Engine",
    "aliases": [
-    "Omni3D",
-    "cryomni3d"
+    "CGE engine",
+    "CGE2"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "AGOS",
+   "name": "Dagor Engine",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Kyra",
+   "name": "Vengeance Engine",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "GOB",
+   "name": "Vicious Engine",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "HUGO",
+   "name": "Gold Box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Filmation",
+   "aliases": [
+    "Filmation (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ignite",
+   "aliases": [
+    "Ignite (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pie in the Sky",
+   "aliases": [
+    "Pie in the Sky (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MT Framework",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Parallaction",
+   "name": "Katana Engine",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Tinsel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "pin": "bitflip"
-  },
-  {
-   "name": "DGDS",
+   "name": "Odyssey Engine",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Tetraedge",
+   "name": "Iron Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enigma Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genie Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mugen",
+   "aliases": [
+    "Mugen (game engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kinetica",
+   "aliases": [
+    "Kinetica (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plasma",
+   "aliases": [
+    "Plasma (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enforce",
+   "aliases": [
+    "Enforce (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cobra",
+   "aliases": [
+    "Cobra (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shark 3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silent Storm engine",
+   "aliases": [
+    "Silent Storm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panta Rhei",
+   "aliases": [
+    "Panta Rhei (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EGO",
+   "aliases": [
+    "EGO (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vision",
+   "aliases": [
+    "Vision (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual Pinball",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crystal Space",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leadwerks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wolfenstein 3D engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turbulenz",
+   "aliases": [
+    "Turbulenz (game engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PlayCanvas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LayaBox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OHRRPGCE",
+   "aliases": [
+    "Official Hamster Republic Role Playing Game Construction Engine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stratagus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jMonkeyEngine",
+   "aliases": [
+    "JME"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Glacier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quake II engine",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Blender Game Engine",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Luanti",
+   "aliases": [
+    "Minetest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RenderWare",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Roblox",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "StepMania",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virtual Theatre",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sherlock engine",
+   "aliases": [
+    "Sherlock"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sword2 engine",
+   "aliases": [
+    "Sword2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LURE engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stencyl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GDevelop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crystal Tools",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3D GameStudio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DX Studio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C4 Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buildbox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CraftStudio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GameSalad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dim3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DimensioneX Multiplayer Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flare3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blend4Web",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delta3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qfusion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ORX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aleph One",
+   "aliases": [
+    "Aleph One (game engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thousand Parsec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xconq",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pixel Game Maker MV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NScripter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bork3D Game Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PhyreEngine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "S&box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Solar2D",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
   },
   {
-   "name": "NGI",
+   "name": "Visual3D Game Engine",
    "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UbiArt Framework",
+   "aliases": [],
+   "judge": "race"
   }
  ],
+ "_samename": {
+  "folded": {
+   "Stingray": [
+    "Bitsquid"
+   ]
+  },
+  "joined": [
+   "Chrome Engine ← CGE engine"
+  ],
+  "decisions": [
+   {
+    "a": "Unity",
+    "b": "Build",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Divinity Engine",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "IW engine",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Jedi",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "SAGE",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Jade",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Filmation",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Ignite",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Mugen",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Kinetica",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Plasma",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Enforce",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Cobra",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "EGO",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Vision",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Turbulenz",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Blender Game Engine",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Bork3D Game Engine",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unity",
+    "b": "Visual3D Game Engine",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unreal Engine",
+    "b": "RE Engine",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unreal Engine",
+    "b": "LURE engine",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Doom engine",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Build",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "IW engine",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Jedi",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "SAGE",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Jade",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Filmation",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Ignite",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Mugen",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Kinetica",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Plasma",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Enforce",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Cobra",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "EGO",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Vision",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Turbulenz",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Blender Game Engine",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Bork3D Game Engine",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Godot",
+    "b": "Visual3D Game Engine",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GameMaker",
+    "b": "DX Studio",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Source",
+    "b": "RE Engine",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Source",
+    "b": "Sword2 engine",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Source",
+    "b": "CGE engine",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Source",
+    "b": "LURE engine",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Build",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "IW engine",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Jedi",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "SAGE",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Jade",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Filmation",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Ignite",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Mugen",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Kinetica",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Plasma",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Enforce",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Cobra",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "EGO",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Vision",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Turbulenz",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Blender Game Engine",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Bork3D Game Engine",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frostbite",
+    "b": "Visual3D Game Engine",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Construct",
+    "b": "OHRRPGCE",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAGE",
+    "b": "Quake engine",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAGE",
+    "b": "RE Engine",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAGE",
+    "b": "SAGE",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAGE",
+    "b": "Jade",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAGE",
+    "b": "Dagor Engine",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAGE",
+    "b": "Genie Engine",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAGE",
+    "b": "Cobra",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAGE",
+    "b": "CGE engine",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAGE",
+    "b": "LURE engine",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Creation Engine",
+    "b": "Iron Engine",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Build",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "IW engine",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Jedi",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "SAGE",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Jade",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Filmation",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Ignite",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Enigma Engine",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Mugen",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Kinetica",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Plasma",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Enforce",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Cobra",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "EGO",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Vision",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Turbulenz",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Blender Game Engine",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Bork3D Game Engine",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Decima",
+    "b": "Visual3D Game Engine",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Fox Engine",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Build",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "IW engine",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Jedi",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "SAGE",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Jade",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Filmation",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Ignite",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Mugen",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Kinetica",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Plasma",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Enforce",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Cobra",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "EGO",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Vision",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Turbulenz",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Blender Game Engine",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Bork3D Game Engine",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Defold",
+    "b": "Visual3D Game Engine",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "O3DE",
+    "b": "Wolfenstein 3D engine",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Infinity Engine",
+    "b": "Divinity Engine",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gamebryo",
+    "b": "IW engine",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Build",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "IW engine",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Jedi",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "SAGE",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Jade",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Filmation",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Ignite",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Mugen",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Kinetica",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Plasma",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Enforce",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Cobra",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "EGO",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Vision",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Turbulenz",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Blender Game Engine",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Bork3D Game Engine",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque 3D",
+    "b": "Visual3D Game Engine",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Build",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "IW engine",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Jedi",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "SAGE",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Jade",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Filmation",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Ignite",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Mugen",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Kinetica",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Plasma",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Enforce",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Cobra",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "EGO",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Vision",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Turbulenz",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Blender Game Engine",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Bork3D Game Engine",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowdrop",
+    "b": "Visual3D Game Engine",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stingray",
+    "b": "Bitsquid",
+    "score": 1.66,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Z-Vision",
+    "b": "Vision",
+    "score": 1.36,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WAGE",
+    "b": "SAGE",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dunia",
+    "b": "Dark Engine",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dunia",
+    "b": "Jedi",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dunia",
+    "b": "Enigma Engine",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serious Engine",
+    "b": "Vicious Engine",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wintermute Engine",
+    "b": "Ignite",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "RE Engine",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Build",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "IW engine",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Jedi",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "SAGE",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Jade",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Filmation",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Ignite",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Mugen",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Kinetica",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Plasma",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Enforce",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Cobra",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "EGO",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Vision",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Turbulenz",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Blender Game Engine",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Bork3D Game Engine",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bevy",
+    "b": "Visual3D Game Engine",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "RE Engine",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Build",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "IW engine",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Jedi",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "SAGE",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Jade",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Filmation",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Ignite",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Mugen",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Kinetica",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Plasma",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Enforce",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Cobra",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "EGO",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Vision",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Turbulenz",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Blender Game Engine",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Sword2 engine",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Bork3D Game Engine",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stride",
+    "b": "Visual3D Game Engine",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quake engine",
+    "b": "Dark Engine",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quake engine",
+    "b": "Quake II engine",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Quake engine",
+    "b": "LURE engine",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doom engine",
+    "b": "Dagor Engine",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RE Engine",
+    "b": "Dark Engine",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RE Engine",
+    "b": "IW engine",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RE Engine",
+    "b": "Jedi",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RE Engine",
+    "b": "Chrome Engine",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RE Engine",
+    "b": "Iron Engine",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RE Engine",
+    "b": "CGE engine",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RE Engine",
+    "b": "LURE engine",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RE Engine",
+    "b": "C4 Engine",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "IW engine",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Jedi",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "SAGE",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Jade",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Filmation",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Ignite",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Mugen",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Kinetica",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Plasma",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Enforce",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Cobra",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "EGO",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Vision",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Turbulenz",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Blender Game Engine",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Buildbox",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Bork3D Game Engine",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Build",
+    "b": "Visual3D Game Engine",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dark Engine",
+    "b": "Dagor Engine",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Jedi",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "SAGE",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Jade",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Filmation",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Ignite",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Iron Engine",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Enigma Engine",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Mugen",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Kinetica",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Plasma",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Enforce",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Cobra",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "EGO",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Vision",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Turbulenz",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Blender Game Engine",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "CGE engine",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "C4 Engine",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Bork3D Game Engine",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IW engine",
+    "b": "Visual3D Game Engine",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Essence Engine",
+    "b": "Vengeance Engine",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Essence Engine",
+    "b": "Genie Engine",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "SAGE",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Jade",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Filmation",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Ignite",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Enigma Engine",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Genie Engine",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Mugen",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Kinetica",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Plasma",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Enforce",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Cobra",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "EGO",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Vision",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Turbulenz",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Blender Game Engine",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Bork3D Game Engine",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jedi",
+    "b": "Visual3D Game Engine",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Jade",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Filmation",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Ignite",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Mugen",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Kinetica",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Plasma",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Enforce",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Cobra",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "EGO",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Vision",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Turbulenz",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Blender Game Engine",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Aleph One",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Bork3D Game Engine",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAGE",
+    "b": "Visual3D Game Engine",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Filmation",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Ignite",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Mugen",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Kinetica",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Plasma",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Enforce",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Cobra",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "EGO",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Vision",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Turbulenz",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Blender Game Engine",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Aleph One",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Bork3D Game Engine",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jade",
+    "b": "Visual3D Game Engine",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chrome Engine",
+    "b": "CGE engine",
+    "score": 1.39,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Filmation",
+    "b": "Ignite",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Mugen",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Kinetica",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Plasma",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Enforce",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Cobra",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "EGO",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Vision",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Turbulenz",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Blender Game Engine",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Bork3D Game Engine",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Filmation",
+    "b": "Visual3D Game Engine",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Pie in the Sky",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Mugen",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Kinetica",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Plasma",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Enforce",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Cobra",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "EGO",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Vision",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Turbulenz",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Blender Game Engine",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Bork3D Game Engine",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Visual3D Game Engine",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MT Framework",
+    "b": "UbiArt Framework",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enigma Engine",
+    "b": "Genie Engine",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Genie Engine",
+    "b": "Mugen",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Genie Engine",
+    "b": "CGE engine",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "Kinetica",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "Plasma",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "Enforce",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "Cobra",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "EGO",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "Vision",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "Turbulenz",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "Blender Game Engine",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "Bork3D Game Engine",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mugen",
+    "b": "Visual3D Game Engine",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetica",
+    "b": "Plasma",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetica",
+    "b": "Enforce",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetica",
+    "b": "Cobra",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetica",
+    "b": "EGO",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetica",
+    "b": "Vision",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetica",
+    "b": "Turbulenz",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetica",
+    "b": "Blender Game Engine",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetica",
+    "b": "Bork3D Game Engine",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetica",
+    "b": "Visual3D Game Engine",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Plasma",
+    "b": "Enforce",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Plasma",
+    "b": "Cobra",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Plasma",
+    "b": "EGO",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Plasma",
+    "b": "Vision",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Plasma",
+    "b": "Turbulenz",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Plasma",
+    "b": "Blender Game Engine",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Plasma",
+    "b": "Bork3D Game Engine",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Plasma",
+    "b": "Visual3D Game Engine",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enforce",
+    "b": "Cobra",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enforce",
+    "b": "EGO",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enforce",
+    "b": "Vision",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enforce",
+    "b": "Turbulenz",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enforce",
+    "b": "Blender Game Engine",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enforce",
+    "b": "Bork3D Game Engine",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enforce",
+    "b": "Visual3D Game Engine",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cobra",
+    "b": "EGO",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cobra",
+    "b": "Vision",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cobra",
+    "b": "Turbulenz",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cobra",
+    "b": "Blender Game Engine",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cobra",
+    "b": "CGE engine",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cobra",
+    "b": "Bork3D Game Engine",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cobra",
+    "b": "Visual3D Game Engine",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EGO",
+    "b": "Vision",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EGO",
+    "b": "Turbulenz",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EGO",
+    "b": "Blender Game Engine",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EGO",
+    "b": "Aleph One",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EGO",
+    "b": "Bork3D Game Engine",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EGO",
+    "b": "Visual3D Game Engine",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vision",
+    "b": "Turbulenz",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vision",
+    "b": "Blender Game Engine",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vision",
+    "b": "Bork3D Game Engine",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vision",
+    "b": "Visual3D Game Engine",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Turbulenz",
+    "b": "Blender Game Engine",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Turbulenz",
+    "b": "Bork3D Game Engine",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Turbulenz",
+    "b": "Visual3D Game Engine",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Blender Game Engine",
+    "b": "Aleph One",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Blender Game Engine",
+    "b": "Bork3D Game Engine",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Blender Game Engine",
+    "b": "Visual3D Game Engine",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CGE engine",
+    "b": "C4 Engine",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bork3D Game Engine",
+    "b": "Visual3D Game Engine",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "game-engine": [
    "game engine",

@@ -6,71 +6,54 @@ Counts only rows that also mention: instruction set, ISA, architecture.
 
 ## instruction-set-architecture
 
-53 candidates; 23 with no evidence.
+25 candidates; 12 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| ARM | 90 | 240 | 1062 | 1.00 | off-by-one | counts | off-by-one | — |
-| x86 | 259 | 74 | 297 | 1.00 | off-by-one | counts | off-by-one | — |
-| RISC-V | 33 | 373 | 515 | 0.99 | off-by-one | counts | off-by-one | — |
-| ARC ⚠ counts said off-by-one | 9 | 69 | 195 | 0.89 | race | judge (override) | race | — |
-| MIPS | 24 | 39 | 90 | 0.83 | npe | counts | off-by-one | — |
-| SPARC | 16 | 37 | 29 | 0.73 | npe | counts | npe | — |
-| eBPF | 20 | 12 | 48 | 0.68 | npe | counts | leak | — |
-| PowerPC | 38 | 20 | 8 | 0.64 | npe | counts | off-by-one | — |
-| Qualcomm Hexagon ⚠ counts said npe | 2 | 23 | 34 | 0.60 | race | judge (override) | race | — |
-| AArch64 ⚠ counts said leak | 12 | 2 | 30 | 0.48 | off-by-one | judge (override) | off-by-one | — |
-| IA-64 | 6 | 28 | 1 | 0.47 | womm | pin | — | — |
-| Xtensa | 5 | 7 | 8 | 0.44 | leak | judge | leak | — |
-| Adapteva Epiphany ⚠ counts said leak | 0 | 11 | 13 | 0.42 | heisenbug | judge (override) | heisenbug | — |
-| MicroBlaze | 2 | 5 | 5 | 0.35 | leak | judge | leak | — |
-| PTX | 1 | 2 | 19 | 0.35 | leak | counts | leak | — |
-| OpenRISC | 8 | 2 | 5 | 0.35 | race | judge | race | — |
-| VAX ⚠ counts said race | 1 | 11 | 1 | 0.32 | npe | judge (override) | npe | — |
-| AVR ⚠ counts said race | 0 | 2 | 13 | 0.29 | npe | judge (override) | npe | — |
-| MSP430 | 0 | 2 | 10 | 0.27 | race | counts | leak | — |
-| CRIS | 0 | 2 | 10 | 0.27 | race | counts | heisenbug | — |
-| LoongArch | 20 | 2 | 0 | 0.27 | race | counts | race | — |
-| NEC Vector Engine | 0 | 3 | 6 | 0.27 | heisenbug | judge | heisenbug | — |
-| PA-RISC | 4 | 3 | 0 | 0.22 | leak | judge | leak | — |
-| Infineon TriCore | 0 | 4 | 1 | 0.20 | race | judge | race | — |
-| PDP-11 | 0 | 4 | 0 | 0.15 | npe | judge | npe | — |
-| Blackfin | 1 | 2 | 0 | 0.14 | race | judge | race | — |
-| Visium | 0 | 0 | 6 | 0.14 | heisenbug | judge | heisenbug | — |
-| AMD GCN | 4 | 0 | 1 | 0.14 | leak | judge | leak | — |
-| z/Architecture | 2 | 1 | 0 | 0.12 | leak | judge | leak | — |
-| SuperH | 2 | 1 | 0 | 0.12 | leak | judge | leak | — |
-| Motorola 68000 | 1 | 1 | 0 | 0.10 | npe | judge | npe | — |
-| TI C6000 | 0 | 2 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
-| Motorola M·CORE | 0 | 0 | 2 | 0.08 | heisenbug | judge | heisenbug | — |
-| XMOS XCore | 0 | 0 | 1 | 0.05 | heisenbug | judge | heisenbug | — |
-| DEC Alpha | 1 | 0 | 0 | 0.04 | npe | judge | npe | — |
-| C-SKY ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Lanai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Fujitsu FR30 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Fujitsu FR-V ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FT32 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Hitachi H8 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Vitesse IQ2000 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| LatticeMico32 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mitsubishi M32R ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| MMIX | 0 | 0 | 0 | 0.00 | bitflip | pin | — | — |
-| Matsushita MN10300 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Moxie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Andes NDS32 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| TI PRU ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Renesas RL78 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Renesas RX ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Sanyo Xstormy16 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| NEC V850 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nova ⚠ counts said npe | 0 | 5 | 26 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| Clipper | 0 | 4 | 4 | 0.72 | race | judge | race | — |
+| Nios II | 2 | 2 | 5 | 0.65 | heisenbug | judge | heisenbug | — |
+| Transputer | 0 | 27 | 1 | 0.55 | leak | counts | race | — |
+| S+core ⚠ counts said leak | 0 | 1 | 72 | 0.55 | heisenbug | judge (override) | heisenbug | — |
+| Unicore | 0 | 3 | 2 | 0.55 | heisenbug | judge | heisenbug | — |
+| DLX | 0 | 3 | 1 | 0.46 | heisenbug | judge | heisenbug | — |
+| System/370 | 0 | 9 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| TRIPS architecture | 0 | 3 | 0 | 0.31 | race | judge | race | — |
+| MIPS-X | 0 | 2 | 0 | 0.25 | heisenbug | judge | heisenbug | — |
+| Intel iAPX 432 | 0 | 2 | 0 | 0.25 | race | judge | race | — |
+| 8080 | 0 | 0 | 1 | 0.15 | leak | judge | leak | — |
+| AVR32 | 0 | 1 | 0 | 0.15 | heisenbug | judge | heisenbug | — |
+| PDP-8 | 0 | 1 | 0 | 0.15 | heisenbug | judge | heisenbug | — |
+| TMS320 | 0 | 1 | 0 | 0.15 | race | judge | race | — |
+| 6800 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| 6809 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Motorola 88000 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DEC PRISM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NS320xx ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ESi-RISC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Burroughs B6x00-7x00 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Unisys 2200 Series ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Elbrus 2000 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PDP-5 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): AArch64 (counts said leak, now off-by-one), ARC (counts said off-by-one, now race), AVR (counts said race, now npe), Qualcomm Hexagon (counts said npe, now race), Adapteva Epiphany (counts said leak, now heisenbug), VAX (counts said race, now npe)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): S+core (counts said leak, now heisenbug), Nova (counts said npe, now heisenbug)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: 6502, 8051, 8086, aarch64, adapteva epiphany, amd gcn, andes nds32, arc, arm, avr, blackfin, c-sky, cris, dec alpha, ebpf, ft32, fujitsu fr-v, fujitsu fr30, hitachi h8, ia-64, infineon tricore, jvm bytecode, lanai, latticemico32, loongarch, matsushita mn10300, microblaze, mips, mitsubishi m32r, mmix, motorola 68000, motorola m·core, moxie, msp430, nec v850, nec vector engine, openrisc, pa-risc, pdp-11, pic, powerpc, ptx, qualcomm hexagon, renesas rl78, renesas rx, risc-v, sanyo xstormy16, sparc, superh, system/360, ti c6000, ti pru, vax, visium, vitesse iq2000, webassembly, x86, xmos xcore, xtensa, z/architecture, z80
 
+## Re-source report
 
-## Precision sample
+2026-11-30 08:49 UTC, scripts/bank/resource.py (pipeline v1, 4ac4f77+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+- Answers: 61 -> 86 (25 added). Scope: existing.
+- Head recall (probe of 60): 37 -> 45 playable. Still missed (no source names them; add by hand if they belong): i860, Multiflow TRACE, LC-3, MIX, Z8000, TMS9900, Signetics 2650, Propeller, PDP-10, CDC 6600, Burroughs B5000, Am29000, ZPU, TILE, Cell SPU.
+- Precision on added answers: 10/10 members; tier questionable: DLX.
+- Sources added to the plan: Category:Instruction set architectures, refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt; scope Main sources written: Comparison of instruction set architectures, Instruction set architectures, llvm/llvm-project/llvm/lib/Target.
+- Cost: 7 calls, 37,253 tokens in, 43,264 out; 164 s wall (memory 54s, sources 7s, pipeline 58s, names 29s, precision 16s).
+
+### Added, by tier
+
+- **Memory leak** (6): AVR32, Nova, Clipper, 6800, 8080, Transputer
+- **Race condition** (5): 6809, Motorola 88000, TRIPS architecture, Intel iAPX 432, TMS320
+- **Heisenbug** (14): eSi-RISC, PDP-8, System/370, DLX, DEC PRISM, MIPS-X, NS320xx, S+core, Nios II, Unicore, Burroughs B6x00-7x00, Unisys 2200 Series, Elbrus 2000, PDP-5

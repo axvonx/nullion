@@ -1,0 +1,443 @@
+[
+ {
+  "name": "Unity",
+  "aliases": [
+   "Unity Engine",
+   "Unity3D"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "common"
+ },
+ {
+  "name": "Unreal Engine",
+  "aliases": [
+   "UE",
+   "UE5",
+   "Unreal"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "common"
+ },
+ {
+  "name": "Godot",
+  "aliases": [
+   "Godot Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "common"
+ },
+ {
+  "name": "Source",
+  "aliases": [
+   "Source Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "common"
+ },
+ {
+  "name": "id Tech",
+  "aliases": [
+   "idTech",
+   "id Tech Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "common"
+ },
+ {
+  "name": "CryEngine",
+  "aliases": [
+   "Cry Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "common"
+ },
+ {
+  "name": "LithTech",
+  "aliases": [
+   "Lith Tech"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Stingray",
+  "aliases": [
+   "Stingray Engine",
+   "Bitsquid"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Torque 3D",
+  "aliases": [
+   "Torque Game Engine",
+   "Torque"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Defold",
+  "aliases": [
+   "Defold Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Bevy",
+  "aliases": [
+   "Bevy Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Gamebryo",
+  "aliases": [
+   "Gamebryo Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "mid"
+ },
+ {
+  "name": "BigWorld",
+  "aliases": [
+   "BigWorld Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Unigine",
+  "aliases": [
+   "Unigine Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Open 3D Engine",
+  "aliases": [
+   "O3DE"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Lumberyard",
+  "aliases": [
+   "Amazon Lumberyard"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Flax Engine",
+  "aliases": [
+   "Flax"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Stride",
+  "aliases": [
+   "Stride Engine",
+   "Xenko"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Genesis3D",
+  "aliases": [
+   "Genesis 3D"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Crystal Space",
+  "aliases": [
+   "CrystalSpace"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "deep"
+ },
+ {
+  "name": "NeoAxis",
+  "aliases": [
+   "NeoAxis Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Nebula Device",
+  "aliases": [
+   "Nebula Engine"
+  ],
+  "sub_kind": "real-time engines",
+  "depth": "deep"
+ },
+ {
+  "name": "SCUMM",
+  "aliases": [
+   "SCUMM Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "common"
+ },
+ {
+  "name": "Tinsel",
+  "aliases": [
+   "Tinsel Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "common"
+ },
+ {
+  "name": "Infinity Engine",
+  "aliases": [
+   "Infinity engine",
+   "BioWare Infinity"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "common"
+ },
+ {
+  "name": "Build",
+  "aliases": [
+   "Build Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "common"
+ },
+ {
+  "name": "Glacier",
+  "aliases": [
+   "Glacier Engine",
+   "Glacier 2"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Decima",
+  "aliases": [
+   "Decima Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Dunia",
+  "aliases": [
+   "Dunia Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Frostbite",
+  "aliases": [
+   "Frostbite Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Snowdrop",
+  "aliases": [
+   "Snowdrop Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "mid"
+ },
+ {
+  "name": "RAGE",
+  "aliases": [
+   "Rockstar Advanced Game Engine",
+   "RAGE Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Creation Engine",
+  "aliases": [
+   "Bethesda Creation Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Anvil",
+  "aliases": [
+   "Anvil Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Fox Engine",
+  "aliases": [
+   "Kojima Fox Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Luminous Engine",
+  "aliases": [
+   "Luminous Studio"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Infernal Engine",
+  "aliases": [
+   "Insomniac Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Dagor Engine",
+  "aliases": [
+   "Dagor"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Chrome Engine",
+  "aliases": [
+   "Techland Chrome Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Serious Engine",
+  "aliases": [
+   "Croteam Serious Engine"
+  ],
+  "sub_kind": "proprietary studio engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Adventure Game Studio",
+  "aliases": [
+   "AGS"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "common"
+ },
+ {
+  "name": "Twine",
+  "aliases": [
+   "Twine 2"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "common"
+ },
+ {
+  "name": "Ren'Py",
+  "aliases": [
+   "Renpy",
+   "RenPy"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "common"
+ },
+ {
+  "name": "GameMaker",
+  "aliases": [
+   "GameMaker Studio",
+   "GameMaker Studio 2"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "common"
+ },
+ {
+  "name": "RPG Maker",
+  "aliases": [
+   "RPGMaker",
+   "RPG Maker Engine"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "common"
+ },
+ {
+  "name": "Construct",
+  "aliases": [
+   "Construct 3",
+   "Scirra Construct"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Bitsy",
+  "aliases": [
+   "Bitsy Engine"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Visual Novel Maker",
+  "aliases": [
+   "VN Maker",
+   "VNM"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "mid"
+ },
+ {
+  "name": "TADS",
+  "aliases": [
+   "Text Adventure Development System"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Hugo",
+  "aliases": [
+   "Hugo Engine"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "deep"
+ },
+ {
+  "name": "ADRIFT",
+  "aliases": [
+   "ADRIFT Engine"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Sierra AGI",
+  "aliases": [
+   "AGI engine",
+   "Adventure Game Interpreter"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Sierra SCI",
+  "aliases": [
+   "SCI engine",
+   "Sierra Creative Interpreter"
+  ],
+  "sub_kind": "adventure and story engines",
+  "depth": "deep"
+ }
+]

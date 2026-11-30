@@ -75,3 +75,16 @@ In the bank file but not scored: none
 ## Precision sample
 
 19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: MD4 (could not verify a 3D format named MD4).
+
+## Re-source report
+
+2026-11-30 08:41 UTC, scripts/bank/resource.py (pipeline v1, 4ac4f77+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 60 -> 60 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 62): 35 -> 35 playable. Still missed (no source names them; add by hand if they belong): U3D, XYZ, Parasolid, PRC, BREP, VTK, GTS, OpenCTM, ACIS SAT, CityGML, NIF, Unreal T3D, 3D Tiles, 3DXML, JT, OpenSceneGraph, Open Inventor, XSI, OpenFlight, 3DMF, LXO, MD5ANIM, ASF/AMC, C3D, OGRE skeleton, Unreal PSA/PSK, HTR.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 4,799 tokens in, 16,341 out; 90 s wall (scope 19s, memory 68s, sources 3s).
+
+### Added, by tier
+

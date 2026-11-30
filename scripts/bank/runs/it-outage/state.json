@@ -104,6 +104,11 @@
    "stage": "precision",
    "level": "pass",
    "detail": "19/20 sampled answers are members (95%), 10/20 with acceptable tier"
+  },
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "22/41 -> 22/41 probe answers playable; misses: 2011 AWS EBS outage, 2021 Akamai outage, 2012 GoDaddy outage, Gmail outage, 2011 BlackBerry outage, 2000 Yahoo DDoS, 2010 McAfee outage, 2024 AT&T outage, 2018 CenturyLink outage, SimCity 2013 launch, 2015 Target Cyber Monday outage, 2018 Amazon Prime Day outage"
   }
  },
  "warnings": [

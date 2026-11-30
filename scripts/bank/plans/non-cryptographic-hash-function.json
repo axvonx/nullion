@@ -8,5 +8,43 @@
  ],
  "context": [
   "hash"
- ]
+ ],
+ "wiki": [
+  "Category:Hash functions",
+  "Category:Checksum algorithms"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_hash_functions.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "Hash functions": [
+   "Category:Hash functions"
+  ],
+  "List of hash functions": [
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt"
+  ],
+  "Checksum algorithms": [
+   "Category:Checksum algorithms"
+  ]
+ },
+ "covers": {
+  "byte-at-a-time table hashes": [
+   "Category:Hash functions",
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt"
+  ],
+  "Murmur family": [
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt"
+  ],
+  "wide-word fast hashes": [
+   "Category:Hash functions"
+  ],
+  "checksum codes used as hashes": [
+   "Category:Checksum algorithms",
+   "refs/wikipedia-lists/List_of_hash_functions.links.txt"
+  ]
+ }
 }

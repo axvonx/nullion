@@ -1,96 +1,114 @@
 [
  {
-  "name": "aesni-hash",
-  "a": null,
-  "b": {
-   "name": "aesni-hash",
+  "name": "Cyclic redundancy check",
+  "a": {
+   "name": "Cyclic redundancy check",
    "aliases": [
-    "aesnihash-peterrk"
-   ],
-   "judge": "heisenbug",
-   "evidence": "aesni-hash",
-   "why": "AES-NI hardware-accelerated non-cryptographic hash in SMHasher"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "beamsplitter",
-  "a": null,
-  "b": {
-   "name": "beamsplitter",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "beamsplitter",
-   "why": "non-cryptographic hash function in SMHasher"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "CRC32C",
-  "a": null,
-  "b": {
-   "name": "CRC32C",
-   "aliases": [
-    "crc32c"
-   ],
-   "judge": "leak",
-   "evidence": "crc32c",
-   "why": "Castagnoli 32-bit CRC with hardware instruction support"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "HalfSipHash",
-  "a": null,
-  "b": {
-   "name": "HalfSipHash",
-   "aliases": [
-    "halfsiphash"
-   ],
-   "judge": "race",
-   "evidence": "halfsiphash",
-   "why": "32-bit reduced variant of SipHash"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "hassh64",
-  "a": null,
-  "b": {
-   "name": "hassh64",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "hassh64",
-   "why": "64-bit SSE-based hash function in SMHasher"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "RIPEMD-160",
-  "a": null,
-  "b": {
-   "name": "RIPEMD-160",
-   "aliases": [
-    "rmd160"
+    "CRC"
    ],
    "judge": "npe",
-   "evidence": "rmd160",
-   "why": "160-bit cryptographic hash function used in Bitcoin addresses"
+   "evidence": "Cyclic redundancy check (Wikipedia Category:Hash functions (article titles))"
+  },
+  "b": {
+   "name": "Cyclic redundancy check",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cyclic redundancy check (Wikipedia Category:Hash functions (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "RIPEMD-256",
-  "a": null,
-  "b": {
-   "name": "RIPEMD-256",
+  "name": "CRC-32",
+  "a": {
+   "name": "CRC-32",
    "aliases": [
-    "rmd256"
+    "crc32"
    ],
    "judge": "race",
-   "evidence": "rmd256",
-   "why": "256-bit cryptographic hash function in the RIPEMD family"
+   "evidence": "crc32-generated-constants (rurban/smhasher/ (file names))"
   },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ssdeep",
+  "a": {
+   "name": "Ssdeep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ssdeep (Wikipedia Category:Hash functions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CityHash",
+  "a": {
+   "name": "CityHash",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FarmHash",
+  "a": {
+   "name": "FarmHash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "farmhash-c-test (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spooky",
+  "a": {
+   "name": "Spooky",
+   "aliases": [
+    "SpookyHash"
+   ],
+   "judge": "leak",
+   "evidence": "SpookyTest (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RainStorm",
+  "a": {
+   "name": "RainStorm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rainstorm_test (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "falkhash",
+  "a": {
+   "name": "falkhash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "falkhash-elf64 (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MetroHash",
+  "a": {
+   "name": "MetroHash",
+   "aliases": [
+    "cmetrohash"
+   ],
+   "judge": "heisenbug",
+   "evidence": "opt_cmetrohash (rurban/smhasher/ (file names))"
+  },
+  "b": null,
   "batch": "batch-00.txt"
  }
 ]

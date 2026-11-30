@@ -1,0 +1,15 @@
+[
+ {
+  "name": "TLSA",
+  "a": {
+   "name": "TLSA",
+   "aliases": [
+    "DNS-based Authentication of Named Entities"
+   ],
+   "judge": "leak",
+   "evidence": "DNS-based Authentication of Named Entities (refs/wikipedia-lists/List_of_DNS_record_types.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

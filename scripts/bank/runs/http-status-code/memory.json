@@ -1,0 +1,595 @@
+{
+ "subkinds": [
+  {
+   "name": "informational",
+   "answers": [
+    {
+     "name": "100 Continue",
+     "aliases": [
+      "100",
+      "Continue"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "101 Switching Protocols",
+     "aliases": [
+      "101",
+      "Switching Protocols"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "103 Early Hints",
+     "aliases": [
+      "103",
+      "Early Hints"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "102 Processing",
+     "aliases": [
+      "102",
+      "Processing"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "IANA registry lists every 1xx code"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_HTTP_status_codes.json",
+     "path": "",
+     "why": "Wikipedia list of status codes with 1xx section"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/status",
+     "why": "MDN has one reference page per status code"
+    }
+   ]
+  },
+  {
+   "name": "success",
+   "answers": [
+    {
+     "name": "200 OK",
+     "aliases": [
+      "200",
+      "HTTP 200"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "201 Created",
+     "aliases": [
+      "201",
+      "Created"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "204 No Content",
+     "aliases": [
+      "204",
+      "No Content"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "202 Accepted",
+     "aliases": [
+      "202",
+      "Accepted"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "205 Reset Content",
+     "aliases": [
+      "205",
+      "Reset Content"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "206 Partial Content",
+     "aliases": [
+      "206",
+      "Partial Content"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "207 Multi-Status",
+     "aliases": [
+      "207",
+      "Multi-Status",
+      "Multistatus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "203 Non-Authoritative Information",
+     "aliases": [
+      "203",
+      "Non-Authoritative"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "208 Already Reported",
+     "aliases": [
+      "208",
+      "Already Reported"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "226 IM Used",
+     "aliases": [
+      "226",
+      "IM Used"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "IANA registry lists every 2xx code"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_HTTP_status_codes.json",
+     "path": "",
+     "why": "Wikipedia list of status codes with 2xx section"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/status",
+     "why": "MDN has one reference page per status code"
+    }
+   ]
+  },
+  {
+   "name": "redirection",
+   "answers": [
+    {
+     "name": "301 Moved Permanently",
+     "aliases": [
+      "301",
+      "Moved Permanently"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "302 Found",
+     "aliases": [
+      "302",
+      "Found"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "304 Not Modified",
+     "aliases": [
+      "304",
+      "Not Modified"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "300 Multiple Choices",
+     "aliases": [
+      "300",
+      "Multiple Choices"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "303 See Other",
+     "aliases": [
+      "303",
+      "See Other"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "307 Temporary Redirect",
+     "aliases": [
+      "307",
+      "Temporary Redirect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "308 Permanent Redirect",
+     "aliases": [
+      "308",
+      "Permanent Redirect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "305 Use Proxy",
+     "aliases": [
+      "305",
+      "Use Proxy"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "IANA registry lists every 3xx code"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_HTTP_status_codes.json",
+     "path": "",
+     "why": "Wikipedia list of status codes with 3xx section"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/status",
+     "why": "MDN has one reference page per status code"
+    }
+   ]
+  },
+  {
+   "name": "client error",
+   "answers": [
+    {
+     "name": "404 Not Found",
+     "aliases": [
+      "404",
+      "Not Found"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "400 Bad Request",
+     "aliases": [
+      "400",
+      "Bad Request"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "401 Unauthorized",
+     "aliases": [
+      "401",
+      "Unauthorized"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "403 Forbidden",
+     "aliases": [
+      "403",
+      "Forbidden"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "429 Too Many Requests",
+     "aliases": [
+      "429",
+      "Too Many Requests"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "405 Method Not Allowed",
+     "aliases": [
+      "405",
+      "Method Not Allowed"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "408 Request Timeout",
+     "aliases": [
+      "408",
+      "Request Timeout"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "409 Conflict",
+     "aliases": [
+      "409",
+      "Conflict"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "410 Gone",
+     "aliases": [
+      "410",
+      "Gone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "412 Precondition Failed",
+     "aliases": [
+      "412",
+      "Precondition Failed"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "415 Unsupported Media Type",
+     "aliases": [
+      "415",
+      "Unsupported Media Type"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "418 I'm a Teapot",
+     "aliases": [
+      "418",
+      "I'm a teapot",
+      "Teapot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "422 Unprocessable Content",
+     "aliases": [
+      "422",
+      "Unprocessable Entity"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "402 Payment Required",
+     "aliases": [
+      "402",
+      "Payment Required"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "406 Not Acceptable",
+     "aliases": [
+      "406",
+      "Not Acceptable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "407 Proxy Authentication Required",
+     "aliases": [
+      "407",
+      "Proxy Authentication Required"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "413 Content Too Large",
+     "aliases": [
+      "413",
+      "Payload Too Large"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "414 URI Too Long",
+     "aliases": [
+      "414",
+      "URI Too Long"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "421 Misdirected Request",
+     "aliases": [
+      "421",
+      "Misdirected Request"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "423 Locked",
+     "aliases": [
+      "423",
+      "Locked"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "424 Failed Dependency",
+     "aliases": [
+      "424",
+      "Failed Dependency"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "425 Too Early",
+     "aliases": [
+      "425",
+      "Too Early"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "428 Precondition Required",
+     "aliases": [
+      "428",
+      "Precondition Required"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "431 Request Header Fields Too Large",
+     "aliases": [
+      "431",
+      "Request Header Fields Too Large"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "451 Unavailable For Legal Reasons",
+     "aliases": [
+      "451",
+      "Unavailable For Legal Reasons"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "IANA registry lists every 4xx code"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_HTTP_status_codes.json",
+     "path": "",
+     "why": "Wikipedia list of status codes with 4xx section"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/status",
+     "why": "MDN has one reference page per status code"
+    }
+   ]
+  },
+  {
+   "name": "server error",
+   "answers": [
+    {
+     "name": "500 Internal Server Error",
+     "aliases": [
+      "500",
+      "Internal Server Error"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "502 Bad Gateway",
+     "aliases": [
+      "502",
+      "Bad Gateway"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "503 Service Unavailable",
+     "aliases": [
+      "503",
+      "Service Unavailable"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "504 Gateway Timeout",
+     "aliases": [
+      "504",
+      "Gateway Timeout"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "501 Not Implemented",
+     "aliases": [
+      "501",
+      "Not Implemented"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "505 HTTP Version Not Supported",
+     "aliases": [
+      "505",
+      "HTTP Version Not Supported"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "506 Variant Also Negotiates",
+     "aliases": [
+      "506",
+      "Variant Also Negotiates"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "507 Insufficient Storage",
+     "aliases": [
+      "507",
+      "Insufficient Storage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "508 Loop Detected",
+     "aliases": [
+      "508",
+      "Loop Detected"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "510 Not Extended",
+     "aliases": [
+      "510",
+      "Not Extended"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "511 Network Authentication Required",
+     "aliases": [
+      "511",
+      "Network Authentication Required"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "IANA registry lists every 5xx code"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_HTTP_status_codes.json",
+     "path": "",
+     "why": "Wikipedia list of status codes with 5xx section"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/status",
+     "why": "MDN has one reference page per status code"
+    }
+   ]
+  }
+ ]
+}

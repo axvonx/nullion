@@ -1,0 +1,615 @@
+[
+ {
+  "name": "OBJ",
+  "aliases": [
+   "Wavefront OBJ",
+   "Wavefront .obj",
+   ".obj"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "common"
+ },
+ {
+  "name": "STL",
+  "aliases": [
+   "stereolithography",
+   "STereoLithography",
+   "Standard Tessellation Language",
+   ".stl"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "common"
+ },
+ {
+  "name": "PLY",
+  "aliases": [
+   "Polygon File Format",
+   "Stanford PLY",
+   ".ply"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "common"
+ },
+ {
+  "name": "3MF",
+  "aliases": [
+   "3D Manufacturing Format",
+   "3D Manufacturing",
+   "3mf"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "common"
+ },
+ {
+  "name": "STEP",
+  "aliases": [
+   "ISO 10303",
+   "Standard for the Exchange of Product model data",
+   ".step",
+   ".stp"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "common"
+ },
+ {
+  "name": "AMF",
+  "aliases": [
+   "Additive Manufacturing Format",
+   ".amf"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "mid"
+ },
+ {
+  "name": "U3D",
+  "aliases": [
+   "Universal 3D",
+   "Universal 3D file format",
+   ".u3d"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "mid"
+ },
+ {
+  "name": "DXF",
+  "aliases": [
+   "Drawing Exchange Format",
+   "AutoCAD DXF",
+   ".dxf"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "mid"
+ },
+ {
+  "name": "XYZ",
+  "aliases": [
+   "XYZ point cloud",
+   ".xyz"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "mid"
+ },
+ {
+  "name": "IGES",
+  "aliases": [
+   "Initial Graphics Exchange Specification",
+   ".igs",
+   "IGS"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "mid"
+ },
+ {
+  "name": "Parasolid",
+  "aliases": [
+   "Parasolid XT",
+   "X_T",
+   ".x_t"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "mid"
+ },
+ {
+  "name": "OFF",
+  "aliases": [
+   "Object File Format",
+   "Geomview OFF",
+   ".off"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "deep"
+ },
+ {
+  "name": "NFF",
+  "aliases": [
+   "Neutral File Format",
+   "Eric Haines NFF",
+   ".nff"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "deep"
+ },
+ {
+  "name": "PRC",
+  "aliases": [
+   "Product Representation Compact",
+   ".prc"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "deep"
+ },
+ {
+  "name": "BREP",
+  "aliases": [
+   "OpenCASCADE BREP",
+   "BRep",
+   ".brep"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "deep"
+ },
+ {
+  "name": "VTK",
+  "aliases": [
+   "VTK legacy",
+   "Visualization Toolkit",
+   ".vtk"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "deep"
+ },
+ {
+  "name": "GTS",
+  "aliases": [
+   "GNU Triangulated Surface",
+   ".gts"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenCTM",
+  "aliases": [
+   "OpenCTM mesh",
+   ".ctm"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "deep"
+ },
+ {
+  "name": "ACIS SAT",
+  "aliases": [
+   "Spatial ACIS",
+   "SAT format",
+   ".sat"
+  ],
+  "sub_kind": "mesh and solid geometry",
+  "depth": "deep"
+ },
+ {
+  "name": "glTF",
+  "aliases": [
+   "GL Transmission Format",
+   "glb",
+   ".gltf",
+   ".glb"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "common"
+ },
+ {
+  "name": "COLLADA",
+  "aliases": [
+   "Collada DAE",
+   ".dae",
+   "Digital Asset Exchange"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "common"
+ },
+ {
+  "name": "VRML",
+  "aliases": [
+   "Virtual Reality Modeling Language",
+   "VRML97",
+   ".wrl"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "common"
+ },
+ {
+  "name": "X3D",
+  "aliases": [
+   "Extensible 3D",
+   "X3D XML",
+   ".x3d"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "common"
+ },
+ {
+  "name": "USD",
+  "aliases": [
+   "Universal Scene Description",
+   "USDZ",
+   ".usd",
+   ".usda",
+   ".usdz"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "common"
+ },
+ {
+  "name": "CityGML",
+  "aliases": [
+   "City Geography Markup Language",
+   ".gml"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "mid"
+ },
+ {
+  "name": "IFC",
+  "aliases": [
+   "Industry Foundation Classes",
+   ".ifc"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "mid"
+ },
+ {
+  "name": "NIF",
+  "aliases": [
+   "NetImmerse File Format",
+   "Gamebryo NIF",
+   ".nif"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "mid"
+ },
+ {
+  "name": "Unreal T3D",
+  "aliases": [
+   "Unreal Editor T3D",
+   "T3D text",
+   ".t3d"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "mid"
+ },
+ {
+  "name": "3D Tiles",
+  "aliases": [
+   "Cesium 3D Tiles",
+   "b3dm tiles",
+   ".b3dm"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenGEX",
+  "aliases": [
+   "Open Game Engine Exchange",
+   "OpenGEX format",
+   ".ogex"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "deep"
+ },
+ {
+  "name": "3DXML",
+  "aliases": [
+   "3D XML",
+   "Dassault 3DXML",
+   ".3dxml"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "deep"
+ },
+ {
+  "name": "JT",
+  "aliases": [
+   "JT Open",
+   "JT format",
+   ".jt"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenSceneGraph",
+  "aliases": [
+   "OSG format",
+   ".osg",
+   ".osgb"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "deep"
+ },
+ {
+  "name": "Open Inventor",
+  "aliases": [
+   "Open Inventor ASCII",
+   ".iv"
+  ],
+  "sub_kind": "scene interchange",
+  "depth": "deep"
+ },
+ {
+  "name": "FBX",
+  "aliases": [
+   "Autodesk FBX",
+   "Filmbox",
+   ".fbx"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "common"
+ },
+ {
+  "name": "3DS",
+  "aliases": [
+   "3D Studio",
+   "3D Studio mesh",
+   ".3ds"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "common"
+ },
+ {
+  "name": "LWO",
+  "aliases": [
+   "LightWave Object",
+   "Lightwave LWO",
+   ".lwo"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "mid"
+ },
+ {
+  "name": "XSI",
+  "aliases": [
+   "Softimage XSI",
+   "XSI format",
+   ".xsi"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "mid"
+ },
+ {
+  "name": "Maya ASCII",
+  "aliases": [
+   "Maya ASCII .ma",
+   "Maya binary .mb",
+   ".ma",
+   ".mb"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "mid"
+ },
+ {
+  "name": "ASE",
+  "aliases": [
+   "ASCII Scene Export",
+   ".ase"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenFlight",
+  "aliases": [
+   "Multigen OpenFlight",
+   "OpenFlight FLT",
+   ".flt"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "mid"
+ },
+ {
+  "name": "3DMF",
+  "aliases": [
+   "3D Metafile",
+   "QuickDraw 3D metafile",
+   ".3dmf"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "deep"
+ },
+ {
+  "name": "LWS",
+  "aliases": [
+   "LightWave Scene",
+   "LWS scene",
+   ".lws"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "deep"
+ },
+ {
+  "name": "PMX",
+  "aliases": [
+   "MikuMikuDance PMX",
+   ".pmx"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "deep"
+ },
+ {
+  "name": "PMD",
+  "aliases": [
+   "MikuMikuDance PMD",
+   ".pmd"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "deep"
+ },
+ {
+  "name": "DirectX X",
+  "aliases": [
+   "DirectX X file",
+   "X file format",
+   "DirectX .x"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "deep"
+ },
+ {
+  "name": "MS3D",
+  "aliases": [
+   "Milkshape 3D",
+   ".ms3d"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "deep"
+ },
+ {
+  "name": "Valve MDL",
+  "aliases": [
+   "Source engine MDL",
+   ".mdl"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "deep"
+ },
+ {
+  "name": "LXO",
+  "aliases": [
+   "Luxology Modo LXO",
+   "Modo LXO",
+   ".lxo"
+  ],
+  "sub_kind": "proprietary exchange",
+  "depth": "deep"
+ },
+ {
+  "name": "BVH",
+  "aliases": [
+   "Biovision Hierarchy",
+   "Biovision BVH",
+   ".bvh"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "common"
+ },
+ {
+  "name": "MD2",
+  "aliases": [
+   "Quake II model",
+   "Quake 2 MD2",
+   ".md2"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "common"
+ },
+ {
+  "name": "MD3",
+  "aliases": [
+   "Quake III model",
+   "Quake 3 MD3",
+   ".md3"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "mid"
+ },
+ {
+  "name": "Alembic",
+  "aliases": [
+   "Alembic cache",
+   "Alembic format",
+   ".abc"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "mid"
+ },
+ {
+  "name": "Valve SMD",
+  "aliases": [
+   "Valve Studiomodel",
+   "Source SMD",
+   ".smd"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "mid"
+ },
+ {
+  "name": "MD5MESH",
+  "aliases": [
+   "Doom 3 MD5 mesh",
+   "MD5 mesh",
+   ".md5mesh"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "deep"
+ },
+ {
+  "name": "MD5ANIM",
+  "aliases": [
+   "MD5 animation",
+   ".md5anim"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "deep"
+ },
+ {
+  "name": "IQM",
+  "aliases": [
+   "Inter-Quake Model",
+   "Inter Quake Model",
+   ".iqm"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "deep"
+ },
+ {
+  "name": "ASF/AMC",
+  "aliases": [
+   "Acclaim Skeleton File",
+   "Acclaim ASF AMC",
+   ".asf",
+   ".amc"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "deep"
+ },
+ {
+  "name": "C3D",
+  "aliases": [
+   "C3D motion capture",
+   ".c3d"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "deep"
+ },
+ {
+  "name": "OGRE skeleton",
+  "aliases": [
+   "Ogre3D mesh",
+   ".skeleton",
+   ".mesh"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "deep"
+ },
+ {
+  "name": "Unreal PSA/PSK",
+  "aliases": [
+   "Unreal PSA",
+   "Unreal PSK",
+   ".psa",
+   ".psk"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "deep"
+ },
+ {
+  "name": "HTR",
+  "aliases": [
+   "Hierarchical Translation Rotation",
+   "HTR motion",
+   ".htr"
+  ],
+  "sub_kind": "animation and motion data",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,7 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py dns-record-type  [0s, exit 0]
+dns-record-type: 68 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py dns-record-type  [0s, exit 0]
+dns-record-type: dnspython 68/68, Wikipedia 23/68
+

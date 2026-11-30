@@ -83,3 +83,16 @@ In the bank file but not scored: none
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
+## Re-source report
+
+2026-11-30 08:41 UTC, scripts/bank/resource.py (pipeline v1, 4ac4f77+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 62 -> 62 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 58): 58 -> 58 playable. Still missed (no source names them; add by hand if they belong): none.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 4,981 tokens in, 9,414 out; 53 s wall (scope 15s, memory 34s, sources 3s).
+
+### Added, by tier
+

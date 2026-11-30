@@ -1,0 +1,551 @@
+{
+ "subkinds": [
+  {
+   "name": "single-letter",
+   "answers": [
+    {
+     "name": "I",
+     "aliases": [
+      "Base Integer",
+      "integer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "M",
+     "aliases": [
+      "Multiply",
+      "Multiplication",
+      "integer multiply"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "A",
+     "aliases": [
+      "Atomic",
+      "Atomics",
+      "atomic instructions"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "F",
+     "aliases": [
+      "Single-precision float",
+      "single precision",
+      "float"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "D",
+     "aliases": [
+      "Double-precision float",
+      "double precision",
+      "double"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "C",
+     "aliases": [
+      "Compressed",
+      "RVC",
+      "compressed instructions"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "V",
+     "aliases": [
+      "Vector",
+      "RVV",
+      "vector extension"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "B",
+     "aliases": [
+      "Bit manipulation",
+      "bitmanip",
+      "bit manip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Q",
+     "aliases": [
+      "Quad-precision",
+      "quad precision",
+      "quad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "L",
+     "aliases": [
+      "Decimal floating point",
+      "decimal float",
+      "decimal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "J",
+     "aliases": [
+      "Dynamic languages",
+      "dynamic language",
+      "dynamic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "T",
+     "aliases": [
+      "Transactional memory",
+      "transactional",
+      "transact"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "P",
+     "aliases": [
+      "Packed SIMD",
+      "packed",
+      "packed simd"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-isa-manual",
+     "path": "src",
+     "why": "ISA manual chapters define each lettered extension"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/RISC-V.json",
+     "why": "Wikipedia RISC-V article lists the standard extensions"
+    }
+   ]
+  },
+  {
+   "name": "Z-prefixed",
+   "answers": [
+    {
+     "name": "Zicsr",
+     "aliases": [
+      "zicsr",
+      "CSR extension"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zifencei",
+     "aliases": [
+      "zifencei",
+      "instruction-fetch fence"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zicntr",
+     "aliases": [
+      "zicntr",
+      "counters"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zba",
+     "aliases": [
+      "zba",
+      "address generation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zbb",
+     "aliases": [
+      "zbb",
+      "basic bit manipulation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zbs",
+     "aliases": [
+      "zbs",
+      "single-bit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zmmul",
+     "aliases": [
+      "zmmul",
+      "multiply only"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zfh",
+     "aliases": [
+      "zfh",
+      "half precision",
+      "half-precision float"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zicond",
+     "aliases": [
+      "zicond",
+      "conditional ops"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zcmp",
+     "aliases": [
+      "zcmp",
+      "push pop extension"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zicbom",
+     "aliases": [
+      "zicbom",
+      "cache block management"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zicboz",
+     "aliases": [
+      "zicboz",
+      "cache block zero"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zicbop",
+     "aliases": [
+      "zicbop",
+      "cache block prefetch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zkn",
+     "aliases": [
+      "zkn",
+      "NIST scalar crypto"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zkb",
+     "aliases": [
+      "zkb",
+      "crypto bit manipulation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zfhmin",
+     "aliases": [
+      "zfhmin",
+      "minimal half precision"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zfinx",
+     "aliases": [
+      "zfinx",
+      "FP in integer registers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zihintpause",
+     "aliases": [
+      "zihintpause",
+      "pause hint"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zca",
+     "aliases": [
+      "zca",
+      "compressed base"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zihintntl",
+     "aliases": [
+      "zihintntl",
+      "non-temporal hint"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zfa",
+     "aliases": [
+      "zfa",
+      "additional FP instructions"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zcb",
+     "aliases": [
+      "zcb",
+      "simple code size"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zacas",
+     "aliases": [
+      "zacas",
+      "atomic compare and swap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zawrs",
+     "aliases": [
+      "zawrs",
+      "wait on reservation set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zabha",
+     "aliases": [
+      "zabha",
+      "byte halfword atomics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zimop",
+     "aliases": [
+      "zimop",
+      "may-be-operations"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zcmop",
+     "aliases": [
+      "zcmop",
+      "compressed may-be-ops"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zvbb",
+     "aliases": [
+      "zvbb",
+      "vector bit manipulation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zkr",
+     "aliases": [
+      "zkr",
+      "entropy source"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zvkned",
+     "aliases": [
+      "zvkned",
+      "vector AES"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zkt",
+     "aliases": [
+      "zkt",
+      "data independent timing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zvkb",
+     "aliases": [
+      "zvkb",
+      "vector crypto bit manipulation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zcmt",
+     "aliases": [
+      "zcmt",
+      "table jump"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zdinx",
+     "aliases": [
+      "zdinx",
+      "double FP in integer registers"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-isa-manual",
+     "path": "src",
+     "why": "ISA manual chapters define each Z extension"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/RISC-V.json",
+     "why": "Wikipedia RISC-V article lists the extensions"
+    }
+   ]
+  },
+  {
+   "name": "S-prefixed",
+   "answers": [
+    {
+     "name": "Sstc",
+     "aliases": [
+      "sstc",
+      "supervisor timer compare"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Svadu",
+     "aliases": [
+      "svadu",
+      "hardware A/D updates"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sscofpmf",
+     "aliases": [
+      "sscofpmf",
+      "counter overflow"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Smcntrpmf",
+     "aliases": [
+      "smcntrpmf",
+      "counter privilege"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Svpbmt",
+     "aliases": [
+      "svpbmt",
+      "page-based memory types"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Svinval",
+     "aliases": [
+      "svinval",
+      "fine-grained TLB invalidation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Svnapot",
+     "aliases": [
+      "svnapot",
+      "NAPOT pages"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Smepmp",
+     "aliases": [
+      "smepmp",
+      "enhanced PMP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Smstateen",
+     "aliases": [
+      "smstateen",
+      "state enable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ssaia",
+     "aliases": [
+      "ssaia",
+      "advanced interrupt architecture"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ssccptr",
+     "aliases": [
+      "ssccptr",
+      "cache-coherent page table reads"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Smrnmi",
+     "aliases": [
+      "smrnmi",
+      "resumable NMI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Smdbltrp",
+     "aliases": [
+      "smdbltrp",
+      "double trap"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "riscv/riscv-isa-manual",
+     "path": "src",
+     "why": "privileged-spec chapters define each S extension"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/RISC-V.json",
+     "why": "Wikipedia RISC-V article lists the extensions"
+    }
+   ]
+  }
+ ]
+}

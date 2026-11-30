@@ -1,51 +1,80 @@
 [
  {
-  "name": "CrowdStrike outage",
+  "name": "AWS outage",
   "aliases": [
-   "CrowdStrike",
-   "CrowdStrike 2024",
-   "CrowdStrike Falcon outage"
+   "Amazon Web Services outage",
+   "AWS down",
+   "Amazon AWS outage"
   ],
-  "sub_kind": "bad updates",
+  "sub_kind": "cloud and hosting providers",
   "depth": "common"
  },
  {
-  "name": "Facebook outage",
+  "name": "2017 AWS S3 outage",
   "aliases": [
-   "Facebook 2021",
-   "Facebook down",
-   "Facebook BGP outage",
-   "Meta outage 2021"
+   "AWS S3 outage",
+   "S3 outage 2017",
+   "Amazon S3 2017 outage"
   ],
-  "sub_kind": "platforms and apps",
+  "sub_kind": "cloud and hosting providers",
+  "depth": "mid"
+ },
+ {
+  "name": "2021 AWS us-east-1 outage",
+  "aliases": [
+   "AWS us-east-1 outage",
+   "us-east-1 outage 2021",
+   "AWS December 2021 outage"
+  ],
+  "sub_kind": "cloud and hosting providers",
+  "depth": "mid"
+ },
+ {
+  "name": "2011 AWS EBS outage",
+  "aliases": [
+   "AWS EBS outage",
+   "EBS re-mirroring storm",
+   "Amazon EBS outage 2011"
+  ],
+  "sub_kind": "cloud and hosting providers",
+  "depth": "deep"
+ },
+ {
+  "name": "2012 Azure leap day outage",
+  "aliases": [
+   "Azure leap day outage",
+   "Windows Azure outage 2012",
+   "Azure outage 2012"
+  ],
+  "sub_kind": "cloud and hosting providers",
+  "depth": "mid"
+ },
+ {
+  "name": "2019 Google Cloud outage",
+  "aliases": [
+   "Google Cloud outage",
+   "GCP outage 2019",
+   "Google Cloud network outage"
+  ],
+  "sub_kind": "cloud and hosting providers",
+  "depth": "mid"
+ },
+ {
+  "name": "Fastly outage",
+  "aliases": [
+   "2021 Fastly outage",
+   "Fastly CDN outage",
+   "Fastly down"
+  ],
+  "sub_kind": "CDN and DNS",
   "depth": "common"
  },
  {
-  "name": "Healthcare.gov launch",
+  "name": "Cloudflare 2019 outage",
   "aliases": [
-   "Healthcare.gov",
-   "Healthcare.gov 2013",
-   "Obamacare launch"
-  ],
-  "sub_kind": "launch and sale overloads",
-  "depth": "common"
- },
- {
-  "name": "Pokémon Go launch",
-  "aliases": [
-   "Pokemon Go launch",
-   "Pokemon Go 2016",
-   "Pokémon Go outage"
-  ],
-  "sub_kind": "launch and sale overloads",
-  "depth": "common"
- },
- {
-  "name": "Cloudflare outage 2019",
-  "aliases": [
-   "Cloudflare 2019",
+   "Cloudflare outage",
    "Cloudflare regex outage",
-   "Cloudflare outage"
+   "2019 Cloudflare outage"
   ],
   "sub_kind": "CDN and DNS",
   "depth": "common"
@@ -53,51 +82,40 @@
  {
   "name": "Dyn DDoS 2016",
   "aliases": [
-   "Dyn 2016",
-   "Dyn DDoS",
    "Dyn outage",
-   "Mirai DDoS"
+   "Dyn DDoS",
+   "Mirai Dyn attack"
   ],
   "sub_kind": "CDN and DNS",
-  "depth": "common"
+  "depth": "mid"
  },
  {
-  "name": "PlayStation Network outage",
+  "name": "2021 Akamai outage",
   "aliases": [
-   "PSN outage",
-   "PSN 2011",
-   "PlayStation Network 2011",
-   "PSN down"
+   "Akamai outage",
+   "Akamai DNS outage",
+   "Akamai 2021 DNS outage"
   ],
-  "sub_kind": "gaming networks",
-  "depth": "common"
+  "sub_kind": "CDN and DNS",
+  "depth": "deep"
  },
  {
-  "name": "AWS us-east-1 outage 2021",
+  "name": "2012 GoDaddy outage",
   "aliases": [
-   "AWS outage 2021",
-   "AWS us-east-1",
-   "AWS December 2021 outage"
+   "GoDaddy outage",
+   "GoDaddy DNS outage",
+   "GoDaddy 2012 outage"
   ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "common"
+  "sub_kind": "CDN and DNS",
+  "depth": "deep"
  },
  {
-  "name": "Gmail outage 2020",
+  "name": "Facebook outage",
   "aliases": [
-   "Gmail 2020",
-   "Gmail down",
-   "Google outage 2020"
-  ],
-  "sub_kind": "platforms and apps",
-  "depth": "common"
- },
- {
-  "name": "Twitter outage",
-  "aliases": [
-   "Twitter down",
-   "Twitter fail whale",
-   "Twitter 2022 outage"
+   "Facebook 2021 outage",
+   "Meta outage",
+   "2021 Facebook outage",
+   "Facebook BGP outage"
   ],
   "sub_kind": "platforms and apps",
   "depth": "common"
@@ -106,503 +124,290 @@
   "name": "Slack outage",
   "aliases": [
    "Slack down",
-   "Slack 2021",
-   "Slack"
+   "2021 Slack outage",
+   "Slack outage 2021"
   ],
   "sub_kind": "platforms and apps",
   "depth": "common"
  },
  {
-  "name": "Target Cyber Monday outage 2015",
+  "name": "Roblox 2021 outage",
   "aliases": [
-   "Target Cyber Monday 2015",
-   "Target outage 2015",
-   "Target Cyber Monday"
+   "Roblox outage",
+   "Roblox down",
+   "Roblox outage 2021"
+  ],
+  "sub_kind": "platforms and apps",
+  "depth": "common"
+ },
+ {
+  "name": "Gmail outage",
+  "aliases": [
+   "Gmail down",
+   "Gmail 2020 outage",
+   "Google Gmail outage"
+  ],
+  "sub_kind": "platforms and apps",
+  "depth": "common"
+ },
+ {
+  "name": "2011 BlackBerry outage",
+  "aliases": [
+   "BlackBerry outage",
+   "BlackBerry Messenger outage",
+   "BlackBerry global outage"
+  ],
+  "sub_kind": "platforms and apps",
+  "depth": "mid"
+ },
+ {
+  "name": "2000 Yahoo DDoS",
+  "aliases": [
+   "Yahoo DDoS",
+   "Yahoo outage 2000",
+   "Mafiaboy DDoS"
+  ],
+  "sub_kind": "platforms and apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Allegro outage 2018",
+  "aliases": [
+   "Allegro outage",
+   "Allegro 2018 outage",
+   "Allegro down"
+  ],
+  "sub_kind": "platforms and apps",
+  "depth": "deep"
+ },
+ {
+  "name": "CrowdStrike outage",
+  "aliases": [
+   "2024 CrowdStrike outage",
+   "CrowdStrike Falcon outage",
+   "CrowdStrike BSOD outage"
+  ],
+  "sub_kind": "bad updates",
+  "depth": "common"
+ },
+ {
+  "name": "2010 McAfee outage",
+  "aliases": [
+   "McAfee false positive",
+   "McAfee svchost outage",
+   "2010 McAfee update outage"
+  ],
+  "sub_kind": "bad updates",
+  "depth": "deep"
+ },
+ {
+  "name": "1990 AT&T long-distance crash",
+  "aliases": [
+   "1990 AT&T crash",
+   "AT&T 1990 outage",
+   "AT&T long distance outage"
+  ],
+  "sub_kind": "telecom networks",
+  "depth": "mid"
+ },
+ {
+  "name": "2022 Rogers outage",
+  "aliases": [
+   "Rogers 2022 outage",
+   "Rogers Canada outage",
+   "Rogers network outage"
+  ],
+  "sub_kind": "telecom networks",
+  "depth": "mid"
+ },
+ {
+  "name": "2023 Optus outage",
+  "aliases": [
+   "Optus 2023 outage",
+   "Optus Australia outage",
+   "Optus outage"
+  ],
+  "sub_kind": "telecom networks",
+  "depth": "mid"
+ },
+ {
+  "name": "2024 AT&T outage",
+  "aliases": [
+   "AT&T 2024 outage",
+   "AT&T cell outage 2024",
+   "AT&T nationwide outage 2024"
+  ],
+  "sub_kind": "telecom networks",
+  "depth": "mid"
+ },
+ {
+  "name": "2018 CenturyLink outage",
+  "aliases": [
+   "CenturyLink outage",
+   "Lumen outage 2018",
+   "Level 3 outage 2018"
+  ],
+  "sub_kind": "telecom networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Healthcare.gov launch",
+  "aliases": [
+   "Healthcare.gov outage",
+   "Obamacare website launch",
+   "Healthcare.gov 2013"
   ],
   "sub_kind": "launch and sale overloads",
   "depth": "common"
  },
  {
-  "name": "AT&T outage 2024",
+  "name": "Pokémon Go launch",
   "aliases": [
-   "AT&T 2024",
-   "AT&T outage",
-   "AT&T nationwide outage 2024"
+   "Pokemon Go launch",
+   "Pokémon Go outage",
+   "Pokemon Go 2016"
   ],
-  "sub_kind": "telecom networks",
+  "sub_kind": "launch and sale overloads",
   "depth": "common"
- },
- {
-  "name": "Delta outage 2016",
-  "aliases": [
-   "Delta 2016",
-   "Delta Air Lines outage 2016",
-   "Delta IT outage"
-  ],
-  "sub_kind": "airlines, banks and critical systems",
-  "depth": "common"
- },
- {
-  "name": "Southwest meltdown 2022",
-  "aliases": [
-   "Southwest 2022",
-   "Southwest outage",
-   "Southwest holiday meltdown"
-  ],
-  "sub_kind": "airlines, banks and critical systems",
-  "depth": "common"
- },
- {
-  "name": "AWS S3 outage 2017",
-  "aliases": [
-   "S3 outage 2017",
-   "AWS S3 2017",
-   "S3 outage"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "mid"
- },
- {
-  "name": "Google Cloud outage 2019",
-  "aliases": [
-   "Google Cloud 2019",
-   "GCP outage 2019",
-   "Google Cloud networking outage"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "mid"
- },
- {
-  "name": "Fastly outage 2021",
-  "aliases": [
-   "Fastly 2021",
-   "Fastly outage",
-   "Fastly CDN outage"
-  ],
-  "sub_kind": "CDN and DNS",
-  "depth": "mid"
- },
- {
-  "name": "GitLab database deletion 2017",
-  "aliases": [
-   "GitLab 2017",
-   "GitLab outage",
-   "GitLab database deletion",
-   "GitLab data loss"
-  ],
-  "sub_kind": "operator mistakes and data loss",
-  "depth": "mid"
- },
- {
-  "name": "Roblox outage 2021",
-  "aliases": [
-   "Roblox 2021",
-   "Roblox outage",
-   "Roblox down"
-  ],
-  "sub_kind": "platforms and apps",
-  "depth": "mid"
  },
  {
   "name": "Diablo III Error 37",
   "aliases": [
    "Diablo 3 Error 37",
    "Diablo III launch",
-   "Diablo 3 launch 2012",
    "Error 37"
   ],
   "sub_kind": "launch and sale overloads",
-  "depth": "mid"
+  "depth": "common"
  },
  {
-  "name": "SimCity launch 2013",
+  "name": "SimCity 2013 launch",
   "aliases": [
-   "SimCity 2013",
    "SimCity launch",
-   "SimCity outage"
+   "SimCity 2013 outage",
+   "SimCity server outage"
   ],
   "sub_kind": "launch and sale overloads",
   "depth": "mid"
  },
  {
-  "name": "Amazon Prime Day outage 2018",
+  "name": "2015 Target Cyber Monday outage",
   "aliases": [
-   "Prime Day 2018",
-   "Amazon Prime Day 2018",
-   "Prime Day outage"
+   "Target Cyber Monday outage",
+   "Target 2015 outage",
+   "Target Cyber Monday 2015"
   ],
   "sub_kind": "launch and sale overloads",
   "depth": "mid"
  },
  {
-  "name": "Rogers outage 2022",
+  "name": "2018 Amazon Prime Day outage",
   "aliases": [
-   "Rogers 2022",
-   "Rogers outage",
-   "Rogers Canada outage"
+   "Prime Day 2018 outage",
+   "Amazon Prime Day outage",
+   "Prime Day 2018"
   ],
-  "sub_kind": "telecom networks",
+  "sub_kind": "launch and sale overloads",
   "depth": "mid"
  },
  {
-  "name": "Optus outage 2023",
+  "name": "PlayStation Network outage",
   "aliases": [
-   "Optus 2023",
-   "Optus outage",
-   "Optus Australia outage"
+   "PSN outage",
+   "PlayStation Network down",
+   "2011 PlayStation Network outage"
   ],
-  "sub_kind": "telecom networks",
-  "depth": "mid"
+  "sub_kind": "gaming networks",
+  "depth": "common"
  },
  {
-  "name": "AT&T long-distance crash 1990",
+  "name": "2014 Christmas DDoS",
   "aliases": [
-   "AT&T 1990",
-   "AT&T crash 1990",
-   "1990 AT&T long-distance crash",
-   "AT&T 1990 outage"
-  ],
-  "sub_kind": "telecom networks",
-  "depth": "mid"
- },
- {
-  "name": "Xbox Live Christmas DDoS 2014",
-  "aliases": [
-   "Xbox Live DDoS 2014",
-   "Xbox Live 2014",
-   "Xbox Live outage 2014",
-   "Xbox Live Christmas DDoS"
+   "Xbox Live PSN DDoS 2014",
+   "Lizard Squad DDoS 2014",
+   "2014 Xbox Live DDoS"
   ],
   "sub_kind": "gaming networks",
   "depth": "mid"
  },
  {
-  "name": "British Airways outage 2017",
+  "name": "2017 GitLab database deletion",
   "aliases": [
-   "BA outage 2017",
-   "British Airways 2017",
-   "BA IT outage"
-  ],
-  "sub_kind": "airlines, banks and critical systems",
-  "depth": "mid"
- },
- {
-  "name": "TSB outage 2018",
-  "aliases": [
-   "TSB 2018",
-   "TSB migration outage",
-   "TSB IT meltdown"
-  ],
-  "sub_kind": "airlines, banks and critical systems",
-  "depth": "mid"
- },
- {
-  "name": "BlackBerry outage 2011",
-  "aliases": [
-   "BlackBerry 2011",
-   "BlackBerry global outage",
-   "BlackBerry down"
-  ],
-  "sub_kind": "platforms and apps",
-  "depth": "mid"
- },
- {
-  "name": "Cloudflare outage 2022",
-  "aliases": [
-   "Cloudflare 2022",
-   "Cloudflare June 2022 outage"
-  ],
-  "sub_kind": "CDN and DNS",
-  "depth": "mid"
- },
- {
-  "name": "Akamai outage 2021",
-  "aliases": [
-   "Akamai 2021",
-   "Akamai DNS outage",
-   "Akamai outage"
-  ],
-  "sub_kind": "CDN and DNS",
-  "depth": "mid"
- },
- {
-  "name": "AWS EBS outage 2011",
-  "aliases": [
-   "AWS 2011 outage",
-   "EBS outage 2011",
-   "Amazon EC2 outage 2011"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "mid"
- },
- {
-  "name": "Netflix outage 2008",
-  "aliases": [
-   "Netflix 2008",
-   "Netflix database outage 2008",
-   "Netflix DVD outage 2008"
+   "GitLab outage 2017",
+   "GitLab 2017 outage",
+   "GitLab data loss"
   ],
   "sub_kind": "operator mistakes and data loss",
   "depth": "mid"
  },
  {
-  "name": "Allegro outage 2018",
+  "name": "2008 Amazon S3 outage",
   "aliases": [
-   "Allegro 2018",
-   "Allegro down",
-   "Allegro outage"
+   "2008 S3 outage",
+   "Amazon S3 gossip outage",
+   "S3 2008 outage"
   ],
-  "sub_kind": "platforms and apps",
+  "sub_kind": "operator mistakes and data loss",
+  "depth": "deep"
+ },
+ {
+  "name": "1980 ARPANET collapse",
+  "aliases": [
+   "ARPANET collapse",
+   "ARPANET 1980 outage",
+   "ARPANET crash 1980"
+  ],
+  "sub_kind": "operator mistakes and data loss",
+  "depth": "deep"
+ },
+ {
+  "name": "Southwest meltdown",
+  "aliases": [
+   "Southwest outage",
+   "Southwest 2022 meltdown",
+   "Southwest Airlines outage 2022"
+  ],
+  "sub_kind": "airlines, banks and critical systems",
+  "depth": "common"
+ },
+ {
+  "name": "2016 Delta outage",
+  "aliases": [
+   "Delta outage",
+   "Delta 2016 outage",
+   "Delta IT outage"
+  ],
+  "sub_kind": "airlines, banks and critical systems",
   "depth": "mid"
  },
  {
-  "name": "Amazon S3 outage 2008",
+  "name": "2017 British Airways outage",
   "aliases": [
-   "S3 outage 2008",
-   "Amazon S3 2008",
-   "AWS S3 2008"
+   "BA outage",
+   "British Airways 2017 outage",
+   "British Airways IT outage"
   ],
-  "sub_kind": "operator mistakes and data loss",
-  "depth": "deep"
+  "sub_kind": "airlines, banks and critical systems",
+  "depth": "mid"
  },
  {
-  "name": "UniSuper Google Cloud outage 2024",
+  "name": "2012 RBS outage",
   "aliases": [
-   "UniSuper outage 2024",
-   "UniSuper Google Cloud deletion",
-   "UniSuper 2024"
-  ],
-  "sub_kind": "operator mistakes and data loss",
-  "depth": "deep"
- },
- {
-  "name": "RBS outage 2012",
-  "aliases": [
-   "RBS 2012",
-   "Royal Bank of Scotland outage 2012",
-   "RBS batch update outage"
+   "Royal Bank of Scotland outage",
+   "RBS batch outage",
+   "RBS 2012 outage"
   ],
   "sub_kind": "airlines, banks and critical systems",
   "depth": "deep"
  },
  {
-  "name": "NYSE halt 2015",
+  "name": "2015 NYSE halt",
   "aliases": [
-   "NYSE 2015",
    "NYSE outage 2015",
-   "New York Stock Exchange halt 2015"
+   "New York Stock Exchange halt 2015",
+   "NYSE 2015 halt"
   ],
   "sub_kind": "airlines, banks and critical systems",
-  "depth": "deep"
- },
- {
-  "name": "Tokyo Stock Exchange outage 2020",
-  "aliases": [
-   "TSE outage 2020",
-   "Tokyo Stock Exchange 2020",
-   "Tokyo Stock Exchange halt"
-  ],
-  "sub_kind": "airlines, banks and critical systems",
-  "depth": "deep"
- },
- {
-  "name": "McAfee update outage 2010",
-  "aliases": [
-   "McAfee 2010",
-   "McAfee svchost outage",
-   "McAfee false positive 2010"
-  ],
-  "sub_kind": "bad updates",
-  "depth": "deep"
- },
- {
-  "name": "PlayStation Network Christmas DDoS 2014",
-  "aliases": [
-   "PSN DDoS 2014",
-   "PSN Christmas DDoS",
-   "PlayStation Network DDoS 2014"
-  ],
-  "sub_kind": "gaming networks",
-  "depth": "deep"
- },
- {
-  "name": "AWS DynamoDB outage 2015",
-  "aliases": [
-   "DynamoDB outage 2015",
-   "AWS 2015 outage",
-   "AWS DynamoDB 2015"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "deep"
- },
- {
-  "name": "CenturyLink outage 2018",
-  "aliases": [
-   "CenturyLink 2018",
-   "Level 3 outage 2018",
-   "CenturyLink Level 3 outage"
-  ],
-  "sub_kind": "telecom networks",
-  "depth": "deep"
- },
- {
-  "name": "United Airlines outage 2015",
-  "aliases": [
-   "United 2015",
-   "United Airlines 2015",
-   "United IT outage 2015"
-  ],
-  "sub_kind": "airlines, banks and critical systems",
-  "depth": "deep"
- },
- {
-  "name": "Ticketmaster presale crash 2022",
-  "aliases": [
-   "Ticketmaster Eras presale 2022",
-   "Ticketmaster crash 2022",
-   "Ticketmaster 2022 outage"
-  ],
-  "sub_kind": "launch and sale overloads",
-  "depth": "deep"
- },
- {
-  "name": "Google outage 2013",
-  "aliases": [
-   "Gmail outage 2013",
-   "Google 2013",
-   "Google December 2013 outage"
-  ],
-  "sub_kind": "platforms and apps",
-  "depth": "deep"
- },
- {
-  "name": "WhatsApp outage 2021",
-  "aliases": [
-   "WhatsApp 2021",
-   "WhatsApp down",
-   "WhatsApp Facebook outage 2021"
-  ],
-  "sub_kind": "platforms and apps",
-  "depth": "deep"
- },
- {
-  "name": "Nasdaq halt 2013",
-  "aliases": [
-   "Nasdaq 2013",
-   "Nasdaq outage 2013",
-   "Nasdaq trading halt 2013"
-  ],
-  "sub_kind": "airlines, banks and critical systems",
-  "depth": "deep"
- },
- {
-  "name": "ARPANET collapse 1980",
-  "aliases": [
-   "ARPANET 1980",
-   "ARPANET outage 1980",
-   "1980 ARPANET collapse"
-  ],
-  "sub_kind": "telecom networks",
-  "depth": "deep"
- },
- {
-  "name": "GitHub outage 2018",
-  "aliases": [
-   "GitHub 2018",
-   "GitHub outage",
-   "GitHub MySQL failover outage"
-  ],
-  "sub_kind": "platforms and apps",
-  "depth": "deep"
- },
- {
-  "name": "Leap second outage 2012",
-  "aliases": [
-   "Leap second 2012",
-   "2012 leap second outage",
-   "leap second bug 2012"
-  ],
-  "sub_kind": "operator mistakes and data loss",
-  "depth": "deep"
- },
- {
-  "name": "AWS ELB outage 2012",
-  "aliases": [
-   "AWS ELB 2012",
-   "Elastic Load Balancing outage 2012",
-   "Netflix AWS outage 2012"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "deep"
- },
- {
-  "name": "MobileMe launch 2008",
-  "aliases": [
-   "MobileMe 2008",
-   "MobileMe outage",
-   "MobileMe launch failure"
-  ],
-  "sub_kind": "launch and sale overloads",
-  "depth": "deep"
- },
- {
-  "name": "OVHcloud fire 2021",
-  "aliases": [
-   "OVH fire 2021",
-   "OVHcloud outage 2021",
-   "OVH Strasbourg fire"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "deep"
- },
- {
-  "name": "Azure Leap Day outage 2012",
-  "aliases": [
-   "Azure outage 2012",
-   "Azure leap day bug",
-   "Microsoft Azure 2012 outage"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "deep"
- },
- {
-  "name": "Azure Front Door outage 2025",
-  "aliases": [
-   "Azure Front Door 2025",
-   "Azure outage 2025",
-   "Microsoft Azure Front Door outage"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "deep"
- },
- {
-  "name": "Cloudflare outage 2025",
-  "aliases": [
-   "Cloudflare 2025",
-   "Cloudflare November 2025 outage",
-   "Cloudflare bot management outage"
-  ],
-  "sub_kind": "CDN and DNS",
-  "depth": "deep"
- },
- {
-  "name": "Google Cloud outage 2025",
-  "aliases": [
-   "Google Cloud 2025",
-   "Google Cloud June 2025 outage",
-   "GCP outage 2025"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "deep"
- },
- {
-  "name": "AWS us-east-1 outage 2025",
-  "aliases": [
-   "AWS outage 2025",
-   "AWS October 2025 outage",
-   "AWS DynamoDB DNS outage 2025"
-  ],
-  "sub_kind": "cloud and hosting providers",
-  "depth": "deep"
+  "depth": "mid"
  }
 ]

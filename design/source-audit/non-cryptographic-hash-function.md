@@ -1,74 +1,31 @@
 # Source audit: non-cryptographic-hash-function (Name a non-cryptographic hash function)
 
-Status approved, 75 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 75 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## Language-runtime and hash-table hashes · ~4 in bank · 4 verified missing
+## checksum codes used as hashes · ~6 in bank · 15 verified missing
 
-Missing: Java String.hashCode, Python str hash, Go memhash, Lua string hash
+Missing: CRC-16, CRC-8, CRC-16-CCITT, CRC-64-ISO, CRC-64-ECMA, CRC-64-WE, CRC-16-Modbus, CRC-32Q, CRC-32-BZIP2, CRC-24-OpenPGP, CRC-15-CAN, CRC-5-USB, CRC-4-ITU, CRC-8-Maxim, Fletcher-64
 
-- ✗ local `kernel/linux-src/include/linux/hash.h`: no such path under ~/nullion-corpora
-- ✗ local `src/rust/library/core/src/hash`: no such path under ~/nullion-corpora
+- ✓ wiki `Category:Checksum_algorithms`: 32 entries, 7 already in the bank, 25 new, 9% of it already in the tiers. New: BLAKE, Bookland, Checksum, Computation of cyclic redundancy checks, Cyclic redundancy check, Damm algorithm, David Whitaker, Gordon Foster, ISBN, ISBNdb
+- ~ github `madler/zlib`: 39 entries, 2 already in the bank, 36 new, 5% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: .cmake format, BUILD, CMakeLists, CONTRIBUTING, ChangeLog, FAQ, INDEX, MODULE, Makefile, README
+- ✓ local `refs/wikipedia-lists/List_of_hash_functions.json`: 86 entries, 38 already in the bank, 48 new, 17% of it already in the tiers; lists 2 of the missing (CRC-16, CRC-8). New: Cyclic redundancy check, Checksum, Cryptographic hash function, Universal hashing, Non cryptographic hash function, Message authentication code, Comparison of cryptographic hash functions, BLAKE, Binary operation, Daniel J. Bernstein
 
-## Classic byte-at-a-time string hashes · ~5 in bank · 3 verified missing
+## byte-at-a-time table hashes · ~9 in bank · 8 verified missing
 
-Missing: Jenkins one-at-a-time, Java String.hashCode, DJBX33A
+Missing: FNV-0, Jenkins lookup2, BKDR hash, DEK hash, AP hash, RS hash, JS hash, Kernighan-Ritchie hash
 
-- ✓ wiki `Category:Hash_functions`: 89 entries, 10 already in the bank, 79 new. New: Argon2, Ascon, BLAKE, Bcrypt, Bitstate hashing, Collision attack, Computation of cyclic redundancy checks, Crypt, Cryptographic hash function, Cyclic redundancy check
-- ✓ local `refs/wikipedia-lists/List_of_hash_functions.json`: a file (13719 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ✓ wiki `Category:Hash_functions`: 89 entries, 27 already in the bank, 62 new, 11% of it already in the tiers. New: Argon2, Ascon, BLAKE, Bcrypt, Bitstate hashing, Collision attack, Computation of cyclic redundancy checks, Crypt, Cryptographic hash function, Cyclic redundancy check
+- ✓ local `refs/wikipedia-lists/List_of_hash_functions.json`: 86 entries, 38 already in the bank, 48 new, 17% of it already in the tiers. New: Cyclic redundancy check, Checksum, Cryptographic hash function, Universal hashing, Non cryptographic hash function, Message authentication code, Comparison of cryptographic hash functions, BLAKE, Binary operation, Daniel J. Bernstein
+- ✓ github `rurban/smhasher`: 202 entries, 87 already in the bank, 114 new, 43% of it already in the tiers. New: .appveyor, .cirrus, .travis, AvalancheTest, Bitslice, Bitvec, CMakeARM64Cross, CMakeARMCross, CMakeLists, CMakeMINGW64Cross
 
-## Checksums and CRCs · ~4 in bank · 3 verified missing
+## Murmur family · ~4 in bank · 0 verified missing
 
-Missing: CRC-16, CRC-8, Internet checksum (RFC 1071)
+- ~ github `aappleby/smhasher`: 2 entries, 0 already in the bank, 1 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: build
+- ✓ local `refs/wikipedia-lists/List_of_hash_functions.json`: 86 entries, 38 already in the bank, 48 new, 17% of it already in the tiers. New: Cyclic redundancy check, Checksum, Cryptographic hash function, Universal hashing, Non cryptographic hash function, Message authentication code, Comparison of cryptographic hash functions, BLAKE, Binary operation, Daniel J. Bernstein
 
-- ~ local `kernel/linux-src/lib`: 227 entries, 2 already in the bank, 225 new (shares almost nothing with the bank: probably not a list of this category). New: bust spinlocks, test objpool, llist, sg split, lshrdi3, fdt empty tree, test context analysis, locking selftest, oid registry, btree
-- ✓ wiki `Category:Checksum_algorithms`: 32 entries, 3 already in the bank, 29 new. New: BLAKE, BSD checksum, Bookland, Checksum, Cksum, Computation of cyclic redundancy checks, Cyclic redundancy check, Damm algorithm, David Whitaker, Gordon Foster
+## wide-word fast hashes · ~14 in bank · 0 verified missing
 
-## Multiply-mix and wide-multiply fast hashes · ~8 in bank · 3 verified missing
-
-Missing: Lookup8, SplitMix64 mixer, Murmur3 fmix64 finalizer
-
-- ✓ github `rurban/smhasher`: 276 entries, 125 already in the bank, 151 new. New: .appveyor, .cirrus, .clang format, .github, .gitignore, .gitmodules, .travis, .whitesource, AvalancheTest, AvalancheTest
-- ✓ local `refs/wikipedia-lists/List_of_hash_functions.json`: a file (13719 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## Universal and tabulation hashing · ~8 in bank · 2 verified missing
-
-Missing: Multiply-shift hashing, Carter-Wegman universal hashing
-
-- ✓ local `refs/wikipedia-lists/List_of_hash_functions.json`: a file (13719 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ github `rurban/smhasher`: 276 entries, 125 already in the bank, 151 new. New: .appveyor, .cirrus, .clang format, .github, .gitignore, .gitmodules, .travis, .whitesource, AvalancheTest, AvalancheTest
-
-## Rolling hashes · ~2 in bank · 2 verified missing
-
-Missing: Rabin fingerprint, Gear hash
-
-- ✓ local `refs/wikipedia-lists/List_of_hash_functions.json`: a file (13719 bytes) naming 1 of the missing (Rabin fingerprint): needs an extract regex to harvest
-- ✓ github `rurban/smhasher`: 276 entries, 125 already in the bank, 151 new. New: .appveyor, .cirrus, .clang format, .github, .gitignore, .gitmodules, .travis, .whitesource, AvalancheTest, AvalancheTest
-
-## Murmur, Jenkins and CityHash-era general-purpose hashes · ~8 in bank · 2 verified missing
-
-Missing: Jenkins lookup2, CityHash128
-
-- ✗ local `src/abseil/absl/hash`: no such path under ~/nullion-corpora
-- ✓ github `rurban/smhasher`: 276 entries, 125 already in the bank, 151 new. New: .appveyor, .cirrus, .clang format, .github, .gitignore, .gitmodules, .travis, .whitesource, AvalancheTest, AvalancheTest
-- ✗ wiki `Category:Non-cryptographic_hash_functions`: no such category in the local index
-
-## Obscure and experimental SMHasher-era hashes · ~20 in bank · 2 verified missing
-
-Missing: Sanmayce Arifa, UMAC
-
-- ✓ github `rurban/smhasher`: 276 entries, 125 already in the bank, 151 new. New: .appveyor, .cirrus, .clang format, .github, .gitignore, .gitmodules, .travis, .whitesource, AvalancheTest, AvalancheTest
-
-## Hardware-accelerated (AES-NI and SIMD) hashes · ~5 in bank · 1 verified missing
-
-Missing: AquaHash
-
-- ✓ github `rurban/smhasher`: 276 entries, 125 already in the bank, 151 new. New: .appveyor, .cirrus, .clang format, .github, .gitignore, .gitmodules, .travis, .whitesource, AvalancheTest, AvalancheTest
-- ✗ wiki `Category:Non-cryptographic_hash_functions`: no such category in the local index
-
-## Keyed hash-flooding-resistant hashes · ~4 in bank · 1 verified missing
-
-Missing: Dietzfelbinger multiply-shift
-
-- ✗ local `src/rust/library/core/src/hash`: no such path under ~/nullion-corpora
-- ✓ github `rurban/smhasher`: 276 entries, 125 already in the bank, 151 new. New: .appveyor, .cirrus, .clang format, .github, .gitignore, .gitmodules, .travis, .whitesource, AvalancheTest, AvalancheTest
+- ~ github `Cyan4973/xxHash`: 13 entries, 2 already in the bank, 10 new, 15% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: AGENTS, CHANGELOG, CLAUDE, Doxyfile, Doxyfile internal, SECURITY, appveyor, clib, libxxhash, xxh x86dispatch
+- ~ github `google/highwayhash`: 6 entries, 1 already in the bank, 4 new, 17% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: .travis, CMakeLists, CONTRIBUTING, highwayhash logo
+- ✓ wiki `Category:Hash_functions`: 89 entries, 27 already in the bank, 62 new, 11% of it already in the tiers. New: Argon2, Ascon, BLAKE, Bcrypt, Bitstate hashing, Collision attack, Computation of cyclic redundancy checks, Crypt, Cryptographic hash function, Cyclic redundancy check

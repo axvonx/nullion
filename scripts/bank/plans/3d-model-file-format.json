@@ -9,5 +9,19 @@
  "context": [
   "file format",
   "3D"
- ]
+ ],
+ "covers": {
+  "mesh and solid geometry": [
+   "assimp/assimp/code/AssetLib"
+  ],
+  "scene interchange": [
+   "assimp/assimp/code/AssetLib"
+  ],
+  "proprietary exchange": [
+   "assimp/assimp/code/AssetLib"
+  ],
+  "animation and motion data": [
+   "assimp/assimp/code/AssetLib"
+  ]
+ }
 }

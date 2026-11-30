@@ -1,61 +1,28 @@
 # Source audit: game-engine (Name a game engine)
 
-Status approved, 64 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 64 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## Commercial AAA and proprietary studio 3D engines · ~16 in bank · 8 verified missing
+## real-time engines · ~14 in bank · 8 verified missing
 
-Missing: Glacier, Northlight Engine, Fox Engine, RE Engine, Chrome Engine, Apex Engine, Dagor Engine, EGO Engine
+Missing: LithTech, BigWorld, Unigine, Flax Engine, Genesis3D, Crystal Space, NeoAxis, Nebula Device
 
-- ✗ wiki `Category:Game engines`: no such category in the local index
-- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: a file (81568 bytes) naming 5 of the missing (Northlight Engine, Fox Engine, RE Engine, Chrome Engine, Dagor Engine): needs an extract regex to harvest
+- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: 809 entries, 148 already in the bank, 661 new, 6% of it already in the tiers; lists 3 of the missing (LithTech, Unigine, Crystal Space). New: 2, 3D computer graphics, 4A Games, AM2R, AMPL, ActionScript, ActionScript 3, Adobe Flash, Advanced Dungeons & Dragons, Adventure game
+- ✓ local `refs/wikipedia-lists/List_of_game_engines.links.txt`: 809 entries, 148 already in the bank, 661 new, 6% of it already in the tiers; lists 3 of the missing (LithTech, Unigine, Crystal Space). New: 2, 3D computer graphics, 4A Games, AM2R, AMPL, ActionScript, ActionScript 3, Adobe Flash, Advanced Dungeons & Dragons, Adventure game
+- ✓ wiki `Category:Video game engines`: 236 entries, 106 already in the bank, 130 new, 16% of it already in the tiers; lists 3 of the missing (LithTech, Unigine, Crystal Space). New: AGX Dynamics, Algodoo, Algoryx Simulation AB, Alien Arena, Arcade Game Construction Kit, AssaultCube, Backbreaker, Beats of Rage, Blitz BASIC, Box2D
 
-## General-purpose open-source and cross-platform engines · ~11 in bank · 8 verified missing
+## proprietary studio engines · ~11 in bank · 7 verified missing
 
-Missing: Irrlicht Engine, jMonkeyEngine, Urho3D, Flax Engine, Solar2D, Corona SDK, Ogre, Axmol
+Missing: Build, Glacier, Fox Engine, Luminous Engine, Infernal Engine, Dagor Engine, Chrome Engine
 
-- ✓ wiki `Category:Free game engines`: 53 entries, 14 already in the bank, 39 new; lists 1 of the missing (jMonkeyEngine). New: Alien Arena, AssaultCube, Away3D, Blender Game Engine, Blitz BASIC, ClanLib, Crystal Space, Cube, Cube 2: Sauerbraten, Delta3D
-- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: a file (81568 bytes) naming 4 of the missing (Irrlicht Engine, jMonkeyEngine, Solar2D, Ogre): needs an extract regex to harvest
+- ✓ github `scummvm/scummvm engines`: 131 entries, 30 already in the bank, 101 new, 23% of it already in the tiers. New: access, adl, agds, alcachofa, alg, asylum, avalanche, awe, bagel, bbvs
+- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: 809 entries, 148 already in the bank, 661 new, 6% of it already in the tiers; lists 5 of the missing (Build, Fox Engine, Luminous Engine, Dagor Engine, Chrome Engine). New: 2, 3D computer graphics, 4A Games, AM2R, AMPL, ActionScript, ActionScript 3, Adobe Flash, Advanced Dungeons & Dragons, Adventure game
+- ✓ wiki `Category:Video game engines`: 236 entries, 106 already in the bank, 130 new, 16% of it already in the tiers; lists 3 of the missing (Build, Fox Engine, Luminous Engine). New: AGX Dynamics, Algodoo, Algoryx Simulation AB, Alien Arena, Arcade Game Construction Kit, AssaultCube, Backbreaker, Beats of Rage, Blitz BASIC, Box2D
 
-## Interactive fiction and visual novel engines · ~5 in bank · 7 verified missing
+## adventure and story engines · ~9 in bank · 4 verified missing
 
-Missing: Inform, TADS, ADRIFT, Quest, Yarn Spinner, Ink, Visual Novel Maker
+Missing: Bitsy, Visual Novel Maker, TADS, ADRIFT
 
-- ✓ wiki `Category:Interactive fiction`: 809 entries, 1 already in the bank, 808 new; lists 2 of the missing (Inform, ADRIFT). New: 1 in 8 Billion, 11eyes: Tsumi to Batsu to Aganai no Shōjo, 12Riven: The Psi Climinal of Integral, 16 Tales, 21: Two One, 428: Shibuya Scramble, 5, 7'scarlet, 80 Days, 9 R.I.P.
-- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: a file (81568 bytes) naming 1 of the missing (Quest): needs an extract regex to harvest
-
-## Retro and fantasy console engines · ~0 in bank · 6 verified missing
-
-Missing: PICO-8, TIC-80, Bitsy, ZZT, Pyxel, Adventure Construction Set
-
-
-## Classic point-and-click and adventure script engines (ScummVM lineage) · ~14 in bank · 5 verified missing
-
-Missing: Sherlock, Lure, Drascula, Myst, Toon
-
-- ✓ github `scummvm/scummvm engines`: 151 entries, 30 already in the bank, 121 new; lists 4 of the missing (Sherlock, Lure, Drascula, Toon). New: access, achievements, achievements, adl, advancedDetector, advancedDetector, agds, alcachofa, alg, asylum
-
-## Shooter and first-person legacy engines · ~4 in bank · 5 verified missing
-
-Missing: Build Engine, Jedi Engine, LithTech, Doom Engine, Quake Engine
-
-- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: a file (81568 bytes) naming 4 of the missing (Build Engine, LithTech, Doom Engine, Quake Engine): needs an extract regex to harvest
-
-## Web and browser JavaScript game engines · ~2 in bank · 5 verified missing
-
-Missing: Phaser, Babylon.js, PlayCanvas, Impact.js, Kaboom.js
-
-- ~ local `src/awesome-javascript`: 1 entries, 0 already in the bank, 1 new (shares almost nothing with the bank: probably not a list of this category). New: README
-- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: a file (81568 bytes) naming 3 of the missing (Phaser, Babylon.js, PlayCanvas): needs an extract regex to harvest
-
-## CD-ROM era multimedia and interactive-movie engines · ~10 in bank · 4 verified missing
-
-Missing: Authorware, HyperCard, ToolBook, Adobe Flash
-
-- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: a file (81568 bytes) naming 1 of the missing (Adobe Flash): needs an extract regex to harvest
-
-## 2D RPG and genre kit authoring tools · ~2 in bank · 2 verified missing
-
-Missing: Adventure Creator, Sprite Kit
-
-- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: a file (81568 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ✓ github `scummvm/scummvm engines`: 131 entries, 30 already in the bank, 101 new, 23% of it already in the tiers. New: access, adl, agds, alcachofa, alg, asylum, avalanche, awe, bagel, bbvs
+- ✓ local `refs/wikipedia-lists/List_of_game_engines.json`: 809 entries, 148 already in the bank, 661 new, 6% of it already in the tiers. New: 2, 3D computer graphics, 4A Games, AM2R, AMPL, ActionScript, ActionScript 3, Adobe Flash, Advanced Dungeons & Dragons, Adventure game
+- ✓ local `refs/wikipedia-lists/List_of_game_engines.links.txt`: 809 entries, 148 already in the bank, 661 new, 6% of it already in the tiers. New: 2, 3D computer graphics, 4A Games, AM2R, AMPL, ActionScript, ActionScript 3, Adobe Flash, Advanced Dungeons & Dragons, Adventure game

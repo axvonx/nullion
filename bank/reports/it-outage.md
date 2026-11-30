@@ -221,3 +221,16 @@ Bit Flip:
 | links | done | 13 |
 | precision | done | 37 |
 | report | running |  |
+
+## Re-source report
+
+2026-11-30 08:42 UTC, scripts/bank/resource.py (pipeline v1, 4ac4f77+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 75 -> 75 (0 added). Scope: existing.
+- Head recall (probe of 41): 22 -> 22 playable. Still missed (no source names them; add by hand if they belong): 2011 AWS EBS outage, 2021 Akamai outage, 2012 GoDaddy outage, Gmail outage, 2011 BlackBerry outage, 2000 Yahoo DDoS, 2010 McAfee outage, 2024 AT&T outage, 2018 CenturyLink outage, SimCity 2013 launch, 2015 Target Cyber Monday outage, 2018 Amazon Prime Day outage, 2014 Christmas DDoS, 2008 Amazon S3 outage, Southwest meltdown, 2016 Delta outage, 2017 British Airways outage, 2012 RBS outage, 2015 NYSE halt.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 5,425 tokens in, 18,598 out; 71 s wall (memory 70s).
+
+### Added, by tier
+

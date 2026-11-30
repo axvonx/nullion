@@ -1,57 +1,49 @@
 [
  {
-  "name": "NEC Vector Engine",
-  "a": {
-   "name": "NEC Vector Engine",
-   "aliases": [
-    "SX-Aurora"
-   ],
-   "judge": "heisenbug",
-   "evidence": "VE",
-   "why": "NEC SX-Aurora TSUBASA vector processor ISA"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "eBPF",
+  "name": "PowerPC",
   "a": null,
   "b": {
-   "name": "eBPF",
+   "name": "PowerPC",
    "aliases": [
-    "BPF",
-    "bpf"
+    "Ppc64"
    ],
-   "judge": "leak",
-   "evidence": "BPF",
-   "why": "Linux extended Berkeley Packet Filter virtual machine ISA"
+   "judge": "off-by-one",
+   "evidence": "PowerPC applications (Wikipedia Category:Instruction set architectures (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "PTX",
+  "name": "Elbrus 2000",
   "a": null,
   "b": {
-   "name": "PTX",
-   "aliases": [
-    "NVPTX",
-    "nvptx"
-   ],
-   "judge": "leak",
-   "evidence": "NVPTX",
-   "why": "NVIDIA Parallel Thread Execution virtual GPU ISA"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "NEC SX-Aurora VE",
-  "a": null,
-  "b": {
-   "name": "NEC SX-Aurora VE",
+   "name": "Elbrus 2000",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "VE",
-   "why": "NEC SX-Aurora TSUBASA Vector Engine instruction set architecture"
+   "evidence": "Elbrus 2000 (refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nova",
+  "a": null,
+  "b": {
+   "name": "Nova",
+   "aliases": [
+    "Data General Nova"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data General Nova (refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PDP-5",
+  "a": null,
+  "b": {
+   "name": "PDP-5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PDP-5 (refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt (registry lines))"
   },
   "batch": "batch-00.txt"
  }

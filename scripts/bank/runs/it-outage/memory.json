@@ -1,0 +1,527 @@
+{
+ "subkinds": [
+  {
+   "name": "cloud and hosting providers",
+   "answers": [
+    {
+     "name": "AWS outage",
+     "aliases": [
+      "Amazon Web Services outage",
+      "AWS down",
+      "Amazon AWS outage"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "2017 AWS S3 outage",
+     "aliases": [
+      "AWS S3 outage",
+      "S3 outage 2017",
+      "Amazon S3 2017 outage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2021 AWS us-east-1 outage",
+     "aliases": [
+      "AWS us-east-1 outage",
+      "us-east-1 outage 2021",
+      "AWS December 2021 outage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2011 AWS EBS outage",
+     "aliases": [
+      "AWS EBS outage",
+      "EBS re-mirroring storm",
+      "Amazon EBS outage 2011"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "2012 Azure leap day outage",
+     "aliases": [
+      "Azure leap day outage",
+      "Windows Azure outage 2012",
+      "Azure outage 2012"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2019 Google Cloud outage",
+     "aliases": [
+      "Google Cloud outage",
+      "GCP outage 2019",
+      "Google Cloud network outage"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2020s internet outages",
+     "why": "recent cloud and hosting incidents"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2010s internet outages",
+     "why": "2010s cloud outages such as AWS and Azure"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/postmortems.txt",
+     "why": "published provider post-mortems"
+    }
+   ]
+  },
+  {
+   "name": "CDN and DNS",
+   "answers": [
+    {
+     "name": "Fastly outage",
+     "aliases": [
+      "2021 Fastly outage",
+      "Fastly CDN outage",
+      "Fastly down"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cloudflare 2019 outage",
+     "aliases": [
+      "Cloudflare outage",
+      "Cloudflare regex outage",
+      "2019 Cloudflare outage"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dyn DDoS 2016",
+     "aliases": [
+      "Dyn outage",
+      "Dyn DDoS",
+      "Mirai Dyn attack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2021 Akamai outage",
+     "aliases": [
+      "Akamai outage",
+      "Akamai DNS outage",
+      "Akamai 2021 DNS outage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "2012 GoDaddy outage",
+     "aliases": [
+      "GoDaddy outage",
+      "GoDaddy DNS outage",
+      "GoDaddy 2012 outage"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2010s internet outages",
+     "why": "CDN and DNS incidents of the 2010s"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/postmortems.txt",
+     "why": "CDN and DNS post-mortems"
+    }
+   ]
+  },
+  {
+   "name": "platforms and apps",
+   "answers": [
+    {
+     "name": "Facebook outage",
+     "aliases": [
+      "Facebook 2021 outage",
+      "Meta outage",
+      "2021 Facebook outage",
+      "Facebook BGP outage"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Slack outage",
+     "aliases": [
+      "Slack down",
+      "2021 Slack outage",
+      "Slack outage 2021"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Roblox 2021 outage",
+     "aliases": [
+      "Roblox outage",
+      "Roblox down",
+      "Roblox outage 2021"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gmail outage",
+     "aliases": [
+      "Gmail down",
+      "Gmail 2020 outage",
+      "Google Gmail outage"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "2011 BlackBerry outage",
+     "aliases": [
+      "BlackBerry outage",
+      "BlackBerry Messenger outage",
+      "BlackBerry global outage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2000 Yahoo DDoS",
+     "aliases": [
+      "Yahoo DDoS",
+      "Yahoo outage 2000",
+      "Mafiaboy DDoS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Allegro outage 2018",
+     "aliases": [
+      "Allegro outage",
+      "Allegro 2018 outage",
+      "Allegro down"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2020s internet outages",
+     "why": "recent platform and app outages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2010s internet outages",
+     "why": "2010s platform and app outages"
+    }
+   ]
+  },
+  {
+   "name": "bad updates",
+   "answers": [
+    {
+     "name": "CrowdStrike outage",
+     "aliases": [
+      "2024 CrowdStrike outage",
+      "CrowdStrike Falcon outage",
+      "CrowdStrike BSOD outage"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "2010 McAfee outage",
+     "aliases": [
+      "McAfee false positive",
+      "McAfee svchost outage",
+      "2010 McAfee update outage"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software anomalies",
+     "why": "software failures including bad updates"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer errors",
+     "why": "computer error incidents"
+    }
+   ]
+  },
+  {
+   "name": "telecom networks",
+   "answers": [
+    {
+     "name": "1990 AT&T long-distance crash",
+     "aliases": [
+      "1990 AT&T crash",
+      "AT&T 1990 outage",
+      "AT&T long distance outage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2022 Rogers outage",
+     "aliases": [
+      "Rogers 2022 outage",
+      "Rogers Canada outage",
+      "Rogers network outage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2023 Optus outage",
+     "aliases": [
+      "Optus 2023 outage",
+      "Optus Australia outage",
+      "Optus outage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2024 AT&T outage",
+     "aliases": [
+      "AT&T 2024 outage",
+      "AT&T cell outage 2024",
+      "AT&T nationwide outage 2024"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2018 CenturyLink outage",
+     "aliases": [
+      "CenturyLink outage",
+      "Lumen outage 2018",
+      "Level 3 outage 2018"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2010s internet outages",
+     "why": "telecom network outages of the 2010s"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2020s internet outages",
+     "why": "telecom network outages of the 2020s"
+    }
+   ]
+  },
+  {
+   "name": "launch and sale overloads",
+   "answers": [
+    {
+     "name": "Healthcare.gov launch",
+     "aliases": [
+      "Healthcare.gov outage",
+      "Obamacare website launch",
+      "Healthcare.gov 2013"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pokémon Go launch",
+     "aliases": [
+      "Pokemon Go launch",
+      "Pokémon Go outage",
+      "Pokemon Go 2016"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Diablo III Error 37",
+     "aliases": [
+      "Diablo 3 Error 37",
+      "Diablo III launch",
+      "Error 37"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SimCity 2013 launch",
+     "aliases": [
+      "SimCity launch",
+      "SimCity 2013 outage",
+      "SimCity server outage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2015 Target Cyber Monday outage",
+     "aliases": [
+      "Target Cyber Monday outage",
+      "Target 2015 outage",
+      "Target Cyber Monday 2015"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2018 Amazon Prime Day outage",
+     "aliases": [
+      "Prime Day 2018 outage",
+      "Amazon Prime Day outage",
+      "Prime Day 2018"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software anomalies",
+     "why": "launch and load failures"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer errors",
+     "why": "overload and launch error incidents"
+    }
+   ]
+  },
+  {
+   "name": "gaming networks",
+   "answers": [
+    {
+     "name": "PlayStation Network outage",
+     "aliases": [
+      "PSN outage",
+      "PlayStation Network down",
+      "2011 PlayStation Network outage"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "2014 Christmas DDoS",
+     "aliases": [
+      "Xbox Live PSN DDoS 2014",
+      "Lizard Squad DDoS 2014",
+      "2014 Xbox Live DDoS"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2010s internet outages",
+     "why": "gaming network outages"
+    }
+   ]
+  },
+  {
+   "name": "operator mistakes and data loss",
+   "answers": [
+    {
+     "name": "2017 GitLab database deletion",
+     "aliases": [
+      "GitLab outage 2017",
+      "GitLab 2017 outage",
+      "GitLab data loss"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2008 Amazon S3 outage",
+     "aliases": [
+      "2008 S3 outage",
+      "Amazon S3 gossip outage",
+      "S3 2008 outage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "1980 ARPANET collapse",
+     "aliases": [
+      "ARPANET collapse",
+      "ARPANET 1980 outage",
+      "ARPANET crash 1980"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/postmortems.txt",
+     "why": "operator error post-mortems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer errors",
+     "why": "operator and configuration errors"
+    }
+   ]
+  },
+  {
+   "name": "airlines, banks and critical systems",
+   "answers": [
+    {
+     "name": "Southwest meltdown",
+     "aliases": [
+      "Southwest outage",
+      "Southwest 2022 meltdown",
+      "Southwest Airlines outage 2022"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "2016 Delta outage",
+     "aliases": [
+      "Delta outage",
+      "Delta 2016 outage",
+      "Delta IT outage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2017 British Airways outage",
+     "aliases": [
+      "BA outage",
+      "British Airways 2017 outage",
+      "British Airways IT outage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2012 RBS outage",
+     "aliases": [
+      "Royal Bank of Scotland outage",
+      "RBS batch outage",
+      "RBS 2012 outage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "2015 NYSE halt",
+     "aliases": [
+      "NYSE outage 2015",
+      "New York Stock Exchange halt 2015",
+      "NYSE 2015 halt"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2010s internet outages",
+     "why": "airline and banking outages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer errors",
+     "why": "critical system failures"
+    }
+   ]
+  }
+ ]
+}

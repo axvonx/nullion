@@ -1,133 +1,58 @@
 [
  {
-  "name": "PTX",
+  "name": "Intel iAPX 432",
   "aliases": [
-   "NVPTX"
+   "iAPX 432"
   ],
-  "tier": "Memory leak"
+  "tier": "Race condition"
  },
  {
-  "name": "Xtensa",
+  "name": "Motorola 88000",
+  "aliases": [
+   "88000"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Transputer",
   "aliases": [],
   "tier": "Memory leak"
  },
  {
-  "name": "VAX",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Infineon TriCore",
-  "aliases": [
-   "TriCore"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "TI C6000",
-  "aliases": [
-   "C6x",
-   "TMS320C6x"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "NEC V850",
-  "aliases": [
-   "V850"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "PowerPC",
-  "aliases": [
-   "ppc",
-   "POWER",
-   "rs6000"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Fujitsu FR30",
-  "aliases": [
-   "FR30"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "TI PRU",
-  "aliases": [
-   "PRU"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "MIPS",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "RISC-V",
-  "aliases": [],
-  "tier": "Off-by-one"
- },
- {
-  "name": "OpenRISC",
-  "aliases": [
-   "or1k"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "CRIS",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Blackfin",
-  "aliases": [
-   "bfin"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "Sanyo Xstormy16",
-  "aliases": [
-   "Xstormy16",
-   "stormy16"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "AArch64",
-  "aliases": [
-   "ARM64"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "Visium",
+  "name": "DEC PRISM",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Hitachi H8",
-  "aliases": [
-   "H8/300",
-   "h8300"
-  ],
-  "tier": "Race condition"
+  "name": "NS320xx",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "PA-RISC",
+  "name": "DLX",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "6800",
   "aliases": [
-   "HPPA"
+   "Motorola 6800"
   ],
   "tier": "Memory leak"
  },
  {
-  "name": "ARM",
+  "name": "Nios II",
   "aliases": [],
-  "tier": "Off-by-one"
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "S+core",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nova",
+  "aliases": [],
+  "tier": "Memory leak"
  }
 ]

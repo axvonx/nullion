@@ -1,102 +1,52 @@
 {
- "WAGE": {
+ "Fox Engine": {
   "member": true,
   "tier_ok": true,
-  "why": "evidence: memory (no source). Named adventure-game engine; the expansion alias is unverified but harmless."
+  "why": "Named proprietary studio engine (Kojima Productions) in the category list, the registry lines, and its Wikipedia article. Specialist-to-domain tier fits."
  },
- "CryEngine": {
+ "Leadwerks": {
   "member": true,
   "tier_ok": true,
-  "why": "Named proprietary studio engine (Crytek), widely known."
+  "why": "Public commercial engine in the category list, registry lines, and a Wikipedia article. Niche enough to sit at heisenbug."
  },
- "Mohawk": {
+ "MT Framework": {
   "member": true,
   "tier_ok": true,
-  "why": "Named multimedia engine behind Broderbund titles; deep cut, so Heisenbug fits."
+  "why": "Capcom's proprietary engine (Monster Hunter, Devil May Cry), in the category list, registry lines, and a Wikipedia article. Specialist tier fits."
  },
- "Snowdrop": {
+ "Katana Engine": {
   "member": true,
   "tier_ok": true,
-  "why": "Named proprietary studio engine (Ubisoft Snowdrop); NPE fits."
+  "why": "Named engine in the category list, registry lines, and a Wikipedia article. Obscure, so heisenbug fits."
  },
- "SAGA": {
+ "Sherlock engine": {
   "member": true,
   "tier_ok": true,
-  "why": "Named adventure engine (ScummVM SAGA); specialist-level, Heisenbug fits."
+  "why": "ScummVM engine module 'sherlock' for the Sherlock Holmes adventure games, a named studio engine in the scummvm engines source. Its alias 'Sherlock' is a proper noun, not a common word. Deep-internals tier fits."
  },
- "qdEngine": {
+ "Wolfenstein 3D engine": {
   "member": true,
   "tier_ok": true,
-  "why": "Named proprietary studio engine (Quantum Dream/Nival lineage); deep cut, Heisenbug fits."
+  "why": "Named id Software engine in the registry lines of the List of game engines source, with the Wolfenstein 3D article as evidence. Historic engine, so memory-leak tier fits."
  },
- "Panda3D": {
+ "StepMania": {
   "member": true,
   "tier_ok": true,
-  "why": "Named real-time open-source game engine; NPE fits."
+  "why": "Free rhythm-game engine in the category list, registry lines, and a Wikipedia article. Specialist tier fits."
  },
- "HUGO": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Hugo is a turn-based text-adventure authoring system, not a real-time engine or a proprietary studio engine, so it falls outside the Accepts line."
- },
- "Gamebryo": {
+ "Luminous Engine": {
   "member": true,
   "tier_ok": true,
-  "why": "Named real-time proprietary engine (Gamebryo/NetImmerse lineage); NPE fits."
+  "why": "Square Enix's proprietary engine (Final Fantasy XV), in the category list, registry lines, and a Wikipedia article. Leak tier fits."
  },
- "GrimE": {
+ "GameSalad": {
   "member": true,
   "tier_ok": true,
-  "why": "Named proprietary engine behind Grim Fandango; specialist-level, Race condition fits."
+  "why": "Commercial drag-and-drop game engine in the category list, registry lines, and a Wikipedia article. Specialist tier fits."
  },
- "Macromedia Director": {
+ "Shark 3D": {
   "member": true,
   "tier_ok": true,
-  "why": "Named proprietary multimedia/game-authoring platform with a public name, used for games; NPE fits."
- },
- "Creation Engine": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named proprietary real-time studio engine (Bethesda); NPE fits."
- },
- "Frostbite": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named proprietary studio engine (EA); well known to gamers, Off-by-one plausible."
- },
- "Cryo Omni3D": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named proprietary studio engine (Cryo Interactive); deep cut, Heisenbug fits."
- },
- "Wintermute Engine": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named open-source adventure engine; specialist-level, Race condition fits."
- },
- "MADS": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named proprietary adventure engine (ScummVM MADS); deep cut, Heisenbug fits."
- },
- "Infinity Engine": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named proprietary studio engine (BioWare); NPE fits."
- },
- "Construct": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Named real-time engine (Scirra Construct), and the version aliases are the same product. Off-by-one overstates how many people name it first; NPE fits better."
- },
- "HPL1 Engine": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named proprietary studio engine (Frictional Games); specialist-level, Race condition fits."
- },
- "GameMaker": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named real-time engine (GameMaker Studio); well known among indie developers, Off-by-one plausible. GM Studio is an abbreviation alias."
+  "why": "Named game engine in the category list, registry lines, and a Wikipedia article. Obscure, so heisenbug fits."
  }
 }

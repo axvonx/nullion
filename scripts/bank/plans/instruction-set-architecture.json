@@ -20,5 +20,56 @@
   "instruction set",
   "ISA",
   "architecture"
- ]
+ ],
+ "wiki": [
+  "Category:Instruction set architectures"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "Comparison of instruction set architectures": [
+   "refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt"
+  ],
+  "Instruction set architectures": [
+   "Category:Instruction set architectures"
+  ],
+  "llvm/llvm-project/llvm/lib/Target": [
+   "llvm/llvm-project/llvm/lib/Target"
+  ]
+ },
+ "covers": {
+  "general-purpose CPU ISAs": [
+   "Category:Instruction set architectures",
+   "llvm/llvm-project/llvm/lib/Target",
+   "refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt"
+  ],
+  "VLIW and EPIC": [
+   "gcc-mirror/gcc/gcc/config",
+   "llvm/llvm-project/llvm/lib/Target",
+   "qemu/qemu/target"
+  ],
+  "teaching and research ISAs": [
+   "refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt"
+  ],
+  "8-bit and 16-bit and microcontroller ISAs": [
+   "gcc-mirror/gcc/gcc/config",
+   "llvm/llvm-project/llvm/lib/Target",
+   "qemu/qemu/target"
+  ],
+  "mainframe and minicomputer ISAs": [
+   "gcc-mirror/gcc/gcc/config",
+   "llvm/llvm-project/llvm/lib/Target",
+   "qemu/qemu/target"
+  ],
+  "DSP and embedded and soft-core ISAs": [
+   "gcc-mirror/gcc/gcc/config",
+   "llvm/llvm-project/llvm/lib/Target",
+   "qemu/qemu/target"
+  ]
+ }
 }

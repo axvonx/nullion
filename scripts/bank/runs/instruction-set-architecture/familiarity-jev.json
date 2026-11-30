@@ -234,5 +234,105 @@
  "NEC Vector Engine": {
   "score": 0.29,
   "confidence": 0.86
+ },
+ "AVR32": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Nova": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Clipper": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "6800": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "8080": {
+  "score": 2.01,
+  "confidence": 0.6
+ },
+ "Transputer": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "6809": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "Motorola 88000": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "TRIPS architecture": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Intel iAPX 432": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "TMS320": {
+  "score": 0.93,
+  "confidence": 0.73
+ },
+ "eSi-RISC": {
+  "score": 1.38,
+  "confidence": 0.31
+ },
+ "PDP-8": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "System/370": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "DLX": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "DEC PRISM": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "MIPS-X": {
+  "score": 1.22,
+  "confidence": 0.4
+ },
+ "NS320xx": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "S+core": {
+  "score": 1.58,
+  "confidence": 0.2
+ },
+ "Nios II": {
+  "score": 0.71,
+  "confidence": 0.75
+ },
+ "Unicore": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Burroughs B6x00-7x00": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Unisys 2200 Series": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Elbrus 2000": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PDP-5": {
+  "score": 0.66,
+  "confidence": 0.7
  }
 }

@@ -1,0 +1,12 @@
+{
+ "id": "riscv-extension",
+ "stages": {},
+ "gates": {
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "47/60 -> 47/60 probe answers playable; misses: I, L, J, T, P, Zkb, Zcmop, Zvkb, Svadu, Smcntrpmf, Ssccptr, Smrnmi"
+  }
+ },
+ "warnings": []
+}

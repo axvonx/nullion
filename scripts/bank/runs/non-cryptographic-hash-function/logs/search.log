@@ -1,0 +1,7 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py non-cryptographic-hash-function  [0s, exit 0]
+non-cryptographic-hash-function: 84 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py non-cryptographic-hash-function  [0s, exit 0]
+non-cryptographic-hash-function: SMHasher 64/84, Wikipedia 28/84
+

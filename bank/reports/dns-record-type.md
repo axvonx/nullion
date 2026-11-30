@@ -164,3 +164,16 @@ Bit Flip:
 | links | done | 24 |
 | precision | done | 25 |
 | report | running |  |
+
+## Re-source report
+
+2026-11-30 08:43 UTC, scripts/bank/resource.py (pipeline v1, 4ac4f77+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 68 -> 68 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 62): 50 -> 50 playable. Still missed (no source names them; add by hand if they belong): A6, MD, MF, MR, MB, MG, MINFO, NULL, NB, NBSTAT, NXT, TA.
+- Precision on added answers: nothing added.
+- Sources added to the plan: refs/wikipedia-lists/List_of_DNS_record_types.links.txt; scope Main sources written: List of DNS record types, rthalley/dnspython/dns/rdtypes/IN, rthalley/dnspython/dns/rdtypes/ANY.
+- Cost: 5 calls, 20,734 tokens in, 24,877 out; 116 s wall (scope 17s, memory 62s, sources 5s, pipeline 17s, names 16s).
+
+### Added, by tier
+

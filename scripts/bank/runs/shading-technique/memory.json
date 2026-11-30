@@ -1,0 +1,496 @@
+{
+ "subkinds": [
+  {
+   "name": "per-vertex and per-pixel shading models",
+   "answers": [
+    {
+     "name": "flat shading",
+     "aliases": [
+      "Flat shading",
+      "flat-shading",
+      "Flat"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Phong shading",
+     "aliases": [
+      "Phong interpolation",
+      "Phong"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Gouraud shading",
+     "aliases": [
+      "Gouraud",
+      "Goraud shading"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Shading",
+     "why": "shading articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics lighting",
+     "why": "lighting models"
+    }
+   ]
+  },
+  {
+   "name": "analytic reflectance models",
+   "answers": [
+    {
+     "name": "Blinn-Phong",
+     "aliases": [
+      "Blinn Phong",
+      "Blinn-Phong shading",
+      "Blinn"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lambertian reflectance",
+     "aliases": [
+      "Lambert shading",
+      "Lambertian shading",
+      "Lambert"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cook-Torrance",
+     "aliases": [
+      "Cook Torrance",
+      "Cook-Torrance model"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ward model",
+     "aliases": [
+      "Ward anisotropic model",
+      "Ward"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Oren-Nayar",
+     "aliases": [
+      "Oren Nayar",
+      "Oren-Nayar model"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Minnaert shading",
+     "aliases": [
+      "Minnaert",
+      "Minnaert model"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lommel-Seeliger",
+     "aliases": [
+      "Lommel Seeliger",
+      "Lommel-Seeliger model"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ashikhmin-Shirley",
+     "aliases": [
+      "Ashikhmin Shirley",
+      "Ashikhmin-Shirley model"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics lighting",
+     "why": "reflectance and lighting models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Shading",
+     "why": "shading models"
+    }
+   ]
+  },
+  {
+   "name": "stylised and physically based models",
+   "answers": [
+    {
+     "name": "cel shading",
+     "aliases": [
+      "toon shading",
+      "Toon shading"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "physically based rendering",
+     "aliases": [
+      "PBR",
+      "physically based shading"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "non-photorealistic rendering",
+     "aliases": [
+      "NPR",
+      "non photorealistic rendering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gooch shading",
+     "aliases": [
+      "Gooch model",
+      "Gooch lighting"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-photorealistic rendering",
+     "why": "stylised rendering methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics lighting",
+     "why": "lighting models"
+    }
+   ]
+  },
+  {
+   "name": "surface detail and shadowing",
+   "answers": [
+    {
+     "name": "normal mapping",
+     "aliases": [
+      "normal map",
+      "Normal mapping"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bump mapping",
+     "aliases": [
+      "bump map",
+      "Bump mapping"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "parallax mapping",
+     "aliases": [
+      "Parallax map",
+      "parallax map"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "shadow mapping",
+     "aliases": [
+      "shadow map",
+      "Shadow mapping"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "displacement mapping",
+     "aliases": [
+      "displacement map",
+      "Displacement mapping"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cascaded shadow maps",
+     "aliases": [
+      "CSM",
+      "cascaded shadows"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "shadow volumes",
+     "aliases": [
+      "stencil shadows",
+      "shadow volume"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "parallax occlusion mapping",
+     "aliases": [
+      "POM",
+      "parallax occlusion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "relief mapping",
+     "aliases": [
+      "Relief map",
+      "relief map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "variance shadow maps",
+     "aliases": [
+      "VSM",
+      "variance shadow map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "percentage-closer filtering",
+     "aliases": [
+      "PCF",
+      "percentage closer filtering"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Texture mapping",
+     "why": "surface detail methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics algorithms",
+     "why": "general graphics algorithms"
+    }
+   ]
+  },
+  {
+   "name": "light transport and environment lighting",
+   "answers": [
+    {
+     "name": "ray tracing",
+     "aliases": [
+      "Raytracing",
+      "ray-tracing"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ambient occlusion",
+     "aliases": [
+      "ambient-occlusion",
+      "Ambient occlusion mapping"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "subsurface scattering",
+     "aliases": [
+      "SSS",
+      "subsurface light transport"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "path tracing",
+     "aliases": [
+      "path-tracing",
+      "Pathtracing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "radiosity",
+     "aliases": [
+      "radiosity method",
+      "Radiosity rendering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "screen-space ambient occlusion",
+     "aliases": [
+      "SSAO",
+      "screen space ambient occlusion"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "image-based lighting",
+     "aliases": [
+      "IBL",
+      "image based lighting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "lightmapping",
+     "aliases": [
+      "light mapping",
+      "Lightmaps"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "spherical harmonic lighting",
+     "aliases": [
+      "spherical harmonics lighting",
+      "SH lighting"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "precomputed radiance transfer",
+     "aliases": [
+      "PRT",
+      "precomputed radiance transfer lighting"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "photon mapping",
+     "aliases": [
+      "photon map",
+      "photon mapping GI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "voxel cone tracing",
+     "aliases": [
+      "VCT",
+      "voxel cone tracing GI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "light propagation volumes",
+     "aliases": [
+      "LPV",
+      "light propagation volume"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "instant radiosity",
+     "aliases": [
+      "virtual point lights",
+      "instant radiosity method"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Metropolis light transport",
+     "aliases": [
+      "MLT",
+      "Metropolis transport"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Global illumination algorithms",
+     "why": "global illumination methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Ray tracing (graphics)",
+     "why": "ray-based lighting methods"
+    }
+   ]
+  },
+  {
+   "name": "pipeline and visibility schemes for shading",
+   "answers": [
+    {
+     "name": "deferred shading",
+     "aliases": [
+      "deferred rendering",
+      "Deferred rendering"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "forward shading",
+     "aliases": [
+      "forward rendering",
+      "Forward rendering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "forward+ shading",
+     "aliases": [
+      "Forward plus",
+      "forward+ rendering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "deferred lighting",
+     "aliases": [
+      "deferred light",
+      "Deferred light"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "clustered shading",
+     "aliases": [
+      "clustered forward shading",
+      "clustered deferred shading"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tiled deferred shading",
+     "aliases": [
+      "tile-based deferred shading",
+      "tiled deferred rendering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "light pre-pass",
+     "aliases": [
+      "light prepass",
+      "light pre-pass rendering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "visibility buffer",
+     "aliases": [
+      "visibility buffering",
+      "V-buffer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Rendering (computer graphics)",
+     "why": "rendering pipeline schemes"
+    }
+   ]
+  }
+ ]
+}

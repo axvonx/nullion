@@ -1,0 +1,473 @@
+[
+ {
+  "name": "Deployment",
+  "aliases": [
+   "deploy",
+   "deployments"
+  ],
+  "sub_kind": "workloads",
+  "depth": "common"
+ },
+ {
+  "name": "Job",
+  "aliases": [
+   "jobs"
+  ],
+  "sub_kind": "workloads",
+  "depth": "common"
+ },
+ {
+  "name": "StatefulSet",
+  "aliases": [
+   "stateful set",
+   "sts"
+  ],
+  "sub_kind": "workloads",
+  "depth": "common"
+ },
+ {
+  "name": "DaemonSet",
+  "aliases": [
+   "daemon set",
+   "ds"
+  ],
+  "sub_kind": "workloads",
+  "depth": "common"
+ },
+ {
+  "name": "ReplicaSet",
+  "aliases": [
+   "replica set",
+   "rs"
+  ],
+  "sub_kind": "workloads",
+  "depth": "common"
+ },
+ {
+  "name": "CronJob",
+  "aliases": [
+   "cron job",
+   "cronjobs"
+  ],
+  "sub_kind": "workloads",
+  "depth": "common"
+ },
+ {
+  "name": "ControllerRevision",
+  "aliases": [
+   "controller revision"
+  ],
+  "sub_kind": "workloads",
+  "depth": "deep"
+ },
+ {
+  "name": "Pod",
+  "aliases": [
+   "pods"
+  ],
+  "sub_kind": "core objects",
+  "depth": "common"
+ },
+ {
+  "name": "Namespace",
+  "aliases": [
+   "ns",
+   "namespaces"
+  ],
+  "sub_kind": "core objects",
+  "depth": "common"
+ },
+ {
+  "name": "Node",
+  "aliases": [
+   "nodes"
+  ],
+  "sub_kind": "core objects",
+  "depth": "common"
+ },
+ {
+  "name": "Service",
+  "aliases": [
+   "svc",
+   "services"
+  ],
+  "sub_kind": "core objects",
+  "depth": "common"
+ },
+ {
+  "name": "ConfigMap",
+  "aliases": [
+   "config map",
+   "cm"
+  ],
+  "sub_kind": "core objects",
+  "depth": "common"
+ },
+ {
+  "name": "Secret",
+  "aliases": [
+   "secrets"
+  ],
+  "sub_kind": "core objects",
+  "depth": "common"
+ },
+ {
+  "name": "PersistentVolume",
+  "aliases": [
+   "PV",
+   "pv",
+   "persistent volume"
+  ],
+  "sub_kind": "core objects",
+  "depth": "common"
+ },
+ {
+  "name": "PersistentVolumeClaim",
+  "aliases": [
+   "PVC",
+   "pvc",
+   "persistent volume claim"
+  ],
+  "sub_kind": "core objects",
+  "depth": "mid"
+ },
+ {
+  "name": "Event",
+  "aliases": [
+   "events"
+  ],
+  "sub_kind": "core objects",
+  "depth": "mid"
+ },
+ {
+  "name": "LimitRange",
+  "aliases": [
+   "limit range"
+  ],
+  "sub_kind": "core objects",
+  "depth": "mid"
+ },
+ {
+  "name": "ResourceQuota",
+  "aliases": [
+   "resource quota",
+   "quota"
+  ],
+  "sub_kind": "core objects",
+  "depth": "mid"
+ },
+ {
+  "name": "ReplicationController",
+  "aliases": [
+   "replication controller",
+   "rc"
+  ],
+  "sub_kind": "core objects",
+  "depth": "mid"
+ },
+ {
+  "name": "Endpoints",
+  "aliases": [
+   "endpoint"
+  ],
+  "sub_kind": "core objects",
+  "depth": "mid"
+ },
+ {
+  "name": "PodTemplate",
+  "aliases": [
+   "pod template"
+  ],
+  "sub_kind": "core objects",
+  "depth": "deep"
+ },
+ {
+  "name": "PodDisruptionBudget",
+  "aliases": [
+   "PDB",
+   "pdb",
+   "pod disruption budget"
+  ],
+  "sub_kind": "policy and flow control",
+  "depth": "mid"
+ },
+ {
+  "name": "FlowSchema",
+  "aliases": [
+   "flow schema"
+  ],
+  "sub_kind": "policy and flow control",
+  "depth": "deep"
+ },
+ {
+  "name": "PriorityLevelConfiguration",
+  "aliases": [
+   "priority level configuration",
+   "plc"
+  ],
+  "sub_kind": "policy and flow control",
+  "depth": "deep"
+ },
+ {
+  "name": "Ingress",
+  "aliases": [
+   "ingresses",
+   "ing"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "IngressClass",
+  "aliases": [
+   "ingress class"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "NetworkPolicy",
+  "aliases": [
+   "network policy",
+   "netpol"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "EndpointSlice",
+  "aliases": [
+   "endpoint slice",
+   "endpointslices"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "ServiceCIDR",
+  "aliases": [
+   "service cidr"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "IPAddress",
+  "aliases": [
+   "ip address"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "StorageClass",
+  "aliases": [
+   "storage class",
+   "sc"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "CSIDriver",
+  "aliases": [
+   "csi driver"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "VolumeAttachment",
+  "aliases": [
+   "volume attachment"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "CSINode",
+  "aliases": [
+   "csi node"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "CSIStorageCapacity",
+  "aliases": [
+   "csi storage capacity"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "VolumeAttributesClass",
+  "aliases": [
+   "volume attributes class"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "ServiceAccount",
+  "aliases": [
+   "service account",
+   "sa"
+  ],
+  "sub_kind": "access control",
+  "depth": "common"
+ },
+ {
+  "name": "Role",
+  "aliases": [
+   "roles"
+  ],
+  "sub_kind": "access control",
+  "depth": "mid"
+ },
+ {
+  "name": "ClusterRole",
+  "aliases": [
+   "cluster role"
+  ],
+  "sub_kind": "access control",
+  "depth": "mid"
+ },
+ {
+  "name": "RoleBinding",
+  "aliases": [
+   "role binding"
+  ],
+  "sub_kind": "access control",
+  "depth": "mid"
+ },
+ {
+  "name": "ClusterRoleBinding",
+  "aliases": [
+   "cluster role binding",
+   "crb"
+  ],
+  "sub_kind": "access control",
+  "depth": "mid"
+ },
+ {
+  "name": "HorizontalPodAutoscaler",
+  "aliases": [
+   "hpa",
+   "horizontal pod autoscaler"
+  ],
+  "sub_kind": "scaling and scheduling",
+  "depth": "mid"
+ },
+ {
+  "name": "PriorityClass",
+  "aliases": [
+   "priority class"
+  ],
+  "sub_kind": "scaling and scheduling",
+  "depth": "mid"
+ },
+ {
+  "name": "RuntimeClass",
+  "aliases": [
+   "runtime class"
+  ],
+  "sub_kind": "scaling and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "ResourceClaim",
+  "aliases": [
+   "resource claim"
+  ],
+  "sub_kind": "scaling and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "DeviceClass",
+  "aliases": [
+   "device class"
+  ],
+  "sub_kind": "scaling and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "ResourceSlice",
+  "aliases": [
+   "resource slice"
+  ],
+  "sub_kind": "scaling and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "Lease",
+  "aliases": [
+   "leases"
+  ],
+  "sub_kind": "cluster plumbing",
+  "depth": "deep"
+ },
+ {
+  "name": "CertificateSigningRequest",
+  "aliases": [
+   "CSR",
+   "csr",
+   "certificate signing request"
+  ],
+  "sub_kind": "cluster plumbing",
+  "depth": "deep"
+ },
+ {
+  "name": "MutatingWebhookConfiguration",
+  "aliases": [
+   "mutating webhook configuration",
+   "mwc"
+  ],
+  "sub_kind": "cluster plumbing",
+  "depth": "deep"
+ },
+ {
+  "name": "ValidatingWebhookConfiguration",
+  "aliases": [
+   "validating webhook configuration",
+   "vwc"
+  ],
+  "sub_kind": "cluster plumbing",
+  "depth": "mid"
+ },
+ {
+  "name": "ValidatingAdmissionPolicy",
+  "aliases": [
+   "validating admission policy",
+   "vap"
+  ],
+  "sub_kind": "cluster plumbing",
+  "depth": "mid"
+ },
+ {
+  "name": "ValidatingAdmissionPolicyBinding",
+  "aliases": [
+   "validating admission policy binding"
+  ],
+  "sub_kind": "cluster plumbing",
+  "depth": "deep"
+ },
+ {
+  "name": "APIService",
+  "aliases": [
+   "api service"
+  ],
+  "sub_kind": "cluster plumbing",
+  "depth": "deep"
+ },
+ {
+  "name": "CustomResourceDefinition",
+  "aliases": [
+   "CRD",
+   "crd",
+   "custom resource definition"
+  ],
+  "sub_kind": "cluster plumbing",
+  "depth": "mid"
+ }
+]

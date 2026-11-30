@@ -1,351 +1,310 @@
 {
  "instruction-set-architecture": [
   {
-   "name": "AArch64",
+   "name": "6800",
    "aliases": [
-    "ARM64"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "ARC",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ARM",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "AVR",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "C-SKY",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Qualcomm Hexagon",
-   "aliases": [
-    "Hexagon",
-    "QDSP6"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Lanai",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LoongArch",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Motorola 68000",
-   "aliases": [
-    "M68k",
-    "68k"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "MSP430",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "MIPS",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "PowerPC",
-   "aliases": [
-    "ppc",
-    "POWER",
-    "rs6000"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "RISC-V",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "SPARC",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "z/Architecture",
-   "aliases": [
-    "SystemZ",
-    "s390x",
-    "s390"
+    "Motorola 6800"
    ],
    "judge": "leak"
   },
   {
-   "name": "x86",
+   "name": "6809",
    "aliases": [
-    "i386",
-    "IA-32",
-    "x86-64"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "XMOS XCore",
-   "aliases": [
-    "XCore"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Xtensa",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "DEC Alpha",
-   "aliases": [
-    "Alpha"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Blackfin",
-   "aliases": [
-    "bfin"
+    "Motorola 6809"
    ],
    "judge": "race"
   },
   {
-   "name": "TI C6000",
-   "aliases": [
-    "C6x",
-    "TMS320C6x"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CRIS",
+   "name": "8080",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Adapteva Epiphany",
-   "aliases": [
-    "Epiphany"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Fujitsu FR30",
-   "aliases": [
-    "FR30"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Fujitsu FR-V",
-   "aliases": [
-    "FR-V"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FT32",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AMD GCN",
-   "aliases": [
-    "GCN",
-    "AMDGPU"
-   ],
    "judge": "leak"
   },
   {
-   "name": "Hitachi H8",
+   "name": "AVR32",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PDP-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/370",
    "aliases": [
-    "H8/300",
-    "h8300"
+    "IBM System/370"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Motorola 88000",
+   "aliases": [
+    "88000"
    ],
    "judge": "race"
   },
   {
-   "name": "IA-64",
-   "aliases": [
-    "Itanium"
-   ],
-   "pin": "womm"
-  },
-  {
-   "name": "Vitesse IQ2000",
-   "aliases": [
-    "IQ2000"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LatticeMico32",
-   "aliases": [
-    "LM32"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Mitsubishi M32R",
-   "aliases": [
-    "M32R"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Motorola M·CORE",
-   "aliases": [
-    "MCore",
-    "M·CORE"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MicroBlaze",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "MMIX",
-   "aliases": [],
-   "pin": "bitflip"
-  },
-  {
-   "name": "Matsushita MN10300",
-   "aliases": [
-    "MN10300"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Moxie",
+   "name": "DLX",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Andes NDS32",
-   "aliases": [
-    "NDS32"
-   ],
+   "name": "DEC PRISM",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "OpenRISC",
+   "name": "Clipper",
    "aliases": [
-    "or1k"
+    "Clipper architecture"
    ],
    "judge": "race"
   },
   {
-   "name": "PA-RISC",
+   "name": "TRIPS architecture",
    "aliases": [
-    "HPPA"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "PDP-11",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "TI PRU",
-   "aliases": [
-    "PRU"
+    "TRIPS"
    ],
    "judge": "race"
   },
   {
-   "name": "Renesas RL78",
-   "aliases": [
-    "RL78"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Renesas RX",
+   "name": "MIPS-X",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "SuperH",
-   "aliases": [
-    "sh4"
-   ],
-   "judge": "leak"
+   "name": "Transputer",
+   "aliases": [],
+   "judge": "race"
   },
   {
-   "name": "Sanyo Xstormy16",
+   "name": "Intel iAPX 432",
    "aliases": [
-    "Xstormy16",
-    "stormy16"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NEC V850",
-   "aliases": [
-    "V850"
+    "iAPX 432"
    ],
    "judge": "race"
   },
   {
-   "name": "VAX",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Visium",
+   "name": "NS320xx",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Infineon TriCore",
-   "aliases": [
-    "TriCore"
-   ],
+   "name": "S+core",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESi-RISC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TMS320",
+   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "NEC Vector Engine",
+   "name": "Nios II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unicore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Burroughs B6x00-7x00",
    "aliases": [
-    "SX-Aurora",
-    "SX-Aurora VE"
+    "Burroughs B6x00-7x00 instruction set"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "eBPF",
+   "name": "Unisys 2200 Series",
    "aliases": [
-    "BPF"
+    "Unisys 2200 Series system architecture",
+    "Unisys 2200"
    ],
-   "judge": "leak"
+   "judge": "heisenbug"
   },
   {
-   "name": "PTX",
+   "name": "Elbrus 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Nova",
    "aliases": [
-    "NVPTX"
+    "Data General Nova"
    ],
-   "judge": "leak"
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PDP-5",
+   "aliases": [],
+   "judge": "heisenbug"
   }
  ],
+ "_samename": {
+  "folded": {
+   "Renesas RX": [
+    "RX",
+    "RX microcontroller family"
+   ],
+   "NEC Vector Engine": [
+    "VE"
+   ],
+   "CRIS": [
+    "ETRAX CRIS"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "ARM",
+    "b": "Clipper",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ARM",
+    "b": "TRIPS architecture",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Motorola 68000",
+    "b": "6800",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Motorola 68000",
+    "b": "6809",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIPS",
+    "b": "Clipper",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIPS",
+    "b": "TRIPS architecture",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIPS",
+    "b": "MIPS-X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PDP-11",
+    "b": "Clipper",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PDP-11",
+    "b": "TRIPS architecture",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "z/Architecture",
+    "b": "System/370",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "z/Architecture",
+    "b": "Clipper",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "z/Architecture",
+    "b": "TRIPS architecture",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Renesas RX",
+    "b": "RX",
+    "score": 1.86,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "TI C6000",
+    "b": "TMS320",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Motorola M·CORE",
+    "b": "S+core",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NEC Vector Engine",
+    "b": "VE",
+    "score": 1.83,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "CRIS",
+    "b": "ETRAX CRIS",
+    "score": 1.61,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "6800",
+    "b": "Motorola 88000",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "6809",
+    "b": "Motorola 88000",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clipper",
+    "b": "TRIPS architecture",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "instruction-set-architecture": [
    "instruction set",

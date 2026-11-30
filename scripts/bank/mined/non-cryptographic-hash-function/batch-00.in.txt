@@ -1,0 +1,299 @@
+## source: rurban/smhasher/ (file names)
+.appveyor
+.cirrus
+.travis
+AvalancheTest
+Bitslice
+Bitvec
+CMakeARM64Cross
+CMakeARMCross
+CMakeLists
+CMakeMINGW64Cross
+CONTRIBUTING
+ChainHash
+CityTest
+DifferentialTest
+Dockerfile
+FarmTest
+HashMapTest
+Hashes
+KeysetTest
+LICENSE
+PMP_Multilinear_64
+PMP_Multilinear_64_out_32
+PMP_Multilinear_common
+PMP_Multilinear_common_naive
+PMP_Multilinear_naive
+PMP_Multilinear_naive_64
+PMP_Multilinear_test
+PMP_Multilinear_test_naive
+PMP_Multilinear_test_speed_alt
+Platform
+README
+Random
+SHA-Intrinsics
+SpeedTest
+SpookyTest
+SpookyTestV2
+Stats
+Types
+build
+build-msys2
+build32
+byte_order
+checkdoctests
+crc32-generated-constants
+crc32-pclmul_asm
+crc32_hw1
+crccombine
+crcspeed
+debug
+extra
+falkhash-elf64
+falkhash-macho64
+farmhash-c-test
+fhtw-elf64
+fhtw-macho64
+fixupdocspeeds
+fixupdoctests
+hash-garage
+lanehash_aes_constants
+lanehash_aes_ttables
+lanehash_constants
+log
+main
+opt_cmetrohash
+opt_cmetrohash64_1
+os_dependent_stuff
+rainbow_test
+rainstorm_test
+rijndael-alg-fst
+sanity
+siphash_impl
+siphash_sse2
+siphash_ssse3
+size
+speed
+speedall
+split
+sse2neon
+start-bench
+stop-bench
+test32
+testall
+testextra
+testgood-but-poor
+testhashmaps
+testpar
+testpar-good
+testpar1
+testpar2
+testpoor-but-good
+testquality
+testseeds
+testspeed
+testspeed-air
+testspeed-epyc
+testspeed-i7
+testspeed-intel
+testspeed-phone
+testspeed-ryzen3
+testspeed-ryzen5
+testspeed32
+tomcrypt
+tomcrypt_argchk
+tomcrypt_cfg
+tomcrypt_cipher
+tomcrypt_custom
+tomcrypt_hash
+tomcrypt_mac
+tomcrypt_macros
+tomcrypt_math
+tomcrypt_misc
+tomcrypt_pk
+tomcrypt_pkcs
+tomcrypt_prng
+ustd
+verifyall
+## source: Wikipedia Category:Hash functions (article titles)
+Argon2
+Ascon (cipher)
+BLAKE (hash function)
+Bcrypt
+Bitstate hashing
+Collision attack
+Computation of cyclic redundancy checks
+Crypt (C)
+Cryptographic hash function
+Cyclic redundancy check
+Elliptic curve only hash
+FORK-256
+Fast syndrome-based hash
+Fowler–Noll–Vo hash function
+GOST (hash function)
+Gimli (cipher)
+Grøstl
+HAIFA construction
+HAS-160
+HAS-V
+HAVAL
+Hash calendar
+Hash filter
+Hash function
+Hash function security summary
+Hash list
+Identicon
+JH (hash function)
+Jenkins hash function
+K-independent hashing
+Kupyna
+LSH (hash function)
+MASH-1
+MD2 (hash function)
+MD4
+MD6
+MDC-2
+Mask generation function
+Mathematics of cyclic redundancy checks
+Merkle tree
+Merkle–Damgård construction
+Message Authenticator Algorithm
+MinHash
+N-hash
+NIST hash function competition
+Non-cryptographic hash function
+One-way compression function
+PJW hash function
+Panama (cryptography)
+Perfect hash function
+Puzzle friendliness
+Quantum fingerprinting
+Quark (hash function)
+RadioGatún
+Rainbow table
+Random oracle
+SANDstorm hash
+SHA-2
+SM3 (hash function)
+SMASH (hash)
+SWIFFT
+Scrypt
+Security of cryptographic hash functions
+Shabal
+SimHash
+Skein (hash function)
+Snefru
+Sponge function
+Ssdeep
+Streebog
+Tiger (hash function)
+Toeplitz Hash Algorithm
+UUHash
+Universal hashing
+Universal one-way hash function
+VEST
+Very smooth hash
+Whirlpool (hash function)
+Yescrypt
+## source: Wikipedia Category:Checksum algorithms (article titles)
+BLAKE (hash function)
+BSD checksum
+Bookland
+Checksum
+Cksum
+Computation of cyclic redundancy checks
+Cyclic redundancy check
+Damm algorithm
+David Whitaker (publisher)
+Gordon Foster
+ISBN
+ISBNdb.com
+ISO 6346
+ISO/IEC 7064
+ISSN
+International Bank Account Number
+International Mobile Equipment Identity
+International Standard Music Number
+Luhn algorithm
+Luhn mod N algorithm
+Mathematics of cyclic redundancy checks
+Message Authenticator Algorithm
+SHA-2
+SM3 (hash function)
+SYSV checksum
+Simple file verification
+Universal Product Code
+Verhoeff algorithm
+WHSmith
+## source: refs/wikipedia-lists/List_of_hash_functions.links.txt (registry lines)
+BLAKE (hash function)
+BLAKE3
+BSD checksum
+Binary operation
+CRC-16
+CRC-8
+Checksum
+Cksum
+Comparison of cryptographic hash functions
+Cryptographic hash function
+Cyclic redundancy check
+Daniel J. Bernstein
+Doi (identifier)
+Eli Biham
+Elliptic curve only hash
+Extendable-output function
+Fast syndrome-based hash
+Fowler–Noll–Vo hash function
+GAWK
+GOST (hash function)
+GitHub
+Grøstl
+HAS-160
+HAVAL
+HMAC
+Hash function security summary
+IPv4 header checksum
+ISBN (identifier)
+JH (hash function)
+Jenkins hash function
+LSH (hash function)
+Longitudinal redundancy check
+Luhn algorithm
+MD2 (hash function)
+MD4
+MD6
+Merkle tree
+Merkle–Damgård construction
+Message authentication code
+NIST hash function competition
+NLFSR
+Non-cryptographic hash function
+One-key MAC
+OpenSubtitles
+Orr Dunkelman
+PJW hash function
+PMAC (cryptography)
+Perceptual hashing
+Poly1305-AES
+Pseudorandom function family
+Quasigroup
+Rabin fingerprint
+RadioGatún
+S2CID (identifier)
+SHA-2
+SWIFFT
+SYSV checksum
+Secure Hash Algorithms
+Skein (hash function)
+Snefru
+Spectral Hash
+Sponge function
+Streebog
+Tiger (hash function)
+UMAC (cryptography)
+Universal hashing
+Universal one-way hash function
+Verhoeff algorithm
+Wayback Machine
+Whirlpool (hash function)
+Xorshift

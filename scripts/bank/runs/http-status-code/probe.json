@@ -1,0 +1,526 @@
+[
+ {
+  "name": "100 Continue",
+  "aliases": [
+   "100",
+   "Continue"
+  ],
+  "sub_kind": "informational",
+  "depth": "common"
+ },
+ {
+  "name": "101 Switching Protocols",
+  "aliases": [
+   "101",
+   "Switching Protocols"
+  ],
+  "sub_kind": "informational",
+  "depth": "common"
+ },
+ {
+  "name": "103 Early Hints",
+  "aliases": [
+   "103",
+   "Early Hints"
+  ],
+  "sub_kind": "informational",
+  "depth": "mid"
+ },
+ {
+  "name": "102 Processing",
+  "aliases": [
+   "102",
+   "Processing"
+  ],
+  "sub_kind": "informational",
+  "depth": "deep"
+ },
+ {
+  "name": "200 OK",
+  "aliases": [
+   "200",
+   "HTTP 200"
+  ],
+  "sub_kind": "success",
+  "depth": "common"
+ },
+ {
+  "name": "201 Created",
+  "aliases": [
+   "201",
+   "Created"
+  ],
+  "sub_kind": "success",
+  "depth": "common"
+ },
+ {
+  "name": "204 No Content",
+  "aliases": [
+   "204",
+   "No Content"
+  ],
+  "sub_kind": "success",
+  "depth": "common"
+ },
+ {
+  "name": "202 Accepted",
+  "aliases": [
+   "202",
+   "Accepted"
+  ],
+  "sub_kind": "success",
+  "depth": "mid"
+ },
+ {
+  "name": "205 Reset Content",
+  "aliases": [
+   "205",
+   "Reset Content"
+  ],
+  "sub_kind": "success",
+  "depth": "mid"
+ },
+ {
+  "name": "206 Partial Content",
+  "aliases": [
+   "206",
+   "Partial Content"
+  ],
+  "sub_kind": "success",
+  "depth": "mid"
+ },
+ {
+  "name": "207 Multi-Status",
+  "aliases": [
+   "207",
+   "Multi-Status",
+   "Multistatus"
+  ],
+  "sub_kind": "success",
+  "depth": "mid"
+ },
+ {
+  "name": "203 Non-Authoritative Information",
+  "aliases": [
+   "203",
+   "Non-Authoritative"
+  ],
+  "sub_kind": "success",
+  "depth": "deep"
+ },
+ {
+  "name": "208 Already Reported",
+  "aliases": [
+   "208",
+   "Already Reported"
+  ],
+  "sub_kind": "success",
+  "depth": "deep"
+ },
+ {
+  "name": "226 IM Used",
+  "aliases": [
+   "226",
+   "IM Used"
+  ],
+  "sub_kind": "success",
+  "depth": "deep"
+ },
+ {
+  "name": "301 Moved Permanently",
+  "aliases": [
+   "301",
+   "Moved Permanently"
+  ],
+  "sub_kind": "redirection",
+  "depth": "common"
+ },
+ {
+  "name": "302 Found",
+  "aliases": [
+   "302",
+   "Found"
+  ],
+  "sub_kind": "redirection",
+  "depth": "common"
+ },
+ {
+  "name": "304 Not Modified",
+  "aliases": [
+   "304",
+   "Not Modified"
+  ],
+  "sub_kind": "redirection",
+  "depth": "common"
+ },
+ {
+  "name": "300 Multiple Choices",
+  "aliases": [
+   "300",
+   "Multiple Choices"
+  ],
+  "sub_kind": "redirection",
+  "depth": "mid"
+ },
+ {
+  "name": "303 See Other",
+  "aliases": [
+   "303",
+   "See Other"
+  ],
+  "sub_kind": "redirection",
+  "depth": "mid"
+ },
+ {
+  "name": "307 Temporary Redirect",
+  "aliases": [
+   "307",
+   "Temporary Redirect"
+  ],
+  "sub_kind": "redirection",
+  "depth": "mid"
+ },
+ {
+  "name": "308 Permanent Redirect",
+  "aliases": [
+   "308",
+   "Permanent Redirect"
+  ],
+  "sub_kind": "redirection",
+  "depth": "mid"
+ },
+ {
+  "name": "305 Use Proxy",
+  "aliases": [
+   "305",
+   "Use Proxy"
+  ],
+  "sub_kind": "redirection",
+  "depth": "deep"
+ },
+ {
+  "name": "404 Not Found",
+  "aliases": [
+   "404",
+   "Not Found"
+  ],
+  "sub_kind": "client error",
+  "depth": "common"
+ },
+ {
+  "name": "400 Bad Request",
+  "aliases": [
+   "400",
+   "Bad Request"
+  ],
+  "sub_kind": "client error",
+  "depth": "common"
+ },
+ {
+  "name": "401 Unauthorized",
+  "aliases": [
+   "401",
+   "Unauthorized"
+  ],
+  "sub_kind": "client error",
+  "depth": "common"
+ },
+ {
+  "name": "403 Forbidden",
+  "aliases": [
+   "403",
+   "Forbidden"
+  ],
+  "sub_kind": "client error",
+  "depth": "common"
+ },
+ {
+  "name": "429 Too Many Requests",
+  "aliases": [
+   "429",
+   "Too Many Requests"
+  ],
+  "sub_kind": "client error",
+  "depth": "common"
+ },
+ {
+  "name": "405 Method Not Allowed",
+  "aliases": [
+   "405",
+   "Method Not Allowed"
+  ],
+  "sub_kind": "client error",
+  "depth": "mid"
+ },
+ {
+  "name": "408 Request Timeout",
+  "aliases": [
+   "408",
+   "Request Timeout"
+  ],
+  "sub_kind": "client error",
+  "depth": "mid"
+ },
+ {
+  "name": "409 Conflict",
+  "aliases": [
+   "409",
+   "Conflict"
+  ],
+  "sub_kind": "client error",
+  "depth": "mid"
+ },
+ {
+  "name": "410 Gone",
+  "aliases": [
+   "410",
+   "Gone"
+  ],
+  "sub_kind": "client error",
+  "depth": "mid"
+ },
+ {
+  "name": "412 Precondition Failed",
+  "aliases": [
+   "412",
+   "Precondition Failed"
+  ],
+  "sub_kind": "client error",
+  "depth": "mid"
+ },
+ {
+  "name": "415 Unsupported Media Type",
+  "aliases": [
+   "415",
+   "Unsupported Media Type"
+  ],
+  "sub_kind": "client error",
+  "depth": "mid"
+ },
+ {
+  "name": "418 I'm a Teapot",
+  "aliases": [
+   "418",
+   "I'm a teapot",
+   "Teapot"
+  ],
+  "sub_kind": "client error",
+  "depth": "mid"
+ },
+ {
+  "name": "422 Unprocessable Content",
+  "aliases": [
+   "422",
+   "Unprocessable Entity"
+  ],
+  "sub_kind": "client error",
+  "depth": "mid"
+ },
+ {
+  "name": "402 Payment Required",
+  "aliases": [
+   "402",
+   "Payment Required"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "406 Not Acceptable",
+  "aliases": [
+   "406",
+   "Not Acceptable"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "407 Proxy Authentication Required",
+  "aliases": [
+   "407",
+   "Proxy Authentication Required"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "413 Content Too Large",
+  "aliases": [
+   "413",
+   "Payload Too Large"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "414 URI Too Long",
+  "aliases": [
+   "414",
+   "URI Too Long"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "421 Misdirected Request",
+  "aliases": [
+   "421",
+   "Misdirected Request"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "423 Locked",
+  "aliases": [
+   "423",
+   "Locked"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "424 Failed Dependency",
+  "aliases": [
+   "424",
+   "Failed Dependency"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "425 Too Early",
+  "aliases": [
+   "425",
+   "Too Early"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "428 Precondition Required",
+  "aliases": [
+   "428",
+   "Precondition Required"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "431 Request Header Fields Too Large",
+  "aliases": [
+   "431",
+   "Request Header Fields Too Large"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "451 Unavailable For Legal Reasons",
+  "aliases": [
+   "451",
+   "Unavailable For Legal Reasons"
+  ],
+  "sub_kind": "client error",
+  "depth": "deep"
+ },
+ {
+  "name": "500 Internal Server Error",
+  "aliases": [
+   "500",
+   "Internal Server Error"
+  ],
+  "sub_kind": "server error",
+  "depth": "common"
+ },
+ {
+  "name": "502 Bad Gateway",
+  "aliases": [
+   "502",
+   "Bad Gateway"
+  ],
+  "sub_kind": "server error",
+  "depth": "common"
+ },
+ {
+  "name": "503 Service Unavailable",
+  "aliases": [
+   "503",
+   "Service Unavailable"
+  ],
+  "sub_kind": "server error",
+  "depth": "common"
+ },
+ {
+  "name": "504 Gateway Timeout",
+  "aliases": [
+   "504",
+   "Gateway Timeout"
+  ],
+  "sub_kind": "server error",
+  "depth": "common"
+ },
+ {
+  "name": "501 Not Implemented",
+  "aliases": [
+   "501",
+   "Not Implemented"
+  ],
+  "sub_kind": "server error",
+  "depth": "mid"
+ },
+ {
+  "name": "505 HTTP Version Not Supported",
+  "aliases": [
+   "505",
+   "HTTP Version Not Supported"
+  ],
+  "sub_kind": "server error",
+  "depth": "deep"
+ },
+ {
+  "name": "506 Variant Also Negotiates",
+  "aliases": [
+   "506",
+   "Variant Also Negotiates"
+  ],
+  "sub_kind": "server error",
+  "depth": "deep"
+ },
+ {
+  "name": "507 Insufficient Storage",
+  "aliases": [
+   "507",
+   "Insufficient Storage"
+  ],
+  "sub_kind": "server error",
+  "depth": "deep"
+ },
+ {
+  "name": "508 Loop Detected",
+  "aliases": [
+   "508",
+   "Loop Detected"
+  ],
+  "sub_kind": "server error",
+  "depth": "deep"
+ },
+ {
+  "name": "510 Not Extended",
+  "aliases": [
+   "510",
+   "Not Extended"
+  ],
+  "sub_kind": "server error",
+  "depth": "deep"
+ },
+ {
+  "name": "511 Network Authentication Required",
+  "aliases": [
+   "511",
+   "Network Authentication Required"
+  ],
+  "sub_kind": "server error",
+  "depth": "deep"
+ }
+]

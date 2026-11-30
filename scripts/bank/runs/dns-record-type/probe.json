@@ -1,0 +1,571 @@
+[
+ {
+  "name": "A",
+  "aliases": [
+   "A record",
+   "address record",
+   "IPv4 address record"
+  ],
+  "sub_kind": "address and alias",
+  "depth": "common"
+ },
+ {
+  "name": "CNAME",
+  "aliases": [
+   "CNAME record",
+   "canonical name",
+   "alias record"
+  ],
+  "sub_kind": "address and alias",
+  "depth": "common"
+ },
+ {
+  "name": "AAAA",
+  "aliases": [
+   "AAAA record",
+   "quad A",
+   "IPv6 address record"
+  ],
+  "sub_kind": "address and alias",
+  "depth": "common"
+ },
+ {
+  "name": "PTR",
+  "aliases": [
+   "PTR record",
+   "pointer record",
+   "reverse DNS record"
+  ],
+  "sub_kind": "address and alias",
+  "depth": "common"
+ },
+ {
+  "name": "DNAME",
+  "aliases": [
+   "DNAME record",
+   "delegation name"
+  ],
+  "sub_kind": "address and alias",
+  "depth": "deep"
+ },
+ {
+  "name": "A6",
+  "aliases": [
+   "A6 record",
+   "chained IPv6 address"
+  ],
+  "sub_kind": "address and alias",
+  "depth": "deep"
+ },
+ {
+  "name": "SOA",
+  "aliases": [
+   "SOA record",
+   "start of authority",
+   "start of authority record"
+  ],
+  "sub_kind": "zone and authority",
+  "depth": "common"
+ },
+ {
+  "name": "NS",
+  "aliases": [
+   "NS record",
+   "name server record",
+   "nameserver record"
+  ],
+  "sub_kind": "zone and authority",
+  "depth": "common"
+ },
+ {
+  "name": "ZONEMD",
+  "aliases": [
+   "ZONEMD record",
+   "zone message digest"
+  ],
+  "sub_kind": "zone and authority",
+  "depth": "mid"
+ },
+ {
+  "name": "RP",
+  "aliases": [
+   "RP record",
+   "responsible person"
+  ],
+  "sub_kind": "zone and authority",
+  "depth": "mid"
+ },
+ {
+  "name": "CSYNC",
+  "aliases": [
+   "CSYNC record",
+   "child-to-parent sync"
+  ],
+  "sub_kind": "zone and authority",
+  "depth": "mid"
+ },
+ {
+  "name": "MX",
+  "aliases": [
+   "MX record",
+   "mail exchanger",
+   "mail exchange record"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "TXT",
+  "aliases": [
+   "TXT record",
+   "text record"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "SPF",
+  "aliases": [
+   "SPF record",
+   "sender policy framework"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "KX",
+  "aliases": [
+   "KX record",
+   "key exchanger"
+  ],
+  "sub_kind": "mail",
+  "depth": "mid"
+ },
+ {
+  "name": "SRV",
+  "aliases": [
+   "SRV record",
+   "service record",
+   "service locator"
+  ],
+  "sub_kind": "service location",
+  "depth": "common"
+ },
+ {
+  "name": "NAPTR",
+  "aliases": [
+   "NAPTR record",
+   "naming authority pointer"
+  ],
+  "sub_kind": "service location",
+  "depth": "common"
+ },
+ {
+  "name": "HTTPS",
+  "aliases": [
+   "HTTPS record",
+   "HTTPS RR"
+  ],
+  "sub_kind": "service location",
+  "depth": "mid"
+ },
+ {
+  "name": "AFSDB",
+  "aliases": [
+   "AFSDB record",
+   "AFS database"
+  ],
+  "sub_kind": "service location",
+  "depth": "mid"
+ },
+ {
+  "name": "URI",
+  "aliases": [
+   "URI record",
+   "uniform resource identifier record"
+  ],
+  "sub_kind": "service location",
+  "depth": "deep"
+ },
+ {
+  "name": "SVCB",
+  "aliases": [
+   "SVCB record",
+   "service binding record",
+   "service binding"
+  ],
+  "sub_kind": "service location",
+  "depth": "deep"
+ },
+ {
+  "name": "DNSKEY",
+  "aliases": [
+   "DNSKEY record",
+   "DNS key record",
+   "DNS public key"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "common"
+ },
+ {
+  "name": "CAA",
+  "aliases": [
+   "CAA record",
+   "certification authority authorization"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "common"
+ },
+ {
+  "name": "DS",
+  "aliases": [
+   "DS record",
+   "delegation signer"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "common"
+ },
+ {
+  "name": "CDS",
+  "aliases": [
+   "CDS record",
+   "child DS"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "CDNSKEY",
+  "aliases": [
+   "CDNSKEY record",
+   "child DNSKEY"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "CERT",
+  "aliases": [
+   "CERT record",
+   "certificate record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "KEY",
+  "aliases": [
+   "KEY record",
+   "DNS KEY record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "NSEC3PARAM",
+  "aliases": [
+   "NSEC3PARAM record",
+   "NSEC3 parameters"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "HIP",
+  "aliases": [
+   "HIP record",
+   "host identity protocol record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "IPSECKEY",
+  "aliases": [
+   "IPSECKEY record",
+   "IPsec key record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "SMIMEA",
+  "aliases": [
+   "SMIMEA record",
+   "S/MIME certificate association"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "OPENPGPKEY",
+  "aliases": [
+   "OPENPGPKEY record",
+   "OpenPGP key record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "RRSIG",
+  "aliases": [
+   "RRSIG record",
+   "resource record signature"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "NSEC",
+  "aliases": [
+   "NSEC record",
+   "next secure record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "NSEC3",
+  "aliases": [
+   "NSEC3 record",
+   "hashed next secure record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "TLSA",
+  "aliases": [
+   "TLSA record",
+   "DANE record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "SSHFP",
+  "aliases": [
+   "SSHFP record",
+   "SSH fingerprint record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "SIG",
+  "aliases": [
+   "SIG record",
+   "signature record"
+  ],
+  "sub_kind": "security and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "HINFO",
+  "aliases": [
+   "HINFO record",
+   "host info",
+   "host information"
+  ],
+  "sub_kind": "host, location and network address",
+  "depth": "mid"
+ },
+ {
+  "name": "LOC",
+  "aliases": [
+   "LOC record",
+   "location record"
+  ],
+  "sub_kind": "host, location and network address",
+  "depth": "mid"
+ },
+ {
+  "name": "EUI48",
+  "aliases": [
+   "EUI48 record",
+   "EUI-48 address"
+  ],
+  "sub_kind": "host, location and network address",
+  "depth": "mid"
+ },
+ {
+  "name": "EUI64",
+  "aliases": [
+   "EUI64 record",
+   "EUI-64 address"
+  ],
+  "sub_kind": "host, location and network address",
+  "depth": "mid"
+ },
+ {
+  "name": "DHCID",
+  "aliases": [
+   "DHCID record",
+   "DHCP identifier"
+  ],
+  "sub_kind": "host, location and network address",
+  "depth": "mid"
+ },
+ {
+  "name": "X25",
+  "aliases": [
+   "X25 record",
+   "X.25 address"
+  ],
+  "sub_kind": "host, location and network address",
+  "depth": "deep"
+ },
+ {
+  "name": "ISDN",
+  "aliases": [
+   "ISDN record",
+   "ISDN address"
+  ],
+  "sub_kind": "host, location and network address",
+  "depth": "deep"
+ },
+ {
+  "name": "GPOS",
+  "aliases": [
+   "GPOS record",
+   "geographical position"
+  ],
+  "sub_kind": "host, location and network address",
+  "depth": "deep"
+ },
+ {
+  "name": "NSAP",
+  "aliases": [
+   "NSAP record",
+   "network service access point"
+  ],
+  "sub_kind": "host, location and network address",
+  "depth": "deep"
+ },
+ {
+  "name": "MD",
+  "aliases": [
+   "MD record",
+   "mail destination"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "MF",
+  "aliases": [
+   "MF record",
+   "mail forwarder"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "MR",
+  "aliases": [
+   "MR record",
+   "mail rename"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "MB",
+  "aliases": [
+   "MB record",
+   "mailbox record"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "MG",
+  "aliases": [
+   "MG record",
+   "mail group"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "MINFO",
+  "aliases": [
+   "MINFO record",
+   "mailbox information"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "WKS",
+  "aliases": [
+   "WKS record",
+   "well known services"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "NULL",
+  "aliases": [
+   "NULL record",
+   "null RR"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "NB",
+  "aliases": [
+   "NB record",
+   "NetBIOS name record"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "NBSTAT",
+  "aliases": [
+   "NBSTAT record",
+   "NetBIOS node status"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "RT",
+  "aliases": [
+   "RT record",
+   "route through"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "NXT",
+  "aliases": [
+   "NXT record",
+   "next record"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "DLV",
+  "aliases": [
+   "DLV record",
+   "DNSSEC lookaside validation"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ },
+ {
+  "name": "TA",
+  "aliases": [
+   "TA record",
+   "trust anchor"
+  ],
+  "sub_kind": "obsolete and experimental",
+  "depth": "deep"
+ }
+]

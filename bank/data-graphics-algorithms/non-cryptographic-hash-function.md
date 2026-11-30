@@ -4,7 +4,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 
 ## Off-by-one
 - MD5 (auto)
-- CRC32 | crc32c | crc | crc32_hw (auto)
+- CRC32 | crc32c | crc | crc32_hw | Cyclic redundancy check (auto)
 
 ## Works on my machine
 - MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2
@@ -15,10 +15,13 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - Rabin-Karp rolling hash | rolling hash | polynomial rolling hash (auto)
 - xxHash | xxh3 | XXH64 | XXH32 (auto)
 - SHA-1 (auto)
-- FNV-1a | FNV | Fowler-Noll-Vo (auto)
+- FNV-1a | FNV | Fowler-Noll-Vo | Fowler–Noll–Vo hash function (auto)
 - djb2 | Bernstein hash (auto)
 - Adler-32 (auto)
 - SHA-256 (auto)
+- cksum (auto)
+- CRC-8 (auto)
+- CRC-16 (auto)
 
 ## Memory leak
 - SHA-3 (auto)
@@ -29,6 +32,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - SipHash | halfsiphash (auto)
 - HighwayHash (auto)
 - wyhash | wyhash32 | wyhash_condom (auto)
+- SimHash (auto)
 
 ## Heisenbug
 - Chaskey (auto)
@@ -68,10 +72,10 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - Buzhash (auto)
 - Zobrist hashing | Zobrist hash (auto)
 - Fletcher's checksum | Fletcher-16 | Fletcher-32 (auto)
-- PJW hash | ELF hash (auto)
+- PJW hash | ELF hash | PJW hash function (auto)
 - FxHash (auto)
 - SpookyHash | Spooky | SpookyV2 (auto)
-- lookup3 | Jenkins hash | one-at-a-time (auto)
+- lookup3 | Jenkins hash | one-at-a-time | Jenkins hash function (auto)
 - aHash (auto)
 - SeaHash (auto)
 - SuperFastHash (auto)
@@ -88,17 +92,17 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - FarmHash | farmhash-c (auto)
 - BLAKE2 | blake2b | blake2s (auto)
 - FNV-1 (auto)
+- Longitudinal redundancy check (auto)
+- BSD checksum (auto)
+- SYSV checksum (auto)
+- Toeplitz Hash Algorithm (auto)
+- Rabin fingerprint (auto)
 
 ## Bit Flip
 - MeowHash | meow_hash_x64_aesni
   note: Casey Muratori's AES-NI throughput monster designed to saturate memory bandwidth.
 
 ## Inbox
-- cksum (suggested: leak)
-- CRC-8 (suggested: leak)
-- CRC-16 (suggested: leak)
-- BSD checksum (suggested: race)
-- SYSV checksum (suggested: race)
 - Fletcher-4 (suggested: race)
 - BLAKE3 (suggested: npe)
 - MD6 (suggested: race)

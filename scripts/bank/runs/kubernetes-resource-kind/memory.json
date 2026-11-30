@@ -1,0 +1,578 @@
+{
+ "subkinds": [
+  {
+   "name": "workloads",
+   "answers": [
+    {
+     "name": "Deployment",
+     "aliases": [
+      "deploy",
+      "deployments"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Job",
+     "aliases": [
+      "jobs"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "StatefulSet",
+     "aliases": [
+      "stateful set",
+      "sts"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DaemonSet",
+     "aliases": [
+      "daemon set",
+      "ds"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ReplicaSet",
+     "aliases": [
+      "replica set",
+      "rs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CronJob",
+     "aliases": [
+      "cron job",
+      "cronjobs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ControllerRevision",
+     "aliases": [
+      "controller revision"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/apps",
+     "why": "apps group API reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/batch",
+     "why": "batch group API reference pages"
+    }
+   ]
+  },
+  {
+   "name": "core objects",
+   "answers": [
+    {
+     "name": "Pod",
+     "aliases": [
+      "pods"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Namespace",
+     "aliases": [
+      "ns",
+      "namespaces"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Node",
+     "aliases": [
+      "nodes"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Service",
+     "aliases": [
+      "svc",
+      "services"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ConfigMap",
+     "aliases": [
+      "config map",
+      "cm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Secret",
+     "aliases": [
+      "secrets"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PersistentVolume",
+     "aliases": [
+      "PV",
+      "pv",
+      "persistent volume"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PersistentVolumeClaim",
+     "aliases": [
+      "PVC",
+      "pvc",
+      "persistent volume claim"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Event",
+     "aliases": [
+      "events"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LimitRange",
+     "aliases": [
+      "limit range"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ResourceQuota",
+     "aliases": [
+      "resource quota",
+      "quota"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ReplicationController",
+     "aliases": [
+      "replication controller",
+      "rc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Endpoints",
+     "aliases": [
+      "endpoint"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PodTemplate",
+     "aliases": [
+      "pod template"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/core",
+     "why": "core v1 API reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/node",
+     "why": "node API reference pages"
+    }
+   ]
+  },
+  {
+   "name": "policy and flow control",
+   "answers": [
+    {
+     "name": "PodDisruptionBudget",
+     "aliases": [
+      "PDB",
+      "pdb",
+      "pod disruption budget"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FlowSchema",
+     "aliases": [
+      "flow schema"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PriorityLevelConfiguration",
+     "aliases": [
+      "priority level configuration",
+      "plc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/policy",
+     "why": "policy group API reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/flowcontrol",
+     "why": "flowcontrol API reference pages"
+    }
+   ]
+  },
+  {
+   "name": "networking",
+   "answers": [
+    {
+     "name": "Ingress",
+     "aliases": [
+      "ingresses",
+      "ing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IngressClass",
+     "aliases": [
+      "ingress class"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NetworkPolicy",
+     "aliases": [
+      "network policy",
+      "netpol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EndpointSlice",
+     "aliases": [
+      "endpoint slice",
+      "endpointslices"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ServiceCIDR",
+     "aliases": [
+      "service cidr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IPAddress",
+     "aliases": [
+      "ip address"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/networking",
+     "why": "networking.k8s.io API reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/discovery",
+     "why": "discovery.k8s.io API reference pages"
+    }
+   ]
+  },
+  {
+   "name": "storage",
+   "answers": [
+    {
+     "name": "StorageClass",
+     "aliases": [
+      "storage class",
+      "sc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CSIDriver",
+     "aliases": [
+      "csi driver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VolumeAttachment",
+     "aliases": [
+      "volume attachment"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CSINode",
+     "aliases": [
+      "csi node"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CSIStorageCapacity",
+     "aliases": [
+      "csi storage capacity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VolumeAttributesClass",
+     "aliases": [
+      "volume attributes class"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/storage",
+     "why": "storage.k8s.io API reference pages"
+    }
+   ]
+  },
+  {
+   "name": "access control",
+   "answers": [
+    {
+     "name": "ServiceAccount",
+     "aliases": [
+      "service account",
+      "sa"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Role",
+     "aliases": [
+      "roles"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ClusterRole",
+     "aliases": [
+      "cluster role"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RoleBinding",
+     "aliases": [
+      "role binding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ClusterRoleBinding",
+     "aliases": [
+      "cluster role binding",
+      "crb"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/rbac",
+     "why": "rbac.authorization.k8s.io API reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/core",
+     "why": "core v1 ServiceAccount reference"
+    }
+   ]
+  },
+  {
+   "name": "scaling and scheduling",
+   "answers": [
+    {
+     "name": "HorizontalPodAutoscaler",
+     "aliases": [
+      "hpa",
+      "horizontal pod autoscaler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PriorityClass",
+     "aliases": [
+      "priority class"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RuntimeClass",
+     "aliases": [
+      "runtime class"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ResourceClaim",
+     "aliases": [
+      "resource claim"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DeviceClass",
+     "aliases": [
+      "device class"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ResourceSlice",
+     "aliases": [
+      "resource slice"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/autoscaling",
+     "why": "autoscaling API reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/scheduling",
+     "why": "scheduling.k8s.io API reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/resource",
+     "why": "resource.k8s.io API reference pages"
+    }
+   ]
+  },
+  {
+   "name": "cluster plumbing",
+   "answers": [
+    {
+     "name": "Lease",
+     "aliases": [
+      "leases"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CertificateSigningRequest",
+     "aliases": [
+      "CSR",
+      "csr",
+      "certificate signing request"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MutatingWebhookConfiguration",
+     "aliases": [
+      "mutating webhook configuration",
+      "mwc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ValidatingWebhookConfiguration",
+     "aliases": [
+      "validating webhook configuration",
+      "vwc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ValidatingAdmissionPolicy",
+     "aliases": [
+      "validating admission policy",
+      "vap"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ValidatingAdmissionPolicyBinding",
+     "aliases": [
+      "validating admission policy binding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "APIService",
+     "aliases": [
+      "api service"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CustomResourceDefinition",
+     "aliases": [
+      "CRD",
+      "crd",
+      "custom resource definition"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/coordination",
+     "why": "coordination.k8s.io API reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/certificates",
+     "why": "certificates.k8s.io API reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "kubernetes/website",
+     "path": "content/en/docs/reference/kubernetes-api/admissionregistration",
+     "why": "admissionregistration.k8s.io API reference pages"
+    }
+   ]
+  }
+ ]
+}

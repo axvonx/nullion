@@ -1,122 +1,46 @@
 [
  {
-  "name": "SHA-3",
+  "name": "CRC-8",
   "aliases": [],
-  "tier": "Null pointer exception"
+  "tier": "Memory leak"
  },
  {
-  "name": "Rainbow",
+  "name": "cksum",
   "aliases": [],
-  "tier": "Heisenbug"
+  "tier": "Memory leak"
  },
  {
-  "name": "PMP_Multilinear",
+  "name": "Toeplitz Hash Algorithm",
   "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "SHA-1",
-  "aliases": [],
-  "tier": "Off-by-one"
- },
- {
-  "name": "o1hash",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "CityHash",
-  "aliases": [
-   "City",
-   "CityCrc"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Discohash",
-  "aliases": [
-   "discohash1",
-   "discohash2",
-   "discohash_512"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "floppsyhash",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "UMASH",
-  "aliases": [
-   "umash_long"
-  ],
   "tier": "Race condition"
  },
  {
-  "name": "Pippip",
+  "name": "Longitudinal redundancy check",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "HighwayHash",
+  "name": "SYSV checksum",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BSD checksum",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CRC-16",
   "aliases": [],
   "tier": "Memory leak"
  },
  {
-  "name": "pengyhash",
+  "name": "Rabin fingerprint",
   "aliases": [],
-  "tier": "Heisenbug"
+  "tier": "Race condition"
  },
  {
-  "name": "xxHash",
-  "aliases": [
-   "xxh3"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "silicium_hash",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "jodyhash",
-  "aliases": [
-   "jody_hash32",
-   "jody_hash64"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "RIPEMD",
-  "aliases": [
-   "rmd128",
-   "rmd160",
-   "rmd256",
-   "RIPEMD-128",
-   "RIPEMD-160",
-   "RIPEMD-256"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "polymur-hash",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "mir-hash",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "prvhash",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Rainstorm",
+  "name": "SimHash",
   "aliases": [],
   "tier": "Heisenbug"
  }

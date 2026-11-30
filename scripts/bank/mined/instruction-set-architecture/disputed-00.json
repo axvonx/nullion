@@ -1,0 +1,50 @@
+[
+ {
+  "name": "PowerPC",
+  "a": null,
+  "b": {
+   "name": "PowerPC",
+   "aliases": [
+    "Ppc64"
+   ],
+   "judge": "off-by-one",
+   "evidence": "PowerPC applications (Wikipedia Category:Instruction set architectures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Elbrus 2000",
+  "a": null,
+  "b": {
+   "name": "Elbrus 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elbrus 2000 (refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nova",
+  "a": null,
+  "b": {
+   "name": "Nova",
+   "aliases": [
+    "Data General Nova"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data General Nova (refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PDP-5",
+  "a": null,
+  "b": {
+   "name": "PDP-5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PDP-5 (refs/wikipedia-lists/Comparison_of_instruction_set_architectures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

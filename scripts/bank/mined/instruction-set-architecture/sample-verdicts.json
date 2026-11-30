@@ -1,102 +1,52 @@
 {
- "PTX": {
+ "Intel iAPX 432": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named processor ISA (Intel's 432 architecture); source line in the Comparison of ISAs list and a Wikipedia article. Race tier is plausible for a historical ISA specialists know."
  },
- "Xtensa": {
+ "Motorola 88000": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named ISA (88k); source lines in the Wikipedia Category and the Comparison of ISAs list. \"88000\" is only the bank alias. Race tier is plausible."
  },
- "VAX": {
+ "Transputer": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "INMOS Transputer's own instruction set architecture; source line in the Comparison of ISAs list and a Wikipedia article. Memory-leak tier fits parallel-computing and systems people."
  },
- "Infineon TriCore": {
+ "DEC PRISM": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Digital's cancelled RISC ISA, a named past architecture; source line in the Wikipedia ISA category and a Wikipedia article. Heisenbug tier fits its obscurity."
  },
- "TI C6000": {
+ "NS320xx": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named ISA family (the NS32000 / NS32k family, as the list writes it); source line in the Comparison of ISAs list. Heisenbug tier fits."
  },
- "NEC V850": {
+ "DLX": {
   "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "tier_ok": false,
+  "why": "Named teaching ISA (Hennessy and Patterson); source lines in the ISA category and the Comparison list. It is a standard textbook ISA that most architecture students meet, so npe fits better than heisenbug."
  },
- "PowerPC": {
+ "6800": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Motorola 6800 ISA, named in the Comparison list as \"Motorola 6800\"; the bare \"6800\" is the family/model name. Memory-leak tier is plausible, similar to 6502."
  },
- "Fujitsu FR30": {
+ "Nios II": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named soft-core ISA listed explicitly in scope In and as an example of heisenbug; source line in the Comparison list."
  },
- "TI PRU": {
+ "S+core": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named 32-bit RISC ISA (Sunplus); source line in the Comparison of ISAs list. The Wikipedia article match is a namesake (HyperScan), but the list suffices. Heisenbug tier fits its obscurity."
  },
- "MIPS": {
+ "Nova": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "RISC-V": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "OpenRISC": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "CRIS": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Blackfin": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Sanyo Xstormy16": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "AArch64": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Visium": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Hitachi H8": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "PA-RISC": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "ARM": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Short form of the Data General Nova ISA; source line \"Data General Nova\" in the Comparison list and the Nova article. Memory-leak tier fits minicomputer people. The bare word is ambiguous but names this kind."
  }
 }

@@ -6,126 +6,120 @@ Counts only rows that also mention: game engine, engine.
 
 ## game-engine
 
-30 candidates; 17 with no evidence.
+90 candidates; 71 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| AGI | 0 | 8 | 77 | 0.80 | npe | counts | leak | — |
-| MADE ⚠ counts said npe | 3 | 32 | 1548 | 0.80 | heisenbug | judge (override) | heisenbug | — |
-| SCI ⚠ counts said npe | 0 | 2 | 23 | 0.69 | race | judge (override) | race | — |
-| Macromedia Director | 0 | 1 | 33 | 0.58 | npe | counts | leak | — |
-| WAGE | 0 | 2 | 4 | 0.55 | heisenbug | judge | heisenbug | — |
-| MADS ⚠ counts said leak | 0 | 1 | 23 | 0.54 | heisenbug | judge (override) | heisenbug | — |
-| Twine | 0 | 2 | 0 | 0.40 | womm | pin | leak | — |
-| AGOS ⚠ counts said leak | 0 | 0 | 82 | 0.40 | heisenbug | judge (override) | heisenbug | — |
-| Groovie | 0 | 1 | 3 | 0.38 | heisenbug | judge | heisenbug | — |
-| SCUMM | 0 | 1 | 0 | 0.25 | womm | pin | leak | — |
-| SAGA | 0 | 0 | 5 | 0.16 | heisenbug | judge | heisenbug | — |
-| SLUDGE | 0 | 0 | 2 | 0.10 | race | judge | race | — |
-| HUGO | 0 | 0 | 2 | 0.10 | heisenbug | judge | heisenbug | — |
-| NGI | 0 | 0 | 2 | 0.10 | heisenbug | judge | heisenbug | — |
-| DGDS | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
-| Adventure Game Studio | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
-| Wintermute Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Freescape ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Z-Vision ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| qdEngine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| HPL1 Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| GrimE ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Mohawk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| mTropolis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Cryo Omni3D ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Kyra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| GOB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Parallaction ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Tinsel | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
-| Tetraedge ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Build ⚠ counts said npe | 5 | 661 | 4360 | 0.80 | race | judge (override) | race | — |
+| Vision ⚠ counts said npe | 0 | 288 | 2098 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| RE Engine | 0 | 647 | 140 | 0.69 | npe | counts | leak | — |
+| Enforce ⚠ counts said npe | 1 | 27 | 889 | 0.64 | heisenbug | judge (override) | heisenbug | — |
+| Ignite ⚠ counts said npe | 0 | 173 | 59 | 0.61 | heisenbug | judge (override) | heisenbug | — |
+| Plasma ⚠ counts said leak | 0 | 17 | 46 | 0.43 | heisenbug | judge (override) | heisenbug | — |
+| SAGE | 0 | 13 | 32 | 0.39 | leak | counts | race | — |
+| S&box | 0 | 11 | 8 | 0.30 | race | counts | race | — |
+| EGO | 0 | 1 | 53 | 0.28 | race | counts | heisenbug | — |
+| Jade | 0 | 7 | 9 | 0.28 | heisenbug | judge | heisenbug | — |
+| Cobra | 0 | 3 | 3 | 0.18 | heisenbug | judge | heisenbug | — |
+| Roblox | 0 | 1 | 5 | 0.15 | npe | judge | npe | — |
+| Glacier | 0 | 4 | 1 | 0.15 | heisenbug | judge | heisenbug | — |
+| Blender Game Engine | 0 | 3 | 1 | 0.14 | race | judge | race | — |
+| Sherlock engine | 0 | 0 | 4 | 0.09 | heisenbug | judge | heisenbug | — |
+| Jedi | 0 | 0 | 3 | 0.08 | race | judge | race | — |
+| Doom engine | 0 | 1 | 0 | 0.05 | npe | judge | npe | — |
+| Unigine | 0 | 1 | 0 | 0.05 | leak | judge | leak | — |
+| Dark Engine | 0 | 1 | 0 | 0.05 | race | judge | race | — |
+| Panta Rhei | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| Delta3D | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
+| Genie Engine | 0 | 0 | 1 | 0.04 | heisenbug | judge | heisenbug | — |
+| Mugen | 0 | 0 | 1 | 0.04 | race | judge | race | — |
+| Kinetica | 0 | 0 | 1 | 0.04 | heisenbug | judge | heisenbug | — |
+| Quake engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| GoldSrc ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Fox Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| LithTech ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Divinity Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IW engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Messiah Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Luminous Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Essence Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| HeroEngine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Chrome Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dagor Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vengeance Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vicious Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gold Box ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Filmation ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pie in the Sky ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MT Framework ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Katana Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Odyssey Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Iron Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Enigma Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shark 3D ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Silent Storm engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Visual Pinball ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Crystal Space ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Leadwerks ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wolfenstein 3D engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Turbulenz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PlayCanvas ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| LayaBox ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OHRRPGCE ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stratagus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| jMonkeyEngine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Quake II engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Luanti ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| RenderWare ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| StepMania ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Virtual Theatre ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sword2 engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LURE engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stencyl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GDevelop ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Crystal Tools ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 3D GameStudio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DX Studio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| C4 Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Buildbox ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CraftStudio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GameSalad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dim3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DimensioneX Multiplayer Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Flare3D ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Blend4Web ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Qfusion ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ORX ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aleph One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Thousand Parsec ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Xconq ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pixel Game Maker MV ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NScripter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bork3D Game Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PhyreEngine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Solar2D ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Visual3D Game Engine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| UbiArt Framework ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): SCI (counts said npe, now race), MADE (counts said npe, now heisenbug), MADS (counts said leak, now heisenbug), AGOS (counts said leak, now heisenbug)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Build (counts said npe, now race), Ignite (counts said npe, now heisenbug), Plasma (counts said leak, now heisenbug), Enforce (counts said npe, now heisenbug), Vision (counts said npe, now heisenbug)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: adventure game studio, agi, agos, amazon lumberyard, anvil, bevy, clausewitz, clickteam fusion, cocos2d, construct, creation engine, cryengine, cryo omni3d, decima, defold, dgds, dunia, freescape, frostbite, gamebryo, gamemaker, gob, godot, grime, groovie, hpl1 engine, hugo, id tech, infinity engine, kyra, löve, macromedia director, made, mads, mohawk, monogame, mtropolis, ngi, o3de, panda3d, parallaction, qdengine, rage, redengine, ren'py, rpg maker, saga, sci, scumm, serious engine, sludge, snowdrop, source, stingray, stride, tetraedge, tinsel, torque 3d, twine, unity, unreal engine, wage, wintermute engine, z-vision
 
+## Re-source report
 
-## Precision sample
+2026-11-30 08:44 UTC, scripts/bank/resource.py (pipeline v1, 4ac4f77+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: HUGO (Hugo is a turn-based text-adventure authoring system, not a real-time engine or a proprietary studio engine, so it falls outside the Accepts line.).
+- Answers: 64 -> 152 (88 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 53): 34 -> 42 playable. Still missed (no source names them; add by hand if they belong): BigWorld, Flax Engine, Genesis3D, NeoAxis, Nebula Device, Glacier, Infernal Engine, Bitsy, Visual Novel Maker, TADS, ADRIFT.
+- Precision on added answers: 10/10 members.
+- Sources added to the plan: Category:Video game engines, refs/wikipedia-lists/List_of_game_engines.links.txt; scope Main sources written: List of game engines, Video game engines, scummvm/scummvm/engines.
+- Cost: 8 calls, 56,188 tokens in, 72,456 out; 268 s wall (scope 19s, memory 47s, sources 2s, pipeline 154s, names 33s, precision 12s).
 
-## Pipeline report
+### Added, by tier
 
-Generated 2026-11-27 18:59 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-Needs a human look:
-- scripts/bank/plans/game-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (Tinsel; SCUMM, Adventure Game Studio, Twine): the owner vets them
-- scripts/bank/obvious-draft/game-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| obvious coverage | PASS | 35/35 obvious answers accepted |
-| duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | PASS | 43/62 answers have a verified link (69%); prompt link yes |
-| precision | PASS | 19/20 sampled answers are members (95%), 18/20 with acceptable tier |
-| answer count | PASS | 62 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 10 | 10 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 26 | 26 |
-| Memory leak | 0 | 0 |
-| Race condition | 6 | 6 |
-| Heisenbug | 16 | 16 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 2.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
-## game-engine
-_Name a game engine_
-
-Works on my machine:
-- [ ] SCUMM
-- [ ] Adventure Game Studio
-- [ ] Twine
-- [ ] Freescape
-- [ ] Wintermute
-- [ ] ZVision
-- [ ] other: 
-
-Bit Flip:
-- [ ] Freescape
-- [ ] Groovie
-- [ ] mTropolis
-- [ ] Tinsel
-- [ ] DGDS
-- [ ] Sword25
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 12 |
-| harvest | done | 1 |
-| filter | done | 46 |
-| compare | done | 0 |
-| escalate | done | 26 |
-| merge | done | 9 |
-| obvious | done | 23 |
-| dupes | done | 0 |
-| links | done | 19 |
-| precision | done | 53 |
-| report | running |  |
+- **Null pointer exception** (4): Doom engine, Quake engine, PlayCanvas, Roblox
+- **Memory leak** (22): Gold Box, GoldSrc, M.U.G.E.N, RenderWare, Crystal Tools, IW Engine, PhyreEngine, Unigine, Buildbox, Fox Engine, Luminous Engine, RE Engine, Build engine, Quake II engine, GDevelop, jMonkeyEngine, Luanti, S&box, EGO, Wolfenstein 3D engine, Jade, SAGE
+- **Race condition** (20): 3D GameStudio, Dark Engine, Jedi Engine, LithTech, NScripter, C4 Engine, GameSalad, MT Framework, Stencyl, UbiArt Framework, Crystal Space, Blender Game Engine, Solar2D, Chrome Engine, Dagor Engine, Divinity Engine, DX Studio, Messiah Engine, Essence Engine, StepMania
+- **Heisenbug** (42): Virtual Theatre, Flare3D, HeroEngine, Leadwerks, Vision Engine, Pixel Game Maker MV, Stratagus, Bork3D Game Engine, dim3, Thousand Parsec, Delta3D, ORX, Aleph One, Blend4Web, CraftStudio, Vengeance Engine, Vicious Engine, Filmation, Ignite, Pie in the Sky, Katana Engine, Odyssey Engine, Iron Engine, Enigma Engine, Genie Engine, Kinetica, Plasma, Enforce, Cobra, Shark 3D, Silent Storm engine, Panta Rhei, Visual Pinball, Turbulenz, LayaBox, OHRRPGCE, Sherlock engine, Sword2 engine, DimensioneX Multiplayer Engine, Qfusion, Xconq, Visual3D Game Engine

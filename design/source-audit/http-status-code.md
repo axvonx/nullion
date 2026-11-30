@@ -1,65 +1,34 @@
 # Source audit: http-status-code (Name an HTTP status code)
 
-Status approved, 62 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 62 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## Redirection · ~7 in bank · 1 verified missing
-
-Missing: 306 (Unused)
-
-- ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 1 of the missing (306 (Unused)): needs an extract regex to harvest
-- ✓ github `mdn/content files/en-us/web/http/reference/status`: 61 entries, 60 already in the bank, 1 new. New: index
-- ✓ url `https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml`: HTTP 200, 39205 bytes, naming 1 of the missing (306 (Unused)): needs fetching (fetch-references.py) and an extract
-
-## Interim and protocol negotiation · ~6 in bank · 0 verified missing
+## informational · ~4 in bank · 0 verified missing
 
 - ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ url `https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml`: HTTP 200, 39205 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
-- ✓ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: a file (56569 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ~ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: 148 entries, 0 already in the bank, 148 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: HTTP 403, HTTP 404, HTTP 451, CPanel, 1993 movie, 420, Abnormal end, Abort, Retry, Fail?, Amazon Web Services, Apache HTTP Server
+- ✓ github `mdn/content files/en-us/web/http/reference/status`: 60 entries, 60 already in the bank, 0 new, 100% of it already in the tiers
 
-## Core success · ~8 in bank · 0 verified missing
-
-- ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ github `mdn/content files/en-us/web/http/reference/status`: 61 entries, 60 already in the bank, 1 new. New: index
-- ✓ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: a file (56569 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## Authentication, payment and legal gating · ~6 in bank · 0 verified missing
+## success · ~10 in bank · 0 verified missing
 
 - ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ github `mdn/content files/en-us/web/http/reference/status`: 61 entries, 60 already in the bank, 1 new. New: index
-- ✓ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: a file (56569 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ~ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: 148 entries, 0 already in the bank, 148 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: HTTP 403, HTTP 404, HTTP 451, CPanel, 1993 movie, 420, Abnormal end, Abort, Retry, Fail?, Amazon Web Services, Apache HTTP Server
+- ✓ github `mdn/content files/en-us/web/http/reference/status`: 60 entries, 60 already in the bank, 0 new, 100% of it already in the tiers
 
-## Malformed or unacceptable request · ~10 in bank · 0 verified missing
-
-- ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ github `mdn/content files/en-us/web/http/reference/status`: 61 entries, 60 already in the bank, 1 new. New: index
-- ✓ url `https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml`: HTTP 200, 39205 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
-
-## Resource state and conditional requests · ~6 in bank · 0 verified missing
+## redirection · ~8 in bank · 0 verified missing
 
 - ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ github `mdn/content files/en-us/web/http/reference/status`: 61 entries, 60 already in the bank, 1 new. New: index
-- ✓ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: a file (56569 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ~ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: 148 entries, 0 already in the bank, 148 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: HTTP 403, HTTP 404, HTTP 451, CPanel, 1993 movie, 420, Abnormal end, Abort, Retry, Fail?, Amazon Web Services, Apache HTTP Server
+- ✓ github `mdn/content files/en-us/web/http/reference/status`: 60 entries, 60 already in the bank, 0 new, 100% of it already in the tiers
 
-## Throttling and timeouts · ~3 in bank · 0 verified missing
-
-- ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ github `mdn/content files/en-us/web/http/reference/status`: 61 entries, 60 already in the bank, 1 new. New: index
-- ✓ url `https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml`: HTTP 200, 39205 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
-
-## WebDAV extensions · ~8 in bank · 0 verified missing
+## client error · ~25 in bank · 0 verified missing
 
 - ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ url `https://www.rfc-editor.org/rfc/rfc4918`: HTTP 200, 1265356 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
-- ✓ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: a file (56569 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ~ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: 148 entries, 0 already in the bank, 148 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: HTTP 403, HTTP 404, HTTP 451, CPanel, 1993 movie, 420, Abnormal end, Abort, Retry, Fail?, Amazon Web Services, Apache HTTP Server
+- ✓ github `mdn/content files/en-us/web/http/reference/status`: 60 entries, 60 already in the bank, 0 new, 100% of it already in the tiers
 
-## Server failures · ~7 in bank · 0 verified missing
-
-- ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ github `mdn/content files/en-us/web/http/reference/status`: 61 entries, 60 already in the bank, 1 new. New: index
-- ✓ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: a file (56569 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## Joke and quirk · ~1 in bank · 0 verified missing
+## server error · ~11 in bank · 0 verified missing
 
 - ✓ local `refs/iana-http-status-codes.csv`: a file (3334 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ url `https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml`: HTTP 200, 39205 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
+- ~ local `refs/wikipedia-lists/List_of_HTTP_status_codes.json`: 148 entries, 0 already in the bank, 148 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: HTTP 403, HTTP 404, HTTP 451, CPanel, 1993 movie, 420, Abnormal end, Abort, Retry, Fail?, Amazon Web Services, Apache HTTP Server
+- ✓ github `mdn/content files/en-us/web/http/reference/status`: 60 entries, 60 already in the bank, 0 new, 100% of it already in the tiers

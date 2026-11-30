@@ -7,36 +7,6 @@
    "seconds": 12,
    "finished": "2026-11-27T18:56:07+00:00"
   },
-  "harvest": {
-   "status": "done",
-   "started": "2026-11-27T18:56:07+00:00",
-   "seconds": 1,
-   "finished": "2026-11-27T18:56:08+00:00"
-  },
-  "filter": {
-   "status": "done",
-   "started": "2026-11-27T18:56:08+00:00",
-   "seconds": 46,
-   "finished": "2026-11-27T18:56:54+00:00"
-  },
-  "compare": {
-   "status": "done",
-   "started": "2026-11-27T18:56:54+00:00",
-   "seconds": 0,
-   "finished": "2026-11-27T18:56:54+00:00"
-  },
-  "escalate": {
-   "status": "done",
-   "started": "2026-11-27T18:56:54+00:00",
-   "seconds": 26,
-   "finished": "2026-11-27T18:57:19+00:00"
-  },
-  "merge": {
-   "status": "done",
-   "started": "2026-11-27T18:57:19+00:00",
-   "seconds": 9,
-   "finished": "2026-11-27T18:57:29+00:00"
-  },
   "obvious": {
    "status": "done",
    "started": "2026-11-27T18:57:29+00:00",
@@ -49,23 +19,69 @@
    "seconds": 0,
    "finished": "2026-11-27T18:57:51+00:00"
   },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T08:41:21+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:41:22+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T08:41:22+00:00",
+   "seconds": 102,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:04+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T08:43:04+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:04+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T08:43:04+00:00",
+   "seconds": 41,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:45+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T08:43:45+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:43:55+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T08:43:56+00:00",
+   "seconds": 33,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:44:28+00:00"
+  },
   "links": {
    "status": "done",
-   "started": "2026-11-27T18:57:51+00:00",
-   "seconds": 19,
-   "finished": "2026-11-27T18:58:11+00:00"
-  },
-  "precision": {
-   "status": "done",
-   "started": "2026-11-27T18:58:11+00:00",
-   "seconds": 53,
-   "finished": "2026-11-27T18:59:04+00:00"
-  },
-  "report": {
-   "status": "done",
-   "started": "2026-11-27T18:59:04+00:00",
+   "started": "2026-11-30T08:44:28+00:00",
    "seconds": 0,
-   "finished": "2026-11-27T18:59:04+00:00"
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:44:29+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T08:44:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "4ac4f77+dirty",
+   "finished": "2026-11-30T08:44:29+00:00"
   }
  },
  "gates": {
@@ -79,25 +95,31 @@
    "level": "pass",
    "detail": "0 likely duplicate pairs"
   },
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 66, pass B kept 114 of 1179 harvested lines"
+  },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "43/62 answers have a verified link (69%); prompt link yes"
+   "detail": "119/152 answers have an article (76 found now) (78%); score.py looks up the rest itself"
   },
-  "precision": {
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "34/53 -> 42/53 probe answers playable; misses: BigWorld, Flax Engine, Genesis3D, NeoAxis, Nebula Device, Glacier, Infernal Engine, Bitsy, Visual Novel Maker, TADS, ADRIFT"
+  },
+  "precision (added answers)": {
    "stage": "precision",
    "level": "pass",
-   "detail": "19/20 sampled answers are members (95%), 18/20 with acceptable tier"
+   "detail": "10/10 sampled additions are members"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/game-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
-  },
-  {
-   "stage": "merge",
-   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Tinsel; SCUMM, Adventure Game Studio, Twine): the owner vets them"
   },
   {
    "stage": "obvious",
@@ -107,15 +129,15 @@
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 132,
-  "summary": "game-engine: 131 mined lines from 1 sources -> 1 batches in scripts/bank/mined/game-engine"
+  "lines": 1179,
+  "summary": "game-engine: 1176 mined lines from 3 sources -> 1 batches in scripts/bank/mined/game-engine"
  },
  "filter": [
-  "batch-00.a: 21 kept",
-  "batch-00.b: 22 kept"
+  "batch-00.a: 66 kept (92 batch lines already in the bank)",
+  "batch-00.b: 114 kept (92 batch lines already in the bank)"
  ],
- "compare": "game-engine: 10 agreed, 23 disputed (70%) across 1 batches",
- "escalate": "23 disputes -> 20 kept (2 low-confidence -> Inbox), 3 dropped",
+ "compare": "game-engine: 64 agreed, 52 disputed (45%) across 1 batches",
+ "escalate": "52 disputes in 2 calls -> 51 kept (5 low-confidence -> Inbox), 1 dropped",
  "pins": {
   "bitflip": "Tinsel",
   "womm": [
@@ -124,14 +146,25 @@
    "Twine"
   ]
  },
- "merge": "28 tiered answers, 9 in the Inbox",
+ "merge": "64 tiered answers, 128 in the Inbox",
  "obvious_origin": "llm-drafted",
  "obvious": "game-engine: 1 aliases, 34 new answers, 7 promoted from the Inbox",
  "dupes": [],
- "links": [
-  "43/62 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "2 links on other hosts left out → design/links/review.txt"
+ "links": "119/152 answers have an article (76 found now)",
+ "report": "bank/reports/game-engine.md",
+ "samename": "385 look-alike pairs asked; 1 lines took new aliases, 1 candidates joined",
+ "inbox_dropped": [
+  "Unreal Engine 1 (suggested: npe)",
+  "Unreal Engine 2 (suggested: leak)",
+  "Unreal Engine 3 (suggested: leak)",
+  "Bitsquid (suggested: heisenbug)",
+  "id Tech 5 (suggested: leak)",
+  "id Tech 6 (suggested: leak)",
+  "Unreal Engine 4 (suggested: npe)",
+  "Unreal Engine 5 (suggested: npe)",
+  "id Tech 3 (suggested: npe)",
+  "id Tech 8 (suggested: race)"
  ],
- "report": "bank/reports/game-engine.md"
+ "aliases": "1 categories: 0 entries got aliases, 13 proposals",
+ "search": "game-engine: 152 answers, 0 asked, 0 stale dropped"
 }

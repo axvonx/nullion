@@ -1175,6 +1175,8 @@ def memory_probe(d: dict) -> list[dict]:
 def check_memory(d, n_answers: int | None, need_obvious: bool) -> dict:
     if not (isinstance(d, dict) and isinstance(d.get("subkinds"), list) and d["subkinds"]):
         raise ValueError('need {"subkinds": [...]}')
+    if "sources" in d:  # the audit reads sources per sub-kind: a top-level list would be silently lost
+        raise ValueError('"sources" belongs inside each sub-kind, not at the top level')
     for s in d["subkinds"]:
         if not (isinstance(s, dict) and isinstance(s.get("name"), str) and isinstance(s.get("answers"), list)
                 and isinstance(s.get("sources", []), list)):
@@ -1185,6 +1187,8 @@ def check_memory(d, n_answers: int | None, need_obvious: bool) -> dict:
                 raise ValueError(f"every answer needs a name string without '|', got {a!r}")
             if a.get("depth") not in DEPTHS:
                 raise ValueError(f"{a['name']!r}: depth must be one of {DEPTHS}")
+    if not any(s["sources"] for s in d["subkinds"]):
+        raise ValueError("no sub-kind names a source: each needs at least one that lists its answers")
     check_probe(memory_probe(d))  # size, aliases, duplicates
     if need_obvious:
         check_obvious(memory_obvious(d), n_answers)

@@ -14,5 +14,53 @@
  "context": [
   "DNS",
   "record"
- ]
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_DNS_record_types.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "List of DNS record types": [
+   "refs/wikipedia-lists/List_of_DNS_record_types.links.txt"
+  ],
+  "rthalley/dnspython/dns/rdtypes/IN": [
+   "rthalley/dnspython/dns/rdtypes/IN"
+  ],
+  "rthalley/dnspython/dns/rdtypes/ANY": [
+   "rthalley/dnspython/dns/rdtypes/ANY"
+  ]
+ },
+ "covers": {
+  "address and alias": [
+   "refs/wikipedia-lists/List_of_DNS_record_types.links.txt",
+   "rthalley/dnspython/dns/rdtypes/IN"
+  ],
+  "zone and authority": [
+   "refs/wikipedia-lists/List_of_DNS_record_types.links.txt",
+   "rthalley/dnspython/dns/rdtypes/ANY"
+  ],
+  "mail": [
+   "refs/wikipedia-lists/List_of_DNS_record_types.links.txt",
+   "rthalley/dnspython/dns/rdtypes/ANY"
+  ],
+  "service location": [
+   "refs/wikipedia-lists/List_of_DNS_record_types.links.txt",
+   "rthalley/dnspython/dns/rdtypes/IN"
+  ],
+  "security and keys": [
+   "refs/wikipedia-lists/List_of_DNS_record_types.links.txt",
+   "rthalley/dnspython/dns/rdtypes/ANY"
+  ],
+  "host, location and network address": [
+   "refs/wikipedia-lists/List_of_DNS_record_types.links.txt",
+   "rthalley/dnspython/dns/rdtypes/IN"
+  ],
+  "obsolete and experimental": [
+   "refs/wikipedia-lists/List_of_DNS_record_types.links.txt",
+   "rthalley/dnspython/dns/rdtypes/ANY"
+  ]
+ }
 }

@@ -1,0 +1,528 @@
+[
+ {
+  "name": "djb2",
+  "aliases": [
+   "DJB2",
+   "djb2 hash",
+   "Bernstein hash",
+   "Dan Bernstein hash",
+   "times 33"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "common"
+ },
+ {
+  "name": "FNV-1a",
+  "aliases": [
+   "FNV1a",
+   "FNV-1a hash",
+   "Fowler-Noll-Vo 1a",
+   "FNV"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "common"
+ },
+ {
+  "name": "FNV-1",
+  "aliases": [
+   "FNV1",
+   "Fowler-Noll-Vo 1"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "FNV-0",
+  "aliases": [
+   "FNV0",
+   "Fowler-Noll-Vo 0"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "Jenkins one-at-a-time",
+  "aliases": [
+   "one-at-a-time",
+   "OAAT",
+   "Jenkins OAAT",
+   "Bob Jenkins one-at-a-time"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "Jenkins lookup2",
+  "aliases": [
+   "lookup2",
+   "Bob Jenkins lookup2"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "Jenkins lookup3",
+  "aliases": [
+   "lookup3",
+   "Bob Jenkins lookup3"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "Pearson hashing",
+  "aliases": [
+   "Pearson hash",
+   "Pearson"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "sdbm",
+  "aliases": [
+   "SDBM",
+   "sdbm hash"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "BKDR hash",
+  "aliases": [
+   "BKDR",
+   "BKDRHash"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "ELF hash",
+  "aliases": [
+   "ELFHash",
+   "ELF hash function"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "DEK hash",
+  "aliases": [
+   "DEKHash",
+   "Knuth DEK hash"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "AP hash",
+  "aliases": [
+   "APHash",
+   "Arash Partow hash"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "RS hash",
+  "aliases": [
+   "RSHash",
+   "Robert Sedgwick hash"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "JS hash",
+  "aliases": [
+   "JSHash",
+   "Justin Sobel hash"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "PJW hash",
+  "aliases": [
+   "PJW",
+   "Peter J. Weinberger hash"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "Kernighan-Ritchie hash",
+  "aliases": [
+   "K&R hash",
+   "Kernighan and Ritchie hash",
+   "K&R"
+  ],
+  "sub_kind": "byte-at-a-time table hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "MurmurHash",
+  "aliases": [
+   "Murmur",
+   "Murmur hash"
+  ],
+  "sub_kind": "Murmur family",
+  "depth": "common"
+ },
+ {
+  "name": "MurmurHash1",
+  "aliases": [
+   "Murmur1",
+   "MurmurHash 1"
+  ],
+  "sub_kind": "Murmur family",
+  "depth": "deep"
+ },
+ {
+  "name": "MurmurHash2",
+  "aliases": [
+   "Murmur2",
+   "MurmurHash 2"
+  ],
+  "sub_kind": "Murmur family",
+  "depth": "common"
+ },
+ {
+  "name": "MurmurHash3",
+  "aliases": [
+   "Murmur3",
+   "MurmurHash 3",
+   "Murmur3 hash"
+  ],
+  "sub_kind": "Murmur family",
+  "depth": "common"
+ },
+ {
+  "name": "xxHash",
+  "aliases": [
+   "xxhash",
+   "XXHash",
+   "XXH",
+   "xxHash64"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "common"
+ },
+ {
+  "name": "XXH3",
+  "aliases": [
+   "xxh3",
+   "XXH3 hash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "CityHash",
+  "aliases": [
+   "City hash",
+   "CityHash64",
+   "Google CityHash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "common"
+ },
+ {
+  "name": "FarmHash",
+  "aliases": [
+   "Farm hash",
+   "FarmHash64",
+   "Google FarmHash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "common"
+ },
+ {
+  "name": "wyhash",
+  "aliases": [
+   "wy hash",
+   "WyHash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "common"
+ },
+ {
+  "name": "HighwayHash",
+  "aliases": [
+   "Highway hash",
+   "HighwayHash64",
+   "Google HighwayHash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "common"
+ },
+ {
+  "name": "SpookyHash",
+  "aliases": [
+   "Spooky",
+   "SpookyV2",
+   "Spooky hash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "MetroHash",
+  "aliases": [
+   "Metro hash",
+   "MetroHash64"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "SeaHash",
+  "aliases": [
+   "Sea hash",
+   "SeaHash64"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "SuperFastHash",
+  "aliases": [
+   "Super Fast Hash",
+   "Paul Hsieh hash",
+   "Hsieh hash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "MeowHash",
+  "aliases": [
+   "Meow hash",
+   "MeowHash64"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "t1ha",
+  "aliases": [
+   "T1HA",
+   "t1ha hash",
+   "Fast Positive Hash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "GxHash",
+  "aliases": [
+   "gxhash",
+   "GX hash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "komihash",
+  "aliases": [
+   "komi hash",
+   "KomiHash"
+  ],
+  "sub_kind": "wide-word fast hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-32",
+  "aliases": [
+   "CRC32",
+   "CRC-32 hash",
+   "CRC"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "common"
+ },
+ {
+  "name": "Adler-32",
+  "aliases": [
+   "Adler32",
+   "Adler hash",
+   "Adler"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "common"
+ },
+ {
+  "name": "Fletcher-16",
+  "aliases": [
+   "Fletcher16",
+   "Fletcher checksum"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "common"
+ },
+ {
+  "name": "CRC-16",
+  "aliases": [
+   "CRC16",
+   "CRC-16 hash"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "common"
+ },
+ {
+  "name": "CRC-32C",
+  "aliases": [
+   "CRC32C",
+   "Castagnoli",
+   "CRC-32 Castagnoli"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "CRC-8",
+  "aliases": [
+   "CRC8",
+   "CRC-8 hash"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "CRC-64",
+  "aliases": [
+   "CRC64",
+   "CRC-64 hash"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "Fletcher-32",
+  "aliases": [
+   "Fletcher32"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "CRC-16-CCITT",
+  "aliases": [
+   "CRC16-CCITT",
+   "CCITT CRC",
+   "CRC-CCITT"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "mid"
+ },
+ {
+  "name": "CRC-64-ISO",
+  "aliases": [
+   "CRC64-ISO",
+   "ISO CRC-64"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-64-ECMA",
+  "aliases": [
+   "CRC64-ECMA",
+   "ECMA-182 CRC"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-64-WE",
+  "aliases": [
+   "CRC64-WE",
+   "CRC-64 WE"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-16-Modbus",
+  "aliases": [
+   "CRC16 Modbus",
+   "Modbus CRC",
+   "CRC-16/MODBUS"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-32Q",
+  "aliases": [
+   "CRC32Q",
+   "CRC-32 AIXM"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-32-BZIP2",
+  "aliases": [
+   "CRC32-BZIP2",
+   "BZIP2 CRC",
+   "CRC-32/BZIP2"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-24-OpenPGP",
+  "aliases": [
+   "CRC24",
+   "OpenPGP CRC-24"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-15-CAN",
+  "aliases": [
+   "CRC15",
+   "CAN CRC"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-5-USB",
+  "aliases": [
+   "CRC5",
+   "USB CRC-5"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-4-ITU",
+  "aliases": [
+   "CRC4",
+   "ITU CRC-4"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-8-Maxim",
+  "aliases": [
+   "CRC8-Maxim",
+   "Dallas CRC-8",
+   "CRC-8 Dallas"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ },
+ {
+  "name": "Fletcher-64",
+  "aliases": [
+   "Fletcher64"
+  ],
+  "sub_kind": "checksum codes used as hashes",
+  "depth": "deep"
+ }
+]

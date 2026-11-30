@@ -1,0 +1,12 @@
+{
+ "id": "3d-model-file-format",
+ "stages": {},
+ "gates": {
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "35/62 -> 35/62 probe answers playable; misses: U3D, XYZ, Parasolid, PRC, BREP, VTK, GTS, OpenCTM, ACIS SAT, CityGML, NIF, Unreal T3D"
+  }
+ },
+ "warnings": []
+}

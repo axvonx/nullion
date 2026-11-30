@@ -1,0 +1,638 @@
+{
+ "subkinds": [
+  {
+   "name": "general-purpose CPU ISAs",
+   "answers": [
+    {
+     "name": "x86",
+     "aliases": [
+      "IA-32",
+      "i386",
+      "Intel x86"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "x86-64",
+     "aliases": [
+      "AMD64",
+      "x86_64",
+      "x64"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ARM",
+     "aliases": [
+      "ARM architecture",
+      "Arm"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MIPS",
+     "aliases": [
+      "MIPS ISA",
+      "MIPS architecture"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SPARC",
+     "aliases": [
+      "SPARC architecture",
+      "SPARC V9"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PowerPC",
+     "aliases": [
+      "Power PC",
+      "PPC",
+      "PowerPC ISA"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Alpha",
+     "aliases": [
+      "DEC Alpha",
+      "Alpha AXP",
+      "AXP"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PA-RISC",
+     "aliases": [
+      "PA RISC",
+      "HP PA-RISC",
+      "Precision Architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SuperH",
+     "aliases": [
+      "Super-H",
+      "SH-4",
+      "Hitachi SuperH"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "68000",
+     "aliases": [
+      "Motorola 68000",
+      "MC68000",
+      "m68k",
+      "68k"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RISC-V",
+     "aliases": [
+      "RISC V",
+      "RV64",
+      "RV32"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AArch64",
+     "aliases": [
+      "ARM64",
+      "ARMv8-A",
+      "A64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Power ISA",
+     "aliases": [
+      "POWER ISA",
+      "PowerISA",
+      "POWER architecture"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "88000",
+     "aliases": [
+      "Motorola 88000",
+      "m88k",
+      "MC88000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "i860",
+     "aliases": [
+      "Intel i860",
+      "80860",
+      "i860 XP"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "llvm/lib/Target",
+     "why": "one directory per target ISA in LLVM"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Instruction set architectures",
+     "why": "enumerates ISAs by name"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_instruction_set_architectures.json",
+     "why": "curated ISA comparison list"
+    }
+   ]
+  },
+  {
+   "name": "VLIW and EPIC",
+   "answers": [
+    {
+     "name": "IA-64",
+     "aliases": [
+      "Itanium ISA",
+      "Itanium architecture",
+      "EPIC IA-64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TI C6000",
+     "aliases": [
+      "TMS320C6000",
+      "C6x",
+      "C6000"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Elbrus",
+     "aliases": [
+      "Elbrus ISA",
+      "E2K",
+      "Elbrus 2000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Multiflow TRACE",
+     "aliases": [
+      "Multiflow",
+      "TRACE VLIW"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/ia64",
+     "why": "GCC backend for IA-64"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/c6x",
+     "why": "GCC backend for TI C6x"
+    }
+   ]
+  },
+  {
+   "name": "teaching and research ISAs",
+   "answers": [
+    {
+     "name": "MMIX",
+     "aliases": [
+      "Knuth MMIX",
+      "MMIX ISA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DLX",
+     "aliases": [
+      "DLX architecture",
+      "DLX ISA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LC-3",
+     "aliases": [
+      "LC3",
+      "Little Computer 3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenRISC",
+     "aliases": [
+      "OR1K",
+      "OpenRISC 1000"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MIX",
+     "aliases": [
+      "MIX 1009",
+      "MIX computer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_instruction_set_architectures.json",
+     "why": "curated ISA list covering teaching designs"
+    }
+   ]
+  },
+  {
+   "name": "8-bit, 16-bit and microcontroller ISAs",
+   "answers": [
+    {
+     "name": "6502",
+     "aliases": [
+      "MOS 6502",
+      "6502 CPU"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Z80",
+     "aliases": [
+      "Zilog Z80",
+      "Z-80"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "8051",
+     "aliases": [
+      "MCS-51",
+      "Intel 8051"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AVR",
+     "aliases": [
+      "Atmel AVR",
+      "AVR8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PIC",
+     "aliases": [
+      "PIC16",
+      "PIC18",
+      "Microchip PIC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MSP430",
+     "aliases": [
+      "MSP 430",
+      "TI MSP430"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intel 8080",
+     "aliases": [
+      "8080",
+      "i8080"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Motorola 6809",
+     "aliases": [
+      "MC6809",
+      "6809"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Z8000",
+     "aliases": [
+      "Zilog Z8000",
+      "Z8K"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "H8",
+     "aliases": [
+      "Hitachi H8",
+      "H8/300",
+      "H8S"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TMS9900",
+     "aliases": [
+      "TI 9900",
+      "TMS 9900"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Signetics 2650",
+     "aliases": [
+      "2650",
+      "Signetics 2650 CPU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Propeller",
+     "aliases": [
+      "Parallax Propeller",
+      "Propeller 1 ISA"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microcontrollers",
+     "why": "lists microcontroller families"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/avr",
+     "why": "GCC backend for AVR"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/msp430",
+     "why": "GCC backend for MSP430"
+    }
+   ]
+  },
+  {
+   "name": "mainframe and minicomputer ISAs",
+   "answers": [
+    {
+     "name": "System/360",
+     "aliases": [
+      "IBM 360",
+      "S/360",
+      "System 360"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PDP-11",
+     "aliases": [
+      "PDP11",
+      "DEC PDP-11",
+      "PDP 11"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VAX",
+     "aliases": [
+      "VAX-11",
+      "DEC VAX",
+      "VAX architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "z/Architecture",
+     "aliases": [
+      "zArchitecture",
+      "z/Arch",
+      "s390x"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PDP-8",
+     "aliases": [
+      "PDP8",
+      "DEC PDP-8",
+      "PDP 8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PDP-10",
+     "aliases": [
+      "PDP10",
+      "DEC PDP-10",
+      "KA10"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CDC 6600",
+     "aliases": [
+      "CDC6600",
+      "Control Data 6600"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Burroughs B5000",
+     "aliases": [
+      "B5000",
+      "Burroughs stack machine"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/s390",
+     "why": "GCC backend for System/z and S/390"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/pdp11",
+     "why": "GCC backend for PDP-11"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/vax",
+     "why": "GCC backend for VAX"
+    }
+   ]
+  },
+  {
+   "name": "DSP, embedded and soft-core ISAs",
+   "answers": [
+    {
+     "name": "Blackfin",
+     "aliases": [
+      "ADI Blackfin",
+      "Blackfin DSP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nios II",
+     "aliases": [
+      "Nios2",
+      "Altera Nios II"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xtensa",
+     "aliases": [
+      "Tensilica Xtensa",
+      "Xtensa LX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Am29000",
+     "aliases": [
+      "AMD 29000",
+      "Am29K",
+      "29k"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MicroBlaze",
+     "aliases": [
+      "Xilinx MicroBlaze",
+      "MicroBlaze soft core"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ARC",
+     "aliases": [
+      "ARCompact",
+      "ARC architecture",
+      "ARCv2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mico32",
+     "aliases": [
+      "LatticeMico32",
+      "Mico 32"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hexagon",
+     "aliases": [
+      "Qualcomm Hexagon",
+      "Hexagon DSP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TriCore",
+     "aliases": [
+      "Infineon TriCore",
+      "Tricore architecture"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ETRAX CRIS",
+     "aliases": [
+      "CRIS",
+      "ETRAX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Clipper",
+     "aliases": [
+      "Clipper architecture",
+      "Fairchild Clipper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZPU",
+     "aliases": [
+      "ZPU soft core",
+      "Zylin ZPU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Epiphany",
+     "aliases": [
+      "Adapteva Epiphany",
+      "Epiphany-III"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TILE",
+     "aliases": [
+      "TILE64",
+      "Tilera TILE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cell SPU",
+     "aliases": [
+      "SPU",
+      "Synergistic Processing Unit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/bfin",
+     "why": "GCC backend for Blackfin"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/nios2",
+     "why": "GCC backend for Nios II"
+    },
+    {
+     "kind": "github",
+     "ref": "gcc-mirror/gcc",
+     "path": "gcc/config/xtensa",
+     "why": "GCC backend for Xtensa"
+    }
+   ]
+  }
+ ]
+}

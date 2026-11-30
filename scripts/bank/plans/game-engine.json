@@ -9,5 +9,41 @@
  "context": [
   "game engine",
   "engine"
- ]
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_game_engines.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "wiki": [
+  "Category:Video game engines"
+ ],
+ "main": {
+  "List of game engines": [
+   "refs/wikipedia-lists/List_of_game_engines.links.txt"
+  ],
+  "Video game engines": [
+   "Category:Video game engines"
+  ],
+  "scummvm/scummvm/engines": [
+   "scummvm/scummvm/engines"
+  ]
+ },
+ "covers": {
+  "real-time engines": [
+   "Category:Video game engines",
+   "refs/wikipedia-lists/List_of_game_engines.links.txt"
+  ],
+  "proprietary studio engines": [
+   "Category:Video game engines",
+   "refs/wikipedia-lists/List_of_game_engines.links.txt",
+   "scummvm/scummvm/engines"
+  ],
+  "adventure and story engines": [
+   "refs/wikipedia-lists/List_of_game_engines.links.txt",
+   "scummvm/scummvm/engines"
+  ]
+ }
 }

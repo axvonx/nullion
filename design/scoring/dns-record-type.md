@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 8 (12%) | 8 | 0 |
-| leak | 9 (14%) | 3 | 0 |
-| race | 2 (3%) | 1 | 0 |
-| heisenbug | 43 (67%) | 50 | 0 |
+| leak | 9 (14%) | 9 | 0 |
+| race | 2 (3%) | 2 | 0 |
+| heisenbug | 43 (67%) | 43 | 0 |
 
-Same tier as today: 57/64 (89%).
+Same tier as today: 64/64 (100%).
 
 ## Off-by-one (2)
 
@@ -18,11 +18,11 @@ A 5.4 [0c 0q 0f 0s], CNAME 4.5 [3802c 1740q 0f 0s]
 
 ## Null pointer exception (8)
 
-MX 4.3 [1166c 775q 0f 0s], TXT 3.8 [1270c 1589q 0f 0s], NS 3.3 [0c 1027q 0f 0s], PTR 3.1 [0c 56873q 0f 0s], AAAA 3.1 [0c 0q 1f 0s], SPF 2.7 [16543c 1515q 0f 0s], SOA 2.7 [1531c 1955q 0f 0s], SRV 2.6 [1628c 424q 1f 0s]
+MX 4.3 [1166c 1002q 0f 0s], TXT 3.8 [1270c 1589q 0f 0s], NS 3.3 [0c 1027q 0f 0s], PTR 3.1 [0c 56873q 0f 0s], AAAA 3.1 [0c 0q 1f 0s], SPF 2.7 [16543c 1515q 0f 0s], SOA 2.7 [1531c 1996q 0f 0s], SRV 2.6 [1628c 489q 1f 0s]
 
 ## Memory leak (9)
 
-HTTPS 1.6 [36764c 28890q 0f 0s], CAA 1.4 [1481c 39q 0f 0s], TLSA 0.9 [6729c 13q 0f 0s], LP 0.8 [0c 52q 0f 0s], URI 0.7 [0c 6238q 0f 0s], RT 0.6 [0c 136q 0f 0s], CDS 0.3 [0c 190q 0f 0s], EUI48 0.2 [0c 2001q 0f 0s], APL 0.0* [0c 364q 0f 0s]
+HTTPS 1.6 [36764c 28890q 0f 0s], CAA 1.4 [1481c 50q 0f 0s], TLSA 0.9 [6729c 13q 0f 0s], LP 0.8 [0c 52q 0f 0s], URI 0.7 [0c 6238q 0f 0s], RT 0.6 [0c 136q 0f 0s], CDS 0.3 [0c 190q 0f 0s], EUI48 0.2 [0c 2001q 0f 0s], APL 0.0* [0c 364q 0f 0s]
 
 ## Race condition (2)
 

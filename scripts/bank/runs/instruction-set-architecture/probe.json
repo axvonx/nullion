@@ -1,0 +1,568 @@
+[
+ {
+  "name": "x86",
+  "aliases": [
+   "IA-32",
+   "i386",
+   "Intel x86"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "x86-64",
+  "aliases": [
+   "AMD64",
+   "x86_64",
+   "x64"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "ARM",
+  "aliases": [
+   "ARM architecture",
+   "Arm"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "MIPS",
+  "aliases": [
+   "MIPS ISA",
+   "MIPS architecture"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "SPARC",
+  "aliases": [
+   "SPARC architecture",
+   "SPARC V9"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "PowerPC",
+  "aliases": [
+   "Power PC",
+   "PPC",
+   "PowerPC ISA"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "Alpha",
+  "aliases": [
+   "DEC Alpha",
+   "Alpha AXP",
+   "AXP"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "PA-RISC",
+  "aliases": [
+   "PA RISC",
+   "HP PA-RISC",
+   "Precision Architecture"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "SuperH",
+  "aliases": [
+   "Super-H",
+   "SH-4",
+   "Hitachi SuperH"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "68000",
+  "aliases": [
+   "Motorola 68000",
+   "MC68000",
+   "m68k",
+   "68k"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "RISC-V",
+  "aliases": [
+   "RISC V",
+   "RV64",
+   "RV32"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "AArch64",
+  "aliases": [
+   "ARM64",
+   "ARMv8-A",
+   "A64"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Power ISA",
+  "aliases": [
+   "POWER ISA",
+   "PowerISA",
+   "POWER architecture"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "88000",
+  "aliases": [
+   "Motorola 88000",
+   "m88k",
+   "MC88000"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "i860",
+  "aliases": [
+   "Intel i860",
+   "80860",
+   "i860 XP"
+  ],
+  "sub_kind": "general-purpose CPU ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "IA-64",
+  "aliases": [
+   "Itanium ISA",
+   "Itanium architecture",
+   "EPIC IA-64"
+  ],
+  "sub_kind": "VLIW and EPIC",
+  "depth": "mid"
+ },
+ {
+  "name": "TI C6000",
+  "aliases": [
+   "TMS320C6000",
+   "C6x",
+   "C6000"
+  ],
+  "sub_kind": "VLIW and EPIC",
+  "depth": "mid"
+ },
+ {
+  "name": "Elbrus",
+  "aliases": [
+   "Elbrus ISA",
+   "E2K",
+   "Elbrus 2000"
+  ],
+  "sub_kind": "VLIW and EPIC",
+  "depth": "deep"
+ },
+ {
+  "name": "Multiflow TRACE",
+  "aliases": [
+   "Multiflow",
+   "TRACE VLIW"
+  ],
+  "sub_kind": "VLIW and EPIC",
+  "depth": "deep"
+ },
+ {
+  "name": "MMIX",
+  "aliases": [
+   "Knuth MMIX",
+   "MMIX ISA"
+  ],
+  "sub_kind": "teaching and research ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "DLX",
+  "aliases": [
+   "DLX architecture",
+   "DLX ISA"
+  ],
+  "sub_kind": "teaching and research ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "LC-3",
+  "aliases": [
+   "LC3",
+   "Little Computer 3"
+  ],
+  "sub_kind": "teaching and research ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenRISC",
+  "aliases": [
+   "OR1K",
+   "OpenRISC 1000"
+  ],
+  "sub_kind": "teaching and research ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "MIX",
+  "aliases": [
+   "MIX 1009",
+   "MIX computer"
+  ],
+  "sub_kind": "teaching and research ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "6502",
+  "aliases": [
+   "MOS 6502",
+   "6502 CPU"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "Z80",
+  "aliases": [
+   "Zilog Z80",
+   "Z-80"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "8051",
+  "aliases": [
+   "MCS-51",
+   "Intel 8051"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "AVR",
+  "aliases": [
+   "Atmel AVR",
+   "AVR8"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "PIC",
+  "aliases": [
+   "PIC16",
+   "PIC18",
+   "Microchip PIC"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "MSP430",
+  "aliases": [
+   "MSP 430",
+   "TI MSP430"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Intel 8080",
+  "aliases": [
+   "8080",
+   "i8080"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Motorola 6809",
+  "aliases": [
+   "MC6809",
+   "6809"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Z8000",
+  "aliases": [
+   "Zilog Z8000",
+   "Z8K"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "H8",
+  "aliases": [
+   "Hitachi H8",
+   "H8/300",
+   "H8S"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "TMS9900",
+  "aliases": [
+   "TI 9900",
+   "TMS 9900"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Signetics 2650",
+  "aliases": [
+   "2650",
+   "Signetics 2650 CPU"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Propeller",
+  "aliases": [
+   "Parallax Propeller",
+   "Propeller 1 ISA"
+  ],
+  "sub_kind": "8-bit, 16-bit and microcontroller ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "System/360",
+  "aliases": [
+   "IBM 360",
+   "S/360",
+   "System 360"
+  ],
+  "sub_kind": "mainframe and minicomputer ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "PDP-11",
+  "aliases": [
+   "PDP11",
+   "DEC PDP-11",
+   "PDP 11"
+  ],
+  "sub_kind": "mainframe and minicomputer ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "VAX",
+  "aliases": [
+   "VAX-11",
+   "DEC VAX",
+   "VAX architecture"
+  ],
+  "sub_kind": "mainframe and minicomputer ISAs",
+  "depth": "common"
+ },
+ {
+  "name": "z/Architecture",
+  "aliases": [
+   "zArchitecture",
+   "z/Arch",
+   "s390x"
+  ],
+  "sub_kind": "mainframe and minicomputer ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "PDP-8",
+  "aliases": [
+   "PDP8",
+   "DEC PDP-8",
+   "PDP 8"
+  ],
+  "sub_kind": "mainframe and minicomputer ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "PDP-10",
+  "aliases": [
+   "PDP10",
+   "DEC PDP-10",
+   "KA10"
+  ],
+  "sub_kind": "mainframe and minicomputer ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "CDC 6600",
+  "aliases": [
+   "CDC6600",
+   "Control Data 6600"
+  ],
+  "sub_kind": "mainframe and minicomputer ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Burroughs B5000",
+  "aliases": [
+   "B5000",
+   "Burroughs stack machine"
+  ],
+  "sub_kind": "mainframe and minicomputer ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Blackfin",
+  "aliases": [
+   "ADI Blackfin",
+   "Blackfin DSP"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Nios II",
+  "aliases": [
+   "Nios2",
+   "Altera Nios II"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Xtensa",
+  "aliases": [
+   "Tensilica Xtensa",
+   "Xtensa LX"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Am29000",
+  "aliases": [
+   "AMD 29000",
+   "Am29K",
+   "29k"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "MicroBlaze",
+  "aliases": [
+   "Xilinx MicroBlaze",
+   "MicroBlaze soft core"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "ARC",
+  "aliases": [
+   "ARCompact",
+   "ARC architecture",
+   "ARCv2"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Mico32",
+  "aliases": [
+   "LatticeMico32",
+   "Mico 32"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Hexagon",
+  "aliases": [
+   "Qualcomm Hexagon",
+   "Hexagon DSP"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "TriCore",
+  "aliases": [
+   "Infineon TriCore",
+   "Tricore architecture"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "ETRAX CRIS",
+  "aliases": [
+   "CRIS",
+   "ETRAX"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Clipper",
+  "aliases": [
+   "Clipper architecture",
+   "Fairchild Clipper"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "ZPU",
+  "aliases": [
+   "ZPU soft core",
+   "Zylin ZPU"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Epiphany",
+  "aliases": [
+   "Adapteva Epiphany",
+   "Epiphany-III"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "TILE",
+  "aliases": [
+   "TILE64",
+   "Tilera TILE"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Cell SPU",
+  "aliases": [
+   "SPU",
+   "Synergistic Processing Unit"
+  ],
+  "sub_kind": "DSP, embedded and soft-core ISAs",
+  "depth": "deep"
+ }
+]

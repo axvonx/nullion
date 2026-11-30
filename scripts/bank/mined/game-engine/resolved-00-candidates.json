@@ -1,0 +1,260 @@
+{
+ "game-engine": [
+  {
+   "name": "jMonkeyEngine",
+   "aliases": [
+    "JME"
+   ],
+   "judge": "race",
+   "why": "Public Java engine, niche"
+  },
+  {
+   "name": "GameMaker",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Public 2D engine, widely known"
+  },
+  {
+   "name": "Creation Engine",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Bethesda proprietary engine"
+  },
+  {
+   "name": "Dunia",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Ubisoft Montreal proprietary engine"
+  },
+  {
+   "name": "Infinity Engine",
+   "aliases": [],
+   "judge": "race",
+   "why": "BioWare proprietary engine"
+  },
+  {
+   "name": "Glacier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IO Interactive proprietary engine"
+  },
+  {
+   "name": "Ren'Py",
+   "aliases": [
+    "Renpy"
+   ],
+   "judge": "npe",
+   "why": "Visual novel engine"
+  },
+  {
+   "name": "Adventure Game Studio",
+   "aliases": [
+    "AGS"
+   ],
+   "judge": "npe",
+   "why": "Adventure game engine"
+  },
+  {
+   "name": "SCUMM",
+   "aliases": [],
+   "judge": "npe",
+   "why": "LucasArts adventure engine"
+  },
+  {
+   "name": "Tinsel",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Revolution adventure engine"
+  },
+  {
+   "name": "RPG Maker",
+   "aliases": [
+    "RPGMaker"
+   ],
+   "judge": "heisenbug",
+   "why": "Role-playing game engine"
+  },
+  {
+   "name": "CryEngine",
+   "aliases": [
+    "Cry Engine"
+   ],
+   "judge": "npe",
+   "why": "Crytek real-time engine"
+  },
+  {
+   "name": "Quake II engine",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Named id Tech 2 version, may be out"
+  },
+  {
+   "name": "Blender Game Engine",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Built into Blender, content tool overlap"
+  },
+  {
+   "name": "Luanti",
+   "aliases": [
+    "Minetest"
+   ],
+   "judge": "race",
+   "why": "Open voxel game engine"
+  },
+  {
+   "name": "RenderWare",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Criterion engine, may be middleware"
+  },
+  {
+   "name": "Roblox",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Platform doubles as engine, ambiguous"
+  },
+  {
+   "name": "StepMania",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open rhythm game engine"
+  },
+  {
+   "name": "Virtual Theatre",
+   "aliases": [],
+   "judge": "race",
+   "why": "Revolution adventure engine"
+  },
+  {
+   "name": "Sherlock engine",
+   "aliases": [
+    "Sherlock"
+   ],
+   "judge": "heisenbug",
+   "why": "ScummVM-documented proprietary engine"
+  },
+  {
+   "name": "Sword2 engine",
+   "aliases": [
+    "Sword2"
+   ],
+   "judge": "heisenbug",
+   "why": "ScummVM-documented Broken Sword engine"
+  },
+  {
+   "name": "CGE engine",
+   "aliases": [
+    "CGE2"
+   ],
+   "judge": "heisenbug",
+   "why": "ScummVM-documented proprietary engine"
+  },
+  {
+   "name": "LURE engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ScummVM-documented Lure engine"
+  },
+  {
+   "name": "Stencyl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public 2D game engine"
+  },
+  {
+   "name": "GDevelop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open-source game engine"
+  },
+  {
+   "name": "Crystal Tools",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Square Enix proprietary engine"
+  },
+  {
+   "name": "3D GameStudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public Conitec game engine"
+  },
+  {
+   "name": "DX Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public 3D game engine"
+  },
+  {
+   "name": "C4 Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public Terathon game engine"
+  },
+  {
+   "name": "Buildbox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public no-code mobile engine"
+  },
+  {
+   "name": "CraftStudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public 3D game engine"
+  },
+  {
+   "name": "GameSalad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public no-code game engine"
+  },
+  {
+   "name": "Dim3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open-source game engine"
+  },
+  {
+   "name": "DimensioneX Multiplayer Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named multiplayer game engine"
+  },
+  {
+   "name": "Flare3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public 3D engine for Flash"
+  },
+  {
+   "name": "Blend4Web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public web 3D game engine"
+  },
+  {
+   "name": "Delta3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open-source game and simulation engine"
+  },
+  {
+   "name": "Qfusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Warsow game engine"
+  },
+  {
+   "name": "ORX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open-source game engine"
+  }
+ ]
+}

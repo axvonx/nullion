@@ -1,0 +1,647 @@
+{
+ "subkinds": [
+  {
+   "name": "mesh and solid geometry",
+   "answers": [
+    {
+     "name": "OBJ",
+     "aliases": [
+      "Wavefront OBJ",
+      "Wavefront .obj",
+      ".obj"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "STL",
+     "aliases": [
+      "stereolithography",
+      "STereoLithography",
+      "Standard Tessellation Language",
+      ".stl"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PLY",
+     "aliases": [
+      "Polygon File Format",
+      "Stanford PLY",
+      ".ply"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "3MF",
+     "aliases": [
+      "3D Manufacturing Format",
+      "3D Manufacturing",
+      "3mf"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "STEP",
+     "aliases": [
+      "ISO 10303",
+      "Standard for the Exchange of Product model data",
+      ".step",
+      ".stp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AMF",
+     "aliases": [
+      "Additive Manufacturing Format",
+      ".amf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "U3D",
+     "aliases": [
+      "Universal 3D",
+      "Universal 3D file format",
+      ".u3d"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DXF",
+     "aliases": [
+      "Drawing Exchange Format",
+      "AutoCAD DXF",
+      ".dxf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XYZ",
+     "aliases": [
+      "XYZ point cloud",
+      ".xyz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IGES",
+     "aliases": [
+      "Initial Graphics Exchange Specification",
+      ".igs",
+      "IGS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Parasolid",
+     "aliases": [
+      "Parasolid XT",
+      "X_T",
+      ".x_t"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OFF",
+     "aliases": [
+      "Object File Format",
+      "Geomview OFF",
+      ".off"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NFF",
+     "aliases": [
+      "Neutral File Format",
+      "Eric Haines NFF",
+      ".nff"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PRC",
+     "aliases": [
+      "Product Representation Compact",
+      ".prc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BREP",
+     "aliases": [
+      "OpenCASCADE BREP",
+      "BRep",
+      ".brep"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VTK",
+     "aliases": [
+      "VTK legacy",
+      "Visualization Toolkit",
+      ".vtk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GTS",
+     "aliases": [
+      "GNU Triangulated Surface",
+      ".gts"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenCTM",
+     "aliases": [
+      "OpenCTM mesh",
+      ".ctm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ACIS SAT",
+     "aliases": [
+      "Spatial ACIS",
+      "SAT format",
+      ".sat"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3D file formats",
+     "why": "enumerates 3D format articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "why": "broad file-format list to filter for geometry"
+    },
+    {
+     "kind": "github",
+     "ref": "assimp/assimp",
+     "path": "code/AssetLib",
+     "why": "one importer directory per mesh format"
+    }
+   ]
+  },
+  {
+   "name": "scene interchange",
+   "answers": [
+    {
+     "name": "glTF",
+     "aliases": [
+      "GL Transmission Format",
+      "glb",
+      ".gltf",
+      ".glb"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "COLLADA",
+     "aliases": [
+      "Collada DAE",
+      ".dae",
+      "Digital Asset Exchange"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VRML",
+     "aliases": [
+      "Virtual Reality Modeling Language",
+      "VRML97",
+      ".wrl"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "X3D",
+     "aliases": [
+      "Extensible 3D",
+      "X3D XML",
+      ".x3d"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "USD",
+     "aliases": [
+      "Universal Scene Description",
+      "USDZ",
+      ".usd",
+      ".usda",
+      ".usdz"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CityGML",
+     "aliases": [
+      "City Geography Markup Language",
+      ".gml"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IFC",
+     "aliases": [
+      "Industry Foundation Classes",
+      ".ifc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NIF",
+     "aliases": [
+      "NetImmerse File Format",
+      "Gamebryo NIF",
+      ".nif"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Unreal T3D",
+     "aliases": [
+      "Unreal Editor T3D",
+      "T3D text",
+      ".t3d"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "3D Tiles",
+     "aliases": [
+      "Cesium 3D Tiles",
+      "b3dm tiles",
+      ".b3dm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenGEX",
+     "aliases": [
+      "Open Game Engine Exchange",
+      "OpenGEX format",
+      ".ogex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "3DXML",
+     "aliases": [
+      "3D XML",
+      "Dassault 3DXML",
+      ".3dxml"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JT",
+     "aliases": [
+      "JT Open",
+      "JT format",
+      ".jt"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenSceneGraph",
+     "aliases": [
+      "OSG format",
+      ".osg",
+      ".osgb"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open Inventor",
+     "aliases": [
+      "Open Inventor ASCII",
+      ".iv"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3D file formats",
+     "why": "enumerates 3D format articles"
+    },
+    {
+     "kind": "github",
+     "ref": "assimp/assimp",
+     "path": "code/AssetLib",
+     "why": "importer directory per scene format"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "why": "broad file-format list to filter for scene formats"
+    }
+   ]
+  },
+  {
+   "name": "proprietary exchange",
+   "answers": [
+    {
+     "name": "FBX",
+     "aliases": [
+      "Autodesk FBX",
+      "Filmbox",
+      ".fbx"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "3DS",
+     "aliases": [
+      "3D Studio",
+      "3D Studio mesh",
+      ".3ds"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LWO",
+     "aliases": [
+      "LightWave Object",
+      "Lightwave LWO",
+      ".lwo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XSI",
+     "aliases": [
+      "Softimage XSI",
+      "XSI format",
+      ".xsi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Maya ASCII",
+     "aliases": [
+      "Maya ASCII .ma",
+      "Maya binary .mb",
+      ".ma",
+      ".mb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ASE",
+     "aliases": [
+      "ASCII Scene Export",
+      ".ase"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenFlight",
+     "aliases": [
+      "Multigen OpenFlight",
+      "OpenFlight FLT",
+      ".flt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "3DMF",
+     "aliases": [
+      "3D Metafile",
+      "QuickDraw 3D metafile",
+      ".3dmf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LWS",
+     "aliases": [
+      "LightWave Scene",
+      "LWS scene",
+      ".lws"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PMX",
+     "aliases": [
+      "MikuMikuDance PMX",
+      ".pmx"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PMD",
+     "aliases": [
+      "MikuMikuDance PMD",
+      ".pmd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DirectX X",
+     "aliases": [
+      "DirectX X file",
+      "X file format",
+      "DirectX .x"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MS3D",
+     "aliases": [
+      "Milkshape 3D",
+      ".ms3d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Valve MDL",
+     "aliases": [
+      "Source engine MDL",
+      ".mdl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LXO",
+     "aliases": [
+      "Luxology Modo LXO",
+      "Modo LXO",
+      ".lxo"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "assimp/assimp",
+     "path": "code/AssetLib",
+     "why": "importer directory per proprietary format"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "why": "broad file-format list to filter for vendor formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:3D file formats",
+     "why": "enumerates 3D format articles"
+    }
+   ]
+  },
+  {
+   "name": "animation and motion data",
+   "answers": [
+    {
+     "name": "BVH",
+     "aliases": [
+      "Biovision Hierarchy",
+      "Biovision BVH",
+      ".bvh"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MD2",
+     "aliases": [
+      "Quake II model",
+      "Quake 2 MD2",
+      ".md2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MD3",
+     "aliases": [
+      "Quake III model",
+      "Quake 3 MD3",
+      ".md3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alembic",
+     "aliases": [
+      "Alembic cache",
+      "Alembic format",
+      ".abc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Valve SMD",
+     "aliases": [
+      "Valve Studiomodel",
+      "Source SMD",
+      ".smd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MD5MESH",
+     "aliases": [
+      "Doom 3 MD5 mesh",
+      "MD5 mesh",
+      ".md5mesh"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MD5ANIM",
+     "aliases": [
+      "MD5 animation",
+      ".md5anim"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IQM",
+     "aliases": [
+      "Inter-Quake Model",
+      "Inter Quake Model",
+      ".iqm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ASF/AMC",
+     "aliases": [
+      "Acclaim Skeleton File",
+      "Acclaim ASF AMC",
+      ".asf",
+      ".amc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "C3D",
+     "aliases": [
+      "C3D motion capture",
+      ".c3d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OGRE skeleton",
+     "aliases": [
+      "Ogre3D mesh",
+      ".skeleton",
+      ".mesh"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Unreal PSA/PSK",
+     "aliases": [
+      "Unreal PSA",
+      "Unreal PSK",
+      ".psa",
+      ".psk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HTR",
+     "aliases": [
+      "Hierarchical Translation Rotation",
+      "HTR motion",
+      ".htr"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "assimp/assimp",
+     "path": "code/AssetLib",
+     "why": "importer directory per animation-capable format"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "why": "broad file-format list to filter for animation formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:3D file formats",
+     "why": "enumerates 3D format articles"
+    }
+   ]
+  }
+ ]
+}

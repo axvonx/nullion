@@ -1,375 +1,106 @@
 {
  "non-cryptographic-hash-function": [
   {
-   "name": "MurmurHash",
-   "aliases": [
-    "MurmurHash1",
-    "MurmurHash2",
-    "MurmurHash3",
-    "PMurHash"
-   ],
-   "pin": "womm"
-  },
-  {
-   "name": "xxHash",
-   "aliases": [
-    "xxh3"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "MD5",
+   "name": "CRC-8",
    "aliases": [],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "SHA-1",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "SHA-3",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "CRC32",
-   "aliases": [
-    "crc32c",
-    "crc",
-    "crc32_hw"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "CRC64",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "SipHash",
-   "aliases": [
-    "halfsiphash"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CityHash",
-   "aliases": [
-    "City",
-    "CityCrc"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "FarmHash",
-   "aliases": [
-    "farmhash-c"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "BLAKE2",
-   "aliases": [
-    "blake2b",
-    "blake2s"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "RIPEMD",
-   "aliases": [
-    "rmd128",
-    "rmd160",
-    "rmd256",
-    "RIPEMD-128",
-    "RIPEMD-160",
-    "RIPEMD-256"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "HighwayHash",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SpookyHash",
-   "aliases": [
-    "Spooky",
-    "SpookyV2"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "lookup3",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "wyhash",
-   "aliases": [
-    "wyhash32",
-    "wyhash_condom"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "aHash",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SeaHash",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "tabulation hashing",
-   "aliases": [
-    "tabulation"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "SuperFastHash",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "MetroHash",
-   "aliases": [
-    "cmetrohash",
-    "cmetrohash64"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "CLHash",
+   "name": "CRC-16",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "MeowHash",
-   "aliases": [
-    "meow_hash_x64_aesni"
-   ],
-   "pin": "bitflip"
+   "name": "BSD checksum",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
-   "name": "GxHash",
+   "name": "SYSV checksum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cksum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Longitudinal redundancy check",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Toeplitz Hash Algorithm",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "rapidhash",
+   "name": "Rabin fingerprint",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "t1ha",
+   "name": "SimHash",
    "aliases": [],
    "judge": "race"
-  },
-  {
-   "name": "komihash",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "UMASH",
-   "aliases": [
-    "umash_long"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "VMAC",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Chaskey",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Edon-R",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "a5hash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Discohash",
-   "aliases": [
-    "discohash1",
-    "discohash2",
-    "discohash_512"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "falkhash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "fasthash",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "FARSH",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "fhtw",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "floppsyhash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HalftimeHash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "hasshe2",
-   "aliases": [
-    "hassh64"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "jodyhash",
-   "aliases": [
-    "jody_hash32",
-    "jody_hash64"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "k-hashv",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "khash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LaneHash",
-   "aliases": [
-    "lanehash_aes"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "mir-hash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MUM",
-   "aliases": [
-    "mum_v3",
-    "MUM-hash"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "mx3",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "o1hash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "pengyhash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Pippip",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PMP_Multilinear",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "polymur-hash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "prvhash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Rainbow",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Rainstorm",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "silicium_hash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "tifuhash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "tsip",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "w1hash",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "xmsx",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "aesni-hash",
-   "aliases": [
-    "aesnihash-peterrk"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "beamsplitter",
-   "aliases": [],
-   "judge": "heisenbug"
   }
  ],
+ "_samename": {
+  "folded": {
+   "PJW hash": [
+    "PJW hash function"
+   ],
+   "lookup3": [
+    "Jenkins hash function"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "CRC32",
+    "b": "CRC-8",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32",
+    "b": "CRC-16",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PJW hash",
+    "b": "PJW hash function",
+    "score": 1.99,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "lookup3",
+    "b": "Jenkins hash function",
+    "score": 1.91,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Jenkins hash function",
+    "b": "PJW hash function",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD checksum",
+    "b": "SYSV checksum",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "non-cryptographic-hash-function": [
    "hash"

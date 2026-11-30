@@ -1,0 +1,33 @@
+{
+ "instruction-set-architecture": [
+  {
+   "name": "PowerPC",
+   "aliases": [
+    "Ppc64"
+   ],
+   "judge": "off-by-one",
+   "why": "Named general-purpose ISA; scope example"
+  },
+  {
+   "name": "Elbrus 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Could be a chip line, not ISA"
+  },
+  {
+   "name": "Nova",
+   "aliases": [
+    "Data General Nova"
+   ],
+   "judge": "heisenbug",
+   "why": "Named minicomputer ISA family"
+  },
+  {
+   "name": "PDP-5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named minicomputer ISA, like PDP-11"
+  }
+ ]
+}

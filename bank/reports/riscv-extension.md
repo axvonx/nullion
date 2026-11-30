@@ -94,3 +94,16 @@ In the bank file but not scored: none
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
+## Re-source report
+
+2026-11-30 08:44 UTC, scripts/bank/resource.py (pipeline v1, 4ac4f77+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 78 -> 78 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 60): 47 -> 47 playable. Still missed (no source names them; add by hand if they belong): I, L, J, T, P, Zkb, Zcmop, Zvkb, Svadu, Smcntrpmf, Ssccptr, Smrnmi, Smdbltrp.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 4,878 tokens in, 11,848 out; 69 s wall (scope 20s, memory 47s, sources 2s).
+
+### Added, by tier
+

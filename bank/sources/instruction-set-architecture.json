@@ -1,16 +1,16 @@
 {
  "sources": [
   {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org"
+  },
+  {
    "name": "GCC source",
    "url": "https://gcc.gnu.org"
   },
   {
    "name": "LLVM source",
    "url": "https://llvm.org"
-  },
-  {
-   "name": "QEMU source",
-   "url": "https://www.qemu.org"
   }
  ]
 }

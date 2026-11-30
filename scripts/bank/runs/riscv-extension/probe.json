@@ -1,0 +1,555 @@
+[
+ {
+  "name": "I",
+  "aliases": [
+   "Base Integer",
+   "integer"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "common"
+ },
+ {
+  "name": "M",
+  "aliases": [
+   "Multiply",
+   "Multiplication",
+   "integer multiply"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "common"
+ },
+ {
+  "name": "A",
+  "aliases": [
+   "Atomic",
+   "Atomics",
+   "atomic instructions"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "common"
+ },
+ {
+  "name": "F",
+  "aliases": [
+   "Single-precision float",
+   "single precision",
+   "float"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "common"
+ },
+ {
+  "name": "D",
+  "aliases": [
+   "Double-precision float",
+   "double precision",
+   "double"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "common"
+ },
+ {
+  "name": "C",
+  "aliases": [
+   "Compressed",
+   "RVC",
+   "compressed instructions"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "common"
+ },
+ {
+  "name": "V",
+  "aliases": [
+   "Vector",
+   "RVV",
+   "vector extension"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "common"
+ },
+ {
+  "name": "B",
+  "aliases": [
+   "Bit manipulation",
+   "bitmanip",
+   "bit manip"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "mid"
+ },
+ {
+  "name": "Q",
+  "aliases": [
+   "Quad-precision",
+   "quad precision",
+   "quad"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "mid"
+ },
+ {
+  "name": "L",
+  "aliases": [
+   "Decimal floating point",
+   "decimal float",
+   "decimal"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "deep"
+ },
+ {
+  "name": "J",
+  "aliases": [
+   "Dynamic languages",
+   "dynamic language",
+   "dynamic"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "deep"
+ },
+ {
+  "name": "T",
+  "aliases": [
+   "Transactional memory",
+   "transactional",
+   "transact"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "deep"
+ },
+ {
+  "name": "P",
+  "aliases": [
+   "Packed SIMD",
+   "packed",
+   "packed simd"
+  ],
+  "sub_kind": "single-letter",
+  "depth": "deep"
+ },
+ {
+  "name": "Zicsr",
+  "aliases": [
+   "zicsr",
+   "CSR extension"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "common"
+ },
+ {
+  "name": "Zifencei",
+  "aliases": [
+   "zifencei",
+   "instruction-fetch fence"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "common"
+ },
+ {
+  "name": "Zicntr",
+  "aliases": [
+   "zicntr",
+   "counters"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "common"
+ },
+ {
+  "name": "Zba",
+  "aliases": [
+   "zba",
+   "address generation"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "common"
+ },
+ {
+  "name": "Zbb",
+  "aliases": [
+   "zbb",
+   "basic bit manipulation"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "common"
+ },
+ {
+  "name": "Zbs",
+  "aliases": [
+   "zbs",
+   "single-bit"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "common"
+ },
+ {
+  "name": "Zmmul",
+  "aliases": [
+   "zmmul",
+   "multiply only"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "common"
+ },
+ {
+  "name": "Zfh",
+  "aliases": [
+   "zfh",
+   "half precision",
+   "half-precision float"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "common"
+ },
+ {
+  "name": "Zicond",
+  "aliases": [
+   "zicond",
+   "conditional ops"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zcmp",
+  "aliases": [
+   "zcmp",
+   "push pop extension"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zicbom",
+  "aliases": [
+   "zicbom",
+   "cache block management"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zicboz",
+  "aliases": [
+   "zicboz",
+   "cache block zero"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zicbop",
+  "aliases": [
+   "zicbop",
+   "cache block prefetch"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zkn",
+  "aliases": [
+   "zkn",
+   "NIST scalar crypto"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zkb",
+  "aliases": [
+   "zkb",
+   "crypto bit manipulation"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zfhmin",
+  "aliases": [
+   "zfhmin",
+   "minimal half precision"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zfinx",
+  "aliases": [
+   "zfinx",
+   "FP in integer registers"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zihintpause",
+  "aliases": [
+   "zihintpause",
+   "pause hint"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zca",
+  "aliases": [
+   "zca",
+   "compressed base"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zihintntl",
+  "aliases": [
+   "zihintntl",
+   "non-temporal hint"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zfa",
+  "aliases": [
+   "zfa",
+   "additional FP instructions"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Zcb",
+  "aliases": [
+   "zcb",
+   "simple code size"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zacas",
+  "aliases": [
+   "zacas",
+   "atomic compare and swap"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zawrs",
+  "aliases": [
+   "zawrs",
+   "wait on reservation set"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zabha",
+  "aliases": [
+   "zabha",
+   "byte halfword atomics"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zimop",
+  "aliases": [
+   "zimop",
+   "may-be-operations"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zcmop",
+  "aliases": [
+   "zcmop",
+   "compressed may-be-ops"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zvbb",
+  "aliases": [
+   "zvbb",
+   "vector bit manipulation"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zkr",
+  "aliases": [
+   "zkr",
+   "entropy source"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zvkned",
+  "aliases": [
+   "zvkned",
+   "vector AES"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zkt",
+  "aliases": [
+   "zkt",
+   "data independent timing"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zvkb",
+  "aliases": [
+   "zvkb",
+   "vector crypto bit manipulation"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zcmt",
+  "aliases": [
+   "zcmt",
+   "table jump"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Zdinx",
+  "aliases": [
+   "zdinx",
+   "double FP in integer registers"
+  ],
+  "sub_kind": "Z-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Sstc",
+  "aliases": [
+   "sstc",
+   "supervisor timer compare"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Svadu",
+  "aliases": [
+   "svadu",
+   "hardware A/D updates"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Sscofpmf",
+  "aliases": [
+   "sscofpmf",
+   "counter overflow"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Smcntrpmf",
+  "aliases": [
+   "smcntrpmf",
+   "counter privilege"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "mid"
+ },
+ {
+  "name": "Svpbmt",
+  "aliases": [
+   "svpbmt",
+   "page-based memory types"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Svinval",
+  "aliases": [
+   "svinval",
+   "fine-grained TLB invalidation"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Svnapot",
+  "aliases": [
+   "svnapot",
+   "NAPOT pages"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Smepmp",
+  "aliases": [
+   "smepmp",
+   "enhanced PMP"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Smstateen",
+  "aliases": [
+   "smstateen",
+   "state enable"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Ssaia",
+  "aliases": [
+   "ssaia",
+   "advanced interrupt architecture"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Ssccptr",
+  "aliases": [
+   "ssccptr",
+   "cache-coherent page table reads"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Smrnmi",
+  "aliases": [
+   "smrnmi",
+   "resumable NMI"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "deep"
+ },
+ {
+  "name": "Smdbltrp",
+  "aliases": [
+   "smdbltrp",
+   "double trap"
+  ],
+  "sub_kind": "S-prefixed",
+  "depth": "deep"
+ }
+]

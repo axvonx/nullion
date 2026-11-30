@@ -1,0 +1,460 @@
+{
+ "subkinds": [
+  {
+   "name": "real-time engines",
+   "answers": [
+    {
+     "name": "Unity",
+     "aliases": [
+      "Unity Engine",
+      "Unity3D"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Unreal Engine",
+     "aliases": [
+      "UE",
+      "UE5",
+      "Unreal"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Godot",
+     "aliases": [
+      "Godot Engine"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Source",
+     "aliases": [
+      "Source Engine"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "id Tech",
+     "aliases": [
+      "idTech",
+      "id Tech Engine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CryEngine",
+     "aliases": [
+      "Cry Engine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LithTech",
+     "aliases": [
+      "Lith Tech"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stingray",
+     "aliases": [
+      "Stingray Engine",
+      "Bitsquid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Torque 3D",
+     "aliases": [
+      "Torque Game Engine",
+      "Torque"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Defold",
+     "aliases": [
+      "Defold Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bevy",
+     "aliases": [
+      "Bevy Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gamebryo",
+     "aliases": [
+      "Gamebryo Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BigWorld",
+     "aliases": [
+      "BigWorld Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Unigine",
+     "aliases": [
+      "Unigine Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Open 3D Engine",
+     "aliases": [
+      "O3DE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lumberyard",
+     "aliases": [
+      "Amazon Lumberyard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Flax Engine",
+     "aliases": [
+      "Flax"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stride",
+     "aliases": [
+      "Stride Engine",
+      "Xenko"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Genesis3D",
+     "aliases": [
+      "Genesis 3D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Crystal Space",
+     "aliases": [
+      "CrystalSpace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NeoAxis",
+     "aliases": [
+      "NeoAxis Engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nebula Device",
+     "aliases": [
+      "Nebula Engine"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_game_engines.json",
+     "why": "Wikipedia list of game engines, the main enumeration of public engines"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_game_engines.links.txt",
+     "why": "Article links from the same list, for engine names with their article titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game engines",
+     "why": "Wikipedia category collecting game engine articles"
+    }
+   ]
+  },
+  {
+   "name": "proprietary studio engines",
+   "answers": [
+    {
+     "name": "SCUMM",
+     "aliases": [
+      "SCUMM Engine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tinsel",
+     "aliases": [
+      "Tinsel Engine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Infinity Engine",
+     "aliases": [
+      "Infinity engine",
+      "BioWare Infinity"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Build",
+     "aliases": [
+      "Build Engine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Glacier",
+     "aliases": [
+      "Glacier Engine",
+      "Glacier 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Decima",
+     "aliases": [
+      "Decima Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dunia",
+     "aliases": [
+      "Dunia Engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frostbite",
+     "aliases": [
+      "Frostbite Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Snowdrop",
+     "aliases": [
+      "Snowdrop Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RAGE",
+     "aliases": [
+      "Rockstar Advanced Game Engine",
+      "RAGE Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Creation Engine",
+     "aliases": [
+      "Bethesda Creation Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Anvil",
+     "aliases": [
+      "Anvil Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fox Engine",
+     "aliases": [
+      "Kojima Fox Engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Luminous Engine",
+     "aliases": [
+      "Luminous Studio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Infernal Engine",
+     "aliases": [
+      "Insomniac Engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dagor Engine",
+     "aliases": [
+      "Dagor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chrome Engine",
+     "aliases": [
+      "Techland Chrome Engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Serious Engine",
+     "aliases": [
+      "Croteam Serious Engine"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scummvm/scummvm",
+     "path": "engines",
+     "why": "Directory of ScummVM engine modules covering LucasArts and Sierra studio engines"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_game_engines.json",
+     "why": "Wikipedia list of game engines, including studio-internal engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game engines",
+     "why": "Wikipedia category of game engine articles, including proprietary engines"
+    }
+   ]
+  },
+  {
+   "name": "adventure and story engines",
+   "answers": [
+    {
+     "name": "Adventure Game Studio",
+     "aliases": [
+      "AGS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Twine",
+     "aliases": [
+      "Twine 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ren'Py",
+     "aliases": [
+      "Renpy",
+      "RenPy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GameMaker",
+     "aliases": [
+      "GameMaker Studio",
+      "GameMaker Studio 2"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RPG Maker",
+     "aliases": [
+      "RPGMaker",
+      "RPG Maker Engine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Construct",
+     "aliases": [
+      "Construct 3",
+      "Scirra Construct"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bitsy",
+     "aliases": [
+      "Bitsy Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Visual Novel Maker",
+     "aliases": [
+      "VN Maker",
+      "VNM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TADS",
+     "aliases": [
+      "Text Adventure Development System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hugo",
+     "aliases": [
+      "Hugo Engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ADRIFT",
+     "aliases": [
+      "ADRIFT Engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sierra AGI",
+     "aliases": [
+      "AGI engine",
+      "Adventure Game Interpreter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sierra SCI",
+     "aliases": [
+      "SCI engine",
+      "Sierra Creative Interpreter"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "scummvm/scummvm",
+     "path": "engines",
+     "why": "Directory of ScummVM engine modules for adventure game families"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_game_engines.json",
+     "why": "Wikipedia list of game engines, including adventure and visual novel engines"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_game_engines.links.txt",
+     "why": "Article links from the game engine list for adventure and story tools"
+    }
+   ]
+  }
+ ]
+}

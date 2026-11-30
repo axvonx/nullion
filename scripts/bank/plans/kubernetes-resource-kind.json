@@ -3,101 +3,6 @@
   {
    "repo": "kubernetes/website",
    "path": "content/en/docs/reference/kubernetes-api/admissionregistration",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/apiextensions",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/apiregistration",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/apps",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/autoscaling",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/batch",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/certificates",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/coordination",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/core",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/discovery",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/events",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/flowcontrol",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/networking",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/node",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/policy",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/rbac",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/resource",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/scheduling",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/storage",
-   "type": "dir"
-  },
-  {
-   "repo": "kubernetes/website",
-   "path": "content/en/docs/reference/kubernetes-api/admissionregistration",
    "type": "file"
   },
   {
@@ -193,5 +98,139 @@
  ],
  "context": [
   "kubernetes"
- ]
+ ],
+ "covers": {
+  "workloads": [
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/admissionregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiextensions",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apps",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/autoscaling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/batch",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/certificates",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/coordination",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/core",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/discovery",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/events",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/flowcontrol",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/networking",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/node",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/policy",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/rbac",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/resource",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/scheduling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/storage"
+  ],
+  "core objects": [
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/core"
+  ],
+  "policy and flow control": [
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/admissionregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiextensions",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apps",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/autoscaling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/batch",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/certificates",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/coordination",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/core",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/discovery",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/events",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/flowcontrol",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/networking",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/node",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/policy",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/rbac",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/resource",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/scheduling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/storage"
+  ],
+  "networking": [
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/admissionregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiextensions",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apps",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/autoscaling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/batch",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/certificates",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/coordination",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/core",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/discovery",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/events",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/flowcontrol",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/networking",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/node",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/policy",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/rbac",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/resource",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/scheduling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/storage"
+  ],
+  "storage": [
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/admissionregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiextensions",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apps",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/autoscaling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/batch",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/certificates",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/coordination",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/core",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/discovery",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/events",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/flowcontrol",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/networking",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/node",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/policy",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/rbac",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/resource",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/scheduling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/storage"
+  ],
+  "access control": [
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/core"
+  ],
+  "scaling and scheduling": [
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/admissionregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiextensions",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apps",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/autoscaling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/batch",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/certificates",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/coordination",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/core",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/discovery",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/events",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/flowcontrol",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/networking",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/node",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/policy",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/rbac",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/resource",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/scheduling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/storage"
+  ],
+  "cluster plumbing": [
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/admissionregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiextensions",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apiregistration",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/apps",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/autoscaling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/batch",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/certificates",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/coordination",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/core",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/discovery",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/events",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/flowcontrol",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/networking",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/node",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/policy",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/rbac",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/resource",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/scheduling",
+   "kubernetes/website/content/en/docs/reference/kubernetes-api/storage"
+  ]
+ }
 }

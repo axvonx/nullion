@@ -1,0 +1,114 @@
+[
+ {
+  "name": "Cyclic redundancy check",
+  "a": {
+   "name": "Cyclic redundancy check",
+   "aliases": [
+    "CRC"
+   ],
+   "judge": "npe",
+   "evidence": "Cyclic redundancy check (Wikipedia Category:Hash functions (article titles))"
+  },
+  "b": {
+   "name": "Cyclic redundancy check",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cyclic redundancy check (Wikipedia Category:Hash functions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CRC-32",
+  "a": {
+   "name": "CRC-32",
+   "aliases": [
+    "crc32"
+   ],
+   "judge": "race",
+   "evidence": "crc32-generated-constants (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ssdeep",
+  "a": {
+   "name": "Ssdeep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ssdeep (Wikipedia Category:Hash functions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CityHash",
+  "a": {
+   "name": "CityHash",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FarmHash",
+  "a": {
+   "name": "FarmHash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "farmhash-c-test (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spooky",
+  "a": {
+   "name": "Spooky",
+   "aliases": [
+    "SpookyHash"
+   ],
+   "judge": "leak",
+   "evidence": "SpookyTest (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RainStorm",
+  "a": {
+   "name": "RainStorm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rainstorm_test (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "falkhash",
+  "a": {
+   "name": "falkhash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "falkhash-elf64 (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MetroHash",
+  "a": {
+   "name": "MetroHash",
+   "aliases": [
+    "cmetrohash"
+   ],
+   "judge": "heisenbug",
+   "evidence": "opt_cmetrohash (rurban/smhasher/ (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

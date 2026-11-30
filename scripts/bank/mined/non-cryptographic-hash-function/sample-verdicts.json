@@ -1,102 +1,47 @@
 {
- "SHA-3": {
+ "CRC-8": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named CRC variant in the List of hash functions registry and the CRC family the scope explicitly covers; a published variant of CRC, used as a checksum."
  },
- "Rainbow": {
+ "cksum": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named checksum algorithm in the Checksum algorithms category and the hash-function registry; it is the POSIX cksum CRC-32 variant, an implementation with its own name."
  },
- "PMP_Multilinear": {
+ "Toeplitz Hash Algorithm": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named non-cryptographic hash design in Category:Hash functions and its own Wikipedia article; used in RSS receive-side scaling. Not a keyed PRF or MAC."
  },
- "SHA-1": {
+ "Longitudinal redundancy check": {
   "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "tier_ok": false,
+  "why": "Named XOR-based checksum in the hash-function registry and its own article. It is a basic, widely taught checksum, so heisenbug (deep internals only) is too deep; leak or off-by-one fits better."
  },
- "o1hash": {
+ "SYSV checksum": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named System V sum checksum in Category:Checksum algorithms and the registry, with its own article. Specialist-level knowledge, so race condition fits."
  },
- "CityHash": {
+ "BSD checksum": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named BSD sum checksum in Category:Checksum algorithms and the registry, with its own article. Specialist-level knowledge, so race condition fits."
  },
- "Discohash": {
+ "CRC-16": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named CRC variant in the hash-function registry; a published variant of the CRC family covered by scope. Memory leak is plausible for systems people."
  },
- "floppsyhash": {
+ "Rabin fingerprint": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named fingerprinting hash scheme in the registry with its own article; non-cryptographic. Specialist knowledge fits race condition."
  },
- "UMASH": {
+ "SimHash": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Pippip": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "HighwayHash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "pengyhash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "xxHash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "silicium_hash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "jodyhash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "RIPEMD": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "polymur-hash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "mir-hash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "prvhash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Rainstorm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named locality-sensitive hash in Category:Hash functions with its own article; non-cryptographic fixed-size fingerprint. Niche internals fit heisenbug."
  }
 }
