@@ -4,7 +4,7 @@ import type { TierId } from '../core/tiers';
 import { look, reducedMotion } from '../looks';
 import { enforce } from '../core/enforce';
 import { FONT, SEAM_H, hash, type Art, type Band } from './art-common';
-import { LAYER_ART_V4, ensureWorldV4, setActiveTopicV4 } from './art-v4';
+import { LAYER_ART_V4, ensureWorldV4, prewarmNextBand, setActiveTopicV4 } from './art-v4';
 import { Collectibles } from './collectibles';
 import { CritterSystem } from './critters';
 import { MANUAL_RARITIES, manualEntryById, manualStore } from '../game/manual';
@@ -323,6 +323,12 @@ export class Scene {
   /** Outside the black region the reveal shows the world refreshed at most every FLICKER_FLOOR_MS, never per frame. */
   private revealLive: Uint8ClampedArray | undefined;
   private revealLiveAt = -Infinity;
+  /** Cached settled reveal backdrop (W × H, lazily allocated) so 60/120Hz frames blit 1 image instead of re-running getImageData. */
+  private revealCache: HTMLCanvasElement;
+  private revealCacheCtx: CanvasRenderingContext2D;
+  private revealCacheValid = false;
+  private revealQuantizedThisFrame = false;
+  private lastDrawAt = -Infinity;
   private rain: { y: number; speed: number }[] = [];
   /** Living System Biosphere critters (unique per layer, animated on artTime, spatial SFX). */
   private critters = new CritterSystem();
@@ -385,6 +391,8 @@ export class Scene {
     this.seamCtx = get2d(this.seam);
     this.seamMask = document.createElement('canvas');
     this.freezeShot = document.createElement('canvas');
+    this.revealCache = document.createElement('canvas');
+    this.revealCacheCtx = get2d(this.revealCache);
     this.resize();
     window.addEventListener('resize', () => this.resize());
     this.bindManualPointer();
@@ -512,6 +520,11 @@ export class Scene {
       this.freezeShot.width = 0;
       this.freezeShot.height = 0;
     }
+    this.revealCacheValid = false;
+    if (this.revealCache.width > 0 || this.revealCache.height > 0) {
+      this.revealCache.width = 0;
+      this.revealCache.height = 0;
+    }
     this.scanlinePat = null;
     this.scanlineOneBitPat = null;
     // Exact integer scale; the overshoot (under one scene pixel) hangs off the right and bottom edges.
@@ -638,8 +651,15 @@ export class Scene {
       this.vignetteCfg = next;
       this.revealStill = undefined; // retaken on the reveal's first frame
       this.revealLive = undefined;
+      this.revealCacheValid = false;
     } else if (!this.vignette.on) {
       return;
+    } else {
+      this.revealCacheValid = false;
+      if (this.revealCache.width > 0 || this.revealCache.height > 0) {
+        this.revealCache.width = 0;
+        this.revealCache.height = 0;
+      }
     }
     const now = performance.now();
     // Reversing mid-fade starts from where the fade got to.
@@ -748,6 +768,7 @@ export class Scene {
    * flat bands. The cursor, tier name and answer are drawn after and stay crisp. Reduced motion jumps to the end state.
    */
   private drawRevealBuffer(now: number, reduced: boolean, camY: number, stack: readonly Layer[]) {
+    this.revealQuantizedThisFrame = false;
     const v = this.vignette;
     const k = reduced ? 1 : Math.max(0, Math.min(1, (now - v.at) / VIGNETTE_MS));
     const a = v.on ? k : 1 - k;
@@ -755,6 +776,14 @@ export class Scene {
     const { W, H } = this;
     const ctx = this.ctx;
     const cfg = this.vignetteCfg;
+    const settled = !cfg.blob && v.on && a >= 1;
+    // Once the reveal vignette has settled, reuse the cached backdrop between 250ms FLICKER_FLOOR_MS ticks
+    // (and indefinitely under reduced motion): 1 drawImage instead of 2 full-screen getImageData/putImageData passes.
+    if (settled && this.revealCacheValid && (reduced || now - this.revealLiveAt < FLICKER_FLOOR_MS)) {
+      ctx.drawImage(this.revealCache, 0, 0);
+      this.revealQuantizedThisFrame = true;
+      return;
+    }
     const bs = Math.min(cfg.maxBlock, bufferBlock(a));
     const img = ctx.getImageData(0, 0, W, H);
     const d = img.data;
@@ -789,6 +818,7 @@ export class Scene {
     const dimScale = 1 - outerDim;
     const alpha16 = (cfg.blob ? cfg.blobAlpha * a : a) * 16;
     const quantised = look('palette') === 'per-layer';
+    const dither = look('dither') === 'bayer';
     const halfBs = bs >> 1;
     let li = layerIndexAtWorldY(camY, this.stackMode);
     let nextTop = li + 1 < stack.length ? bandTop(li + 1, this.stackMode) : Infinity;
@@ -843,10 +873,21 @@ export class Scene {
           d[i + 2] = from[si + 2]!;
         }
       }
-      // Full-colour rows have no palette to fall to: give them a coarse one so the degrade still reads.
-      if (!quantised || LAYER_ART[stack[li]!.id].palette === 'full') quantizeRow(d, yOff << 2, W, y, 'rgb4', true);
+      // Fuse per-layer palette quantization directly into this pass so postProcess doesn't do a second readback.
+      const pal = LAYER_ART[stack[li]!.id].palette;
+      if (!quantised || pal === 'full') quantizeRow(d, yOff << 2, W, y, 'rgb4', true);
+      else quantizeRow(d, yOff << 2, W, y, pal, dither);
     }
     ctx.putImageData(img, 0, 0);
+    this.revealQuantizedThisFrame = true;
+    if (settled) {
+      if (this.revealCache.width !== W || this.revealCache.height !== H) {
+        this.revealCache.width = W;
+        this.revealCache.height = H;
+      }
+      this.revealCacheCtx.putImageData(img, 0, 0);
+      this.revealCacheValid = true;
+    }
   }
 
   get displayDepth() {
@@ -1013,11 +1054,23 @@ export class Scene {
     else if (this.onQueueDone) this.finishQueue();
   }
 
+  /** Mark the scene as running when driven externally from main.ts's unified rAF loop. */
+  markStarted() {
+    this.started = true;
+  }
+
+  /** Advance and draw one scene frame, paced to 60 Hz on >60 Hz displays (e.g. 120 Hz phones) to halve software canvas CPU/upload load. */
+  tick(now: number) {
+    if (now - this.lastDrawAt < 14.5) return;
+    this.lastDrawAt = now;
+    this.frame(now);
+  }
+
   start() {
     this.started = true;
     const loop = (now: number) => {
       requestAnimationFrame(loop);
-      this.frame(now);
+      this.tick(now);
     };
     requestAnimationFrame(loop);
   }
@@ -1061,6 +1114,7 @@ export class Scene {
     this.drawEffects(f);
     this.drawCursorPass(f);
     this.postProcess(f);
+    if (!this.diving && !this.vignette.on) prewarmNextBand(layerIdx, 2);
   }
 
   /** Move the cursor: a dive (eased, with a small overshoot), or a glide toward the target; the camera follows. */
@@ -1280,7 +1334,8 @@ export class Scene {
   private postProcess(f: Frame) {
     const { now, reduced, W, H, ctx, surf, stack, kernelIdx, layerIdx, layer, camY } = f;
     // 5. Color depth: quantize each row by the layer it shows, so the next layer's palette visibly approaches.
-    if (look('palette') === 'per-layer') {
+    // Skipped when drawRevealBuffer already fused palette quantization into its single pass this frame.
+    if (look('palette') === 'per-layer' && !this.revealQuantizedThisFrame) {
       const firstLi = layerIndexAtWorldY(camY, this.stackMode);
       const lastLi = layerIndexAtWorldY(camY + H - 1, this.stackMode);
       let needsQuant = false;
@@ -1641,7 +1696,14 @@ export class Scene {
     }
 
     if (marked) this.drawMark(now, spr, x, y, layerId, reduced);
-    if (visible) drawSprite(ctx, spr, x, y, fill, outline, alpha);
+    if (visible) {
+      if (this.revealQuantizedThisFrame && look('palette') === 'per-layer') {
+        const pal = LAYER_ART[layerId].palette;
+        fill = snapColor(fill, pal);
+        outline = snapColor(outline, pal);
+      }
+      drawSprite(ctx, spr, x, y, fill, outline, alpha);
+    }
   }
 
   /**

@@ -105,6 +105,8 @@ export class Hud {
   private lastDepth = 0;
   private lastNow = 0;
   private lag = 0;
+  private lagStr = '';
+  private floatEls: HTMLElement[] = [];
   private still: boolean | undefined;
   private shownFrames = -1;
   private form: FormId | undefined;
@@ -295,6 +297,7 @@ ${REVEAL_HTML}`;
     this.buildTitleRules();
     this.buildTitleTiers();
     mountPrefsMenu(mount, this.els.barRight!);
+    this.floatEls = [...mount.querySelectorAll<HTMLElement>('.float')];
     mountTactileChrome(); // on document.body: the binder mounts there, outside #app
     // Lives as long as the page (one Hud per page), so its cleanup is never needed.
     // The zoom first: the viewport tracker converts its pixels with it (and its resize listener runs after).
@@ -1174,7 +1177,11 @@ ${REVEAL_HTML}`;
     const next = this.lag + (want - this.lag) * (1 - Math.exp(-dt * 4));
     if (Math.abs(next - this.lag) > 0.05 || (locked && this.lag !== 0)) {
       this.lag = locked ? 0 : next;
-      this.root.style.setProperty('--lag', `${this.lag.toFixed(1)}px`);
+      const nextStr = Math.abs(this.lag) < 0.05 ? '' : `0 ${this.lag.toFixed(1)}px`;
+      if (nextStr !== this.lagStr) {
+        this.lagStr = nextStr;
+        for (const el of this.floatEls) el.style.translate = nextStr;
+      }
     }
   }
 
@@ -1203,7 +1210,7 @@ ${REVEAL_HTML}`;
     const panels = [this.els.console!, this.els.hudBook!, this.layerStack.el];
     panels.forEach((el, i) => {
       if (fx.jiggle <= 0) {
-        if (el.style.translate) el.style.translate = '';
+        if (el.style.translate !== this.lagStr) el.style.translate = this.lagStr;
         return;
       }
       const slow = jiggleSlow(fx.jiggle);
@@ -1211,7 +1218,7 @@ ${REVEAL_HTML}`;
       const t = jiggleClock(now, fx.jiggle);
       const dx = Math.round(Math.sin(t / (41 * slow) + i * 2.1) * 3 * reach);
       const dy = Math.round(Math.cos(t / (49 * slow) + i * 1.3) * 2 * reach);
-      el.style.translate = `${dx}px calc(var(--lag) + ${dy}px)`;
+      el.style.translate = `${dx}px ${(this.lag + dy).toFixed(1)}px`;
     });
   }
 

@@ -74,6 +74,8 @@ export function frame(ctx: Ctx, x: number, y: number, w: number, h: number, col:
   rect(ctx, x + w - 1, y, 1, h, col);
 }
 
+const COG_STEPS = 12;
+
 /** Monumental rotating pixel cogwheel with radially-aligned tapered teeth, hub, spokes, rivets, and rim highlight. */
 export function giantCog(
   ctx: Ctx,
@@ -88,39 +90,51 @@ export function giantCog(
 ) {
   const toothH = 6;
   const outerR = rad + toothH;
-  const innerR = rad - 1;
-  const outerR2 = outerR * outerR;
-  const innerR2 = innerR * innerR;
   const pitch = TAU / teeth;
   const bodyCol = c(body);
+  const holeCol = c(hole);
   const rimCol = c(rim);
-  const cxR = R(cx);
-  const cyR = R(cy);
-
-  // Rasterize radially-aligned, tapered gear teeth seamlessly fused to the rim
-  for (let dy = -outerR; dy <= outerR; dy++) {
-    const dy2 = dy * dy;
-    const maxDx = Math.floor(Math.sqrt(outerR2 - dy2));
-    for (let dx = -maxDx; dx <= maxDx; dx++) {
-      const r2 = dx * dx + dy2;
-      if (r2 < innerR2 || r2 > outerR2) continue;
-      const r = Math.sqrt(r2);
-      const frac = Math.max(0, (r - rad) / toothH);
-      const halfW = 0.27 - frac * 0.09; // trapezoidal taper: wider at root, narrower at tip
-      const u = mod((Math.atan2(dy, dx) - ang) / pitch, 1);
-      const dist = Math.abs(u - 0.5);
-      if (dist <= halfW) {
-        const isEdge = r >= outerR - 1.1 || dist >= halfW - 0.045;
-        ctx.fillStyle = isEdge ? rimCol : bodyCol;
-        ctx.fillRect(cxR + dx, cyR + dy, 1, 1);
+  const drawTeethAndBody = (sc: Ctx, ox: number, oy: number, stepAng: number) => {
+    const innerR = rad - 1;
+    const outerR2 = outerR * outerR;
+    const innerR2 = innerR * innerR;
+    for (let dy = -outerR; dy <= outerR; dy++) {
+      const dy2 = dy * dy;
+      const maxDx = Math.floor(Math.sqrt(outerR2 - dy2));
+      for (let dx = -maxDx; dx <= maxDx; dx++) {
+        const r2 = dx * dx + dy2;
+        if (r2 < innerR2 || r2 > outerR2) continue;
+        const r = Math.sqrt(r2);
+        const frac = Math.max(0, (r - rad) / toothH);
+        const halfW = 0.27 - frac * 0.09; // trapezoidal taper: wider at root, narrower at tip
+        const u = mod((Math.atan2(dy, dx) - stepAng) / pitch, 1);
+        const dist = Math.abs(u - 0.5);
+        if (dist <= halfW) {
+          const isEdge = r >= outerR - 1.1 || dist >= halfW - 0.045;
+          sc.fillStyle = isEdge ? rimCol : bodyCol;
+          sc.fillRect(ox + dx, oy + dy, 1, 1);
+        }
       }
     }
-  }
+    disc(sc, ox, oy, rad, body);
+    ring(sc, ox, oy, rad - 2, rim);
+    ring(sc, ox, oy, Math.max(8, R(rad * 0.66)), hole);
+    disc(sc, ox, oy, Math.max(6, R(rad * 0.54)), hole);
+  };
 
-  disc(ctx, cx, cy, rad, body);
-  ring(ctx, cx, cy, rad - 2, rim);
-  ring(ctx, cx, cy, Math.max(8, R(rad * 0.66)), hole);
-  disc(ctx, cx, cy, Math.max(6, R(rad * 0.54)), hole);
+  // Cache the per-pixel rasterized teeth + body + rim + rings into 12 quantized steps per tooth pitch.
+  // Eliminates ~4,000 fillRect(1x1) + Math.atan2 calls per cog per frame while staying visually identical.
+  if (typeof document !== 'undefined') {
+    const step = Math.floor((mod(ang, pitch) / pitch) * COG_STEPS) % COG_STEPS;
+    const size = outerR * 2 + 2;
+    const half = outerR + 1;
+    const sprite = offscreen(`cog|${rad}|${teeth}|${bodyCol}|${holeCol}|${rimCol}|${step}`, size, size, (sc) => {
+      drawTeethAndBody(sc, half, half, (step / COG_STEPS) * pitch);
+    });
+    ctx.drawImage(sprite, R(cx) - half, R(cy) - half);
+  } else {
+    drawTeethAndBody(ctx, R(cx), R(cy), ang);
+  }
   for (let k = 0; k < 6; k++) {
     const a = ang + (k * TAU) / 6;
     line(ctx, cx, cy, cx + Math.cos(a) * rad * 0.72, cy + Math.sin(a) * rad * 0.72, body);

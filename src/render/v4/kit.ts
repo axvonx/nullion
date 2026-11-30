@@ -259,6 +259,11 @@ export function outlineSilhouette(ctx: Ctx, w: number, h: number, inkHex: string
   ctx.putImageData(img, 0, 0);
 }
 
+/** True when the entity's static body for the current paint is already in the bake cache. */
+export function hasBaked(def: EntityDef, v: number, look: number): boolean {
+  return bakeCache.has(`${def.id}|${v}|${look}|${paintKey()}`);
+}
+
 /** The entity's static body for the current paint, baked on first use (LRU-cached). */
 export function baked(def: EntityDef, v: number, look: number): HTMLCanvasElement {
   const key = `${def.id}|${v}|${look}|${paintKey()}`;

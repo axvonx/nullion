@@ -260,12 +260,13 @@ async function boot() {
   }
   // Debug: ?perf=1 measures the scene's frame time and prints it into the page title (read by headless runs).
   if (DEBUG && new URLSearchParams(location.search).has('perf')) (await import('./debug/perf')).measureFrames(scene);
-  scene.start();
+  scene.markStarted();
 
   const tick = (now: number) => {
     const wall = clock();
     if (game.tick(wall)) hud.onPhaseChange();
     flushSave();
+    scene.tick(now);
     hud.update(now, scene.displayDepth, wall);
     requestAnimationFrame(tick);
   };

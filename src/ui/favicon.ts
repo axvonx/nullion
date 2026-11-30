@@ -126,6 +126,9 @@ export function startFavicon() {
   link.type = 'image/png';
   link.href = baseUrl;
 
+  // Mobile browsers hide tab favicons during play; skip the periodic getImageData + PNG re-encode timer there.
+  if (typeof window !== 'undefined' && window.matchMedia?.('(pointer: coarse)').matches) return;
+
   let idx = 0;
   const schedule = () => {
     const wait = 2000 + Math.floor(Math.random() * 1600);

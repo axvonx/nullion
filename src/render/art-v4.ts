@@ -5,7 +5,7 @@ import { look } from '../looks';
 import { offscreen, vis, type Art, type Band } from './art-common';
 import { LAYER_ART } from '../layers';
 import type { PaletteMode } from './palettes';
-import { c, checkLibrary, drawEntity, setPaint } from './v4/kit';
+import { baked, c, checkLibrary, drawEntity, hasBaked, setPaint } from './v4/kit';
 import { V4_LIBRARIES } from './v4/libraries';
 import { FAR_F, type LayerPlacement, type Placed } from './v4/place';
 import { drawSetpiece } from './v4/setpieces';
@@ -77,6 +77,42 @@ function bandPlacement(idx: number): LayerPlacement {
     bandCache[idx] = pl;
   }
   return pl;
+}
+
+/**
+ * Incrementally pre-place and pre-bake up to `budget` unbaked sprites for the next band below `currentIdx`.
+ * Eliminates cold-layer entry hitches (18+ synchronous offscreen canvas bakes) during dives on mobile.
+ */
+export function prewarmNextBand(currentIdx: number, budget = 2): void {
+  if (!worldSpec) return;
+  const nextIdx = currentIdx + 1;
+  if (nextIdx >= worldSpec.bands.length) return;
+  const stack = layersFor(worldSpec.mode ?? 'daily');
+  const id = stack[nextIdx]?.id;
+  if (!id) return;
+  if (!bandCache[nextIdx]) {
+    bandCache[nextIdx] = placeBandForSpec(worldSpec, nextIdx);
+    return;
+  }
+  const pl = bandCache[nextIdx]!;
+  const pal = look('palette') === 'per-layer' ? LAYER_ART[id].palette : 'full';
+  let remaining = budget;
+  setPaint(pal, LAYER_ART[id].fog);
+  for (const e of pl.far) {
+    if (remaining <= 0) return;
+    if (!hasBaked(e.def, e.v, e.look)) {
+      baked(e.def, e.v, e.look);
+      remaining--;
+    }
+  }
+  setPaint(pal, undefined);
+  for (const e of pl.near) {
+    if (remaining <= 0) return;
+    if (!hasBaked(e.def, e.v, e.look)) {
+      baked(e.def, e.v, e.look);
+      remaining--;
+    }
+  }
 }
 
 /** How many entities of each layer are placed (for the debug read-out and tests of the wiring). */

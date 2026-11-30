@@ -111,9 +111,7 @@ body {
  * Floating: every panel bobs gently (each on its own phase) and lags with the scene's speed (--lag, set by the HUD).
  * `translate` carries the lag and `transform` the bob, so they compose. All of it stops under .still (reduced motion).
  */
-:root { --lag: 0px; }
 .float {
-  translate: 0 var(--lag);
   animation: bob 7s ease-in-out infinite;
 }
 .bar .hud-book { animation-duration: 8.5s; animation-delay: -2s; }
@@ -310,20 +308,30 @@ body {
 .console.low {
   outline: 2px solid var(--fault);
   outline-offset: 2px;
-  animation: alarm-ring 900ms ease-in-out infinite, bob 7s ease-in-out infinite;
+  animation: alarm-ring 900ms steps(2, end) infinite, bob 7s ease-in-out infinite;
 }
 @keyframes alarm-ring { 50% { outline-color: transparent; } }
 
 .watchdog { height: 3px; background: #000; margin: 0 -12px 6px; overflow: hidden; }
 .watchdog-fill {
+  position: relative;
+  overflow: hidden;
   height: 100%;
   transform-origin: left;
-  /* A slow sheen runs along the fill. */
-  background: linear-gradient(90deg, var(--signal) 0 40%, #ffd36b 50%, var(--signal) 60% 100%) 0 0 / 300% 100%;
+  background: var(--signal);
+}
+.watchdog-fill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 35%;
+  background: linear-gradient(90deg, transparent, #ffd36b, transparent);
   animation: sheen 3.2s linear infinite;
+  will-change: transform;
 }
 .watchdog-fill.low { background: var(--fault); animation: pulse 600ms ease-in-out infinite; }
-@keyframes sheen { from { background-position: 100% 0; } to { background-position: -50% 0; } }
+.watchdog-fill.low::after { display: none; }
+@keyframes sheen { from { transform: translateX(-100%); } to { transform: translateX(385%); } }
 @keyframes pulse { 50% { opacity: 0.55; } }
 .wd-secs { flex: none; color: var(--fault); font-size: 18px; }
 .wd-secs:empty { display: none; }
@@ -1070,14 +1078,15 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 
 /* Reduced motion: everything floats still; content changes crossfade instead of moving. */
 .still .float, .still .float.settle, .still .console.low, .still .console.reject, .still .console.bark {
-  animation: none; translate: none; transform: none;
+  animation: none; translate: none !important; transform: none;
 }
 .still .console.morph { animation: fade 200ms ease-out; }
 .still .console.bark { animation: bark-still 480ms ease-out; }
 @keyframes fade { from { opacity: 0.2; } to { opacity: 1; } }
 @keyframes bark-still { from { box-shadow: inset 0 0 0 2px var(--fault), 0 0 0 3px var(--fault); } }
 .still .settle-in { animation: fade 200ms ease-out; }
-.still .caret, .still .watchdog-fill { animation: none; }
+.still .caret, .still .watchdog-fill, .still .watchdog-fill::after { animation: none; }
+.still .watchdog-fill::after { display: none; }
 .still .watchdog-fill.low { animation: none; }
 
 @media (max-width: 760px) {
@@ -1103,10 +1112,13 @@ html.kb-open .console {
   bottom: calc(8px + var(--kb, 0px));
   max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) - 56px);
   animation: none;
-  translate: none;
+  translate: none !important;
+}
+@media (max-width: 480px) {
+  html.kb-open .console { max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) - 84px); }
 }
 /* Low watchdog time matters most while typing: keep the alarm, drop only the bob. */
-html.kb-open .console.low { animation: alarm-ring 900ms ease-in-out infinite; }
+html.kb-open .console.low { animation: alarm-ring 900ms steps(2, end) infinite; }
 html.kb-open .still .console.low { animation: none; }
 
 /*
@@ -2327,8 +2339,17 @@ html.kb-open .still .console.low { animation: none; }
   position: relative;
   z-index: 1;
   transform: scale(1.04);
-  box-shadow: inset 0 0 0 2px var(--ls-accent), inset 0 0 14px var(--ls-tint), 0 0 12px var(--ls-tint), 2px 2px 0 rgba(0, 0, 0, 0.55);
+  box-shadow: inset 0 0 0 2px var(--ls-accent), inset 0 0 12px var(--ls-tint), 0 0 8px var(--ls-tint), 2px 2px 0 rgba(0, 0, 0, 0.55);
+}
+.eod-stack .ls-badge.is-current::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 20px var(--ls-tint), 0 0 22px var(--ls-tint);
+  opacity: 0;
   animation: eod-reached 2.6s ease-in-out infinite;
+  will-change: opacity;
 }
 .eod-stack li.is-current { position: relative; }
 .eod-stack li.is-current::before, .eod-stack li.is-current::after {
@@ -2352,8 +2373,8 @@ html.kb-open .still .console.low { animation: none; }
 .eod-stack li.is-current::before { content: '▶'; left: -16px; animation: eod-pointer-l 2.6s ease-in-out infinite; }
 .eod-stack li.is-current::after { content: '◀'; right: -16px; animation: eod-pointer-r 2.6s ease-in-out infinite; }
 @keyframes eod-reached {
-  0%, 100% { box-shadow: inset 0 0 0 2px var(--ls-accent), inset 0 0 12px var(--ls-tint), 0 0 8px var(--ls-tint), 2px 2px 0 rgba(0, 0, 0, 0.55); }
-  50% { box-shadow: inset 0 0 0 2px var(--ls-accent), inset 0 0 20px var(--ls-tint), 0 0 22px var(--ls-tint), 2px 2px 0 rgba(0, 0, 0, 0.55); }
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
 }
 @keyframes eod-pointer-l {
   0%, 100% { transform: translate(0, -50%); }
