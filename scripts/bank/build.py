@@ -75,10 +75,12 @@ def builders() -> dict[str, pathlib.Path]:
 def do_fetch(no_backup: bool) -> None:
     step("fetch corpora", [*PY, "scripts/fetch-corpora.py"])
     step("fetch references", [*PY, "scripts/fetch-references.py"])
-    if no_backup:
-        print("\n!! backup SKIPPED (--no-backup): the corpora on this machine are the only copy of today's fetch")
-    else:
-        step("backup", ["sh", "scripts/backup-corpora.sh"])
+    # Backups are the owner's to run (scripts/backup-corpora.sh, when the drive is plugged in); it stamps
+    # ~/.config/nullion/last-corpora-backup. A fetch only says how old the last backup is.
+    del no_backup
+    stamp = pathlib.Path.home() / ".config" / "nullion" / "last-corpora-backup"
+    print(f"\nlast corpora backup: {stamp.read_text().strip() if stamp.exists() else 'never stamped'} "
+          "(run sh scripts/backup-corpora.sh with the Development drive plugged in)")
 
 
 def do_derive(ids: list[str]) -> None:

@@ -7,6 +7,8 @@
 #   restic -r "$REPO" --insecure-no-password restore latest --target /tmp/x     restore
 #
 # The repository has no password (a local drive the owner holds; a lost password would make it unrecoverable).
+# The owner runs this when the drive is plugged in; nothing else calls it. A successful run stamps
+# ~/.config/nullion/last-corpora-backup (UTC time), which agents read to say when a backup is overdue.
 set -eu
 SRC="${NULLION_CORPORA:-$HOME/nullion-corpora}"
 REPO="${NULLION_CORPORA_BACKUP:-/Volumes/Development/backups/nullion-corpora.restic}"
@@ -24,3 +26,5 @@ $R backup "$SRC" --tag corpora --exclude '*.part'
 $R forget --tag corpora --keep-last 10 --keep-monthly 12 --prune
 $R check
 $R snapshots --tag corpora --compact | tail -5
+mkdir -p "$HOME/.config/nullion"
+date -u +%Y-%m-%dT%H:%M:%SZ > "$HOME/.config/nullion/last-corpora-backup"
