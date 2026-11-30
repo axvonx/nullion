@@ -25,7 +25,8 @@ Stages (see STAGES below for the code):
   compare    scripts/compare-passes.py
   escalate   disputes via escalate.md (Gemini); "confidence": "low" goes to the Inbox
   merge      merge-mined.py, samename.py (Jev + a Haiku vet: new look-alikes vs each other and the tiers), score-candidates.py, npm run bank:index
-  aliases    alias-pass.py --bare-only: other names players type, for entries the filter gave none
+  aliases    alias-pass.py --bare-only --with-search: other names players type, for entries the filter gave none, and
+             every answer's web-search query in the same calls (bank/search/<id>.json)
   recall     one Haiku call (runs/<id>/memory.json): per sub-kind, answers players would type with a depth
              (off-by-one / npe = obvious, mid, deep) and sources that enumerate the sub-kind. From it, by script:
              the obvious list when there is none (obvious-draft/<id>.json; approval moves it to obvious/), applied by
@@ -34,8 +35,9 @@ Stages (see STAGES below for the code):
              real ones go to the Inbox (gate: >= MIN_HEAD_RECALL playable); the source-gap report (design/source-audit/)
   links      bank/links/<id>.json from the local Wikipedia index (no LLM; coverage is advisory; score.py reads it)
   precision  sample-precision.py, a Haiku reviewer's verdicts, score; gate: >= 90% members
-  search     search-names.py: a web-search query per new tier line (bank/search/<id>.json); source-names.py: the
-             category's player-facing sources (bank/sources/<id>.json, up to 3, by answers drawn from each)
+  search     search-names.py for tier lines added after the aliases stage (usually none: no call), then
+             source-names.py: the category's player-facing sources (bank/sources/<id>.json, up to 3, by answers
+             drawn from each)
   report     bank/reports/<id>.md gets a "Pipeline report" section: gates, tier counts, pick shortlists
 """
 import argparse
@@ -70,6 +72,12 @@ OBVIOUS_DRAFT = HERE / "obvious-draft"  # drafts' lists: src/data/obvious.test.t
 PROMPTS = HERE / "prompts"
 SCOPES = HERE / "scopes"
 LADDER = ["off-by-one", "npe", "leak", "race", "heisenbug"]
+# Bumped by hand whenever a change alters what the pipeline produces (prompts, stages, gates, sources); every finished
+# stage records it with the git commit (state.json), the report shows it, and `bank:build -- status` lists it, so a
+# category built by an older pipeline can be found and re-sourced. Runs from before versioning read as 0.
+# History: docs/answer-bank.md, "Pipeline versions".
+PIPELINE_VERSION = 1
+
 STAGES = ["plan", "harvest", "filter", "compare", "escalate", "merge", "aliases", "recall", "links", "precision", "search", "report"]
 TIER_HEADINGS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition",
                  "Heisenbug", "Bit Flip"]
@@ -261,6 +269,20 @@ def sh(run: Run, stage: str, cmd: list[str], *, timeout: int = 3600) -> str:
         tail = (r.stderr.strip() or r.stdout.strip())[-600:]
         raise PipelineError(f"`{' '.join(cmd[:4])}` exited {r.returncode}: {tail}")
     return r.stdout
+
+
+def git_commit() -> str:
+    """HEAD's short hash, with "+dirty" when the pipeline's own code (scripts/) has uncommitted changes."""
+    head = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=REPO, capture_output=True, text=True, check=True).stdout.strip()
+    dirty = subprocess.run(["git", "status", "--porcelain", "--", "scripts/*.py", "scripts/bank/*.py", "scripts/bank/prompts"],
+                           cwd=REPO, capture_output=True, text=True, check=True).stdout.strip()
+    return head + ("+dirty" if dirty else "")
+
+
+def stage_versions(state: dict) -> str:
+    """The pipeline versions a category's finished stages were built with: "v1", or "v0 (unversioned) + v1" when mixed."""
+    vs = sorted({e.get("pipeline", 0) for e in state.get("stages", {}).values() if e.get("status") == "done"})
+    return " + ".join(f"v{v}" + (" (unversioned)" if v == 0 else "") for v in vs) or "none"
 
 
 def py(run: Run, stage: str, script: str, *args: str) -> str:
@@ -1331,9 +1353,10 @@ def stage_links(run: Run) -> None:
 # ---------------------------------------------------------------- stages: aliases, search (scripts that ran on the side)
 
 def stage_aliases(run: Run) -> None:
-    """alias-pass.py on this draft: other names players type, for entries that came out of the filter with none."""
+    """alias-pass.py on this draft: other names players type, for entries that came out of the filter with none, and in
+    the same calls each answer's web-search query (bank/search/<id>.json), so the search stage only fills later lines."""
     with global_lock("bank"):
-        out = py(run, "aliases", "bank/alias-pass.py", run.cid, "--bare-only")
+        out = py(run, "aliases", "bank/alias-pass.py", run.cid, "--bare-only", "--with-search")
     run.state["aliases"] = out.strip().splitlines()[-1]
 
 
@@ -1517,7 +1540,8 @@ def stage_report(run: Run, partial: str | None = None) -> None:
                               "detail": f"{bit} Bit Flip, {womm} Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to {WOMM_MAX} Works on my machine: choose from the shortlists below"}
     mark = {"pass": "PASS", "warn": "WARN", "fail": "FAIL"}
     lines = ["## Pipeline report", "",
-             f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} by scripts/bank/pipeline.py. Status stays `{b['status']}`: "
+             f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} by scripts/bank/pipeline.py "
+             f"(stages built by pipeline {stage_versions(st)}). Status stays `{b['status']}`: "
              f"approval is the owner's call.", ""]
     if partial:
         lines += [f"**INCOMPLETE RUN: {partial}**", ""]
@@ -1593,6 +1617,7 @@ def run_category(cid: str, start: str | None, dry: bool, force: bool) -> int:
             raise
         entry["seconds"] = round(time.time() - t0)
         entry["status"] = "done"
+        entry["pipeline"], entry["commit"] = PIPELINE_VERSION, git_commit()
         entry["finished"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         run.save()
         print(f"[{cid}] {stage}: done in {entry['seconds']}s", flush=True)

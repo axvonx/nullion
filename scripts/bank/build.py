@@ -379,7 +379,7 @@ def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
 
 def do_status() -> None:
     b = builders()
-    print(f"{'category':34} {'status':9} {'scope':5} {'builder':7} {'scored':6} {'auto':>5}  gates")
+    print(f"{'category':34} {'status':9} {'scope':5} {'builder':7} {'scored':6} {'auto':>5} {'pipeline':10} gates")
     for p in sorted((REPO / "bank").glob("*/*.md")):
         if p.parent.name in ("reports", "links"):
             continue
@@ -389,11 +389,13 @@ def do_status() -> None:
             continue
         auto = sum(a["auto"] for v in c["tiers"].values() for a in v)
         st = REPO / "scripts" / "bank" / "runs" / p.stem / "state.json"
-        gates = json.loads(st.read_text()).get("gates", {}) if st.exists() else {}
+        state = json.loads(st.read_text()) if st.exists() else {}
+        gates = state.get("gates", {})
+        ver = pipeline.stage_versions(state) if state else "-"
         fails = [k for k, v in gates.items() if v["level"] == "fail"]
         scored = (REPO / "scripts" / "bank" / "runs" / p.stem / "familiarity-jev.json").exists()
         print(f"{p.stem:34} {c['status']:9} {'yes' if (REPO / 'scripts/bank/scopes' / f'{p.stem}.md').exists() else '-':5} "
-              f"{'yes' if p.stem in b else '-':7} {'yes' if scored else '-':6} {(auto / n if n else 0):5.0%}  "
+              f"{'yes' if p.stem in b else '-':7} {'yes' if scored else '-':6} {(auto / n if n else 0):5.0%} {ver.replace(' (unversioned)', ''):10} "
               f"{'FAIL: ' + ', '.join(fails) if fails else ''}")
 
 

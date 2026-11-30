@@ -62,3 +62,18 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 - **Scoring (`scripts/bank/score.py [<id>...|--all] [--apply]`):** Jev (TypeSafe decision model, `TYPESAFE_API_KEY`) scores familiarity 0-7 with a confidence; below `ROUTE_BELOW` Haiku's level is used. Off-by-one at familiarity >= 4.4, Null pointer exception at >= 2.0 (a category with no Off-by-one gets its top 2 there). Below the head, evidence decides: Wikipedia clicks (clickstream, via bank/links or an article found in the clickstream), Stack Exchange question counts, distro families (Repology) and GitHub stars (Repology's upstream links, `scripts/sources/github_stars.py`; only a repo naming the prompt's subject). Strong evidence (`LIFT`: 20k+ stars, 30k+ clicks, or 1,000+ questions with clicks or stars) lifts into Null pointer exception. Namesake evidence is dropped: dictionary-word tags, list or section articles, short names' packages. `--apply` moves `(auto)` lines only. Reports in `design/scoring/`.
 - **Wikipedia is local:** `scripts/fetch-corpora.py wikipedia` downloads the category-graph dumps and `scripts/wiki-index.py` builds `~/nullion-corpora/wikipedia/enwiki-categories.sqlite` (15 GB); `scripts/bank/wikilocal.py` serves category members, article counts, category search, title and redirect lookups and disambiguation checks to the plan, harvest, recall and link checks. The live API throttles this machine to about one request per 10 s; nothing in the pipeline calls it.
 - **LLM calls run lean** (`scripts/bank/llm.py`): every `claude -p` has `--setting-sources ""`, a short `--system-prompt` and no tools; pass A's input files are pasted into the prompt and its outputs come back as JSON. Each call logs its token usage. The defaults cost ~40x the tokens (CLAUDE.md and Claude Code's prompt in every call).
+
+## Pipeline versions
+
+`PIPELINE_VERSION` in `scripts/bank/pipeline.py` is bumped by hand whenever a change alters what the pipeline produces
+(prompts, stages, gates, sources). Each finished stage records it and the git commit in `runs/<id>/state.json`
+(`"pipeline"`, `"commit"`, `+dirty` when scripts were uncommitted); the category report shows it and
+`npm run bank:build -- status` lists it. Runs from before versioning read as v0. Add a line here with each bump.
+
+- **v0** (everything before 2026-11-29 night): unversioned.
+- **v1** (2026-11-29): stages plan → harvest → filter → compare → escalate → merge → aliases → recall → links →
+  precision → search → report. Filter sees only batch lines the tiers lack (never the bank file) and answers a
+  `src` flag (no quoted evidence, no `why`); escalate in chunks of 40; merge vets look-alikes with Jev + Haiku
+  (samename); aliases (`--bare-only --with-search`) also writes the search queries in the same calls; recall is one
+  call (obvious list, probe, source proposals); links from the local Wikipedia index; scope specs may name Main
+  sources the plan must harvest; `bank/sources/<id>.json` written by the search stage.

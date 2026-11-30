@@ -2,10 +2,12 @@
 """Alias pass: ask Haiku for the other names players type for answers already in a category, then filter the
 proposals mechanically. Entries that name the same thing (DXT5 / BC3) are samename.py's job, not this pass's. Stdlib + the lean Claude CLI (llm.py).
 
-Usage: python3 -I scripts/bank/alias-pass.py <id>... | --drafts | --all [--dry-run] [--bare-only] [--jobs J]
+Usage: python3 -I scripts/bank/alias-pass.py <id>... | --drafts | --all [--dry-run] [--bare-only] [--with-search] [--jobs J]
 
 --bare-only asks only about entries with no aliases yet (the pipeline's aliases stage: the filter already gave the rest
-theirs). design/aliases/summary.md is rewritten only for --drafts / --all; a per-category run writes just its own report.
+theirs). --with-search also writes bank/search/<id>.json queries for answers that have none, in the same calls
+(search-names.py's rules and checks; the pipeline's aliases stage uses it, so its search stage usually asks nothing).
+design/aliases/summary.md is rewritten only for --drafts / --all; a per-category run writes just its own report.
 
 The model is asked only for names that `normalize` (case, spaces, punctuation) and the game's phrasings (plurals,
 prompt tails) do not already reach: initialisms in real use, symbol spellings (αβ pruning), former and vendor names,
@@ -23,6 +25,7 @@ Reports: design/aliases/<id>.md per category (applied, proposed, dropped with th
 design/aliases/summary.md. Regenerates bank/index.md after writing.
 """
 import concurrent.futures
+import json
 import pathlib
 import re
 import subprocess
@@ -34,10 +37,16 @@ sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]  (norm = the game's normalize)
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]  (TIER_HEADINGS, scope_block)
+import importlib.util  # noqa: E402
+
+_sn = importlib.util.spec_from_file_location("search_names", HERE / "search-names.py")
+SN = importlib.util.module_from_spec(_sn)  # pyright: ignore[reportArgumentType]
+_sn.loader.exec_module(SN)  # pyright: ignore[reportOptionalMemberAccess]  (PROMPT rules, check_query, parse, write, OUT)
 
 OUT = REPO / "design" / "aliases"
 WORDS_FILE = pathlib.Path("/usr/share/dict/words")
 CHUNK = 150  # entries asked about per call
+SEARCH_CHUNK = 120  # answers per call whose search query rides along (--with-search; search-names' own batch)
 
 
 def words() -> set[str]:
@@ -62,7 +71,9 @@ def entries(path: pathlib.Path) -> tuple[list[dict], set[str]]:
     return out, inbox
 
 
-def ask(cid: str, b: dict, chunk: list[dict]) -> dict:
+def ask(cid: str, b: dict, chunk: list[dict], queries: list[str] | None = None) -> dict:
+    """Aliases for `chunk`; with `queries`, the same call also writes each listed answer's web-search query (the
+    search-names prompt's rules and check), so the pipeline walks the answer list once instead of twice."""
     asked = "\n".join(f"- {e['name']}" + (f" (aliases: {', '.join(e['aliases'])})" if e["aliases"] else "") for e in chunk)
     prompt = f"""You are the alias reviewer for nullion, a computing-trivia game. Category prompt: "{b['prompt']}"; accepts: {b['accepts'] or 'any named kind of it'}.
 A player types an answer; it scores when it matches an entry's name or one of its aliases. Matching already ignores
@@ -77,6 +88,17 @@ ENTRIES:
 {asked}
 
 Reply with ONLY a JSON object: {{"aliases": {{"<entry name exactly as listed>": ["<alias>", ...]}}}}. Omit entries with no aliases."""
+    if queries:
+        rules = SN.PROMPT.split("For EACH answer below write the search-optimal query:", 1)[1].split("Answers (JSON list):", 1)[0]
+        prompt = prompt.rsplit("\n\nReply with ONLY", 1)[0] + f"""
+
+SECOND TASK, search queries: after a round each answer is shown as a link that runs a web search for its query, so
+the player can read about it. For EACH answer in QUERY ANSWERS write the search-optimal query:{rules}
+QUERY ANSWERS (JSON list):
+{json.dumps(queries, ensure_ascii=False)}
+
+Reply with ONLY a JSON object: {{"aliases": {{"<entry name exactly as listed>": ["<alias>", ...]}}, "queries": {{"<query answer exactly as given>": "<query>", ...}}}}.
+In "aliases" omit entries with no aliases; "queries" has every QUERY ANSWER."""
     names = {e["name"] for e in chunk}
 
     def check(d):
@@ -88,6 +110,14 @@ Reply with ONLY a JSON object: {{"aliases": {{"<entry name exactly as listed>": 
         for k, v in d["aliases"].items():
             if not (isinstance(v, list) and all(isinstance(x, str) and x.strip() for x in v)):
                 raise ValueError(f"{k!r}: aliases must be a list of non-empty strings")
+        if queries:
+            q = d.get("queries")
+            if not isinstance(q, dict):
+                raise ValueError('expected "queries": {answer: query}')
+            missing, extra = [n for n in queries if n not in q], [k for k in q if k not in queries]
+            if missing or extra:
+                raise ValueError(f"queries keys must be exactly the QUERY ANSWERS: missing {missing[:8]}, unexpected {extra[:8]}")
+            d["queries"] = {n: SN.check_query(n, q[n]) for n in queries}
         return d
 
     log = REPO / "scripts" / "bank" / "runs" / cid / "logs" / "aliases.log"
@@ -110,7 +140,7 @@ def plural_of(a: str, keys: set[str]) -> bool:
     return any(a == k + s for k in keys for s in ("s", "es")) or any(k == a + s for k in keys for s in ("s", "es"))
 
 
-def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False) -> dict:
+def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_search: bool = False) -> dict:
     path = misses.bank_file(cid)
     b = pipeline.parse_bank(path)
     approved = b["status"] == "approved"
@@ -119,8 +149,18 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False) -> dict:
         return {"cid": cid, "skipped": "no tiered answers"}
     proposals: dict[str, list[str]] = {}
     asked = [e for e in es if not e["aliases"]] if bare else es
-    for i in range(0, len(asked), CHUNK):
-        got = ask(cid, b, asked[i:i + CHUNK])
+    sfile = SN.OUT / f"{cid}.json"
+    scat = SN.parse(path)
+    have_q = json.loads(sfile.read_text()) if sfile.exists() else {}
+    need_q = [n for n in scat["names"] if n not in have_q] if with_search and not dry else []
+    got_q: dict[str, str] = {k: v for k, v in have_q.items() if k in scat["names"]}
+    n_calls = max(-(-len(asked) // CHUNK), -(-len(need_q) // SEARCH_CHUNK))
+    for i in range(n_calls):
+        qs = need_q[i * SEARCH_CHUNK:(i + 1) * SEARCH_CHUNK]
+        got = ask(cid, b, asked[i * CHUNK:(i + 1) * CHUNK], qs)
+        if qs:
+            got_q.update(got["queries"])
+            SN.write(sfile, scat["names"], got_q)  # progress survives a later chunk failing
         for k, v in got["aliases"].items():
             proposals.setdefault(k, []).extend(v)
 
@@ -189,6 +229,7 @@ def main() -> int:
     argv = sys.argv[1:]
     dry = "--dry-run" in argv
     bare = "--bare-only" in argv
+    with_search = "--with-search" in argv
     whole = "--all" in argv or "--drafts" in argv
     jobs = int(argv[argv.index("--jobs") + 1]) if "--jobs" in argv else 6
     ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--jobs")]
@@ -203,7 +244,7 @@ def main() -> int:
     dictionary = words()
     results, failed = [], []
     with concurrent.futures.ThreadPoolExecutor(jobs) as ex:
-        futs = {ex.submit(run, c, dry, dictionary, bare): c for c in ids}
+        futs = {ex.submit(run, c, dry, dictionary, bare, with_search): c for c in ids}
         for f in concurrent.futures.as_completed(futs):
             c = futs[f]
             try:
