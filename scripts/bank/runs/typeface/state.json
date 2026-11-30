@@ -1,0 +1,145 @@
+{
+ "id": "typeface",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T02:50:14+00:00",
+   "seconds": 34,
+   "finished": "2026-11-30T02:50:48+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T02:55:46+00:00",
+   "seconds": 11,
+   "finished": "2026-11-30T02:55:56+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T02:55:56+00:00",
+   "seconds": 91,
+   "finished": "2026-11-30T02:57:27+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T02:57:27+00:00",
+   "seconds": 0,
+   "finished": "2026-11-30T02:57:27+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T03:01:17+00:00",
+   "seconds": 116,
+   "finished": "2026-11-30T03:03:13+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T03:03:13+00:00",
+   "seconds": 11,
+   "finished": "2026-11-30T03:03:24+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T03:03:24+00:00",
+   "seconds": 25,
+   "finished": "2026-11-30T03:03:49+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T03:04:41+00:00",
+   "seconds": 3,
+   "finished": "2026-11-30T03:04:44+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T03:04:44+00:00",
+   "seconds": 0,
+   "finished": "2026-11-30T03:04:45+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T03:04:45+00:00",
+   "seconds": 17,
+   "finished": "2026-11-30T03:05:01+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T03:05:01+00:00",
+   "seconds": 81,
+   "finished": "2026-11-30T03:06:22+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T03:06:22+00:00",
+   "seconds": 0,
+   "finished": "2026-11-30T03:06:22+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 542, pass B kept 615 of 2369 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "31/31 obvious answers accepted; skipped: Ubuntu (its names match 2 different answers)"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "67/78 real probe answers playable (86%); 11 Inbox-only, 0 added to the Inbox; misses: Berkeley Mono, Input Mono, Old English Text, Pinyon Script, Great Vibes, Snell Roundhand, Caflisch Script, VGA, Tamsyn, Unscii, Px437 (design/recall/typeface-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "446/686 answers have an article (446 found now) (65%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/typeface.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 2,
+  "lines": 2369,
+  "summary": "typeface: 2347 mined lines from 25 sources -> 2 batches in scripts/bank/mined/typeface"
+ },
+ "filter": [
+  "batch-00.a: 150 kept (213 batch lines already in the bank)",
+  "batch-00.b: 213 kept (213 batch lines already in the bank)",
+  "batch-01.a: 392 kept (59 batch lines already in the bank)",
+  "batch-01.b: 402 kept (59 batch lines already in the bank)"
+ ],
+ "compare": "typeface: 503 agreed, 145 disputed (22%) across 2 batches",
+ "escalate": "145 disputes in 4 calls -> 128 kept (21 low-confidence -> Inbox), 17 dropped",
+ "samename": "216 look-alike pairs asked; 1 lines took new aliases, 1 candidates joined",
+ "pins": {
+  "bitflip": "3270",
+  "womm": []
+ },
+ "merge": "205 tiered answers, 513 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 1 proposals",
+ "obvious_origin": "existing",
+ "obvious": "typeface: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Ubuntu (its names match 2 different answers)",
+ "sources": "11 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/typeface.md)",
+ "recall": {
+  "playable": 67,
+  "real": 78,
+  "inbox_only": 11,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/typeface-probe.md"
+ },
+ "links": "446/686 answers have an article (446 found now)",
+ "search": "typeface: 686 answers, 686 asked, 0 stale dropped",
+ "report": "bank/reports/typeface.md"
+}

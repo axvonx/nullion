@@ -1,0 +1,208 @@
+{
+ "typeface": [
+  {
+   "name": "DejaVu",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Open-source family, Linux default"
+  },
+  {
+   "name": "Vercetti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named typeface; verify family"
+  },
+  {
+   "name": "Gruppo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Martel",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts serif family"
+  },
+  {
+   "name": "Cairo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Glegoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Hanalei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Manuale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts serif family"
+  },
+  {
+   "name": "iA Writer Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Monospace writing family, nerd-fonts patched"
+  },
+  {
+   "name": "Nimbus Roman",
+   "aliases": [],
+   "judge": "race",
+   "why": "URW Times-clone family"
+  },
+  {
+   "name": "Freestyle Script",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Mac-shipped script face"
+  },
+  {
+   "name": "National Trust",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named typeface; generic phrase"
+  },
+  {
+   "name": "NR Brunel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named typeface family"
+  },
+  {
+   "name": "SNV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Swiss standard typeface"
+  },
+  {
+   "name": "SST",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named sans typeface family"
+  },
+  {
+   "name": "FreeFont",
+   "aliases": [
+    "GNU FreeFont"
+   ],
+   "judge": "race",
+   "why": "GNU open-source family"
+  },
+  {
+   "name": "DIN 1451",
+   "aliases": [],
+   "judge": "race",
+   "why": "German engineering typeface family"
+  },
+  {
+   "name": "Antykwa Półtawskiego",
+   "aliases": [],
+   "judge": "race",
+   "why": "Polish named typeface family"
+  },
+  {
+   "name": "Asana-Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Math typeface family"
+  },
+  {
+   "name": "Bitstream Cyberbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bitstream Unicode typeface"
+  },
+  {
+   "name": "Cantarell",
+   "aliases": [
+    "Cantarell (typeface)"
+   ],
+   "judge": "race",
+   "why": "GNOME UI typeface family"
+  },
+  {
+   "name": "Century",
+   "aliases": [],
+   "judge": "race",
+   "why": "Century Schoolbook family"
+  },
+  {
+   "name": "Clarendon",
+   "aliases": [
+    "Clarendon (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Named serif typeface family"
+  },
+  {
+   "name": "E-Ukraine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ukrainian standard typeface"
+  },
+  {
+   "name": "Everson Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Unicode monospace typeface"
+  },
+  {
+   "name": "FE-Schrift",
+   "aliases": [],
+   "judge": "race",
+   "why": "German standard typeface"
+  },
+  {
+   "name": "FF Meta",
+   "aliases": [],
+   "judge": "race",
+   "why": "FontFont sans family"
+  },
+  {
+   "name": "FS Me",
+   "aliases": [],
+   "judge": "race",
+   "why": "FontShop sans family"
+  },
+  {
+   "name": "Fira",
+   "aliases": [
+    "Fira (typeface)"
+   ],
+   "judge": "race",
+   "why": "Fira superfamily, Sans and Mono"
+  },
+  {
+   "name": "Gorton",
+   "aliases": [
+    "Gorton (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Named typeface family"
+  },
+  {
+   "name": "ISO 2033",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ISO handwriting standard typeface"
+  },
+  {
+   "name": "Liberation Sans",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Metric-compatible Arial family"
+  }
+ ]
+}

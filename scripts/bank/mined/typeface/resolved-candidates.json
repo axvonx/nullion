@@ -1,0 +1,857 @@
+{
+ "typeface": [
+  {
+   "name": "DejaVu",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Open-source family, Linux default"
+  },
+  {
+   "name": "Vercetti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named typeface; verify family"
+  },
+  {
+   "name": "Gruppo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Martel",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts serif family"
+  },
+  {
+   "name": "Cairo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Glegoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Hanalei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Manuale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts serif family"
+  },
+  {
+   "name": "iA Writer Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Monospace writing family, nerd-fonts patched"
+  },
+  {
+   "name": "Nimbus Roman",
+   "aliases": [],
+   "judge": "race",
+   "why": "URW Times-clone family"
+  },
+  {
+   "name": "Freestyle Script",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Mac-shipped script face"
+  },
+  {
+   "name": "National Trust",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named typeface; generic phrase"
+  },
+  {
+   "name": "NR Brunel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named typeface family"
+  },
+  {
+   "name": "SNV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Swiss standard typeface"
+  },
+  {
+   "name": "SST",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named sans typeface family"
+  },
+  {
+   "name": "FreeFont",
+   "aliases": [
+    "GNU FreeFont"
+   ],
+   "judge": "race",
+   "why": "GNU open-source family"
+  },
+  {
+   "name": "DIN 1451",
+   "aliases": [],
+   "judge": "race",
+   "why": "German engineering typeface family"
+  },
+  {
+   "name": "Antykwa Półtawskiego",
+   "aliases": [],
+   "judge": "race",
+   "why": "Polish named typeface family"
+  },
+  {
+   "name": "Asana-Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Math typeface family"
+  },
+  {
+   "name": "Bitstream Cyberbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bitstream Unicode typeface"
+  },
+  {
+   "name": "Cantarell",
+   "aliases": [
+    "Cantarell (typeface)"
+   ],
+   "judge": "race",
+   "why": "GNOME UI typeface family"
+  },
+  {
+   "name": "Century",
+   "aliases": [],
+   "judge": "race",
+   "why": "Century Schoolbook family"
+  },
+  {
+   "name": "Clarendon",
+   "aliases": [
+    "Clarendon (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Named serif typeface family"
+  },
+  {
+   "name": "E-Ukraine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ukrainian standard typeface"
+  },
+  {
+   "name": "Everson Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Unicode monospace typeface"
+  },
+  {
+   "name": "FE-Schrift",
+   "aliases": [],
+   "judge": "race",
+   "why": "German standard typeface"
+  },
+  {
+   "name": "FF Meta",
+   "aliases": [],
+   "judge": "race",
+   "why": "FontFont sans family"
+  },
+  {
+   "name": "FS Me",
+   "aliases": [],
+   "judge": "race",
+   "why": "FontShop sans family"
+  },
+  {
+   "name": "Fira",
+   "aliases": [
+    "Fira (typeface)"
+   ],
+   "judge": "race",
+   "why": "Fira superfamily, Sans and Mono"
+  },
+  {
+   "name": "Gorton",
+   "aliases": [
+    "Gorton (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Named typeface family"
+  },
+  {
+   "name": "ISO 2033",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ISO handwriting standard typeface"
+  },
+  {
+   "name": "Liberation Sans",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Metric-compatible Arial family"
+  },
+  {
+   "name": "Lithos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Adobe display face, deep cut"
+  },
+  {
+   "name": "Minion",
+   "aliases": [
+    "Minion (typeface)"
+   ],
+   "judge": "race",
+   "why": "Adobe text serif, specialist-known"
+  },
+  {
+   "name": "Nimbus Roman No. 9 L",
+   "aliases": [],
+   "judge": "race",
+   "why": "URW base-35 Times clone"
+  },
+  {
+   "name": "Noto Sans",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google system UI family"
+  },
+  {
+   "name": "Overpass",
+   "aliases": [
+    "Overpass (typeface)"
+   ],
+   "judge": "race",
+   "why": "Red Hat open-source sans"
+  },
+  {
+   "name": "Parisine",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "heisenbug",
+   "why": "Real typeface, unsure of membership"
+  },
+  {
+   "name": "PragmataPro",
+   "aliases": [],
+   "judge": "race",
+   "why": "Commercial coding monospace face"
+  },
+  {
+   "name": "Simplified Arabic",
+   "aliases": [],
+   "judge": "race",
+   "why": "Windows Arabic system face"
+  },
+  {
+   "name": "Source Han Serif",
+   "aliases": [],
+   "judge": "race",
+   "why": "Adobe-Google CJK serif family"
+  },
+  {
+   "name": "Stempel Schneidler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Stempel metal-type revival face"
+  },
+  {
+   "name": "Stroudley",
+   "aliases": [
+    "Stroudley (typeface)"
+   ],
+   "confidence": "low",
+   "judge": "heisenbug",
+   "why": "Named typeface, membership uncertain"
+  },
+  {
+   "name": "Toronto Subway",
+   "aliases": [
+    "Toronto Subway (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Transit signage typeface, named"
+  },
+  {
+   "name": "Ugly Gerry",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "heisenbug",
+   "why": "Decorative face, membership uncertain"
+  },
+  {
+   "name": "Utopia",
+   "aliases": [
+    "Utopia (typeface)"
+   ],
+   "judge": "race",
+   "why": "Adobe Utopia text serif"
+  },
+  {
+   "name": "XITS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open math and text font project"
+  },
+  {
+   "name": "Zawgyi",
+   "aliases": [
+    "Zawgyi font"
+   ],
+   "judge": "race",
+   "why": "Burmese font family, widely used"
+  },
+  {
+   "name": "ABeeZee",
+   "aliases": [
+    "abeezee"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Abel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Abhaya Libre",
+   "aliases": [
+    "abhayalibre"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts Sinhala-Latin serif"
+  },
+  {
+   "name": "Aboreto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display face"
+  },
+  {
+   "name": "Adamina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts serif family"
+  },
+  {
+   "name": "Advent Pro",
+   "aliases": [
+    "adventpro"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts geometric sans"
+  },
+  {
+   "name": "Agbalumo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display face"
+  },
+  {
+   "name": "Alike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts serif family"
+  },
+  {
+   "name": "Almendra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts serif family"
+  },
+  {
+   "name": "Angkor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display face"
+  },
+  {
+   "name": "Antonio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts condensed sans"
+  },
+  {
+   "name": "Arbutus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display face"
+  },
+  {
+   "name": "Arsenal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "ASAP",
+   "aliases": [
+    "asap"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Baloo 2",
+   "aliases": [
+    "baloo2"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts Indic-Latin family"
+  },
+  {
+   "name": "Barlow Condensed",
+   "aliases": [
+    "barlowcondensed"
+   ],
+   "confidence": "low",
+   "judge": "race",
+   "why": "Condensed Barlow, possibly a style"
+  },
+  {
+   "name": "Big Shoulders",
+   "aliases": [
+    "bigshoulders"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts display sans"
+  },
+  {
+   "name": "Black Ops One",
+   "aliases": [
+    "blackopsone"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts stencil display face"
+  },
+  {
+   "name": "Calistoga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display face"
+  },
+  {
+   "name": "Caprasimo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display serif"
+  },
+  {
+   "name": "Caveat Brush",
+   "aliases": [
+    "caveatbrush"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts handwriting face"
+  },
+  {
+   "name": "Chakra Petch",
+   "aliases": [
+    "chakrapetch"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts Thai-Latin sans"
+  },
+  {
+   "name": "Cinzel Decorative",
+   "aliases": [
+    "cinzeldecorative"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts decorative Cinzel family"
+  },
+  {
+   "name": "Delius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts open-source rounded sans"
+  },
+  {
+   "name": "Dosis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts open-source sans family"
+  },
+  {
+   "name": "Doto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts dot-matrix display face"
+  },
+  {
+   "name": "Dynalight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts script display face"
+  },
+  {
+   "name": "Eater",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts decorative display face"
+  },
+  {
+   "name": "Economica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts condensed sans family"
+  },
+  {
+   "name": "Electrolize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts techno sans family"
+  },
+  {
+   "name": "Epilogue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts open-source sans family"
+  },
+  {
+   "name": "Faculty Glyphic",
+   "aliases": [
+    "facultyglyphic"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts glyphic serif family"
+  },
+  {
+   "name": "Fjalla One",
+   "aliases": [
+    "fjallaone"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts condensed display sans"
+  },
+  {
+   "name": "Gluten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts casual display face"
+  },
+  {
+   "name": "Graduate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts engraved display face"
+  },
+  {
+   "name": "Handlee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts handwriting script face"
+  },
+  {
+   "name": "Hennypenny",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts quirky handwriting face"
+  },
+  {
+   "name": "Indie Flower",
+   "aliases": [
+    "indieflower"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts handwriting script face"
+  },
+  {
+   "name": "Italianno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts formal script face"
+  },
+  {
+   "name": "Jua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts rounded display face"
+  },
+  {
+   "name": "Kumbh Sans",
+   "aliases": [
+    "kumbhsans"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts geometric sans family"
+  },
+  {
+   "name": "Lemonada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts multi-script display face"
+  },
+  {
+   "name": "McLaren",
+   "aliases": [
+    "mclaren"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts comic-style display face"
+  },
+  {
+   "name": "Megrim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts thin display face"
+  },
+  {
+   "name": "Merienda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts handwriting display face"
+  },
+  {
+   "name": "Metamorphous",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts decorative display face"
+  },
+  {
+   "name": "Milonga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts tango-style display face"
+  },
+  {
+   "name": "Miniver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts serif display face"
+  },
+  {
+   "name": "Bungee Shade",
+   "aliases": [
+    "bungeeshade"
+   ],
+   "judge": "heisenbug",
+   "why": "Google Fonts shaded display face"
+  },
+  {
+   "name": "Annotation Mono",
+   "aliases": [
+    "AnnotationMono"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Nerd Fonts patched coding face"
+  },
+  {
+   "name": "iA Writer",
+   "aliases": [
+    "iA-Writer"
+   ],
+   "judge": "race",
+   "why": "iA writing monospace family"
+  },
+  {
+   "name": "Adobe Jenson",
+   "aliases": [
+    "Jenson"
+   ],
+   "judge": "race",
+   "why": "Digital revival of Jenson's metal type"
+  },
+  {
+   "name": "Caslon",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Classic Caslon old-style serif family"
+  },
+  {
+   "name": "Franklin Gothic",
+   "aliases": [],
+   "judge": "npe",
+   "why": "American grotesque sans family"
+  },
+  {
+   "name": "Belwe",
+   "aliases": [
+    "Belwe Roman"
+   ],
+   "judge": "race",
+   "why": "Monotype display serif family"
+  },
+  {
+   "name": "ITC Officina",
+   "aliases": [],
+   "judge": "race",
+   "why": "Monotype ITC sans family"
+  },
+  {
+   "name": "Universal Typeface Experiment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Experimental Wikipedia-listed script typeface"
+  },
+  {
+   "name": "Arial",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Ubiquitous Microsoft sans family"
+  },
+  {
+   "name": "Times New Roman",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low",
+   "why": "Microsoft serif face; batch line unverified"
+  },
+  {
+   "name": "Helvetica",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low",
+   "why": "Classic sans-serif; batch line unverified"
+  },
+  {
+   "name": "Courier New",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low",
+   "why": "Monospace face; batch line unverified"
+  },
+  {
+   "name": "Marlett",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows symbol font; Wikipedia-confirmed"
+  },
+  {
+   "name": "Apple Symbols",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple system symbol face; Wikipedia-confirmed"
+  },
+  {
+   "name": "Wingdings",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Symbol dingbat face; batch line unverified"
+  },
+  {
+   "name": "PT Fonts",
+   "aliases": [],
+   "judge": "race",
+   "why": "ParaType serif family; Wikipedia-confirmed"
+  },
+  {
+   "name": "Taigi Unicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese Unicode serif face; Wikipedia-confirmed"
+  },
+  {
+   "name": "System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; real typeface, ambiguous"
+  },
+  {
+   "name": "Fixed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; X11 bitmap family"
+  },
+  {
+   "name": "Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; Windows bitmap face"
+  },
+  {
+   "name": "Belwe Roman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Style name of Belwe; check family"
+  },
+  {
+   "name": "Broadway",
+   "aliases": [],
+   "judge": "race",
+   "why": "Display face; Wikipedia-confirmed"
+  },
+  {
+   "name": "Jim Crow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real display face; offensive name, review"
+  },
+  {
+   "name": "Signal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; real display face"
+  },
+  {
+   "name": "Stencil",
+   "aliases": [],
+   "judge": "race",
+   "why": "Display face; Wikipedia-confirmed"
+  },
+  {
+   "name": "Andy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; real script face"
+  },
+  {
+   "name": "Ashley Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Script face; Wikipedia-confirmed"
+  },
+  {
+   "name": "Balloon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Script/display face; Wikipedia-confirmed"
+  },
+  {
+   "name": "POP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real display face; very generic name"
+  },
+  {
+   "name": "Etaoin shrdlu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Monotype face; Wikipedia-confirmed"
+  },
+  {
+   "name": "City",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; real slab serif"
+  }
+ ]
+}

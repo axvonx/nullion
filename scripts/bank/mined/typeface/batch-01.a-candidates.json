@@ -1,0 +1,2369 @@
+{
+ "typeface": [
+  {
+   "name": "Jenson",
+   "aliases": [
+    "Adobe Jenson"
+   ],
+   "judge": "npe",
+   "evidence": "Adobe Jenson (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Alexandria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alexandria (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Algerian",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Algerian (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Allegro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Allegro (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "American Typewriter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "American Typewriter (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Arno",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arno (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Artcraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artcraft (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Aster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aster (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Athelas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athelas (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Athens",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Athens (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Auriol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Auriol (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Aurora",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aurora (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Baskerville",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Baskerville (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Bell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bell (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Bernhard Modern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bernhard Modern (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Bitstream Charter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bitstream Charter (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Bookerly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bookerly (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Bookman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bookman (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Bulmer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bulmer (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Caledonia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caledonia (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Calisto MT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Calisto MT (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Cambria",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cambria (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Cartier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cartier (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Caslon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Caslon (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Caslon Antique",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caslon Antique (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Catull",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Catull (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Centaur",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Centaur (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Charis SIL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Charis SIL (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Cheltenham",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cheltenham (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Cholla Slab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cholla Slab (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Clarendon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clarendon (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Clearface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clearface (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Cloister",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cloister (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Cochin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cochin (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Computer Modern",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Computer Modern (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Concrete Roman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Concrete Roman (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Constantia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Constantia (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Copperplate Gothic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Copperplate Gothic (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Courier",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Courier (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Dante",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dante (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Deepdene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deepdene (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Didot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Didot (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Egyptienne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Egyptienne (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Ehrhardt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ehrhardt (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Electra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Electra (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Ellington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ellington (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Emerson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emerson (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "FF Scala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FF Scala (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Fairfield",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fairfield (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Filosofia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Filosofia (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Footlight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Footlight (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Fournier MT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fournier MT (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Friz Quadrata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Friz Quadrata (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Galliard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Galliard (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Gentium",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gentium (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Georgia",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Georgia (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Golden Type",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Golden Type (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Goudy Old Style",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Goudy Old Style (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Granjon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Granjon (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Guardian Egyptian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guardian Egyptian (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Hess Old Style",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hess Old Style (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Hightower Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hightower Text (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Hoefler Text",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hoefler Text (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "ITC Benguiat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ITC Benguiat (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Imprint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Imprint (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Iowan Old Style",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iowan Old Style (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Janson",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Janson (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Joanna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joanna (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Jomolhari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jomolhari (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Junicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Junicode (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Kennerley Old Style",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kennerley Old Style (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Koch-Antiqua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Koch-Antiqua (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Korinna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Korinna (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Lexicon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lexicon (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Libertinus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Libertinus (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Linux Libertine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linux Libertine (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Literaturnaya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Literaturnaya (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Matrix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Matrix (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Merriweather",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Merriweather (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Miller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Miller (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Minion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Minion (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Monticello",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monticello (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Mrs Eaves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mrs Eaves (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Méridien",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Méridien (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "NPS Rawlinson Roadway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NPS Rawlinson Roadway (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "New York",
+   "aliases": [
+    "New York (1983 typeface)",
+    "New York (2019 typeface)"
+   ],
+   "judge": "race",
+   "evidence": "New York (1983 typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Nilland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nilland (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Nimbus Mono L",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nimbus Mono L (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Nimbus Roman No. 9 L",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nimbus Roman No. 9 L (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Perpetua",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Perpetua (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Plantin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plantin (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Requiem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Requiem (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Rockwell",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rockwell (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Romain du Roi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Romain du Roi (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Sabon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sabon (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Scotch Roman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scotch Roman (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Serifa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Serifa (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Skeleton Antique",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Skeleton Antique (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Solus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Solus (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Source Han Serif",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Source Han Serif (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Source Serif",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Source Serif (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Stempel Schneidler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stempel Schneidler (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Surveyor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surveyor (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Trajan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trajan (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Trinité",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trinité (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Triplex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Triplex (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Trump Mediaeval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trump Mediaeval (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Utopia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Utopia (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Veronese",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Veronese (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Walbaum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Walbaum (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Warnock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Warnock (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Yale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yale (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Zilla Slab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zilla Slab (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Bembo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bembo (Wikipedia Category:Old style serif typefaces (article titles))"
+  },
+  {
+   "name": "Agency FB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Agency FB (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Akzidenz-Grotesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akzidenz-Grotesk (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Andalé Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Andalé Mono (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Andalé Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Andalé Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Andika",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Andika (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Antique Olive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Antique Olive (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Aptos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Aptos (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Architype Albers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Architype Albers (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Architype Bayer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Architype Bayer (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Architype Renner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Architype Renner (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Architype Schwitters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Architype Schwitters (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Architype Van Doesburg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Architype Van Doesburg (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Architype van der Leck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Architype van der Leck (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Arial Unicode MS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arial Unicode MS (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Austria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Austria (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Avenir",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Avenir (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Bank Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bank Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Bauhaus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bauhaus (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Bell Centennial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bell Centennial (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Bell Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bell Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Benton Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Benton Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Bernhard Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bernhard Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Berthold Block",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Berthold Block (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Bitstream Vera",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bitstream Vera (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Bliss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bliss (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Braggadocio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Braggadocio (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Brandon Grotesque",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brandon Grotesque (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Breeze Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Breeze Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Britannic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Britannic (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Brusseline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brusseline (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Calibri",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Calibri (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Candara",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Candara (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Cantarell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cantarell (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Caractères",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caractères (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Carter Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carter Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Caslon Egyptian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caslon Egyptian (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Century Gothic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Century Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Charcoal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Charcoal (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Charlotte Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Charlotte Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Chicago",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chicago (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Clearview",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clearview (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Compacta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compacta (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Coolvetica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coolvetica (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Corbel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Corbel (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "DIN 1451",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DIN 1451 (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Droid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Droid (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Dubai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dubai (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Dyslexie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dyslexie (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "E-Ukraine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E-Ukraine (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Eagle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eagle (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Ecofont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ecofont (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Eras",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eras (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Erbar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Erbar (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Espy Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Espy Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Esseltub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Esseltub (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Euphemia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Euphemia (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Eurocrat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eurocrat (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Eurostile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eurostile (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Everson Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Everson Mono (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "FE-Schrift",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FE-Schrift (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "FF DIN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FF DIN (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "FF Dax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FF Dax (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "FF Kievit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FF Kievit (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "FF Meta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FF Meta (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "FF Scala Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FF Scala Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "FS Me",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FS Me (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Fira",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fira (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Folio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Folio (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Franklin Gothic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Franklin Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Frutiger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Frutiger (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Futura",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Futura (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Gautami",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gautami (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Geneva",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Geneva (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Gotham",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gotham (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Goudy Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Goudy Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Granby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Granby (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Graphik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graphik (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Gridnik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gridnik (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Haettenschweiler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Haettenschweiler (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Handel Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Handel Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Highway Gothic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Highway Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Hobo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hobo (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "HyperFont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HyperFont (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "IBM Plex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM Plex (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "ITC Avant Garde",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ITC Avant Garde (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "ITC Kahana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ITC Kahana (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Ilica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ilica (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Impact",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Impact (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Industria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Industria (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Inter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inter (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Interstate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Interstate (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Johnston",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Johnston (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Kabel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kabel (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Klavika",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Klavika (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Lato",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lato (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Letter Gothic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Letter Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Lithos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lithos (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Lucida",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lucida (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Lucida Grande",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lucida Grande (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Lucida Sans Unicode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lucida Sans Unicode (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Luxi",
+   "aliases": [
+    "Luxi fonts"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Luxi fonts (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Lydian",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lydian (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "M+",
+   "aliases": [
+    "M+ FONTS"
+   ],
+   "judge": "race",
+   "evidence": "Méridien (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  {
+   "name": "Malgun Gothic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Malgun Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Mandatory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mandatory (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Manoptica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Manoptica (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Meiryo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Meiryo (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Menlo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Menlo (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Metro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metro (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Microgramma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microgramma (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Microsoft Sans Serif",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microsoft Sans Serif (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Microsoft YaHei",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft YaHei (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Monaco",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Monaco (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Monotype Grotesque",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monotype Grotesque (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Montserrat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Montserrat (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Motorway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motorway (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Myriad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Myriad (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "NR Brunel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NR Brunel (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "National Trust",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "National Trust (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Neo Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neo Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Neutraface",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neutraface (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Neuzeit S",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neuzeit S (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "New Gulim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "New Gulim (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "News Gothic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "News Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Nimbus Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nimbus Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Nirmala UI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nirmala UI (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Nobel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nobel (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Nokia Pure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia Pure (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Nordstern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nordstern (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Normal-Grotesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Normal-Grotesk (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "OCR-A",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OCR-A (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "OCR-B",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OCR-B (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Optima",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Optima (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Overpass",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Overpass (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Panno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Panno (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Parisine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parisine (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Passata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Passata (font) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Permanent Headline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Permanent Headline (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Podium Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Podium Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "PragmataPro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PragmataPro (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Prestige Elite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prestige Elite (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  {
+   "name": "Prison Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prison Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Radiant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radiant (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Rail Alphabet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rail Alphabet (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Red Circle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Red Circle (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Retina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Retina (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Rotis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rotis (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "SNV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SNV (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "SST",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SST (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "San Francisco",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "San Francisco (sans-serif typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Semplicità",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Semplicità (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Seravek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Seravek (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Skia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Skia (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Source Han Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Source Han Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Source Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Source Sans (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Spartan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spartan (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Stereofidelic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stereofidelic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Stroudley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stroudley (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Syntax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Syntax (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Tahoma",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tahoma (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Tasse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tasse (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Template Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Template Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Tempo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tempo (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Tern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tern (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Thesis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thesis (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Tiresias",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tiresias (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Toronto Subway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Toronto Subway (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Trade Gothic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trade Gothic (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Trafikkalfabetet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trafikkalfabetet (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Transport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Transport (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Tratex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tratex (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Trebuchet MS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Trebuchet MS (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Twentieth Century",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Twentieth Century (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "URW Grotesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URW Grotesk (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Ubuntu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ubuntu (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Ubuntu Titling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ubuntu Titling (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Umbra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Umbra (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Unica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unica (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Univers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Univers (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "VAG Rounded",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VAG Rounded (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Venus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Venus (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Vercetti Regular",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vercetti Regular (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Verdana",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Verdana (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Whitney",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Whitney (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "DejaVu",
+   "aliases": [
+    "DejaVu fonts"
+   ],
+   "judge": "leak",
+   "evidence": "DejaVu fonts (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  {
+   "name": "Fixedsys",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fixedsys (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  {
+   "name": "Fodor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fodor (typeface) (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  {
+   "name": "New Alphabet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "New Alphabet (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  {
+   "name": "San Francisco Mono",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AMS Euler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AMS Euler (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Ad Lib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ad Lib (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Albertus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Albertus (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Alexa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alexa (typeface) (Wikipedia Category:Script typefaces (article titles))"
+  },
+  {
+   "name": "Amelia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amelia (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Andreas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Andreas (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Arnold Böcklin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arnold Böcklin (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Astur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Astur (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Banco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Banco (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Belwe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Belwe Roman (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Brush Script",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brush Script (Wikipedia Category:Script typefaces (article titles))"
+  },
+  {
+   "name": "Choc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Choc (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Choco Cooky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Choco Cooky (Wikipedia Category:Script typefaces (article titles))"
+  },
+  {
+   "name": "Civilité",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Civilité (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Cooper Black",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cooper Black (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Coronet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Coronet (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Curlz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Curlz (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Cézanne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cézanne (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Dead History",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dead History (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Delphian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delphian (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Dom Casual",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dom Casual (Wikipedia Category:Script typefaces (article titles))"
+  },
+  {
+   "name": "Exocet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Exocet (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "FIG Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FIG Script (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Fette Fraktur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fette Fraktur (Wikipedia Category:Blackletter typefaces (article titles))"
+  },
+  {
+   "name": "Fletcher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fletcher (typeface) (Wikipedia Category:Blackletter typefaces (article titles))"
+  },
+  {
+   "name": "Forte",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Forte (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Freestyle Script",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Freestyle Script (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Gabriola",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gabriola (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Gravura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gravura (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Grecs du roi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grecs du roi (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Harlow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Harlow (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "ITC Anna",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ITC Anna (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "ITC Kristen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ITC Kristen (Wikipedia Category:Script typefaces (article titles))"
+  },
+  {
+   "name": "ITC Officina",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ITC Officina (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "ITC Zapf Chancery",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ITC Zapf Chancery (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Jokerman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jokerman (typeface) (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Kaufmann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaufmann (typeface) (Wikipedia Category:Script typefaces (article titles))"
+  },
+  {
+   "name": "Kuenstler Script",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kuenstler Script (Wikipedia Category:Script typefaces (article titles))"
+  },
+  {
+   "name": "Lo-Type",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lo-Type (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Mistral",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mistral (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Neuland",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neuland (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Ondine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ondine (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Papyrus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Papyrus (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Peignot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Peignot (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Poetica",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Poetica (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Sarir Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sarir Script (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Solare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Solare (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Solidaryca",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Solidaryca (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Ugly Gerry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ugly Gerry (Wikipedia Category:Script typefaces (article titles))"
+  },
+  {
+   "name": "Universal Typeface Experiment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Universal Typeface Experiment (Wikipedia Category:Script typefaces (article titles))"
+  },
+  {
+   "name": "Vaybertaytsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vaybertaytsh (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Wiesbaden Swing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wiesbaden Swing (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Willow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Willow (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Windsor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windsor (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Wonton",
+   "aliases": [
+    "Wonton font"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wonton font (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Zapfino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zapfino (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Zapf Dingbats",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zapf Dingbats (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Bastard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bastard (typeface) (Wikipedia Category:Blackletter typefaces (article titles))"
+  },
+  {
+   "name": "Breitkopf Fraktur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Breitkopf Fraktur (Wikipedia Category:Blackletter typefaces (article titles))"
+  },
+  {
+   "name": "Schwabacher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schwabacher (Wikipedia Category:Blackletter typefaces (article titles))"
+  },
+  {
+   "name": "Tannenberg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tannenberg (typeface) (Wikipedia Category:Blackletter typefaces (article titles))"
+  },
+  {
+   "name": "Wallau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wallau (typeface) (Wikipedia Category:Blackletter typefaces (article titles))"
+  },
+  {
+   "name": "Westminster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Westminster (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  {
+   "name": "Arial",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Arial Unicode MS (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  {
+   "name": "Times New Roman",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Helvetica",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Courier New",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Compatil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compatil (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Diotima",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diotima (typeface) (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Generis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Generis (typeface) (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Memphis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Memphis (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  {
+   "name": "Tower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tower (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  {
+   "name": "Beton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beton (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  {
+   "name": "Archer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Archer (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  {
+   "name": "Karnak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karnak (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  {
+   "name": "Souvenir",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Souvenir (typeface) (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Slate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slate (typeface) (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Simplified Arabic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Simplified Arabic (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Traditional Arabic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Traditional Arabic (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Malabar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Malabar (typeface) (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  {
+   "name": "Nyala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nyala (typeface) (Wikipedia Category:Microsoft typefaces (article titles))"
+  },
+  {
+   "name": "Sylfaen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sylfaen (typeface) (Wikipedia Category:Microsoft typefaces (article titles))"
+  },
+  {
+   "name": "Ebrima",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ebrima (typeface) (Wikipedia Category:Microsoft typefaces (article titles))"
+  },
+  {
+   "name": "Microsoft JhengHei",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft JhengHei (Wikipedia Category:Microsoft typefaces (article titles))"
+  },
+  {
+   "name": "MS Serif",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MS Serif (Wikipedia Category:Microsoft typefaces (article titles))"
+  },
+  {
+   "name": "Marlett",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Marlett (Wikipedia Category:Microsoft typefaces (article titles))"
+  },
+  {
+   "name": "Apple Symbols",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Symbols (Wikipedia Category:Apple Inc. typefaces (article titles))"
+  },
+  {
+   "name": "Wingdings",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ]
+}

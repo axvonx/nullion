@@ -1,0 +1,676 @@
+{
+ "subkinds": [
+  {
+   "name": "text serif and sans-serif",
+   "answers": [
+    {
+     "name": "Times New Roman",
+     "aliases": [
+      "Times",
+      "TNR"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Arial",
+     "aliases": [
+      "Arial MT"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Helvetica",
+     "aliases": [
+      "Helv"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Georgia",
+     "aliases": [
+      "Georgia Pro"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Garamond",
+     "aliases": [
+      "EB Garamond"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Futura",
+     "aliases": [
+      "Futura PT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gill Sans",
+     "aliases": [
+      "Gill Sans MT",
+      "Gill"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bodoni",
+     "aliases": [
+      "Bodoni MT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Palatino",
+     "aliases": [
+      "Palatino Linotype"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cambria",
+     "aliases": [
+      "Cambria Math"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Didot",
+     "aliases": [
+      "Didot LT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Caslon",
+     "aliases": [
+      "Adobe Caslon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gotham",
+     "aliases": [
+      "Gotham Rounded"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Frutiger",
+     "aliases": [
+      "Frutiger Next"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Univers",
+     "aliases": [
+      "Univers Next"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sabon",
+     "aliases": [
+      "Sabon Next"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Plantin",
+     "aliases": [
+      "Plantin MT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Clarendon",
+     "aliases": [
+      "Clarendon Text"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rotis Serif",
+     "aliases": [
+      "Rotis"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Serif typefaces",
+     "why": "enumerates serif families"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sans-serif typefaces",
+     "why": "enumerates sans-serif families"
+    }
+   ]
+  },
+  {
+   "name": "system UI faces",
+   "answers": [
+    {
+     "name": "Segoe UI",
+     "aliases": [
+      "Segoe"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "San Francisco",
+     "aliases": [
+      "SF Pro",
+      "SF Mono"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Roboto",
+     "aliases": [
+      "Roboto Flex"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ubuntu",
+     "aliases": [
+      "Ubuntu Sans"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Noto Sans",
+     "aliases": [
+      "Noto"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lucida Grande",
+     "aliases": [
+      "Lucida"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tahoma",
+     "aliases": [
+      "Tahoma Regular"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lucida Sans Unicode",
+     "aliases": [
+      "Lucida Unicode"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "google/fonts",
+     "path": "ofl",
+     "why": "open-license families such as Roboto and Noto Sans"
+    },
+    {
+     "kind": "github",
+     "ref": "google/fonts",
+     "path": "apache",
+     "why": "Apache-licensed families such as Roboto"
+    }
+   ]
+  },
+  {
+   "name": "open-source families",
+   "answers": [
+    {
+     "name": "Open Sans",
+     "aliases": [
+      "OpenSans"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Inter",
+     "aliases": [
+      "Inter Display"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DejaVu Sans",
+     "aliases": [
+      "DejaVu",
+      "Bitstream Vera"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Liberation Sans",
+     "aliases": [
+      "Liberation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Source Sans",
+     "aliases": [
+      "Source Sans Pro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fira Sans",
+     "aliases": [
+      "Fira"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "google/fonts",
+     "path": "ofl",
+     "why": "open-license families such as Open Sans and Inter"
+    },
+    {
+     "kind": "github",
+     "ref": "google/fonts",
+     "path": "apache",
+     "why": "Apache-licensed families"
+    }
+   ]
+  },
+  {
+   "name": "monospace and coding faces",
+   "answers": [
+    {
+     "name": "Courier New",
+     "aliases": [
+      "Courier"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Consolas",
+     "aliases": [
+      "MS Consolas"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Menlo",
+     "aliases": [
+      "Menlo Regular"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [
+      "Monaco Mono"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fira Code",
+     "aliases": [
+      "FiraCode"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Source Code Pro",
+     "aliases": [
+      "Source Code"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JetBrains Mono",
+     "aliases": [
+      "JetBrains"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Andale Mono",
+     "aliases": [
+      "Andale"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cascadia Code",
+     "aliases": [
+      "Cascadia"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Plex Mono",
+     "aliases": [
+      "Plex Mono"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Berkeley Mono",
+     "aliases": [
+      "Berkeley"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Input Mono",
+     "aliases": [
+      "Input"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ubuntu Mono",
+     "aliases": [
+      "Ubuntu Mono Regular"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Monospaced typefaces",
+     "why": "enumerates monospaced families"
+    },
+    {
+     "kind": "github",
+     "ref": "ryanoasis/nerd-fonts",
+     "path": "patched-fonts",
+     "why": "patched coding fonts such as Fira Code and JetBrains Mono"
+    }
+   ]
+  },
+  {
+   "name": "display and decorative faces",
+   "answers": [
+    {
+     "name": "Impact",
+     "aliases": [
+      "Impact MT"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Comic Sans",
+     "aliases": [
+      "Comic Sans MS",
+      "Comic"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Papyrus",
+     "aliases": [
+      "Papyrus MT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rockwell",
+     "aliases": [
+      "Rockwell Nova"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cooper Black",
+     "aliases": [
+      "Cooper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bauhaus",
+     "aliases": [
+      "Bauhaus 93"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Copperplate",
+     "aliases": [
+      "Copperplate Gothic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eurostile",
+     "aliases": [
+      "Eurostile Extended"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Display typefaces",
+     "why": "enumerates display faces"
+    }
+   ]
+  },
+  {
+   "name": "blackletter and script faces",
+   "answers": [
+    {
+     "name": "Fraktur",
+     "aliases": [
+      "Unifraktur"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Old English Text",
+     "aliases": [
+      "Old English"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pinyon Script",
+     "aliases": [
+      "Pinyon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Great Vibes",
+     "aliases": [
+      "GreatVibes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zapf Chancery",
+     "aliases": [
+      "ITC Zapf Chancery"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snell Roundhand",
+     "aliases": [
+      "Snell"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Caflisch Script",
+     "aliases": [
+      "Caflisch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mistral",
+     "aliases": [
+      "Mistral Script"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Blackletter typefaces",
+     "why": "enumerates blackletter families"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Script typefaces",
+     "why": "enumerates script families"
+    }
+   ]
+  },
+  {
+   "name": "symbol and dingbat faces",
+   "answers": [
+    {
+     "name": "Wingdings",
+     "aliases": [
+      "Wing Dings"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Webdings",
+     "aliases": [
+      "Web Dings"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Symbol",
+     "aliases": [
+      "Symbol MT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apple Color Emoji",
+     "aliases": [
+      "Color Emoji"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Noto Color Emoji",
+     "aliases": [
+      "Noto Emoji"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Font Awesome",
+     "aliases": [
+      "FontAwesome"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zapf Dingbats",
+     "aliases": [
+      "ITC Zapf Dingbats"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ryanoasis/nerd-fonts",
+     "path": "patched-fonts",
+     "why": "icon and symbol fonts packaged for terminals"
+    }
+   ]
+  },
+  {
+   "name": "bitmap and pixel faces",
+   "answers": [
+    {
+     "name": "Chicago",
+     "aliases": [
+      "Chicago Font"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Geneva",
+     "aliases": [
+      "Geneva Font"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MS Sans Serif",
+     "aliases": [
+      "MS Sans"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Terminus",
+     "aliases": [
+      "Terminus Font"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VGA",
+     "aliases": [
+      "IBM VGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ProggyClean",
+     "aliases": [
+      "Proggy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tamsyn",
+     "aliases": [
+      "Tamsyn Bitmap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Unscii",
+     "aliases": [
+      "UNSCII"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Px437",
+     "aliases": [
+      "Px437 IBM"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  }
+ ]
+}

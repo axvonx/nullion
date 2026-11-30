@@ -1,0 +1,20 @@
+--- haiku call, 12s, exit 0, prompt 5515 chars, stdout 167 chars
+{"aliases": {"IBM Plex Mono": ["Plex Mono"], "IBM Plex Sans": ["Plex Sans"], "IBM Plex Serif": ["Plex Serif"], "Meslo": ["Meslo LG"], "Google Sans": ["Product Sans"]}}
+stderr: usage: 3743 in, 3066 out
+--- haiku call, 5s, exit 0, prompt 3985 chars, stdout 87 chars
+{"aliases": {"Dotum": ["돋움"], "Gulim": ["굴림"], "Batang": ["바탕"], "3270": ["IBM 3270"]}}
+stderr: usage: 2804 in, 828 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py typeface --bare-only  [18s, exit 0]
+typeface: {'cid': 'typeface', 'applied': 8, 'proposed': 1, 'dropped': 0}
+1 categories: 8 entries got aliases, 1 proposals
+
+--- haiku call, 19s, exit 0, prompt 5545 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 3750 in, 4588 out
+--- haiku call, 6s, exit 0, prompt 3776 chars, stdout 35 chars
+{"aliases": {"3270": ["IBM 3270"]}}
+stderr: usage: 2685 in, 976 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py typeface --bare-only  [25s, exit 0]
+typeface: {'cid': 'typeface', 'applied': 0, 'proposed': 1, 'dropped': 0}
+1 categories: 0 entries got aliases, 1 proposals
+

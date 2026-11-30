@@ -1,0 +1,631 @@
+[
+ {
+  "name": "Times New Roman",
+  "aliases": [
+   "Times",
+   "TNR"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "common"
+ },
+ {
+  "name": "Arial",
+  "aliases": [
+   "Arial MT"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "common"
+ },
+ {
+  "name": "Helvetica",
+  "aliases": [
+   "Helv"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "common"
+ },
+ {
+  "name": "Georgia",
+  "aliases": [
+   "Georgia Pro"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "common"
+ },
+ {
+  "name": "Garamond",
+  "aliases": [
+   "EB Garamond"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "common"
+ },
+ {
+  "name": "Futura",
+  "aliases": [
+   "Futura PT"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "common"
+ },
+ {
+  "name": "Gill Sans",
+  "aliases": [
+   "Gill Sans MT",
+   "Gill"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "common"
+ },
+ {
+  "name": "Bodoni",
+  "aliases": [
+   "Bodoni MT"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "common"
+ },
+ {
+  "name": "Palatino",
+  "aliases": [
+   "Palatino Linotype"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "common"
+ },
+ {
+  "name": "Cambria",
+  "aliases": [
+   "Cambria Math"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "mid"
+ },
+ {
+  "name": "Didot",
+  "aliases": [
+   "Didot LT"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "mid"
+ },
+ {
+  "name": "Caslon",
+  "aliases": [
+   "Adobe Caslon"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "mid"
+ },
+ {
+  "name": "Gotham",
+  "aliases": [
+   "Gotham Rounded"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "mid"
+ },
+ {
+  "name": "Frutiger",
+  "aliases": [
+   "Frutiger Next"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "deep"
+ },
+ {
+  "name": "Univers",
+  "aliases": [
+   "Univers Next"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "deep"
+ },
+ {
+  "name": "Sabon",
+  "aliases": [
+   "Sabon Next"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "deep"
+ },
+ {
+  "name": "Plantin",
+  "aliases": [
+   "Plantin MT"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "deep"
+ },
+ {
+  "name": "Clarendon",
+  "aliases": [
+   "Clarendon Text"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "deep"
+ },
+ {
+  "name": "Rotis Serif",
+  "aliases": [
+   "Rotis"
+  ],
+  "sub_kind": "text serif and sans-serif",
+  "depth": "deep"
+ },
+ {
+  "name": "Segoe UI",
+  "aliases": [
+   "Segoe"
+  ],
+  "sub_kind": "system UI faces",
+  "depth": "common"
+ },
+ {
+  "name": "San Francisco",
+  "aliases": [
+   "SF Pro",
+   "SF Mono"
+  ],
+  "sub_kind": "system UI faces",
+  "depth": "common"
+ },
+ {
+  "name": "Roboto",
+  "aliases": [
+   "Roboto Flex"
+  ],
+  "sub_kind": "system UI faces",
+  "depth": "common"
+ },
+ {
+  "name": "Ubuntu",
+  "aliases": [
+   "Ubuntu Sans"
+  ],
+  "sub_kind": "system UI faces",
+  "depth": "common"
+ },
+ {
+  "name": "Noto Sans",
+  "aliases": [
+   "Noto"
+  ],
+  "sub_kind": "system UI faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Lucida Grande",
+  "aliases": [
+   "Lucida"
+  ],
+  "sub_kind": "system UI faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Tahoma",
+  "aliases": [
+   "Tahoma Regular"
+  ],
+  "sub_kind": "system UI faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Lucida Sans Unicode",
+  "aliases": [
+   "Lucida Unicode"
+  ],
+  "sub_kind": "system UI faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Open Sans",
+  "aliases": [
+   "OpenSans"
+  ],
+  "sub_kind": "open-source families",
+  "depth": "common"
+ },
+ {
+  "name": "Inter",
+  "aliases": [
+   "Inter Display"
+  ],
+  "sub_kind": "open-source families",
+  "depth": "common"
+ },
+ {
+  "name": "DejaVu Sans",
+  "aliases": [
+   "DejaVu",
+   "Bitstream Vera"
+  ],
+  "sub_kind": "open-source families",
+  "depth": "mid"
+ },
+ {
+  "name": "Liberation Sans",
+  "aliases": [
+   "Liberation"
+  ],
+  "sub_kind": "open-source families",
+  "depth": "mid"
+ },
+ {
+  "name": "Source Sans",
+  "aliases": [
+   "Source Sans Pro"
+  ],
+  "sub_kind": "open-source families",
+  "depth": "mid"
+ },
+ {
+  "name": "Fira Sans",
+  "aliases": [
+   "Fira"
+  ],
+  "sub_kind": "open-source families",
+  "depth": "mid"
+ },
+ {
+  "name": "Courier New",
+  "aliases": [
+   "Courier"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "common"
+ },
+ {
+  "name": "Consolas",
+  "aliases": [
+   "MS Consolas"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "common"
+ },
+ {
+  "name": "Menlo",
+  "aliases": [
+   "Menlo Regular"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "common"
+ },
+ {
+  "name": "Monaco",
+  "aliases": [
+   "Monaco Mono"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "common"
+ },
+ {
+  "name": "Fira Code",
+  "aliases": [
+   "FiraCode"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "common"
+ },
+ {
+  "name": "Source Code Pro",
+  "aliases": [
+   "Source Code"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "common"
+ },
+ {
+  "name": "JetBrains Mono",
+  "aliases": [
+   "JetBrains"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "common"
+ },
+ {
+  "name": "Andale Mono",
+  "aliases": [
+   "Andale"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Cascadia Code",
+  "aliases": [
+   "Cascadia"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM Plex Mono",
+  "aliases": [
+   "Plex Mono"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Berkeley Mono",
+  "aliases": [
+   "Berkeley"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Input Mono",
+  "aliases": [
+   "Input"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Ubuntu Mono",
+  "aliases": [
+   "Ubuntu Mono Regular"
+  ],
+  "sub_kind": "monospace and coding faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Impact",
+  "aliases": [
+   "Impact MT"
+  ],
+  "sub_kind": "display and decorative faces",
+  "depth": "common"
+ },
+ {
+  "name": "Comic Sans",
+  "aliases": [
+   "Comic Sans MS",
+   "Comic"
+  ],
+  "sub_kind": "display and decorative faces",
+  "depth": "common"
+ },
+ {
+  "name": "Papyrus",
+  "aliases": [
+   "Papyrus MT"
+  ],
+  "sub_kind": "display and decorative faces",
+  "depth": "common"
+ },
+ {
+  "name": "Rockwell",
+  "aliases": [
+   "Rockwell Nova"
+  ],
+  "sub_kind": "display and decorative faces",
+  "depth": "common"
+ },
+ {
+  "name": "Cooper Black",
+  "aliases": [
+   "Cooper"
+  ],
+  "sub_kind": "display and decorative faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Bauhaus",
+  "aliases": [
+   "Bauhaus 93"
+  ],
+  "sub_kind": "display and decorative faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Copperplate",
+  "aliases": [
+   "Copperplate Gothic"
+  ],
+  "sub_kind": "display and decorative faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Eurostile",
+  "aliases": [
+   "Eurostile Extended"
+  ],
+  "sub_kind": "display and decorative faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Fraktur",
+  "aliases": [
+   "Unifraktur"
+  ],
+  "sub_kind": "blackletter and script faces",
+  "depth": "common"
+ },
+ {
+  "name": "Old English Text",
+  "aliases": [
+   "Old English"
+  ],
+  "sub_kind": "blackletter and script faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Pinyon Script",
+  "aliases": [
+   "Pinyon"
+  ],
+  "sub_kind": "blackletter and script faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Great Vibes",
+  "aliases": [
+   "GreatVibes"
+  ],
+  "sub_kind": "blackletter and script faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Zapf Chancery",
+  "aliases": [
+   "ITC Zapf Chancery"
+  ],
+  "sub_kind": "blackletter and script faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Snell Roundhand",
+  "aliases": [
+   "Snell"
+  ],
+  "sub_kind": "blackletter and script faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Caflisch Script",
+  "aliases": [
+   "Caflisch"
+  ],
+  "sub_kind": "blackletter and script faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Mistral",
+  "aliases": [
+   "Mistral Script"
+  ],
+  "sub_kind": "blackletter and script faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Wingdings",
+  "aliases": [
+   "Wing Dings"
+  ],
+  "sub_kind": "symbol and dingbat faces",
+  "depth": "common"
+ },
+ {
+  "name": "Webdings",
+  "aliases": [
+   "Web Dings"
+  ],
+  "sub_kind": "symbol and dingbat faces",
+  "depth": "common"
+ },
+ {
+  "name": "Symbol",
+  "aliases": [
+   "Symbol MT"
+  ],
+  "sub_kind": "symbol and dingbat faces",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Color Emoji",
+  "aliases": [
+   "Color Emoji"
+  ],
+  "sub_kind": "symbol and dingbat faces",
+  "depth": "common"
+ },
+ {
+  "name": "Noto Color Emoji",
+  "aliases": [
+   "Noto Emoji"
+  ],
+  "sub_kind": "symbol and dingbat faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Font Awesome",
+  "aliases": [
+   "FontAwesome"
+  ],
+  "sub_kind": "symbol and dingbat faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Zapf Dingbats",
+  "aliases": [
+   "ITC Zapf Dingbats"
+  ],
+  "sub_kind": "symbol and dingbat faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Chicago",
+  "aliases": [
+   "Chicago Font"
+  ],
+  "sub_kind": "bitmap and pixel faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Geneva",
+  "aliases": [
+   "Geneva Font"
+  ],
+  "sub_kind": "bitmap and pixel faces",
+  "depth": "mid"
+ },
+ {
+  "name": "MS Sans Serif",
+  "aliases": [
+   "MS Sans"
+  ],
+  "sub_kind": "bitmap and pixel faces",
+  "depth": "mid"
+ },
+ {
+  "name": "Terminus",
+  "aliases": [
+   "Terminus Font"
+  ],
+  "sub_kind": "bitmap and pixel faces",
+  "depth": "deep"
+ },
+ {
+  "name": "VGA",
+  "aliases": [
+   "IBM VGA"
+  ],
+  "sub_kind": "bitmap and pixel faces",
+  "depth": "deep"
+ },
+ {
+  "name": "ProggyClean",
+  "aliases": [
+   "Proggy"
+  ],
+  "sub_kind": "bitmap and pixel faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Tamsyn",
+  "aliases": [
+   "Tamsyn Bitmap"
+  ],
+  "sub_kind": "bitmap and pixel faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Unscii",
+  "aliases": [
+   "UNSCII"
+  ],
+  "sub_kind": "bitmap and pixel faces",
+  "depth": "deep"
+ },
+ {
+  "name": "Px437",
+  "aliases": [
+   "Px437 IBM"
+  ],
+  "sub_kind": "bitmap and pixel faces",
+  "depth": "deep"
+ }
+]

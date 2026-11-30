@@ -8,7 +8,7 @@ No LLM call of its own (2026-11-29): the pipeline's recall stage asks Haiku once
 would type per sub-kind and for sources that enumerate each sub-kind (scripts/bank/runs/<id>/memory.json). This
 script checks that list against the bank and the sources against the world; a category without memory.json is
 skipped (run the pipeline's recall stage). Nothing the model said is trusted:
-  - a "missing" member counts only if no name or alias in the bank file (Inbox included) normalizes to it;
+  - a "missing" member counts only if no name or alias in the tiers normalizes to it (an Inbox-only answer is a gap);
   - a Wikipedia category must exist in the local index (scripts/bank/wikilocal.py);
   - a GitHub path must answer `gh api repos/<repo>/contents/<path>`;
   - a local path must exist under ~/nullion-corpora;
@@ -165,14 +165,15 @@ def check_source(s: dict, keys: set[str], missing: list[str]) -> dict:
 
 def audit_from(cid: str, subkinds: list[dict]) -> dict:
     """subkinds: memory.json's [{name, answers: [{name, aliases, depth}], sources: [...]}]. "in bank" counts the listed
-    answers the bank has a key for; "missing" the rest (the bank file, Inbox included, has no key for any name)."""
+    answers the tiers have a key for; "missing" the rest (an Inbox-only answer is still rejected in play)."""
     path = misses.bank_file(cid)
     b = pipeline.parse_bank(path)
     keys = bank_keys(path)
-    rows = []
+    tier = {misses.norm(n) for lst in b["tiers"].values() for e in lst for n in [e["name"], *e["aliases"]]}
+    rows = []  # "missing" is against the tiers: an Inbox-only answer is still rejected in play, so it is a gap
     for s in subkinds:
         listed = s.get("answers", [])
-        have = [a for a in listed if any(misses.norm(n) in keys for n in [a["name"], *a.get("aliases", [])])]
+        have = [a for a in listed if any(misses.norm(n) in tier for n in [a["name"], *a.get("aliases", [])])]
         missing = [a["name"] for a in listed if a not in have]
         srcs = [dict(src, check=check_source(src, keys, missing)) for src in s.get("sources", []) if isinstance(src, dict)]
         rows.append({"name": s["name"], "in_bank": len(have), "missing": missing, "claimed_missing": len(missing), "sources": srcs})

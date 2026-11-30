@@ -1,0 +1,149 @@
+{
+ "typeface": [
+  {
+   "name": "Times New Roman",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low",
+   "why": "Microsoft serif face; batch line unverified"
+  },
+  {
+   "name": "Helvetica",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low",
+   "why": "Classic sans-serif; batch line unverified"
+  },
+  {
+   "name": "Courier New",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low",
+   "why": "Monospace face; batch line unverified"
+  },
+  {
+   "name": "Marlett",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows symbol font; Wikipedia-confirmed"
+  },
+  {
+   "name": "Apple Symbols",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple system symbol face; Wikipedia-confirmed"
+  },
+  {
+   "name": "Wingdings",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Symbol dingbat face; batch line unverified"
+  },
+  {
+   "name": "PT Fonts",
+   "aliases": [],
+   "judge": "race",
+   "why": "ParaType serif family; Wikipedia-confirmed"
+  },
+  {
+   "name": "Taigi Unicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese Unicode serif face; Wikipedia-confirmed"
+  },
+  {
+   "name": "System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; real typeface, ambiguous"
+  },
+  {
+   "name": "Fixed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; X11 bitmap family"
+  },
+  {
+   "name": "Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; Windows bitmap face"
+  },
+  {
+   "name": "Belwe Roman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Style name of Belwe; check family"
+  },
+  {
+   "name": "Broadway",
+   "aliases": [],
+   "judge": "race",
+   "why": "Display face; Wikipedia-confirmed"
+  },
+  {
+   "name": "Jim Crow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real display face; offensive name, review"
+  },
+  {
+   "name": "Signal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; real display face"
+  },
+  {
+   "name": "Stencil",
+   "aliases": [],
+   "judge": "race",
+   "why": "Display face; Wikipedia-confirmed"
+  },
+  {
+   "name": "Andy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; real script face"
+  },
+  {
+   "name": "Ashley Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Script face; Wikipedia-confirmed"
+  },
+  {
+   "name": "Balloon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Script/display face; Wikipedia-confirmed"
+  },
+  {
+   "name": "POP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real display face; very generic name"
+  },
+  {
+   "name": "Etaoin shrdlu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Monotype face; Wikipedia-confirmed"
+  },
+  {
+   "name": "City",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name; real slab serif"
+  }
+ ]
+}

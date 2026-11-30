@@ -1,0 +1,2623 @@
+{
+ "typeface": [
+  {
+   "name": "Arial Unicode MS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Baskerville",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Caslon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Didot",
+   "aliases": [
+    "Didot (typeface)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Franklin Gothic",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Futura",
+   "aliases": [
+    "Futura (typeface)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Gilbert",
+   "aliases": [
+    "Gilbert (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Johnston",
+   "aliases": [
+    "Johnston (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sabon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trajan",
+   "aliases": [
+    "Trajan (typeface)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Computer Modern",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ubuntu",
+   "aliases": [
+    "Ubuntu (typeface)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cambria",
+   "aliases": [
+    "Cambria (typeface)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lato",
+   "aliases": [
+    "Lato (typeface)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Inter",
+   "aliases": [
+    "Inter (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Source Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Source Serif",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Source Han Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Plex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Merriweather",
+   "aliases": [
+    "Merriweather (typeface)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "San Francisco",
+   "aliases": [
+    "San Francisco (sans-serif typeface)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bitstream Vera",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Droid",
+   "aliases": [
+    "Droid (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lucida Grande",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lucida Sans Unicode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OCR-A",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OCR-B",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sans Forgetica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hershey",
+   "aliases": [
+    "Hershey fonts"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stone",
+   "aliases": [
+    "Stone (font family)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transport",
+   "aliases": [
+    "Transport (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Highway Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rail Alphabet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ebrima",
+   "aliases": [
+    "Ebrima (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tiresias",
+   "aliases": [
+    "Tiresias (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Requiem",
+   "aliases": [
+    "Requiem (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trafikkalfabetet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia Pure",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sweden Sans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wonton",
+   "aliases": [
+    "Wonton font"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Font Awesome",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Amaranth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Anaheim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cuprum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Macondo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mansalva",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Domine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cormorant",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Andika",
+   "aliases": [
+    "Andika (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Antic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chivo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Archivo Black",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cabin Condensed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Courgette",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gudea",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "League Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gabarito",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "0xProto",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Iosevka Term",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Inconsolata Go",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Inconsolata LGC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cherry Cream Soda",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crafty Girls",
+   "aliases": [
+    "Craft Girls"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crushed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Creepster",
+   "aliases": [
+    "creepstercaps"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nimbus Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nimbus Mono L",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Code2000",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Charis SIL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Doulos SIL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gentium",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Libertinus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Linux Libertine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Junicode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amiri",
+   "aliases": [
+    "Amiri (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Scheherazade New",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arno",
+   "aliases": [
+    "Arno (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cartier",
+   "aliases": [
+    "Cartier (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clearview",
+   "aliases": [
+    "Clearview (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Esseltub",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Filosofia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Miller",
+   "aliases": [
+    "Miller (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Matrix",
+   "aliases": [
+    "Matrix (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New York",
+   "aliases": [
+    "New York (2019 typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "News Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neutraface",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New Gulim",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bell Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bell Centennial",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Benton Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bookerly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Breeze Sans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brusseline",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chalipa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ilica",
+   "aliases": [
+    "Ilica (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kiran",
+   "aliases": [
+    "Kiran (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kochi",
+   "aliases": [
+    "Kochi (font)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lexicon",
+   "aliases": [
+    "Lexicon (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mandatory",
+   "aliases": [
+    "Mandatory (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Michelangelus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nyala",
+   "aliases": [
+    "Nyala (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Retina",
+   "aliases": [
+    "Retina (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solare",
+   "aliases": [
+    "Solare (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Surveyor",
+   "aliases": [
+    "Surveyor (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tratex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tuladha Jejeg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VAG Rounded",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WenQuanYi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yale",
+   "aliases": [
+    "Yale (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zilla Slab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Walbaum",
+   "aliases": [
+    "Walbaum (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Adobe Jenson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Austria",
+   "aliases": [
+    "Austria (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alphabetum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aurora",
+   "aliases": [
+    "Aurora (typeface)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bulmer",
+   "aliases": [
+    "Bulmer (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dubai",
+   "aliases": [
+    "Dubai (typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EasyReading",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Futuracha Pro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guardian Egyptian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ITC Anna",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ITC Avant Garde",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hoefler Text",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alexandria",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Algerian",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Allegro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "American Typewriter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arno",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Artcraft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Athelas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Athens",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Auriol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aurora",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Baskerville",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bernhard Modern",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitstream Charter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bookerly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bookman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bulmer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Caledonia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Calisto MT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cambria",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cartier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Caslon Antique",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Catull",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centaur",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Charis SIL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cheltenham",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cholla Slab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clarendon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clearface",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloister",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cochin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Computer Modern",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Concrete Roman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Constantia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Copperplate Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Courier",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Dante",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deepdene",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Didot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Egyptienne",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ehrhardt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ellington",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Emerson",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FF Scala",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fairfield",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Filosofia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Footlight",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fournier MT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Friz Quadrata",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Galliard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gentium",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Georgia",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Golden Type",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Goudy Old Style",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Granjon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guardian Egyptian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hess Old Style",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hightower Text",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hoefler Text",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ITC Benguiat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Imprint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Iowan Old Style",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Janson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Joanna",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jomolhari",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Junicode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kennerley Old Style",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Koch-Antiqua",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Korinna",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lexicon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Libertinus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Linux Libertine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Literaturnaya",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Matrix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Merriweather",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Miller",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Minion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monticello",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mrs Eaves",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Méridien",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NPS Rawlinson Roadway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New York",
+   "aliases": [
+    "New York (1983 typeface)",
+    "New York (2019 typeface)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nilland",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nimbus Mono L",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nimbus Roman No. 9 L",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perpetua",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Plantin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Requiem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rockwell",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Romain du Roi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sabon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scotch Roman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Serifa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skeleton Antique",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Source Han Serif",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Source Serif",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stempel Schneidler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Surveyor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trajan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trinité",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Triplex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trump Mediaeval",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Utopia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Veronese",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Walbaum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warnock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yale",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zilla Slab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bembo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Agency FB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Akzidenz-Grotesk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Andalé Mono",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Andalé Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Andika",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Antique Olive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aptos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Architype Albers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Architype Bayer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Architype Renner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Architype Schwitters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Architype Van Doesburg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Architype van der Leck",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arial Unicode MS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Austria",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Avenir",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bank Gothic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bauhaus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bell Centennial",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bell Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Benton Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bernhard Gothic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Berthold Block",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitstream Vera",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bliss",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Braggadocio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brandon Grotesque",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Breeze Sans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Britannic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brusseline",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Calibri",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Candara",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cantarell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Caractères",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Carter Sans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Caslon Egyptian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Century Gothic",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Charcoal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Charlotte Sans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chicago",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clearview",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compacta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coolvetica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Corbel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DIN 1451",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Droid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dubai",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dyslexie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E-Ukraine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eagle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ecofont",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eras",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Erbar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Espy Sans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Esseltub",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Euphemia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eurocrat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eurostile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Everson Mono",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FE-Schrift",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FF DIN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FF Dax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FF Kievit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FF Meta",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FF Scala Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FS Me",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fira",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Folio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frutiger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Futura",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gautami",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Geneva",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gotham",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goudy Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Granby",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Graphik",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gridnik",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Haettenschweiler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Handel Gothic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Highway Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hobo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HyperFont",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Plex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ITC Avant Garde",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ITC Kahana",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ilica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Impact",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Industria",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interstate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Johnston",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kabel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Klavika",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lato",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Letter Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lithos",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lucida",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lucida Grande",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Lucida Sans Unicode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Luxi",
+   "aliases": [
+    "Luxi fonts"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lydian",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "M+",
+   "aliases": [
+    "M+ FONTS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Malgun Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mandatory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Manoptica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meiryo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Menlo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Metro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microgramma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Sans Serif",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft YaHei",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monaco",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Monotype Grotesque",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Montserrat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Motorway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Myriad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NR Brunel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National Trust",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neo Sans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Network",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neutraface",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neuzeit S",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New Gulim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "News Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nimbus Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nirmala UI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nobel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia Pure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nordstern",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Normal-Grotesk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OCR-A",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OCR-B",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Optima",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Overpass",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Panno",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parisine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Passata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Permanent Headline",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Podium Sans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PragmataPro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Prestige Elite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Prison Gothic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Radiant",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rail Alphabet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red Circle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Retina",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rotis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SNV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SST",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "San Francisco",
+   "aliases": [
+    "San Francisco (sans-serif typeface)",
+    "San Francisco (decorative typeface)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Semplicità",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seravek",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Skia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Source Han Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Source Sans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spartan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stereofidelic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stroudley",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Syntax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tahoma",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tasse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Template Gothic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tempo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tern",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thesis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tiresias",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toronto Subway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trade Gothic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trafikkalfabetet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transport",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tratex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trebuchet MS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Twentieth Century",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URW Grotesk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ubuntu",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ubuntu Titling",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Umbra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Univers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VAG Rounded",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Venus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vercetti Regular",
+   "aliases": [
+    "Vercetti"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Verdana",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Whitney",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DejaVu",
+   "aliases": [
+    "DejaVu fonts"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fixedsys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fodor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New Alphabet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMS Euler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ad Lib",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Albertus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alexa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amelia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Andreas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arnold Böcklin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Astur",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Banco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brush Script",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Choc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Choco Cooky",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Civilité",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cooper Black",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coronet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Curlz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cézanne",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dead History",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delphian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dom Casual",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exocet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FIG Script",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fette Fraktur",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fletcher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Forte",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Freestyle Script",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gabriola",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gravura",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grecs du roi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harlow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ITC Anna",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ITC Kristen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ITC Zapf Chancery",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jokerman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kaufmann",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kuenstler Script",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lo-Type",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mistral",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neuland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ondine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Papyrus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Peignot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Poetica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sarir Script",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solidaryca",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ugly Gerry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vaybertaytsh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wiesbaden Swing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Willow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windsor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wonton",
+   "aliases": [
+    "Wonton font"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zapfino",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zapf Dingbats",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bastard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Breitkopf Fraktur",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Schwabacher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tannenberg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wallau",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Westminster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compatil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diotima",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Generis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Memphis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Archer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Karnak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Souvenir",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Slate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simplified Arabic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Traditional Arabic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Malabar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nyala",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sylfaen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ebrima",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft JhengHei",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MS Serif",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}

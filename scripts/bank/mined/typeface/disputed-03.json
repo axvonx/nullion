@@ -1,0 +1,287 @@
+[
+ {
+  "name": "Times New Roman",
+  "a": {
+   "name": "Times New Roman",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Helvetica",
+  "a": {
+   "name": "Helvetica",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Courier New",
+  "a": {
+   "name": "Courier New",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Marlett",
+  "a": {
+   "name": "Marlett",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Marlett (Wikipedia Category:Microsoft typefaces (article titles))"
+  },
+  "b": {
+   "name": "Marlett",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marlett (Wikipedia Category:Microsoft typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Apple Symbols",
+  "a": {
+   "name": "Apple Symbols",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Symbols (Wikipedia Category:Apple Inc. typefaces (article titles))"
+  },
+  "b": {
+   "name": "Apple Symbols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Symbols (Wikipedia Category:Apple Inc. typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wingdings",
+  "a": {
+   "name": "Wingdings",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PT Fonts",
+  "a": null,
+  "b": {
+   "name": "PT Fonts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PT Fonts (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Taigi Unicode",
+  "a": null,
+  "b": {
+   "name": "Taigi Unicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taigi Unicode (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LLM Lettering",
+  "a": null,
+  "b": {
+   "name": "LLM Lettering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LLM Lettering (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "System",
+  "a": null,
+  "b": {
+   "name": "System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ilica Sans",
+  "a": null,
+  "b": {
+   "name": "Ilica Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fixed",
+  "a": null,
+  "b": {
+   "name": "Fixed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fixed (typeface) (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Terminal",
+  "a": null,
+  "b": {
+   "name": "Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Terminal (typeface) (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Belwe Roman",
+  "a": null,
+  "b": {
+   "name": "Belwe Roman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Belwe Roman (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Broadway",
+  "a": null,
+  "b": {
+   "name": "Broadway",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Broadway (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Jim Crow",
+  "a": null,
+  "b": {
+   "name": "Jim Crow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jim Crow (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Signal",
+  "a": null,
+  "b": {
+   "name": "Signal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Signal (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Stencil",
+  "a": null,
+  "b": {
+   "name": "Stencil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stencil (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Andy",
+  "a": null,
+  "b": {
+   "name": "Andy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Andy (typeface) (Wikipedia Category:Script typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ashley Script",
+  "a": null,
+  "b": {
+   "name": "Ashley Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ashley Script (Wikipedia Category:Script typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Balloon",
+  "a": null,
+  "b": {
+   "name": "Balloon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Balloon (typeface) (Wikipedia Category:Script typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "POP",
+  "a": null,
+  "b": {
+   "name": "POP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "POP (typeface) (Wikipedia Category:Script typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Etaoin shrdlu",
+  "a": null,
+  "b": {
+   "name": "Etaoin shrdlu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Etaoin shrdlu (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "City",
+  "a": null,
+  "b": {
+   "name": "City",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "City (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Source Han Sans Serif",
+  "a": null,
+  "b": {
+   "name": "Source Han Sans Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ }
+]

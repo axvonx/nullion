@@ -503,7 +503,7 @@ Write ONLY the plan JSON to the file {out.relative_to(REPO)}. Reply with only "d
 
 # ---------------------------------------------------------------- stage: harvest
 
-DERIVED = ("*.in.txt", "*.a-*.json", "*.b-*.json", "agreed-*.json", "disputed.json", "resolved-*.json", "picks.json", "final.json",
+DERIVED = ("*.in.txt", "*.a-*.json", "*.b-*.json", "agreed-*.json", "disputed*.json", "resolved-*.json", "picks.json", "final.json",
            "sample*.json")
 
 
@@ -673,7 +673,13 @@ def stage_compare(run: Run) -> None:
     run.state["compare"] = out.strip().splitlines()[-1]
 
 
+ESCALATE_CHUNK = 40  # disputes per call: typeface's 145 in one reply (~21k tokens of JSON) broke twice in a row
+
+
 def stage_escalate(run: Run) -> None:
+    """Resolve the passes' disputes in chunks of ESCALATE_CHUNK (disputed-NN.json -> resolved-NN-*.json, reused when
+    valid), then join them into resolved-candidates.json and resolved-aliases.json. A chunk's reply stays small, and a
+    retry repeats one chunk, not every dispute."""
     disputed = json.loads((run.mined / "disputed.json").read_text())
     rc, ra = run.mined / "resolved-candidates.json", run.mined / "resolved-aliases.json"
     if not disputed:
@@ -684,21 +690,43 @@ def stage_escalate(run: Run) -> None:
     b = parse_bank(run.bank)
     rc.unlink(missing_ok=True)
     ra.unlink(missing_ok=True)
-    prompt = (PROMPTS / "escalate.md").read_text().split("\n---\n")[-1] if "\n---\n" in (PROMPTS / "escalate.md").read_text() else (PROMPTS / "escalate.md").read_text()
-    prompt = prompt.replace("{PROMPT}", b["prompt"]).replace("{ID}", run.cid) + scope_block(run.cid)
-    prompt += (f"\n\nWrite the two files to exactly these paths: {rc.relative_to(REPO)} and {ra.relative_to(REPO)}. "
-               f"There are {len(disputed)} disputes: decide every one (keep, keep with confidence low, or drop).")
+    text = (PROMPTS / "escalate.md").read_text()
+    template = text.split("\n---\n")[-1] if "\n---\n" in text else text
+    base = f"scripts/bank/mined/{run.cid}"
+    kept_all: list[dict] = []
+    aliases_all: dict[str, list[str]] = {}
+    for k in range(0, len(disputed), ESCALATE_CHUNK):
+        n = k // ESCALATE_CHUNK
+        chunk = disputed[k:k + ESCALATE_CHUNK]
+        dp = run.mined / f"disputed-{n:02d}.json"
+        crc, cra = run.mined / f"resolved-{n:02d}-candidates.json", run.mined / f"resolved-{n:02d}-aliases.json"
+        write_json(dp, chunk)
+        if not (valid_file(crc, lambda d: check_candidates(d, run.cid)) and valid_file(cra, check_aliases)):
+            crc.unlink(missing_ok=True)
+            cra.unlink(missing_ok=True)
+            prompt = (template.replace("{PROMPT}", b["prompt"]).replace("{ID}", run.cid)
+                      .replace(f"{base}/disputed.json", str(dp.relative_to(REPO)))
+                      .replace(f"{base}/resolved-candidates.json", str(crc.relative_to(REPO)))
+                      .replace(f"{base}/resolved-aliases.json", str(cra.relative_to(REPO)))) + scope_block(run.cid)
+            prompt += (f"\n\nWrite the two files to exactly these paths: {crc.relative_to(REPO)} and {cra.relative_to(REPO)}. "
+                       f"There are {len(chunk)} disputes: decide every one (keep, keep with confidence low, or drop). "
+                       f"Keep \"why\" at most 6 words.")
 
-    def validate(obj):
-        check_candidates(obj, run.cid)
-        if not ra.exists():
-            raise ValueError(f"{ra.relative_to(REPO)} was not written (write {{}} if there are no aliases)")
-        check_aliases(json.loads(ra.read_text()))
+            def validate(obj, cra=cra):
+                check_candidates(obj, run.cid)
+                if not cra.exists():
+                    raise ValueError(f"{cra.relative_to(REPO)} was not written (write {{}} if there are no aliases)")
+                check_aliases(json.loads(cra.read_text()))
 
-    obj = llm.call("gemini", prompt, validate, out_path=rc, log=run.log("escalate"), also_out=[ra])
-    kept = obj[run.cid]
-    low = sum(1 for c in kept if c.get("confidence") == "low")
-    run.state["escalate"] = f"{len(disputed)} disputes -> {len(kept)} kept ({low} low-confidence -> Inbox), {len(disputed) - len(kept)} dropped"
+            llm.call("gemini", prompt, validate, out_path=crc, log=run.log("escalate"), also_out=[cra])
+        kept_all += json.loads(crc.read_text())[run.cid]
+        for name, als in json.loads(cra.read_text()).items():
+            aliases_all.setdefault(name, []).extend(a for a in als if a not in aliases_all.get(name, []))
+    write_json(rc, {run.cid: kept_all})
+    write_json(ra, aliases_all)
+    low = sum(1 for c in kept_all if c.get("confidence") == "low")
+    run.state["escalate"] = (f"{len(disputed)} disputes in {-(-len(disputed) // ESCALATE_CHUNK)} calls -> {len(kept_all)} kept "
+                             f"({low} low-confidence -> Inbox), {len(disputed) - len(kept_all)} dropped")
 
 
 # ---------------------------------------------------------------- stage: merge (+ score + index)

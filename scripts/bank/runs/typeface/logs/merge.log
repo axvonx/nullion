@@ -1,0 +1,78 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py typeface /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion/scripts/bank/mined/typeface/agreed /Users/axvon/nullion/scripts/bank/mined/typeface/resolved  [0s, exit 0]
+note: Cascadia Code: batches disagree (leak vs race); keeping the shallower
+typeface: 180 new candidates -> /Users/axvon/nullion/scripts/bank/mined/typeface/final.json; 0 aliases added to bank/data-graphics-algorithms/typeface.md
+
+--- haiku call, 4s, exit 0, prompt 839 chars, stdout 213 chars
+{"0": "different", "1": "different", "2": "different", "3": "same", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different"}
+stderr: usage: 1598 in, 525 out
+--- haiku call, 6s, exit 0, prompt 6680 chars, stdout 31 chars
+{"bitflip": "3270", "womm": []}
+stderr: usage: 4475 in, 1058 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+typeface: filled 179 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  20:53:05
+   Duration  241ms (transform 60%, tests 24%, import 15%, worker 1%)
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py typeface /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion/scripts/bank/mined/typeface/agreed /Users/axvon/nullion/scripts/bank/mined/typeface/resolved  [0s, exit 0]
+note: Bulmer: batches disagree (race vs heisenbug); keeping the shallower
+note: Computer Modern: batches disagree (leak vs race); keeping the shallower
+note: Didot: batches disagree (npe vs race); keeping the shallower
+note: Junicode: batches disagree (race vs heisenbug); keeping the shallower
+note: Miller: batches disagree (race vs heisenbug); keeping the shallower
+note: Trajan: batches disagree (npe vs race); keeping the shallower
+note: Walbaum: batches disagree (race vs heisenbug); keeping the shallower
+note: Arial Unicode MS: batches disagree (leak vs race); keeping the shallower
+note: Bell Centennial: batches disagree (race vs heisenbug); keeping the shallower
+note: Clearview: batches disagree (race vs heisenbug); keeping the shallower
+note: Dubai: batches disagree (race vs heisenbug); keeping the shallower
+note: Lucida Grande: batches disagree (leak vs npe); keeping the shallower
+note: New Gulim: batches disagree (race vs heisenbug); keeping the shallower
+note: Nokia Pure: batches disagree (race vs heisenbug); keeping the shallower
+note: Tiresias: batches disagree (heisenbug vs race); keeping the shallower
+note: Transport: batches disagree (race vs heisenbug); keeping the shallower
+note: VAG Rounded: batches disagree (race vs heisenbug); keeping the shallower
+note: ITC Anna: batches disagree (heisenbug vs race); keeping the shallower
+note: Freestyle Script: batches disagree (race vs leak); keeping the shallower
+note: Everson Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: FE-Schrift: batches disagree (heisenbug vs race); keeping the shallower
+note: FS Me: batches disagree (heisenbug vs race); keeping the shallower
+note: Nimbus Roman No. 9 L: batches disagree (heisenbug vs race); keeping the shallower
+note: Belwe: batches disagree (race vs heisenbug); keeping the shallower
+typeface: 498 new candidates -> /Users/axvon/nullion/scripts/bank/mined/typeface/final.json; 11 aliases added to bank/data-graphics-algorithms/typeface.md
+
+--- haiku call, 9s, exit 0, prompt 2541 chars, stdout 930 chars
+{"0": "same", "1": "same", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different"}
+stderr: usage: 2622 in, 2175 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+typeface: 473 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  21:03:24
+   Duration  258ms (transform 63%, tests 20%, import 16%, worker 1%)
+
+

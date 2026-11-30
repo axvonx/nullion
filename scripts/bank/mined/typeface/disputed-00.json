@@ -1,0 +1,459 @@
+[
+ {
+  "name": "DejaVu",
+  "a": {
+   "name": "DejaVu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DejaVu fonts (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Liberation",
+  "a": {
+   "name": "Liberation",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Liberation fonts (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vercetti",
+  "a": {
+   "name": "Vercetti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vercetti Regular (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Sans Flex",
+  "a": {
+   "name": "Google Sans Flex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fira Sans",
+  "a": {
+   "name": "Fira Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gruppo",
+  "a": {
+   "name": "Gruppo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gruppo (google/fonts/ofl (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lobster Two",
+  "a": {
+   "name": "Lobster Two",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Martel",
+  "a": {
+   "name": "Martel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "martel (google/fonts/ofl (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cairo",
+  "a": {
+   "name": "Cairo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cairo (google/fonts/ofl (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Didact Gothic",
+  "a": {
+   "name": "Didact Gothic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Carrois Gothic",
+  "a": {
+   "name": "Carrois Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Glegoo",
+  "a": {
+   "name": "Glegoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "glegoo (google/fonts/ofl (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hanalei",
+  "a": {
+   "name": "Hanalei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hanalei (google/fonts/ofl (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Manuale",
+  "a": {
+   "name": "Manuale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "manuale (google/fonts/ofl (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jersey 10",
+  "a": {
+   "name": "Jersey 10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iA Writer Mono",
+  "a": {
+   "name": "iA Writer Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iA-Writer (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nimbus Roman",
+  "a": {
+   "name": "Nimbus Roman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nimbus Roman No. 9 L (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Freestyle Script",
+  "a": {
+   "name": "Freestyle Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Freestyle Script (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": {
+   "name": "Freestyle Script",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Freestyle Script (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Network",
+  "a": {
+   "name": "Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "National Trust",
+  "a": {
+   "name": "National Trust",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "National Trust (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NR Brunel",
+  "a": {
+   "name": "NR Brunel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NR Brunel (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SNV",
+  "a": {
+   "name": "SNV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SNV (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SST",
+  "a": {
+   "name": "SST",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SST (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FreeFont",
+  "a": {
+   "name": "FreeFont",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GNU FreeFont (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DIN 1451",
+  "a": {
+   "name": "DIN 1451",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DIN 1451 (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Antykwa Półtawskiego",
+  "a": null,
+  "b": {
+   "name": "Antykwa Półtawskiego",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Antykwa Półtawskiego (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Asana-Math",
+  "a": null,
+  "b": {
+   "name": "Asana-Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Asana-Math (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bitstream Cyberbit",
+  "a": null,
+  "b": {
+   "name": "Bitstream Cyberbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bitstream Cyberbit (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cantarell",
+  "a": null,
+  "b": {
+   "name": "Cantarell",
+   "aliases": [
+    "Cantarell (typeface)"
+   ],
+   "judge": "race",
+   "evidence": "Cantarell (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Century",
+  "a": null,
+  "b": {
+   "name": "Century",
+   "aliases": [
+    "Century type family"
+   ],
+   "judge": "race",
+   "evidence": "Century type family (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Clarendon",
+  "a": null,
+  "b": {
+   "name": "Clarendon",
+   "aliases": [
+    "Clarendon (typeface)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Clarendon (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "E-Ukraine",
+  "a": null,
+  "b": {
+   "name": "E-Ukraine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E-Ukraine (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Everson Mono",
+  "a": null,
+  "b": {
+   "name": "Everson Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Everson Mono (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FE-Schrift",
+  "a": null,
+  "b": {
+   "name": "FE-Schrift",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FE-Schrift (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FF Meta",
+  "a": null,
+  "b": {
+   "name": "FF Meta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FF Meta (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FS Me",
+  "a": null,
+  "b": {
+   "name": "FS Me",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FS Me (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fira",
+  "a": null,
+  "b": {
+   "name": "Fira",
+   "aliases": [
+    "Fira (typeface)"
+   ],
+   "judge": "race",
+   "evidence": "Fira (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gorton",
+  "a": null,
+  "b": {
+   "name": "Gorton",
+   "aliases": [
+    "Gorton (typeface)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gorton (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ISO 2033",
+  "a": null,
+  "b": {
+   "name": "ISO 2033",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISO 2033 (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Liberation Sans",
+  "a": null,
+  "b": {
+   "name": "Liberation Sans",
+   "aliases": [
+    "Liberation fonts"
+   ],
+   "judge": "race",
+   "evidence": "Liberation fonts (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]
