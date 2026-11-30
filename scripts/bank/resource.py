@@ -1,0 +1,344 @@
+#!/usr/bin/env python3
+"""Re-source one built category: the update path, a subset of pipeline.py plus a few steps of its own.
+
+  python3 -I scripts/bank/resource.py <id> [--restart]
+
+Steps (resumable: runs/<id>/resource.json records each one; a rerun continues where a failure stopped):
+  baseline   snapshot the bank file (runs/<id>/resource-before.md) and its tier answers; mark the call logs
+  scope      draft scripts/bank/scopes/<id>.md only if missing (anchored to the Accepts line and confirmed answers)
+  memory     one Haiku call (runs/<id>/memory.json): per sub-kind, answers players type and sources that list them.
+             It feeds the source check, the recall probe and the source-gap report (the full pipeline asks again)
+  sources    verify the proposed sources by script (they exist, and share >= 3 answers and >= 5% of their names with
+             the tiers: source-audit.check_source), add the verified ones to the plan and its covers; 3+ verified and
+             no "## Main sources" yet -> write that section
+  pipeline   pipeline.py stages harvest, filter, compare, escalate, merge (new names only reach the filter)
+  promote    promote-inbox.py --kept-only: Inbox lines the filter kept and a source names, into their suggested tiers
+  names      pipeline stages aliases (aliases + search queries in one call), links, search (only lines still lacking)
+  recall     the memory call's probe against the tiers, before vs after, by script. Gate: recall did not drop.
+             (The absolute 85% gate is for new categories: a re-source's long tail is often in no source.)
+  precision  a Haiku review of up to 10 of the ADDED answers. Gate: >= 90% members; a fail restores the bank file
+             from the snapshot (nothing promoted stays) and stops
+  report     "## Re-source report" in bank/reports/<id>.md: what was added (flagged first), recall, sources, cost
+
+Scripts never touch a confirmed line: everything added is (auto), for the owner to skim. --restart forgets a
+finished or failed re-source and starts over from baseline.
+"""
+import json
+import pathlib
+import re
+import shutil
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
+
+HERE = pathlib.Path(__file__).resolve().parent
+REPO = HERE.parent.parent
+sys.path.insert(0, str(HERE))
+import llm  # noqa: E402
+import pipeline as P  # noqa: E402
+
+STEPS = ["baseline", "scope", "memory", "sources", "pipeline", "promote", "names", "recall", "precision", "report"]
+PIPELINE_STAGES = ["harvest", "filter", "compare", "escalate", "merge"]
+NAME_STAGES = ["aliases", "links", "search"]
+PRECISION_SAMPLE = 10
+CALL_HEAD = re.compile(r"^--- (\S+)(?: via \S+)?(?: text)? call, (\d+)s, exit (\d+)", re.M)
+USAGE = re.compile(r"usage: (\d+) in, (\d+) out")
+
+
+class ResourceError(P.PipelineError):
+    pass
+
+
+def tier_names(path: pathlib.Path) -> list[str]:
+    b = P.parse_bank(path)
+    return [e["name"] for h, lst in b["tiers"].items() if h != "Inbox" for e in lst]
+
+
+def log_sizes(run: P.Run) -> dict[str, int]:
+    return {p.name: p.stat().st_size for p in run.logs.glob("*.log")} if run.logs.exists() else {}
+
+
+def usage_since(run: P.Run, mark: dict[str, int]) -> list[tuple[str, int, int, int, int]]:
+    """Per call log: (log, calls, tokens in, tokens out, call seconds) appended since the mark."""
+    rows = []
+    for p in sorted(run.logs.glob("*.log")):
+        text = p.read_bytes()[mark.get(p.name, 0):].decode(errors="replace")
+        calls = CALL_HEAD.findall(text)
+        if calls:
+            use = USAGE.findall(text)
+            rows.append((p.stem, len(calls), sum(int(a) for a, _ in use), sum(int(b) for _, b in use), sum(int(s) for _, s, _ in calls)))
+    return rows
+
+
+def probe_recall(run: P.Run, probe: list[dict]) -> tuple[int, list[str]]:
+    """How many probe answers the tiers accept (Inbox lines are rejected in play), and the names of the rest."""
+    misses = P.load_module("misses", HERE / "misses.py")
+    text = run.bank.read_text()
+    playable = misses.playable_keys(text)
+    subj = P.prompt_subject(P.parse_bank(run.bank)["prompt"])
+    hit, miss = 0, []
+    for x in probe:
+        if P.probe_keys(x["name"], x.get("aliases", []), subj, misses.norm) & playable:
+            hit += 1
+        else:
+            miss.append(x["name"])
+    return hit, miss
+
+
+def bank_index() -> None:
+    subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, check=True, capture_output=True)
+
+
+class Resource:
+    def __init__(self, cid: str):
+        self.run = P.Run(cid)
+        self.cid = cid
+        self.path = self.run.dir / "resource.json"
+        self.st = json.loads(self.path.read_text()) if self.path.exists() else {"id": cid, "done": [], "times": {}}
+
+    def save(self) -> None:
+        self.run.dir.mkdir(parents=True, exist_ok=True)
+        tmp = self.path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(self.st, indent=1, ensure_ascii=False) + "\n")
+        tmp.replace(self.path)
+
+    def restore(self) -> None:
+        """Put the bank file back as it was at baseline (the plan and scope keep their verified sources)."""
+        with P.global_lock("bank"):
+            shutil.copyfile(self.run.dir / "resource-before.md", self.run.bank)
+            bank_index()
+        self.st["restored"] = True
+        self.save()
+
+    # ------------------------------------------------------------ steps
+
+    def baseline(self) -> None:
+        b = P.parse_bank(self.run.bank)
+        if b["status"] == "retired":
+            raise ResourceError(f"{self.cid} is retired")
+        shutil.copyfile(self.run.bank, self.run.dir / "resource-before.md")
+        self.st["before"] = tier_names(self.run.bank)
+        self.st["mark"] = log_sizes(self.run)
+        self.st["started"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        self.st["pipeline"], self.st["commit"] = P.PIPELINE_VERSION, P.git_commit()
+
+    def scope(self) -> None:
+        build = P.load_module("build", HERE / "build.py")
+        accepts = build.draft_scope(P.parse_bank(self.run.bank)["prompt"], self.cid)
+        self.st["scope"] = "drafted (anchored; the owner may veto)" if accepts else "existing"
+
+    def memory(self) -> None:
+        b = P.parse_bank(self.run.bank)
+        n = sum(len(v) for h, v in b["tiers"].items() if h != "Inbox")
+        m = llm.call("haiku", P.memory_prompt(self.run, b, 15), lambda d: P.check_memory(d, n, False), log=self.run.log("recall"))
+        P.write_json(self.run.dir / "memory.json", m)
+        owner = HERE / "probes" / f"{self.cid}.json"
+        probe = json.loads(owner.read_text()) if owner.exists() else P.memory_probe(m)
+        P.write_json(self.run.dir / "probe.json", probe)
+        hit, miss = probe_recall(self.run, probe)  # the bank is still the snapshot: this is "before"
+        self.st["recall_before"] = {"hit": hit, "of": len(probe), "misses": miss, "probe": "owner" if owner.exists() else "memory"}
+
+    def sources(self) -> None:
+        sa = P.load_module("source_audit", HERE / "source-audit.py")
+        mem = json.loads((self.run.dir / "memory.json").read_text())
+        rec = sa.audit_from(self.cid, mem["subkinds"])
+        plan_f = P.PLANS / f"{self.cid}.json"
+        if not plan_f.exists():
+            raise ResourceError(f"{self.cid}: no plan ({plan_f.relative_to(REPO)}): a re-source extends a built category's plan")
+        plan = json.loads(plan_f.read_text())
+        before = P.plan_source_ids(plan)
+        chosen: dict[str, dict] = {}  # source id -> {yield, why, subkinds}
+        rejected = []
+        for row in rec["rows"]:
+            for s in row["sources"]:
+                c, kind, ref = s["check"], s.get("kind"), s.get("ref", "")
+                if not (c.get("exists") and c.get("relevant") and c.get("yield", 0) > 0):
+                    rejected.append(f"{kind} {ref} {s.get('path', '')}".strip() + f" ({c.get('note') or ('shared ' + str(c.get('shared')))})")
+                    continue
+                if kind == "wiki":
+                    sid = ref if ref.startswith("Category:") else f"Category:{ref}"
+                    if sid not in plan.setdefault("wiki", []):
+                        plan["wiki"].append(sid)
+                elif kind == "github" and s.get("path"):
+                    sid = f"{ref}/{s['path']}"
+                    if sid not in before and not any(f"{l['repo']}/{l['path']}" == sid for l in plan.get("listings", [])):
+                        plan.setdefault("listings", []).append({"repo": ref, "path": s["path"], "type": "dir"})
+                elif kind == "local" and ref.startswith("refs/wikipedia-lists/"):
+                    stem = ref.removeprefix("refs/").removesuffix(".json").removesuffix(".links.txt")
+                    sid = f"refs/{stem}.links.txt"
+                    ex = {"tree": "refs", "file": f"{stem}.links.txt", "regex": "^(.+)$"}
+                    if ex not in plan.setdefault("extract", []):
+                        plan["extract"].append(ex)
+                else:
+                    continue  # other files and URLs need an extract regex: the source-gap report lists them
+                e = chosen.setdefault(sid, {"yield": c["yield"], "why": s.get("why", ""), "subkinds": set()})
+                e["subkinds"].add(row["name"])
+        scope = P.scope_text(self.cid)
+        if scope is None:
+            raise ResourceError(f"{self.cid}: no scope spec after the scope step")
+        top = sorted(chosen.items(), key=lambda kv: -kv[1]["yield"])[:P.MAX_MAIN_SOURCES]
+        if not P.scope_main_sources(scope) and len(top) >= P.MIN_MAIN_SOURCES:
+            label = {sid: sid.removeprefix("Category:") if sid.startswith("Category:") else
+                     sid.removeprefix("refs/wikipedia-lists/").removesuffix(".links.txt").replace("_", " ") if sid.startswith("refs/") else sid
+                     for sid, _ in top}
+            plan["main"] = {label[sid]: [sid] for sid, _ in top}
+            scope_f = P.SCOPES / f"{self.cid}.md"
+            text = scope_f.read_text()
+            block = "## Main sources\n" + "".join(f"- {label[sid]}: {e['why'] or 'verified listing'} ({e['yield']} names new to the bank)\n"
+                                                  for sid, e in top) + "\n"
+            at = text.find("\n## ", text.find("\n## ") + 1)  # after the first section (Sub-kinds)
+            scope_f.write_text(text[:at + 1] + block + text[at + 1:] if at > 0 else text + "\n" + block)
+            self.st["main_written"] = list(plan["main"])
+        subs = P.scope_subkinds(P.scope_text(self.cid) or "")
+        cov = plan.get("covers") if isinstance(plan.get("covers"), dict) else {}
+        old = sorted(before)
+        for k in subs:
+            mine = [sid for sid, e in chosen.items() if any(k.lower()[:12] in s.lower() or s.lower()[:12] in k.lower() for s in e["subkinds"])]
+            cov[k] = sorted(set(mine) | set(cov.get(k) or [])) or old
+        plan["covers"] = {k: cov[k] for k in subs}
+        P.check_plan(plan, self.run)  # loud: a source the harvest can't read fails here, before any filter call
+        plan_f.write_text(json.dumps(plan, indent=1, ensure_ascii=False) + "\n")
+        self.st["sources"] = {"added": sorted(set(P.plan_source_ids(plan)) - before),
+                              "yield": {sid: e["yield"] for sid, e in chosen.items()}, "rejected": rejected[:20],
+                              "gaps": sum(len(r["missing"]) for r in rec["rows"])}
+
+    def pipeline(self) -> None:
+        if not self.st.get("pipeline_reset"):
+            self.run.reset_from("harvest")
+            self.run.save()
+            self.st["pipeline_reset"] = True
+            self.save()
+        P.run_stages(self.run, PIPELINE_STAGES, False, True)
+
+    def promote(self) -> None:
+        r = subprocess.run([sys.executable, "-I", str(HERE / "promote-inbox.py"), self.cid, "--kept-only"],
+                           cwd=REPO, capture_output=True, text=True)
+        with self.run.log("promote").open("a") as f:
+            f.write(r.stdout + r.stderr)
+        if r.returncode != 0:
+            raise ResourceError(f"promote-inbox exited {r.returncode}: {(r.stderr or r.stdout)[-400:]}")
+        self.run = P.Run(self.cid)  # promote-inbox rewrote state.json (reset from recall)
+        before = set(self.st["before"])
+        self.st["added"] = [n for n in tier_names(self.run.bank) if n not in before]
+
+    def names(self) -> None:
+        for s in NAME_STAGES:
+            self.run.state["stages"].pop(s, None)
+        P.run_stages(self.run, NAME_STAGES, False, True)
+
+    def recall(self) -> None:
+        probe = json.loads((self.run.dir / "probe.json").read_text())
+        hit, miss = probe_recall(self.run, probe)
+        b = self.st["recall_before"]
+        self.st["recall_after"] = {"hit": hit, "of": len(probe), "misses": miss}
+        detail = f"{b['hit']}/{b['of']} -> {hit}/{len(probe)} probe answers playable; misses: {', '.join(miss[:12]) or 'none'}"
+        if hit < b["hit"]:  # a re-source only adds lines: a drop means a stage removed some, a bug
+            self.restore()
+            detail += "; the bank file was restored from the snapshot"
+        self.run.gate("recall", "head recall (re-source: no drop)", "pass" if hit >= b["hit"] else "fail", detail)
+
+    def precision(self) -> None:
+        added = self.st.get("added", [])
+        if not added:
+            self.st["precision"] = "nothing added"
+            return
+        names_f = self.run.dir / "resource-added.json"
+        P.write_json(names_f, added)
+        report = REPO / "bank" / "reports" / f"{self.cid}.md"
+        if report.exists():
+            report.write_text(re.sub(r"\n## Precision sample\n.*?(?=\n## |\Z)", "", report.read_text(), flags=re.S))
+        P.py(self.run, "precision", "sample-precision.py", self.cid, "sample", str(PRECISION_SAMPLE), "--names", str(names_f))
+        sample = json.loads((self.run.mined / "sample.json").read_text())
+        verdicts = P.review_answers(self.run, sample)
+        P.write_json(self.run.mined / "sample-verdicts.json", verdicts)
+        flagged = [f"{n} ({v['why']})" for n, v in verdicts.items() if not v["member"]]
+        tier_off = [n for n, v in verdicts.items() if v["member"] and not v["tier_ok"]]
+        members = sum(v["member"] for v in verdicts.values())
+        self.st["precision"] = {"members": members, "of": len(sample), "flagged": flagged, "tier_off": tier_off}
+        ok = members / len(sample) >= P.MIN_PRECISION
+        if not ok:
+            self.restore()
+        self.run.gate("precision", "precision (added answers)", "pass" if ok else "fail",
+                      f"{members}/{len(sample)} sampled additions are members" + ("" if ok else
+                      f"; below {P.MIN_PRECISION:.0%}: the bank file was restored from the snapshot. Not members: {'; '.join(flagged)}"))
+
+    def report(self) -> None:
+        st, b = self.st, P.parse_bank(self.run.bank)
+        rows = usage_since(self.run, st["mark"])
+        calls, tin, tout = sum(r[1] for r in rows), sum(r[2] for r in rows), sum(r[3] for r in rows)
+        wall = sum(st["times"].values())
+        rb, ra, pr = st["recall_before"], st["recall_after"], st["precision"]
+        added = st.get("added", [])
+        by_tier: dict[str, list[str]] = {}
+        for h, lst in b["tiers"].items():
+            for e in lst:
+                if e["name"] in set(added):
+                    by_tier.setdefault(h, []).append(e["name"])
+        lines = ["## Re-source report", "",
+                 f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}, scripts/bank/resource.py (pipeline v{st['pipeline']}, {st['commit']}). "
+                 f"Everything added is `(auto)`: skim it, flagged lines first.", "",
+                 f"- Answers: {len(st['before'])} -> {len(st['before']) + len(added)} ({len(added)} added). Scope: {st.get('scope')}.",
+                 f"- Head recall (probe of {ra['of']}): {rb['hit']} -> {ra['hit']} playable. Still missed (no source names them; "
+                 f"add by hand if they belong): {', '.join(ra['misses']) or 'none'}.",
+                 f"- Precision on added answers: " + (f"{pr['members']}/{pr['of']} members" + (f"; tier questionable: {', '.join(pr['tier_off'])}" if pr["tier_off"] else "")
+                                                      if isinstance(pr, dict) else pr) + ".",
+                 f"- Sources added to the plan: {', '.join(st['sources']['added']) or 'none'}"
+                 + (f"; scope Main sources written: {', '.join(st['main_written'])}" if st.get("main_written") else "") + ".",
+                 f"- Cost: {calls} calls, {tin:,} tokens in, {tout:,} out; {wall:.0f} s wall "
+                 f"({', '.join(f'{k} {v:.0f}s' for k, v in st['times'].items() if v >= 1)}).", ""]
+        if isinstance(pr, dict) and pr["flagged"]:
+            lines += ["### Flagged by the precision reviewer", "", *[f"- {f}" for f in pr["flagged"]], ""]
+        lines += ["### Added, by tier", ""]
+        for h in P.TIER_HEADINGS:
+            if by_tier.get(h):
+                lines.append(f"- **{h}** ({len(by_tier[h])}): {', '.join(by_tier[h])}")
+        lines.append("")
+        rp = REPO / "bank" / "reports" / f"{self.cid}.md"
+        text = rp.read_text() if rp.exists() else f"# Scoring report\n\nNo scoring report was written for {self.cid}.\n"
+        text = re.sub(r"\n## Re-source report\n.*?(?=\n## (?!#)|\Z)", "", text, flags=re.S).rstrip("\n")
+        rp.write_text(text + "\n\n" + "\n".join(lines))
+        prec = f"{pr['members']}/{pr['of']}" if isinstance(pr, dict) else pr
+        st["summary"] = (f"{len(st['before'])} -> {len(st['before']) + len(added)} answers; recall {rb['hit']}->{ra['hit']}/{ra['of']}; "
+                         f"precision {prec}; {calls} calls, {tin // 1000}k in / {tout // 1000}k out; {wall:.0f}s")
+        st["finished"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+    # ------------------------------------------------------------ driver
+
+    def go(self) -> str:
+        for name in STEPS:
+            if name in self.st["done"]:
+                continue
+            print(f"[{self.cid}] re-source {name}...", flush=True)
+            t0 = time.time()
+            try:
+                getattr(self, name)()
+            except BaseException as e:
+                self.st["failed"] = {"step": name, "error": str(e)[:800]}
+                self.st["times"][name] = self.st["times"].get(name, 0) + time.time() - t0
+                self.save()
+                raise
+            self.st["times"][name] = self.st["times"].get(name, 0) + time.time() - t0
+            self.st["done"].append(name)
+            self.st.pop("failed", None)
+            self.save()
+        return self.st["summary"]
+
+
+def main() -> int:
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(args) != 1:
+        raise SystemExit(__doc__)
+    r = Resource(args[0])
+    if "--restart" in sys.argv:
+        r.st = {"id": r.cid, "done": [], "times": {}}
+    try:
+        print(f"[{r.cid}] RE-SOURCED: {r.go()} (bank/reports/{r.cid}.md)")
+    except P.PipelineError as e:
+        print(f"\nRE-SOURCE FAILED: {r.cid}: {e}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

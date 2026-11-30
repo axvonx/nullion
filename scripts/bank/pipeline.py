@@ -1099,6 +1099,11 @@ def check_probe(d, minimum: int = PROBE_SIZE // 2) -> list[dict]:
     return d
 
 
+def prompt_subject(prompt: str) -> str:
+    """"Name a type of lock" -> "lock": the head noun probe answers may carry ("Bigloo compiler")."""
+    return re.sub(r"^name (?:an?|the)\s+(?:(?:type|kind|sort|form) of\s+)?", "", prompt, flags=re.I).rstrip(".?!").lower()
+
+
 def probe_keys(name: str, aliases: list[str], subject: str, norm) -> set[str]:
     """What a player typing this name (or an alias) would be matched on: the name itself, and the name with the
     prompt's noun or a generic noun dropped off the end, as the game's phrasings() does."""
@@ -1240,7 +1245,7 @@ def stage_recall(run: Run) -> None:
     probe = json.loads(probe_path.read_text())
     text = run.bank.read_text()
     playable, known = misses.playable_keys(text), misses.known_keys(text)
-    subj = re.sub(r"^name (?:an?|the)\s+(?:(?:type|kind|sort|form) of\s+)?", "", b["prompt"], flags=re.I).rstrip(".?!").lower()
+    subj = prompt_subject(b["prompt"])
     covered, inbox_only, unknown = [], [], []
     for x in probe:
         ks = probe_keys(x["name"], x.get("aliases", []), subj, misses.norm)
@@ -1293,7 +1298,7 @@ def find_articles(cid: str, b: dict) -> tuple[dict[str, str], str | None]:
     LLM-proposed, verified links of the approved banks (2026-11-29): 47% found the same article, 1% a different one
     (often the better one: "Amoeba (operating system)" for Amoeba), 51% found none (score.py looks those up itself).
     Also returns the prompt's own article."""
-    subj = re.sub(r"^name (?:an?|the)\s+(?:(?:type|kind|sort|form) of\s+)?", "", b["prompt"], flags=re.I).rstrip(".?!").lower()
+    subj = prompt_subject(b["prompt"])
     last = re.findall(r"[a-z0-9]+", subj)[-1]
     head = re.sub(r"(es|s)$", "", last) if len(last) > 4 else last
     quals = list(dict.fromkeys([subj, re.sub(r"s$", "", subj), subj.split()[-1], head]))
@@ -1583,24 +1588,18 @@ def execute(run: Run, stage: str, force: bool) -> None:
     fn()
 
 
-def run_category(cid: str, start: str | None, dry: bool, force: bool) -> int:
-    run = Run(cid)
-    b = parse_bank(run.bank)
-    if b["status"] != "draft" and not force:
-        raise PipelineError(f"{cid}: status is {b['status']!r}; the pipeline only works on drafts (--force to override)")
-    if start:
-        run.reset_from(start)
-        if not dry:
-            run.save()
-    for stage in STAGES:
+def run_stages(run: Run, stages: list[str], dry: bool, force: bool) -> None:
+    """Run every not-done stage of `stages` in order, stamping each with its time, pipeline version and commit; a
+    failure is recorded (and, from merge on, written into the report) and re-raised."""
+    for stage in stages:
         status = run.status(stage)
         if status == "done":
-            print(f"[{cid}] {stage}: done (skipped)")
+            print(f"[{run.cid}] {stage}: done (skipped)")
             continue
         if dry:
-            print(f"[{cid}] {stage}: WOULD RUN ({status})")
+            print(f"[{run.cid}] {stage}: WOULD RUN ({status})")
             continue
-        print(f"[{cid}] {stage}: running...", flush=True)
+        print(f"[{run.cid}] {stage}: running...", flush=True)
         entry = run.state["stages"][stage] = {"status": "running", "started": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         run.save()
         t0 = time.time()
@@ -1620,7 +1619,19 @@ def run_category(cid: str, start: str | None, dry: bool, force: bool) -> int:
         entry["pipeline"], entry["commit"] = PIPELINE_VERSION, git_commit()
         entry["finished"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         run.save()
-        print(f"[{cid}] {stage}: done in {entry['seconds']}s", flush=True)
+        print(f"[{run.cid}] {stage}: done in {entry['seconds']}s", flush=True)
+
+
+def run_category(cid: str, start: str | None, dry: bool, force: bool) -> int:
+    run = Run(cid)
+    b = parse_bank(run.bank)
+    if b["status"] != "draft" and not force:
+        raise PipelineError(f"{cid}: status is {b['status']!r}; the pipeline only works on drafts (--force to override)")
+    if start:
+        run.reset_from(start)
+        if not dry:
+            run.save()
+    run_stages(run, STAGES, dry, force)
     if not dry:
         gates = run.state["gates"]
         warns = [f"{k}: {v['detail']}" for k, v in gates.items() if v["level"] == "warn"]

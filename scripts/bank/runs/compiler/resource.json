@@ -1,0 +1,7 @@
+{
+ "id": "compiler",
+ "done": ["baseline", "scope", "memory", "sources", "pipeline", "promote", "names", "recall", "precision", "report"],
+ "times": {},
+ "summary": "pilot run by hand (2026-11-29, before resource.py): 70 -> 157 answers; recall 79% (probe); precision 19/20 (new 9/9); 9 calls, 52k in / 66k out",
+ "finished": "2026-11-30T05:44:00+00:00"
+}

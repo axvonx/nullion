@@ -65,8 +65,24 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 
 ## Re-sourcing an existing category (guardrails, 2026-11-29)
 
+`npm run bank:build -- resource [--jobs J] [--limit N] [<id>...]` (default: every approved category without a
+finished `runs/<id>/resource.json`, smallest first; then score and check). Each category runs
+`scripts/bank/resource.py <id>`, the update path. Its steps are resumable, and its docstring lists them:
+1. baseline snapshot;
+2. scope, drafted only if missing;
+3. one memory call, which feeds the source check and the recall probe;
+4. sources verified by script and added to the plan;
+5. pipeline stages harvest through merge, so only new names reach the filter;
+6. `promote-inbox --kept-only`;
+7. aliases+search, links and search;
+8. a recall gate: no drop against the baseline, measured by script on the same probe (the absolute 85% gate is
+   for new categories, since a re-source's long tail is often in no source);
+9. a precision gate on up to 10 of the added answers (90%), where a fail restores the bank file from the snapshot;
+10. a `## Re-source report` section in `bank/reports/<id>.md` with flagged lines first, the added names by tier,
+    the recall misses to add by hand, and the calls and tokens used.
+
 The compiler pilot (re-sourcing an approved category through the whole pipeline) added parser generators,
-assemblers and a language. Four rules came out of it; a `resource` command (not built yet) must keep all four:
+assemblers and a language. Four rules came out of it, and `resource.py` keeps all four:
 - **Anchored scope draft:** `build.draft_scope` shows an existing category its Accepts line and confirmed answers and
   forbids neighbouring kinds; no sub-kind quota. The owner skims the drafted sub-kinds before anything is harvested.
 - **Relevance is overlap with the tiers:** a proposed source counts only when it shares at least 3 tier answers and

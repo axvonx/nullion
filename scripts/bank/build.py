@@ -15,6 +15,11 @@
                                               merge verdicts skipped): scope spec, pipeline, recall promote, then
                                               score them all and check; one category's failure never stops the others,
                                               and the run exits non-zero listing every failure
+  npm run bank:build -- resource [--jobs J] [--limit N] [<id>...]
+                                              re-source built categories (scripts/bank/resource.py: the update path,
+                                              verified new sources, new names only through the filter, gates: recall
+                                              no drop, precision on what was added); default every approved category
+                                              not yet re-sourced, smallest first; then score them and check
   npm run bank:build -- status                one row per category: scope, builder, scored, (auto) share, gates
 
 Every step runs the existing script for it and stops at the first failure, loudly (non-zero exit, the step named).
@@ -397,6 +402,74 @@ def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
         raise StepFailed(f"{len(bad)} of {len(ids)} categories failed (listed above)")
 
 
+def resource_pending() -> list[str]:
+    """Approved categories with no finished re-source (runs/<id>/resource.json), smallest first."""
+    out = []
+    for p in sorted((REPO / "bank").glob("*/*.md")):
+        if p.parent.name in ("reports", "links") or p.name == "index.md":
+            continue
+        b = pipeline.parse_bank(p)
+        rs = REPO / "scripts" / "bank" / "runs" / p.stem / "resource.json"
+        if b["status"] != "approved" or (rs.exists() and json.loads(rs.read_text()).get("finished")):
+            continue
+        out.append((sum(len(v) for h, v in b["tiers"].items() if h != "Inbox"), p.stem))
+    return [cid for _, cid in sorted(out)]
+
+
+def resource_one(cid: str, log: pathlib.Path) -> str:
+    """resource.py for one category; it resumes where it stopped, so the usage limit and outages wait and rerun it."""
+    waits = {"quota": 0, "offline": 0}
+    while True:
+        try:
+            step(f"resource {cid}", [*PY, "scripts/bank/resource.py", cid], log)
+            st = json.loads((REPO / "scripts" / "bank" / "runs" / cid / "resource.json").read_text())
+            return st["summary"]
+        except StepFailed:
+            tail = log.read_text(errors="replace")[-4000:]
+            if any(m in tail for m in QUOTA_MARKERS) and waits["quota"] < 3:
+                waits["quota"] += 1
+                if not wait_quota(tail, log, cid):
+                    raise
+            elif any(m in tail[-1500:] for m in OFFLINE) and waits["offline"] < 5:
+                waits["offline"] += 1
+                wait_online(log, cid)
+            else:
+                raise
+
+
+def do_resource(ids: list[str], jobs: int, limit: int | None) -> None:
+    ids = ids or resource_pending()
+    ids = ids[:limit] if limit else ids
+    print(f"resource: {len(ids)} categories, {jobs} at a time; logs in scripts/bank/runs/<id>/resource.log", flush=True)
+    results: dict[str, str] = {}
+    lock = threading.Lock()
+
+    def one(cid: str) -> None:
+        log = REPO / "scripts" / "bank" / "runs" / cid / "resource.log"
+        log.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            res = "ok: " + resource_one(cid, log)
+        except (StepFailed, RuntimeError, ValueError, KeyError) as e:
+            last = log.read_text(errors="replace").rsplit("RE-SOURCE FAILED", 1)[-1][:600] if log.exists() else ""
+            res = f"FAILED: {e}{(' ' + last.strip()) if last else ''}"
+        with lock:
+            results[cid] = res
+            print(f"[{len(results)}/{len(ids)}] {cid}: {res}", flush=True)
+
+    with ThreadPoolExecutor(max_workers=jobs) as ex:
+        list(ex.map(one, ids))
+    good = [c for c in ids if results[c].startswith("ok")]
+    if good:
+        do_score(good)
+        do_check()
+    bad = {c: r for c, r in results.items() if not r.startswith("ok")}
+    print(f"\nresource: {len(good)} re-sourced, {len(bad)} failed (each report: bank/reports/<id>.md, '## Re-source report')")
+    if bad:
+        for c, r in bad.items():
+            print(f"  {c}: {r}")
+        raise StepFailed(f"{len(bad)} of {len(ids)} categories failed (listed above)")
+
+
 def do_status() -> None:
     b = builders()
     print(f"{'category':34} {'status':9} {'scope':5} {'builder':7} {'scored':6} {'auto':>5} {'pipeline':10} gates")
@@ -421,7 +494,7 @@ def do_status() -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n")[0])
-    ap.add_argument("cmd", choices=["all", "fetch", "derive", "score", "check", "new", "drafts", "status"])
+    ap.add_argument("cmd", choices=["all", "fetch", "derive", "score", "check", "new", "drafts", "resource", "status"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--no-backup", action="store_true")
     ap.add_argument("--domain", choices=DOMAINS)
@@ -449,6 +522,8 @@ def main() -> int:
             do_new(a.args[0], a.domain, a.id)
         elif a.cmd == "drafts":
             do_drafts(a.args, a.jobs, a.limit)
+        elif a.cmd == "resource":
+            do_resource(a.args, a.jobs, a.limit)
         elif a.cmd == "status":
             do_status()
     except StepFailed as e:

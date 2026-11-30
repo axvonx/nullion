@@ -2,7 +2,10 @@
 """Measure a category's precision on a random sample of its unconfirmed (auto) answers.
 
 Usage:
-  python3 -I scripts/sample-precision.py <id> sample [n=20]   writes scripts/bank/mined/<id>/sample.json
+  python3 -I scripts/sample-precision.py <id> sample [n=20] [--names <file.json>]
+                                                              writes scripts/bank/mined/<id>/sample.json; --names (a
+                                                              JSON list) limits the pool to those answers (a re-source
+                                                              samples only what it added)
   python3 -I scripts/sample-precision.py <id> score             reads sample-verdicts.json, records precision
 
 sample.json lists the sampled answers with their tier. A reviewer (a stronger model or a person) writes
@@ -42,8 +45,14 @@ def main() -> None:
     d = REPO / "scripts" / "bank" / "mined" / cid
     d.mkdir(parents=True, exist_ok=True)
     if mode == "sample":
-        n = int(sys.argv[3]) if len(sys.argv) > 3 else 20
-        pool = auto_entries(hits[0])
+        args = sys.argv[3:]
+        only = None
+        if "--names" in args:
+            i = args.index("--names")
+            only = set(json.loads(pathlib.Path(args[i + 1]).read_text()))
+            args = args[:i] + args[i + 2:]
+        n = int(args[0]) if args else 20
+        pool = [e for e in auto_entries(hits[0]) if only is None or e["name"] in only]
         if not pool:
             raise RuntimeError(f"{cid}: no (auto) answers to sample")
         pick = random.Random(cid).sample(pool, min(n, len(pool)))  # seeded by id: re-runs sample the same
