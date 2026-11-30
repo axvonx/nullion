@@ -12,3 +12,12 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 code-smell: precision 70% (14/20), tier ok 14/20
 code-smell: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-smell sample  [0s, exit 0]
+code-smell: sampled 20 of 107 unconfirmed answers -> scripts/bank/mined/code-smell/sample.json
+
+--- haiku call, 29s, exit 0, prompt 9771 chars, stdout 3847 chars
+tion": {"member": true, "tier_ok": true, "why": "Named smell in the Luzkan/smells catalogue (dubious-abstraction). Heisenbug tier is plausible."}, "Conditional Complexity": {"member": true, "tier_ok": true, "why": "Named smell in the Luzkan/smells catalogue (conditional-complexity). Heisenbug tier is plausible."}, "Spaghetti Code": {"member": true, "tier_ok": true, "why": "Folk smell in the Wikipedia Anti-patterns category and in scope. Nearly everyone names it, so off-by-one fits."}, "Jaywalking": {"member": false, "tier_ok": true, "why": "No source line names it. The only evidence is a Wikipedia article that may be a namesake, so existence as a code smell is not confirmed."}, "Frequent Debugging": {"member": true, "tier_ok": false, "why": "Named xUnit test smell in the registry (refs/xunit-test-smells.txt). It is specialist knowledge, so race fits better than heisenbug."}, "Test Code Duplication": {"member": true, "tier_ok": true, "why": "Named xUnit test smell in the registry (refs/xunit-test-smells.txt), distinct from Fowler's Duplicated Code. NPE is a plausible tier."}, "Interface Bloat": {"member": true, "tier_ok": true, "why": "Named anti-pattern in the Wikipedia Anti-patterns category (Interface bloat). NPE tier is plausible; Fat Interface is a separate alias."}, "Data Class": {"member": true, "tier_ok": false, "why": "Fowler Dispensables smell, in scope and well known. No source line was retrieved, but the name is certain. Memory leak is too deep; npe fits better."}}
+stderr: usage: 5086 in, 7051 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-smell score  [0s, exit 0]
+code-smell: precision 90% (18/20), tier ok 13/20
+

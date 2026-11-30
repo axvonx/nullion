@@ -45,7 +45,7 @@
 | ode-solver | Name an ODE solver | data-graphics-algorithms | draft | 73 | 72 | 0 |
 | parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | draft | 39 | 37 | 0 |
 | physics-engine | Name a physics engine | data-graphics-algorithms | draft | 62 | 61 | 3 |
-| procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 23 | 22 | 31 |
+| procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 35 | 34 | 12 |
 | proof-system | Name a proof system | data-graphics-algorithms | draft | 83 | 81 | 0 |
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | draft | 76 | 74 | 0 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | draft | 60 | 59 | 1 |
@@ -144,7 +144,7 @@
 | build-tool | Name a build tool | languages-tools | draft | 79 | 77 | 0 |
 | ci-service | Name a continuous integration service | languages-tools | draft | 61 | 60 | 1 |
 | code-formatter | Name a code formatter | languages-tools | draft | 142 | 141 | 10 |
-| code-smell | Name a code smell | languages-tools | draft | 91 | 89 | 20 |
+| code-smell | Name a code smell | languages-tools | draft | 109 | 107 | 6 |
 | compiler | Name a compiler | languages-tools | approved | 203 | 198 | 27 |
 | compiler-optimization | Name a compiler optimization | languages-tools | approved | 108 | 106 | 2 |
 | css-framework | Name a CSS framework | languages-tools | draft | 67 | 66 | 3 |
@@ -219,7 +219,7 @@
 | nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 2182 | 2161 | 5 |
 | routing-protocol | Name a routing protocol | os-systems | draft | 76 | 74 | 1 |
-| scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 100 | 98 | 33 |
+| scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 127 | 125 | 10 |
 | socket-address-family | Name a socket address family | os-systems | draft | 61 | 60 | 0 |
 | systemd-directive | Name a systemd unit directive | os-systems | draft | 312 | 311 | 200 |
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 41 | 39 | 5 |

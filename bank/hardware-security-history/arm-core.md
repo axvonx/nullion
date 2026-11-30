@@ -4,7 +4,7 @@ id: arm-core · domain: hardware-security-history · status: draft
 
 ## Off-by-one
 - Cortex-M4 | M4 (auto)
-- Cortex-M3 (auto)
+- Cortex-M3 | CM3 (auto)
 
 ## Works on my machine
 - StrongARM | SA-110 | SA-1100
@@ -16,7 +16,7 @@ id: arm-core · domain: hardware-security-history · status: draft
 - Cortex-A72 | A72 (auto)
 - Cortex-A76 | Cortex-A76AE | A76 (auto)
 - Cortex-A78 | Cortex-A78AE | A78 (auto)
-- Cortex-M0 (auto)
+- Cortex-M0 | CM0 (auto)
 - Cortex-M0+ | M0+ (auto)
 - Cortex-M7 | M7 (auto)
 - ARM7TDMI | ARM7 (auto)
@@ -58,7 +58,7 @@ id: arm-core · domain: hardware-security-history · status: draft
 - Carmel | Nvidia Carmel (auto)
 - STAR-MC1 (auto)
 - Cortex-A320 | A320 (auto)
-- Cortex-M35P (auto)
+- Cortex-M35P | CM35P (auto)
 - SC000 | SecurCore SC000 (auto)
 - SC300 | SecurCore SC300 (auto)
 - ARM1 (auto)
@@ -72,13 +72,13 @@ id: arm-core · domain: hardware-security-history · status: draft
 - Cortex-A65 | Cortex-A65AE | A65 (auto)
 - Cortex-A720 | Cortex-A720AE | A720 (auto)
 - Cortex-A78C | A78C (auto)
-- Cortex-M1 (auto)
+- Cortex-M1 | CM1 (auto)
 - Cortex-M23 | M23 (auto)
 - Cortex-M55 | M55 (auto)
 - Cortex-M85 | M85 (auto)
 - ARM926EJ-S | ARM926 (auto)
-- Cortex-R4 (auto)
-- Cortex-R5 (auto)
+- Cortex-R4 | CR4 (auto)
+- Cortex-R5 | CR5 (auto)
 - Cortex-A715 | A715 (auto)
 - Cortex-A725 | A725 (auto)
 - Cortex-A510 | A510 (auto)

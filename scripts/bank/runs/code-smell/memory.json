@@ -1,0 +1,593 @@
+{
+ "subkinds": [
+  {
+   "name": "Bloaters",
+   "answers": [
+    {
+     "name": "Long Method",
+     "aliases": [
+      "long method",
+      "Long Function",
+      "Big Method"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Large Class",
+     "aliases": [
+      "God Class",
+      "God Object",
+      "Large class"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Long Parameter List",
+     "aliases": [
+      "long parameter list",
+      "Too Many Parameters",
+      "Long Param List"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Primitive Obsession",
+     "aliases": [
+      "primitive obsession",
+      "Primitive Obsessions"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Data Clumps",
+     "aliases": [
+      "data clump",
+      "Data Clump"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blob",
+     "aliases": [
+      "blob anti-pattern",
+      "The Blob"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Anti-patterns",
+     "why": "named anti-patterns list"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/fowler-refactorings.txt",
+     "why": "Fowler catalogue smell names"
+    }
+   ]
+  },
+  {
+   "name": "Object-orientation abusers",
+   "answers": [
+    {
+     "name": "Switch Statements",
+     "aliases": [
+      "switch statement",
+      "Switch Statement",
+      "Switch smell"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Refused Bequest",
+     "aliases": [
+      "refused bequest",
+      "Refused Inheritance"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Temporary Field",
+     "aliases": [
+      "temporary field",
+      "Temporary Fields"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alternative Classes with Different Interfaces",
+     "aliases": [
+      "Alternative Classes",
+      "Alternative Classes with Different Interface",
+      "alt classes smell"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/fowler-refactorings.txt",
+     "why": "Fowler catalogue smell names"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Anti-patterns",
+     "why": "named anti-patterns list"
+    }
+   ]
+  },
+  {
+   "name": "Change preventers",
+   "answers": [
+    {
+     "name": "Shotgun Surgery",
+     "aliases": [
+      "shotgun surgery",
+      "Shotgun Surgery smell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Divergent Change",
+     "aliases": [
+      "divergent change",
+      "Divergent Changes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Parallel Inheritance Hierarchies",
+     "aliases": [
+      "Parallel Inheritance",
+      "parallel inheritance hierarchy"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/fowler-refactorings.txt",
+     "why": "Fowler catalogue smell names"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Anti-patterns",
+     "why": "named anti-patterns list"
+    }
+   ]
+  },
+  {
+   "name": "Dispensables",
+   "answers": [
+    {
+     "name": "Duplicated Code",
+     "aliases": [
+      "duplicated code",
+      "Code Duplication",
+      "Duplicate Code"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dead Code",
+     "aliases": [
+      "dead code",
+      "Unused Code"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Comments",
+     "aliases": [
+      "Comments as Deodorant",
+      "comments smell",
+      "Comment Deodorant"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Lazy Class",
+     "aliases": [
+      "lazy class",
+      "Lazy Classes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Data Class",
+     "aliases": [
+      "data class",
+      "Data Classes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Speculative Generality",
+     "aliases": [
+      "speculative generality",
+      "Speculative Generalityy"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/fowler-refactorings.txt",
+     "why": "Fowler catalogue smell names"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Anti-patterns",
+     "why": "named anti-patterns list"
+    }
+   ]
+  },
+  {
+   "name": "Couplers",
+   "answers": [
+    {
+     "name": "Feature Envy",
+     "aliases": [
+      "feature envy",
+      "Envy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Message Chains",
+     "aliases": [
+      "message chain",
+      "Train Wreck",
+      "Chained Calls"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Middle Man",
+     "aliases": [
+      "middle man",
+      "Middle Man smell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Inappropriate Intimacy",
+     "aliases": [
+      "inappropriate intimacy",
+      "Intimacy smell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Incomplete Library Class",
+     "aliases": [
+      "incomplete library class",
+      "Incomplete Library Classes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Poltergeist",
+     "aliases": [
+      "Poltergeists",
+      "poltergeist anti-pattern"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/fowler-refactorings.txt",
+     "why": "Fowler catalogue smell names"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Anti-patterns",
+     "why": "named anti-patterns list"
+    }
+   ]
+  },
+  {
+   "name": "Folk and anti-pattern smells",
+   "answers": [
+    {
+     "name": "Spaghetti Code",
+     "aliases": [
+      "spaghetti code",
+      "Spaghetti"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cargo Cult Programming",
+     "aliases": [
+      "cargo cult programming",
+      "Cargo Cult Code",
+      "Cargo Cult"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Copy-Paste Programming",
+     "aliases": [
+      "copy paste programming",
+      "Copy and Paste Programming",
+      "Copy-Paste"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Golden Hammer",
+     "aliases": [
+      "golden hammer",
+      "Law of the Instrument"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lava Flow",
+     "aliases": [
+      "lava flow",
+      "Lava Flows"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boat Anchor",
+     "aliases": [
+      "boat anchor",
+      "Boat Anchors"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Action at a Distance",
+     "aliases": [
+      "action at a distance",
+      "Spooky Action at a Distance"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yo-yo Problem",
+     "aliases": [
+      "yo-yo problem",
+      "Yo-Yo Problem",
+      "Yoyo Problem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Swiss Army Knife",
+     "aliases": [
+      "swiss army knife",
+      "Swiss Army Knife anti-pattern"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lasagna Code",
+     "aliases": [
+      "lasagna code",
+      "Lasagna"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ravioli Code",
+     "aliases": [
+      "ravioli code",
+      "Ravioli"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Big Ball of Mud",
+     "aliases": [
+      "big ball of mud",
+      "Ball of Mud"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Input Kludge",
+     "aliases": [
+      "input kludge",
+      "Kludge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reinventing the Wheel",
+     "aliases": [
+      "reinventing the wheel",
+      "Reinvent the Wheel"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Anti-patterns",
+     "why": "named anti-patterns list"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "why": "folk programming jargon"
+    }
+   ]
+  },
+  {
+   "name": "Domain smells that experts name",
+   "answers": [
+    {
+     "name": "Assertion Roulette",
+     "aliases": [
+      "assertion roulette",
+      "Assertion Roulettes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mystery Guest",
+     "aliases": [
+      "mystery guest",
+      "Mystery Guests"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eager Test",
+     "aliases": [
+      "eager test",
+      "Eager Tests"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Conditional Test Logic",
+     "aliases": [
+      "conditional test logic",
+      "Conditional Logic in Tests"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sensitive Equality",
+     "aliases": [
+      "sensitive equality",
+      "Sensitive Equality smell"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Test Code Duplication",
+     "aliases": [
+      "test code duplication",
+      "Duplicate Test Code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lazy Test",
+     "aliases": [
+      "lazy test",
+      "Lazy Tests"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Indirect Testing",
+     "aliases": [
+      "indirect testing",
+      "Indirect Test"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fragile Fixture",
+     "aliases": [
+      "fragile fixture",
+      "Fragile Fixtures"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "General Fixture",
+     "aliases": [
+      "general fixture",
+      "General Fixtures"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Obscure Test",
+     "aliases": [
+      "obscure test",
+      "Obscure Tests"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Slow Tests",
+     "aliases": [
+      "slow tests",
+      "Slow Test"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spaghetti Query",
+     "aliases": [
+      "spaghetti query",
+      "Spaghetti SQL"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jaywalking",
+     "aliases": [
+      "jaywalking",
+      "SQL Jaywalking"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Naive Trees",
+     "aliases": [
+      "naive trees",
+      "Naive Tree"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Index Shotgun",
+     "aliases": [
+      "index shotgun",
+      "Index Shotguns"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fear of the Unknown",
+     "aliases": [
+      "fear of the unknown",
+      "Fear of the Unknown SQL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ambiguous Groups",
+     "aliases": [
+      "ambiguous groups",
+      "Ambiguous Group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fear of Adding Checks",
+     "aliases": [
+      "fear of adding checks",
+      "Fear of Adding Constraints"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/xunit-test-smells.txt",
+     "why": "xUnit test smell names"
+    }
+   ]
+  }
+ ]
+}

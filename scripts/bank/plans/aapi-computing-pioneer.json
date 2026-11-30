@@ -1,28 +1,53 @@
 {
  "wiki": [
-  "Category:American pioneers",
   "Category:Computer graphics pioneers",
-  "Category:Pacific Islands American history",
-  "Category:Asian-American and Pacific Islander state legislators in Hawaii"
+  "Category:American pioneers",
+  "Category:Pacific Islands American history"
+ ],
+ "heads": [
+  "Wang",
+  "Huang",
+  "Yang",
+  "Khosla",
+  "Reddy",
+  "Sindhu",
+  "Kai-Fu Lee",
+  "Fei-Fei Li"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/llvm",
+  "src/cpython",
+  "src/freebsd"
  ],
  "covers": {
   "hardware and memory": [
+   "Category:Computer graphics pioneers",
    "Category:American pioneers",
-   "Category:Computer graphics pioneers"
+   "kernel",
+   "src/linux",
+   "src/freebsd"
   ],
   "internet and company founders": [
    "Category:American pioneers",
    "Category:Computer graphics pioneers",
-   "Category:Asian-American and Pacific Islander state legislators in Hawaii"
+   "kernel",
+   "src/linux",
+   "src/freebsd"
   ],
   "software and networking engineers": [
-   "Category:American pioneers",
-   "Category:Computer graphics pioneers"
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/llvm",
+   "src/cpython"
   ],
   "AI and research leaders": [
-   "Category:American pioneers",
    "Category:Computer graphics pioneers",
-   "Category:Pacific Islands American history"
+   "kernel",
+   "src/llvm",
+   "src/cpython"
   ]
  }
 }

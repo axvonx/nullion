@@ -17,3 +17,12 @@ stderr: usage: 5114 in, 6052 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function score  [0s, exit 0]
 procedural-noise-function: precision 100% (15/15), tier ok 14/15
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function sample  [0s, exit 0]
+procedural-noise-function: sampled 20 of 34 unconfirmed answers -> scripts/bank/mined/procedural-noise-function/sample.json
+
+--- haiku call, 27s, exit 0, prompt 11551 chars, stdout 3905 chars
+_ok": false, "why": "Named terrain-generation noise algorithm (Wikipedia category and article). Widely taught to game programmers, so npe fits better than heisenbug."}, "Sparse convolution noise": {"member": true, "tier_ok": true, "why": "Named sub-kind of sparse-convolution noise in the scope spec, which Gabor and wavelet noise belong to. Specialist tier fits."}, "OpenSimplex": {"member": true, "tier_ok": true, "why": "Kurt Spencer's original OpenSimplex noise (Wikipedia category and article). Distinct from OpenSimplex2, and npe fits."}, "Multifractal": {"member": true, "tier_ok": true, "why": "Blender's Multifractal and Hybrid Multifractal noise types (source lines in blender-noise.txt). Named fractal variant, deep tier fits."}, "OpenSimplex2": {"member": true, "tier_ok": false, "why": "Named OpenSimplex2 gradient noise (FastNoise Lite registry). Scope examples place it in npe, not heisenbug."}, "Flow noise": {"member": true, "tier_ok": true, "why": "Perlin and Neyret 2001 flow noise is a named gradient-based noise listed in scope. Memory-leak tier matches the scope's leak example."}, "Worley noise": {"member": true, "tier_ok": false, "why": "Named cellular noise (Steven Worley; Wikipedia and voronoi module in libnoise). Scope examples place it in off-by-one, not npe."}, "Voronoise": {"member": true, "tier_ok": true, "why": "Inigo Quilez's named Voronoi and value noise blend, a known shader technique. No source line, but it is well documented from memory. Heisenbug fits."}}
+stderr: usage: 5843 in, 6279 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function score  [0s, exit 0]
+procedural-noise-function: precision 100% (20/20), tier ok 12/20
+

@@ -4,3 +4,10 @@ stderr: usage: 5870 in, 8434 out
 --- haiku call, 12s, exit 0, prompt 8338 chars, stdout 203 chars
 {"aliases": {"Commercial Processing Workload": ["CPW"], "Livermore loops": ["Livermore Fortran Kernels", "LFK"], "PerfKitBenchmarker": ["PKB"], "Java Grande": ["JGF", "Java Grande Forum"]}, "merges": []}
 stderr: usage: 5066 in, 2472 out
+--- haiku call, 18s, exit 0, prompt 5591 chars, stdout 303 chars
+{"aliases": {"poop": ["Performance Optimization Observation Platform"], "Geekbench AI": ["Geekbench ML"], "AIM Multiuser Benchmark": ["AIM7"], "NBench": ["BYTEmark"], "pmbw": ["Parallel Memory Bandwidth Benchmark"], "llcbench": ["Low-Level Characterization Benchmarks"], "Web Polygraph": ["Polygraph"]}}
+stderr: usage: 3845 in, 3834 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py benchmarking-tool --bare-only --with-search  [19s, exit 0]
+benchmarking-tool: {'cid': 'benchmarking-tool', 'applied': 4, 'proposed': 1, 'dropped': 2}
+1 categories: 4 entries got aliases, 1 proposals
+

@@ -1,27 +1,27 @@
 [
  {
-  "name": "frame of reference",
+  "name": "Variable-byte encoding",
   "aliases": [
-   "FOR"
+   "VByte"
   ],
   "tier": "Null pointer exception"
  },
  {
-  "name": "FPC",
+  "name": "Simple-8b",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Bitshuffle",
+  "name": "Elf",
   "aliases": [],
-  "tier": "Memory leak"
+  "tier": "Heisenbug"
  },
  {
-  "name": "dictionary encoding",
+  "name": "delta encoding",
   "aliases": [
-   "dictionary compression",
-   "dictionary",
-   "dict encoding"
+   "delta",
+   "delta coding",
+   "delta compression"
   ],
   "tier": "Null pointer exception"
  },
@@ -33,69 +33,22 @@
   "tier": "Off-by-one"
  },
  {
-  "name": "Pco",
+  "name": "Varint-G8IU",
   "aliases": [],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  },
  {
-  "name": "Front coding",
+  "name": "Gorilla",
   "aliases": [],
   "tier": "Null pointer exception"
  },
  {
-  "name": "FastLanes",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "ALP-RD",
+  "name": "BitWeaving",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Elias-Fano",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "FastPFOR",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Varint-SU",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Simple16",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Elf",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Rice coding",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "TSXor",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "patched frame of reference",
-  "aliases": [
-   "PFOR"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Masked VByte",
+  "name": "RLE/bit-packing hybrid",
   "aliases": [],
   "tier": "Heisenbug"
  },
@@ -105,8 +58,63 @@
   "tier": "Heisenbug"
  },
  {
+  "name": "Front coding",
+  "aliases": [
+   "incremental encoding"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ORC RLE v2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Delta byte array",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Run-end encoding",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Delta binary packed",
+  "aliases": [
+   "DBP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ALP",
+  "aliases": [
+   "Adaptive Lossless floating-Point"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
   "name": "ORC RLE v1",
   "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FFOR",
+  "aliases": [
+   "fused frame of reference"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Chimp",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "double delta encoding",
+  "aliases": [
+   "DoubleDelta"
+  ],
   "tier": "Heisenbug"
  }
 ]

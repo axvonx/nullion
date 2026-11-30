@@ -101,3 +101,83 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 
 In the bank file but not scored: none
 
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 16/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-30 22:51 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/arm-core.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (FA526; ARM1176JZF-S, StrongARM, XScale): the owner vets them
+- scripts/bank/obvious-draft/arm-core.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 74, pass B kept 85 of 215 harvested lines |
+| obvious coverage | PASS | 28/28 obvious answers accepted |
+| head recall | PASS | 52/59 real probe answers playable (88%); 0 Inbox-only, 7 added to the Inbox; misses: Cortex-A32, Cortex-R7, Cortex-R8, Mongoose, Swift, Cyclone, Monsoon (design/recall/arm-core-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 82/87 answers have a verified link (94%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 16/20 with acceptable tier |
+| answer count | PASS | 87 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 22 | 22 |
+| Memory leak | 1 | 1 |
+| Race condition | 1 | 1 |
+| Heisenbug | 59 | 59 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 7.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## arm-core
+_Name an ARM core_
+
+Works on my machine:
+- [ ] ARM1176JZF-S
+- [ ] StrongARM
+- [ ] XScale
+- [ ] other: 
+
+Bit Flip:
+- [ ] Feroceon
+- [ ] FA526
+- [ ] STAR-MC1
+- [ ] ARM1020E
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 52 |
+| harvest | done | 12 |
+| filter | done | 81 |
+| compare | done | 0 |
+| escalate | done | 32 |
+| merge | done | 10 |
+| aliases | done | 12 |
+| recall | done | 48 |
+| links | done | 31 |
+| precision | done | 19 |
+| search | done | 0 |
+| report | running |  |

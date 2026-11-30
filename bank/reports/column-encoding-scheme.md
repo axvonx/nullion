@@ -32,46 +32,6 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 
 In the bank file but not scored: none
 
-## Pipeline report
-
-Generated 2026-11-29 07:16 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: 13/48 real probe answers playable (27%); 0 Inbox-only, 35 added to the Inbox; misses: Delta-of-delta encoding, Front coding, Variable-byte encoding, Byte stream split, Delta-length byte array, RLE/bit-packing hybrid, Simple-8b, Elias-Fano, Bitshuffle, Chimp, ORC RLE v2, ORC**
-
-Needs a human look:
-- scripts/bank/plans/column-encoding-scheme.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (pseudodecimal encoding; Gorilla, FSST): the owner vets them
-- scripts/bank/obvious-draft/column-encoding-scheme.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| filter kept | PASS | pass A kept 16, pass B kept 17 of 1500 harvested lines |
-| obvious coverage | PASS | 5/5 obvious answers accepted |
-| head recall | FAIL | 13/48 real probe answers playable (27%); 0 Inbox-only, 35 added to the Inbox; misses: Delta-of-delta encoding, Front coding, Variable-byte encoding, Byte stream split, Delta-length byte array, RLE/bit-packing hybrid, Simple-8b, Elias-Fano, Bitshuffle, Chimp, ORC RLE v2, ORC RLE v1 ... (design/recall/column-encoding-scheme-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | WARN | 16 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 2 | 2 |
-| Works on my machine | 2 | 0 |
-| Null pointer exception | 3 | 3 |
-| Memory leak | 2 | 2 |
-| Race condition | 3 | 3 |
-| Heisenbug | 3 | 3 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 35.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
 ## column-encoding-scheme
 _Name a column encoding scheme_
 
@@ -109,3 +69,86 @@ Bit Flip:
 | links | pending |  |
 | precision | pending |  |
 | report | pending |  |
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 10/20 also have an acceptable tier. Not members: Chimp128 (A version variant of Chimp, which is already in the bank. Chimp128 is the 128-value-window variant from the same VLDB 2022 paper.), ORC RLE v1 (Version variant of the ORC RLE family, duplicating the kept ORC RLE v2 entry. Treated as a version variant under the membership rule.).
+
+## Pipeline report
+
+Generated 2026-11-30 22:51 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/column-encoding-scheme.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (pseudodecimal encoding; Gorilla, FSST): the owner vets them
+- scripts/bank/obvious-draft/column-encoding-scheme.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 16, pass B kept 17 of 1500 harvested lines |
+| obvious coverage | PASS | 5/5 obvious answers accepted |
+| head recall | PASS | 48/48 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/column-encoding-scheme-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 12/51 answers have a verified link (24%); prompt link yes |
+| precision | PASS | 18/20 sampled answers are members (90%), 10/20 with acceptable tier |
+| answer count | PASS | 51 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 4 | 4 |
+| Memory leak | 0 | 0 |
+| Race condition | 0 | 0 |
+| Heisenbug | 44 | 44 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## column-encoding-scheme
+_Name a column encoding scheme_
+
+Works on my machine:
+- [ ] FSST
+- [ ] Gorilla
+- [ ] ALP
+- [ ] patched frame of reference
+- [ ] delta encoding
+- [ ] run-length encoding
+- [ ] other: 
+
+Bit Flip:
+- [ ] Patas
+- [ ] FPC
+- [ ] T64
+- [ ] pseudodecimal encoding
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 12 |
+| filter | done | 72 |
+| compare | done | 0 |
+| escalate | done | 28 |
+| merge | done | 9 |
+| aliases | done | 13 |
+| recall | done | 7 |
+| links | done | 24 |
+| precision | done | 30 |
+| search | done | 0 |
+| report | running |  |

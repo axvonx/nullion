@@ -1,0 +1,102 @@
+{
+ "tinymembench": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Memory benchmark tool; freebsd benchmarks source line. Niche, so Heisenbug fits."
+ },
+ "benchmark-memory": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ruby gem that measures memory use of code; freebsd benchmarks source line. Niche, Heisenbug fits."
+ },
+ "Unigine Sanctuary": {
+  "member": true,
+  "tier_ok": false,
+  "why": "GPU benchmark from Unigine; freebsd benchmarks source line. Well enough known in gaming circles that Heisenbug is too deep (npe closer)."
+ },
+ "criterion": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Rust micro-benchmark framework (criterion.rs) listed in scope; scope example tier is npe."
+ },
+ "Rodinia": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in scope as a JVM/language suite; scope example tier is race, not Heisenbug."
+ },
+ "ramspeed": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Memory benchmark; liguros app-benchmarks source line. Niche, Heisenbug fits."
+ },
+ "bonnie++": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Storage benchmark in scope; scope example tier is leak, not race condition."
+ },
+ "nuttcp": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Network throughput tool in scope; scope example tier is heisenbug, not npe."
+ },
+ "Renaissance": {
+  "member": true,
+  "tier_ok": false,
+  "why": "JVM benchmark suite in scope; specialist-known, so race fits better than Heisenbug."
+ },
+ "libc-bench": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C library benchmark; liguros app-benchmarks source line. Niche, Heisenbug fits."
+ },
+ "ffsb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Flexible Filesystem Benchmark; opensuse System/Benchmark source line. Niche, Heisenbug fits. Expanded name is an alias of the same entry."
+ },
+ "lmbench": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Memory/system suite in scope; scope example tier is leak, not Heisenbug."
+ },
+ "Web Polygraph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Web proxy/cache benchmarking tool; benchmarks/polygraph source line. Niche, Heisenbug fits."
+ },
+ "Y-cruncher": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Pi-computation CPU benchmark; Wikipedia Benchmarks category. Known to overclockers, so Heisenbug is too deep."
+ },
+ "HD Tach": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Old Windows disk benchmark; Wikipedia Benchmarks category. Known to few now, so npe is too shallow. Heisenbug fits better."
+ },
+ "ipc-bench": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IPC benchmark tool; freebsd benchmarks source line. Niche, Heisenbug fits."
+ },
+ "hey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "HTTP load generator in scope; scope example tier is npe. The 'load generator' suffix is a label, not a separate entry."
+ },
+ "Commercial Processing Workload": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IBM AS/400 benchmark workload; Wikipedia Benchmarks category. Niche, Heisenbug fits. CPW is an alias."
+ },
+ "iperf": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Network throughput tool in scope; scope example tier is off-by-one, not npe."
+ },
+ "libmicro": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Micro-benchmark suite; freebsd and opensuse source lines. Niche, Heisenbug fits."
+ }
+}

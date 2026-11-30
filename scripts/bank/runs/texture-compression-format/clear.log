@@ -1,0 +1,21 @@
+[texture-compression-format] plan: done (skipped)
+[texture-compression-format] harvest: done (skipped)
+[texture-compression-format] filter: done (skipped)
+[texture-compression-format] compare: done (skipped)
+[texture-compression-format] escalate: done (skipped)
+[texture-compression-format] merge: done (skipped)
+[texture-compression-format] aliases: running...
+[texture-compression-format] aliases: done in 18s
+[texture-compression-format] recall: done (skipped)
+[texture-compression-format] links: done (skipped)
+[texture-compression-format] precision: running...
+[texture-compression-format] precision: done in 31s
+[texture-compression-format] search: running...
+[texture-compression-format] search: done in 0s
+[texture-compression-format] report: running...
+[texture-compression-format] report: done in 0s
+[texture-compression-format] COMPLETE (still status: draft). Report: bank/reports/texture-compression-format.md
+[texture-compression-format] NEEDS A LOOK: duplicates: 1 likely duplicate pairs: 'ETC1S' duplicates 'ETC1'
+[texture-compression-format] NEEDS A LOOK: scripts/bank/plans/texture-compression-format.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[texture-compression-format] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (FXT1; PVRTC, S3TC, ETC1): the owner vets them
+[texture-compression-format] NEEDS A LOOK: scripts/bank/obvious-draft/texture-compression-format.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

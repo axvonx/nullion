@@ -43,11 +43,53 @@
    "seconds": 0,
    "finished": "2026-11-29T16:37:53+00:00"
   },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:51:10+00:00",
+   "seconds": 21,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:31+00:00"
+  },
   "recall": {
-   "status": "failed",
-   "started": "2026-11-29T16:38:58+00:00",
+   "status": "done",
+   "started": "2026-11-30T22:51:32+00:00",
+   "seconds": 165,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:54:18+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:54:18+00:00",
    "seconds": 0,
-   "error": "GATE FAILED: head recall: 47/60 real probe answers playable (78%); 13 Inbox-only, 0 added to the Inbox; misses: Backfilling, GMP scheduler, MuQSS, Borrowed Virtual Time, Anticipatory scheduler, Pfair scheduling, Tetris, Cilk, Virtual Clock, Least Attained Service, Global EDF, Self-Clocked Fair Queueing ... (design/recall/scheduling-algorithm-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:54:18+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:54:18+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:54:37+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:54:37+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:54:37+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:54:37+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:54:37+00:00"
   }
  },
  "gates": {
@@ -57,14 +99,24 @@
    "detail": "pass A kept 15, pass B kept 16 of 1220 harvested lines"
   },
   "obvious coverage": {
-   "stage": "obvious",
+   "stage": "recall",
    "level": "pass",
    "detail": "30/30 obvious answers accepted"
   },
   "head recall": {
    "stage": "recall",
-   "level": "fail",
-   "detail": "47/60 real probe answers playable (78%); 13 Inbox-only, 0 added to the Inbox; misses: Backfilling, GMP scheduler, MuQSS, Borrowed Virtual Time, Anticipatory scheduler, Pfair scheduling, Tetris, Cilk, Virtual Clock, Least Attained Service, Global EDF, Self-Clocked Fair Queueing ... (design/recall/scheduling-algorithm-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "level": "pass",
+   "detail": "head 30/33 common and mid probe answers playable (91%); all depths 53/58 (91%); 0 Inbox-only, 5 added to the Inbox; misses: 4BSD scheduler, SCHED_RR, Tokio scheduler, BEAM scheduler, Best-fit bin packing (design/recall/scheduling-algorithm-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "91/127 answers have an article (0 found now) (72%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
   }
  },
  "warnings": [
@@ -97,18 +149,18 @@
  "obvious_origin": "existing",
  "obvious": "scheduling-algorithm: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "recall": {
-  "playable": 47,
-  "real": 60,
-  "inbox_only": 13,
-  "added": 0,
+  "head_share": 0.909,
+  "playable": 53,
+  "real": 58,
+  "inbox_only": 0,
+  "added": 5,
   "not_members": 0,
   "report": "design/recall/scheduling-algorithm-probe.md"
  },
  "dupes": [],
- "links": [
-  "65/113 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 1}",
-  "2 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/scheduling-algorithm.md"
+ "links": "91/127 answers have an article (0 found now)",
+ "report": "bank/reports/scheduling-algorithm.md",
+ "aliases": "1 categories: 7 entries got aliases, 0 proposals",
+ "search": "scheduling-algorithm: 127 answers, 0 asked, 0 stale dropped",
+ "sources": "5 listed answers the bank lacks; 18 proposed sources exist (design/source-audit/scheduling-algorithm.md)"
 }

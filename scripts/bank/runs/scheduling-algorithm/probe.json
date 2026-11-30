@@ -1,144 +1,355 @@
 [
  {
-  "name": "First Come First Served",
+  "name": "First come first served",
   "aliases": [
    "FCFS",
-   "first-come first-served",
-   "first come, first served"
+   "FIFO",
+   "First In First Out"
   ],
   "sub_kind": "textbook CPU",
   "depth": "common"
  },
  {
-  "name": "Round Robin",
-  "aliases": [
-   "RR",
-   "round-robin"
-  ],
-  "sub_kind": "textbook CPU",
-  "depth": "common"
- },
- {
-  "name": "Shortest Job First",
+  "name": "Shortest job first",
   "aliases": [
    "SJF",
-   "shortest job next",
+   "Shortest Job Next",
    "SJN"
   ],
   "sub_kind": "textbook CPU",
   "depth": "common"
  },
  {
-  "name": "Shortest Remaining Time First",
+  "name": "Shortest remaining time first",
   "aliases": [
    "SRTF",
-   "shortest remaining time"
+   "SRT",
+   "Shortest Remaining Time"
   ],
   "sub_kind": "textbook CPU",
   "depth": "common"
  },
  {
-  "name": "Priority Scheduling",
+  "name": "Round robin",
   "aliases": [
-   "priority scheduler",
-   "priority-based scheduling"
+   "RR",
+   "Round-Robin"
   ],
   "sub_kind": "textbook CPU",
   "depth": "common"
  },
  {
-  "name": "Multilevel Feedback Queue",
+  "name": "Priority scheduling",
+  "aliases": [
+   "Priority Scheduler",
+   "Priority Scheduling Algorithm"
+  ],
+  "sub_kind": "textbook CPU",
+  "depth": "common"
+ },
+ {
+  "name": "Multilevel feedback queue",
   "aliases": [
    "MLFQ",
-   "multi-level feedback queue"
+   "Multi-level feedback queue"
   ],
   "sub_kind": "textbook CPU",
   "depth": "common"
  },
  {
-  "name": "Multilevel Queue Scheduling",
+  "name": "Multilevel queue",
   "aliases": [
-   "multi-level queue",
-   "multilevel queue"
+   "MLQ",
+   "Multilevel queue scheduling"
   ],
   "sub_kind": "textbook CPU",
-  "depth": "common"
+  "depth": "mid"
+ },
+ {
+  "name": "Highest response ratio next",
+  "aliases": [
+   "HRRN",
+   "Highest Response Ratio"
+  ],
+  "sub_kind": "textbook CPU",
+  "depth": "deep"
  },
  {
   "name": "Completely Fair Scheduler",
   "aliases": [
-   "CFS"
+   "CFS",
+   "Linux CFS"
   ],
   "sub_kind": "kernel CPU",
   "depth": "common"
  },
  {
-  "name": "Earliest Deadline First",
+  "name": "O(1) scheduler",
+  "aliases": [
+   "O(1)",
+   "Linux O(1) scheduler"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "mid"
+ },
+ {
+  "name": "Earliest eligible virtual deadline first",
+  "aliases": [
+   "EEVDF",
+   "EEVDF scheduler"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "deep"
+ },
+ {
+  "name": "BFS",
+  "aliases": [
+   "BFS scheduler",
+   "Brain Fuck Scheduler"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "deep"
+ },
+ {
+  "name": "MuQSS",
+  "aliases": [
+   "Multiple Queue Skiplist Scheduler",
+   "MuQSS scheduler"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "deep"
+ },
+ {
+  "name": "ULE",
+  "aliases": [
+   "ULE scheduler",
+   "FreeBSD ULE"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "deep"
+ },
+ {
+  "name": "4BSD scheduler",
+  "aliases": [
+   "4BSD",
+   "4.4BSD scheduler"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "deep"
+ },
+ {
+  "name": "scx_rusty",
+  "aliases": [
+   "scx rusty",
+   "rusty sched_ext scheduler"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "deep"
+ },
+ {
+  "name": "SCHED_FIFO",
+  "aliases": [
+   "SCHED_FIFO policy",
+   "FIFO real-time policy"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "mid"
+ },
+ {
+  "name": "SCHED_RR",
+  "aliases": [
+   "SCHED_RR policy",
+   "Linux round robin policy"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "mid"
+ },
+ {
+  "name": "SCHED_OTHER",
+  "aliases": [
+   "SCHED_NORMAL",
+   "SCHED_OTHER policy"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "mid"
+ },
+ {
+  "name": "SCHED_IDLE",
+  "aliases": [
+   "SCHED_IDLE policy",
+   "idle scheduling class"
+  ],
+  "sub_kind": "kernel CPU",
+  "depth": "deep"
+ },
+ {
+  "name": "Earliest deadline first",
   "aliases": [
    "EDF",
-   "earliest deadline"
+   "earliest-deadline-first"
   ],
   "sub_kind": "real-time",
   "depth": "common"
  },
  {
-  "name": "Rate-Monotonic Scheduling",
+  "name": "Rate-monotonic scheduling",
   "aliases": [
    "RMS",
-   "rate monotonic",
-   "rate-monotonic"
+   "rate monotonic scheduling"
   ],
   "sub_kind": "real-time",
   "depth": "common"
  },
  {
-  "name": "SCAN",
+  "name": "Deadline-monotonic scheduling",
   "aliases": [
-   "elevator algorithm",
-   "elevator"
+   "DMS",
+   "deadline monotonic"
   ],
-  "sub_kind": "disk and I/O",
-  "depth": "common"
+  "sub_kind": "real-time",
+  "depth": "mid"
  },
  {
-  "name": "Lottery Scheduling",
+  "name": "Least laxity first",
   "aliases": [
+   "LLF",
+   "least laxity"
+  ],
+  "sub_kind": "real-time",
+  "depth": "deep"
+ },
+ {
+  "name": "SCHED_DEADLINE",
+  "aliases": [
+   "SCHED_DEADLINE policy",
+   "Linux deadline scheduler"
+  ],
+  "sub_kind": "real-time",
+  "depth": "mid"
+ },
+ {
+  "name": "Pfair scheduling",
+  "aliases": [
+   "Pfair",
+   "Proportionate fair scheduling"
+  ],
+  "sub_kind": "real-time",
+  "depth": "deep"
+ },
+ {
+  "name": "Lottery scheduling",
+  "aliases": [
+   "Lottery scheduler",
    "lottery scheduler"
   ],
   "sub_kind": "proportional share",
   "depth": "common"
  },
  {
-  "name": "Work Stealing",
+  "name": "Stride scheduling",
+  "aliases": [
+   "Stride scheduler",
+   "stride"
+  ],
+  "sub_kind": "proportional share",
+  "depth": "deep"
+ },
+ {
+  "name": "Borrowed virtual time",
+  "aliases": [
+   "BVT",
+   "BVT scheduler"
+  ],
+  "sub_kind": "proportional share",
+  "depth": "deep"
+ },
+ {
+  "name": "Fair-share scheduling",
+  "aliases": [
+   "Fair share scheduler",
+   "fair-share scheduler"
+  ],
+  "sub_kind": "proportional share",
+  "depth": "mid"
+ },
+ {
+  "name": "Virtual clock",
+  "aliases": [
+   "VirtualClock",
+   "Virtual Clock scheduling"
+  ],
+  "sub_kind": "proportional share",
+  "depth": "deep"
+ },
+ {
+  "name": "Work stealing",
   "aliases": [
    "work-stealing scheduler",
-   "work-stealing"
+   "work stealing scheduler"
   ],
   "sub_kind": "multiprocessor and runtime",
   "depth": "common"
  },
  {
-  "name": "Weighted Fair Queueing",
+  "name": "Gang scheduling",
   "aliases": [
-   "WFQ",
-   "weighted fair queuing"
-  ],
-  "sub_kind": "packet",
-  "depth": "common"
- },
- {
-  "name": "Gang Scheduling",
-  "aliases": [
-   "gang scheduler"
+   "gang scheduler",
+   "gang scheduling algorithm"
   ],
   "sub_kind": "multiprocessor and runtime",
+  "depth": "mid"
+ },
+ {
+  "name": "Go GMP scheduler",
+  "aliases": [
+   "GMP scheduler",
+   "Go scheduler"
+  ],
+  "sub_kind": "multiprocessor and runtime",
+  "depth": "mid"
+ },
+ {
+  "name": "Tokio scheduler",
+  "aliases": [
+   "Tokio",
+   "Tokio runtime scheduler"
+  ],
+  "sub_kind": "multiprocessor and runtime",
+  "depth": "mid"
+ },
+ {
+  "name": "Cilk scheduler",
+  "aliases": [
+   "Cilk",
+   "Cilk work stealing"
+  ],
+  "sub_kind": "multiprocessor and runtime",
+  "depth": "mid"
+ },
+ {
+  "name": "BEAM scheduler",
+  "aliases": [
+   "BEAM",
+   "Erlang scheduler"
+  ],
+  "sub_kind": "multiprocessor and runtime",
+  "depth": "deep"
+ },
+ {
+  "name": "SCAN",
+  "aliases": [
+   "Elevator algorithm",
+   "elevator",
+   "SCAN algorithm"
+  ],
+  "sub_kind": "disk and I/O",
   "depth": "common"
  },
  {
-  "name": "Shortest Seek Time First",
+  "name": "C-SCAN",
   "aliases": [
-   "SSTF",
-   "shortest seek first"
+   "CSCAN",
+   "Circular SCAN"
   ],
   "sub_kind": "disk and I/O",
   "depth": "mid"
@@ -150,73 +361,85 @@
    "LOOK disk scheduling"
   ],
   "sub_kind": "disk and I/O",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "C-LOOK",
+  "name": "Shortest seek time first",
   "aliases": [
-   "CLOOK",
-   "C LOOK"
+   "SSTF",
+   "Shortest seek first"
   ],
   "sub_kind": "disk and I/O",
   "depth": "mid"
  },
  {
-  "name": "mq-deadline",
+  "name": "Completely Fair Queueing",
   "aliases": [
-   "mq deadline",
-   "multi-queue deadline"
+   "CFQ",
+   "CFQ I/O scheduler"
+  ],
+  "sub_kind": "disk and I/O",
+  "depth": "deep"
+ },
+ {
+  "name": "Deadline I/O scheduler",
+  "aliases": [
+   "mq-deadline",
+   "deadline scheduler"
   ],
   "sub_kind": "disk and I/O",
   "depth": "mid"
  },
  {
-  "name": "CFQ",
+  "name": "Budget Fair Queueing",
   "aliases": [
-   "Completely Fair Queuing",
-   "Completely Fair Queueing"
+   "BFQ",
+   "BFQ I/O scheduler"
   ],
   "sub_kind": "disk and I/O",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "BFQ",
+  "name": "Kyber",
   "aliases": [
-   "Budget Fair Queueing",
-   "Budget Fair Queuing"
+   "Kyber I/O scheduler",
+   "Kyber scheduler"
   ],
   "sub_kind": "disk and I/O",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "noop I/O scheduler",
+  "name": "Noop scheduler",
   "aliases": [
    "noop",
-   "noop scheduler"
+   "NOOP"
   ],
   "sub_kind": "disk and I/O",
   "depth": "mid"
  },
  {
-  "name": "Stride Scheduling",
+  "name": "Weighted fair queueing",
   "aliases": [
-   "stride scheduler"
-  ],
-  "sub_kind": "proportional share",
-  "depth": "mid"
- },
- {
-  "name": "Deficit Round Robin",
-  "aliases": [
-   "DRR"
+   "WFQ",
+   "Weighted Fair Queuing"
   ],
   "sub_kind": "packet",
-  "depth": "mid"
+  "depth": "common"
  },
  {
-  "name": "Hierarchical Token Bucket",
+  "name": "Deficit round robin",
   "aliases": [
-   "HTB"
+   "DRR",
+   "Deficit Round Robin"
+  ],
+  "sub_kind": "packet",
+  "depth": "deep"
+ },
+ {
+  "name": "Hierarchical token bucket",
+  "aliases": [
+   "HTB",
+   "HTB qdisc"
   ],
   "sub_kind": "packet",
   "depth": "mid"
@@ -224,7 +447,7 @@
  {
   "name": "FQ-CoDel",
   "aliases": [
-   "FQ CoDel",
+   "FQ_CoDel",
    "fair queuing controlled delay"
   ],
   "sub_kind": "packet",
@@ -234,7 +457,25 @@
   "name": "CAKE",
   "aliases": [
    "Common Applications Kept Enhanced",
-   "Cake qdisc"
+   "CAKE qdisc"
+  ],
+  "sub_kind": "packet",
+  "depth": "deep"
+ },
+ {
+  "name": "PIE",
+  "aliases": [
+   "Proportional Integral controller Enhanced",
+   "PIE qdisc"
+  ],
+  "sub_kind": "packet",
+  "depth": "deep"
+ },
+ {
+  "name": "Priority queueing",
+  "aliases": [
+   "priority queuing",
+   "PQ"
   ],
   "sub_kind": "packet",
   "depth": "mid"
@@ -242,283 +483,46 @@
  {
   "name": "Backfilling",
   "aliases": [
-   "backfill",
-   "EASY backfilling"
-  ],
-  "sub_kind": "cluster and batch",
-  "depth": "mid"
- },
- {
-  "name": "Fair-Share Scheduling",
-  "aliases": [
-   "fair share scheduling",
-   "fair-share scheduler"
-  ],
-  "sub_kind": "proportional share",
-  "depth": "mid"
- },
- {
-  "name": "O(1) scheduler",
-  "aliases": [
-   "O(1)"
-  ],
-  "sub_kind": "kernel CPU",
-  "depth": "mid"
- },
- {
-  "name": "ULE",
-  "aliases": [
-   "FreeBSD ULE",
-   "ULE scheduler"
-  ],
-  "sub_kind": "kernel CPU",
-  "depth": "mid"
- },
- {
-  "name": "BFS",
-  "aliases": [
-   "Brain Fuck Scheduler",
-   "Brainfuck scheduler"
-  ],
-  "sub_kind": "kernel CPU",
-  "depth": "mid"
- },
- {
-  "name": "SCHED_FIFO",
-  "aliases": [
-   "sched_fifo"
-  ],
-  "sub_kind": "kernel CPU",
-  "depth": "mid"
- },
- {
-  "name": "SCHED_DEADLINE",
-  "aliases": [
-   "sched_deadline"
-  ],
-  "sub_kind": "real-time",
-  "depth": "mid"
- },
- {
-  "name": "GMP scheduler",
-  "aliases": [
-   "Go scheduler",
-   "GMP",
-   "Go runtime scheduler"
-  ],
-  "sub_kind": "multiprocessor and runtime",
-  "depth": "mid"
- },
- {
-  "name": "Earliest Eligible Virtual Deadline First",
-  "aliases": [
-   "EEVDF"
-  ],
-  "sub_kind": "kernel CPU",
-  "depth": "deep"
- },
- {
-  "name": "MuQSS",
-  "aliases": [
-   "Multiple Queue Skiplist Scheduler"
-  ],
-  "sub_kind": "kernel CPU",
-  "depth": "deep"
- },
- {
-  "name": "Borrowed Virtual Time",
-  "aliases": [
-   "BVT"
-  ],
-  "sub_kind": "proportional share",
-  "depth": "deep"
- },
- {
-  "name": "Kyber",
-  "aliases": [
-   "Kyber I/O scheduler"
-  ],
-  "sub_kind": "disk and I/O",
-  "depth": "deep"
- },
- {
-  "name": "Anticipatory scheduler",
-  "aliases": [
-   "anticipatory I/O scheduler",
-   "anticipatory"
-  ],
-  "sub_kind": "disk and I/O",
-  "depth": "deep"
- },
- {
-  "name": "Least Laxity First",
-  "aliases": [
-   "LLF",
-   "least laxity"
-  ],
-  "sub_kind": "real-time",
-  "depth": "deep"
- },
- {
-  "name": "Constant Bandwidth Server",
-  "aliases": [
-   "CBS"
-  ],
-  "sub_kind": "real-time",
-  "depth": "deep"
- },
- {
-  "name": "Pfair scheduling",
-  "aliases": [
-   "Pfair",
-   "proportionate fair scheduling"
-  ],
-  "sub_kind": "real-time",
-  "depth": "deep"
- },
- {
-  "name": "Dominant Resource Fairness",
-  "aliases": [
-   "DRF"
+   "EASY backfilling",
+   "backfill scheduling"
   ],
   "sub_kind": "cluster and batch",
   "depth": "deep"
  },
  {
-  "name": "Tetris",
+  "name": "Dominant resource fairness",
   "aliases": [
-   "Tetris packing",
-   "Tetris scheduler"
+   "DRF",
+   "dominant resource fair share"
   ],
   "sub_kind": "cluster and batch",
   "depth": "deep"
  },
  {
-  "name": "scx_rusty",
+  "name": "Coscheduling",
   "aliases": [
-   "rusty",
-   "sched_ext rusty"
+   "co-scheduling",
+   "coscheduling algorithm"
   ],
-  "sub_kind": "kernel CPU",
+  "sub_kind": "cluster and batch",
   "depth": "deep"
  },
  {
-  "name": "scx_lavd",
+  "name": "Best-fit bin packing",
   "aliases": [
-   "lavd",
-   "sched_ext lavd"
+   "best fit bin packing",
+   "best-fit packing"
   ],
-  "sub_kind": "kernel CPU",
-  "depth": "deep"
+  "sub_kind": "cluster and batch",
+  "depth": "mid"
  },
  {
-  "name": "Cilk",
+  "name": "Max-min fairness",
   "aliases": [
-   "Cilk scheduler",
-   "Cilk work-stealing"
+   "max-min fair share",
+   "max-min fair allocation"
   ],
-  "sub_kind": "multiprocessor and runtime",
-  "depth": "deep"
- },
- {
-  "name": "Proportional Fair Scheduling",
-  "aliases": [
-   "PF scheduler",
-   "proportional fair"
-  ],
-  "sub_kind": "packet",
-  "depth": "deep"
- },
- {
-  "name": "Hierarchical Fair Service Curve",
-  "aliases": [
-   "HFSC"
-  ],
-  "sub_kind": "packet",
-  "depth": "deep"
- },
- {
-  "name": "Virtual Clock",
-  "aliases": [
-   "virtual clock scheduling"
-  ],
-  "sub_kind": "packet",
-  "depth": "deep"
- },
- {
-  "name": "Least Attained Service",
-  "aliases": [
-   "LAS",
-   "least attained service first"
-  ],
-  "sub_kind": "textbook CPU",
-  "depth": "deep"
- },
- {
-  "name": "PIE",
-  "aliases": [
-   "Proportional Integral controller Enhanced"
-  ],
-  "sub_kind": "packet",
-  "depth": "deep"
- },
- {
-  "name": "Global EDF",
-  "aliases": [
-   "G-EDF",
-   "global earliest deadline first"
-  ],
-  "sub_kind": "real-time",
-  "depth": "deep"
- },
- {
-  "name": "Self-Clocked Fair Queueing",
-  "aliases": [
-   "SCFQ"
-  ],
-  "sub_kind": "packet",
-  "depth": "deep"
- },
- {
-  "name": "Start-time Fair Queueing",
-  "aliases": [
-   "SFQ"
-  ],
-  "sub_kind": "packet",
-  "depth": "deep"
- },
- {
-  "name": "Deficit Weighted Round Robin",
-  "aliases": [
-   "DWRR"
-  ],
-  "sub_kind": "packet",
-  "depth": "deep"
- },
- {
-  "name": "Credit Scheduler",
-  "aliases": [
-   "Xen credit scheduler",
-   "Xen Credit"
-  ],
-  "sub_kind": "kernel CPU",
-  "depth": "deep"
- },
- {
-  "name": "FSCAN",
-  "aliases": [
-   "F-SCAN"
-  ],
-  "sub_kind": "disk and I/O",
-  "depth": "deep"
- },
- {
-  "name": "N-step SCAN",
-  "aliases": [
-   "N-SCAN",
-   "NSCAN"
-  ],
-  "sub_kind": "disk and I/O",
+  "sub_kind": "cluster and batch",
   "depth": "deep"
  }
 ]

@@ -16,3 +16,12 @@ stderr: usage: 6115 in, 4285 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py scheduling-algorithm score  [0s, exit 0]
 scheduling-algorithm: precision 100% (20/20), tier ok 13/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py scheduling-algorithm sample  [0s, exit 0]
+scheduling-algorithm: sampled 20 of 125 unconfirmed answers -> scripts/bank/mined/scheduling-algorithm/sample.json
+
+--- haiku call, 19s, exit 0, prompt 13423 chars, stdout 3854 chars
+ce cluster packing scheduler (Grandl et al., SIGCOMM 2014). No batch source line; kept from knowledge. Tetris scheduler is an alias."}, "Completely fair queueing": {"member": true, "tier_ok": false, "why": "Named Linux I/O scheduler; source lines in both Wikipedia categories. Spec places CFQ at leak, so heisenbug is too deep. CFQ and completely fair queuing are aliases."}, "Pinwheel scheduling": {"member": true, "tier_ok": true, "why": "Named real-time scheduling problem and algorithm; source line in Wikipedia Scheduling algorithms category."}, "LOOK": {"member": true, "tier_ok": true, "why": "Named disk-arm algorithm listed in the disk scheduling category; textbook-level, so NPE is plausible. LOOK algorithm and LOOK scheduling are aliases."}, "Credit-based shaper": {"member": true, "tier_ok": true, "why": "Named IEEE 802.1Qav packet shaper/scheduler; sch_cbs in torvalds/linux net/sched. CBS and sch_cbs are aliases."}, "Shortest remaining time first": {"member": true, "tier_ok": true, "why": "Named textbook CPU policy (preemptive SJF); matches spec's npe example. Source lines in Wikipedia category and scheduling registry."}, "Completely Fair Scheduler": {"member": true, "tier_ok": true, "why": "Named Linux kernel CPU scheduler; matches spec's npe example. Scheduling registry line. CFS is an alias."}, "Shortest job first": {"member": true, "tier_ok": true, "why": "Named textbook CPU policy; source lines in Wikipedia category and scheduling registry. SJF and SJN are aliases."}}
+stderr: usage: 6563 in, 4489 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py scheduling-algorithm score  [0s, exit 0]
+scheduling-algorithm: precision 100% (20/20), tier ok 18/20
+

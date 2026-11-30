@@ -1,0 +1,112 @@
+[
+ {
+  "name": "tinymembench",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "benchmark-memory",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Unigine Sanctuary",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "criterion",
+  "aliases": [
+   "criterion.rs"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Rodinia",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ramspeed",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "bonnie++",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "nuttcp",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Renaissance",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "libc-bench",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ffsb",
+  "aliases": [
+   "Flexible Filesystem Benchmark"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "lmbench",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Web Polygraph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Y-cruncher",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HD Tach",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ipc-bench",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "hey",
+  "aliases": [
+   "hey load generator"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Commercial Processing Workload",
+  "aliases": [
+   "CPW"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "iperf",
+  "aliases": [
+   "iperf2"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "libmicro",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

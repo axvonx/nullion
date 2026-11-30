@@ -1,0 +1,627 @@
+{
+ "subkinds": [
+  {
+   "name": "textbook CPU",
+   "answers": [
+    {
+     "name": "First come first served",
+     "aliases": [
+      "FCFS",
+      "FIFO",
+      "First In First Out"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Shortest job first",
+     "aliases": [
+      "SJF",
+      "Shortest Job Next",
+      "SJN"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Shortest remaining time first",
+     "aliases": [
+      "SRTF",
+      "SRT",
+      "Shortest Remaining Time"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Round robin",
+     "aliases": [
+      "RR",
+      "Round-Robin"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Priority scheduling",
+     "aliases": [
+      "Priority Scheduler",
+      "Priority Scheduling Algorithm"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Multilevel feedback queue",
+     "aliases": [
+      "MLFQ",
+      "Multi-level feedback queue"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Multilevel queue",
+     "aliases": [
+      "MLQ",
+      "Multilevel queue scheduling"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Highest response ratio next",
+     "aliases": [
+      "HRRN",
+      "Highest Response Ratio"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Scheduling algorithms",
+     "why": "enumerates general scheduling policies"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Scheduling_(computing).links.txt",
+     "why": "linked article list for scheduling in computing"
+    }
+   ]
+  },
+  {
+   "name": "kernel CPU",
+   "answers": [
+    {
+     "name": "Completely Fair Scheduler",
+     "aliases": [
+      "CFS",
+      "Linux CFS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "O(1) scheduler",
+     "aliases": [
+      "O(1)",
+      "Linux O(1) scheduler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Earliest eligible virtual deadline first",
+     "aliases": [
+      "EEVDF",
+      "EEVDF scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BFS",
+     "aliases": [
+      "BFS scheduler",
+      "Brain Fuck Scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MuQSS",
+     "aliases": [
+      "Multiple Queue Skiplist Scheduler",
+      "MuQSS scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ULE",
+     "aliases": [
+      "ULE scheduler",
+      "FreeBSD ULE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "4BSD scheduler",
+     "aliases": [
+      "4BSD",
+      "4.4BSD scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "scx_rusty",
+     "aliases": [
+      "scx rusty",
+      "rusty sched_ext scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SCHED_FIFO",
+     "aliases": [
+      "SCHED_FIFO policy",
+      "FIFO real-time policy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SCHED_RR",
+     "aliases": [
+      "SCHED_RR policy",
+      "Linux round robin policy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SCHED_OTHER",
+     "aliases": [
+      "SCHED_NORMAL",
+      "SCHED_OTHER policy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SCHED_IDLE",
+     "aliases": [
+      "SCHED_IDLE policy",
+      "idle scheduling class"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/kernel/sched",
+     "why": "Linux scheduler source"
+    },
+    {
+     "kind": "local",
+     "ref": "src/freebsd/sys/kern",
+     "why": "FreeBSD kernel scheduler sources"
+    },
+    {
+     "kind": "github",
+     "ref": "sched-ext/scx",
+     "path": "scheds/rust",
+     "why": "sched_ext scheduler implementations"
+    }
+   ]
+  },
+  {
+   "name": "real-time",
+   "answers": [
+    {
+     "name": "Earliest deadline first",
+     "aliases": [
+      "EDF",
+      "earliest-deadline-first"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rate-monotonic scheduling",
+     "aliases": [
+      "RMS",
+      "rate monotonic scheduling"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Deadline-monotonic scheduling",
+     "aliases": [
+      "DMS",
+      "deadline monotonic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Least laxity first",
+     "aliases": [
+      "LLF",
+      "least laxity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SCHED_DEADLINE",
+     "aliases": [
+      "SCHED_DEADLINE policy",
+      "Linux deadline scheduler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pfair scheduling",
+     "aliases": [
+      "Pfair",
+      "Proportionate fair scheduling"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Real-time computing",
+     "why": "enumerates real-time topics and algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/kernel/sched",
+     "why": "SCHED_DEADLINE implementation"
+    }
+   ]
+  },
+  {
+   "name": "proportional share",
+   "answers": [
+    {
+     "name": "Lottery scheduling",
+     "aliases": [
+      "Lottery scheduler",
+      "lottery scheduler"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Stride scheduling",
+     "aliases": [
+      "Stride scheduler",
+      "stride"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Borrowed virtual time",
+     "aliases": [
+      "BVT",
+      "BVT scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fair-share scheduling",
+     "aliases": [
+      "Fair share scheduler",
+      "fair-share scheduler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Virtual clock",
+     "aliases": [
+      "VirtualClock",
+      "Virtual Clock scheduling"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Scheduling algorithms",
+     "why": "enumerates fair-share and proportional policies"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/kernel/sched",
+     "why": "Linux fair scheduling code"
+    }
+   ]
+  },
+  {
+   "name": "multiprocessor and runtime",
+   "answers": [
+    {
+     "name": "Work stealing",
+     "aliases": [
+      "work-stealing scheduler",
+      "work stealing scheduler"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gang scheduling",
+     "aliases": [
+      "gang scheduler",
+      "gang scheduling algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Go GMP scheduler",
+     "aliases": [
+      "GMP scheduler",
+      "Go scheduler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tokio scheduler",
+     "aliases": [
+      "Tokio",
+      "Tokio runtime scheduler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cilk scheduler",
+     "aliases": [
+      "Cilk",
+      "Cilk work stealing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BEAM scheduler",
+     "aliases": [
+      "BEAM",
+      "Erlang scheduler"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/runtime",
+     "why": "Go runtime including GMP scheduler"
+    },
+    {
+     "kind": "github",
+     "ref": "tokio-rs/tokio",
+     "path": "tokio/src/runtime",
+     "why": "Tokio runtime scheduler source"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Scheduling algorithms",
+     "why": "enumerates multiprocessor scheduling algorithms"
+    }
+   ]
+  },
+  {
+   "name": "disk and I/O",
+   "answers": [
+    {
+     "name": "SCAN",
+     "aliases": [
+      "Elevator algorithm",
+      "elevator",
+      "SCAN algorithm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "C-SCAN",
+     "aliases": [
+      "CSCAN",
+      "Circular SCAN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LOOK",
+     "aliases": [
+      "LOOK algorithm",
+      "LOOK disk scheduling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shortest seek time first",
+     "aliases": [
+      "SSTF",
+      "Shortest seek first"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Completely Fair Queueing",
+     "aliases": [
+      "CFQ",
+      "CFQ I/O scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Deadline I/O scheduler",
+     "aliases": [
+      "mq-deadline",
+      "deadline scheduler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Budget Fair Queueing",
+     "aliases": [
+      "BFQ",
+      "BFQ I/O scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kyber",
+     "aliases": [
+      "Kyber I/O scheduler",
+      "Kyber scheduler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Noop scheduler",
+     "aliases": [
+      "noop",
+      "NOOP"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Disk scheduling algorithms",
+     "why": "enumerates disk-arm algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/block",
+     "why": "Linux block I/O schedulers"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/I_O_scheduling.links.txt",
+     "why": "linked article list for I/O scheduling"
+    }
+   ]
+  },
+  {
+   "name": "packet",
+   "answers": [
+    {
+     "name": "Weighted fair queueing",
+     "aliases": [
+      "WFQ",
+      "Weighted Fair Queuing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Deficit round robin",
+     "aliases": [
+      "DRR",
+      "Deficit Round Robin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hierarchical token bucket",
+     "aliases": [
+      "HTB",
+      "HTB qdisc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FQ-CoDel",
+     "aliases": [
+      "FQ_CoDel",
+      "fair queuing controlled delay"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CAKE",
+     "aliases": [
+      "Common Applications Kept Enhanced",
+      "CAKE qdisc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PIE",
+     "aliases": [
+      "Proportional Integral controller Enhanced",
+      "PIE qdisc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Priority queueing",
+     "aliases": [
+      "priority queuing",
+      "PQ"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/net/sched",
+     "why": "Linux queueing disciplines"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Network_scheduler.links.txt",
+     "why": "linked article list for network schedulers"
+    }
+   ]
+  },
+  {
+   "name": "cluster and batch",
+   "answers": [
+    {
+     "name": "Backfilling",
+     "aliases": [
+      "EASY backfilling",
+      "backfill scheduling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dominant resource fairness",
+     "aliases": [
+      "DRF",
+      "dominant resource fair share"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Coscheduling",
+     "aliases": [
+      "co-scheduling",
+      "coscheduling algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Best-fit bin packing",
+     "aliases": [
+      "best fit bin packing",
+      "best-fit packing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Max-min fairness",
+     "aliases": [
+      "max-min fair share",
+      "max-min fair allocation"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SchedMD/slurm",
+     "path": "src/plugins/sched/backfill",
+     "why": "backfill scheduler plugin"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Scheduling algorithms",
+     "why": "enumerates scheduling algorithms"
+    }
+   ]
+  }
+ ]
+}

@@ -1,40 +1,32 @@
 {
- "heads": [
-  "Slashdot effect",
-  "Digg effect",
-  "Fark effect",
-  "hug of death",
-  "flash crowd"
+ "sparse": [
+  {
+   "repo": "danluu/post-mortems",
+   "dir": "post-mortems",
+   "paths": [
+    "README.md"
+   ]
+  }
  ],
- "trees": [
-  "kernel",
-  "src/linux",
-  "src/freebsd"
- ],
- "context": [
-  "traffic",
-  "visitors"
+ "extract": [
+  {
+   "tree": "src/post-mortems",
+   "file": "README.md",
+   "regex": "^\\* \\[(.+?)\\]\\([^)]*\\)\\.?\\s*(.*)$"
+  }
  ],
  "covers": {
   "named referral effects": [
-   "kernel",
-   "src/linux",
-   "src/freebsd"
+   "src/post-mortems"
   ],
   "flash crowd": [
-   "kernel",
-   "src/linux",
-   "src/freebsd"
+   "src/post-mortems"
   ],
   "product and service launches": [
-   "kernel",
-   "src/linux",
-   "src/freebsd"
+   "src/post-mortems"
   ],
   "ticketing and sale rushes": [
-   "kernel",
-   "src/linux",
-   "src/freebsd"
+   "src/post-mortems"
   ]
  }
 }

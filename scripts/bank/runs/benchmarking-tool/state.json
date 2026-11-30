@@ -55,11 +55,45 @@
    "seconds": 0,
    "finished": "2026-11-29T07:16:32+00:00"
   },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:50:44+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:03+00:00"
+  },
   "links": {
-   "status": "interrupted",
-   "started": "2026-11-29T07:16:32+00:00",
-   "seconds": 29,
-   "error": "143"
+   "status": "done",
+   "started": "2026-11-30T22:51:03+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:04+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:51:04+00:00",
+   "seconds": 21,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:24+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:51:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:24+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:51:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:24+00:00"
   }
  },
  "gates": {
@@ -82,6 +116,16 @@
    "stage": "dupes",
    "level": "pass",
    "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "56/178 answers have an article (56 found now) (31%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 11/20 with acceptable tier"
   }
  },
  "warnings": [
@@ -129,5 +173,9 @@
   "not_members": 0,
   "report": "design/recall/benchmarking-tool-probe.md"
  },
- "dupes": []
+ "dupes": [],
+ "aliases": "1 categories: 4 entries got aliases, 1 proposals",
+ "links": "56/178 answers have an article (56 found now)",
+ "search": "benchmarking-tool: 178 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/benchmarking-tool.md"
 }

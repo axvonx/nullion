@@ -38,10 +38,6 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 In the bank file but not scored: adaptive partition scheduler, altq, anticipatory scheduler, anticipatory scheduling, backfilling, bfq, bfs, borrowed virtual time, c-look, c-scan, cake, choke, cilk, class-based queueing, codel, completely fair queueing, completely fair scheduler, core scheduling, credit scheduler, credit-based fair queuing, credit-based shaper, deadline scheduler, deadline-monotonic scheduling, deficit round robin, deficit weighted round robin, dominant resource fairness, dualpi2, earliest deadline first, earliest txtime first, eevdf, elevator algorithm, energy aware scheduling, enhanced transmission selection, fair queuing, first come first served, foreground-background, fq-codel, fq-pie, fscan, gang scheduling, generalized foreground-background, generalized processor sharing, generalized red, global edf, gmp scheduler, heavy-hitter filter, heterogeneous earliest finish time, hierarchical fair-service curve, hierarchical token bucket, highest response ratio next, interleaved polling with adaptive cycle time, kyber, least attained service, least slack time scheduling, longest job first, look, lottery scheduling, multifit algorithm, multilevel feedback queue, multilevel queue, muqss, n-step-scan, noop scheduler, o(1) scheduler, pfair scheduling, pie, pinwheel scheduling, priority queueing, priority scheduling, proportional share scheduling, proportional-fair scheduling, quick fair queueing, random early detection, rate-monotonic scheduling, round robin, sched_deadline, sched_fifo, scx_bpfland, scx_cake, scx_central, scx_chaos, scx_cosmos, scx_cpu0, scx_flatcg, scx_lavd, scx_layered, scx_mitosis, scx_p2dq, scx_pair, scx_pandemonium, scx_qmap, scx_rusty, scx_sdt, scx_simple, scx_userland, self-clocked fair queueing, shortest job first, shortest remaining time first, shortest seek first, stack resource policy, stochastic fair blue, stochastic fair queueing, stride scheduling, taprio, tetris, token bucket, ule, virtual clock, weighted fair queueing, weighted round robin, windows nt processor scheduling, work stealing, yds algorithm
 
 
-## Precision sample
-
-20/20 sampled answers are members (100%); 13/20 also have an acceptable tier. Not members: none.
-
 ## scheduling-algorithm
 _Name a scheduling algorithm_
 
@@ -70,44 +66,6 @@ Bit Flip:
 | precision | done | 19 |
 | report | running |  |
 
-## Pipeline report
-
-Generated 2026-11-29 16:38 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: 47/60 real probe answers playable (78%); 13 Inbox-only, 0 added to the Inbox; misses: Backfilling, GMP scheduler, MuQSS, Borrowed Virtual Time, Anticipatory scheduler, Pfair scheduling, Tetris, Cilk, Virtual Clock, Least Attained Service, Global EDF, Self-Clocked Fair Queue**
-
-Needs a human look:
-- scripts/bank/plans/scheduling-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| filter kept | PASS | pass A kept 15, pass B kept 16 of 1220 harvested lines |
-| obvious coverage | PASS | 30/30 obvious answers accepted |
-| head recall | FAIL | 47/60 real probe answers playable (78%); 13 Inbox-only, 0 added to the Inbox; misses: Backfilling, GMP scheduler, MuQSS, Borrowed Virtual Time, Anticipatory scheduler, Pfair scheduling, Tetris, Cilk, Virtual Clock, Least Attained Service, Global EDF, Self-Clocked Fair Queueing ... (design/recall/scheduling-algorithm-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 100 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 3 | 3 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 19 | 19 |
-| Memory leak | 0 | 0 |
-| Race condition | 6 | 6 |
-| Heisenbug | 68 | 68 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 33.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
 ## scheduling-algorithm
 _Name a scheduling algorithm_
 
@@ -135,3 +93,86 @@ Bit Flip:
 | links | pending |  |
 | precision | pending |  |
 | report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 22:51 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (27): Coffman–Graham algorithm, Fixed-priority pre-emptive scheduling, Cyclic executive, O(n) scheduler, SCHED_NORMAL, Delay scheduling, Rotating Staircase Deadline, mqprio, multiq, skbprio, Max-min fairness, SCHED_IDLE, Least connection scheduling, Expected delay scheduling, Backfilling, Tetris, Cilk, Borrowed virtual time, MuQSS, Anticipatory scheduler, Pfair scheduling, Virtual Clock, Least Attained Service, Self-Clocked Fair Queueing, Credit Scheduler, GMP scheduler, Global EDF.
+- Folded into an existing answer as an alias (1): WF2Q+ -> Weighted fair queueing.
+- Rejected to design/inbox-rejected/scheduling-algorithm.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-30 22:54 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/scheduling-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 15, pass B kept 16 of 1220 harvested lines |
+| obvious coverage | PASS | 30/30 obvious answers accepted |
+| head recall | PASS | head 30/33 common and mid probe answers playable (91%); all depths 53/58 (91%); 0 Inbox-only, 5 added to the Inbox; misses: 4BSD scheduler, SCHED_RR, Tokio scheduler, BEAM scheduler, Best-fit bin packing (design/recall/scheduling-algorithm-probe.md) |
+| link coverage | PASS | 91/127 answers have an article (0 found now) (72%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
+| answer count | PASS | 127 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 22 | 22 |
+| Memory leak | 5 | 5 |
+| Race condition | 9 | 9 |
+| Heisenbug | 86 | 86 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 10.
+
+Source gaps (report only, adopting a source is the owner's call): 5 listed answers the bank lacks; 18 proposed sources exist (design/source-audit/scheduling-algorithm.md).
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## scheduling-algorithm
+_Name a scheduling algorithm_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 51 |
+| harvest | done | 12 |
+| filter | done | 97 |
+| compare | done | 0 |
+| escalate | done | 24 |
+| merge | done | 1 |
+| aliases | done | 21 |
+| recall | done | 165 |
+| links | done | 0 |
+| precision | done | 19 |
+| search | done | 0 |
+| report | running |  |

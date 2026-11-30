@@ -1,0 +1,21 @@
+[column-encoding-scheme] plan: done (skipped)
+[column-encoding-scheme] harvest: done (skipped)
+[column-encoding-scheme] filter: done (skipped)
+[column-encoding-scheme] compare: done (skipped)
+[column-encoding-scheme] escalate: done (skipped)
+[column-encoding-scheme] merge: done (skipped)
+[column-encoding-scheme] aliases: running...
+[column-encoding-scheme] aliases: done in 13s
+[column-encoding-scheme] recall: done (skipped)
+[column-encoding-scheme] links: done (skipped)
+[column-encoding-scheme] precision: running...
+[column-encoding-scheme] precision: done in 30s
+[column-encoding-scheme] search: running...
+[column-encoding-scheme] search: done in 0s
+[column-encoding-scheme] report: running...
+[column-encoding-scheme] report: done in 0s
+[column-encoding-scheme] COMPLETE (still status: draft). Report: bank/reports/column-encoding-scheme.md
+[column-encoding-scheme] NEEDS A LOOK: link coverage: 12/51 answers have a verified link (24%); prompt link yes
+[column-encoding-scheme] NEEDS A LOOK: scripts/bank/plans/column-encoding-scheme.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[column-encoding-scheme] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (pseudodecimal encoding; Gorilla, FSST): the owner vets them
+[column-encoding-scheme] NEEDS A LOOK: scripts/bank/obvious-draft/column-encoding-scheme.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

@@ -1,43 +1,84 @@
 [
  {
-  "name": "BC4",
-  "aliases": [
-   "ATI1N",
-   "LATC1"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "BasisLZ",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Crunch",
+  "name": "Morton-ordered block schemes",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "Morton-ordered block schemes",
-  "aliases": [],
+  "name": "3Dc",
+  "aliases": [
+   "ATI2"
+  ],
   "tier": "Heisenbug"
  },
  {
-  "name": "BC5",
+  "name": "ATC",
   "aliases": [
-   "ATI2N"
+   "ATITC",
+   "Adreno Texture Compression",
+   "ATI Texture Compression"
   ],
-  "tier": "Memory leak"
- },
- {
-  "name": "QTC",
-  "aliases": [],
-  "tier": "Memory leak"
+  "tier": "Heisenbug"
  },
  {
   "name": "EAC",
   "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "QTC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Basis Universal",
+  "aliases": [
+   "BasisU"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RGBE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GNF",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "S3TC",
+  "aliases": [
+   "S3 Texture Compression"
+  ],
   "tier": "Null pointer exception"
+ },
+ {
+  "name": "S2TC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DXN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DXT1",
+  "aliases": [
+   "BC1",
+   "S3TC DXT1",
+   "DXT"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Crunch",
+  "aliases": [
+   "CRN"
+  ],
+  "tier": "Heisenbug"
  },
  {
   "name": "Neural Texture Compression",
@@ -47,69 +88,39 @@
   "tier": "Heisenbug"
  },
  {
-  "name": "CMPR",
-  "aliases": [],
-  "tier": "Race condition"
+  "name": "BC7",
+  "aliases": [
+   "BPTC"
+  ],
+  "tier": "Null pointer exception"
  },
  {
-  "name": "BC3",
+  "name": "DXT3",
+  "aliases": [
+   "BC2"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CMPR",
   "aliases": [],
-  "tier": "Null pointer exception"
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BC6H",
+  "aliases": [
+   "BPTC float"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DXT5",
+  "aliases": [],
+  "tier": "Off-by-one"
  },
  {
   "name": "XMD",
   "aliases": [],
   "tier": "Heisenbug"
- },
- {
-  "name": "DXT4",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "ASTC",
-  "aliases": [
-   "Adaptive scalable texture compression"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "S2TC",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "RGTC",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "ATC",
-  "aliases": [
-   "ATITC",
-   "Adreno Texture Compression",
-   "ATI Texture Compression"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "RGBM",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "RGBE",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "GNF",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "DXN",
-  "aliases": [],
-  "tier": "Race condition"
  }
 ]

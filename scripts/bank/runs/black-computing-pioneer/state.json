@@ -3,58 +3,20 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-11-30T22:07:37+00:00",
-   "seconds": 8,
+   "started": "2026-11-30T22:50:44+00:00",
+   "seconds": 17,
    "pipeline": 1,
-   "commit": "58937a0",
-   "finished": "2026-11-30T22:07:45+00:00"
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:02+00:00"
   },
   "harvest": {
-   "status": "done",
-   "started": "2026-11-30T22:07:45+00:00",
-   "seconds": 0,
-   "pipeline": 1,
-   "commit": "58937a0",
-   "finished": "2026-11-30T22:07:46+00:00"
-  },
-  "filter": {
-   "status": "done",
-   "started": "2026-11-30T22:07:46+00:00",
-   "seconds": 18,
-   "pipeline": 1,
-   "commit": "58937a0",
-   "finished": "2026-11-30T22:08:04+00:00"
-  },
-  "compare": {
-   "status": "done",
-   "started": "2026-11-30T22:08:04+00:00",
-   "seconds": 0,
-   "pipeline": 1,
-   "commit": "58937a0",
-   "finished": "2026-11-30T22:08:04+00:00"
-  },
-  "escalate": {
-   "status": "done",
-   "started": "2026-11-30T22:08:04+00:00",
-   "seconds": 10,
-   "pipeline": 1,
-   "commit": "58937a0",
-   "finished": "2026-11-30T22:08:14+00:00"
-  },
-  "merge": {
    "status": "failed",
-   "started": "2026-11-30T22:08:14+00:00",
+   "started": "2026-11-30T22:51:02+00:00",
    "seconds": 0,
-   "error": "black-computing-pioneer: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+   "error": "scripts/bank/mined/black-computing-pioneer already holds hand-run outputs (['batch-00.in.txt', 'batch-00.a-candidates.json', 'batch-00.a-aliases.json']...): rerun with --force to discard them and start this category over"
   }
  },
- "gates": {
-  "filter kept": {
-   "stage": "filter",
-   "level": "pass",
-   "detail": "pass A kept 3, pass B kept 7 of 1132 harvested lines"
-  }
- },
+ "gates": {},
  "warnings": [
   {
    "stage": "plan",

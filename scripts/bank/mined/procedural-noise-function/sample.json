@@ -1,0 +1,146 @@
+[
+ {
+  "name": "ping-pong noise",
+  "aliases": [
+   "pingpong"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenSimplex2S",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Blender Original",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "billow noise",
+  "aliases": [
+   "billow"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Simplex noise",
+  "aliases": [
+   "simplex",
+   "Ken Perlin simplex",
+   "webgl-noise",
+   "Ashima simplex noise",
+   "Simplex noise 4D"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Value noise",
+  "aliases": [
+   "value",
+   "lattice value noise"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "cellular noise",
+  "aliases": [
+   "cellular",
+   "Cell Noise"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Spot noise",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "fBm",
+  "aliases": [
+   "fractal Brownian motion",
+   "fractal noise",
+   "fBm noise",
+   "fractional Brownian motion"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Wavelet noise",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Weierstrass–Mandelbrot function",
+  "aliases": [
+   "Weierstrass-Mandelbrot"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ridged multifractal",
+  "aliases": [
+   "ridged",
+   "ridged noise",
+   "RidgedMulti"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Diamond-square algorithm",
+  "aliases": [
+   "diamond-square"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sparse convolution noise",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OpenSimplex",
+  "aliases": [
+   "OpenSimplex noise"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Multifractal",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenSimplex2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Flow noise",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Worley noise",
+  "aliases": [
+   "worley",
+   "Voronoi noise",
+   "voronoi",
+   "Steven Worley noise",
+   "Worley noise (F1)",
+   "Worley F1 noise",
+   "Worley noise (F2)",
+   "Worley F2 noise",
+   "Worley noise (F2-F1)",
+   "Worley F2-F1 noise",
+   "Cellular texture basis",
+   "Cellular texture basis (Worley noise)"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Voronoise",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

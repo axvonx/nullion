@@ -1,102 +1,102 @@
 {
- "BC4": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Desktop block codec in the scope spec's In list and named as a leak example. Wikipedia article 'BC4' exists."
- },
- "BasisLZ": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Basis Universal's supercompression scheme, named in the KTX 2.0 supercompression list and the basisu library. Supercompressed/transcoding sub-kind; deep-internals tier fits. Evidence is memory only."
- },
- "Crunch": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named in the scope spec's race examples and the Supercompressed sub-kind. Crunch is an engine/library texture format, and the spec's In list covers library-named formats."
- },
  "Morton-ordered block schemes": {
   "member": true,
-  "tier_ok": true,
-  "why": "Named in the scope spec's heisenbug examples and the Morton-ordered research sub-kind."
+  "tier_ok": false,
+  "why": "Named as a research sub-kind and listed as a heisenbug example in the scope spec, so it is in scope. The spec puts it at heisenbug, not race condition."
  },
- "BC5": {
+ "3Dc": {
   "member": true,
-  "tier_ok": true,
-  "why": "Desktop block codec in the scope spec and named as a leak example. Its alias ATI2N is a binding of the same format."
+  "tier_ok": false,
+  "why": "Wikipedia category source line names it, and it is an ATI/AMD format in the PowerVR/Adreno/Mali and desktop families. The spec lists 3DC as a race example, not heisenbug."
  },
- "QTC": {
+ "ATC": {
   "member": true,
-  "tier_ok": true,
-  "why": "Named in the scope spec's PowerVR/Adreno/Mali legacy sub-kind and as a leak example."
+  "tier_ok": false,
+  "why": "Listed by name in the spec's PowerVR and Adreno/Mali legacy sub-kind. The spec puts ATC at npe, not heisenbug."
  },
  "EAC": {
   "member": true,
-  "tier_ok": true,
-  "why": "Named in the scope spec's mobile ETC sub-kind and as an npe example. Khronos EAC exists."
+  "tier_ok": false,
+  "why": "Listed in the spec's mobile ETC/EAC sub-kind and as an npe example. The bank has it at heisenbug."
  },
- "Neural Texture Compression": {
+ "QTC": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in the spec's PowerVR and Adreno/Mali legacy sub-kind and as a leak example. The bank has it at heisenbug."
+ },
+ "Basis Universal": {
   "member": true,
   "tier_ok": true,
-  "why": "Named neural texture codec from NVIDIA research papers, matching the scope's named fixed-rate neural codec sub-kind. Heisenbug tier fits. Evidence is memory only."
+  "why": "Named by the Basis texture tool and listed as a race example in the spec. BasisU is an abbreviation alias."
  },
- "CMPR": {
+ "RGBE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in the spec's lossless and HDR sub-kind. The spec places RGBE at race, not heisenbug."
+ },
+ "GNF": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in the spec's console and vendor sub-kind and as a race example. The bank has it at heisenbug."
+ },
+ "S3TC": {
   "member": true,
   "tier_ok": true,
-  "why": "Nintendo GameCube/Wii GX texture format name, a console vendor format in scope. It has its own block layout, so it is not a plain alias of BC1. Evidence is memory only."
- },
- "BC3": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Desktop block codec (DXT5) named in the scope spec's sub-kinds. npe tier fits."
- },
- "XMD": {
-  "member": true,
-  "tier_ok": true,
-  "why": "The scope spec's console sub-kind names 'Xbox XMD-era formats'. Deep-internals tier fits."
- },
- "DXT4": {
-  "member": false,
-  "tier_ok": true,
-  "why": "A premultiplied-alpha variant/FourCC of DXT5 (BC3), not a separate format. The scope counts formats by name, not variant. Wikipedia S3 Texture Compression covers the DXTn variants."
- },
- "ASTC": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named in the scope spec's mobile sub-kind and as an off-by-one example. 'Adaptive scalable texture compression' is its expansion, so it is an alias of this entry."
+  "why": "Wikipedia category source line names it. It is the S3 texture compression family used in the Direct3D and OpenGL S3TC extensions, and npe is plausible for a widely known name."
  },
  "S2TC": {
   "member": true,
   "tier_ok": true,
-  "why": "Listed in the Wikipedia Category:Texture compression article titles. It is an S3TC-variant name in the scope's research sub-kind, so heisenbug fits."
- },
- "RGTC": {
-  "member": false,
-  "tier_ok": true,
-  "why": "The OpenGL extension name for the BC4/BC5 pair. It is a different name for formats already in the bank, so it counts as a duplicate alias."
- },
- "ATC": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named in the scope spec's PowerVR/Adreno legacy sub-kind and as an npe example. Its listed aliases are bindings of the same format."
- },
- "RGBM": {
-  "member": true,
-  "tier_ok": true,
-  "why": "An HDR texture encoding used by engines (lightmaps) and parallel to RGBE, which the scope covers under Lossless and HDR texture formats. Evidence is memory only."
- },
- "RGBE": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named in the scope spec's HDR sub-kind and as a race example."
- },
- "GNF": {
-  "member": true,
-  "tier_ok": true,
-  "why": "PS4 console texture format, named in the scope spec's console sub-kind and as a race example."
+  "why": "Wikipedia category source line names it as a distinct S3TC-related research format. Heisenbug fits its obscurity."
  },
  "DXN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A vendor name for the two-channel BC5-style texture format, used in graphics docs and engines. Evidence is weak but the name is real. Heisenbug fits its obscurity."
+ },
+ "DXT1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The DXT1 name for BC1 is the canonical Direct3D S3TC format. Off-by-one fits. BC1 and DXT are aliases."
+ },
+ "Crunch": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in the spec's supercompression sub-kind as a library/format. The spec places Crunch at race, not heisenbug."
+ },
+ "Neural Texture Compression": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The NVIDIA neural texture compression name for fixed-rate neural texture codecs, which the spec names as a heisenbug example. NTC is an alias."
+ },
+ "BC7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The Direct3D BC7 format, named in the spec's desktop codecs and as an npe example. BPTC is an API alias."
+ },
+ "DXT3": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A named Direct3D S3TC format (BC2) in the desktop codec sub-kind. It is a well-known older name, so heisenbug is too deep. npe fits better."
+ },
+ "CMPR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named GameCube/Wii block texture format used in console emulator and tool docs. Heisenbug fits console-internals knowledge."
+ },
+ "BC6H": {
+  "member": true,
+  "tier_ok": false,
+  "why": "The HDR BPTC float format, named in the spec's desktop codecs and as a leak example. The bank has it at heisenbug."
+ },
+ "DXT5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The Direct3D DXT5 name for BC3 is a canonical S3TC format. Off-by-one fits."
+ },
+ "XMD": {
   "member": false,
   "tier_ok": true,
-  "why": "An older NVIDIA/id Tech name for the two-channel BC5 format. It names the same format as BC5, which is already in the bank, so it is a duplicate alias."
+  "why": "The spec mentions only Xbox XMD-era formats as a sub-kind. XMD is not clearly the name of a texture compression format. Evidence is only a disambiguation page, so it is unsure to exist as a texture format."
  }
 }

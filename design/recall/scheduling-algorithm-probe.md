@@ -1,79 +1,72 @@
 # Head-recall probe: scheduling-algorithm (Name a scheduling algorithm)
 
-47 of 60 real probe answers are playable (78%); 13 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+Head (common and mid): 91% playable. All depths: 53 of 58 real probe answers are playable (91%); 0 only in the Inbox; 5 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- cluster and batch: Backfilling, Tetris
-- disk and I/O: Anticipatory scheduler
-- kernel CPU: MuQSS, Credit Scheduler
-- multiprocessor and runtime: GMP scheduler, Cilk
-- packet: Virtual Clock, Self-Clocked Fair Queueing
-- proportional share: Borrowed Virtual Time
-- real-time: Pfair scheduling, Global EDF
-- textbook CPU: Least Attained Service
+- cluster and batch: Best-fit bin packing
+- kernel CPU: 4BSD scheduler, SCHED_RR
+- multiprocessor and runtime: Tokio scheduler, BEAM scheduler
 
 ## Inbox only (rejected in play until promoted)
-- Backfilling
-- GMP scheduler
-- MuQSS
-- Borrowed Virtual Time
-- Anticipatory scheduler
-- Pfair scheduling
-- Tetris
-- Cilk
-- Virtual Clock
-- Least Attained Service
-- Global EDF
-- Self-Clocked Fair Queueing
-- Credit Scheduler
 
 ## Judged
+- 4BSD scheduler (×1): **to the Inbox** as 4BSD scheduler (race): Classic FreeBSD/BSD kernel CPU scheduler, a named real-kernel scheduler in scope.
+- SCHED_RR (×1): **to the Inbox** as SCHED_RR (npe): Documented Linux real-time scheduling policy, explicitly in scope as a policy name.
+- Tokio scheduler (×1): **to the Inbox** as Tokio scheduler (leak): Work-stealing scheduler of the Tokio Rust async runtime, a named runtime scheduler.
+- BEAM scheduler (×1): **to the Inbox** as BEAM scheduler (race): Run-queue scheduler inside the Erlang/OTP BEAM VM, a named language-runtime scheduler.
+- Best-fit bin packing (×1): **to the Inbox** as Best-fit bin packing (race): Named bin-packing heuristic of the kind the scope lists for cluster placement, as in Borg.
 
 ## Covered
-- First Come First Served
-- Round Robin
-- Shortest Job First
-- Shortest Remaining Time First
-- Priority Scheduling
-- Multilevel Feedback Queue
-- Multilevel Queue Scheduling
+- First come first served
+- Shortest job first
+- Shortest remaining time first
+- Round robin
+- Priority scheduling
+- Multilevel feedback queue
+- Multilevel queue
+- Highest response ratio next
 - Completely Fair Scheduler
-- Earliest Deadline First
-- Rate-Monotonic Scheduling
+- O(1) scheduler
+- Earliest eligible virtual deadline first
+- BFS
+- MuQSS
+- ULE
+- scx_rusty
+- SCHED_FIFO
+- SCHED_OTHER
+- SCHED_IDLE
+- Earliest deadline first
+- Rate-monotonic scheduling
+- Deadline-monotonic scheduling
+- Least laxity first
+- SCHED_DEADLINE
+- Pfair scheduling
+- Lottery scheduling
+- Stride scheduling
+- Borrowed virtual time
+- Fair-share scheduling
+- Virtual clock
+- Work stealing
+- Gang scheduling
+- Go GMP scheduler
+- Cilk scheduler
 - SCAN
-- Lottery Scheduling
-- Work Stealing
-- Weighted Fair Queueing
-- Gang Scheduling
-- Shortest Seek Time First
+- C-SCAN
 - LOOK
-- C-LOOK
-- mq-deadline
-- CFQ
-- BFQ
-- noop I/O scheduler
-- Stride Scheduling
-- Deficit Round Robin
-- Hierarchical Token Bucket
+- Shortest seek time first
+- Completely Fair Queueing
+- Deadline I/O scheduler
+- Budget Fair Queueing
+- Kyber
+- Noop scheduler
+- Weighted fair queueing
+- Deficit round robin
+- Hierarchical token bucket
 - FQ-CoDel
 - CAKE
-- Fair-Share Scheduling
-- O(1) scheduler
-- ULE
-- BFS
-- SCHED_FIFO
-- SCHED_DEADLINE
-- Earliest Eligible Virtual Deadline First
-- Kyber
-- Least Laxity First
-- Constant Bandwidth Server
-- Dominant Resource Fairness
-- scx_rusty
-- scx_lavd
-- Proportional Fair Scheduling
-- Hierarchical Fair Service Curve
 - PIE
-- Start-time Fair Queueing
-- Deficit Weighted Round Robin
-- FSCAN
-- N-step SCAN
+- Priority queueing
+- Backfilling
+- Dominant resource fairness
+- Coscheduling
+- Max-min fairness

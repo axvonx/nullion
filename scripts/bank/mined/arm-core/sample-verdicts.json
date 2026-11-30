@@ -1,0 +1,102 @@
+{
+ "Cortex-M55": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as a Cortex-M core; CMSIS core_cm55 header and the ARM Cortex-M article back it. Specialist-level tier fits."
+ },
+ "ARM940T": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic ARM9 core in scope; torvalds/linux arch/arm/mm has proc-arm940. Deep-internals tier fits."
+ },
+ "Cortex-A73": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Cortex-A core in scope; arm-trusted-firmware has cortex_a73 and a Wikipedia article exists. Less known than A72/A53, so race fits better than npe."
+ },
+ "Cortex-X3": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Cortex-X performance core in scope; arm-trusted-firmware has cortex_x3 and a Wikipedia article exists. It is a known top-tier core, closer to race than heisenbug."
+ },
+ "ARM1136JF-S": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ARM11-family classic core in scope; u-boot arch/arm/cpu has arm1136. Specialist tier fits."
+ },
+ "Cortex-A15": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cortex-A application core in scope; a Wikipedia article exists and it is widely used in Exynos boards. npe fits."
+ },
+ "ARM925T": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic ARM9 core in scope; torvalds/linux arch/arm/mm has proc-arm925. Deep tier fits."
+ },
+ "Cortex-A5": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Cortex-A core in scope and listed as a race example in the spec, with a Wikipedia article. Heisenbug is too deep."
+ },
+ "Cortex-A715": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cortex-A core in scope; arm-trusted-firmware has cortex_a715 and a Wikipedia article exists. Niche, so heisenbug fits."
+ },
+ "ARM946E-S": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic ARM9 core in scope; torvalds/linux arch/arm/mm has proc-arm946. Deep tier fits."
+ },
+ "Cortex-A320": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cortex-A core in scope; arm-trusted-firmware has cortex_a320. The Wikipedia hit is the Airbus namesake, but the source line confirms the core. Niche, so heisenbug fits."
+ },
+ "SC000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ARM SecurCore core, an ARM-architecture design in scope; CMSIS Core/Include has core_sc000. Alias SecurCore SC000 is the same entry. Deep tier fits."
+ },
+ "Cortex-A53": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Core in scope; arm-trusted-firmware has cortex_a53 and a Wikipedia article exists. The spec lists it as an off-by-one example, so npe is too deep."
+ },
+ "ARM720T": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic ARM7 core in scope; u-boot arch/arm/cpu has arm720t and linux arch/arm/mm has proc-arm720. Deep tier fits."
+ },
+ "ARM3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic ARM core listed in scope; the ARM processors list backs it. Deep tier fits, like the ARM2 and ARM6 examples."
+ },
+ "Cortex-A720": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cortex-A core in scope; arm-trusted-firmware has cortex_a720 and cortex_a720ae, and a Wikipedia article exists. Alias Cortex-A720AE is the automotive variant. Niche, so heisenbug fits."
+ },
+ "Cortex-R4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cortex-R real-time core in scope; a Wikipedia article exists (CR4 disambiguation confirms the alias). CR4 is 3 characters and not a common word, so it stays. Specialist tier fits."
+ },
+ "Cortex-M7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cortex-M core in scope; CMSIS core_cm7 header and a Wikipedia article exist. Widely known among embedded developers, so npe fits."
+ },
+ "ARM740T": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic ARM7 core in scope; torvalds/linux arch/arm/mm has proc-arm740. Deep tier fits."
+ },
+ "Icestorm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple Icestorm is named in scope as a licensee custom core. The Wikipedia hit is a namesake, and no source line is given, so src is false, but the scope spec lists it. Deep tier fits."
+ }
+}

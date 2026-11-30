@@ -1,3 +1,12 @@
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py column-encoding-scheme sample  [0s, exit 0]
 column-encoding-scheme: sampled 20 of 48 unconfirmed answers -> scripts/bank/mined/column-encoding-scheme/sample.json
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py column-encoding-scheme sample  [0s, exit 0]
+column-encoding-scheme: sampled 20 of 50 unconfirmed answers -> scripts/bank/mined/column-encoding-scheme/sample.json
+
+--- haiku call, 30s, exit 0, prompt 10113 chars, stdout 4375 chars
+ngth variant used in Arrow's run-end encoded arrays and the literature; distinct from run-length (stores end indices). Heisenbug is plausible for a non-Arrow crowd."}, "Delta binary packed": {"member": true, "tier_ok": false, "why": "Spec example (Parquet DELTA_BINARY_PACKED) under delta. The alias DBP is an abbreviation, not a clash. Parquet users know this name, so heisenbug is too deep."}, "ALP": {"member": true, "tier_ok": false, "why": "Spec example (ALP, adaptive lossless floating-point) and sourced in ClickHouse's CompressionCodecALP. The spec ranks it race, not heisenbug. The alias expands the same name."}, "ORC RLE v1": {"member": false, "tier_ok": true, "why": "Version variant of the ORC RLE family, duplicating the kept ORC RLE v2 entry. Treated as a version variant under the membership rule."}, "FFOR": {"member": true, "tier_ok": true, "why": "Fused frame-of-reference scheme (FastLanes lineage), sourced in ClickHouse's FFOR codec. Niche, so heisenbug fits."}, "Chimp": {"member": true, "tier_ok": false, "why": "Named floating-point XOR scheme from the VLDB 2022 Chimp paper, in scope. The Wikipedia hit is a namesake only. The spec ranks it leak, not heisenbug."}, "double delta encoding": {"member": true, "tier_ok": false, "why": "Sourced in ClickHouse's CompressionCodecDoubleDelta; the delta-of-delta kind is distinct from delta encoding. The spec places Gorilla's timestamp delta-of-delta level at npe, and this is at least as widely known, so heisenbug is too deep."}}
+stderr: usage: 5179 in, 6720 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py column-encoding-scheme score  [0s, exit 0]
+column-encoding-scheme: precision 90% (18/20), tier ok 10/20
+

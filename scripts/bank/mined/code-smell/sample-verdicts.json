@@ -1,0 +1,102 @@
+{
+ "Oddball Solution": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named smell in the Luzkan/smells catalogue (oddball-solution), a named smell list that counts. Deep tier fits."
+ },
+ "Inner-platform Effect": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named anti-pattern in the Wikipedia Anti-patterns category. Architects know it, so a deep tier is plausible."
+ },
+ "Long Method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler Bloater, listed in the Luzkan/smells catalogue (long-method). Off-by-one tier fits; aliases are handled separately."
+ },
+ "Test Logic in Production": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named xUnit test smell from the registry (refs/xunit-test-smells.txt). It is a specialist test-smell name, so race fits better than heisenbug."
+ },
+ "Incomplete Library Class": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler Couplers smell, listed in the Luzkan/smells catalogue (incomplete-library-class). Heisenbug matches the scope examples."
+ },
+ "Reinvent the Wheel": {
+  "member": false,
+  "tier_ok": true,
+  "why": "No source line names it. The only evidence is a Wikipedia article on the general idiom, which may be a namesake, so existence as a named smell is not confirmed."
+ },
+ "Inappropriate Static": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named smell in the Luzkan/smells catalogue (inappropriate-static). Heisenbug tier is plausible."
+ },
+ "Lazy Class": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler Dispensables smell, listed in the scope examples at npe. The Luzkan lazy-element line is an alias. Tier matches."
+ },
+ "High Test Maintenance Cost": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named xUnit test smell in the registry (refs/xunit-test-smells.txt). It is specialist knowledge, so race fits better than heisenbug."
+ },
+ "Error Hiding": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named anti-pattern in the Wikipedia Anti-patterns category (Error hiding). Heisenbug is an acceptable deep tier."
+ },
+ "Uncommunicative Name": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named smell in the Luzkan/smells catalogue (uncommunicative-name). It is a distinct name from Fowler's Mysterious Name. NPE tier is plausible."
+ },
+ "Speculative Generality": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Fowler Dispensables smell, listed in the Luzkan catalogue. The scope examples place it at leak (systems/domain people), not heisenbug."
+ },
+ "Dubious Abstraction": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named smell in the Luzkan/smells catalogue (dubious-abstraction). Heisenbug tier is plausible."
+ },
+ "Conditional Complexity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named smell in the Luzkan/smells catalogue (conditional-complexity). Heisenbug tier is plausible."
+ },
+ "Spaghetti Code": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Folk smell in the Wikipedia Anti-patterns category and in scope. Nearly everyone names it, so off-by-one fits."
+ },
+ "Jaywalking": {
+  "member": false,
+  "tier_ok": true,
+  "why": "No source line names it. The only evidence is a Wikipedia article that may be a namesake, so existence as a code smell is not confirmed."
+ },
+ "Frequent Debugging": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named xUnit test smell in the registry (refs/xunit-test-smells.txt). It is specialist knowledge, so race fits better than heisenbug."
+ },
+ "Test Code Duplication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named xUnit test smell in the registry (refs/xunit-test-smells.txt), distinct from Fowler's Duplicated Code. NPE is a plausible tier."
+ },
+ "Interface Bloat": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named anti-pattern in the Wikipedia Anti-patterns category (Interface bloat). NPE tier is plausible; Fat Interface is a separate alias."
+ },
+ "Data Class": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Fowler Dispensables smell, in scope and well known. No source line was retrieved, but the name is certain. Memory leak is too deep; npe fits better."
+ }
+}

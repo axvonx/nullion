@@ -1,44 +1,29 @@
 # Head-recall probe: code-smell (Name a code smell)
 
-39 of 59 real probe answers are playable (66%); 20 only in the Inbox; 0 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+Head (common and mid): 100% playable. All depths: 51 of 56 real probe answers are playable (91%); 1 only in the Inbox; 4 new ones added to the Inbox; 2 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- Couplers: Inappropriate Intimacy
-- Dispensables: Data Class, Comments as Deodorant
-- Domain smells: Eager Test, Mystery Guest, Spaghetti Query, General Fixture, Sensitive Equality, Naive Trees, Index Shotgun, Fear of the Unknown, Ambiguous Groups, Implicit Columns, Metadata Tribbles, Jaywalking
-- Folk and anti-pattern smells: Input Kluge, Ravioli Code, Lasagna Code, Reinvent the Wheel, Hard Code, Jumble
+- Domain smells that experts name: Fear of the Unknown, Lazy Test, Indirect Testing, Fragile Fixture, Fear of Adding Checks
+- Folk and anti-pattern smells: Swiss Army Knife, Input Kludge
 
 ## Inbox only (rejected in play until promoted)
-- Data Class
-- Comments as Deodorant
-- Inappropriate Intimacy
-- Eager Test
-- Mystery Guest
-- Spaghetti Query
-- General Fixture
-- Sensitive Equality
-- Naive Trees
-- Index Shotgun
 - Fear of the Unknown
-- Ambiguous Groups
-- Implicit Columns
-- Metadata Tribbles
-- Jaywalking
-- Input Kluge
-- Ravioli Code
-- Lasagna Code
-- Reinvent the Wheel
-- Hard Code
 
 ## Judged
-- Jumble (×1): not an answer: Not a named code smell in Fowler and Beck's catalogue, the AntiPatterns books, the Wikipedia list, or common programmer usage.
+- Swiss Army Knife (×1): **to the Inbox** as Swiss Army Knife (race): A class that offers far too many unrelated interfaces, named as an anti-pattern in AntiPatterns-style lists.
+- Input Kludge (×1): not an answer: "Kludge" is a general word for a hack, not a named smell in any standard catalogue.
+- Lazy Test (×1): **to the Inbox** as Lazy Test (heisenbug): A named test smell in van Deursen et al.'s test-smell catalogue, where many tests exercise one method.
+- Indirect Testing (×1): **to the Inbox** as Indirect Testing (heisenbug): A named test smell in van Deursen et al.'s catalogue, where a test reaches the object under test only through other objects.
+- Fragile Fixture (×1): **to the Inbox** as Fragile Fixture (heisenbug): A named test smell in Meszaros's xUnit Test Patterns, where shared test setup breaks when unrelated code changes.
+- Fear of Adding Checks (×1): not an answer: I could not confirm this as a standard named smell in any catalogue or reference, so I am not certain it is a member.
 
 ## Covered
 - Long Method
-- God Class
+- Large Class
 - Long Parameter List
 - Primitive Obsession
 - Data Clumps
+- Blob
 - Switch Statements
 - Refused Bequest
 - Temporary Field
@@ -48,12 +33,16 @@
 - Parallel Inheritance Hierarchies
 - Duplicated Code
 - Dead Code
+- Comments
 - Lazy Class
+- Data Class
 - Speculative Generality
 - Feature Envy
 - Message Chains
 - Middle Man
+- Inappropriate Intimacy
 - Incomplete Library Class
+- Poltergeist
 - Spaghetti Code
 - Cargo Cult Programming
 - Copy-Paste Programming
@@ -62,14 +51,21 @@
 - Boat Anchor
 - Action at a Distance
 - Yo-yo Problem
-- Assertion Roulette
-- Conditional Test Logic
-- Obscure Test
-- Erratic Test
-- Fragile Test
-- Test Code Duplication
-- Poltergeist
+- Lasagna Code
+- Ravioli Code
 - Big Ball of Mud
-- Continuous Obsolescence
-- Anemic Domain Model
-- Inner-Platform Effect
+- Reinventing the Wheel
+- Assertion Roulette
+- Mystery Guest
+- Eager Test
+- Conditional Test Logic
+- Sensitive Equality
+- Test Code Duplication
+- General Fixture
+- Obscure Test
+- Slow Tests
+- Spaghetti Query
+- Jaywalking
+- Naive Trees
+- Index Shotgun
+- Ambiguous Groups

@@ -168,46 +168,6 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 
 In the bank file but not scored: none
 
-## Pipeline report
-
-Generated 2026-11-29 07:16 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: 49/60 real probe answers playable (82%); 0 Inbox-only, 11 added to the Inbox; misses: mysqlslap, Octane, OSU micro-benchmarks, BenchBase, Kraken, SunSpider, Dromaeo, DaCapo, Renaissance, Rodinia, Java Grande (design/recall/benchmarking-tool-probe.md): below 85%; promote the**
-
-Needs a human look:
-- scripts/bank/plans/benchmarking-tool.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (Fhourstones; hyperfine, poop, Dhrystone): the owner vets them
-- scripts/bank/obvious-draft/benchmarking-tool.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| filter kept | PASS | pass A kept 151, pass B kept 138 of 318 harvested lines |
-| obvious coverage | PASS | 38/38 obvious answers accepted |
-| head recall | FAIL | 49/60 real probe answers playable (82%); 0 Inbox-only, 11 added to the Inbox; misses: mysqlslap, Octane, OSU micro-benchmarks, BenchBase, Kraken, SunSpider, Dromaeo, DaCapo, Renaissance, Rodinia, Java Grande (design/recall/benchmarking-tool-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 162 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 8 | 8 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 23 | 23 |
-| Memory leak | 21 | 21 |
-| Race condition | 41 | 41 |
-| Heisenbug | 65 | 65 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 16.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
 ## benchmarking-tool
 _Name a benchmarking tool_
 
@@ -247,3 +207,88 @@ Bit Flip:
 | links | pending |  |
 | precision | pending |  |
 | report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 11/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-30 22:51 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/benchmarking-tool.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Fhourstones; hyperfine, poop, Dhrystone): the owner vets them
+- scripts/bank/obvious-draft/benchmarking-tool.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 151, pass B kept 138 of 318 harvested lines |
+| obvious coverage | PASS | 38/38 obvious answers accepted |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/benchmarking-tool-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 56/178 answers have an article (56 found now) (31%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 11/20 with acceptable tier |
+| answer count | PASS | 178 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 56 | 56 |
+| Memory leak | 7 | 7 |
+| Race condition | 14 | 14 |
+| Heisenbug | 97 | 97 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## benchmarking-tool
+_Name a benchmarking tool_
+
+Works on my machine:
+- [ ] hyperfine
+- [ ] poop
+- [ ] Byte Sieve
+- [ ] Dhrystone
+- [ ] Whetstone
+- [ ] Livermore loops
+- [ ] other: 
+
+Bit Flip:
+- [ ] Fhourstones
+- [ ] Livermore loops
+- [ ] Rugg/Feldman benchmarks
+- [ ] Khornerstone
+- [ ] Byte Sieve
+- [ ] Creative Computing Benchmark
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 59 |
+| harvest | done | 6 |
+| filter | done | 140 |
+| compare | done | 0 |
+| escalate | done | 49 |
+| merge | done | 9 |
+| aliases | done | 19 |
+| recall | done | 0 |
+| links | done | 0 |
+| precision | done | 21 |
+| search | done | 0 |
+| report | running |  |

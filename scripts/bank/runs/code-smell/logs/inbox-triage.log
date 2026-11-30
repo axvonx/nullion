@@ -1,0 +1,22 @@
+--- sonnet call, 7s, exit 0, prompt 6613 chars, stdout 1941 chars
+agmented structure."},
+{"n":5,"v":"accept","why":"Lasagna code is a folk term for over-layered code, named alongside spaghetti."},
+{"n":6,"v":"accept","why":"Spaghetti Query is a named SQL antipattern from Karwin's SQL Antipatterns."},
+{"n":7,"v":"accept","why":"Comments as Deodorant is a listed Fowler smell."},
+{"n":8,"v":"accept","why":"Eager Test is a named test smell from van Deursen and Meszaros."},
+{"n":9,"v":"accept","why":"Mystery Guest is a standard test smell."},
+{"n":10,"v":"accept","why":"General Fixture is a named test smell from van Deursen et al."},
+{"n":11,"v":"accept","why":"Sensitive Equality is a named test smell from van Deursen et al."},
+{"n":12,"v":"accept","why":"Naive Trees is a chapter antipattern in Karwin's SQL Antipatterns."},
+{"n":13,"v":"accept","why":"Index Shotgun is a named antipattern in Karwin's SQL Antipatterns."},
+{"n":14,"v":"unsure","why":"Fear of the Unknown is not clearly a standard code smell; the owner should check."},
+{"n":15,"v":"accept","why":"Ambiguous Groups is a named antipattern in Karwin's SQL Antipatterns."},
+{"n":16,"v":"accept","why":"Implicit Columns is a named antipattern in Karwin's SQL Antipatterns."},
+{"n":17,"v":"accept","why":"Metadata Tribbles is a named antipattern in Karwin's SQL Antipatterns."},
+{"n":18,"v":"accept","why":"Jaywalking is a named antipattern in Karwin's SQL Antipatterns."},
+{"n":19,"v":"unsure","why":"Input kluge is on the Wikipedia anti-pattern list, but it's obscure and not clearly a smell."}
+]}
+stderr: usage: 3820 in, 910 out
+--- haiku call, 20s, exit 0, prompt 7878 chars, stdout 2298 chars
+ the database-smell domain the scope allows. Specialist-level, so race tier fits. Kept from memory."}, "Eager Test": {"member": true, "tier_ok": false, "why": "Named test smell from the Deursen et al. test-smell catalogue and xUnit Test Patterns, explicitly in scope. Testing specialists know it, so heisenbug is too deep; race or leak fits better."}, "Mystery Guest": {"member": true, "tier_ok": false, "why": "Named test smell from Meszaros's xUnit Test Patterns, in scope. Known to testing specialists, not deep internals, so heisenbug is too deep. The Wikipedia hit is a namesake only."}, "Sensitive Equality": {"member": true, "tier_ok": true, "why": "Named test smell in Meszaros's xUnit Test Patterns (tests depending on toString/equality output). Obscure, so heisenbug tier fits. Kept from memory."}, "Index Shotgun": {"member": true, "tier_ok": true, "why": "Named SQL anti-pattern from Karwin's SQL Antipatterns, a database smell in scope. Obscure, so heisenbug tier is plausible. Kept from memory."}, "Implicit Columns": {"member": true, "tier_ok": false, "why": "Named SQL anti-pattern from Karwin's SQL Antipatterns (INSERT/SELECT without explicit column lists), in scope. The concept is familiar to SQL users, so heisenbug is too deep; race or leak fits better."}, "Jaywalking": {"member": true, "tier_ok": true, "why": "Named SQL anti-pattern from Karwin's SQL Antipatterns (comma-join style), in scope. Obscure, so heisenbug tier is plausible. The Wikipedia hit is a namesake only."}}
+stderr: usage: 4292 in, 4468 out

@@ -1,24 +1,32 @@
 {
- "wiki": [
-  "Category:Personal computers",
-  "Category:Personal computing",
-  "Category:Handheld personal computers"
+ "sparse": [
+  {
+   "repo": "torvalds/linux",
+   "dir": "linux-credits",
+   "paths": [
+    "CREDITS"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/linux-credits",
+   "file": "CREDITS",
+   "regex": "^N: (.+)$"
+  }
  ],
  "covers": {
   "computer scientists and mathematicians": [
-   "Category:Personal computing"
+   "src/linux-credits"
   ],
   "hardware and chip engineers": [
-   "Category:Personal computers"
+   "src/linux-credits"
   ],
   "software developers and engineers": [
-   "Category:Personal computing",
-   "Category:Handheld personal computers"
+   "src/linux-credits"
   ],
   "technology executives and founders": [
-   "Category:Personal computers",
-   "Category:Dell personal computers",
-   "Category:HP personal computers"
+   "src/linux-credits"
   ]
  }
 }

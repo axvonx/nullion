@@ -38,3 +38,12 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 texture-compression-format: precision 85% (17/20), tier ok 17/20
 texture-compression-format: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format sample  [0s, exit 0]
+texture-compression-format: sampled 20 of 36 unconfirmed answers -> scripts/bank/mined/texture-compression-format/sample.json
+
+--- haiku call, 31s, exit 0, prompt 10253 chars, stdout 3652 chars
+1 and DXT are aliases."}, "Crunch": {"member": true, "tier_ok": false, "why": "Named in the spec's supercompression sub-kind as a library/format. The spec places Crunch at race, not heisenbug."}, "Neural Texture Compression": {"member": true, "tier_ok": true, "why": "The NVIDIA neural texture compression name for fixed-rate neural texture codecs, which the spec names as a heisenbug example. NTC is an alias."}, "BC7": {"member": true, "tier_ok": true, "why": "The Direct3D BC7 format, named in the spec's desktop codecs and as an npe example. BPTC is an API alias."}, "DXT3": {"member": true, "tier_ok": false, "why": "A named Direct3D S3TC format (BC2) in the desktop codec sub-kind. It is a well-known older name, so heisenbug is too deep. npe fits better."}, "CMPR": {"member": true, "tier_ok": true, "why": "A named GameCube/Wii block texture format used in console emulator and tool docs. Heisenbug fits console-internals knowledge."}, "BC6H": {"member": true, "tier_ok": false, "why": "The HDR BPTC float format, named in the spec's desktop codecs and as a leak example. The bank has it at heisenbug."}, "DXT5": {"member": true, "tier_ok": true, "why": "The Direct3D DXT5 name for BC3 is a canonical S3TC format. Off-by-one fits."}, "XMD": {"member": false, "tier_ok": true, "why": "The spec mentions only Xbox XMD-era formats as a sub-kind. XMD is not clearly the name of a texture compression format. Evidence is only a disambiguation page, so it is unsure to exist as a texture format."}}
+stderr: usage: 5298 in, 7068 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format score  [0s, exit 0]
+texture-compression-format: precision 95% (19/20), tier ok 9/20
+

@@ -1,63 +1,53 @@
 # Source audit: scheduling-algorithm (Name a scheduling algorithm)
 
-Status draft, 100 tiered answers, scope spec: yes.
+Status draft, 127 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## real-time · ~10 in bank · 8 verified missing
+## kernel CPU · ~10 in bank · 2 verified missing
 
-Missing: Pfair, PD2 scheduling, Constant bandwidth server, Sporadic server, Deferrable server, Polling server, Earliest deadline zero laxity, Slack stealing
+Missing: 4BSD scheduler, SCHED_RR
 
-- ✓ wiki `Category:Real-time computing`: 152 entries, 5 already in the bank, 147 new. New: 4690 Operating System, AQuoSA, Apache Mynewt, Arthur Pollen, Asymmetric follow, Atom, Averest, BeRTOS, BlackBerry 10, BlackBerry Tablet OS
-- ~ github `torvalds/linux kernel/sched`: 41 entries, 0 already in the bank, 41 new (shares almost nothing with the bank: probably not a list of this category). New: autogroup, autogroup, build policy, build utility, clock, completion, core, core sched, cpuacct, cpudeadline
-
-## multiprocessor and runtime · ~5 in bank · 8 verified missing
-
-Missing: Global earliest deadline first, Partitioned earliest deadline first, Longest processing time first, Affinity scheduling, Work sharing, Help-first scheduling, Work-first scheduling, Greedy list scheduling
-
-- ~ github `golang/go src/runtime`: 817 entries, 0 already in the bank, 817 new (shares almost nothing with the bank: probably not a list of this category). New: HACKING, mkmalloc, abi test, alg, align runtime test, align test, arena, arena test, asan, asan
-- ~ local `kernel/linux-src/kernel/sched`: 32 entries, 0 already in the bank, 32 new (shares almost nothing with the bank: probably not a list of this category). New: rq offsets, cputime, core sched, stop task, deadline, cpudeadline, autogroup, topology, ext, syscalls
-
-## kernel CPU · ~26 in bank · 7 verified missing
-
-Missing: SCHED_BATCH, SCHED_RR, Staircase deadline scheduler, PDS-mq, Solaris Time-Sharing scheduler, Solaris Fair Share Scheduler, Zircon fair scheduler
-
-- ~ local `kernel/linux-src/kernel/sched`: 32 entries, 0 already in the bank, 32 new (shares almost nothing with the bank: probably not a list of this category). New: rq offsets, cputime, core sched, stop task, deadline, cpudeadline, autogroup, topology, ext, syscalls
+- ~ local `kernel/linux-src/kernel/sched`: 32 entries, 0 already in the bank, 32 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: rq offsets, cputime, core sched, stop task, deadline, cpudeadline, autogroup, topology, ext, syscalls
 - ✗ local `src/freebsd/sys/kern`: no such path under ~/nullion-corpora
-- ~ github `torvalds/linux kernel/sched`: 41 entries, 0 already in the bank, 41 new (shares almost nothing with the bank: probably not a list of this category). New: autogroup, autogroup, build policy, build utility, clock, completion, core, core sched, cpuacct, cpudeadline
+- ✓ github `sched-ext/scx scheds/rust`: 11 entries, 11 already in the bank, 0 new, 127% of it already in the tiers
 
-## packet · ~32 in bank · 7 verified missing
+## multiprocessor and runtime · ~4 in bank · 2 verified missing
 
-Missing: Low latency queueing, Class-based weighted fair queueing, Weighted random early detection, Modified deficit round robin, Strict priority queueing, Blue, Adaptive random early detection
+Missing: Tokio scheduler, BEAM scheduler
 
-- ✓ local `kernel/linux-src/net/sched`: 81 entries, 27 already in the bank, 54 new. New: plug, cls basic, act mirred, act tunnel key, cls fw, act pedit, act ctinfo, act ife, act api, em cmp
-- ✓ wiki `Category:Network scheduling algorithms`: 26 entries, 18 already in the bank, 8 new. New: Active queue management, Delay gradient congestion control, Exponential backoff, Generic cell rate algorithm, Maximum throughput scheduling, Network scheduler, Statistical time division multiplexing, Traffic shaping
-- ✓ local `refs/wikipedia-lists/Network_scheduler.json`: a file (20080 bytes) naming 1 of the missing (Blue): needs an extract regex to harvest
+- ~ github `golang/go src/runtime`: 792 entries, 0 already in the bank, 792 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: HACKING, abi test, alg, align runtime test, align test, arena, arena test, asan, asan0, asan amd64
+- ~ github `tokio-rs/tokio tokio/src/runtime`: 14 entries, 0 already in the bank, 14 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: builder, config, context, driver, dump, handle, id, jspi, mod, park
+- ✓ wiki `Category:Scheduling algorithms`: 101 entries, 60 already in the bank, 41 new, 55% of it already in the tiers. New: Active queue management, Activity selection problem, Aging, Critical path method, Delay gradient congestion control, Directed acyclic graph, Dynamic priority scheduling, Event chain diagram, Event chain methodology, Exponential backoff
 
-## disk and I/O · ~13 in bank · 5 verified missing
+## cluster and batch · ~4 in bank · 1 verified missing
 
-Missing: Shortest access time first, Shortest positioning time first, Rotational position optimization, VSCAN, mq-deadline scheduler
+Missing: Best-fit bin packing
 
-- ✓ wiki `Category:Disk scheduling algorithms`: 9 entries, 9 already in the bank, 0 new
-- ✓ local `kernel/linux-src/block`: 61 entries, 4 already in the bank, 57 new. New: disk events, t10 pi, crypto fallback, merge, ioprio, crypto profile, map, wbt, error injection, ioprio
-- ✓ local `refs/wikipedia-lists/I_O_scheduling.json`: a file (5613 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ~ github `SchedMD/slurm src/plugins/sched/backfill`: 4 entries, 0 already in the bank, 4 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Makefile, backfill, backfill wrapper, oracle
+- ✓ wiki `Category:Scheduling algorithms`: 101 entries, 60 already in the bank, 41 new, 55% of it already in the tiers. New: Active queue management, Activity selection problem, Aging, Critical path method, Delay gradient congestion control, Directed acyclic graph, Dynamic priority scheduling, Event chain diagram, Event chain methodology, Exponential backoff
 
-## textbook CPU · ~11 in bank · 4 verified missing
+## textbook CPU · ~8 in bank · 0 verified missing
 
-Missing: Longest remaining time first, Preemptive priority scheduling, Non-preemptive priority scheduling, Shortest elapsed time first
+- ✓ wiki `Category:Scheduling algorithms`: 101 entries, 60 already in the bank, 41 new, 55% of it already in the tiers. New: Active queue management, Activity selection problem, Aging, Critical path method, Delay gradient congestion control, Directed acyclic graph, Dynamic priority scheduling, Event chain diagram, Event chain methodology, Exponential backoff
+- ✓ local `refs/wikipedia-lists/Scheduling_(computing).links.txt`: 337 entries, 37 already in the bank, 300 new, 11% of it already in the tiers. New: Network scheduler, Windows Task Scheduler, Scheduling, I/O scheduling, Job scheduler, Work conserving scheduler, Linux kernel, 3, API, Abraham Silberschatz
 
-- ✓ wiki `Category:Scheduling algorithms`: 101 entries, 60 already in the bank, 41 new. New: Active queue management, Activity selection problem, Aging, Critical path method, Delay gradient congestion control, Directed acyclic graph, Dynamic priority scheduling, Event chain diagram, Event chain methodology, Exponential backoff
-- ✓ local `refs/wikipedia-lists/Scheduling_(computing).json`: a file (52931 bytes) naming 0 of the missing: needs an extract regex to harvest
+## real-time · ~6 in bank · 0 verified missing
 
-## proportional share · ~7 in bank · 4 verified missing
+- ~ wiki `Category:Real-time computing`: 152 entries, 5 already in the bank, 147 new, 3% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: 4690 Operating System, AQuoSA, Apache Mynewt, Arthur Pollen, Asymmetric follow, Atom, Averest, BeRTOS, BlackBerry 10, BlackBerry Tablet OS
+- ~ local `kernel/linux-src/kernel/sched`: 32 entries, 0 already in the bank, 32 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: rq offsets, cputime, core sched, stop task, deadline, cpudeadline, autogroup, topology, ext, syscalls
 
-Missing: Start-time fair queueing, Surplus fair scheduling, Fair share scheduler, Virtual-time round robin
+## proportional share · ~5 in bank · 0 verified missing
 
-- ✓ wiki `Category:Scheduling algorithms`: 101 entries, 60 already in the bank, 41 new. New: Active queue management, Activity selection problem, Aging, Critical path method, Delay gradient congestion control, Directed acyclic graph, Dynamic priority scheduling, Event chain diagram, Event chain methodology, Exponential backoff
-- ✗ local `src/freebsd/sys/kern`: no such path under ~/nullion-corpora
+- ✓ wiki `Category:Scheduling algorithms`: 101 entries, 60 already in the bank, 41 new, 55% of it already in the tiers. New: Active queue management, Activity selection problem, Aging, Critical path method, Delay gradient congestion control, Directed acyclic graph, Dynamic priority scheduling, Event chain diagram, Event chain methodology, Exponential backoff
+- ~ local `kernel/linux-src/kernel/sched`: 32 entries, 0 already in the bank, 32 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: rq offsets, cputime, core sched, stop task, deadline, cpudeadline, autogroup, topology, ext, syscalls
 
-## cluster and batch · ~1 in bank · 4 verified missing
+## disk and I/O · ~9 in bank · 0 verified missing
 
-Missing: EASY backfilling, Conservative backfilling, Hadoop Fair Scheduler, Hadoop Capacity Scheduler
+- ✓ wiki `Category:Disk scheduling algorithms`: 9 entries, 9 already in the bank, 0 new, 100% of it already in the tiers
+- ✓ local `kernel/linux-src/block`: 61 entries, 4 already in the bank, 57 new, 7% of it already in the tiers. New: disk events, t10 pi, crypto fallback, merge, ioprio, crypto profile, map, wbt, error injection, ioprio
+- ✓ local `refs/wikipedia-lists/I_O_scheduling.links.txt`: 26 entries, 9 already in the bank, 17 new, 35% of it already in the tiers. New: Scheduling, Process management, Access Time, Disk head, Disk seek, Hard disk drive, ISBN, Input/output, LIFO, Linux kernel
 
-- ~ github `SchedMD/slurm src/plugins/sched/backfill`: 7 entries, 0 already in the bank, 7 new (shares almost nothing with the bank: probably not a list of this category). New: Makefile, Makefile, backfill, backfill, backfill wrapper, oracle, oracle
-- ~ github `apache/hadoop hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-resourcemanager/src/main/java/org/apache/hadoop/yarn/server/resourcemanager/scheduler/fair`: 30 entries, 0 already in the bank, 30 new (shares almost nothing with the bank: probably not a list of this category). New: AllocationConfiguration, AllocationConfigurationException, AllocationFileLoaderService, ConfigurableResource, FSAppAttempt, FSContext, FSLeafQueue, FSOpDurations, FSParentQueue, FSPreemptionThread
+## packet · ~7 in bank · 0 verified missing
+
+- ✓ local `kernel/linux-src/net/sched`: 81 entries, 27 already in the bank, 54 new, 54% of it already in the tiers. New: plug, cls basic, act mirred, act tunnel key, cls fw, act pedit, act ctinfo, act ife, act api, em cmp
+- ✓ local `refs/wikipedia-lists/Network_scheduler.links.txt`: 228 entries, 15 already in the bank, 213 new, 7% of it already in the tiers. New: Scheduling, ACM Computing Classification System, Active queue management, Algorithm, Algorithm design, Algorithmic efficiency, Analysis of algorithms, Application security, Arbiter, Artificial intelligence

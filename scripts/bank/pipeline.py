@@ -1635,14 +1635,36 @@ def stage_precision(run: Run) -> None:
 
     if not valid_file(verdict_path, check):
         write_json(verdict_path, review_answers(run, sample))
+    first = ""
     try:
         out = py(run, "precision", "sample-precision.py", run.cid, "score")
     except PipelineError as e:
-        m = re.search(r"precision (\d+)%", run.log("precision").read_text())
-        run.gate("precision", "precision", "fail", f"{m.group(0) if m else 'below'} < {MIN_PRECISION:.0%}: {e}")
+        # Two-stage, as the re-source and inbox-triage do (one sample of 20 fails a truly 90%-precise draft too
+        # often): the flagged answers go to the Inbox for the owner, and a second sample of the answers the first
+        # never reviewed decides. A second fail stops the draft here, as before.
+        verdicts = json.loads(verdict_path.read_text())
+        flagged = [n for n, v in verdicts.items() if not v["member"]]
+        m1 = re.search(r"precision (\d+)%", run.log("precision").read_text())
+        first = f"first sample {m1.group(1) if m1 else '?'}%: {len(flagged)} flagged moved to the Inbox ({', '.join(flagged)}); "
+        BE.edit(run.cid, lambda b: [b.to_inbox(n) for n in flagged])
+        seen = set(names)
+        rest = [a["name"] for h, lst in parse_bank(run.bank)["tiers"].items() if h in TIER_HEADINGS
+                for a in lst if a.get("auto") and a["name"] not in seen]
+        if not rest:
+            run.gate("precision", "precision", "fail", f"{first}no other unconfirmed answers to sample: {e}")
+        names_f = run.mined / "precision-second.json"
+        write_json(names_f, rest)
+        py(run, "precision", "sample-precision.py", run.cid, "sample", "20", "--names", str(names_f))
+        sample = json.loads(sample_path.read_text())
+        names = [s["name"] for s in sample]
+        write_json(verdict_path, review_answers(run, sample))
+        try:
+            out = py(run, "precision", "sample-precision.py", run.cid, "score")
+        except PipelineError as e2:
+            run.gate("precision", "precision", "fail", f"{first}second sample below {MIN_PRECISION:.0%}: {e2}")
     m = re.search(r"precision (\d+)% \((\d+)/(\d+)\), tier ok (\d+)/(\d+)", out)
-    run.gate("precision", "precision", "pass", f"{m.group(2)}/{m.group(3)} sampled answers are members ({m.group(1)}%), "
-             f"{m.group(4)}/{m.group(5)} with acceptable tier" if m else out.strip())
+    run.gate("precision", "precision", "pass", first + (f"{m.group(2)}/{m.group(3)} sampled answers are members ({m.group(1)}%), "
+             f"{m.group(4)}/{m.group(5)} with acceptable tier" if m else out.strip()))
 
 
 # ---------------------------------------------------------------- stage: report

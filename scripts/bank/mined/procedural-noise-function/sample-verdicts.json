@@ -1,0 +1,102 @@
+{
+ "ping-pong noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "PINGPONG is a named fractal type in the FastNoise Lite registry, a named fractal variant within scope. Obscure enough for heisenbug."
+ },
+ "OpenSimplex2S": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published smooth variant of OpenSimplex2 (source line in FastNoise Lite registry). Deeper than OpenSimplex2, so heisenbug fits."
+ },
+ "Blender Original": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Blender's own named noise basis (source line in blender-noise.txt), a system's named implementation of a gradient noise. Specialist-level knowledge."
+ },
+ "billow noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named fractal variant; libnoise ships a billow module (source line). Deep internals knowledge."
+ },
+ "Simplex noise": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Simplex noise is a named gradient noise (Wikipedia category and article). Scope examples place it in off-by-one, not npe."
+ },
+ "Value noise": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named value noise family (source lines and Wikipedia). Scope examples place it in off-by-one, not npe. The alias 'value' is a common English word and should be dropped."
+ },
+ "cellular noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cellular noise family (FastNoise CELLULAR, Blender Cell Noise, Wikipedia). Many people know it by its Worley association, so npe fits."
+ },
+ "Spot noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Van Wijk's 1991 spot noise texture synthesis is a named noise-like sparse-convolution technique in graphics. No source line, but it is well documented from memory. Specialist tier."
+ },
+ "fBm": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named fractal sum technique (FBM in FastNoise Lite, fBM in Blender). Scope examples place it in off-by-one, not npe."
+ },
+ "Wavelet noise": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Cook and DeRose wavelet noise (Wikipedia category and article). Scope examples place it in npe, not heisenbug."
+ },
+ "Weierstrass–Mandelbrot function": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Noise (graphics) and used as a fractal noise technique in terrain generation. Deep tier fits."
+ },
+ "ridged multifractal": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named ridged multifractal noise (libnoise ridgedmulti, FastNoise RIDGED). Scope examples place it in leak, not heisenbug."
+ },
+ "Diamond-square algorithm": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named terrain-generation noise algorithm (Wikipedia category and article). Widely taught to game programmers, so npe fits better than heisenbug."
+ },
+ "Sparse convolution noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sub-kind of sparse-convolution noise in the scope spec, which Gabor and wavelet noise belong to. Specialist tier fits."
+ },
+ "OpenSimplex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kurt Spencer's original OpenSimplex noise (Wikipedia category and article). Distinct from OpenSimplex2, and npe fits."
+ },
+ "Multifractal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Blender's Multifractal and Hybrid Multifractal noise types (source lines in blender-noise.txt). Named fractal variant, deep tier fits."
+ },
+ "OpenSimplex2": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named OpenSimplex2 gradient noise (FastNoise Lite registry). Scope examples place it in npe, not heisenbug."
+ },
+ "Flow noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Perlin and Neyret 2001 flow noise is a named gradient-based noise listed in scope. Memory-leak tier matches the scope's leak example."
+ },
+ "Worley noise": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named cellular noise (Steven Worley; Wikipedia and voronoi module in libnoise). Scope examples place it in off-by-one, not npe."
+ },
+ "Voronoise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Inigo Quilez's named Voronoi and value noise blend, a known shader technique. No source line, but it is well documented from memory. Heisenbug fits."
+ }
+}

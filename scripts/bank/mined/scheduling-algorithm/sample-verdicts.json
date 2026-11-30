@@ -2,101 +2,101 @@
  "Highest response ratio next": {
   "member": true,
   "tier_ok": true,
-  "why": "Named textbook CPU policy; Wikipedia Category:Scheduling algorithms lists it. Null pointer exception is a fair tier for a textbook algorithm."
+  "why": "Named textbook CPU policy (HRRN); source line in Wikipedia Scheduling algorithms category and scheduling registry."
  },
- "scx_cake": {
+ "Credit-based fair queuing": {
   "member": true,
   "tier_ok": true,
-  "why": "Named sched_ext scheduler; sched-ext/scx/scheds/rust directory name. Deep kernel-internals tier fits."
+  "why": "Named network packet scheduler; source lines in Wikipedia Scheduling algorithms category and Network scheduler registry."
  },
- "Stack resource policy": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Named real-time protocol in Wikipedia Category:Real-time computing. It is known to real-time specialists, which matches race condition more than heisenbug."
- },
- "scx_cpu0": {
+ "Enhanced Transmission Selection": {
   "member": true,
   "tier_ok": true,
-  "why": "Named sched_ext example scheduler; torvalds/linux/tools/sched_ext file name. Heisenbug fits."
+  "why": "Named IEEE 802.1Qaz packet scheduler; sch_ets in torvalds/linux net/sched and Wikipedia category line. ETS and sch_ets are aliases."
+ },
+ "Generalized foreground-background": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named scheduling algorithm; source lines in Wikipedia category and scheduling registry."
+ },
+ "Borrowed virtual time": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named proportional-share algorithm (Duda and Cheriton). No batch source line; kept from knowledge, and the spec lists it as an example. BVT is an alias."
+ },
+ "multiq": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Linux multiqueue qdisc; sch_multiq in torvalds/linux net/sched. sch_multiq is an alias."
  },
  "FQ-CoDel": {
   "member": true,
-  "tier_ok": false,
-  "why": "Named packet scheduler; sch_fq_codel in net/sched and FQ-CoDel in Network_scheduler list. It is mainly networking-specialist knowledge, closer to race condition than heisenbug."
+  "tier_ok": true,
+  "why": "Named packet scheduler listed in packet sub-kind; sch_fq_codel in net/sched and FQ-CoDel in network scheduler registry."
  },
- "scx_p2dq": {
+ "Earliest TxTime First": {
   "member": true,
   "tier_ok": true,
-  "why": "Named sched_ext scheduler; sched-ext/scx/scheds/rust directory name. Heisenbug fits."
+  "why": "Named Linux qdisc for TSN transmit-time scheduling; sch_etf in torvalds/linux net/sched. ETF and sch_etf are aliases."
  },
  "Proportional share scheduling": {
   "member": true,
   "tier_ok": false,
-  "why": "Named fair-share policy family; Wikipedia Category:Scheduling algorithms lists it. It is a common OS term, far too easy for heisenbug."
+  "why": "Named fair-share policy class with Wikipedia category lines. Textbook-level concept (taught in OS courses), so heisenbug overstates its depth."
  },
- "scx_cosmos": {
+ "Hierarchical fair-service curve": {
   "member": true,
   "tier_ok": true,
-  "why": "Named sched_ext scheduler; sched-ext/scx/scheds/rust directory name. Heisenbug fits."
+  "why": "Named Linux qdisc and algorithm; sch_hfsc in net/sched and Wikipedia category line. HFSC is an alias."
  },
- "Quick Fair Queueing": {
+ "FSCAN": {
   "member": true,
   "tier_ok": true,
-  "why": "Named packet scheduler; sch_qfq in torvalds/linux/net/sched. Specialist depth fits heisenbug."
+  "why": "Named disk-arm scheduling variant; source lines in both Wikipedia scheduling and disk scheduling categories."
  },
  "Multilevel feedback queue": {
   "member": true,
   "tier_ok": true,
-  "why": "Named textbook CPU policy; Wikipedia category and Scheduling_(computing) list. Matches the npe example tier."
+  "why": "Named textbook CPU policy; matches the spec's npe example. Source lines in Wikipedia category and scheduling registry. MLFQ is an alias."
  },
- "scx_layered": {
+ "Tetris": {
   "member": true,
   "tier_ok": true,
-  "why": "Named sched_ext scheduler; sched-ext/scx/scheds/rust directory name. Race condition is acceptable for a specialist scheduler."
+  "why": "Named multi-resource cluster packing scheduler (Grandl et al., SIGCOMM 2014). No batch source line; kept from knowledge. Tetris scheduler is an alias."
  },
  "Completely fair queueing": {
   "member": true,
   "tier_ok": false,
-  "why": "Named Linux disk I/O scheduler (CFQ); Wikipedia disk and general scheduling categories. The scope's examples place CFQ at leak, not heisenbug."
+  "why": "Named Linux I/O scheduler; source lines in both Wikipedia categories. Spec places CFQ at leak, so heisenbug is too deep. CFQ and completely fair queuing are aliases."
  },
- "Class-based queueing": {
+ "Pinwheel scheduling": {
   "member": true,
-  "tier_ok": false,
-  "why": "Named network queueing discipline; Wikipedia category and Network_scheduler list. Known mainly to networking specialists, which points to race condition rather than heisenbug."
+  "tier_ok": true,
+  "why": "Named real-time scheduling problem and algorithm; source line in Wikipedia Scheduling algorithms category."
  },
  "LOOK": {
   "member": true,
-  "tier_ok": false,
-  "why": "Named disk-arm scheduler; Wikipedia Category:Disk scheduling algorithms lists LOOK algorithm. It is taught alongside SCAN, which the scope places at leak, so leak fits better than npe."
+  "tier_ok": true,
+  "why": "Named disk-arm algorithm listed in the disk scheduling category; textbook-level, so NPE is plausible. LOOK algorithm and LOOK scheduling are aliases."
  },
  "Credit-based shaper": {
   "member": true,
   "tier_ok": true,
-  "why": "Named network shaper/scheduler; sch_cbs in torvalds/linux/net/sched. Specialist (TSN) depth fits heisenbug."
+  "why": "Named IEEE 802.1Qav packet shaper/scheduler; sch_cbs in torvalds/linux net/sched. CBS and sch_cbs are aliases."
  },
  "Shortest remaining time first": {
   "member": true,
   "tier_ok": true,
-  "why": "Named textbook CPU policy; Wikipedia category and Scheduling_(computing) list. Matches the npe example tier."
+  "why": "Named textbook CPU policy (preemptive SJF); matches spec's npe example. Source lines in Wikipedia category and scheduling registry."
  },
  "Completely Fair Scheduler": {
   "member": true,
   "tier_ok": true,
-  "why": "Named Linux kernel CPU scheduler; Scheduling_(computing) list and Wikipedia article. Matches the npe example tier."
+  "why": "Named Linux kernel CPU scheduler; matches spec's npe example. Scheduling registry line. CFS is an alias."
  },
  "Shortest job first": {
   "member": true,
-  "tier_ok": false,
-  "why": "Named textbook CPU policy; Wikipedia category and Scheduling_(computing) list. The scope places SJF at off-by-one, so the npe tier is too deep."
- },
- "Round robin": {
-  "member": true,
   "tier_ok": true,
-  "why": "Named textbook CPU policy; Wikipedia Category:Scheduling algorithms lists Round-robin scheduling. Off-by-one matches the scope example."
- },
- "FQ-PIE": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named packet queueing discipline; sch_fq_pie in torvalds/linux/net/sched. Heisenbug fits."
+  "why": "Named textbook CPU policy; source lines in Wikipedia category and scheduling registry. SJF and SJN are aliases."
  }
 }

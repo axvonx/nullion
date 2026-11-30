@@ -1,0 +1,115 @@
+[
+ {
+  "name": "Oddball Solution",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Inner-platform Effect",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Long Method",
+  "aliases": [
+   "long function",
+   "giant method"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Test Logic in Production",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Incomplete Library Class",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Reinvent the Wheel",
+  "aliases": [
+   "Reinventing the Wheel"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Inappropriate Static",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lazy Class",
+  "aliases": [
+   "lazy element"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "High Test Maintenance Cost",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Error Hiding",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Uncommunicative Name",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Speculative Generality",
+  "aliases": [
+   "speculative generality smell"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dubious Abstraction",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Conditional Complexity",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Spaghetti Code",
+  "aliases": [
+   "spaghetti"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Jaywalking",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Frequent Debugging",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Test Code Duplication",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Interface Bloat",
+  "aliases": [
+   "Fat Interface"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Data Class",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

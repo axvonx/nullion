@@ -43,11 +43,53 @@
    "seconds": 0,
    "finished": "2026-11-29T16:28:25+00:00"
   },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:51:10+00:00",
+   "seconds": 13,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:23+00:00"
+  },
   "recall": {
-   "status": "failed",
-   "started": "2026-11-29T16:33:20+00:00",
+   "status": "done",
+   "started": "2026-11-30T22:51:32+00:00",
    "seconds": 0,
-   "error": "GATE FAILED: head recall: 17/23 real probe answers playable (74%); 6 Inbox-only, 0 added to the Inbox; misses: Domain warping, Spot noise, Sparse convolution noise, Curl noise, Flow noise, Heterogeneous multifractal (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:32+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:51:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:32+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:51:32+00:00",
+   "seconds": 27,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:51:59+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:51:59+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:52:00+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:52:00+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "cf8bec8+dirty",
+   "finished": "2026-11-30T22:52:00+00:00"
   }
  },
  "gates": {
@@ -57,14 +99,24 @@
    "detail": "pass A kept 6, pass B kept 7 of 95 harvested lines"
   },
   "obvious coverage": {
-   "stage": "obvious",
+   "stage": "recall",
    "level": "pass",
    "detail": "6/6 obvious answers accepted"
   },
   "head recall": {
    "stage": "recall",
-   "level": "fail",
-   "detail": "17/23 real probe answers playable (74%); 6 Inbox-only, 0 added to the Inbox; misses: Domain warping, Spot noise, Sparse convolution noise, Curl noise, Flow noise, Heterogeneous multifractal (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "level": "pass",
+   "detail": "head 22/22 common and mid probe answers playable (100%); all depths 23/23 (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/procedural-noise-function-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "16/35 answers have an article (0 found now) (46%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 12/20 with acceptable tier"
   }
  },
  "warnings": [
@@ -95,11 +147,12 @@
  },
  "merge": "19 tiered answers, 26 in the Inbox",
  "obvious_origin": "existing",
- "obvious": "procedural-noise-function: 0 aliases, 1 new answers, 1 promoted from the Inbox",
+ "obvious": "procedural-noise-function: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "recall": {
-  "playable": 17,
+  "head_share": 1.0,
+  "playable": 23,
   "real": 23,
-  "inbox_only": 6,
+  "inbox_only": 0,
   "added": 0,
   "not_members": 0,
   "report": "design/recall/procedural-noise-function-probe.md"
@@ -107,13 +160,11 @@
  "dupes": [
   "procedural-noise-function: 'OpenSimplex2S' duplicates 'OpenSimplex2'"
  ],
- "links": [
-  "19/44 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia disambiguation': 1}",
-  "4 links on other hosts left out → design/links/review.txt"
- ],
+ "links": "16/35 answers have an article (0 found now)",
  "report": "bank/reports/procedural-noise-function.md",
  "inbox_dropped": [
   "Ashima simplex noise (suggested: race)"
- ]
+ ],
+ "aliases": "1 categories: 1 entries got aliases, 0 proposals",
+ "search": "procedural-noise-function: 35 answers, 0 asked, 0 stale dropped"
 }

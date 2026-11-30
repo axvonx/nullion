@@ -1,0 +1,19 @@
+[scheduling-algorithm] plan: done (skipped)
+[scheduling-algorithm] harvest: done (skipped)
+[scheduling-algorithm] filter: done (skipped)
+[scheduling-algorithm] compare: done (skipped)
+[scheduling-algorithm] escalate: done (skipped)
+[scheduling-algorithm] merge: done (skipped)
+[scheduling-algorithm] aliases: done (skipped)
+[scheduling-algorithm] recall: running...
+[scheduling-algorithm] recall: done in 165s
+[scheduling-algorithm] links: running...
+[scheduling-algorithm] links: done in 0s
+[scheduling-algorithm] precision: running...
+[scheduling-algorithm] precision: done in 19s
+[scheduling-algorithm] search: running...
+[scheduling-algorithm] search: done in 0s
+[scheduling-algorithm] report: running...
+[scheduling-algorithm] report: done in 0s
+[scheduling-algorithm] COMPLETE (still status: draft). Report: bank/reports/scheduling-algorithm.md
+[scheduling-algorithm] NEEDS A LOOK: scripts/bank/plans/scheduling-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)

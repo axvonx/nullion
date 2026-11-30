@@ -175,15 +175,50 @@ Bit Flip:
 | precision | failed | 31 |
 | report | pending |  |
 
+## texture-compression-format
+_Name a texture compression format_
+
+Works on my machine:
+- [ ] PVRTC
+- [ ] S3TC
+- [ ] ETC1
+- [ ] Basis Universal
+- [ ] 3Dc
+- [ ] other: 
+
+Bit Flip:
+- [ ] 3Dc
+- [ ] FXT1
+- [ ] S2TC
+- [ ] ATC
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 28 |
+| harvest | done | 2 |
+| filter | done | 23 |
+| compare | done | 0 |
+| escalate | done | 6 |
+| merge | done | 4 |
+| obvious | done | 10 |
+| recall | done | 17 |
+| dupes | done | 0 |
+| links | done | 12 |
+| precision | failed | 35 |
+| report | pending |  |
+
 ## Precision sample
 
-17/20 sampled answers are members (85%); 17/20 also have an acceptable tier. Not members: DXT4 (A premultiplied-alpha variant/FourCC of DXT5 (BC3), not a separate format. The scope counts formats by name, not variant. Wikipedia S3 Texture Compression covers the DXTn variants.), RGTC (The OpenGL extension name for the BC4/BC5 pair. It is a different name for formats already in the bank, so it counts as a duplicate alias.), DXN (An older NVIDIA/id Tech name for the two-channel BC5 format. It names the same format as BC5, which is already in the bank, so it is a duplicate alias.).
+19/20 sampled answers are members (95%); 9/20 also have an acceptable tier. Not members: XMD (The spec mentions only Xbox XMD-era formats as a sub-kind. XMD is not clearly the name of a texture compression format. Evidence is only a disambiguation page, so it is unsure to exist as a texture format.).
 
 ## Pipeline report
 
-Generated 2026-11-29 16:34 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format` exited 1: texture-compression-format: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-30 22:51 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/texture-compression-format.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -199,20 +234,20 @@ Needs a human look:
 | head recall | PASS | 41/47 real probe answers playable (87%); 0 Inbox-only, 6 added to the Inbox; misses: DXT5nm, Block linear, RDO formats, Swizzled texture layout, EAC RG11, DXT5 YCoCg (design/recall/texture-compression-format-probe.md) |
 | duplicates | WARN | 1 likely duplicate pairs: 'ETC1S' duplicates 'ETC1' |
 | link coverage | PASS | 20/40 answers have a verified link (50%); prompt link yes |
-| precision | FAIL | precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format` exited 1: texture-compression-format: below 90%; fix the source plan or the filter before approving |
+| precision | PASS | 19/20 sampled answers are members (95%), 9/20 with acceptable tier |
 | answer count | WARN | 37 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 3 | 3 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 6 | 6 |
-| Memory leak | 5 | 5 |
-| Race condition | 11 | 11 |
-| Heisenbug | 8 | 8 |
+| Off-by-one | 2 | 2 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 5 | 5 |
+| Memory leak | 1 | 1 |
+| Race condition | 2 | 2 |
+| Heisenbug | 26 | 26 |
 | Bit Flip | 1 | 0 |
 
 Inbox (never accepted in play): 9.
@@ -252,9 +287,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 6 |
 | merge | done | 4 |
-| obvious | done | 10 |
+| aliases | done | 18 |
 | recall | done | 17 |
-| dupes | done | 0 |
 | links | done | 12 |
-| precision | failed | 35 |
-| report | pending |  |
+| precision | done | 31 |
+| search | done | 0 |
+| report | running |  |

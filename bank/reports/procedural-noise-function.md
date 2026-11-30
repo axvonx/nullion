@@ -78,44 +78,6 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
-## Pipeline report
-
-Generated 2026-11-29 16:33 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: 17/23 real probe answers playable (74%); 6 Inbox-only, 0 added to the Inbox; misses: Domain warping, Spot noise, Sparse convolution noise, Curl noise, Flow noise, Heterogeneous multifractal (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lin**
-
-Needs a human look:
-- scripts/bank/plans/procedural-noise-function.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| filter kept | PASS | pass A kept 6, pass B kept 7 of 95 harvested lines |
-| obvious coverage | PASS | 6/6 obvious answers accepted |
-| head recall | FAIL | 17/23 real probe answers playable (74%); 6 Inbox-only, 0 added to the Inbox; misses: Domain warping, Spot noise, Sparse convolution noise, Curl noise, Flow noise, Heterogeneous multifractal (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | WARN | 23 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 1 | 1 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 5 | 5 |
-| Memory leak | 0 | 0 |
-| Race condition | 0 | 0 |
-| Heisenbug | 13 | 13 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 31.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
 ## procedural-noise-function
 _Name a procedural noise function_
 
@@ -143,3 +105,84 @@ Bit Flip:
 | links | pending |  |
 | precision | pending |  |
 | report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 22:51 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Wavelet turbulence (Wavelet turbulence (Kim et al. 2008) is a fluid-simulation detail-synthesis method that uses wavelet noise. It is not itself a noise function, so it is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (12): domain warping, Flow noise, Gaussian random field, Sparse convolution noise, Perlin-Worley noise, Lévy noise, Fourier-synthesis noise, curl noise, Spot noise, Heterogeneous multifractal, Voronoise, Phasor noise.
+- Folded into an existing answer as an alias (7): Worley noise (F1) -> Worley noise, Worley noise (F2) -> Worley noise, Worley noise (F2-F1) -> Worley noise, Cellular texture basis -> Worley noise, Permutation-table hash noise -> Perlin noise, Perlin permutation-table noise -> Perlin noise, Simplex noise 4D -> Simplex noise.
+- Rejected to design/inbox-rejected/procedural-noise-function.md: 0.
+- Left for you in the Inbox: 12 (10 unsure, 2 titles to name, 0 clash with a tiered name).
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 12/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-30 22:52 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/procedural-noise-function.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 6, pass B kept 7 of 95 harvested lines |
+| obvious coverage | PASS | 6/6 obvious answers accepted |
+| head recall | PASS | head 22/22 common and mid probe answers playable (100%); all depths 23/23 (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/procedural-noise-function-probe.md) |
+| link coverage | PASS | 16/35 answers have an article (0 found now) (46%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 12/20 with acceptable tier |
+| answer count | WARN | 35 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 1 | 1 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 8 | 8 |
+| Memory leak | 2 | 2 |
+| Race condition | 4 | 4 |
+| Heisenbug | 19 | 19 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 12.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## procedural-noise-function
+_Name a procedural noise function_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 14 |
+| harvest | done | 1 |
+| filter | done | 41 |
+| compare | done | 0 |
+| escalate | done | 10 |
+| merge | done | 1 |
+| aliases | done | 13 |
+| recall | done | 0 |
+| links | done | 0 |
+| precision | done | 27 |
+| search | done | 0 |
+| report | running |  |

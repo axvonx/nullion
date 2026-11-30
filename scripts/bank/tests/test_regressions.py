@@ -339,6 +339,37 @@ class Pins(unittest.TestCase):
             self.run_pins(bad)
 
 
+class PipelinePrecision(unittest.TestCase):
+    def test_two_stage_gate_moves_flagged_and_resamples(self):  # one sample of 20 failed a 90%-precise draft too often
+        calls = {"score": 0}
+
+        def fake_py(run, stage, script, cid, *args):
+            sample_f = run.mined / "sample.json"
+            if args[0] == "sample":
+                pool = json.loads(pathlib.Path(args[args.index("--names") + 1]).read_text()) if "--names" in args else ["Swift"]
+                sample_f.write_text(json.dumps([{"name": n, "aliases": [], "tier": "Off-by-one"} for n in pool]))
+                return ""
+            calls["score"] += 1
+            v = json.loads((run.mined / "sample-verdicts.json").read_text())
+            members = sum(x["member"] for x in v.values())
+            if members / len(v) < P.MIN_PRECISION:
+                run.log("precision").write_text(f"precision {round(100 * members / len(v))}%")
+                raise P.PipelineError("below")
+            return f"precision 100% ({members}/{len(v)}), tier ok {members}/{len(v)}"
+
+        def fake_review(run, sample, *a):
+            return {x["name"]: {"member": x["name"] != "Swift", "tier_ok": True, "why": "w"} for x in sample}
+        with Sandbox() as sb, mock.patch.object(P, "py", fake_py), mock.patch.object(P, "review_answers", fake_review):
+            (sb.root / "mined" / "thing").mkdir(parents=True)
+            run = P.Run("thing")
+            run.save()
+            P.stage_precision(run)
+            self.assertIn("- Swift (suggested: off-by-one)", sb.bank.read_text())  # the flagged one went to the Inbox
+            self.assertEqual(calls["score"], 2)
+            self.assertEqual(run.state["gates"]["precision"]["level"], "pass")
+            self.assertIn("first sample 0%", run.state["gates"]["precision"]["detail"])
+
+
 class JevSlots(unittest.TestCase):
     def test_slots_cap_requests_across_processes(self):  # 25 parallel builds x 8 workers was ~200 Jev requests
         SN = load("samename_t", "scripts/bank/samename.py")

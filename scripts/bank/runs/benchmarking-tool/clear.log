@@ -1,0 +1,22 @@
+[benchmarking-tool] plan: done (skipped)
+[benchmarking-tool] harvest: done (skipped)
+[benchmarking-tool] filter: done (skipped)
+[benchmarking-tool] compare: done (skipped)
+[benchmarking-tool] escalate: done (skipped)
+[benchmarking-tool] merge: done (skipped)
+[benchmarking-tool] aliases: running...
+[benchmarking-tool] aliases: done in 19s
+[benchmarking-tool] recall: done (skipped)
+[benchmarking-tool] links: running...
+[benchmarking-tool] links: done in 0s
+[benchmarking-tool] precision: running...
+[benchmarking-tool] precision: done in 21s
+[benchmarking-tool] search: running...
+[benchmarking-tool] search: done in 0s
+[benchmarking-tool] report: running...
+[benchmarking-tool] report: done in 0s
+[benchmarking-tool] COMPLETE (still status: draft). Report: bank/reports/benchmarking-tool.md
+[benchmarking-tool] NEEDS A LOOK: link coverage: 56/178 answers have an article (56 found now) (31%); score.py looks up the rest itself
+[benchmarking-tool] NEEDS A LOOK: scripts/bank/plans/benchmarking-tool.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[benchmarking-tool] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Fhourstones; hyperfine, poop, Dhrystone): the owner vets them
+[benchmarking-tool] NEEDS A LOOK: scripts/bank/obvious-draft/benchmarking-tool.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

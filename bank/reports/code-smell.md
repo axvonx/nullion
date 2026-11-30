@@ -113,44 +113,6 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
-## Pipeline report
-
-Generated 2026-11-29 16:05 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: 39/59 real probe answers playable (66%); 20 Inbox-only, 0 added to the Inbox; misses: Data Class, Comments as Deodorant, Inappropriate Intimacy, Eager Test, Mystery Guest, Spaghetti Query, General Fixture, Sensitive Equality, Naive Trees, Index Shotgun, Fear of the Unknown,**
-
-Needs a human look:
-- scripts/bank/plans/code-smell.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| filter kept | PASS | pass A kept 30, pass B kept 38 of 106 harvested lines |
-| obvious coverage | PASS | 15/15 obvious answers accepted |
-| head recall | FAIL | 39/59 real probe answers playable (66%); 20 Inbox-only, 0 added to the Inbox; misses: Data Class, Comments as Deodorant, Inappropriate Intimacy, Eager Test, Mystery Guest, Spaghetti Query, General Fixture, Sensitive Equality, Naive Trees, Index Shotgun, Fear of the Unknown, Ambiguous Groups ... (design/recall/code-smell-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 91 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 3 | 3 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 16 | 16 |
-| Memory leak | 12 | 12 |
-| Race condition | 17 | 17 |
-| Heisenbug | 39 | 39 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 20.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
 ## code-smell
 _Name a code smell_
 
@@ -178,3 +140,86 @@ Bit Flip:
 | links | pending |  |
 | precision | pending |  |
 | report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 22:51 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Reinvent the Wheel, Hard Code, Data Class, Inappropriate Intimacy, Ravioli Code, Lasagna Code, Spaghetti Query, Comments as Deodorant, Eager Test, Mystery Guest, General Fixture, Sensitive Equality, Naive Trees, Index Shotgun, Ambiguous Groups, Implicit Columns, Metadata Tribbles, Jaywalking.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/code-smell.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 13/20 also have an acceptable tier. Not members: Reinvent the Wheel (No source line names it. The only evidence is a Wikipedia article on the general idiom, which may be a namesake, so existence as a named smell is not confirmed.), Jaywalking (No source line names it. The only evidence is a Wikipedia article that may be a namesake, so existence as a code smell is not confirmed.).
+
+## Pipeline report
+
+Generated 2026-11-30 22:54 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/code-smell.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 30, pass B kept 38 of 106 harvested lines |
+| obvious coverage | PASS | 15/15 obvious answers accepted |
+| head recall | PASS | head 36/36 common and mid probe answers playable (100%); all depths 51/56 (91%); 1 Inbox-only, 4 added to the Inbox; misses: Fear of the Unknown, Swiss Army Knife, Lazy Test, Indirect Testing, Fragile Fixture (design/recall/code-smell-probe.md) |
+| link coverage | WARN | 20/109 answers have an article (0 found now) (18%); score.py looks up the rest itself |
+| precision | PASS | 18/20 sampled answers are members (90%), 13/20 with acceptable tier |
+| answer count | PASS | 109 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 11 | 11 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 29 | 29 |
+| Memory leak | 4 | 4 |
+| Race condition | 1 | 1 |
+| Heisenbug | 62 | 62 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 6.
+
+Source gaps (report only, adopting a source is the owner's call): 7 listed answers the bank lacks; 13 proposed sources exist (design/source-audit/code-smell.md).
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## code-smell
+_Name a code smell_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 14 |
+| harvest | done | 1 |
+| filter | done | 48 |
+| compare | done | 0 |
+| escalate | done | 24 |
+| merge | done | 2 |
+| aliases | done | 18 |
+| recall | done | 121 |
+| links | done | 0 |
+| precision | done | 29 |
+| search | done | 0 |
+| report | running |  |

@@ -8,20 +8,35 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "scx_cake",
+  "name": "Credit-based fair queuing",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Stack resource policy",
+  "name": "Enhanced Transmission Selection",
   "aliases": [
-   "SRP"
+   "ETS",
+   "sch_ets"
   ],
   "tier": "Heisenbug"
  },
  {
-  "name": "scx_cpu0",
+  "name": "Generalized foreground-background",
   "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Borrowed virtual time",
+  "aliases": [
+   "BVT"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "multiq",
+  "aliases": [
+   "sch_multiq"
+  ],
   "tier": "Heisenbug"
  },
  {
@@ -32,8 +47,11 @@
   "tier": "Heisenbug"
  },
  {
-  "name": "scx_p2dq",
-  "aliases": [],
+  "name": "Earliest TxTime First",
+  "aliases": [
+   "ETF",
+   "sch_etf"
+  ],
   "tier": "Heisenbug"
  },
  {
@@ -45,16 +63,15 @@
   "tier": "Heisenbug"
  },
  {
-  "name": "scx_cosmos",
-  "aliases": [],
+  "name": "Hierarchical fair-service curve",
+  "aliases": [
+   "HFSC"
+  ],
   "tier": "Heisenbug"
  },
  {
-  "name": "Quick Fair Queueing",
-  "aliases": [
-   "QFQ",
-   "sch_qfq"
-  ],
+  "name": "FSCAN",
+  "aliases": [],
   "tier": "Heisenbug"
  },
  {
@@ -65,9 +82,11 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "scx_layered",
-  "aliases": [],
-  "tier": "Race condition"
+  "name": "Tetris",
+  "aliases": [
+   "Tetris scheduler"
+  ],
+  "tier": "Memory leak"
  },
  {
   "name": "Completely fair queueing",
@@ -78,10 +97,8 @@
   "tier": "Heisenbug"
  },
  {
-  "name": "Class-based queueing",
-  "aliases": [
-   "CBQ"
-  ],
+  "name": "Pinwheel scheduling",
+  "aliases": [],
   "tier": "Heisenbug"
  },
  {
@@ -127,21 +144,5 @@
    "SJN"
   ],
   "tier": "Null pointer exception"
- },
- {
-  "name": "Round robin",
-  "aliases": [
-   "Round-robin scheduling",
-   "RR scheduling",
-   "round-robin scheduler"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "FQ-PIE",
-  "aliases": [
-   "sch_fq_pie"
-  ],
-  "tier": "Heisenbug"
  }
 ]

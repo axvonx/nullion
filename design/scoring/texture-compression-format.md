@@ -22,7 +22,7 @@ S3TC 2.8 [0c 0q 0f 0s], BC3 2.4 [0c 0q 0f 0s], BC7 2.3 [0c 0q 0f 0s], ETC1 2.3 [
 
 ## Memory leak (1)
 
-PVRTC 1.8 [0c 50q 0f 0s]
+PVRTC 1.8 [76c 50q 0f 0s]
 
 ## Race condition (2)
 
