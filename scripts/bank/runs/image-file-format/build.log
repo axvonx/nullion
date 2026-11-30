@@ -1,0 +1,81 @@
+drafted scripts/bank/scopes/image-file-format.md (LLM draft: the owner vetoes)
+
+== pipeline image-file-format: scripts/bank/pipeline.py image-file-format
+[image-file-format] plan: running...
+[image-file-format] plan: done in 17s
+[image-file-format] harvest: running...
+[image-file-format] harvest: done in 19s
+[image-file-format] filter: running...
+  image-file-format: batch-00.b: 63 kept
+  image-file-format: batch-00.a: 68 kept
+[image-file-format] filter: done in 64s
+[image-file-format] compare: running...
+[image-file-format] compare: done in 0s
+[image-file-format] escalate: running...
+[image-file-format] escalate: done in 41s
+[image-file-format] merge: running...
+[image-file-format] merge: done in 11s
+[image-file-format] aliases: running...
+[image-file-format] aliases: done in 20s
+[image-file-format] recall: running...
+[image-file-format] recall: done in 57s
+[image-file-format] links: running...
+[image-file-format] links: done in 0s
+[image-file-format] precision: running...
+[image-file-format] precision: done in 17s
+[image-file-format] search: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py image-file-format` exited 1: ld
+    counts, total = attribute(p, cid)
+                    ~~~~~~~~~^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 480, in attribute
+    found.update(sources_of_heading(h))
+                 ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 308, in sources_of_heading
+    raise SourceError(f"unknown GitHub source {m.group(1)!r} (heading {h!r}): add it to REPOS in source-names.py")
+SourceError: unknown GitHub source 'ImageMagick/ImageMagick' (heading 'ImageMagick/ImageMagick/coders (file names)'): add it to REPOS in source-names.py
+!! image-file-format: search failed (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py image-file-format` exited 1: ld
+    counts, total = attribute); rerunning once as is
+
+== pipeline image-file-format (retry): scripts/bank/pipeline.py image-file-format
+[image-file-format] plan: done (skipped)
+[image-file-format] harvest: done (skipped)
+[image-file-format] filter: done (skipped)
+[image-file-format] compare: done (skipped)
+[image-file-format] escalate: done (skipped)
+[image-file-format] merge: done (skipped)
+[image-file-format] aliases: done (skipped)
+[image-file-format] recall: done (skipped)
+[image-file-format] links: done (skipped)
+[image-file-format] precision: done (skipped)
+[image-file-format] search: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py image-file-format` exited 1: ld
+    counts, total = attribute(p, cid)
+                    ~~~~~~~~~^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 480, in attribute
+    found.update(sources_of_heading(h))
+                 ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 308, in sources_of_heading
+    raise SourceError(f"unknown GitHub source {m.group(1)!r} (heading {h!r}): add it to REPOS in source-names.py")
+SourceError: unknown GitHub source 'ImageMagick/ImageMagick' (heading 'ImageMagick/ImageMagick/coders (file names)'): add it to REPOS in source-names.py
+
+== pipeline image-file-format: scripts/bank/pipeline.py image-file-format
+[image-file-format] plan: done (skipped)
+[image-file-format] harvest: done (skipped)
+[image-file-format] filter: done (skipped)
+[image-file-format] compare: done (skipped)
+[image-file-format] escalate: done (skipped)
+[image-file-format] merge: done (skipped)
+[image-file-format] aliases: done (skipped)
+[image-file-format] recall: done (skipped)
+[image-file-format] links: done (skipped)
+[image-file-format] precision: done (skipped)
+[image-file-format] search: running...
+[image-file-format] search: done in 0s
+[image-file-format] report: running...
+[image-file-format] report: done in 0s
+[image-file-format] COMPLETE (still status: draft). Report: bank/reports/image-file-format.md
+[image-file-format] NEEDS A LOOK: scripts/bank/plans/image-file-format.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[image-file-format] NEEDS A LOOK: Bit Flip / Works on my machine are PRELIMINARY (Farbfeld; XBM): the owner confirms or swaps them (reasons and contenders in the report)
+[image-file-format] NEEDS A LOOK: scripts/bank/obvious-draft/image-file-format.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

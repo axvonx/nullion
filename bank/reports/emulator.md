@@ -1,0 +1,228 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: emulator.
+
+## emulator
+
+75 candidates; 61 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| ares ⚠ counts said off-by-one | 109 | 9 | 2753 | 1.00 | race | judge (override) | race | — |
+| QEMU | 19 | 11 | 25 | 1.00 | off-by-one | counts | off-by-one | — |
+| Fuse | 2 | 1 | 56 | 0.81 | npe | counts | leak | — |
+| Gens | 3 | 1 | 5 | 0.67 | leak | judge | leak | — |
+| Fellow | 0 | 1 | 3 | 0.42 | heisenbug | judge | heisenbug | — |
+| VICE ⚠ counts said leak | 1 | 0 | 11 | 0.41 | heisenbug | judge (override) | heisenbug | — |
+| Hercules | 0 | 2 | 0 | 0.40 | npe | judge | npe | — |
+| MAME | 0 | 1 | 0 | 0.25 | off-by-one | judge | off-by-one | — |
+| Cemu | 0 | 1 | 0 | 0.25 | leak | judge | leak | — |
+| Bochs | 0 | 1 | 0 | 0.25 | heisenbug | judge | heisenbug | — |
+| Xemu | 0 | 1 | 0 | 0.25 | leak | judge | leak | — |
+| Stella | 0 | 0 | 3 | 0.17 | npe | judge | npe | — |
+| Virtual PC | 1 | 0 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| UAE | 0 | 0 | 1 | 0.09 | npe | judge | npe | — |
+| FinalBurn Neo ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Mednafen ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DOSBox ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Basilisk II ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Hatari ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PCem ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| 86Box ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dolphin ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| bsnes ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Snes9x ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PCSX2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| RPCS3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Mupen64Plus ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Ryujinx ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yuzu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nestopia ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Citra ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| ZSNES ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| PPSSPP ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Project64 ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| PearPC | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Multi Emulator Super System ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SoftPC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Atari800 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Caprice32 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FCEUX ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| mGBA ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| VisualBoyAdvance ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Flycast ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DeSmuME ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| melonDS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ShadPS4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Virtual Jaguar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yabause ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SIMH ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Mini vMac ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DOSEMU ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| RealPC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| JPC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bleem! ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| EPSXe ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Connectix Virtual Game Station ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NESticle ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| UltraHLE | 0 | 0 | 0 | 0.00 | womm | pin | npe | — |
+| Project Unreality ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PCSX-Reloaded ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Wzonka-Lad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Frodo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SimCoupe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Free42 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xtrs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| x48 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| quasi88 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| XRoar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| gnuboy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SameBoy ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tuxnes ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DGen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SMS Plus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| openMSX ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mac286 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): VICE (counts said leak, now heisenbug), ares (counts said off-by-one, now race)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## emulator
+_Name an emulator_
+
+Works on my machine:
+- [ ] Bochs
+- [ ] Hercules
+- [ ] Mednafen
+- [ ] PCem
+- [ ] other: 
+
+Bit Flip:
+- [ ] Wzonka-Lad
+- [ ] Mini vMac
+- [ ] Project Unreality
+- [ ] PearPC
+- [ ] SoftPC
+- [ ] Mac286
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 15 |
+| harvest | done | 4 |
+| filter | done | 44 |
+| compare | done | 0 |
+| escalate | done | 32 |
+| merge | done | 12 |
+| aliases | done | 31 |
+| recall | failed | 87 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: Mupen64 (Short form of Mupen64Plus, which is already a kept entry. The only evidence names Mupen64Plus, so this is an abbreviation and duplicate. Its tier also conflicts with Mupen64Plus at NPE.).
+
+## Pipeline report
+
+Generated 2026-11-30 22:11 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/emulator.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (PearPC; UltraHLE): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 73, pass B kept 38 of 982 harvested lines |
+| obvious coverage | PASS | 23/23 obvious answers accepted |
+| head recall | PASS | 53/59 real probe answers playable (90%); 6 Inbox-only, 0 added to the Inbox; misses: SheepShaver, Xenia, Kega Fusion, Mesen, Cxbx-Reloaded, Vita3K (design/recall/emulator-probe.md) |
+| link coverage | PASS | 48/83 answers have an article (48 found now) (58%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 83 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 5 | 5 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 13 | 13 |
+| Memory leak | 18 | 18 |
+| Race condition | 12 | 12 |
+| Heisenbug | 33 | 33 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 7.
+
+Source gaps (report only, adopting a source is the owner's call): 6 listed answers the bank lacks; 8 proposed sources exist (design/source-audit/emulator.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: PearPC**: A real PowerPC emulator for x86 PCs that ran Mac OS on hardware it never supported, and almost nobody reaches for it.
+- **Works on my machine: UltraHLE**: The 1999 N64 emulator that used high-level emulation and got shut down by Nintendo's lawsuit threat, a cult story people still retell.
+
+Contenders:
+
+- Bit Flip: Mini vMac: A tiny, real Macintosh Plus-era emulator, but a bit better known than PearPC.
+- Bit Flip: Project Unreality: A real, obscure Mac emulator with a short history that few people would name.
+- Bit Flip: SoftPC: Insignia's early DOS-on-Unix emulator, real and historical, but too recognisable for a bit flip.
+- Works on my machine: Bleem!: The PlayStation emulator whose name and lawsuit with Sony became a famous retold story, a strong alternative to UltraHLE.
+- Works on my machine: Connectix Virtual Game Station: A PlayStation emulator for Mac that Sony sued into a famous legal saga, a good cult-story runner-up.
+- Works on my machine: Bochs: A well-known x86 emulator and a classic heisenbug example, but more of a developer's pick than a show-off reach.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## emulator
+_Name an emulator_
+
+Works on my machine:
+- [ ] Bochs
+- [ ] Hercules
+- [ ] Mednafen
+- [ ] PCem
+- [ ] other: 
+
+Bit Flip:
+- [ ] Wzonka-Lad
+- [ ] Mini vMac
+- [ ] Project Unreality
+- [ ] PearPC
+- [ ] SoftPC
+- [ ] Mac286
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 15 |
+| harvest | done | 4 |
+| filter | done | 44 |
+| compare | done | 0 |
+| escalate | done | 32 |
+| merge | done | 12 |
+| aliases | done | 31 |
+| recall | done | 1 |
+| links | done | 0 |
+| precision | done | 18 |
+| search | done | 8 |
+| report | running |  |

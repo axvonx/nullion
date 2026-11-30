@@ -1,0 +1,1618 @@
+{
+ "social-network": [
+  {
+   "name": "Facebook",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Badoo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BeReal",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Odnoklassniki",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "VK",
+   "aliases": [
+    "VKontakte",
+    "VK (service)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Viadeo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XING",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Plaxo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ryze",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dodgeball",
+   "aliases": [
+    "Dodgeball (service)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Brightkite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Loopt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gowalla",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ResearchGate",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Academia.edu",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Yubo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Threads",
+   "aliases": [
+    "Threads (social network)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Clubhouse",
+   "aliases": [
+    "Clubhouse (app)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hornet",
+   "aliases": [
+    "Hornet (app)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Spaces",
+   "aliases": [
+    "Spaces (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eva",
+   "aliases": [
+    "Eva (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hive Social",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dopplr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Doximity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mobli",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Myartspace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NSosyal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Naymz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lego Life",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Koo",
+   "aliases": [
+    "Koo (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Roposo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ShareChat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xiaohongshu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shapr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Twine",
+   "aliases": [
+    "Twine (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WhosHere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whrrl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wall.fm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zorpia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vero",
+   "aliases": [
+    "Vero (app)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Misskey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lapse",
+   "aliases": [
+    "Lapse (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plazes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "GyPSii",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GuySpy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bondee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jiepang",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Front Porch Forum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X",
+   "aliases": [
+    "Twitter"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LinkedIn",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Weibo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bebo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hi5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google+",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mastodon",
+   "aliases": [
+    "Mastodon (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bluesky",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flickr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vine",
+   "aliases": [
+    "Vine (service)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Last.fm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LunarStorm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SixDegrees",
+   "aliases": [
+    "SixDegrees.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hyves",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ameba",
+   "aliases": [
+    "Ameba (website)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloob",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diaspora",
+   "aliases": [
+    "Diaspora (social network)"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Friendica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ello",
+   "aliases": [
+    "Ello (social network)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gab",
+   "aliases": [
+    "Gab (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Truth Social",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Parler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Imeem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jaiku",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pownce",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multiply",
+   "aliases": [
+    "Multiply (website)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xanga",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Netlog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Nettby",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonico.com",
+   "aliases": [
+    "Sonico"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gaia Online",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pheed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eons.com",
+   "aliases": [
+    "Eons"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sevenload",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goodreads",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Peach",
+   "aliases": [
+    "Peach (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wretch",
+   "aliases": [
+    "Wretch (website)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TikTok",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lasso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Fling",
+   "aliases": [
+    "Fling (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gaydar",
+   "aliases": [
+    "Gaydar (website)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nattr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Scruff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RallyPoint",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ReverbNation",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Viva Engage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WhoSay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wanelo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Movim",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BeBee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amino",
+   "aliases": [
+    "Amino (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hoplr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sober Grid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gbanga",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ellevate Network",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AfterCollege",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Swarm",
+   "aliases": [
+    "Swarm (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blendr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moment.me",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pump.io",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Moltbook",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Slowly",
+   "aliases": [
+    "Slowly (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spoonr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Sumazi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Untappd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vostu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diaryland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Friends Reunited",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gree",
+   "aliases": [
+    "Gree (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Path",
+   "aliases": [
+    "Path (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tencent Weibo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FriendFeed",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Skyrock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StudiVZ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ask.fm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Taringa!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Habbo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Letterboxd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spoutible",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ibibo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rate Your Music",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qeep",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gettr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConnectU",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fanfou",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Musical.ly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keek",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anobii",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Baidu Space",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Faves.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Dubsmash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Pebble",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Whisper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Whyville",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Wimkin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "WeeWorld",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hello",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Blued",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cara",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kuaishou",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Triller",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mugshot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Diary",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xfire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mixx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Newsvine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpaceHey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grono.net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaneva",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gather.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fotolog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qaiku",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Piczo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MovieStarPlanet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Stardoll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Goodwall",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sermo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AngelList",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SkillPages",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Myngle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Essembly",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "VK",
+    "b": "Vine",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Spaces",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Eva",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Koo",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Twine",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Lapse",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Mastodon",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Diaspora",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Ello",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Gab",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Peach",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Fling",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Gree",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Threads",
+    "b": "Path",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Eva",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Koo",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Twine",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Lapse",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Mastodon",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Diaspora",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Ello",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Gab",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Peach",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Fling",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Gree",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spaces",
+    "b": "Path",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Koo",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Twine",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Lapse",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Mastodon",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Diaspora",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Ello",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Gab",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Peach",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Fling",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Ellevate Network",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Gree",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eva",
+    "b": "Path",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Twine",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Lapse",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Mastodon",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Diaspora",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Ello",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Gab",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Peach",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Fling",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Gree",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Koo",
+    "b": "Path",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Twine",
+    "b": "Lapse",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Twine",
+    "b": "Mastodon",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Twine",
+    "b": "Diaspora",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Twine",
+    "b": "Ello",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Twine",
+    "b": "Gab",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Twine",
+    "b": "Peach",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Twine",
+    "b": "Fling",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Twine",
+    "b": "Gree",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Twine",
+    "b": "Path",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapse",
+    "b": "Mastodon",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapse",
+    "b": "Diaspora",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapse",
+    "b": "Ello",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapse",
+    "b": "Gab",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapse",
+    "b": "Peach",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapse",
+    "b": "Fling",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapse",
+    "b": "Gree",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapse",
+    "b": "Path",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Weibo",
+    "b": "Tencent Weibo",
+    "score": 1.63,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mastodon",
+    "b": "Diaspora",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mastodon",
+    "b": "Ello",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mastodon",
+    "b": "Gab",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mastodon",
+    "b": "Peach",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mastodon",
+    "b": "Fling",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mastodon",
+    "b": "Gree",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mastodon",
+    "b": "Path",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Diaspora",
+    "b": "Ello",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Diaspora",
+    "b": "Gab",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Diaspora",
+    "b": "Peach",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Diaspora",
+    "b": "Fling",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Diaspora",
+    "b": "Gree",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Diaspora",
+    "b": "Path",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ello",
+    "b": "Gab",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ello",
+    "b": "Peach",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ello",
+    "b": "Fling",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ello",
+    "b": "Gree",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ello",
+    "b": "Path",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gab",
+    "b": "Peach",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gab",
+    "b": "Fling",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gab",
+    "b": "Gree",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gab",
+    "b": "Path",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Peach",
+    "b": "Fling",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Peach",
+    "b": "Gree",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Peach",
+    "b": "Path",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fling",
+    "b": "Gree",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fling",
+    "b": "Path",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gree",
+    "b": "Path",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "social-network": [
+   "social network",
+   "social networking"
+  ]
+ }
+}

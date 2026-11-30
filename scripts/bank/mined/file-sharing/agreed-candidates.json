@@ -1,0 +1,210 @@
+{
+ "file-sharing": [
+  {
+   "name": "Napster",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OpenNap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hotline",
+   "aliases": [
+    "Hotline Communications"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Direct Connect",
+   "aliases": [
+    "Direct Connect (protocol)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DC++",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gnutella",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Gnutella2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gtk-gnutella",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GiFT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GnucDNA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foxy",
+   "aliases": [
+    "Foxy (P2P)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FastTrack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eDonkey",
+   "aliases": [
+    "EDonkey network"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Kad",
+   "aliases": [
+    "Kad network"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Freenet",
+   "aliases": [
+    "Hyphanet"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GNUnet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RetroShare",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WASTE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Winny",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shareaza",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Soribada",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Perfect Dark",
+   "aliases": [
+    "Perfect Dark (P2P)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "StealthNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StegoShare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitblinder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Osiris",
+   "aliases": [
+    "Osiris (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BitTorrent",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Transmission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qBittorrent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Deluge",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rtorrent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ktorrent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ctorrent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tribler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebTorrent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "aMule",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wirehog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turtle F2F",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

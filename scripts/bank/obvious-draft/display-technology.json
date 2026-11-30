@@ -1,0 +1,155 @@
+[
+ {
+  "name": "OLED",
+  "aliases": [
+   "Organic LED",
+   "organic light-emitting diode",
+   "OLED display"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AMOLED",
+  "aliases": [
+   "Active-matrix OLED",
+   "active matrix OLED"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "QD-OLED",
+  "aliases": [
+   "QD OLED",
+   "quantum dot OLED"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MicroLED",
+  "aliases": [
+   "Micro LED",
+   "micro-LED"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LED video wall",
+  "aliases": [
+   "LED wall",
+   "LED video display"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LCD",
+  "aliases": [
+   "Liquid crystal display",
+   "liquid-crystal display"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TFT-LCD",
+  "aliases": [
+   "TFT LCD",
+   "thin-film transistor LCD",
+   "thin film transistor LCD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IPS",
+  "aliases": [
+   "In-plane switching",
+   "IPS LCD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TN",
+  "aliases": [
+   "Twisted nematic",
+   "TN LCD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Plasma display",
+  "aliases": [
+   "plasma",
+   "PDP",
+   "plasma panel",
+   "plasma display panel"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Nixie tube",
+  "aliases": [
+   "Nixie",
+   "nixie display"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CRT",
+  "aliases": [
+   "Cathode ray tube",
+   "cathode-ray tube",
+   "CRT display"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "VFD",
+  "aliases": [
+   "Vacuum fluorescent display",
+   "vacuum fluorescent"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DLP",
+  "aliases": [
+   "Digital Light Processing",
+   "digital light processing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LCoS",
+  "aliases": [
+   "Liquid crystal on silicon",
+   "liquid-crystal-on-silicon"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "E-ink",
+  "aliases": [
+   "E Ink",
+   "electronic paper",
+   "e-paper",
+   "ePaper"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Flip-dot display",
+  "aliases": [
+   "flip-dot",
+   "flipdot",
+   "flip dot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Split-flap display",
+  "aliases": [
+   "split-flap",
+   "split flap display",
+   "Solari board"
+  ],
+  "tier": "npe"
+ }
+]

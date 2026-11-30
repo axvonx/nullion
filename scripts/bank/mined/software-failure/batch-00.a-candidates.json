@@ -1,0 +1,90 @@
+{
+ "software-failure": [
+  {
+   "name": "Therac-25",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Therac-25 (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Heartbleed",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Heartbleed (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Cloudbleed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cloudbleed (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Log4Shell",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Log4Shell (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Shellshock",
+   "aliases": [
+    "Shellshock (software bug)"
+   ],
+   "judge": "leak",
+   "evidence": "Shellshock (software bug) (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Dirty COW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dirty COW (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Stagefright",
+   "aliases": [
+    "Stagefright (bug)"
+   ],
+   "judge": "leak",
+   "evidence": "Stagefright (bug) (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "BlueKeep",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BlueKeep (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "POODLE (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Zerologon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zerologon (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "KRACK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KRACK (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Windows Metafile vulnerability",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Metafile vulnerability (Wikipedia Category:Engineering failures (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Therac-25",
+  "Heartbleed",
+  "Dirty COW"
+ ],
+ "bitflip_candidates": [
+  "Cloudbleed",
+  "Windows Metafile vulnerability",
+  "Zerologon"
+ ]
+}

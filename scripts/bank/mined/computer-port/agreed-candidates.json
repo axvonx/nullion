@@ -1,0 +1,330 @@
+{
+ "computer-port": [
+  {
+   "name": "HDMI",
+   "aliases": [
+    "hdmi connector",
+    "HDMI connector"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VGA",
+   "aliases": [
+    "VGA connector",
+    "Video Graphics Array"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "USB",
+   "aliases": [
+    "usb port",
+    "usb connector"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "USB Type-C",
+   "aliases": [
+    "usb type-c connector",
+    "type-c connector"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PS/2",
+   "aliases": [
+    "PS/2 port"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DisplayPort",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mini DisplayPort",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DVI",
+   "aliases": [
+    "Digital Visual Interface",
+    "dvi connector"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mini-DVI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mini-VGA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "S-Video",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SCART",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RCA",
+   "aliases": [
+    "RCA connector"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TOSLINK",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "XLR",
+   "aliases": [
+    "XLR connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "D-subminiature",
+   "aliases": [
+    "D-subminiature military",
+    "D-subminiature (professional audio)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DB13W3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serial port",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "parallel port",
+   "aliases": [
+    "printer port",
+    "pc parallel port"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "game port",
+   "aliases": [
+    "joystick port",
+    "Atari joystick port"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mini-DIN connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DIN connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Molex connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SATA",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SATA Express",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "U.2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SCSI connector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Very-high-density cable interconnect",
+   "aliases": [
+    "VHDCI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attachment Unit Interface",
+   "aliases": [
+    "Apple Attachment Unit Interface"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "BNC connector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "F connector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "N connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SMA connector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TNC connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MCX connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MMCX connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMB connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SHV connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEMO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hirose U.FL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Belling-Lee connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FireWire",
+   "aliases": [
+    "firewire port"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Registered jack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Speakon connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EtherCON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Berg connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amiga video connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Display Connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XJACK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micro ribbon connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HDI-45 connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MICTOR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DMS-59",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia Pop-Port",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CXP (connector)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Concentric twinax connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coaxial power connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microdot connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

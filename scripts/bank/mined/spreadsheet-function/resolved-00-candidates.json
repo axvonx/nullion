@@ -1,0 +1,210 @@
+{
+ "spreadsheet-function": [
+  {
+   "name": "BIN2DEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Engineering conversion function, built in"
+  },
+  {
+   "name": "DEC2BIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Engineering conversion function, built in"
+  },
+  {
+   "name": "DEC2HEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Engineering conversion function, built in"
+  },
+  {
+   "name": "HEX2DEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Engineering conversion function, built in"
+  },
+  {
+   "name": "OCT2DEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Engineering conversion function, built in"
+  },
+  {
+   "name": "SQRTPI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure math function, built in"
+  },
+  {
+   "name": "FACTDOUBLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure math function, built in"
+  },
+  {
+   "name": "ROMAN",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Known math function, numeral conversion"
+  },
+  {
+   "name": "DOLLARDE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure financial function, built in"
+  },
+  {
+   "name": "DOLLARFR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure financial function, built in"
+  },
+  {
+   "name": "MIRR",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Financial function, finance specialists know it"
+  },
+  {
+   "name": "PERCENTRANK",
+   "aliases": [
+    "PERCENTRANK.INC"
+   ],
+   "judge": "heisenbug",
+   "why": "Statistics function, built in"
+  },
+  {
+   "name": "POISSON",
+   "aliases": [
+    "POISSON.DIST"
+   ],
+   "judge": "leak",
+   "why": "Statistics function, built in"
+  },
+  {
+   "name": "T.DIST",
+   "aliases": [
+    "TDIST"
+   ],
+   "judge": "heisenbug",
+   "why": "Statistics function, dotted name documented"
+  },
+  {
+   "name": "STANDARDIZE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Statistics function, built in"
+  },
+  {
+   "name": "SUMX2MY2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure array math function, built in"
+  },
+  {
+   "name": "SUMX2PY2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure array math function, built in"
+  },
+  {
+   "name": "SUMXMY2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure array math function, built in"
+  },
+  {
+   "name": "NUMBERVALUE",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "No batch line; real Excel function"
+  },
+  {
+   "name": "NOW",
+   "aliases": [],
+   "judge": "race",
+   "why": "Volatile date function, documented built-in"
+  },
+  {
+   "name": "WEEKDAY",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Common date function, built in"
+  },
+  {
+   "name": "DATE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Core date function, nearly universal"
+  },
+  {
+   "name": "TIME",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Common time function, built in"
+  },
+  {
+   "name": "SHEET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Newer reference function, built in"
+  },
+  {
+   "name": "IF",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low",
+   "why": "Evidence names AverageIf, not IF"
+  },
+  {
+   "name": "FLOOR.MATH",
+   "aliases": [
+    "FLOORMATH"
+   ],
+   "judge": "heisenbug",
+   "why": "Math rounding function, documented built-in"
+  },
+  {
+   "name": "FLOOR.PRECISE",
+   "aliases": [
+    "FLOORPRECISE"
+   ],
+   "judge": "heisenbug",
+   "why": "Math rounding function, documented built-in"
+  },
+  {
+   "name": "CEILING.MATH",
+   "aliases": [
+    "CEILINGMATH"
+   ],
+   "judge": "heisenbug",
+   "why": "Math rounding function, documented built-in"
+  },
+  {
+   "name": "CEILING.PRECISE",
+   "aliases": [
+    "CEILINGPRECISE"
+   ],
+   "judge": "heisenbug",
+   "why": "Math rounding function, documented built-in"
+  },
+  {
+   "name": "T.DIST.2T",
+   "aliases": [
+    "TDIST2T"
+   ],
+   "judge": "heisenbug",
+   "why": "Statistics function, documented built-in"
+  },
+  {
+   "name": "T.DIST.RT",
+   "aliases": [
+    "TDISTRT"
+   ],
+   "judge": "heisenbug",
+   "why": "Statistics function, documented built-in"
+  }
+ ]
+}

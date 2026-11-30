@@ -1,0 +1,123 @@
+[
+ {
+  "name": "Panaplex",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Transflective liquid-crystal display",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Blue phase mode LCD",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fiber-optic display",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lightguide display",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ch-LCD",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Skiatron",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WOLED",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Interferometric modulator display",
+  "aliases": [
+   "IMOD"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Grating light valve",
+  "aliases": [
+   "GLV"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Segmented liquid-crystal display",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cathode ray tube",
+  "aliases": [
+   "CRT",
+   "CRT display"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Fog display",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dekatron",
+  "aliases": [
+   "Decatron"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Twisted nematic field effect",
+  "aliases": [
+   "Twisted nematic",
+   "TN",
+   "TN LCD"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Ferroelectric liquid crystal display",
+  "aliases": [
+   "FLCD"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Self-scan panel",
+  "aliases": [
+   "Self-scanned display"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VA",
+  "aliases": [
+   "Vertical alignment"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Magic eye tube",
+  "aliases": [
+   "Magic eye"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Scotophor",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

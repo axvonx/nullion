@@ -1,0 +1,2242 @@
+{
+ "top-level-domain": [
+  {
+   "name": "ac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ac (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "accountants",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".accountants (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ad (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ae",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ae (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "af",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".af (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "africa",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".africa (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ag (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ai",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".ai (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "al",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".al (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "am",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".am (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "amazon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".amazon (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "an",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".an (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ao (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "app",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".app (top-level domain) (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "aq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".aq (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ar (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "arpa",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".arpa (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "art",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".art (top-level domain) (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "as",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".as (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "asia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".asia (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "at",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".at (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "au",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".au (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "aw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".aw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ax (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "az",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".az (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ba (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bank",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".bank (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".bar (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bb (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bd (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "be",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".be (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "berlin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".berlin (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bf (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bh (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bi (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bible",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".bible (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "biz",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".biz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bj (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bl (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "blog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".blog (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bo (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bq (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "br",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".br (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "brave",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".brave (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "brussels",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".brussels (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bs (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bt (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "by",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".by (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".bz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "bzh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".bzh (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ca",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".ca (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cat (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cc (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cd (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cf (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".ch (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ci",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ci (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ck",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ck (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cl (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cloud",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".cloud (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "club",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".club (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cn",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".cn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "co",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".co (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "college",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".college (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "com",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ".com (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "coop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".coop (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cs (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cv (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cx (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cy (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cymru",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".cymru (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cyou",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".cyou (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "cz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "de",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".de (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "desi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".desi (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "design",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".design (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "dev",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".dev (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "dj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dj (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "dk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "dm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "do",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".do (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "dz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "earth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".earth (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ec (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "eco",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".eco (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "edu",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ".edu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ee (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "eg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "er",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".er (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "es",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".es (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "et",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".et (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "eu",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".eu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "eus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".eus (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "fi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fi (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "fj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fj (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "fk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "fm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".fm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "fo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fo (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "fr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".fr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "frl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".frl (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "fun",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".fun (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ga",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ga (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".gal (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".gay (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gd (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gdn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".gdn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ge (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".gent (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gf (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".gg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gh (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gi (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gl (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "global",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".global (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "google",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".google (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gov",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ".gov (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gp (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".gq (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gs (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gt (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "guru",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".guru (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "gy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gy (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "hiv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".hiv (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "hk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".hk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "hm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "hn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "hr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ht",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ht (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "hu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "id",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".id (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ie",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".ie (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "il",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".il (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "im",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".im (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "in",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".in (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "inc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".inc (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "info",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".info (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "int",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".int (Wikipedia Category:Generic top-level domains (article titles))"
+  },
+  {
+   "name": "io",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".io (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "iq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".iq (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ir (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "irish",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".irish (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "is",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".is (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "istanbul",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".istanbul (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "it",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".it (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "je",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".je (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "jm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "jo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jo (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "jobs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".jobs (Wikipedia Category:Generic top-level domains (article titles))"
+  },
+  {
+   "name": "jp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".jp (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kaufen",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".kaufen (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ke (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kh (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ki (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kiwi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".kiwi (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "km",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".km (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "koeln",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".koeln (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kosher",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".kosher (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kp (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".kr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "krd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".krd (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ky",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ky (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "kz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "la",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".la (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "lat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".lat (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "lb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lb (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "lc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lc (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "lgbt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".lgbt (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "li",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".li (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "lk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "lr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ls (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "lt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lt (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "lu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "lv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lv (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ly (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ma (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mc (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "md",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".md (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "me",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".me (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "med",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".med (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "meow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".meow (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mf (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mh (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mil",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".mil (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ml (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mo (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mobi",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".mobi (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "moe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".moe (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "monster",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".monster (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mp (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mq (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ms",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ms (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mt (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "museum",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".museum (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "music",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".music (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mv (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mx",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".mx (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "my",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".my (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "mz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "na",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".na (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nagoya",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".nagoya (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "name",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".name (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nato",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".nato (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nc (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ne (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "net",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ".net (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nf (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ng",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ng (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ngo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".ngo and .ong (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ong",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".ngo and .ong (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ni",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ni (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nl",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".nl (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "no",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".no (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "np",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".np (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nrw",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".nrw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".nu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nyc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".nyc (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "nz",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".nz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "om",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".om (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "one",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".one (domain) (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "online",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".online (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "org",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ".org (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ovh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".ovh (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pa (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "paris",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".paris (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pe (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pf (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ph (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pharmacy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".pharmacy (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pl (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "post",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".post (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".pro (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ps (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pt (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "pw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "py",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".py (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "qa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".qa (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "radio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".radio (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "re",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".re (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "realtor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".realtor (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "rio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".rio (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "rip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".rip (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ro (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "rs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rs (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ru",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".ru (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ruhr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".ruhr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "rw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sa (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "saarland",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".saarland (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sb (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sc (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "scot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".scot (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sd (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "se",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".se (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sexy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".sexy (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".sg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".sh (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "shop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".shop (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "si",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".si (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "site",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".site (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sj (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sl (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "so",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".so (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ss (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "st",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".st (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "stockholm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".stockholm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "store",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".store (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "su",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".su (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sucks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".sucks (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sv (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "swiss",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".swiss (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sx (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sy (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "sz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tc (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "td",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".td (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tech",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".tech (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".tel (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tf (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "th",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".th (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tj (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".tk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tl (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "to",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".to (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tokyo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".tokyo (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "top",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".app (top-level domain) (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tp (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "travel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".travel (Wikipedia Category:Generic top-level domains (article titles))"
+  },
+  {
+   "name": "tt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tt (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tv",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".tv (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tw",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".tw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "tz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ua (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ug (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "uk",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ".uk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "um",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".um (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "us",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".us (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "uy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".uy (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "uz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".uz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "va",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".va (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "vc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".vc (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ve (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "vg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".vg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "vi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".vi (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "video",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".video (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "vn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".vn (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "vu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".vu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "wales",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".wales (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "wf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".wf (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "wien",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".wien (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "wiki",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".wiki (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ws",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ws (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "wtf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".wtf (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "xxx",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".xxx (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "xyz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".xyz (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "ye",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ye (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "yokohama",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".yokohama (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "yt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".yt (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "yu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".yu (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "za",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".za (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "zip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".zip (top-level domain) (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "zm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".zm (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "zw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".zw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  {
+   "name": "мон",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "рус",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "рф",
+   "aliases": [
+    "xn--p1ai"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "бг",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "бел",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "мкд",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "срб",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "укр",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "қаз",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "հայ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ],
+ "womm_candidates": [
+  "su",
+  "arpa",
+  "yu"
+ ],
+ "bitflip_candidates": [
+  "an",
+  "tp",
+  "cs"
+ ]
+}

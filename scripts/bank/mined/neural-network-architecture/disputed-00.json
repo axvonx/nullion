@@ -1,0 +1,364 @@
+[
+ {
+  "name": "Bidirectional recurrent neural network",
+  "a": {
+   "name": "Bidirectional recurrent neural network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Recurrent neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Early-exit network",
+  "a": {
+   "name": "Early-exit network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Early-exit network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Feedforward neural network",
+  "a": {
+   "name": "Feedforward neural network",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Feedforward neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "General regression neural network",
+  "a": {
+   "name": "General regression neural network",
+   "aliases": [
+    "GRNN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "General regression neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Modular neural network",
+  "a": {
+   "name": "Modular neural network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Modular neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Siamese neural network",
+  "a": {
+   "name": "Siamese neural network",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Siamese neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  "b": {
+   "name": "Siamese neural network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Siamese neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wasserstein GAN",
+  "a": {
+   "name": "Wasserstein GAN",
+   "aliases": [
+    "WGAN"
+   ],
+   "judge": "race",
+   "evidence": "Wasserstein GAN (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Neural gas",
+  "a": {
+   "name": "Neural gas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neural gas (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Adaptive resonance theory",
+  "a": {
+   "name": "Adaptive resonance theory",
+   "aliases": [
+    "ART"
+   ],
+   "judge": "race",
+   "evidence": "Adaptive resonance theory (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Grossberg network",
+  "a": {
+   "name": "Grossberg network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grossberg network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Random neural network",
+  "a": {
+   "name": "Random neural network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Random neural network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tensor product network",
+  "a": {
+   "name": "Tensor product network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tensor product network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Relation network",
+  "a": {
+   "name": "Relation network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Relation network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Interactive activation and competition networks",
+  "a": {
+   "name": "Interactive activation and competition networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interactive activation and competition networks (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Compositional pattern-producing network",
+  "a": {
+   "name": "Compositional pattern-producing network",
+   "aliases": [
+    "CPPN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Compositional pattern-producing network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Convolutional deep belief network",
+  "a": {
+   "name": "Convolutional deep belief network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Convolutional deep belief network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hyper basis function network",
+  "a": {
+   "name": "Hyper basis function network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hyper basis function network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cerebellar model articulation controller",
+  "a": {
+   "name": "Cerebellar model articulation controller",
+   "aliases": [
+    "CMAC"
+   ],
+   "judge": "race",
+   "evidence": "Cerebellar model articulation controller (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Receptron",
+  "a": {
+   "name": "Receptron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Receptron (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ADALINE",
+  "a": {
+   "name": "ADALINE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ADALINE (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Efficiently updatable neural network",
+  "a": {
+   "name": "Efficiently updatable neural network",
+   "aliases": [
+    "NNUE"
+   ],
+   "judge": "race",
+   "evidence": "Efficiently updatable neural network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Adaptive neuro fuzzy inference system",
+  "a": {
+   "name": "Adaptive neuro fuzzy inference system",
+   "aliases": [
+    "ANFIS"
+   ],
+   "judge": "race",
+   "evidence": "Adaptive neuro fuzzy inference system (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ShuffleNet",
+  "a": {
+   "name": "ShuffleNet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Inception-ResNet-v2",
+  "a": {
+   "name": "Inception-ResNet-v2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "inception_resnet_v2 (keras-team/keras/keras/src/applications (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MobileNetV2",
+  "a": null,
+  "b": {
+   "name": "MobileNetV2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mobilenetv2 (pytorch/vision/torchvision/models (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MobileNetV3",
+  "a": null,
+  "b": {
+   "name": "MobileNetV3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mobilenetv3 (pytorch/vision/torchvision/models (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ShuffleNetV2",
+  "a": null,
+  "b": {
+   "name": "ShuffleNetV2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shufflenetv2 (pytorch/vision/torchvision/models (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WaveNet",
+  "a": null,
+  "b": {
+   "name": "WaveNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WaveNet (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Region-based convolutional neural network",
+  "a": null,
+  "b": {
+   "name": "Region-based convolutional neural network",
+   "aliases": [
+    "R-CNN"
+   ],
+   "judge": "leak",
+   "evidence": "Region-based convolutional neural network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bidirectional recurrent neural networks",
+  "a": null,
+  "b": {
+   "name": "Bidirectional recurrent neural networks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bidirectional recurrent neural networks (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Group method of data handling",
+  "a": null,
+  "b": {
+   "name": "Group method of data handling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Group method of data handling (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

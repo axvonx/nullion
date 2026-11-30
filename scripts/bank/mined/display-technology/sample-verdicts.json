@@ -1,0 +1,102 @@
+{
+ "Panaplex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Burroughs trade name for a gas-discharge display family, like Nixie; known to experts, no source line, so from memory."
+ },
+ "Transflective liquid-crystal display": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Wikipedia Display technology category; a transmissive/reflective LC technology; specialist-level."
+ },
+ "Blue phase mode LCD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Display technology category; obscure LC mode, deep-internals tier fits."
+ },
+ "Fiber-optic display": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line in Display technology category; a real technology, but it is better known than a heisenbug, so race fits better."
+ },
+ "Lightguide display": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Display technology category; obscure, deep-internals tier fits."
+ },
+ "Ch-LCD": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope names cholesteric LCD (Ch-LCD) as a sub-kind; the scope's race examples list Ch-LCD, so race fits, not heisenbug."
+ },
+ "Skiatron": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Vacuum tube displays category; a CRT-based storage display, obscure."
+ },
+ "WOLED": {
+  "member": true,
+  "tier_ok": true,
+  "why": "LG's named white-OLED implementation, analogous to the scope's named QD-OLED sub-kind; no article of its own, so from memory; specialist-level."
+ },
+ "Interferometric modulator display": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Display technology category; IMOD alias is a valid abbreviation; specialist-level."
+ },
+ "Grating light valve": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Display technology category; scope lists it under race; GLV alias is valid."
+ },
+ "Segmented liquid-crystal display": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line in Display technology category; real, but it is on watches and calculators, so many people know it, which is npe rather than leak."
+ },
+ "Cathode ray tube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Display technology category; the CRT alias is valid; off-by-one is correct."
+ },
+ "Fog display": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Display technology category; projection onto fog is a named display technology; obscure."
+ },
+ "Dekatron": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source lines in Display technology and Vacuum tube displays categories; Decatron is a valid spelling alias; race fits."
+ },
+ "Twisted nematic field effect": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Display technology category; TN, TN LCD and Twisted nematic are valid aliases; npe fits since monitor buyers know TN."
+ },
+ "Ferroelectric liquid crystal display": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Display technology category; FLCD alias is valid; race fits."
+ },
+ "Self-scan panel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Burroughs self-scanned gas-discharge panel, a real named kind I am confident of; no source line, so from memory; deep tier fits."
+ },
+ "VA": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Standard name for the vertical-alignment LCD panel type, listed in the scope; the name is not an alias, so the length rule does not apply; it is known like TN, so npe fits better than memory leak."
+ },
+ "Magic eye tube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source lines in Display technology and Vacuum tube displays categories; a named vacuum-tube indicator; race fits."
+ },
+ "Scotophor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Display technology category; the named medium of scotophor storage displays; deep tier fits."
+ }
+}

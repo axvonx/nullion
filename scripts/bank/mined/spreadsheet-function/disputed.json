@@ -1,0 +1,463 @@
+[
+ {
+  "name": "BIN2DEC",
+  "a": {
+   "name": "BIN2DEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bin2Dec (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "BIN2DEC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bin2Dec (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DEC2BIN",
+  "a": {
+   "name": "DEC2BIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dec2Bin (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "DEC2BIN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dec2Bin (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DEC2HEX",
+  "a": {
+   "name": "DEC2HEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dec2Hex (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "DEC2HEX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dec2Hex (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HEX2DEC",
+  "a": {
+   "name": "HEX2DEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hex2Dec (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "HEX2DEC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hex2Dec (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OCT2DEC",
+  "a": {
+   "name": "OCT2DEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oct2Dec (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "OCT2DEC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Oct2Dec (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SQRTPI",
+  "a": {
+   "name": "SQRTPI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sqrtpi (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "SQRTPI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sqrtpi (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FACTDOUBLE",
+  "a": {
+   "name": "FACTDOUBLE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FactDouble (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "FACTDOUBLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FactDouble (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ROMAN",
+  "a": {
+   "name": "ROMAN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Roman (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "ROMAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roman (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DOLLARDE",
+  "a": {
+   "name": "DOLLARDE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DollarDe (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "DOLLARDE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DollarDe (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DOLLARFR",
+  "a": {
+   "name": "DOLLARFR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DollarFr (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "DOLLARFR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DollarFr (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIRR",
+  "a": {
+   "name": "MIRR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mirr (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "MIRR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mirr (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PERCENTRANK",
+  "a": {
+   "name": "PERCENTRANK",
+   "aliases": [
+    "PERCENTRANK.INC"
+   ],
+   "judge": "leak",
+   "evidence": "PercentRank (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "PERCENTRANK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PercentRank (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "POISSON",
+  "a": {
+   "name": "POISSON",
+   "aliases": [
+    "POISSON.DIST"
+   ],
+   "judge": "leak",
+   "evidence": "Poisson (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "POISSON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poisson (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TDIST",
+  "a": {
+   "name": "TDIST",
+   "aliases": [
+    "T.DIST"
+   ],
+   "judge": "leak",
+   "evidence": "TDist (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "T.DIST",
+   "aliases": [
+    "TDIST"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TDist (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "STANDARDIZE",
+  "a": {
+   "name": "STANDARDIZE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Standardize (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "STANDARDIZE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Standardize (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SUMX2MY2",
+  "a": {
+   "name": "SUMX2MY2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sumx2my2 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "SUMX2MY2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sumx2my2 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SUMX2PY2",
+  "a": {
+   "name": "SUMX2PY2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sumx2py2 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "SUMX2PY2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sumx2py2 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SUMXMY2",
+  "a": {
+   "name": "SUMXMY2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sumxmy2 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "SUMXMY2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sumxmy2 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NUMBERVALUE",
+  "a": {
+   "name": "NUMBERVALUE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NOW",
+  "a": {
+   "name": "NOW",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Now (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "NOW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Now (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WEEKDAY",
+  "a": {
+   "name": "WEEKDAY",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WeekdayFunc (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DATE",
+  "a": {
+   "name": "DATE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DateFunc (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TIME",
+  "a": {
+   "name": "TIME",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TimeFunc (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SHEET",
+  "a": {
+   "name": "SHEET",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sheet (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": {
+   "name": "SHEET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sheet (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IF",
+  "a": {
+   "name": "IF",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AverageIf (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FLOOR.MATH",
+  "a": null,
+  "b": {
+   "name": "FLOOR.MATH",
+   "aliases": [
+    "FLOORMATH"
+   ],
+   "judge": "leak",
+   "evidence": "FloorMath (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FLOOR.PRECISE",
+  "a": null,
+  "b": {
+   "name": "FLOOR.PRECISE",
+   "aliases": [
+    "FLOORPRECISE"
+   ],
+   "judge": "leak",
+   "evidence": "FloorPrecise (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CEILING.MATH",
+  "a": null,
+  "b": {
+   "name": "CEILING.MATH",
+   "aliases": [
+    "CEILINGMATH"
+   ],
+   "judge": "leak",
+   "evidence": "CeilingMath (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CEILING.PRECISE",
+  "a": null,
+  "b": {
+   "name": "CEILING.PRECISE",
+   "aliases": [
+    "CEILINGPRECISE"
+   ],
+   "judge": "leak",
+   "evidence": "CeilingPrecise (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "T.DIST.2T",
+  "a": null,
+  "b": {
+   "name": "T.DIST.2T",
+   "aliases": [
+    "TDIST2T"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TDist2t (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "T.DIST.RT",
+  "a": null,
+  "b": {
+   "name": "T.DIST.RT",
+   "aliases": [
+    "TDISTRT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TDistRt (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,172 @@
+{
+ "id": "search-engine",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:05+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:14+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:14+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:15+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:15+00:00",
+   "seconds": 49,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:04+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:08:04+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:04+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:08:04+00:00",
+   "seconds": 26,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:31+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:08:31+00:00",
+   "seconds": 14,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:44+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:17:59+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "90d7556+dirty",
+   "finished": "2026-11-30T22:18:18+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:23:02+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:03+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:23:03+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:04+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:23:04+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:04+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:23:04+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:04+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:23:04+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:04+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 86, pass B kept 84 of 514 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "22/22 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 40/40 common and mid probe answers playable (100%); all depths 61/63 (97%); 2 Inbox-only, 0 added to the Inbox; misses: Galaxy, W3Catalog (design/recall/search-engine-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "98/121 answers have an article (0 found now) (81%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/search-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Veronica; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 514,
+  "summary": "search-engine: 508 mined lines from 6 sources -> 1 batches in scripts/bank/mined/search-engine"
+ },
+ "filter": [
+  "batch-00.a: 86 kept",
+  "batch-00.b: 84 kept"
+ ],
+ "compare": "search-engine: 66 agreed, 37 disputed (36%) across 1 batches",
+ "escalate": "37 disputes in 1 calls -> 36 kept (6 low-confidence -> Inbox), 1 dropped",
+ "samename": "30 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Veronica",
+  "womm": []
+ },
+ "merge": "96 tiered answers, 6 in the Inbox",
+ "aliases": "1 categories: 3 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "search-engine: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "2 listed answers the bank lacks; 1 proposed sources exist (design/source-audit/search-engine.md)",
+ "recall": {
+  "head_share": 1.0,
+  "playable": 61,
+  "real": 63,
+  "inbox_only": 2,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/search-engine-probe.md"
+ },
+ "links": "98/121 answers have an article (0 found now)",
+ "search": "search-engine: 121 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/search-engine.md"
+}

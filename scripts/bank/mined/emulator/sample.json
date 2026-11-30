@@ -1,0 +1,131 @@
+[
+ {
+  "name": "Nestopia",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Citra",
+  "aliases": [
+   "Citra (emulator)",
+   "Citra 3DS",
+   "3DS emulator Citra"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "quasi88",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "gnuboy",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Frodo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DGen",
+  "aliases": [
+   "DGen/SDL"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FinalBurn Neo",
+  "aliases": [
+   "fbneo"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Yuzu",
+  "aliases": [
+   "Yuzu (emulator)",
+   "Yuzu Switch emulator",
+   "Yuzu Nintendo Switch"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DeSmuME",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SoftPC",
+  "aliases": [
+   "Insignia SoftPC"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ares",
+  "aliases": [
+   "higan"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RPCS3",
+  "aliases": [
+   "PS3 emulator RPCS3",
+   "PlayStation 3 emulator"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MAME",
+  "aliases": [
+   "Multiple Arcade Machine Emulator"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "PCSX2",
+  "aliases": [
+   "PlayStation 2 emulator",
+   "PS2 emulator"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Hercules",
+  "aliases": [
+   "Hercules mainframe emulator",
+   "Hercules S/390"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Mupen64",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Project64",
+  "aliases": [
+   "Project64 N64"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SIMH",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mupen64Plus",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Caprice32",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

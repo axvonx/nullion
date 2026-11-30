@@ -1,0 +1,132 @@
+[
+ {
+  "name": "Chrome",
+  "aliases": [
+   "Google Chrome"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Firefox",
+  "aliases": [
+   "Mozilla Firefox"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Safari",
+  "aliases": [
+   "Apple Safari"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Edge",
+  "aliases": [
+   "Microsoft Edge",
+   "MS Edge"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Internet Explorer",
+  "aliases": [
+   "MSIE",
+   "Microsoft Internet Explorer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Netscape Navigator",
+  "aliases": [
+   "Netscape",
+   "Netscape Communicator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mosaic",
+  "aliases": [
+   "NCSA Mosaic",
+   "Mosaic browser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Opera",
+  "aliases": [
+   "Opera Browser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Chromium",
+  "aliases": [
+   "Chromium Browser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Vivaldi",
+  "aliases": [
+   "Vivaldi Browser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Yandex Browser",
+  "aliases": [
+   "Yandex"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lynx",
+  "aliases": [
+   "Lynx browser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Opera Mini",
+  "aliases": [
+   "Opera Mini browser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Samsung Internet",
+  "aliases": [
+   "Samsung Browser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UC Browser",
+  "aliases": [
+   "UCWeb"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tor Browser",
+  "aliases": [
+   "Tor Browser Bundle"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Brave",
+  "aliases": [
+   "Brave Browser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Konqueror",
+  "aliases": [
+   "KDE Konqueror"
+  ],
+  "tier": "npe"
+ }
+]

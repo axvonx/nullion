@@ -1,0 +1,285 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+## instant-messenger
+
+43 candidates; 25 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Conversations ⚠ counts said off-by-one | 363 | 29057 | 22117 | 1.00 | race | judge (override) | race | — |
+| Matrix | 206 | 41205 | 40921 | 1.00 | off-by-one | counts | npe | — |
+| Wire ⚠ counts said off-by-one | 297 | 5422 | 1994 | 1.00 | race | judge (override) | race | — |
+| Spark ⚠ counts said npe | 3 | 2626 | 2175 | 0.82 | heisenbug | judge (override) | heisenbug | — |
+| Quaternion ⚠ counts said npe | 10 | 3165 | 773 | 0.81 | heisenbug | judge (override) | heisenbug | — |
+| Slack | 18 | 773 | 746 | 0.76 | npe | counts | npe | — |
+| Psi | 43 | 585 | 252 | 0.73 | npe | counts | npe | — |
+| Empathy ⚠ counts said npe | 1 | 1694 | 742 | 0.72 | race | judge (override) | race | — |
+| Telegram | 2 | 333 | 198 | 0.59 | npe | counts | off-by-one | — |
+| Discord | 0 | 390 | 284 | 0.57 | npe | counts | npe | — |
+| Finch | 13 | 79 | 49 | 0.51 | leak | counts | race | — |
+| Skype ⚠ counts said leak | 0 | 178 | 48 | 0.44 | off-by-one | judge (override) | off-by-one | — |
+| Profanity ⚠ counts said leak | 0 | 52 | 75 | 0.41 | heisenbug | judge (override) | heisenbug | — |
+| Pidgin | 1 | 42 | 44 | 0.40 | leak | counts | npe | — |
+| Tox | 0 | 37 | 9 | 0.29 | race | counts | heisenbug | — |
+| Facebook Messenger ⚠ counts said race | 0 | 16 | 14 | 0.27 | off-by-one | judge (override) | off-by-one | — |
+| ICQ ⚠ counts said race | 0 | 17 | 9 | 0.25 | off-by-one | judge (override) | off-by-one | — |
+| Viber ⚠ counts said race | 0 | 10 | 10 | 0.24 | npe | judge (override) | npe | — |
+| Hangouts | 0 | 13 | 7 | 0.23 | race | counts | leak | — |
+| Licq | 0 | 3 | 8 | 0.18 | race | judge | race | — |
+| Google Talk | 0 | 6 | 2 | 0.15 | leak | judge | leak | — |
+| Mattermost | 0 | 2 | 3 | 0.12 | race | judge | race | — |
+| Message Session Relay Protocol | 0 | 7 | 0 | 0.10 | race | judge | race | — |
+| Olvid | 2 | 2 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
+| Trillian | 0 | 1 | 2 | 0.09 | npe | judge | npe | — |
+| IChat | 0 | 3 | 0 | 0.06 | leak | judge | leak | — |
+| Xabber | 0 | 1 | 0 | 0.03 | heisenbug | judge | heisenbug | — |
+| Gajim ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kopete ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Adium ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Miranda NG ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Instantbird ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tkabber ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ayttm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BitlBee | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Centericq ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mcabber ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vacuum-IM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| qTox ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NeoChat ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ruqola ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gadu-Gadu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OMA Instant Messaging and Presence Service ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Empathy (counts said npe, now race), Conversations (counts said off-by-one, now race), Facebook Messenger (counts said race, now off-by-one), Skype (counts said leak, now off-by-one), Viber (counts said race, now npe), Wire (counts said off-by-one, now race), Spark (counts said npe, now heisenbug), Profanity (counts said leak, now heisenbug), Quaternion (counts said npe, now heisenbug), ICQ (counts said race, now off-by-one)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## instant-messenger
+_Name an instant messenger_
+
+Works on my machine:
+- [ ] Tox
+- [ ] Gadu-Gadu
+- [ ] Ayttm
+- [ ] Miranda NG
+- [ ] Centericq
+- [ ] other: 
+
+Bit Flip:
+- [ ] Centericq
+- [ ] Finch
+- [ ] BitlBee
+- [ ] Movim
+- [ ] Fama IM
+- [ ] Libervia
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 24 |
+| harvest | done | 2 |
+| filter | done | 38 |
+| compare | done | 0 |
+| escalate | done | 37 |
+| merge | done | 13 |
+| aliases | done | 15 |
+| recall | failed | 78 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## instant-messenger
+_Name an instant messenger_
+
+Works on my machine:
+- [ ] Tox
+- [ ] Gadu-Gadu
+- [ ] Ayttm
+- [ ] Miranda NG
+- [ ] Centericq
+- [ ] other: 
+
+Bit Flip:
+- [ ] Centericq
+- [ ] Finch
+- [ ] BitlBee
+- [ ] Movim
+- [ ] Fama IM
+- [ ] Libervia
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 24 |
+| harvest | done | 2 |
+| filter | done | 38 |
+| compare | done | 0 |
+| escalate | done | 37 |
+| merge | done | 13 |
+| aliases | done | 15 |
+| recall | failed | 6 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 22:18 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (28): iMessage, BlackBerry Messenger, WeChat, LINE, Kik, Microsoft Teams, QQ, KakaoTalk, Microsoft Lync, Windows Messenger, IBM Sametime, Threema, Briar, Hike Messenger, Nimbuzz, Paltalk, eBuddy, Tango, MXit, Digsby, Meebo, Element, Ricochet, Kadu, QIP, OSCAR, SILC, Zephyr.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/instant-messenger.md: 1.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## instant-messenger
+_Name an instant messenger_
+
+Works on my machine:
+- [ ] Tox
+- [ ] Gadu-Gadu
+- [ ] Ayttm
+- [ ] Miranda NG
+- [ ] Centericq
+- [ ] other: 
+
+Bit Flip:
+- [ ] Centericq
+- [ ] Finch
+- [ ] BitlBee
+- [ ] Movim
+- [ ] Fama IM
+- [ ] Libervia
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 24 |
+| harvest | done | 2 |
+| filter | done | 38 |
+| compare | done | 0 |
+| escalate | done | 37 |
+| merge | done | 13 |
+| aliases | done | 17 |
+| recall | failed | 0 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: Session (Bare generic word. The only evidence is a disambiguation page and unrelated protocols (Session Description Protocol, Message Session Relay Protocol). Not a named messenger.).
+
+## Pipeline report
+
+Generated 2026-11-30 22:23 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/instant-messenger.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (BitlBee; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 44, pass B kept 1 of 281 harvested lines |
+| obvious coverage | PASS | 13/13 obvious answers accepted |
+| head recall | PASS | head 38/38 common and mid probe answers playable (100%); all depths 64/68 (94%); 3 Inbox-only, 1 added to the Inbox; misses: Beeper, Franz, Ferdium, IRCv3 (design/recall/instant-messenger-probe.md) |
+| link coverage | WARN | 18/82 answers have an article (0 found now) (22%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
+| answer count | PASS | 82 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 6 | 6 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 13 | 13 |
+| Memory leak | 12 | 12 |
+| Race condition | 20 | 20 |
+| Heisenbug | 30 | 30 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 4.
+
+Source gaps (report only, adopting a source is the owner's call): 8 listed answers the bank lacks; 7 proposed sources exist (design/source-audit/instant-messenger.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: BitlBee**: An IRC server that bridges IM networks such as XMPP, ICQ and MSN into IRC channels, so almost nobody would name it as an instant messenger.
+- **Works on my machine: none**: No accepted messenger has the iconic, retold status of the owner's picks; the obscure ones (Tox, Gadu-Gadu, Centericq) are niche but not clever oddities or in-jokes.
+
+Contenders:
+
+- Bit Flip: Finch: A text-mode ncurses front end to libpurple that runs multi-network chat in a terminal, but it is mostly a niche Pidgin sibling.
+- Bit Flip: Mcabber: A small console XMPP client that is real and exotic, though it is barely known outside Unix terminal users.
+- Bit Flip: Tkabber: A Tcl/Tk XMPP client from the Jabber era, real and verifiable, but rarely typed by anyone.
+- Works on my machine: Tox: A serverless, encrypted messenger protocol with a cult following and a history of ambitious, abandoned forks, but no famous joke or anecdote.
+- Works on my machine: Gadu-Gadu: Poland's long-running messenger, known for its well-known bugs and the national nostalgia around it, though it is regional rather than a show-off pick.
+- Works on my machine: Centericq: A cult console ICQ client from the Unix world that nerds remember fondly, but it is not a famous oddity.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## instant-messenger
+_Name an instant messenger_
+
+Works on my machine:
+- [ ] Tox
+- [ ] Gadu-Gadu
+- [ ] Ayttm
+- [ ] Miranda NG
+- [ ] Centericq
+- [ ] other: 
+
+Bit Flip:
+- [ ] Centericq
+- [ ] Finch
+- [ ] BitlBee
+- [ ] Movim
+- [ ] Fama IM
+- [ ] Libervia
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 24 |
+| harvest | done | 2 |
+| filter | done | 38 |
+| compare | done | 0 |
+| escalate | done | 37 |
+| merge | done | 13 |
+| aliases | done | 17 |
+| recall | done | 8 |
+| links | done | 0 |
+| precision | done | 18 |
+| search | done | 0 |
+| report | running |  |

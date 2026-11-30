@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-196 categories: 148 draft, 45 approved, 3 retired.
+224 categories: 176 draft, 45 approved, 3 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -38,6 +38,7 @@
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 65 | 0 |
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | draft | 61 | 59 | 1 |
+| neural-network-architecture | Name a neural network architecture | data-graphics-algorithms | draft | 111 | 109 | 1 |
 | non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 83 | 81 | 3 |
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | draft | 64 | 63 | 0 |
 | numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | draft | 57 | 56 | 5 |
@@ -60,10 +61,34 @@
 | time-series-database | Name a time-series database | data-graphics-algorithms | draft | 58 | 57 | 1 |
 | typeface | Name a font or typeface | data-graphics-algorithms | draft | 2722 | 2720 | 19 |
 | video-codec | Name a video codec | data-graphics-algorithms | draft | 110 | 108 | 0 |
+| assistive-technology | Name an assistive or accessibility technology | everyday-computing | draft | 97 | 95 | 3 |
+| chatbot | Name a chatbot or AI assistant | everyday-computing | draft | 59 | 57 | 3 |
+| computer-port | Name a computer port or connector | everyday-computing | draft | 105 | 104 | 8 |
+| display-technology | Name a display technology | everyday-computing | draft | 74 | 72 | 4 |
+| emulator | Name an emulator | everyday-computing | draft | 83 | 81 | 7 |
+| file-sharing | Name a file-sharing network or program | everyday-computing | draft | 71 | 69 | 3 |
+| image-file-format | Name an image file format | everyday-computing | draft | 70 | 68 | 10 |
+| instant-messenger | Name an instant messenger | everyday-computing | draft | 82 | 81 | 4 |
 | it-outage | Name a famous IT outage | everyday-computing | approved | 75 | 73 | 0 |
+| keyboard-layout | Name a keyboard layout | everyday-computing | draft | 56 | 54 | 7 |
+| media-player | Name a media player | everyday-computing | draft | 142 | 140 | 2 |
+| mobile-operating-system | Name a smartphone or mobile operating system | everyday-computing | draft | 74 | 72 | 4 |
+| removable-storage | Name an optical disc or removable storage format | everyday-computing | draft | 82 | 80 | 7 |
+| search-engine | Name a search engine | everyday-computing | draft | 121 | 120 | 2 |
+| social-network | Name a social network, current or dead | everyday-computing | draft | 203 | 201 | 1 |
+| software-failure | Name a software failure | everyday-computing | draft | 51 | 49 | 2 |
+| spreadsheet-function | Name a spreadsheet function | everyday-computing | draft | 166 | 164 | 0 |
+| timekeeping-bug | Name a timekeeping bug | everyday-computing | draft | 14 | 12 | 2 |
+| top-level-domain | Name a top-level domain | everyday-computing | draft | 372 | 370 | 6 |
+| traffic-takedown | Name a site taken down by its own traffic | everyday-computing | draft | 0 | 0 | 0 |
+| video-game-console | Name a video game console | everyday-computing | draft | 196 | 194 | 27 |
+| web-browser | Name a web browser | everyday-computing | draft | 120 | 118 | 9 |
+| windows-version | Name a Windows version | everyday-computing | draft | 53 | 51 | 2 |
+| aapi-computing-pioneer | Name an Asian American or Pacific Islander computing pioneer | hardware-security-history | draft | 0 | 0 | 0 |
 | acpi-table | Name an ACPI table | hardware-security-history | draft | 61 | 59 | 1 |
 | apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | draft | 66 | 64 | 1 |
 | arm-core | Name an ARM core | hardware-security-history | draft | 87 | 85 | 7 |
+| black-computing-pioneer | Name a Black pioneer in computing | hardware-security-history | draft | 0 | 0 | 0 |
 | block-cipher | Name a block cipher | hardware-security-history | approved | 111 | 109 | 0 |
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | draft | 56 | 55 | 0 |
 | bootloader | Name a bootloader | hardware-security-history | draft | 62 | 60 | 0 |
@@ -83,6 +108,7 @@
 | fuzzer | Name a fuzzer | hardware-security-history | draft | 77 | 76 | 0 |
 | gpu-microarchitecture | Name a GPU microarchitecture | hardware-security-history | draft | 72 | 70 | 0 |
 | hardware-description-language | Name a hardware description language | hardware-security-history | draft | 58 | 57 | 4 |
+| hispanic-latino-computing-pioneer | Name a Hispanic or Latino computing pioneer | hardware-security-history | draft | 0 | 0 | 0 |
 | historical-cipher | Name a historical cipher | hardware-security-history | approved | 78 | 74 | 5 |
 | home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | draft | 69 | 67 | 0 |
 | hypervisor | Name a hypervisor | hardware-security-history | draft | 61 | 60 | 0 |
@@ -90,6 +116,7 @@
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | draft | 65 | 64 | 0 |
 | interconnect-topology | Name an interconnect topology | hardware-security-history | retired | 28 | 24 | 42 |
 | key-derivation-function | Name a key derivation function | hardware-security-history | draft | 0 | 0 | 7 |
+| lgbtq-person-in-computing | Name an LGBTQ+ person in computing | hardware-security-history | draft | 0 | 0 | 0 |
 | logic-gate | Name a logic gate | hardware-security-history | draft | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | draft | 710 | 709 | 28 |
 | memory-technology | Name a computer memory technology | hardware-security-history | draft | 42 | 38 | 5 |
@@ -107,6 +134,7 @@
 | video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | draft | 28 | 26 | 3 |
 | web-attack | Name a web attack | hardware-security-history | draft | 76 | 74 | 0 |
 | win32-api-function | Name a Windows API function | hardware-security-history | draft | 119 | 117 | 0 |
+| woman-in-computing | Name a woman in computing | hardware-security-history | draft | 76 | 74 | 3 |
 | x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | draft | 75 | 74 | 0 |
 | x86-instruction | Name an x86 instruction | hardware-security-history | draft | 1045 | 1044 | 152 |
 | architectural-pattern | Name an architectural pattern | languages-tools | draft | 68 | 67 | 0 |

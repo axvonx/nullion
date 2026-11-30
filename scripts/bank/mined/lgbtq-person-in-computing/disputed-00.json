@@ -1,0 +1,46 @@
+[
+ {
+  "name": "Alan Turing",
+  "a": {
+   "name": "Alan Turing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lynn Conway",
+  "a": {
+   "name": "Lynn Conway",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sophie Wilson",
+  "a": {
+   "name": "Sophie Wilson",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tim Cook",
+  "a": {
+   "name": "Tim Cook",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

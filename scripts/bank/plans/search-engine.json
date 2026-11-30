@@ -1,0 +1,39 @@
+{
+ "listings": [
+  {
+   "repo": "searx/searx",
+   "path": "searx/engines",
+   "type": "file",
+   "exclude": "^__"
+  }
+ ],
+ "wiki": [
+  "Category:Metasearch engines",
+  "Category:Search engine software",
+  "Category:Blog search engines",
+  "Category:Code search engines",
+  "Category:Music search engines"
+ ],
+ "context": [
+  "search engine"
+ ],
+ "covers": {
+  "general web search": [
+   "searx/searx/searx/engines",
+   "Category:Search engine software"
+  ],
+  "vertical search": [
+   "Category:Blog search engines",
+   "Category:Code search engines",
+   "Category:Music search engines",
+   "searx/searx/searx/engines"
+  ],
+  "metasearch engines": [
+   "Category:Metasearch engines",
+   "searx/searx/searx/engines"
+  ],
+  "early web search": [
+   "Category:Search engine software"
+  ]
+ }
+}

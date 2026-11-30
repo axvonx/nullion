@@ -1,0 +1,102 @@
+{
+ "Google Chrome": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Product name of Chrome, a named graphical browser in the scope spec. The scope spec's off-by-one example is Chrome, so the npe tier is wrong."
+ },
+ "Classilla": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mac OS 9 browser with Wikipedia article and category source lines. Niche, so race fits."
+ },
+ "Yahoo Axis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued iOS browser with Wikipedia category and article. Niche, so race fits."
+ },
+ "Midori": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Lightweight independent browser with Wikipedia category and disambiguation evidence. Comparable to Dillo, so leak fits."
+ },
+ "SeaMonkey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mozilla browser suite named by product, with Repology and Wikipedia source lines. Leak tier is plausible."
+ },
+ "ViolaWWW": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early hypertext browser listed in scope examples and Wikipedia category. Heisenbug matches the scope examples."
+ },
+ "Cello": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early hypertext browser listed in scope examples and OS/2 browser category. Heisenbug matches the scope examples."
+ },
+ "Oregano": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Browser product with Wikipedia category and article evidence. Specialist knowledge, so race fits."
+ },
+ "TkWWW": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early Tk-based browser in Wikipedia browser and free-browser categories. Obscure, so heisenbug fits."
+ },
+ "Firefox Focus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mobile privacy browser with Wikipedia category and article. Leak fits privacy-browser tiers like Brave."
+ },
+ "OmniWeb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mac browser with Wikipedia category and article. Niche, so race fits."
+ },
+ "Ungoogled Chromium": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named privacy fork of Chromium, in scope as a forked browser. Its niche status matches Brave's leak tier more than race."
+ },
+ "Xombrero": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Free browser with Wikipedia category and article evidence. Niche, so race fits."
+ },
+ "WinWAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued mobile browser in Wikipedia category and article. Obscure, so heisenbug fits."
+ },
+ "Opera": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graphical browser, listed in scope examples and Repology sources. Npe matches the scope examples."
+ },
+ "IBM WebExplorer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early OS/2 browser in Wikipedia category and article. Heisenbug fits early-web browsers."
+ },
+ "WorldWideWeb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "First web browser, listed in scope examples and Wikipedia category. Heisenbug matches the scope examples."
+ },
+ "Fresco": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Graphical browser with Wikipedia category and article evidence. Specialist knowledge, so race fits."
+ },
+ "QQ Browser": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named browser product in Wikipedia category and article. Moderately known, so race is plausible."
+ },
+ "NetSurf": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Independent-engine browser listed in scope examples with Repology and Wikipedia evidence. Race matches the scope examples."
+ }
+}

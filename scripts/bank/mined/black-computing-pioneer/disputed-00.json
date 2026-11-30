@@ -1,0 +1,92 @@
+[
+ {
+  "name": "Philip Emeagwali",
+  "a": {
+   "name": "Philip Emeagwali",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Christine Darden",
+  "a": {
+   "name": "Christine Darden",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Katherine Johnson",
+  "a": null,
+  "b": {
+   "name": "Katherine Johnson",
+   "aliases": [
+    "Katherine G. Johnson"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mark Dean",
+  "a": null,
+  "b": {
+   "name": "Mark Dean",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dorothy Vaughan",
+  "a": null,
+  "b": {
+   "name": "Dorothy Vaughan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gerald Lawson",
+  "a": null,
+  "b": {
+   "name": "Gerald Lawson",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marian Croak",
+  "a": null,
+  "b": {
+   "name": "Marian Croak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ayanna Howard",
+  "a": null,
+  "b": {
+   "name": "Ayanna Howard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

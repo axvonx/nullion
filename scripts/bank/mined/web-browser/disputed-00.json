@@ -1,0 +1,349 @@
+[
+ {
+  "name": "Dolphin Anty",
+  "a": {
+   "name": "Dolphin Anty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dolphin Anty (Wikipedia Category:Web browsers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amazon Silk",
+  "a": {
+   "name": "Amazon Silk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amazon Silk (Wikipedia Category:Web browsers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Internet Explorer Mobile",
+  "a": {
+   "name": "Internet Explorer Mobile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Internet Explorer Mobile (Wikipedia Category:Discontinued mobile web browsers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vision Mobile Browser",
+  "a": {
+   "name": "Vision Mobile Browser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vision Mobile Browser (Wikipedia Category:Discontinued mobile web browsers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WinWAP",
+  "a": {
+   "name": "WinWAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WinWAP (Wikipedia Category:Discontinued mobile web browsers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ceno Browser",
+  "a": {
+   "name": "Ceno Browser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ceno Browser: Share the Web (Repology fdroid category Browser (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EinkBro",
+  "a": {
+   "name": "EinkBro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EinkBro (Repology fdroid category Browser (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vimb",
+  "a": {
+   "name": "Vimb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vimb (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Timberwolf",
+  "a": {
+   "name": "Timberwolf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timberwolf.lha (Repology os4depot category network/browser (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AmiFire",
+  "a": {
+   "name": "AmiFire",
+   "aliases": [
+    "amifire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "amifire.lha (Repology os4depot category network/browser (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QtWeb",
+  "a": {
+   "name": "QtWeb",
+   "aliases": [
+    "qtweb"
+   ],
+   "judge": "leak",
+   "evidence": "qtweb.lha (Repology os4depot category network/browser (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia Browser for Symbian",
+  "a": {
+   "name": "Nokia Browser for Symbian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia Browser for Symbian (Wikipedia Category:Discontinued mobile web browsers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThunderHawk",
+  "a": {
+   "name": "ThunderHawk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThunderHawk (Wikipedia Category:Discontinued mobile web browsers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Firefox Focus",
+  "a": {
+   "name": "Firefox Focus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Firefox Focus (Wikipedia Category:Web browsers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cake Browser",
+  "a": {
+   "name": "Cake Browser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cake Browser (Wikipedia Category:Discontinued mobile web browsers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "K-Meleon",
+  "a": null,
+  "b": {
+   "name": "K-Meleon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "K-Meleon (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Eww",
+  "a": null,
+  "b": {
+   "name": "Eww",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eww (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GNU IceCat",
+  "a": null,
+  "b": {
+   "name": "GNU IceCat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GNU IceCat (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GreenBrowser",
+  "a": null,
+  "b": {
+   "name": "GreenBrowser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GreenBrowser (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Origyn Web Browser",
+  "a": null,
+  "b": {
+   "name": "Origyn Web Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Origyn Web Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM WebExplorer",
+  "a": null,
+  "b": {
+   "name": "IBM WebExplorer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM WebExplorer (Wikipedia Category:OS/2 web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Beonex Communicator",
+  "a": null,
+  "b": {
+   "name": "Beonex Communicator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beonex Communicator (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Arc",
+  "a": null,
+  "b": {
+   "name": "Arc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arc (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Comet",
+  "a": null,
+  "b": {
+   "name": "Comet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Comet (browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mozilla Application Suite",
+  "a": null,
+  "b": {
+   "name": "Mozilla Application Suite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mozilla Application Suite (Wikipedia Category:OS/2 web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LibreLynx Lite",
+  "a": null,
+  "b": {
+   "name": "LibreLynx Lite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LibreLynx Lite (Repology fdroid category Browser (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Conkeror",
+  "a": null,
+  "b": {
+   "name": "Conkeror",
+   "aliases": [
+    "conkeror"
+   ],
+   "judge": "race",
+   "evidence": "conkeror (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Avast Secure Browser",
+  "a": null,
+  "b": {
+   "name": "Avast Secure Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Avast Secure Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cốc Cốc",
+  "a": null,
+  "b": {
+   "name": "Cốc Cốc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cốc Cốc (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CM Browser",
+  "a": null,
+  "b": {
+   "name": "CM Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CM Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SRWare Iron",
+  "a": null,
+  "b": {
+   "name": "SRWare Iron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SRWare Iron (Wikipedia Category:Web browsers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,115 @@
+[
+ {
+  "name": "Sega Genesis Mini",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Halcyon",
+  "aliases": [
+   "Halcyon (console)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GP2X",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Xbox Series X",
+  "aliases": [
+   "Xbox Series S",
+   "Xbox Series X and Series S",
+   "Series X",
+   "XSX"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Telejogo",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Interton Video 2400",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ColecoVision",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Gamate",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Konix Multisystem",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Atari Game Brain",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Ultravision Video Arcade System",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Game.com",
+  "aliases": [
+   "Tiger Game.com"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GCW Zero",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SwanCrystal",
+  "aliases": [
+   "WonderSwan Crystal"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VTech Socrates",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Epoch Game Pocket Computer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Caanoo",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TV Tennis Electrotennis",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Children's Discovery System",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Neo Geo Pocket",
+  "aliases": [
+   "NGP"
+  ],
+  "tier": "Memory leak"
+ }
+]

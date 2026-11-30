@@ -1,0 +1,72 @@
+{
+ "error": "timekeeping-bug: only 1 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "heads": [
+   "rollover",
+   "bug",
+   "overflow",
+   "wraparound"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "src/postgres",
+   "src/redis",
+   "src/systemd",
+   "src/cpython"
+  ],
+  "wiki": [
+   "Category:Timekeeping",
+   "Category:Timekeeping components",
+   "Category:History of timekeeping"
+  ],
+  "context": [
+   "bug"
+  ],
+  "covers": {
+   "date-field rollover": [
+    "Category:Timekeeping",
+    "kernel",
+    "src/linux",
+    "src/freebsd",
+    "src/xnu",
+    "src/cpython",
+    "src/postgres"
+   ],
+   "binary counter overflow": [
+    "Category:Timekeeping",
+    "kernel",
+    "src/linux",
+    "src/freebsd",
+    "src/xnu",
+    "src/redis",
+    "src/systemd"
+   ],
+   "week-counter rollover": [
+    "Category:Timekeeping",
+    "Category:History of timekeeping",
+    "kernel",
+    "src/linux",
+    "src/freebsd"
+   ],
+   "leap time": [
+    "Category:Timekeeping",
+    "Category:History of timekeeping",
+    "kernel",
+    "src/linux",
+    "src/systemd",
+    "src/cpython"
+   ],
+   "clock arithmetic drift": [
+    "Category:Timekeeping",
+    "Category:Timekeeping components",
+    "kernel",
+    "src/linux",
+    "src/freebsd",
+    "src/xnu"
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py social-network  [0s, exit 0]
+social-network: 203 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py social-network  [0s, exit 0]
+social-network: Wikipedia 178/203
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py social-network  [0s, exit 0]
+social-network: 203 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py social-network  [0s, exit 0]
+social-network: Wikipedia 178/203
+

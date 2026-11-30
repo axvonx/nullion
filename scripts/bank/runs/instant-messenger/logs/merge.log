@@ -1,0 +1,13 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py instant-messenger /Users/axvon/nullion/scripts/bank/mined/instant-messenger/final.json /Users/axvon/nullion/scripts/bank/mined/instant-messenger/agreed /Users/axvon/nullion/scripts/bank/mined/instant-messenger/resolved  [0s, exit 0]
+instant-messenger: 44 new candidates -> /Users/axvon/nullion/scripts/bank/mined/instant-messenger/final.json; 0 aliases added to bank/everyday-computing/instant-messenger.md
+
+--- haiku call, 2s, exit 0, prompt 409 chars, stdout 13 chars
+{"0": "same"}
+stderr: usage: 1456 in, 56 out
+--- haiku call, 9s, exit 0, prompt 5267 chars, stdout 1325 chars
+{"bitflip": {"name": "BitlBee", "why": "An IRC server that bridges IM networks such as XMPP, ICQ and MSN into IRC channels, so almost nobody would name it as an instant messenger."}, "womm": [], "womm_none": "No accepted messenger has the iconic, retold status of the owner's picks; the obscure ones (Tox, Gadu-Gadu, Centericq) are niche but not clever oddities or in-jokes.", "contenders": {"bitflip": [{"name": "Finch", "why": "A text-mode ncurses front end to libpurple that runs multi-network chat in a terminal, but it is mostly a niche Pidgin sibling."}, {"name": "Mcabber", "why": "A small console XMPP client that is real and exotic, though it is barely known outside Unix terminal users."}, {"name": "Tkabber", "why": "A Tcl/Tk XMPP client from the Jabber era, real and verifiable, but rarely typed by anyone."}], "womm": [{"name": "Tox", "why": "A serverless, encrypted messenger protocol with a cult following and a history of ambitious, abandoned forks, but no famous joke or anecdote."}, {"name": "Gadu-Gadu", "why": "Poland's long-running messenger, known for its well-known bugs and the national nostalgia around it, though it is regional rather than a show-off pick."}, {"name": "Centericq", "why": "A cult console ICQ client from the Unix world that nerds remember fondly, but it is not a famous oddity."}]}}
+stderr: usage: 3548 in, 1516 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/instant-messenger/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+instant-messenger: filled 43 answers
+then: npm run bank:index && npm test
+

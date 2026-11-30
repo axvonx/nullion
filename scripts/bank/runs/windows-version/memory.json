@@ -1,0 +1,529 @@
+{
+ "subkinds": [
+  {
+   "name": "consumer Windows",
+   "answers": [
+    {
+     "name": "Windows 95",
+     "aliases": [
+      "Win95",
+      "Win 95",
+      "Windows '95"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows 98",
+     "aliases": [
+      "Win98",
+      "Win 98",
+      "Windows '98"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows 10",
+     "aliases": [
+      "Win10",
+      "Win 10"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows 11",
+     "aliases": [
+      "Win11",
+      "Win 11"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows 3.1",
+     "aliases": [
+      "Win3.1",
+      "Win 3.1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Me",
+     "aliases": [
+      "WinME",
+      "Windows Millennium",
+      "Millennium Edition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 1.0",
+     "aliases": [
+      "Win1.0",
+      "Win 1.0",
+      "Windows 1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 2.0",
+     "aliases": [
+      "Win2.0",
+      "Win 2.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows 3.0",
+     "aliases": [
+      "Win3.0",
+      "Win 3.0"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued versions of Microsoft Windows",
+     "why": "lists retired Windows releases"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "OS list with Windows release names"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows",
+     "why": "umbrella category for Windows articles"
+    }
+   ]
+  },
+  {
+   "name": "NT line",
+   "answers": [
+    {
+     "name": "Windows XP",
+     "aliases": [
+      "WinXP",
+      "Win XP",
+      "Windows Experience"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows NT 4.0",
+     "aliases": [
+      "NT 4.0",
+      "NT4",
+      "WinNT4",
+      "Windows NT 4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 2000",
+     "aliases": [
+      "Win2000",
+      "Win2K",
+      "Windows 2K",
+      "W2K"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Vista",
+     "aliases": [
+      "Vista",
+      "Win Vista"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 7",
+     "aliases": [
+      "Win7",
+      "Win 7",
+      "Seven"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 8",
+     "aliases": [
+      "Win8",
+      "Win 8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 8.1",
+     "aliases": [
+      "Win8.1",
+      "Win 8.1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows NT 3.1",
+     "aliases": [
+      "NT 3.1",
+      "NT3.1",
+      "WinNT 3.1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows NT 3.5",
+     "aliases": [
+      "NT 3.5",
+      "NT3.5"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows NT 3.51",
+     "aliases": [
+      "NT 3.51",
+      "NT3.51"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued versions of Microsoft Windows",
+     "why": "lists retired NT-line releases"
+    },
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "why": "Win32 and NT-era headers naming NT versions"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "OS list with NT-line release names"
+    }
+   ]
+  },
+  {
+   "name": "Server",
+   "answers": [
+    {
+     "name": "Windows Server 2003",
+     "aliases": [
+      "Server 2003",
+      "WS2003",
+      "Win Server 2003"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Server 2008",
+     "aliases": [
+      "Server 2008",
+      "WS2008"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Server 2008 R2",
+     "aliases": [
+      "Server 2008 R2",
+      "WS2008 R2",
+      "2008 R2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Server 2012",
+     "aliases": [
+      "Server 2012",
+      "WS2012"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Server 2012 R2",
+     "aliases": [
+      "Server 2012 R2",
+      "WS2012 R2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Server 2016",
+     "aliases": [
+      "Server 2016",
+      "WS2016"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Server 2019",
+     "aliases": [
+      "Server 2019",
+      "WS2019"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Server 2022",
+     "aliases": [
+      "Server 2022",
+      "WS2022"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Server 2025",
+     "aliases": [
+      "Server 2025",
+      "WS2025"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Small Business Server",
+     "aliases": [
+      "SBS",
+      "Small Business Server"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Home Server",
+     "aliases": [
+      "WHS",
+      "Home Server"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows",
+     "why": "umbrella category covering Server releases"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "why": "driver docs referencing Server OS versions"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "OS list naming Server releases"
+    }
+   ]
+  },
+  {
+   "name": "CE and embedded",
+   "answers": [
+    {
+     "name": "Windows CE",
+     "aliases": [
+      "WinCE",
+      "Win CE",
+      "WCE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Embedded Compact",
+     "aliases": [
+      "WEC7",
+      "Embedded Compact"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows XP Embedded",
+     "aliases": [
+      "XPe",
+      "WinXPe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Embedded Standard",
+     "aliases": [
+      "WES",
+      "WES7",
+      "Embedded Standard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Embedded POSReady",
+     "aliases": [
+      "POSReady",
+      "WEPOSReady"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Embedded for Point of Service",
+     "aliases": [
+      "WEPOS",
+      "POS Ready"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Embedded Handheld",
+     "aliases": [
+      "Embedded Handheld",
+      "WEH"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows",
+     "why": "umbrella category covering embedded Windows lines"
+    },
+    {
+     "kind": "local",
+     "ref": "src/win32",
+     "why": "CE and embedded platform references in Win32 code"
+    }
+   ]
+  },
+  {
+   "name": "Mobile and phone",
+   "answers": [
+    {
+     "name": "Windows Mobile",
+     "aliases": [
+      "WinMobile",
+      "Win Mobile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Phone 7",
+     "aliases": [
+      "WP7",
+      "Win Phone 7",
+      "WinPhone 7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Phone 8",
+     "aliases": [
+      "WP8",
+      "Win Phone 8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 10 Mobile",
+     "aliases": [
+      "Win10 Mobile",
+      "W10M"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Phone 7.5",
+     "aliases": [
+      "WP7.5",
+      "Mango"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Phone 8.1",
+     "aliases": [
+      "WP8.1",
+      "WP 8.1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Smartphone",
+     "aliases": [
+      "Smartphone",
+      "WinSmartphone"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Phone",
+     "why": "articles on Windows Phone releases"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows",
+     "why": "umbrella category covering mobile Windows"
+    }
+   ]
+  },
+  {
+   "name": "cancelled projects",
+   "answers": [
+    {
+     "name": "Longhorn",
+     "aliases": [
+      "Windows Longhorn",
+      "Project Longhorn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cairo",
+     "aliases": [
+      "Windows Cairo",
+      "Project Cairo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chicago",
+     "aliases": [
+      "Windows Chicago",
+      "Project Chicago"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Neptune",
+     "aliases": [
+      "Windows Neptune",
+      "Project Neptune"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blackcomb",
+     "aliases": [
+      "Windows Blackcomb",
+      "Project Blackcomb"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cancelled projects",
+     "why": "lists cancelled software projects"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued versions of Microsoft Windows",
+     "why": "covers Windows versions that never shipped"
+    }
+   ]
+  }
+ ]
+}

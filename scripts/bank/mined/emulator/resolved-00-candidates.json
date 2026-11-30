@@ -1,0 +1,258 @@
+{
+ "emulator": [
+  {
+   "name": "Atari800",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged Atari 8-bit emulator"
+  },
+  {
+   "name": "Caprice32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged Amstrad CPC emulator"
+  },
+  {
+   "name": "FCEUX",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Packaged NES emulator"
+  },
+  {
+   "name": "mGBA",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standalone GBA emulator project, packaged"
+  },
+  {
+   "name": "VisualBoyAdvance",
+   "aliases": [
+    "vbam",
+    "visualboyadvance-m"
+   ],
+   "judge": "npe",
+   "why": "Well-known GBA emulator, Wikipedia article"
+  },
+  {
+   "name": "Flycast",
+   "aliases": [],
+   "judge": "race",
+   "why": "Packaged Dreamcast emulator"
+  },
+  {
+   "name": "DeSmuME",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standalone DS emulator project"
+  },
+  {
+   "name": "melonDS",
+   "aliases": [],
+   "judge": "race",
+   "why": "Packaged DS emulator, Wikipedia article"
+  },
+  {
+   "name": "Xemu",
+   "aliases": [
+    "Xemu (emulator)"
+   ],
+   "judge": "leak",
+   "why": "Original Xbox emulator, Wikipedia article"
+  },
+  {
+   "name": "ShadPS4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged PS4 emulator"
+  },
+  {
+   "name": "Virtual Jaguar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real Jaguar emulator, but unverified in batch"
+  },
+  {
+   "name": "Yabause",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sega Saturn emulator, packaged"
+  },
+  {
+   "name": "SIMH",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic computer multi-system emulator, packaged"
+  },
+  {
+   "name": "Mini vMac",
+   "aliases": [
+    "minivmac"
+   ],
+   "judge": "heisenbug",
+   "why": "Packaged Macintosh Plus emulator"
+  },
+  {
+   "name": "DOSEMU",
+   "aliases": [],
+   "judge": "race",
+   "why": "DOS emulator for Linux, packaged"
+  },
+  {
+   "name": "Virtual PC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "x86 emulator, later versions virtualised"
+  },
+  {
+   "name": "RealPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "x86 emulator, Wikipedia article"
+  },
+  {
+   "name": "JPC (emulator)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Java x86 PC emulator, Wikipedia article"
+  },
+  {
+   "name": "Bleem!",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Early PlayStation emulator, Wikipedia article"
+  },
+  {
+   "name": "EPSXe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "PlayStation emulator, Wikipedia article"
+  },
+  {
+   "name": "Connectix Virtual Game Station",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mac PlayStation emulator, Wikipedia article"
+  },
+  {
+   "name": "NESticle",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Well-known NES emulator, Wikipedia article"
+  },
+  {
+   "name": "UltraHLE",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Famous N64 emulator, Wikipedia article"
+  },
+  {
+   "name": "Project Unreality",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "N64 emulator project, Wikipedia article"
+  },
+  {
+   "name": "PCSX-Reloaded",
+   "aliases": [],
+   "judge": "leak",
+   "why": "PlayStation emulator fork, Wikipedia article"
+  },
+  {
+   "name": "Wzonka-Lad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wikipedia emulator, hardware target unclear"
+  },
+  {
+   "name": "Fellow",
+   "aliases": [
+    "Fellow (emulator)"
+   ],
+   "judge": "heisenbug",
+   "why": "Amiga emulator, Wikipedia article"
+  },
+  {
+   "name": "Frodo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged C64 emulator"
+  },
+  {
+   "name": "SimCoupe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged SAM Coupe emulator"
+  },
+  {
+   "name": "Free42",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged HP-42S calculator emulator"
+  },
+  {
+   "name": "xtrs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged TRS-80 emulator"
+  },
+  {
+   "name": "x48",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged HP-48 calculator emulator"
+  },
+  {
+   "name": "quasi88",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged PC-8801 emulator"
+  },
+  {
+   "name": "XRoar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged Dragon/CoCo emulator"
+  },
+  {
+   "name": "gnuboy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged Game Boy emulator"
+  },
+  {
+   "name": "SameBoy",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standalone Game Boy emulator project"
+  },
+  {
+   "name": "Tuxnes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged NES emulator"
+  },
+  {
+   "name": "Gens",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Genesis emulator, Wikipedia article"
+  },
+  {
+   "name": "DGen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Packaged Genesis emulator"
+  },
+  {
+   "name": "SMS Plus",
+   "aliases": [
+    "smsplus"
+   ],
+   "judge": "heisenbug",
+   "why": "Sega Master System emulator project"
+  }
+ ]
+}

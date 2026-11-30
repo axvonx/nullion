@@ -1,0 +1,92 @@
+{
+ "listings": [
+  {
+   "repo": "nvaccess/nvda",
+   "path": "source/brailleDisplayDrivers",
+   "type": "file",
+   "exclude": "^__init__$"
+  },
+  {
+   "repo": "brltty/brltty",
+   "path": "Drivers/Braille",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "screen reader",
+  "magnifier",
+  "Braille display"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/win32"
+ ],
+ "wiki": [
+  "Category:Assistive technology",
+  "Category:Screen readers",
+  "Category:Braille",
+  "Category:Braille technology"
+ ],
+ "repology": [
+  {
+   "repo": "altsisyphus",
+   "category": "Accessibility"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "app-accessibility"
+  }
+ ],
+ "context": [
+  "accessibility",
+  "assistive",
+  "screen reader",
+  "Braille"
+ ],
+ "covers": {
+  "Screen readers": [
+   "Category:Screen readers",
+   "Category:Assistive technology",
+   "repology:altsisyphus/Accessibility",
+   "repology:liguros_develop/app-accessibility",
+   "kernel",
+   "src/linux"
+  ],
+  "Magnification and display accommodations": [
+   "Category:Assistive technology",
+   "repology:altsisyphus/Accessibility",
+   "repology:liguros_develop/app-accessibility",
+   "src/win32"
+  ],
+  "Braille": [
+   "Category:Braille",
+   "Category:Braille technology",
+   "nvaccess/nvda/source/brailleDisplayDrivers",
+   "brltty/brltty/Drivers/Braille",
+   "src/freebsd"
+  ],
+  "Keyboard and pointer accommodations": [
+   "Category:Assistive technology",
+   "repology:altsisyphus/Accessibility",
+   "src/win32",
+   "kernel"
+  ],
+  "Switch access and scanning": [
+   "Category:Assistive technology",
+   "repology:altsisyphus/Accessibility",
+   "src/linux"
+  ],
+  "Speech and voice control": [
+   "Category:Assistive technology",
+   "repology:altsisyphus/Accessibility",
+   "src/win32"
+  ],
+  "Alternative input for severe disability": [
+   "Category:Assistive technology",
+   "repology:altsisyphus/Accessibility",
+   "kernel"
+  ]
+ }
+}

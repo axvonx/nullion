@@ -1,0 +1,517 @@
+[
+ {
+  "name": "Pidgin",
+  "a": {
+   "name": "Pidgin",
+   "aliases": [
+    "Pidgin (software)"
+   ],
+   "judge": "npe",
+   "evidence": "pidgin (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gajim",
+  "a": {
+   "name": "Gajim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gajim (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Psi",
+  "a": {
+   "name": "Psi",
+   "aliases": [
+    "Psi (instant messaging client)"
+   ],
+   "judge": "npe",
+   "evidence": "psi (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kopete",
+  "a": {
+   "name": "Kopete",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kopete (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Adium",
+  "a": {
+   "name": "Adium",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Adium (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Trillian",
+  "a": {
+   "name": "Trillian",
+   "aliases": [
+    "Trillian (software)"
+   ],
+   "judge": "npe",
+   "evidence": "Trillian (software) (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Miranda NG",
+  "a": {
+   "name": "Miranda NG",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Miranda NG (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Empathy",
+  "a": {
+   "name": "Empathy",
+   "aliases": [
+    "Empathy (software)"
+   ],
+   "judge": "race",
+   "evidence": "empathy (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Finch",
+  "a": {
+   "name": "Finch",
+   "aliases": [
+    "Finch (software)"
+   ],
+   "judge": "race",
+   "evidence": "Finch (software) (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Instantbird",
+  "a": {
+   "name": "Instantbird",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Instantbird (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tkabber",
+  "a": {
+   "name": "Tkabber",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tkabber (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Conversations",
+  "a": {
+   "name": "Conversations",
+   "aliases": [
+    "Conversations (software)"
+   ],
+   "judge": "race",
+   "evidence": "Conversations (software) (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Talk",
+  "a": {
+   "name": "Google Talk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Talk (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Facebook Messenger",
+  "a": {
+   "name": "Facebook Messenger",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Facebook Messenger (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IChat",
+  "a": {
+   "name": "IChat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IChat (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Skype",
+  "a": {
+   "name": "Skype",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "get-skype (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Viber",
+  "a": {
+   "name": "Viber",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "viber (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Telegram",
+  "a": {
+   "name": "Telegram",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "purple-telegram (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wire",
+  "a": {
+   "name": "Wire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wire-desktop (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Discord",
+  "a": {
+   "name": "Discord",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "purple-discord (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Slack",
+  "a": {
+   "name": "Slack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "purple-slack (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mattermost",
+  "a": {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "purple-mattermost (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rocket.Chat",
+  "a": {
+   "name": "Rocket.Chat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hangouts",
+  "a": {
+   "name": "Hangouts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "purple-hangouts (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Olvid",
+  "a": {
+   "name": "Olvid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Olvid (Repology fdroid category Messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ayttm",
+  "a": {
+   "name": "Ayttm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ayttm (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BitlBee",
+  "a": {
+   "name": "BitlBee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bitlbee (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Centericq",
+  "a": {
+   "name": "Centericq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Centericq (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Licq",
+  "a": {
+   "name": "Licq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "licq (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spark",
+  "a": {
+   "name": "Spark",
+   "aliases": [
+    "Spark (XMPP client)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spark (XMPP client) (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xabber",
+  "a": {
+   "name": "Xabber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xabber (Wikipedia Category:XMPP clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mcabber",
+  "a": {
+   "name": "Mcabber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mcabber (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Profanity",
+  "a": {
+   "name": "Profanity",
+   "aliases": [
+    "Profanity (instant messaging client)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "profanity (Repology opensuse_leap_15_6 category Productivity/Networking/Instant Messenger (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vacuum-IM",
+  "a": {
+   "name": "Vacuum-IM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vacuum-im (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "qTox",
+  "a": {
+   "name": "qTox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "qtox (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tox",
+  "a": {
+   "name": "Tox",
+   "aliases": [
+    "Tox (protocol)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tox (protocol) (Wikipedia Category:VoIP protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Matrix",
+  "a": {
+   "name": "Matrix",
+   "aliases": [
+    "Matrix (protocol)"
+   ],
+   "judge": "npe",
+   "evidence": "pidgin-plugin-matrix (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NeoChat",
+  "a": {
+   "name": "NeoChat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "neochat (Repology opensuse_leap_15_6 category Productivity/Networking/Instant Messenger (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Quaternion",
+  "a": {
+   "name": "Quaternion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "quaternion (Repology rosa_13 category Networking/Instant messaging (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ruqola",
+  "a": {
+   "name": "Ruqola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruqola (Repology opensuse_leap_15_6 category Productivity/Networking/Instant Messenger (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gadu-Gadu",
+  "a": {
+   "name": "Gadu-Gadu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Message Session Relay Protocol",
+  "a": {
+   "name": "Message Session Relay Protocol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Message Session Relay Protocol (Wikipedia Category:VoIP protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OMA Instant Messaging and Presence Service",
+  "a": {
+   "name": "OMA Instant Messaging and Presence Service",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OMA Instant Messaging and Presence Service (Wikipedia Category:IMS services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CenterIM",
+  "a": {
+   "name": "CenterIM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ICQ",
+  "a": null,
+  "b": {
+   "name": "ICQ",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

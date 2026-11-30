@@ -1,0 +1,174 @@
+{
+ "id": "spreadsheet-function",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:10+00:00",
+   "seconds": 13,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:23+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:23+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:24+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:24+00:00",
+   "seconds": 37,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:01+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:08:01+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:01+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:08:01+00:00",
+   "seconds": 25,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:26+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:08:26+00:00",
+   "seconds": 12,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:39+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:18:03+00:00",
+   "seconds": 23,
+   "pipeline": 1,
+   "commit": "90d7556+dirty",
+   "finished": "2026-11-30T22:18:26+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:23:02+00:00",
+   "seconds": 27,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:29+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:23:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:29+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:23:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:29+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:23:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:30+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:23:30+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:30+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 106, pass B kept 107 of 230 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "30/30 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 54/54 common and mid probe answers playable (100%); all depths 82/82 (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/spreadsheet-function-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "2/166 answers have an article (0 found now) (1%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 15/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/spreadsheet-function.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (DOLLARFR; INDIRECT): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 230,
+  "summary": "spreadsheet-function: 228 mined lines from 2 sources -> 1 batches in scripts/bank/mined/spreadsheet-function"
+ },
+ "filter": [
+  "batch-00.a: 106 kept",
+  "batch-00.b: 107 kept"
+ ],
+ "compare": "spreadsheet-function: 81 agreed, 31 disputed (28%) across 1 batches",
+ "escalate": "31 disputes in 1 calls -> 31 kept (2 low-confidence -> Inbox), 0 dropped",
+ "samename": "29 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "DOLLARFR",
+  "womm": [
+   "INDIRECT"
+  ]
+ },
+ "merge": "110 tiered answers, 2 in the Inbox",
+ "aliases": "1 categories: 1 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "spreadsheet-function: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "0 listed answers the bank lacks; 27 proposed sources exist (design/source-audit/spreadsheet-function.md)",
+ "recall": {
+  "head_share": 1.0,
+  "playable": 82,
+  "real": 82,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/spreadsheet-function-probe.md"
+ },
+ "links": "2/166 answers have an article (0 found now)",
+ "search": "spreadsheet-function: 166 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/spreadsheet-function.md"
+}

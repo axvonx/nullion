@@ -1,0 +1,34 @@
+{
+ "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 758 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest",
+ "plan": {
+  "wiki": [
+   "Category:Personal computers",
+   "Category:Personal computing",
+   "Category:Dell personal computers",
+   "Category:HP personal computers",
+   "Category:Handheld personal computers"
+  ],
+  "covers": {
+   "computer scientists and mathematicians": [
+    "Category:Personal computers",
+    "Category:Personal computing"
+   ],
+   "hardware and chip engineers": [
+    "Category:Personal computers",
+    "Category:Dell personal computers",
+    "Category:HP personal computers",
+    "Category:Handheld personal computers"
+   ],
+   "software developers and engineers": [
+    "Category:Personal computing",
+    "Category:Personal computers",
+    "Category:Handheld personal computers"
+   ],
+   "technology executives and founders": [
+    "Category:Personal computers",
+    "Category:Dell personal computers",
+    "Category:HP personal computers"
+   ]
+  }
+ }
+}

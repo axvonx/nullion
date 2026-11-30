@@ -1,0 +1,101 @@
+{
+ "software-failure": [
+  {
+   "name": "Therac-25",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Heartbleed",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cloudbleed",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Log4Shell",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Shellshock",
+   "aliases": [
+    "Shellshock (software bug)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dirty COW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KRACK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stagefright",
+   "aliases": [
+    "Stagefright (bug)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BlueKeep",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Zerologon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Metafile vulnerability",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PrintNightmare",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hertzbleed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Ripple20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "DROWN attack",
+   "aliases": [
+    "DROWN"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": []
+ }
+}

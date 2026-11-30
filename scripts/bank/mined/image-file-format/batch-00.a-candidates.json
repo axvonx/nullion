@@ -1,0 +1,484 @@
+{
+ "image-file-format": [
+  {
+   "name": "PNG",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "png (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "JPEG",
+   "aliases": [
+    "JPEG File Interchange Format"
+   ],
+   "judge": "off-by-one",
+   "evidence": "jpeg (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "GIF",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "gif (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "BMP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "bmp (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "SVG",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "svg (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "TIFF",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tiff (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "WebP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "webp (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "EPS",
+   "aliases": [
+    "Encapsulated PostScript"
+   ],
+   "judge": "npe",
+   "evidence": "Encapsulated PostScript (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "PNM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "pnm (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "XPM",
+   "aliases": [
+    "X PixMap"
+   ],
+   "judge": "npe",
+   "evidence": "xpm (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "TGA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tga (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "PCX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pcx (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "ILBM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ILBM (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "WMF",
+   "aliases": [
+    "Windows Metafile"
+   ],
+   "judge": "leak",
+   "evidence": "wmf (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "CGM",
+   "aliases": [
+    "Computer Graphics Metafile"
+   ],
+   "judge": "leak",
+   "evidence": "Computer Graphics Metafile (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "QOI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qoi (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "JPEG XL",
+   "aliases": [
+    "JXL"
+   ],
+   "judge": "race",
+   "evidence": "jxl (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "EMF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emf (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "XBM",
+   "aliases": [
+    "X BitMap"
+   ],
+   "judge": "race",
+   "evidence": "xbm (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "GEM IMG",
+   "aliases": [
+    "IMG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Garmin .img (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "PICT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pict (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "SGI RGB",
+   "aliases": [
+    "Silicon Graphics Image"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silicon Graphics Image (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "Utah RLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rle (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Sun Raster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sun Raster (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "JPEG 2000",
+   "aliases": [
+    "JP2"
+   ],
+   "judge": "leak",
+   "evidence": "jp2 (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "JPEG XR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JPEG XR (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "JPEG XT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JPEG XT (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "JBIG",
+   "aliases": [
+    "Joint Bi-level Image Experts Group"
+   ],
+   "judge": "leak",
+   "evidence": "jbig (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "JBIG2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JBIG2 (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "HEIC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "heic (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "ICNS",
+   "aliases": [
+    "Apple Icon Image format"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Icon Image format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "DDS",
+   "aliases": [
+    "DirectDraw Surface"
+   ],
+   "judge": "race",
+   "evidence": "dds (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "DIB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dib (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "DNG",
+   "aliases": [
+    "Digital Negative"
+   ],
+   "judge": "leak",
+   "evidence": "dng (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "DPX",
+   "aliases": [
+    "Digital Picture Exchange"
+   ],
+   "judge": "race",
+   "evidence": "dpx (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "OpenEXR",
+   "aliases": [
+    "EXR"
+   ],
+   "judge": "race",
+   "evidence": "exr (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "FITS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fits (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "FLIF",
+   "aliases": [
+    "Free Lossless Image Format"
+   ],
+   "judge": "race",
+   "evidence": "flif (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "FlashPix",
+   "aliases": [
+    "FPX"
+   ],
+   "judge": "race",
+   "evidence": "fpx (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "RGBE",
+   "aliases": [
+    "RGBE image format"
+   ],
+   "judge": "race",
+   "evidence": "RGBE image format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "MIFF",
+   "aliases": [
+    "Magick Image File Format"
+   ],
+   "judge": "race",
+   "evidence": "miff (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "MTV",
+   "aliases": [
+    "MTV Ray Tracer graphic file"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mtv (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "OpenRaster",
+   "aliases": [
+    "ORA"
+   ],
+   "judge": "race",
+   "evidence": "ora (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "PCD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pcd (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "PSD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "psd (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "PICtor PIC",
+   "aliases": [
+    "PICtor PIC image format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PICtor PIC image format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "Ultra HDR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ultra HDR (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "Farbfeld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "farbfeld (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Sixel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sixel (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "VML",
+   "aliases": [
+    "Vector Markup Language"
+   ],
+   "judge": "leak",
+   "evidence": "Vector Markup Language (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "VICAR",
+   "aliases": [
+    "VICAR file format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vicar (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "VIFF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "viff (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "WBMP",
+   "aliases": [
+    "Wireless Application Protocol Bitmap Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wbmp (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "WPG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wpg (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "XWD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xwd (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "RLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rla (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "AVS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "avs (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "CALS Raster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CALS Raster file format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "AAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "aai (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "ART",
+   "aliases": [
+    "ART image file format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "art (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "CUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cut (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Cartesian Perceptual Compression",
+   "aliases": [
+    "CIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cip (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "BPG",
+   "aliases": [
+    "Better Portable Graphics"
+   ],
+   "judge": "race",
+   "evidence": "Better Portable Graphics (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "PGF",
+   "aliases": [
+    "Progressive Graphics File"
+   ],
+   "judge": "race",
+   "evidence": "PGF/TikZ (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "Scitex CT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scitex CT (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "IVUE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IVUE (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "Cineon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cineon (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "XCF",
+   "aliases": [
+    "XCF (file format)"
+   ],
+   "judge": "leak",
+   "evidence": "xcf (ImageMagick/ImageMagick/coders (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "PCX",
+  "XBM",
+  "ILBM"
+ ],
+ "bitflip_candidates": [
+  "Utah RLE",
+  "Sun Raster",
+  "Scitex CT"
+ ]
+}

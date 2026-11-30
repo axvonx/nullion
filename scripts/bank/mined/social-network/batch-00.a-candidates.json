@@ -1,0 +1,466 @@
+{
+ "social-network": [
+  {
+   "name": "Facebook",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Facebook (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "TikTok",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Alt TikTok (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Bluesky",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bluesky (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Mastodon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mastodon (social network) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tumblr (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Flickr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flickr (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Badoo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Badoo (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "BeReal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BeReal (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Odnoklassniki",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Odnoklassniki (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "VK",
+   "aliases": [
+    "VKontakte"
+   ],
+   "judge": "race",
+   "evidence": "VK (service) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Viadeo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Viadeo (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "XING",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "XING (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Plaxo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Plaxo (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Ryze",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ryze (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Dodgeball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dodgeball (service) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Brightkite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brightkite (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Loopt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Loopt (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Gowalla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gowalla (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "ResearchGate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ResearchGate (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Academia.edu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Academia.edu (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Yik Yak (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Yubo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Yubo (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Threads",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Threads (social network) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Clubhouse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clubhouse (app) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Hornet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hornet (app) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Lasso",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lasso (video sharing app) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Spaces",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Spaces (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Eva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eva (social network) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Fling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fling (social network) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Gaydar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gaydar (website) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Hive Social",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hive Social (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Dopplr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dopplr (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Doximity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Doximity (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Mobli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mobli (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Myartspace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Myartspace (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "NSosyal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NSosyal (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Naymz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Naymz (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Nattr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nattr (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Lego Life",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lego Life (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Koo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Koo (social network) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Roposo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Roposo (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "ShareChat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ShareChat (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Xiaohongshu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xiaohongshu (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Scruff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scruff (app) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Shapr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shapr (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "RallyPoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RallyPoint (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "ReverbNation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ReverbNation (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Twine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Twine (social network) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Viva Engage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Viva Engage (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "WhoSay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WhoSay (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "WhosHere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WhosHere (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Whrrl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whrrl (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Wall.fm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wall.fm (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Wanelo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wanelo (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Zorpia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zorpia (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Vero",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vero (app) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Movim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Movim (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Misskey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Misskey (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Lapse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lapse (social network) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Plazes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plazes (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "GyPSii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GyPSii (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "GuySpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GuySpy (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Bondee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bondee (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "BeBee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BeBee (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Amino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amino (app) (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Jiepang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jiepang (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Hoplr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hoplr (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Front Porch Forum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Front Porch Forum (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Sober Grid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sober Grid (Wikipedia Category:Social networks (article titles))"
+  },
+  {
+   "name": "Gbanga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gbanga (Wikipedia Category:Social networks (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Mastodon",
+   "aliases": [],
+   "judge": "race",
+   "src": true
+  },
+  {
+   "name": "Bluesky",
+   "aliases": [],
+   "judge": "race",
+   "src": true
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "npe",
+   "src": true
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Plazes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  },
+  {
+   "name": "Brightkite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  },
+  {
+   "name": "WhosHere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  }
+ ]
+}

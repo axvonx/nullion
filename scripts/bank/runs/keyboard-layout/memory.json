@@ -1,0 +1,460 @@
+{
+ "subkinds": [
+  {
+   "name": "National standard layouts",
+   "answers": [
+    {
+     "name": "QWERTY",
+     "aliases": [
+      "qwerty",
+      "QWERTY layout",
+      "US QWERTY"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AZERTY",
+     "aliases": [
+      "azerty",
+      "French AZERTY",
+      "AZERTY layout"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "QWERTZ",
+     "aliases": [
+      "qwertz",
+      "German QWERTZ",
+      "QWERTZ layout"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ЙЦУКЕН",
+     "aliases": [
+      "JCUKEN",
+      "YCUKEN",
+      "Russian layout",
+      "ЙЦУКЕН layout"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Canadian French",
+     "aliases": [
+      "CSA",
+      "Canadian French layout",
+      "CA-FR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UK QWERTY",
+     "aliases": [
+      "British layout",
+      "UK layout",
+      "British QWERTY"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Spanish QWERTY",
+     "aliases": [
+      "Spanish layout",
+      "Spanish keyboard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Italian QWERTY",
+     "aliases": [
+      "Italian layout",
+      "Italian keyboard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Swiss German",
+     "aliases": [
+      "Swiss German layout",
+      "Swiss QWERTZ",
+      "Swiss layout"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Greek",
+     "aliases": [
+      "Greek layout",
+      "Greek keyboard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arabic",
+     "aliases": [
+      "Arabic layout",
+      "Arabic keyboard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hebrew",
+     "aliases": [
+      "Hebrew layout",
+      "Hebrew keyboard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Turkish Q",
+     "aliases": [
+      "Turkish Q layout",
+      "Turkish QWERTY"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ukrainian",
+     "aliases": [
+      "Ukrainian layout",
+      "Ukrainian keyboard"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Keyboard layouts",
+     "why": "enumerates layouts directly"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/QWERTY",
+     "why": "national QWERTY variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AZERTY",
+     "why": "French and related national layouts"
+    }
+   ]
+  },
+  {
+   "name": "Alternative and ergonomic layouts",
+   "answers": [
+    {
+     "name": "Dvorak",
+     "aliases": [
+      "Dvorak layout",
+      "Dvorak Simplified Keyboard",
+      "DSK"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Colemak",
+     "aliases": [
+      "Colemak layout",
+      "colemak"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Colemak-DH",
+     "aliases": [
+      "Colemak DH",
+      "ColemakDH",
+      "Colemak-DHm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BÉPO",
+     "aliases": [
+      "Bepo",
+      "BEPO",
+      "BÉPO layout"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Neo",
+     "aliases": [
+      "Neo layout",
+      "KOY Neo",
+      "Neo 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Workman",
+     "aliases": [
+      "Workman layout",
+      "Workman keyboard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Programmer Dvorak",
+     "aliases": [
+      "Programmer's Dvorak",
+      "Prog Dvorak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dvorak-Dealey",
+     "aliases": [
+      "Dealey",
+      "Dvorak Dealey"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dvorak left-handed",
+     "aliases": [
+      "Left-handed Dvorak",
+      "Dvorak one-handed"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Capewell",
+     "aliases": [
+      "Capewell-Dvorak",
+      "Capewell layout"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Carpalx",
+     "aliases": [
+      "Carpalx layout",
+      "carpalx"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Halmak",
+     "aliases": [
+      "Halmak layout",
+      "Halmak 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Engram",
+     "aliases": [
+      "Engram layout",
+      "Engram 2.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Minimak",
+     "aliases": [
+      "Minimak layout",
+      "Minimak 4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Norman",
+     "aliases": [
+      "Norman layout",
+      "Norman keyboard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Asset",
+     "aliases": [
+      "Asset layout",
+      "ASSET keyboard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ergo-L",
+     "aliases": [
+      "Ergo L",
+      "Ergo-L layout"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blickensderfer",
+     "aliases": [
+      "Blickensderfer layout",
+      "Blickensderfer typewriter"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Dvorak_keyboard_layout",
+     "why": "Dvorak and its variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Colemak",
+     "why": "Colemak family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Neo_(keyboard_layout)",
+     "why": "Neo and German ergonomic layouts"
+    }
+   ]
+  },
+  {
+   "name": "Script and input layouts",
+   "answers": [
+    {
+     "name": "Hangul 2-set",
+     "aliases": [
+      "Dubeolsik",
+      "2-set",
+      "Dubeol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hangul 3-set",
+     "aliases": [
+      "Sebeol",
+      "3-set",
+      "Hangul 3 set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hangul 390",
+     "aliases": [
+      "390 layout",
+      "Hangul 390 layout"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sebeolsik",
+     "aliases": [
+      "Sebeolsik layout",
+      "Sebeol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "InScript",
+     "aliases": [
+      "Inscript",
+      "ISCII layout"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Japanese kana layout",
+     "aliases": [
+      "kana layout",
+      "JIS kana"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nicola",
+     "aliases": [
+      "NICOLA",
+      "Nicola layout"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kedmanee",
+     "aliases": [
+      "Thai Kedmanee",
+      "Kedmanee layout"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pattachote",
+     "aliases": [
+      "Thai Pattachote",
+      "Pattachote layout"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TIS-820",
+     "aliases": [
+      "TIS 820",
+      "TIS-820-2538"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tamil99",
+     "aliases": [
+      "Tamil 99",
+      "Tamil99 layout"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bangla Phonetic",
+     "aliases": [
+      "Bangla phonetic layout",
+      "Bengali Phonetic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISIRI 2901",
+     "aliases": [
+      "ISIRI-2901",
+      "Persian ISIRI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SI-1452",
+     "aliases": [
+      "SI 1452",
+      "Hebrew SI-1452"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bulgarian phonetic",
+     "aliases": [
+      "Bulgarian phonetic layout",
+      "BDS layout"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Hangul",
+     "why": "Korean layouts and their sets"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sebeolsik",
+     "why": "Sebeolsik and its variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Devanagari",
+     "why": "Devanagari script input layouts"
+    }
+   ]
+  }
+ ]
+}

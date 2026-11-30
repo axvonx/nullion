@@ -1,0 +1,1867 @@
+{
+ "video-game-console": [
+  {
+   "name": "3DO",
+   "aliases": [
+    "3DO Interactive Multiplayer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amiga CD32",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atari 2600",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Atari 5200",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Atari 7800",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Atari Jaguar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Atari Lynx",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Atari XEGS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Atari Cosmos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atari Flashback",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Atari VCS (2021 console)",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ameprod Television Game 10",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bally Astrocade",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bandai Super Vision 8000",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Barcode Battler",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Casio Loopy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CD-i",
+   "aliases": [
+    "Philips CD-i"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDTV",
+   "aliases": [
+    "Commodore CDTV"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cassette Vision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super Cassette Vision",
+   "aliases": [
+    "Epoch Super Cassette Vision"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coleco Telstar Arcade",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coleco Telstar Marksman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ColecoVision",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "C64 Direct-to-TV",
+   "aliases": [
+    "Commodore 64 Games System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dreamcast",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Entex Adventure Vision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Entex Select-A-Game",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Epoch Game Pocket Computer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Evercade",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Evercade VS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FM Towns Marty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fairchild Channel F",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GP2X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GP2X Wiz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GP32",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GX4000",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gakken Compact Vision TV Boy",
+   "aliases": [
+    "TV Boy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gamate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Game & Watch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Game Boy",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Game Boy Advance",
+   "aliases": [
+    "GBA"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Game Boy Advance SP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Game Boy Color",
+   "aliases": [
+    "GBC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Game Boy Micro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Game Gear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Game Master",
+   "aliases": [
+    "Game Master (console)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Game Wave Family Entertainment System",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Game.com",
+   "aliases": [
+    "Tiger Game.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GameCube",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GameKing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GameStick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gameroom Tele-Pong",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Genesis Nomad",
+   "aliases": [
+    "Nomad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gizmondo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Halcyon",
+   "aliases": [
+    "Halcyon (console)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HyperScan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IQue Player",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Intellivision",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Intellivision Amico",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Interton Video 2000",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interton Video 2400",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interton Video 2501",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interton Video 2800",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interton Video 3000",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interton Video 3001",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interton Video Computer 4000",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LeapFrog Didj",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Leapster",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Leapster Explorer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LeapTV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Leisure Vision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magnavox Odyssey",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Master System",
+   "aliases": [
+    "Sega Master System"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mega Duck",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mega Sg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microvision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NES Classic Edition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nintendo Entertainment System",
+   "aliases": [
+    "NES",
+    "Famicom",
+    "Family Computer",
+    "Entertainment Computer System"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Super Nintendo Entertainment System",
+   "aliases": [
+    "SNES",
+    "Super Famicom"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Super NES Classic Edition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neo Geo",
+   "aliases": [
+    "Neo Geo AES"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Neo Geo CD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Neo Geo Pocket",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Neo Geo X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nex Playground",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nintendo 3DS",
+   "aliases": [
+    "3DS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nintendo 2DS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New Nintendo 2DS XL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nintendo DS",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nintendo DSi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nintendo 64",
+   "aliases": [
+    "N64"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nintendo Switch",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nintendo Switch 2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Nvidia Shield Portable",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PC Engine SuperGrafx",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TurboGrafx-16",
+   "aliases": [
+    "PC Engine"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TurboDuo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TurboExpress",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TurboGrafx-16 Mini",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PC-FX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PlayStation",
+   "aliases": [
+    "PS1",
+    "PlayStation (console)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PlayStation 2",
+   "aliases": [
+    "PS2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PlayStation 3",
+   "aliases": [
+    "PS3"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PlayStation 4",
+   "aliases": [
+    "PS4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PlayStation 5",
+   "aliases": [
+    "PS5"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PlayStation Classic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PlayStation Portable",
+   "aliases": [
+    "PSP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PlayStation Vita",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Playdate",
+   "aliases": [
+    "Playdate (console)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pokémon Mini",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Polymega",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PV-1000",
+   "aliases": [
+    "Casio PV-1000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palmtex Portable Videogame System",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Philips Videopac+ G7400",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panasonic M2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ping-O-Tronic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "R-Zone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RCA Studio II",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Romtec Colorvision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SG-1000",
+   "aliases": [
+    "Sega SG-1000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sega Genesis",
+   "aliases": [
+    "Mega Drive",
+    "Sega Mega Drive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sega Genesis Mini",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sega Pico",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sega Zone",
+   "aliases": [
+    "Sega Zone (console)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Super A'Can",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SwanCrystal",
+   "aliases": [
+    "WonderSwan Crystal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WonderSwan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WonderSwan Color",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tapwave Zodiac",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tomytronic 3D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Telejogo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Telejogo II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Telescore 750",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Terebikko",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turnir",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VideoSport MK2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "View-Master Interactive Vision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VTech CreatiVision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VTech Socrates",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "V.Flash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "V.Smile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vectrex",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Video Challenger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Watara Supervision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wii",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Wii U",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Wonder Wizard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xavix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xbox",
+   "aliases": [
+    "Xbox (console)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Xbox 360",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Xbox One",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ZX Spectrum Vega",
+   "aliases": [
+    "ZX Spectrum Vega+"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zeebo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stunt Cycle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Thumby",
+   "aliases": [
+    "Thumby (console)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Design Master Denshi Mangajuku",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Advanced Programmable Video System",
+   "aliases": [
+    "APF-MP1000",
+    "1292 Advanced Programmable Video System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Action Max",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coleco Telstar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Color TV-Game",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Konix Multisystem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LaserActive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Magnavox Odyssey 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "N-Gage",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Ouya",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PlayStation TV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Playdia",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Philips Tele-Game series",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TV Tennis Electrotennis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xbox Series X",
+   "aliases": [
+    "Xbox Series S",
+    "Xbox Series X and Series S"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Pippin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Arcadia 2001",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New Nintendo 3DS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Atari 2700",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atari Game Brain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chameleon",
+   "aliases": [
+    "Chameleon (console)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Children's Discovery System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cybiko",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Dingoo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digi Casse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fuze Tomahawk F1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game Axe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hasbro iON",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jungle",
+   "aliases": [
+    "Jungle (console)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mi2",
+   "aliases": [
+    "Mi2 (console)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mojo",
+   "aliases": [
+    "Mojo (microconsole)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "My Vision",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palladium Tele-Cassetten Game",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pixter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pocket Dream Console",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red Jade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "SHG Black Point FS 1003/FS 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Ultravision Video Arcade System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arduboy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Logitech G Cloud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Caanoo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GCW Zero",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Game Gadget",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Merlin",
+   "aliases": [
+    "Merlin (console)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Swinxs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Tele-Fever",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "VG Pocket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "XGP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Atari Joystick Controller TV Video Game System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Anbernic RG351",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Anbernic RG35XXSP",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Anbernic RG552",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Ayn Odin",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "GPD XD",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "JXD S5100",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Retroid Pocket 2",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "TRDR Pocket",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "CT510",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Control-Vision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Computer Mah-jong Yakuman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "EVO Smart Console",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Advanced Programmable Video System ← 1292 Advanced Programmable Video System"
+  ],
+  "decisions": [
+   {
+    "a": "Cassette Vision",
+    "b": "Super Cassette Vision",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Coleco Telstar Arcade",
+    "b": "Coleco Telstar Marksman",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Coleco Telstar Arcade",
+    "b": "Coleco Telstar",
+    "score": 1.47,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Coleco Telstar Marksman",
+    "b": "Coleco Telstar",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Evercade",
+    "b": "Evercade VS",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GP2X",
+    "b": "GP2X Wiz",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Boy",
+    "b": "Game Boy Advance",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Boy",
+    "b": "Game Boy Advance SP",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Boy",
+    "b": "Game Boy Color",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Boy",
+    "b": "Game Boy Micro",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Boy Advance",
+    "b": "Game Boy Advance SP",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Boy Advance",
+    "b": "Game Boy Color",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Boy Advance",
+    "b": "Game Boy Micro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Boy Color",
+    "b": "Game Boy Micro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Game Boy Color",
+    "b": "Color TV-Game",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Game Master",
+    "b": "Master System",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Halcyon",
+    "b": "Chameleon",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intellivision",
+    "b": "Intellivision Amico",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Interton Video 2000",
+    "b": "Interton Video Computer 4000",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Interton Video 2400",
+    "b": "Interton Video Computer 4000",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Interton Video 3000",
+    "b": "Interton Video Computer 4000",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Leapster",
+    "b": "Leapster Explorer",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Magnavox Odyssey",
+    "b": "Magnavox Odyssey 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Master System",
+    "b": "View-Master Interactive Vision",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Master System",
+    "b": "Design Master Denshi Mangajuku",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NES Classic Edition",
+    "b": "Nintendo Entertainment System",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "NES Classic Edition",
+    "b": "Super NES Classic Edition",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo Entertainment System",
+    "b": "Super Nintendo Entertainment System",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo Entertainment System",
+    "b": "Super NES Classic Edition",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Neo Geo",
+    "b": "Neo Geo CD",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Neo Geo",
+    "b": "Neo Geo Pocket",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Neo Geo",
+    "b": "Neo Geo X",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Neo Geo CD",
+    "b": "Neo Geo Pocket",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Neo Geo CD",
+    "b": "Neo Geo X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Neo Geo Pocket",
+    "b": "Neo Geo X",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo 3DS",
+    "b": "Nintendo DS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo 3DS",
+    "b": "Nintendo DSi",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo 3DS",
+    "b": "Nintendo 64",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo 3DS",
+    "b": "New Nintendo 3DS",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo 2DS",
+    "b": "New Nintendo 2DS XL",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo 2DS",
+    "b": "Nintendo DS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo 2DS",
+    "b": "Nintendo DSi",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo 2DS",
+    "b": "Nintendo 64",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo 2DS",
+    "b": "New Nintendo 3DS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "New Nintendo 2DS XL",
+    "b": "Nintendo DS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "New Nintendo 2DS XL",
+    "b": "New Nintendo 3DS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo DS",
+    "b": "Nintendo DSi",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo DS",
+    "b": "Nintendo 64",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo DS",
+    "b": "Nintendo Switch",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo DS",
+    "b": "New Nintendo 3DS",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo DSi",
+    "b": "Nintendo 64",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo DSi",
+    "b": "Nintendo Switch",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo DSi",
+    "b": "Nintendo Switch 2",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo DSi",
+    "b": "New Nintendo 3DS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo Switch",
+    "b": "Nintendo Switch 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PC Engine SuperGrafx",
+    "b": "TurboGrafx-16",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TurboGrafx-16",
+    "b": "TurboGrafx-16 Mini",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation",
+    "b": "PlayStation 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation",
+    "b": "PlayStation 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation",
+    "b": "PlayStation 4",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation",
+    "b": "PlayStation 5",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation",
+    "b": "PlayStation Classic",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation",
+    "b": "PlayStation Portable",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation",
+    "b": "PlayStation Vita",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation",
+    "b": "Playdate",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation",
+    "b": "PlayStation TV",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation 2",
+    "b": "PlayStation Vita",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation 2",
+    "b": "PlayStation TV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation 3",
+    "b": "PlayStation Vita",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation 3",
+    "b": "PlayStation TV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation 4",
+    "b": "PlayStation Vita",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation 4",
+    "b": "PlayStation TV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation 5",
+    "b": "PlayStation Vita",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation 5",
+    "b": "PlayStation TV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation Portable",
+    "b": "PlayStation Vita",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation Portable",
+    "b": "PlayStation TV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PlayStation Vita",
+    "b": "PlayStation TV",
+    "score": 1.29,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Playdate",
+    "b": "Playdia",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sega Genesis",
+    "b": "Sega Genesis Mini",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SwanCrystal",
+    "b": "WonderSwan",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SwanCrystal",
+    "b": "WonderSwan Color",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WonderSwan",
+    "b": "WonderSwan Color",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Telejogo",
+    "b": "Telejogo II",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Wii",
+    "b": "Wii U",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Xbox",
+    "b": "Xbox 360",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Xbox",
+    "b": "Xbox One",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Xbox",
+    "b": "Xbox Series X",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Advanced Programmable Video System",
+    "b": "1292 Advanced Programmable Video System",
+    "score": 1.6,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Chameleon",
+    "b": "Merlin",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mi2",
+    "b": "Merlin",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anbernic RG351",
+    "b": "Anbernic RG35XXSP",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Anbernic RG35XXSP",
+    "b": "Anbernic RG552",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Retroid Pocket 2",
+    "b": "TRDR Pocket",
+    "score": 1.65,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ }
+}

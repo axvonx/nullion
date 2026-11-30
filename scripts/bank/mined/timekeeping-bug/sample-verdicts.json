@@ -1,0 +1,62 @@
+{
+ "Excel 1900 leap year bug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named leap-year mishandling in a widely used spreadsheet (1900 treated as a leap year). Fits the leap-time sub-kind, kept from memory. Commonly known among spreadsheet users, so the npe tier fits."
+ },
+ "NTP era rollover 2036": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The scope explicitly lists the NTP era rollover in 2036 as a binary counter overflow. Specialist-level knowledge, so race is a reasonable tier."
+ },
+ "Patriot missile failure at Dhahran": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named clock arithmetic drift event from the scope's own examples. It is widely taught in computing courses, so it sits closer to npe than to memory leak."
+ },
+ "NTP era rollover": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Duplicate of the NTP era rollover 2036 entry. It names the same family with the year dropped, so it is a variant of an existing answer."
+ },
+ "Boeing 787 248-day bug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named press and FAA-reported bug where a generator counter overflowed after 248 days of power-on time. It is a counter-overflow rollover, and the specialist-level tier fits."
+ },
+ "Year 10,000 problem": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named fixed-width year-field wrap, the Y2K analogue at year 10000, with a Wikipedia article of that title. Known to many programmers, so npe fits better than memory leak."
+ },
+ "Year 2038 problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicitly named in scope as 32-bit time_t overflow. Very widely known, and npe is a plausible tier."
+ },
+ "Cloudflare 2017 leap second": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named real incident in which the leap second broke Cloudflare DNS. The scope lists it as its heisenbug example, so the tier matches."
+ },
+ "2012 leap second": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named leap-second event explicitly in scope. The scope lists it as its race example, so the tier matches."
+ },
+ "Y2K22 bug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named two-digit year rollover explicitly in scope. The scope lists it as its npe example, so the tier matches."
+ },
+ "Year 2000 problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Y2K, the most widely known date-field rollover, explicitly in scope with a Wikipedia article. Nearly everyone names it first, so off-by-one fits."
+ },
+ "GPS week number rollover": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GPS 1024-week counter rollover, listed in the Wikipedia Timekeeping category. Specialist and systems knowledge, so memory leak fits."
+ }
+}

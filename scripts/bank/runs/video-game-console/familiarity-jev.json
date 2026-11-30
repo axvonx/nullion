@@ -1,0 +1,778 @@
+{
+ "Dreamcast": {
+  "score": 2.19,
+  "confidence": 0.63
+ },
+ "Game Boy": {
+  "score": 4.31,
+  "confidence": 0.48
+ },
+ "Game Boy Advance": {
+  "score": 3.02,
+  "confidence": 0.43
+ },
+ "Game Boy Color": {
+  "score": 3.0,
+  "confidence": 0.42
+ },
+ "GameCube": {
+  "score": 2.83,
+  "confidence": 0.51
+ },
+ "Nintendo Entertainment System": {
+  "score": 4.02,
+  "confidence": 0.36
+ },
+ "Super Nintendo Entertainment System": {
+  "score": 3.7,
+  "confidence": 0.43
+ },
+ "Nintendo 3DS": {
+  "score": 3.08,
+  "confidence": 0.4
+ },
+ "Nintendo DS": {
+  "score": 3.62,
+  "confidence": 0.45
+ },
+ "Nintendo 64": {
+  "score": 3.95,
+  "confidence": 0.36
+ },
+ "Nintendo Switch": {
+  "score": 4.73,
+  "confidence": 0.61
+ },
+ "PlayStation 2": {
+  "score": 4.5,
+  "confidence": 0.48
+ },
+ "PlayStation 3": {
+  "score": 3.66,
+  "confidence": 0.4
+ },
+ "PlayStation 4": {
+  "score": 4.3,
+  "confidence": 0.48
+ },
+ "PlayStation 5": {
+  "score": 4.47,
+  "confidence": 0.52
+ },
+ "PlayStation Portable": {
+  "score": 2.96,
+  "confidence": 0.46
+ },
+ "PlayStation Vita": {
+  "score": 2.27,
+  "confidence": 0.6
+ },
+ "Xbox 360": {
+  "score": 4.22,
+  "confidence": 0.46
+ },
+ "Xbox One": {
+  "score": 3.98,
+  "confidence": 0.38
+ },
+ "Xbox Series X": {
+  "score": 3.73,
+  "confidence": 0.43
+ },
+ "Atari 2600": {
+  "score": 3.08,
+  "confidence": 0.52
+ },
+ "Atari 5200": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "Atari 7800": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "Atari Lynx": {
+  "score": 1.17,
+  "confidence": 0.75
+ },
+ "ColecoVision": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "Game & Watch": {
+  "score": 1.71,
+  "confidence": 0.54
+ },
+ "Game Gear": {
+  "score": 1.98,
+  "confidence": 0.66
+ },
+ "Intellivision": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "Magnavox Odyssey": {
+  "score": 1.3,
+  "confidence": 0.65
+ },
+ "Neo Geo": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "Nintendo Switch 2": {
+  "score": 2.51,
+  "confidence": 0.41
+ },
+ "TurboGrafx-16": {
+  "score": 1.72,
+  "confidence": 0.58
+ },
+ "PlayStation": {
+  "score": 5.1,
+  "confidence": 0.62
+ },
+ "Sega Genesis": {
+  "score": 3.33,
+  "confidence": 0.54
+ },
+ "Sega Saturn": {
+  "score": 2.07,
+  "confidence": 0.64
+ },
+ "Vectrex": {
+  "score": 1.11,
+  "confidence": 0.73
+ },
+ "Wii": {
+  "score": 4.39,
+  "confidence": 0.49
+ },
+ "Wii U": {
+  "score": 2.49,
+  "confidence": 0.61
+ },
+ "Xbox": {
+  "score": 4.82,
+  "confidence": 0.62
+ },
+ "Ouya": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "3DO": {
+  "score": 1.05,
+  "confidence": 0.7
+ },
+ "Atari Jaguar": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "Atari XEGS": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "Atari Flashback": {
+  "score": 1.46,
+  "confidence": 0.67
+ },
+ "Atari VCS (2021 console)": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Bally Astrocade": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "CDTV": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Game Boy Advance SP": {
+  "score": 2.14,
+  "confidence": 0.57
+ },
+ "Game Boy Micro": {
+  "score": 1.13,
+  "confidence": 0.75
+ },
+ "Game Master": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "HyperScan": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Intellivision Amico": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "LeapFrog Didj": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Master System": {
+  "score": 2.07,
+  "confidence": 0.6
+ },
+ "Neo Geo CD": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "Neo Geo Pocket": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "Nintendo 2DS": {
+  "score": 1.93,
+  "confidence": 0.6
+ },
+ "New Nintendo 2DS XL": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "Nintendo DSi": {
+  "score": 2.14,
+  "confidence": 0.59
+ },
+ "PC Engine SuperGrafx": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "TurboDuo": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "TurboExpress": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "PC-FX": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Panasonic M2": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "RCA Studio II": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Sega Pico": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Video Challenger": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Konix Multisystem": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "LaserActive": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Playdia": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Apple Pippin": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "New Nintendo 3DS": {
+  "score": 1.83,
+  "confidence": 0.54
+ },
+ "Mojo": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Amiga CD32": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "Atari Cosmos": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Ameprod Television Game 10": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "Bandai Super Vision 8000": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Casio Loopy": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Cassette Vision": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Coleco Telstar Arcade": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Coleco Telstar Marksman": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "C64 Direct-to-TV": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "Entex Adventure Vision": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Entex Select-A-Game": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Evercade": {
+  "score": 0.66,
+  "confidence": 0.75
+ },
+ "Evercade VS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "FM Towns Marty": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Fairchild Channel F": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "GP2X": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "GP2X Wiz": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "GP32": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "GX4000": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Gakken Compact Vision TV Boy": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Gamate": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Game Wave Family Entertainment System": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Game.com": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "GameKing": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "GameStick": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "Gameroom Tele-Pong": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ "Genesis Nomad": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Gizmondo": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Halcyon": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "IQue Player": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Interton Video 2000": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Interton Video 2400": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Interton Video 2501": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Interton Video 2800": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Interton Video 3000": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Interton Video 3001": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Interton Video Computer 4000": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Leapster": {
+  "score": 0.99,
+  "confidence": 0.81
+ },
+ "Leapster Explorer": {
+  "score": 0.85,
+  "confidence": 0.81
+ },
+ "LeapTV": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Leisure Vision": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Mega Duck": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Mega Sg": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Microvision": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "NES Classic Edition": {
+  "score": 2.2,
+  "confidence": 0.56
+ },
+ "Super NES Classic Edition": {
+  "score": 2.06,
+  "confidence": 0.44
+ },
+ "Neo Geo X": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Nex Playground": {
+  "score": 0.5,
+  "confidence": 0.73
+ },
+ "Nvidia Shield Portable": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "TurboGrafx-16 Mini": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "PlayStation Classic": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "Playdate": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "Pokémon Mini": {
+  "score": 0.63,
+  "confidence": 0.74
+ },
+ "Polymega": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Palmtex Portable Videogame System": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Ping-O-Tronic": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "R-Zone": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "Romtec Colorvision": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "SG-1000": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Sega Genesis Mini": {
+  "score": 1.64,
+  "confidence": 0.63
+ },
+ "Sega Zone": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Super A'Can": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "SwanCrystal": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "Tapwave Zodiac": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Tomytronic 3D": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Telejogo": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Telejogo II": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Telescore 750": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Terebikko": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Turnir": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "VideoSport MK2": {
+  "score": 0.37,
+  "confidence": 0.85
+ },
+ "View-Master Interactive Vision": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "VTech CreatiVision": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "VTech Socrates": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "V.Flash": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "V.Smile": {
+  "score": 0.63,
+  "confidence": 0.75
+ },
+ "Watara Supervision": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Wonder Wizard": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "Xavix": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "ZX Spectrum Vega": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Zeebo": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Stunt Cycle": {
+  "score": 0.5,
+  "confidence": 0.72
+ },
+ "Thumby": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Design Master Denshi Mangajuku": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ "Advanced Programmable Video System": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Action Max": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Coleco Telstar": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "Color TV-Game": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Magnavox Odyssey 2": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "PlayStation TV": {
+  "score": 1.05,
+  "confidence": 0.75
+ },
+ "Philips Tele-Game series": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "TV Tennis Electrotennis": {
+  "score": 0.36,
+  "confidence": 0.85
+ },
+ "Arcadia 2001": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Atari 2700": {
+  "score": 1.43,
+  "confidence": 0.29
+ },
+ "Atari Game Brain": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Dingoo": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Hasbro iON": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Arduboy": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "Logitech G Cloud": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Caanoo": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "GCW Zero": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "Game Gadget": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "CD-i": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "Super Cassette Vision": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Epoch Game Pocket Computer": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "PV-1000": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Philips Videopac+ G7400": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "WonderSwan": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "WonderSwan Color": {
+  "score": 0.78,
+  "confidence": 0.78
+ },
+ "Children's Discovery System": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "Digi Casse": {
+  "score": 1.09,
+  "confidence": 0.44
+ },
+ "Fuze Tomahawk F1": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Game Axe": {
+  "score": 1.42,
+  "confidence": 0.31
+ },
+ "Jungle": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Mi2": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "My Vision": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Palladium Tele-Cassetten Game": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "Pixter": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "Pocket Dream Console": {
+  "score": 0.59,
+  "confidence": 0.68
+ },
+ "Ultravision Video Arcade System": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Merlin": {
+  "score": 0.46,
+  "confidence": 0.78
+ }
+}

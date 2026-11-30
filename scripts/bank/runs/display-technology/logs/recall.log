@@ -1,0 +1,23 @@
+--- haiku call, 54s, exit 0, prompt 9010 chars, stdout 7143 chars
+ctronic paper", "e-paper", "ePaper"], "depth": "off-by-one"}, {"name": "Electrophoretic display", "aliases": ["EPD", "electrophoretic display", "electrophoretic"], "depth": "mid"}, {"name": "Electrochromic display", "aliases": ["ECD", "electrochromic"], "depth": "mid"}, {"name": "Electrowetting display", "aliases": ["Electrowetting", "electrowetting"], "depth": "deep"}, {"name": "Gyricon", "aliases": ["Gyricon display", "twisting ball display"], "depth": "deep"}, {"name": "Ch-LCD", "aliases": ["Cholesteric LCD", "cholesteric liquid crystal display", "Ch LCD"], "depth": "deep"}, {"name": "IMOD", "aliases": ["Interferometric modulator display", "interferometric modulator"], "depth": "deep"}, {"name": "Bistable LCD", "aliases": ["Bistable liquid crystal display", "bistable nematic"], "depth": "deep"}, {"name": "ZBD", "aliases": ["Zenithal bistable display", "zenithal bistable"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:Display technology", "why": "reflective and bistable display articles"}]}, {"name": "electromechanical", "answers": [{"name": "Flip-dot display", "aliases": ["flip-dot", "flipdot", "flip dot"], "depth": "npe"}, {"name": "Split-flap display", "aliases": ["split-flap", "split flap display", "Solari board"], "depth": "npe"}, {"name": "Flip-disc display", "aliases": ["flip disc display", "flip-disc"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:Electromechanical engineering", "why": "electromechanical display articles"}]}]}
+stderr: usage: 5182 in, 13243 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py display-technology  [0s, exit 0]
+display-technology: 17 aliases, 2 new answers, 0 promoted from the Inbox
+
+--- haiku call, 13s, exit 0, prompt 3750 chars, stdout 3447 chars
+discharge numeric display technology."},
+{"guess": "Self-scan panel", "member": true, "name": "Self-scan panel", "tier": "heisenbug", "why": "Burroughs' self-scanned gas-discharge display panel, a named character display type."},
+{"guess": "D-ILA", "member": true, "name": "D-ILA", "tier": "race", "why": "JVC's direct-drive image light amplifier, a named projection technology listed in scope."},
+{"guess": "Liquid-crystal light valve", "member": true, "name": "Liquid-crystal light valve", "tier": "race", "why": "Named projection technology that uses a liquid-crystal light valve to form projected images."},
+{"guess": "Electrophoretic display", "member": true, "name": "Electrophoretic display", "tier": "leak", "why": "The reflective, bistable technology behind E Ink's electronic paper."},
+{"guess": "Electrochromic display", "member": true, "name": "Electrochromic display", "tier": "heisenbug", "why": "Named reflective display technology that changes colour through electrochemical reactions."},
+{"guess": "Ch-LCD", "member": true, "name": "Ch-LCD", "tier": "heisenbug", "why": "Cholesteric LCD, a bistable reflective technology listed in scope."},
+{"guess": "Bistable LCD", "member": true, "name": "Bistable LCD", "tier": "heisenbug", "why": "A named bistable liquid crystal display technology, such as the zenithal bistable device family."},
+{"guess": "ZBD", "member": true, "name": "ZBD", "tier": "heisenbug", "why": "Zenithal bistable display (Rolic), a named bistable LCD technology."}]
+stderr: usage: 2902 in, 2872 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py display-technology  [0s, exit 0]
+display-technology: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py display-technology  [0s, exit 0]
+display-technology: 0 aliases, 0 new answers, 0 promoted from the Inbox
+

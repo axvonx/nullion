@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 5s, exit 0, prompt 6000 chars, stdout 186 chars
+{"files": {"scripts/bank/mined/hispanic-latino-computing-pioneer/batch-00.a-candidates.json": {"hispanic-latino-computing-pioneer": [], "womm_candidates": [], "bitflip_candidates": []}}}
+stderr: usage: 4766 in, 391 out
+--- haiku call, 6s, exit 0, prompt 8628 chars, stdout 90 chars
+{"hispanic-latino-computing-pioneer": [], "womm_candidates": [], "bitflip_candidates": []}
+stderr: usage: 4744 in, 675 out
+--- haiku call, 5s, exit 0, prompt 9272 chars, stdout 90 chars
+{"hispanic-latino-computing-pioneer": [], "womm_candidates": [], "bitflip_candidates": []}
+stderr: usage: 5034 in, 423 out
+--- gemini via claude:claude-haiku-5-5 call, 12s, exit 0, prompt 6000 chars, stdout 806 chars
+{"files": {"scripts/bank/mined/hispanic-latino-computing-pioneer/batch-00.a-candidates.json": {"hispanic-latino-computing-pioneer": [{"name": "Luis von Ahn", "aliases": ["Luis Von Ahn"], "judge": "off-by-one", "src": false}, {"name": "Manuel Blum", "aliases": [], "judge": "npe", "src": false}, {"name": "Ellen Ochoa", "aliases": [], "judge": "npe", "src": false}, {"name": "Gonzalo Navarro", "aliases": [], "judge": "leak", "src": false}, {"name": "Ricardo Baeza-Yates", "aliases": ["Ricardo Baeza Yates"], "judge": "race", "src": false}, {"name": "Héctor García-Molina", "aliases": ["Hector Garcia-Molina"], "judge": "heisenbug", "src": false}], "womm_candidates": ["Luis von Ahn", "Manuel Blum", "Ellen Ochoa"], "bitflip_candidates": ["Gonzalo Navarro", "Héctor García-Molina", "Ricardo Baeza-Yates"]}}}
+stderr: usage: 5056 in, 2372 out

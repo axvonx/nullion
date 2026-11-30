@@ -1,0 +1,570 @@
+{
+ "subkinds": [
+  {
+   "name": "Optical discs",
+   "answers": [
+    {
+     "name": "CD",
+     "aliases": [
+      "Compact Disc",
+      "Compact Disk"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DVD",
+     "aliases": [
+      "Digital Versatile Disc",
+      "Digital Video Disc"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CD-ROM",
+     "aliases": [
+      "CDROM",
+      "Compact Disc Read-Only Memory"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Blu-ray",
+     "aliases": [
+      "Blu-ray Disc",
+      "Bluray",
+      "BD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CD-R",
+     "aliases": [
+      "CD Recordable",
+      "CDR"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DVD-RAM",
+     "aliases": [
+      "DVDRAM",
+      "DVD RAM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LaserDisc",
+     "aliases": [
+      "Laser Disc",
+      "Laserdisc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HD DVD",
+     "aliases": [
+      "High Definition DVD",
+      "HDDVD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CD-RW",
+     "aliases": [
+      "CD Rewritable",
+      "CDRW"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Video CD",
+     "aliases": [
+      "VCD",
+      "Video Compact Disc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Photo CD",
+     "aliases": [
+      "Kodak Photo CD",
+      "PhotoCD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Super Audio CD",
+     "aliases": [
+      "SACD",
+      "Super Audio Compact Disc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DVD+RW",
+     "aliases": [
+      "DVD plus RW",
+      "DVD plus Rewritable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BD-RE",
+     "aliases": [
+      "Blu-ray Rewritable",
+      "BDRE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DVD-R",
+     "aliases": [
+      "DVD Recordable",
+      "DVDR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DVD-ROM",
+     "aliases": [
+      "DVDROM",
+      "DVD Read-Only"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CD-DA",
+     "aliases": [
+      "Compact Disc Digital Audio",
+      "CD Audio",
+      "Red Book"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GD-ROM",
+     "aliases": [
+      "GDROM",
+      "GD ROM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DVD-Video",
+     "aliases": [
+      "DVD Video",
+      "DVD-V"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Enhanced CD",
+     "aliases": [
+      "Enhanced Compact Disc",
+      "CD Plus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mini DVD",
+     "aliases": [
+      "DVD mini",
+      "8cm DVD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ultra Density Optical",
+     "aliases": [
+      "UDO",
+      "Ultra Density Optical disc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DVD-Audio",
+     "aliases": [
+      "DVD-A",
+      "DVD Audio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DVD-RW",
+     "aliases": [
+      "DVDRW",
+      "DVD Rewritable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DVD+R DL",
+     "aliases": [
+      "DVD+R Double Layer",
+      "DVD plus R DL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BD-R LTH",
+     "aliases": [
+      "Blu-ray Recordable LTH",
+      "BD-R Low to High"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BD-XL",
+     "aliases": [
+      "Blu-ray XL",
+      "BDXL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Archival Disc",
+     "aliases": [
+      "ArchivalDisc",
+      "Blu-ray Archival Disc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "M-DISC",
+     "aliases": [
+      "MDISC",
+      "M DISC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dual Disc",
+     "aliases": [
+      "DualDisc",
+      "Dual Disc Format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "8cm CD",
+     "aliases": [
+      "8 cm CD",
+      "Mini CD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CD+G",
+     "aliases": [
+      "CD+Graphics",
+      "CDG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CD-i",
+     "aliases": [
+      "CD Interactive",
+      "CDi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CD-WO",
+     "aliases": [
+      "CD Write-Once",
+      "CDWO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MMCD",
+     "aliases": [
+      "Multimedia CD",
+      "Multi-media Compact Disc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EVD",
+     "aliases": [
+      "Enhanced Versatile Disc",
+      "Enhanced Video Disc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DVD-VR",
+     "aliases": [
+      "DVD VR",
+      "DVD Video Recording"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Panasonic PD",
+     "aliases": [
+      "Phase-change Dual",
+      "PD disc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DataPlay",
+     "aliases": [
+      "DataPlay disc",
+      "DataPlay micro-optical"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Optical discs",
+     "why": "direct membership of optical disc formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Optical computer storage media",
+     "why": "optical storage formats and related media"
+    }
+   ]
+  },
+  {
+   "name": "Magneto-optical discs",
+   "answers": [
+    {
+     "name": "MiniDisc",
+     "aliases": [
+      "Mini Disc",
+      "Minidisc"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MO disc",
+     "aliases": [
+      "Magneto-optical disc",
+      "Magneto-optical disk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UMD",
+     "aliases": [
+      "Universal Media Disc",
+      "Universal Media Disk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hi-MD",
+     "aliases": [
+      "HiMD",
+      "Hi-MD disc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sony MD Data",
+     "aliases": [
+      "MD Data",
+      "Sony MiniDisc Data"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MD Data2",
+     "aliases": [
+      "MD Data 2",
+      "MDData2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CD-MO",
+     "aliases": [
+      "CD magneto-optical",
+      "CDMO"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Optical computer storage media",
+     "why": "magneto-optical formats are filed alongside optical media"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer storage media",
+     "why": "broad category covering magneto-optical disc formats"
+    }
+   ]
+  },
+  {
+   "name": "Floppy disks",
+   "answers": [
+    {
+     "name": "floppy disk",
+     "aliases": [
+      "Floppy",
+      "Floppy disc",
+      "Diskette"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "3.5-inch floppy disk",
+     "aliases": [
+      "3.5 inch floppy disk",
+      "3.5in floppy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "8-inch floppy disk",
+     "aliases": [
+      "8 inch floppy",
+      "8-inch floppy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "5.25-inch floppy disk",
+     "aliases": [
+      "5.25 inch floppy",
+      "5 1/4 floppy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "floptical",
+     "aliases": [
+      "Floptical disk",
+      "Floptical disc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HiFD",
+     "aliases": [
+      "Sony HiFD",
+      "Hi-FD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Floppy disk computer storage",
+     "why": "direct membership of floppy disk formats"
+    }
+   ]
+  },
+  {
+   "name": "Removable cartridge disks",
+   "answers": [
+    {
+     "name": "Zip",
+     "aliases": [
+      "Iomega Zip",
+      "Zip disk"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Jaz",
+     "aliases": [
+      "Iomega Jaz",
+      "Jaz disk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SuperDisk",
+     "aliases": [
+      "LS-120",
+      "LS120",
+      "Super Disk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SyQuest EZ135",
+     "aliases": [
+      "EZ135",
+      "SyQuest EZ-135"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SyQuest SparQ",
+     "aliases": [
+      "SparQ",
+      "SyQuest SparQ 1GB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bernoulli Box",
+     "aliases": [
+      "Bernoulli",
+      "Bernoulli Disk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Iomega Clik!",
+     "aliases": [
+      "Clik!",
+      "Iomega Clik"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Iomega REV",
+     "aliases": [
+      "REV disk",
+      "Iomega REV 35GB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Iomega PocketZip",
+     "aliases": [
+      "PocketZip",
+      "Pocket Zip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Castlewood Orb",
+     "aliases": [
+      "Orb",
+      "Castlewood Orb drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SyQuest SyJet",
+     "aliases": [
+      "SyJet",
+      "SyJet disk"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer storage media",
+     "why": "broad category containing removable cartridge disk formats"
+    }
+   ]
+  }
+ ]
+}

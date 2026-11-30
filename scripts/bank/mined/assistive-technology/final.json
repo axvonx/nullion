@@ -1,0 +1,448 @@
+{
+ "assistive-technology": [
+  {
+   "name": "JAWS",
+   "aliases": [
+    "JAWS (screen reader)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NVDA",
+   "aliases": [
+    "NonVisual Desktop Access"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Orca",
+   "aliases": [
+    "Orca (assistive technology)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "VoiceOver",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TalkBack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Narrator",
+   "aliases": [
+    "Narrator (Windows)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Window-Eyes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Emacspeak",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Gnopernicus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "OutSpoken",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebAnywhere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BrowseAloud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Screen reader",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Screen magnifier",
+   "aliases": [
+    "Video magnifier"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dragon NaturallySpeaking",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sticky Keys",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Filter Keys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Slow Keys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bounce Keys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toggle Keys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mouse Keys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Switch Access",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AssistiveTouch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "K-NFB Reader",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OrCam device",
+   "aliases": [
+    "OrCam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BRLTTY",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Refreshable braille display",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BrailleNote",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Perkins Brailler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mountbatten Brailler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Optacon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Optophone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lightwriter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EyeWriter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sitecues",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Caribou",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Speech-generating device",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZoomText",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Windows Magnifier",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Speech Recognition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Voice Access",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Voice Control",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dwell Click",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Switch Control",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kurzweil 1000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel Reader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Live Caption",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tobii Dynavox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dolphin SuperNova",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Eye Control",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Braille Sense",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Braille embosser",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Braigo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DotPad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Canute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CombiBraille",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brainport",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Remote infrared audible signage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Talking tactile tablet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DECtalk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sip-and-puff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Woomer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yasr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tdsr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Speakup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Liblouis",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "edbrowse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vinux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Footmouse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BrailleLite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TechniBraille",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VisioBraille",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Albatross",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RoboBraille",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dasher",
+   "aliases": [
+    "Dasher (software)"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "JAWS",
+    "b": "Screen reader",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Orca",
+    "b": "OrCam device",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Screen magnifier",
+    "b": "Windows Magnifier",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BrailleNote",
+    "b": "Braille Sense",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BrailleNote",
+    "b": "BrailleLite",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "assistive-technology": [
+   "accessibility",
+   "assistive",
+   "screen reader",
+   "Braille"
+  ]
+ }
+}

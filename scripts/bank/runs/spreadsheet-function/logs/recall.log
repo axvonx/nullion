@@ -1,0 +1,30 @@
+--- haiku call, 51s, exit 0, prompt 9145 chars, stdout 10036 chars
+Excel functions"}, {"kind": "url", "ref": "https://support.google.com/docs/table/25273", "why": "Google's list of Sheets functions"}]}, {"name": "dynamic arrays, lambdas and web data", "answers": [{"name": "FILTER", "aliases": ["filter"], "depth": "npe"}, {"name": "UNIQUE", "aliases": ["unique"], "depth": "npe"}, {"name": "SORT", "aliases": ["sort"], "depth": "off-by-one"}, {"name": "SEQUENCE", "aliases": ["sequence"], "depth": "npe"}, {"name": "LET", "aliases": ["let"], "depth": "mid"}, {"name": "RANDARRAY", "aliases": ["randarray"], "depth": "mid"}, {"name": "IMPORTRANGE", "aliases": ["importrange"], "depth": "mid"}, {"name": "SCAN", "aliases": ["scan"], "depth": "deep"}, {"name": "REDUCE", "aliases": ["reduce"], "depth": "deep"}, {"name": "MAP", "aliases": ["map"], "depth": "deep"}, {"name": "GROUPBY", "aliases": ["groupby"], "depth": "deep"}, {"name": "LAMBDA", "aliases": ["lambda"], "depth": "deep"}, {"name": "GOOGLEFINANCE", "aliases": ["googlefinance"], "depth": "deep"}], "sources": [{"kind": "github", "ref": "apache/poi", "path": "poi/src/main/java/org/apache/poi/ss/formula/functions", "why": "POI implements Excel built-in worksheet functions, one class each"}, {"kind": "url", "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188", "why": "Microsoft's alphabetical list of Excel functions"}, {"kind": "url", "ref": "https://support.google.com/docs/table/25273", "why": "Google's list of Sheets functions"}]}]}
+stderr: usage: 5377 in, 13273 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py spreadsheet-function  [0s, exit 0]
+spreadsheet-function: 0 aliases, 21 new answers, 1 promoted from the Inbox
+
+--- haiku call, 13s, exit 0, prompt 3912 chars, stdout 3933 chars
+"why": "Built-in date function in Excel, LibreOffice Calc and Google Sheets."},
+{"guess": "WORKDAY.INTL", "member": true, "name": "WORKDAY.INTL", "tier": "race", "why": "Built-in date function in Excel, LibreOffice Calc and Google Sheets."},
+{"guess": "YEARFRAC", "member": true, "name": "YEARFRAC", "tier": "leak", "why": "Built-in date function in Excel, LibreOffice Calc and Google Sheets."},
+{"guess": "ISNUMBER", "member": true, "name": "ISNUMBER", "tier": "npe", "why": "Built-in information function in Excel, LibreOffice Calc and Google Sheets."},
+{"guess": "IFNA", "member": true, "name": "IFNA", "tier": "leak", "why": "Built-in logical function in Excel 2013+, LibreOffice Calc and Google Sheets."},
+{"guess": "ISREF", "member": true, "name": "ISREF", "tier": "heisenbug", "why": "Built-in information function in Excel and LibreOffice Calc."},
+{"guess": "ISFORMULA", "member": true, "name": "ISFORMULA", "tier": "race", "why": "Built-in information function in Excel 2013+, LibreOffice Calc and Google Sheets."},
+{"guess": "XIRR", "member": true, "name": "XIRR", "tier": "race", "why": "Built-in financial function in Excel, LibreOffice Calc and Google Sheets."},
+{"guess": "XNPV", "member": true, "name": "XNPV", "tier": "leak", "why": "Built-in financial function in Excel, LibreOffice Calc and Google Sheets."},
+{"guess": "IMPRODUCT", "member": true, "name": "IMPRODUCT", "tier": "heisenbug", "why": "Built-in engineering function in Excel 2007+, LibreOffice Calc and Google Sheets."}]
+stderr: usage: 3135 in, 3220 out
+--- haiku call, 8s, exit 0, prompt 3730 chars, stdout 1652 chars
+ it is not a user-defined name."}, {"guess": "RANDARRAY", "member": true, "name": "RANDARRAY", "tier": "race", "why": "Built-in dynamic-array function in Excel and Google Sheets that returns random numbers in an array."}, {"guess": "IMPORTRANGE", "member": true, "name": "IMPORTRANGE", "tier": "leak", "why": "Built-in Google Sheets function that pulls cell ranges from another spreadsheet."}, {"guess": "SCAN", "member": true, "name": "SCAN", "tier": "heisenbug", "why": "Built-in Excel function (and in Google Sheets) that accumulates values across an array, documented by Microsoft."}, {"guess": "REDUCE", "member": true, "name": "REDUCE", "tier": "heisenbug", "why": "Built-in Excel and Google Sheets function that reduces an array to a single accumulated value."}, {"guess": "MAP", "member": true, "name": "MAP", "tier": "heisenbug", "why": "Built-in Excel and Google Sheets function that applies a LAMBDA to each element of arrays."}, {"guess": "GROUPBY", "member": true, "name": "GROUPBY", "tier": "heisenbug", "why": "Built-in Excel function (and in Google Sheets) that groups and aggregates rows of data."}, {"guess": "LAMBDA", "member": true, "name": "LAMBDA", "tier": "leak", "why": "Built-in Excel and Google Sheets function that creates reusable function logic; the function itself is built in, not a user-saved name."}, {"guess": "GOOGLEFINANCE", "member": true, "name": "GOOGLEFINANCE", "tier": "leak", "why": "Built-in Google Sheets function that fetches market and financial data."}]
+stderr: usage: 2993 in, 1563 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py spreadsheet-function  [0s, exit 0]
+spreadsheet-function: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py spreadsheet-function  [0s, exit 0]
+spreadsheet-function: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py spreadsheet-function  [0s, exit 0]
+spreadsheet-function: 0 aliases, 0 new answers, 0 promoted from the Inbox
+

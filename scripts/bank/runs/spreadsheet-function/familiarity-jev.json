@@ -1,0 +1,658 @@
+{
+ "COUNTIF": {
+  "score": 3.82,
+  "confidence": 0.29
+ },
+ "COUNTA": {
+  "score": 3.2,
+  "confidence": 0.36
+ },
+ "SUMIF": {
+  "score": 3.34,
+  "confidence": 0.31
+ },
+ "LOOKUP": {
+  "score": 4.33,
+  "confidence": 0.44
+ },
+ "VLOOKUP": {
+  "score": 4.79,
+  "confidence": 0.6
+ },
+ "REPLACE": {
+  "score": 3.02,
+  "confidence": 0.27
+ },
+ "SUBSTITUTE": {
+  "score": 2.86,
+  "confidence": 0.45
+ },
+ "VALUE": {
+  "score": 2.61,
+  "confidence": 0.43
+ },
+ "TODAY": {
+  "score": 3.87,
+  "confidence": 0.24
+ },
+ "DATE": {
+  "score": 4.1,
+  "confidence": 0.33
+ },
+ "TIME": {
+  "score": 3.3,
+  "confidence": 0.17
+ },
+ "SUM": {
+  "score": 6.04,
+  "confidence": 0.74
+ },
+ "AVERAGE": {
+  "score": 5.63,
+  "confidence": 0.66
+ },
+ "ROUND": {
+  "score": 4.84,
+  "confidence": 0.36
+ },
+ "MAX": {
+  "score": 5.19,
+  "confidence": 0.52
+ },
+ "LEFT": {
+  "score": 3.95,
+  "confidence": 0.34
+ },
+ "CONCATENATE": {
+  "score": 4.25,
+  "confidence": 0.44
+ },
+ "TRIM": {
+  "score": 2.53,
+  "confidence": 0.52
+ },
+ "IF": {
+  "score": 5.61,
+  "confidence": 0.64
+ },
+ "AND": {
+  "score": 4.35,
+  "confidence": 0.38
+ },
+ "OR": {
+  "score": 4.32,
+  "confidence": 0.29
+ },
+ "SORT": {
+  "score": 3.68,
+  "confidence": 0.21
+ },
+ "MEDIAN": {
+  "score": 3.8,
+  "confidence": 0.29
+ },
+ "IRR": {
+  "score": 1.9,
+  "confidence": 0.53
+ },
+ "NPV": {
+  "score": 2.94,
+  "confidence": 0.46
+ },
+ "RATE": {
+  "score": 1.92,
+  "confidence": 0.51
+ },
+ "RANK": {
+  "score": 2.33,
+  "confidence": 0.63
+ },
+ "CORREL": {
+  "score": 2.14,
+  "confidence": 0.67
+ },
+ "FREQUENCY": {
+  "score": 1.97,
+  "confidence": 0.6
+ },
+ "MODE": {
+  "score": 2.51,
+  "confidence": 0.56
+ },
+ "SUBTOTAL": {
+  "score": 2.43,
+  "confidence": 0.59
+ },
+ "AVERAGEIF": {
+  "score": 3.0,
+  "confidence": 0.44
+ },
+ "AVERAGEIFS": {
+  "score": 2.2,
+  "confidence": 0.62
+ },
+ "COUNTIFS": {
+  "score": 2.82,
+  "confidence": 0.52
+ },
+ "COUNT": {
+  "score": 5.04,
+  "confidence": 0.55
+ },
+ "COUNTBLANK": {
+  "score": 3.36,
+  "confidence": 0.28
+ },
+ "MAXIFS": {
+  "score": 1.89,
+  "confidence": 0.65
+ },
+ "MINIFS": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "SUMIFS": {
+  "score": 2.87,
+  "confidence": 0.48
+ },
+ "SUMPRODUCT": {
+  "score": 2.32,
+  "confidence": 0.61
+ },
+ "HLOOKUP": {
+  "score": 2.9,
+  "confidence": 0.46
+ },
+ "MATCH": {
+  "score": 3.19,
+  "confidence": 0.34
+ },
+ "INDEX": {
+  "score": 3.59,
+  "confidence": 0.24
+ },
+ "HYPERLINK": {
+  "score": 2.73,
+  "confidence": 0.48
+ },
+ "NA": {
+  "score": 3.53,
+  "confidence": 0.11
+ },
+ "CODE": {
+  "score": 2.23,
+  "confidence": 0.24
+ },
+ "REPT": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "TIMEVALUE": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "DATEVALUE": {
+  "score": 2.44,
+  "confidence": 0.59
+ },
+ "T": {
+  "score": 2.36,
+  "confidence": 0.09
+ },
+ "DAYS360": {
+  "score": 1.15,
+  "confidence": 0.71
+ },
+ "EDATE": {
+  "score": 2.15,
+  "confidence": 0.62
+ },
+ "EOMONTH": {
+  "score": 2.23,
+  "confidence": 0.62
+ },
+ "LOG": {
+  "score": 3.42,
+  "confidence": 0.17
+ },
+ "WEEKDAY": {
+  "score": 3.02,
+  "confidence": 0.42
+ },
+ "XLOOKUP": {
+  "score": 3.0,
+  "confidence": 0.44
+ },
+ "CONCAT": {
+  "score": 3.7,
+  "confidence": 0.24
+ },
+ "TEXTJOIN": {
+  "score": 2.13,
+  "confidence": 0.66
+ },
+ "DATEDIF": {
+  "score": 1.63,
+  "confidence": 0.63
+ },
+ "IFERROR": {
+  "score": 3.57,
+  "confidence": 0.22
+ },
+ "ISBLANK": {
+  "score": 3.39,
+  "confidence": 0.29
+ },
+ "PMT": {
+  "score": 2.55,
+  "confidence": 0.53
+ },
+ "FILTER": {
+  "score": 3.08,
+  "confidence": 0.4
+ },
+ "UNIQUE": {
+  "score": 2.22,
+  "confidence": 0.62
+ },
+ "SEQUENCE": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "PROPER": {
+  "score": 2.32,
+  "confidence": 0.53
+ },
+ "EXACT": {
+  "score": 1.8,
+  "confidence": 0.55
+ },
+ "ISNUMBER": {
+  "score": 3.55,
+  "confidence": 0.18
+ },
+ "GCD": {
+  "score": 2.5,
+  "confidence": 0.48
+ },
+ "LCM": {
+  "score": 2.51,
+  "confidence": 0.52
+ },
+ "QUOTIENT": {
+  "score": 1.8,
+  "confidence": 0.57
+ },
+ "IPMT": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "PPMT": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "NORMDIST": {
+  "score": 1.82,
+  "confidence": 0.56
+ },
+ "NORMINV": {
+  "score": 1.39,
+  "confidence": 0.71
+ },
+ "NORMSDIST": {
+  "score": 1.41,
+  "confidence": 0.67
+ },
+ "NORMSINV": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "FORECAST": {
+  "score": 2.22,
+  "confidence": 0.58
+ },
+ "INTERCEPT": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "SLOPE": {
+  "score": 2.25,
+  "confidence": 0.55
+ },
+ "COVAR": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "COLUMN": {
+  "score": 3.46,
+  "confidence": 0.21
+ },
+ "COLUMNS": {
+  "score": 2.91,
+  "confidence": 0.39
+ },
+ "ROWS": {
+  "score": 3.32,
+  "confidence": 0.27
+ },
+ "ADDRESS": {
+  "score": 1.98,
+  "confidence": 0.4
+ },
+ "CHOOSE": {
+  "score": 2.22,
+  "confidence": 0.55
+ },
+ "ERROR.TYPE": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "WEEKNUM": {
+  "score": 2.14,
+  "confidence": 0.62
+ },
+ "ROMAN": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "MIRR": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "POISSON": {
+  "score": 1.45,
+  "confidence": 0.69
+ },
+ "NOW": {
+  "score": 3.56,
+  "confidence": 0.18
+ },
+ "LAMBDA": {
+  "score": 1.63,
+  "confidence": 0.55
+ },
+ "LINEST": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "MDETERM": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "UNICHAR": {
+  "score": 1.54,
+  "confidence": 0.65
+ },
+ "NETWORKDAYS": {
+  "score": 2.14,
+  "confidence": 0.66
+ },
+ "YEARFRAC": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "IFNA": {
+  "score": 1.94,
+  "confidence": 0.63
+ },
+ "XNPV": {
+  "score": 1.4,
+  "confidence": 0.67
+ },
+ "IMPORTRANGE": {
+  "score": 1.9,
+  "confidence": 0.68
+ },
+ "GOOGLEFINANCE": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "TREND": {
+  "score": 1.78,
+  "confidence": 0.6
+ },
+ "DAYS": {
+  "score": 2.21,
+  "confidence": 0.58
+ },
+ "NUMBERVALUE": {
+  "score": 1.15,
+  "confidence": 0.78
+ },
+ "STDEV.S": {
+  "score": 2.16,
+  "confidence": 0.6
+ },
+ "CHOOSECOLS": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "REGEXEXTRACT": {
+  "score": 2.16,
+  "confidence": 0.53
+ },
+ "REGEXREPLACE": {
+  "score": 2.36,
+  "confidence": 0.54
+ },
+ "WORKDAY.INTL": {
+  "score": 1.34,
+  "confidence": 0.72
+ },
+ "ISFORMULA": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "XIRR": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "LET": {
+  "score": 2.01,
+  "confidence": 0.62
+ },
+ "RANDARRAY": {
+  "score": 1.45,
+  "confidence": 0.69
+ },
+ "BESSELJ": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "COMPLEX": {
+  "score": 1.09,
+  "confidence": 0.62
+ },
+ "IMAGINARY": {
+  "score": 1.49,
+  "confidence": 0.54
+ },
+ "IMREAL": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ "DELTA": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "OFFSET": {
+  "score": 2.23,
+  "confidence": 0.62
+ },
+ "DSTDEV": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "DSTDEVP": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "DVAR": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "DVARP": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "DAVERAGE": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "DCOUNT": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "DCOUNTA": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "DGET": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "DMAX": {
+  "score": 1.25,
+  "confidence": 0.67
+ },
+ "DMIN": {
+  "score": 1.26,
+  "confidence": 0.64
+ },
+ "DPRODUCT": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "DSUM": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "BIN2DEC": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "DEC2BIN": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "DEC2HEX": {
+  "score": 1.82,
+  "confidence": 0.53
+ },
+ "HEX2DEC": {
+  "score": 1.63,
+  "confidence": 0.58
+ },
+ "OCT2DEC": {
+  "score": 1.31,
+  "confidence": 0.62
+ },
+ "SQRTPI": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "FACTDOUBLE": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "DOLLARDE": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "PERCENTRANK": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "T.DIST": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "STANDARDIZE": {
+  "score": 1.13,
+  "confidence": 0.43
+ },
+ "SUMX2MY2": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "SUMX2PY2": {
+  "score": 0.71,
+  "confidence": 0.67
+ },
+ "SUMXMY2": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "SHEET": {
+  "score": 1.74,
+  "confidence": 0.47
+ },
+ "FLOOR.MATH": {
+  "score": 1.94,
+  "confidence": 0.5
+ },
+ "FLOOR.PRECISE": {
+  "score": 1.14,
+  "confidence": 0.71
+ },
+ "CEILING.MATH": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "CEILING.PRECISE": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "T.DIST.2T": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "T.DIST.RT": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "MAP": {
+  "score": 2.49,
+  "confidence": 0.16
+ },
+ "PERCENTILE.INC": {
+  "score": 1.65,
+  "confidence": 0.61
+ },
+ "XMATCH": {
+  "score": 1.76,
+  "confidence": 0.57
+ },
+ "AREAS": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "ENCODEURL": {
+  "score": 1.98,
+  "confidence": 0.32
+ },
+ "ISOWEEKNUM": {
+  "score": 2.05,
+  "confidence": 0.64
+ },
+ "ISREF": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "IMPRODUCT": {
+  "score": 1.21,
+  "confidence": 0.7
+ },
+ "SCAN": {
+  "score": 1.36,
+  "confidence": 0.54
+ },
+ "REDUCE": {
+  "score": 1.98,
+  "confidence": 0.35
+ },
+ "GROUPBY": {
+  "score": 1.74,
+  "confidence": 0.5
+ }
+}

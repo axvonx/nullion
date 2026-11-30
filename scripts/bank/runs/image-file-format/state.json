@@ -1,0 +1,177 @@
+{
+ "id": "image-file-format",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:06+00:00",
+   "seconds": 17,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:23+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:23+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:42+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:42+00:00",
+   "seconds": 64,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:45+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:08:45+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:46+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:08:46+00:00",
+   "seconds": 41,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:26+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:09:26+00:00",
+   "seconds": 11,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:38+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:09:38+00:00",
+   "seconds": 20,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:58+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:09:58+00:00",
+   "seconds": 57,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:10:55+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:10:55+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:10:55+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:10:55+00:00",
+   "seconds": 17,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:11:12+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:20:16+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:20:17+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:20:17+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:20:17+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 68, pass B kept 63 of 1155 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "18/18 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "48/56 real probe answers playable (86%); 0 Inbox-only, 8 added to the Inbox; misses: DEGAS, MacPaint, PlayStation TIM, SPIFF, CDR, AI, PAM, PGM (design/recall/image-file-format-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "51/70 answers have an article (51 found now) (73%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/image-file-format.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Farbfeld; XBM): the owner confirms or swaps them (reasons and contenders in the report)"
+  },
+  {
+   "stage": "recall",
+   "text": "scripts/bank/obvious-draft/image-file-format.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 1155,
+  "summary": "image-file-format: 1151 mined lines from 6 sources -> 1 batches in scripts/bank/mined/image-file-format"
+ },
+ "filter": [
+  "batch-00.a: 68 kept",
+  "batch-00.b: 63 kept"
+ ],
+ "compare": "image-file-format: 58 agreed, 14 disputed (19%) across 1 batches",
+ "escalate": "14 disputes in 1 calls -> 13 kept (3 low-confidence -> Inbox), 1 dropped",
+ "samename": "18 look-alike pairs asked; 0 lines took new aliases, 1 candidates joined",
+ "pins": {
+  "bitflip": "Farbfeld",
+  "womm": [
+   "XBM"
+  ]
+ },
+ "merge": "66 tiered answers, 3 in the Inbox",
+ "aliases": "1 categories: 21 entries got aliases, 0 proposals",
+ "obvious_origin": "llm-drafted",
+ "obvious": "image-file-format: 9 aliases, 4 new answers, 1 promoted from the Inbox",
+ "sources": "13 listed answers the bank lacks; 8 proposed sources exist (design/source-audit/image-file-format.md)",
+ "recall": {
+  "playable": 48,
+  "real": 56,
+  "inbox_only": 0,
+  "added": 8,
+  "not_members": 5,
+  "report": "design/recall/image-file-format-probe.md"
+ },
+ "links": "51/70 answers have an article (51 found now)",
+ "search": "image-file-format: 70 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/image-file-format.md"
+}

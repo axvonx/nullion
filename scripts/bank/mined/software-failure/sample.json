@@ -1,0 +1,126 @@
+[
+ {
+  "name": "Retbleed",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Spectre",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Zerologon",
+  "aliases": [
+   "CVE-2020-1472"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Meltdown",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Pentium FDIV bug",
+  "aliases": [
+   "FDIV bug",
+   "Pentium bug",
+   "FDIV"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Clementine",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dirty Pipe",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Dirty COW",
+  "aliases": [
+   "CVE-2016-5195"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Ariane 5 Flight 501",
+  "aliases": [
+   "Ariane 5",
+   "Ariane 501",
+   "Flight 501",
+   "Ariane V"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Rowhammer",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mars Pathfinder priority inversion",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "goto fail bug",
+  "aliases": [
+   "Apple goto fail"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ping of death",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PrintNightmare",
+  "aliases": [
+   "CVE-2021-34527"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Phobos 1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Qantas Flight 72",
+  "aliases": [
+   "QF72"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Knight Capital 2012 trading loss",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Hertzbleed",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Downfall",
+  "aliases": [
+   "GDS",
+   "Gather Data Sampling"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows Metafile vulnerability",
+  "aliases": [
+   "WMF vulnerability"
+  ],
+  "tier": "Heisenbug"
+ }
+]

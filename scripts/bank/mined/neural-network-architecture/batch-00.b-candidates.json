@@ -1,0 +1,424 @@
+{
+ "neural-network-architecture": [
+  {
+   "name": "AlexNet",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "alexnet (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "Perceptron",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Multilayer perceptron (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Multilayer perceptron",
+   "aliases": [
+    "MLP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Multilayer perceptron (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Convolutional neural network",
+   "aliases": [
+    "CNN"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Convolutional neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Long short-term memory",
+   "aliases": [
+    "LSTM"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Long short-term memory (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Transformer",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "swin_transformer (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "ResNet",
+   "aliases": [
+    "Residual neural network"
+   ],
+   "judge": "npe",
+   "evidence": "resnet (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "VGGNet",
+   "aliases": [
+    "VGG"
+   ],
+   "judge": "npe",
+   "evidence": "vgg (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "Inception",
+   "aliases": [
+    "GoogLeNet"
+   ],
+   "judge": "npe",
+   "evidence": "googlenet (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "U-Net",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "U-Net (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Autoencoder",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Autoencoder (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Generative adversarial network",
+   "aliases": [
+    "GAN"
+   ],
+   "judge": "npe",
+   "evidence": "Generative adversarial network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Vision Transformer",
+   "aliases": [
+    "ViT"
+   ],
+   "judge": "npe",
+   "evidence": "vision_transformer (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "Mamba",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Mamba (deep learning architecture) (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "DenseNet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "densenet (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "EfficientNet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "efficientnet (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "MobileNet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mobilenet (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "Recurrent neural network",
+   "aliases": [
+    "RNN"
+   ],
+   "judge": "npe",
+   "evidence": "Recurrent neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Graph neural network",
+   "aliases": [
+    "GNN"
+   ],
+   "judge": "leak",
+   "evidence": "Graph neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "MobileNetV2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mobilenetv2 (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "MobileNetV3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mobilenetv3 (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "ConvNeXt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "convnext (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "MaxViT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "maxvit (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "MnasNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mnasnet (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "RegNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "regnet (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "ShuffleNetV2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shufflenetv2 (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "SqueezeNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "squeezenet (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "Swin Transformer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "swin_transformer (pytorch/vision/torchvision/models (file names))"
+  },
+  {
+   "name": "Xception",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "xception (keras-team/keras/keras/src/applications (file names))"
+  },
+  {
+   "name": "NASNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "nasnet (keras-team/keras/keras/src/applications (file names))"
+  },
+  {
+   "name": "Variational autoencoder",
+   "aliases": [
+    "VAE"
+   ],
+   "judge": "leak",
+   "evidence": "Variational autoencoder (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Gated recurrent unit",
+   "aliases": [
+    "GRU"
+   ],
+   "judge": "leak",
+   "evidence": "Gated recurrent unit (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Hopfield network",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hopfield network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "WaveNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WaveNet (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Kolmogorov–Arnold Networks",
+   "aliases": [
+    "KAN"
+   ],
+   "judge": "leak",
+   "evidence": "Kolmogorov–Arnold Networks (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Deep belief network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Deep belief network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Restricted Boltzmann machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Restricted Boltzmann machine (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Modern Hopfield network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Modern Hopfield network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Neural Turing machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neural Turing machine (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Differentiable neural computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Differentiable neural computer (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Radial basis function network",
+   "aliases": [
+    "RBF network"
+   ],
+   "judge": "race",
+   "evidence": "Radial basis function network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Time delay neural network",
+   "aliases": [
+    "TDNN"
+   ],
+   "judge": "race",
+   "evidence": "Time delay neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Siamese neural network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Siamese neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Spiking neural network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spiking neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Highway network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Highway network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Capsule neural network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Capsule neural network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Self-organizing map",
+   "aliases": [
+    "SOM"
+   ],
+   "judge": "race",
+   "evidence": "Growing self-organizing map (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Cellular neural network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cellular neural network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Hierarchical temporal memory",
+   "aliases": [
+    "HTM"
+   ],
+   "judge": "race",
+   "evidence": "Hierarchical temporal memory (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Region-based convolutional neural network",
+   "aliases": [
+    "R-CNN"
+   ],
+   "judge": "leak",
+   "evidence": "Region-based convolutional neural network (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Recursive neural network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Recursive neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Bidirectional recurrent neural networks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bidirectional recurrent neural networks (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Boltzmann machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boltzmann machine (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Echo state network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Echo state network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Extreme learning machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Extreme learning machine (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Neocognitron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neocognitron (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Liquid state machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liquid state machine (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Helmholtz machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Helmholtz machine (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Bidirectional associative memory",
+   "aliases": [
+    "BAM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bidirectional associative memory (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Probabilistic neural network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Probabilistic neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "Group method of data handling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Group method of data handling (Wikipedia Category:Artificial neural networks (article titles))"
+  },
+  {
+   "name": "Oscillatory neural network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oscillatory neural network (Wikipedia Category:Artificial neural networks (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Hopfield network",
+  "Boltzmann machine",
+  "Neural Turing machine"
+ ],
+ "bitflip_candidates": [
+  "Neocognitron",
+  "Echo state network",
+  "Liquid state machine"
+ ]
+}

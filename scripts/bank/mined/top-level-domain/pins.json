@@ -1,0 +1,34 @@
+{
+ "bitflip": {
+  "name": "tp",
+  "why": "East Timor's former ccTLD, delegated in the 1990s and removed from the root zone in 2015, so almost nobody would type it."
+ },
+ "womm": [
+  {
+   "name": "su",
+   "why": "The USSR's country-code TLD was never retired and still resolves, a famous oddity for anyone who knows a dead state's domain is alive."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "an",
+    "why": "Netherlands Antilles' retired ccTLD, removed in 2010, real and verifiable but still a bit too familiar to the scope's examples."
+   },
+   {
+    "name": "cs",
+    "why": "Serbia and Montenegro's retired ccTLD, removed in 2006, exotic and verifiable but already named in the scope's heisenbug examples."
+   }
+  ],
+  "womm": [
+   {
+    "name": "arpa",
+    "why": "The infrastructure TLD for Internet naming and protocol, a well-known technical trivia item but less of a story than .su."
+   },
+   {
+    "name": "yu",
+    "why": "Yugoslavia's retired ccTLD, removed in 2010, a cult-trivia name with a story, though fewer people would reach for it than .su."
+   }
+  ]
+ }
+}

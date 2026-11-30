@@ -1,0 +1,138 @@
+[
+ {
+  "name": "PNG",
+  "aliases": [
+   "Portable Network Graphics"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "JPEG",
+  "aliases": [
+   "JPG",
+   "Joint Photographic Experts Group"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GIF",
+  "aliases": [
+   "Graphics Interchange Format"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BMP",
+  "aliases": [
+   "Bitmap",
+   "Windows Bitmap",
+   "DIB"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TIFF",
+  "aliases": [
+   "TIF",
+   "Tagged Image File Format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WebP",
+  "aliases": [
+   "Web P",
+   "WEBP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ICO",
+  "aliases": [
+   "Windows Icon",
+   "Icon"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PSD",
+  "aliases": [
+   "Photoshop",
+   "Photoshop Document"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AVIF",
+  "aliases": [
+   "AV1 Image File Format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HEIC",
+  "aliases": [
+   "High Efficiency Image Container",
+   "HEIF"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DNG",
+  "aliases": [
+   "Digital Negative"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ICNS",
+  "aliases": [
+   "Apple Icon Image"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SVG",
+  "aliases": [
+   "Scalable Vector Graphics"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EPS",
+  "aliases": [
+   "Encapsulated PostScript"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PBM",
+  "aliases": [
+   "Portable Bitmap"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PPM",
+  "aliases": [
+   "Portable Pixmap"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XPM",
+  "aliases": [
+   "X PixMap",
+   "XPixmap"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PNM",
+  "aliases": [
+   "Portable Anymap",
+   "Netpbm"
+  ],
+  "tier": "npe"
+ }
+]

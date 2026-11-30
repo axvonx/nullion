@@ -1,0 +1,42 @@
+{
+ "bitflip": {
+  "name": "Ripple20",
+  "why": "A 2020 set of vulnerabilities in the obscure Treck TCP/IP library, found by Armis and embedded in many industrial and medical devices, so almost nobody would name it, yet it is real and documented."
+ },
+ "womm": [
+  {
+   "name": "Therac-25",
+   "why": "The 1980s radiation-therapy machine whose software race conditions and missing hardware interlocks caused fatal overdoses, a story engineers retell in every software-safety course, so it reads as the clever answer."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Hertzbleed",
+    "why": "A 2022 side-channel flaw where CPU dynamic frequency scaling leaks data, with a memorable name, but it is more of a security attack and more likely to be recognised than Ripple20."
+   },
+   {
+    "name": "Windows Metafile vulnerability",
+    "why": "The 2005 WMF exploit that let a malicious image run code on any Windows machine that rendered it, a real and documented failure, but a generic descriptive name with little story appeal."
+   },
+   {
+    "name": "Cloudbleed",
+    "why": "A 2017 Cloudflare memory-leak bug that exposed customer data in responses, well documented, but its name is a pun on Heartbleed and fairly familiar to security readers."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Heartbleed",
+    "why": "A famous OpenSSL flaw with a catchy name and logo, but it is mainstream enough that it reads as a common answer rather than a show-off pick."
+   },
+   {
+    "name": "Dirty COW",
+    "why": "A 2016 Linux kernel privilege-escalation bug with a memorable name and a good story, but it is more of a security exploit than a famous software failure."
+   },
+   {
+    "name": "Zerologon",
+    "why": "A 2020 Windows Netlogon flaw that let an attacker take over domain controllers, a documented story, but it is known mostly to security professionals rather than to general trivia players."
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py search-engine /Users/axvon/nullion/scripts/bank/mined/search-engine/final.json /Users/axvon/nullion/scripts/bank/mined/search-engine/agreed /Users/axvon/nullion/scripts/bank/mined/search-engine/resolved  [0s, exit 0]
+search-engine: 102 new candidates -> /Users/axvon/nullion/scripts/bank/mined/search-engine/final.json; 0 aliases added to bank/everyday-computing/search-engine.md
+
+--- haiku call, 3s, exit 0, prompt 901 chars, stdout 162 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different"}
+stderr: usage: 1675 in, 270 out
+--- haiku call, 9s, exit 0, prompt 6084 chars, stdout 1418 chars
+{"bitflip": {"name": "Veronica", "why": "A real Gopher-era search index (Very Easy Rodent-Oriented Net-wide Index to Computerized Archives) that almost nobody would ever name, and it needs the Gopher protocol to make sense."}, "womm": [], "womm_none": "No candidate reaches the owner's tier of famous oddity or retold in-joke. Lycos's spider name and Ask Jeeves's butler mascot are mildly interesting, but they are mainstream names a show-off would not reach for.", "contenders": {"bitflip": [{"name": "Archie", "why": "The first FTP file-search index, real and early, but well known enough in retro-internet circles that it is not truly exotic."}, {"name": "Swoogle", "why": "A real semantic-web search engine for RDF documents that almost no one has heard of, making it a strong exotic alternative."}, {"name": "Sproose", "why": "A real, defunct early-2000s web search engine that is obscure enough to fit the bit-flip role."}], "womm": [{"name": "Lycos", "why": "Named after the wolf spider family Lycosidae, a story people sometimes retell, but it is a mid-tier fact rather than a show-off pick."}, {"name": "Ask Jeeves", "why": "The butler mascot and the question-answering pitch give it a recognizable story, but it is a mainstream brand rather than a clever oddity."}, {"name": "Dogpile", "why": "The metasearch name is a playful pun that people may enjoy, but it is too ordinary to count as a clever pick."}]}}
+stderr: usage: 3994 in, 1620 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/search-engine/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+search-engine: filled 102 answers
+then: npm run bank:index && npm test
+

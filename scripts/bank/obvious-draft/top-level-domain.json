@@ -1,0 +1,202 @@
+[
+ {
+  "name": "com",
+  "aliases": [
+   ".com",
+   "dotcom"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "org",
+  "aliases": [
+   ".org",
+   "dotorg"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "net",
+  "aliases": [
+   ".net",
+   "dotnet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "info",
+  "aliases": [
+   ".info",
+   "dotinfo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "gov",
+  "aliases": [
+   ".gov",
+   "government"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "edu",
+  "aliases": [
+   ".edu",
+   "education"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "mil",
+  "aliases": [
+   ".mil",
+   "military"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "int",
+  "aliases": [
+   ".int",
+   "international"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "uk",
+  "aliases": [
+   ".uk",
+   "united kingdom"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "de",
+  "aliases": [
+   ".de",
+   "germany"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "jp",
+  "aliases": [
+   ".jp",
+   "japan"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "us",
+  "aliases": [
+   ".us",
+   "united states"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fr",
+  "aliases": [
+   ".fr",
+   "france"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ca",
+  "aliases": [
+   ".ca",
+   "canada"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "au",
+  "aliases": [
+   ".au",
+   "australia"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ru",
+  "aliases": [
+   ".ru",
+   "russia"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cn",
+  "aliases": [
+   ".cn",
+   "china"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ch",
+  "aliases": [
+   ".ch",
+   "switzerland"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nl",
+  "aliases": [
+   ".nl",
+   "netherlands"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "it",
+  "aliases": [
+   ".it",
+   "italy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "in",
+  "aliases": [
+   ".in",
+   "india"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "br",
+  "aliases": [
+   ".br",
+   "brazil"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "kr",
+  "aliases": [
+   ".kr",
+   "south korea"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "es",
+  "aliases": [
+   ".es",
+   "spain"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "io",
+  "aliases": [
+   ".io",
+   "indian ocean"
+  ],
+  "tier": "npe"
+ }
+]

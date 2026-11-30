@@ -1,0 +1,30 @@
+{
+ "media-player": [
+  {
+   "name": "Zune software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Microsoft's Zune desktop media player software"
+  },
+  {
+   "name": "adplay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AdLib music file command-line player"
+  },
+  {
+   "name": "GNOME Music",
+   "aliases": [
+    "gnome-music"
+   ],
+   "judge": "race",
+   "why": "GNOME desktop audio player"
+  },
+  {
+   "name": "goodvibes",
+   "aliases": [],
+   "judge": "race",
+   "why": "Linux GTK music player"
+  }
+ ]
+}

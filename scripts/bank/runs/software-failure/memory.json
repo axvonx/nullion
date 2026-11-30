@@ -1,0 +1,420 @@
+{
+ "subkinds": [
+  {
+   "name": "named incidents",
+   "answers": [
+    {
+     "name": "Ariane 5 Flight 501",
+     "aliases": [
+      "Ariane 5",
+      "Ariane 501",
+      "Flight 501",
+      "Ariane V"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mars Climate Orbiter",
+     "aliases": [
+      "MCO",
+      "Mars Climate Orbiter loss",
+      "Climate Orbiter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Therac-25",
+     "aliases": [
+      "Therac 25",
+      "Therac"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Knight Capital 2012 trading loss",
+     "aliases": [
+      "Knight Capital",
+      "Knight Capital Group",
+      "Knight trading loss"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boeing 737 MAX MCAS",
+     "aliases": [
+      "737 MAX",
+      "MCAS",
+      "Boeing MCAS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Denver International Airport baggage system",
+     "aliases": [
+      "Denver airport baggage",
+      "Denver baggage system",
+      "DIA baggage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mariner 1",
+     "aliases": [
+      "Mariner I",
+      "Mariner 1 launch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mars Polar Lander",
+     "aliases": [
+      "MPL",
+      "Polar Lander"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Horizon Post Office scandal",
+     "aliases": [
+      "Post Office Horizon",
+      "Horizon scandal",
+      "Horizon IT scandal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Qantas Flight 72",
+     "aliases": [
+      "QF72",
+      "Qantas 72"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "London Ambulance Service CAD failure",
+     "aliases": [
+      "London Ambulance",
+      "LAS CAD failure",
+      "London ambulance fiasco"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phobos 1",
+     "aliases": [
+      "Phobos I",
+      "Phobos-1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Clementine",
+     "aliases": [
+      "Clementine mission",
+      "Clementine 1994"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Engineering failures",
+     "why": "named engineering accidents and losses"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software failures",
+     "why": "software-caused failures with stories"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/postmortems.txt",
+     "why": "catalogue of documented postmortems"
+    }
+   ]
+  },
+  {
+   "name": "named defects",
+   "answers": [
+    {
+     "name": "Y2K bug",
+     "aliases": [
+      "Y2K",
+      "Millennium bug",
+      "Year 2000 problem"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pentium FDIV bug",
+     "aliases": [
+      "FDIV bug",
+      "Pentium bug",
+      "FDIV"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Year 2038 problem",
+     "aliases": [
+      "Y2038",
+      "Y2038 problem",
+      "Unix 2038"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Spectre",
+     "aliases": [
+      "Spectre v1",
+      "Spectre CPU vulnerability"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Meltdown",
+     "aliases": [
+      "Meltdown CPU",
+      "Meltdown vulnerability"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Goto fail bug",
+     "aliases": [
+      "goto fail",
+      "Apple goto fail",
+      "Apple SSL bug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mars Pathfinder priority inversion",
+     "aliases": [
+      "Pathfinder bug",
+      "Pathfinder priority inversion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pentium F00F bug",
+     "aliases": [
+      "F00F bug",
+      "F00F"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rowhammer",
+     "aliases": [
+      "DRAM Rowhammer",
+      "Row hammer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zombieload",
+     "aliases": [
+      "MDS",
+      "Microarchitectural Data Sampling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cyrix coma bug",
+     "aliases": [
+      "Cyrix coma",
+      "Cyrix 6x86 coma"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel 386 multiply bug",
+     "aliases": [
+      "386 bug",
+      "Intel 80386 bug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LazyFP",
+     "aliases": [
+      "Lazy FP",
+      "LazyFP vulnerability"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Foreshadow",
+     "aliases": [
+      "L1TF",
+      "Foreshadow CPU flaw"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Retbleed",
+     "aliases": [
+      "Retbleed CPU",
+      "Retbleed flaw"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Downfall",
+     "aliases": [
+      "GDS",
+      "Gather Data Sampling"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software bugs",
+     "why": "named software defects"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security exploits",
+     "why": "named hardware and software flaws with names"
+    }
+   ]
+  },
+  {
+   "name": "named computing errors",
+   "answers": [
+    {
+     "name": "Heartbleed",
+     "aliases": [
+      "Heartbleed bug",
+      "OpenSSL Heartbleed",
+      "CVE-2014-0160"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Patriot missile Dhahran failure",
+     "aliases": [
+      "Dhahran",
+      "Patriot missile",
+      "Patriot Dhahran"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shellshock",
+     "aliases": [
+      "Bash Shellshock",
+      "CVE-2014-6271"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Log4Shell",
+     "aliases": [
+      "Log4j",
+      "Log4j vulnerability",
+      "CVE-2021-44228"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ping of death",
+     "aliases": [
+      "ping-of-death",
+      "Ping of Death bug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cloudbleed",
+     "aliases": [
+      "Cloudflare bug",
+      "Cloudflare memory leak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zune 30GB leap year bug",
+     "aliases": [
+      "Zune leap year bug",
+      "Zune 30GB bug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GPS week number rollover",
+     "aliases": [
+      "GPS rollover",
+      "GPS week rollover"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Excel gene name bug",
+     "aliases": [
+      "Excel gene bug",
+      "Excel gene renaming"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apollo 1202 alarm",
+     "aliases": [
+      "1202 alarm",
+      "Apollo 11 1202"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dirty COW",
+     "aliases": [
+      "CVE-2016-5195",
+      "Copy-on-write bug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dirty Pipe",
+     "aliases": [
+      "CVE-2022-0847",
+      "Linux Dirty Pipe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bitcoin value overflow incident",
+     "aliases": [
+      "Bitcoin overflow bug",
+      "CVE-2010-5139"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ghost glibc vulnerability",
+     "aliases": [
+      "GHOST",
+      "glibc GHOST",
+      "CVE-2015-0235"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer security exploits",
+     "why": "named computing errors and vulnerabilities"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/postmortems.txt",
+     "why": "documented failure stories"
+    }
+   ]
+  }
+ ]
+}

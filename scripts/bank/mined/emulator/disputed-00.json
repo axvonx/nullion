@@ -1,0 +1,468 @@
+[
+ {
+  "name": "Atari800",
+  "a": {
+   "name": "Atari800",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/atari800 (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Caprice32",
+  "a": {
+   "name": "Caprice32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/caprice32 (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FCEUX",
+  "a": {
+   "name": "FCEUX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fceux (Repology opensuse_emulators_tumbleweed category System/Emulators/Other (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mGBA",
+  "a": {
+   "name": "mGBA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "emulators/libretro-mgba (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VisualBoyAdvance",
+  "a": {
+   "name": "VisualBoyAdvance",
+   "aliases": [
+    "vbam",
+    "visualboyadvance-m"
+   ],
+   "judge": "npe",
+   "evidence": "emulators/visualboyadvance-m (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flycast",
+  "a": {
+   "name": "Flycast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/flycast (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DeSmuME",
+  "a": {
+   "name": "DeSmuME",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "emulators/libretro-desmume (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "melonDS",
+  "a": {
+   "name": "melonDS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/melonds (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xemu",
+  "a": {
+   "name": "Xemu",
+   "aliases": [
+    "Xemu (emulator)"
+   ],
+   "judge": "leak",
+   "evidence": "Xemu (emulator) (Wikipedia Category:Free video game console emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ShadPS4",
+  "a": {
+   "name": "ShadPS4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "games-emulation/shadPS4 (Repology liguros_develop category games-emulation (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Virtual Jaguar",
+  "a": {
+   "name": "Virtual Jaguar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yabause",
+  "a": {
+   "name": "Yabause",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/yabause (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SIMH",
+  "a": {
+   "name": "SIMH",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "emulators/open-simh (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mini vMac",
+  "a": {
+   "name": "Mini vMac",
+   "aliases": [
+    "minivmac"
+   ],
+   "judge": "heisenbug",
+   "evidence": "emulators/minivmac (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DOSEMU",
+  "a": {
+   "name": "DOSEMU",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "app-emulation/dosemu (Repology liguros_develop category app-emulation (package names))"
+  },
+  "b": {
+   "name": "DOSEMU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "app-emulation/dosemu (Repology liguros_develop category app-emulation (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Virtual PC",
+  "a": {
+   "name": "Virtual PC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Virtual PC (Wikipedia Category:X86 emulators (article titles))"
+  },
+  "b": {
+   "name": "Virtual PC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virtual PC (Wikipedia Category:X86 emulators (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RealPC",
+  "a": {
+   "name": "RealPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RealPC (Wikipedia Category:X86 emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JPC (emulator)",
+  "a": {
+   "name": "JPC (emulator)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JPC (emulator) (Wikipedia Category:X86 emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bleem!",
+  "a": {
+   "name": "Bleem!",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bleem! (Wikipedia Category:PlayStation (console) emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EPSXe",
+  "a": {
+   "name": "EPSXe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EPSXe (Wikipedia Category:PlayStation (console) emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Connectix Virtual Game Station",
+  "a": {
+   "name": "Connectix Virtual Game Station",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Connectix Virtual Game Station (Wikipedia Category:PlayStation (console) emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NESticle",
+  "a": {
+   "name": "NESticle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NESticle (Wikipedia Category:Proprietary video game console emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UltraHLE",
+  "a": {
+   "name": "UltraHLE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "UltraHLE (Wikipedia Category:Proprietary video game console emulators (article titles))"
+  },
+  "b": {
+   "name": "UltraHLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UltraHLE (Wikipedia Category:Proprietary video game console emulators (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Project Unreality",
+  "a": {
+   "name": "Project Unreality",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Project Unreality (Wikipedia Category:Proprietary video game console emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PCSX-Reloaded",
+  "a": {
+   "name": "PCSX-Reloaded",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PCSX-Reloaded (Wikipedia Category:PlayStation (console) emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wzonka-Lad",
+  "a": {
+   "name": "Wzonka-Lad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wzonka-Lad (Wikipedia Category:Free video game console emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fellow",
+  "a": {
+   "name": "Fellow",
+   "aliases": [
+    "Fellow (emulator)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fellow (emulator) (Wikipedia Category:Free video game console emulators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Frodo",
+  "a": {
+   "name": "Frodo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frodo (Repology opensuse_emulators_tumbleweed category System/Emulators/Other (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SimCoupe",
+  "a": {
+   "name": "SimCoupe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SimCoupe (Repology opensuse_emulators_tumbleweed category System/Emulators/Other (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Free42",
+  "a": {
+   "name": "Free42",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/free42 (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "xtrs",
+  "a": {
+   "name": "xtrs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/xtrs (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "x48",
+  "a": {
+   "name": "x48",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/x48 (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "quasi88",
+  "a": {
+   "name": "quasi88",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/quasi88 (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XRoar",
+  "a": {
+   "name": "XRoar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/xroar (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gnuboy",
+  "a": {
+   "name": "gnuboy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/gnuboy (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SameBoy",
+  "a": {
+   "name": "SameBoy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/libretro-sameboy (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tuxnes",
+  "a": {
+   "name": "Tuxnes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/tuxnes (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gens",
+  "a": {
+   "name": "Gens",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "emulators/gens (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DGen",
+  "a": {
+   "name": "DGen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/dgen (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMS Plus",
+  "a": {
+   "name": "SMS Plus",
+   "aliases": [
+    "smsplus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "emulators/libretro-smsplus (Repology pkgsrc_current category emulators (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

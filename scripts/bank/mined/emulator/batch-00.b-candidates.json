@@ -1,0 +1,267 @@
+{
+ "emulator": [
+  {
+   "name": "MAME",
+   "aliases": [
+    "Multiple Arcade Machine Emulator"
+   ],
+   "judge": "off-by-one",
+   "evidence": "emulators/mame (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "DOSBox",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "emulators/dosbox (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [
+    "Quick Emulator"
+   ],
+   "judge": "off-by-one",
+   "evidence": "emulators/fs-uae-qemu-uae (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [
+    "dolphin-emu",
+    "Dolphin (emulator)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "emulators/dolphin-emu (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "bsnes",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "emulators/bsnes (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Basilisk II",
+   "aliases": [
+    "BasiliskII"
+   ],
+   "judge": "npe",
+   "evidence": "emulators/BasiliskII (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "UAE",
+   "aliases": [
+    "Unix Amiga Emulator"
+   ],
+   "judge": "npe",
+   "evidence": "emulators/e-uae (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "PCSX2",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "games-emulation/pcsx2 (Repology liguros_develop category games-emulation (package names))"
+  },
+  {
+   "name": "Mupen64Plus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "games-emulation/mupen64plus (Repology liguros_develop category games-emulation (package names))"
+  },
+  {
+   "name": "Hercules",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "emulators/hercules (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Project64",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Project64 (Wikipedia Category:Free video game console emulators (article titles))"
+  },
+  {
+   "name": "ZSNES",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "games-emulation/zsnes (Repology liguros_develop category games-emulation (package names))"
+  },
+  {
+   "name": "PCem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "app-emulation/pcem (Repology liguros_develop category app-emulation (package names))"
+  },
+  {
+   "name": "Cemu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cemu (Repology t2 category extra/emulator (package names))"
+  },
+  {
+   "name": "RPCS3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "games-emulation/rpcs3 (Repology liguros_develop category games-emulation (package names))"
+  },
+  {
+   "name": "FinalBurn Neo",
+   "aliases": [
+    "FBNeo"
+   ],
+   "judge": "leak",
+   "evidence": "emulators/fbneo (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Fuse",
+   "aliases": [
+    "Fuse emulator"
+   ],
+   "judge": "leak",
+   "evidence": "emulators/fuse-emulator (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Citra",
+   "aliases": [
+    "Citra (emulator)"
+   ],
+   "judge": "leak",
+   "evidence": "Citra (emulator) (Wikipedia Category:Free video game console emulators (article titles))"
+  },
+  {
+   "name": "PPSSPP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "emulators/libretro-ppsspp (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Nestopia",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "emulators/libretro-nestopia (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Stella",
+   "aliases": [
+    "Stella (emulator)"
+   ],
+   "judge": "leak",
+   "evidence": "emulators/libretro-stella (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Ryujinx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ryujinx (Wikipedia Category:Free video game console emulators (article titles))"
+  },
+  {
+   "name": "Snes9x",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/libretro-snes9x (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Mednafen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/mednafen (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Hatari",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/hatari (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "ares",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ares (Repology opensuse_emulators_tumbleweed category System/Emulators/Other (package names))"
+  },
+  {
+   "name": "Multi Emulator Super System",
+   "aliases": [
+    "MESS"
+   ],
+   "judge": "race",
+   "evidence": "sdl_mess.lha (Repology os4depot category emulation/computer (package names))"
+  },
+  {
+   "name": "openMSX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/openmsx (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "DOSEMU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "app-emulation/dosemu (Repology liguros_develop category app-emulation (package names))"
+  },
+  {
+   "name": "Bochs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/bochs (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "86Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-emulation/86Box (Repology liguros_develop category app-emulation (package names))"
+  },
+  {
+   "name": "VICE",
+   "aliases": [
+    "Versatile Commodore Emulator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "emulators/vice (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Yuzu",
+   "aliases": [
+    "Yuzu (emulator)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yuzu (emulator) (Wikipedia Category:Free video game console emulators (article titles))"
+  },
+  {
+   "name": "SoftPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoftPC (Wikipedia Category:X86 emulators (article titles))"
+  },
+  {
+   "name": "PearPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emulators/pearpc (Repology pkgsrc_current category emulators (package names))"
+  },
+  {
+   "name": "Mac286",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac286 (Wikipedia Category:X86 emulators (article titles))"
+  },
+  {
+   "name": "UltraHLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UltraHLE (Wikipedia Category:Proprietary video game console emulators (article titles))"
+  },
+  {
+   "name": "Virtual PC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virtual PC (Wikipedia Category:X86 emulators (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Bochs",
+  "Mednafen",
+  "PCem"
+ ],
+ "bitflip_candidates": [
+  "PearPC",
+  "SoftPC",
+  "Mac286"
+ ]
+}

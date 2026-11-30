@@ -1,0 +1,102 @@
+{
+ "Xiaoice": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article confirm it as a chat-platform companion bot; the spec lists it under In. Memory leak matches the spec's leak examples."
+ },
+ "Kimi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line 'Kimi (AI)' in Category:Chatbots names the Moonshot AI chat assistant, an LLM chat product. Race condition fits a niche product."
+ },
+ "Alexa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon's voice assistant, a named voice assistant under the spec's In list. Off-by-one matches the spec example."
+ },
+ "IBM Watson Assistant": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IBM enterprise virtual agent, listed in the spec's sub-kinds. Known to me as a real product, though no source line names it. Npe matches the spec example."
+ },
+ "Meta AI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article confirm Meta's LLM chat assistant, listed in the spec's sub-kinds. Npe fits a widely known product."
+ },
+ "Intercom Fin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intercom's AI customer-service agent, a named enterprise virtual agent that I know to exist. Race condition fits a specialist product."
+ },
+ "Kuki AI": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line and Wikipedia article confirm it. Its earlier name Mitsuku is a spec heisenbug example, so memory leak places this product too shallow."
+ },
+ "Ernie Bot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article confirm Baidu's chat assistant, a named LLM chat product. Memory leak is consistent with the spec's placement of Xiaoice."
+ },
+ "Replika": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article confirm it as a companion chatbot, listed in the spec. Memory leak matches the spec example."
+ },
+ "Dr. Sbaitso": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article confirm the 1991 Creative Labs speech chatbot. Memory leak fits a retro-computing niche."
+ },
+ "Poe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Quora's multi-model chat app, a named LLM chat assistant that I know to exist. The Wikipedia hit is a namesake, but the product exists. Race condition fits a specialist product."
+ },
+ "Viv": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Viv Labs' voice assistant, a named product from the Siri team that I know to exist. The disambiguation hit is a namesake. Race condition fits a specialist product."
+ },
+ "Pi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Inflection AI's conversational assistant, a named product that I know to exist. The Wikipedia hit is a namesake. Race condition fits a niche product."
+ },
+ "DeepSeek": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line 'DeepSeek (AI)' and the Wikipedia article name the chat assistant product. Npe fits a widely known product."
+ },
+ "Bixby": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Samsung's voice assistant, a named voice assistant listed in the spec's sub-kinds. Npe fits a product many users know."
+ },
+ "SmarterChild": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article confirm the chat-platform bot, listed in the spec. Npe matches the spec example."
+ },
+ "Artificial Linguistic Internet Computer Entity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article confirm ALICE, the full name of A.L.I.C.E. Heisenbug matches the spec example."
+ },
+ "BlenderBot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Meta's named dialogue system that papers call a chatbot, listed under In. Heisenbug matches the spec example."
+ },
+ "Cortana": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's voice assistant, listed in the spec's sub-kinds. Npe matches the spec example."
+ },
+ "Microsoft Copilot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line and Wikipedia article confirm the LLM chat assistant, listed in the spec. Sydney is an earlier name. Npe fits a widely known product."
+ }
+}

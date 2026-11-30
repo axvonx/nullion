@@ -1,0 +1,534 @@
+{
+ "subkinds": [
+  {
+   "name": "Historical rule-based and early learning chatbots",
+   "answers": [
+    {
+     "name": "ELIZA",
+     "aliases": [
+      "Eliza",
+      "Weizenbaum ELIZA"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cleverbot",
+     "aliases": [
+      "CleverBot",
+      "Clever Bot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jabberwacky",
+     "aliases": [
+      "Jabberwocky",
+      "Jabber Wacky"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "A.L.I.C.E.",
+     "aliases": [
+      "ALICE",
+      "Alice bot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dr. Sbaitso",
+     "aliases": [
+      "Sbaitso",
+      "Doctor Sbaitso"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Racter",
+     "aliases": [
+      "The Policeman's Beard Is Half Constructed"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PARRY",
+     "aliases": [
+      "Parry",
+      "PARRY chatbot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MegaHAL",
+     "aliases": [
+      "Megahal",
+      "MegaHal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Julia",
+     "aliases": [
+      "Julia MUD bot",
+      "Julia chatterbot"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chatbots",
+     "why": "enumerates chatbot articles including historical programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_chatbots",
+     "why": "curated list of named chatbots across eras"
+    }
+   ]
+  },
+  {
+   "name": "Chat-platform bots and companions",
+   "answers": [
+    {
+     "name": "SmarterChild",
+     "aliases": [
+      "Smarter Child",
+      "SmarterChild bot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xiaoice",
+     "aliases": [
+      "XiaoIce",
+      "Xiao Ice",
+      "Microsoft Xiaoice"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Replika",
+     "aliases": [
+      "Replika AI",
+      "Replika companion"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tay",
+     "aliases": [
+      "Microsoft Tay",
+      "TayTweets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Woebot",
+     "aliases": [
+      "Woebot Health",
+      "Woebot app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chai",
+     "aliases": [
+      "Chai AI",
+      "Chai app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zo",
+     "aliases": [
+      "Microsoft Zo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mitsuku",
+     "aliases": [
+      "Kuki",
+      "Mitsuku bot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SimSimi",
+     "aliases": [
+      "Sim Simi",
+      "SimSimi chatbot"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chatbots",
+     "why": "enumerates chatbot articles including companion and messenger bots"
+    }
+   ]
+  },
+  {
+   "name": "Voice assistants",
+   "answers": [
+    {
+     "name": "Siri",
+     "aliases": [
+      "Apple Siri",
+      "Siri assistant"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Alexa",
+     "aliases": [
+      "Amazon Alexa",
+      "Alexa assistant"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Assistant",
+     "aliases": [
+      "Ok Google",
+      "Google Voice Assistant"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cortana",
+     "aliases": [
+      "Microsoft Cortana"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bixby",
+     "aliases": [
+      "Samsung Bixby",
+      "Bixby Voice"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mycroft",
+     "aliases": [
+      "Mycroft AI",
+      "Mycroft voice assistant"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hound",
+     "aliases": [
+      "SoundHound Hound"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Almond",
+     "aliases": [
+      "Stanford Almond",
+      "Almond assistant"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "S Voice",
+     "aliases": [
+      "Samsung S Voice",
+      "SVoice"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Viv",
+     "aliases": [
+      "Viv Labs",
+      "Viv assistant"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Clova",
+     "aliases": [
+      "Naver Clova",
+      "Clova AI"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual assistants",
+     "why": "enumerates voice and virtual assistant products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Virtual_assistant",
+     "why": "overview article listing assistants by platform"
+    }
+   ]
+  },
+  {
+   "name": "LLM chat assistants",
+   "answers": [
+    {
+     "name": "ChatGPT",
+     "aliases": [
+      "Chat GPT",
+      "OpenAI ChatGPT"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Claude",
+     "aliases": [
+      "Claude AI",
+      "Anthropic Claude"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gemini",
+     "aliases": [
+      "Google Gemini",
+      "Gemini AI"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Copilot",
+     "aliases": [
+      "Microsoft Copilot",
+      "Bing Chat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Meta AI",
+     "aliases": [
+      "Meta AI assistant",
+      "Meta.ai"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Grok",
+     "aliases": [
+      "xAI Grok",
+      "Grok chatbot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Perplexity",
+     "aliases": [
+      "Perplexity AI",
+      "Perplexity chat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DeepSeek",
+     "aliases": [
+      "DeepSeek Chat",
+      "DeepSeek AI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ERNIE Bot",
+     "aliases": [
+      "Ernie Bot",
+      "Wenxin Yiyan"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Character.ai",
+     "aliases": [
+      "Character AI",
+      "c.ai"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Meena",
+     "aliases": [
+      "Google Meena"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BlenderBot",
+     "aliases": [
+      "Blender Bot",
+      "BlenderBot 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Le Chat",
+     "aliases": [
+      "Mistral Le Chat",
+      "LeChat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Doubao",
+     "aliases": [
+      "Doubao AI",
+      "ByteDance Doubao"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kimi",
+     "aliases": [
+      "Kimi Chat",
+      "Moonshot Kimi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pi",
+     "aliases": [
+      "Pi AI",
+      "Inflection Pi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Poe",
+     "aliases": [
+      "Quora Poe",
+      "Poe AI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HuggingChat",
+     "aliases": [
+      "Hugging Chat",
+      "HuggingFace Chat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tongyi Qianwen",
+     "aliases": [
+      "Qianwen",
+      "Tongyi Qianwen chat"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chatbots",
+     "why": "enumerates chatbot articles including LLM-based assistants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_chatbots",
+     "why": "curated list including generative chat products"
+    }
+   ]
+  },
+  {
+   "name": "Enterprise and service virtual agents",
+   "answers": [
+    {
+     "name": "IBM Watson Assistant",
+     "aliases": [
+      "Watson Assistant",
+      "Watson Assistant AI"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ada",
+     "aliases": [
+      "Ada Support",
+      "Ada chatbot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Amelia",
+     "aliases": [
+      "IPsoft Amelia",
+      "Amelia AI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intercom Fin",
+     "aliases": [
+      "Fin AI agent",
+      "Intercom Fin AI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nina",
+     "aliases": [
+      "Nuance Nina",
+      "Nina virtual assistant"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cognigy",
+     "aliases": [
+      "Cognigy.AI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Einstein Bots",
+     "aliases": [
+      "Salesforce Einstein Bots",
+      "Einstein Bot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Conversica",
+     "aliases": [
+      "Conversica AI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kore.ai",
+     "aliases": [
+      "Kore AI",
+      "Kore.ai bots"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual assistants",
+     "why": "enumerates assistant products including business virtual agents"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Virtual_assistant",
+     "why": "overview covering customer-service virtual agents"
+    }
+   ]
+  }
+ ]
+}

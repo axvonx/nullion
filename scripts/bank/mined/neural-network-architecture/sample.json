@@ -1,0 +1,133 @@
+[
+ {
+  "name": "Stacked autoencoder",
+  "aliases": [
+   "SAE"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Hypernetwork",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Neural ODE",
+  "aliases": [
+   "Neural ordinary differential equation"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Recursive neural network",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Perceiver",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Residual neural network",
+  "aliases": [
+   "ResNet",
+   "residual network"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MobileNetV3",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "General regression neural network",
+  "aliases": [
+   "GRNN"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ADALINE",
+  "aliases": [
+   "Adaptive linear neuron"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "S4",
+  "aliases": [
+   "Structured state space sequence model"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "U-Net",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cellular neural network",
+  "aliases": [
+   "CeNN"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "GraphSAGE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Convolutional deep belief network",
+  "aliases": [
+   "CDBN"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Kolmogorov–Arnold network",
+  "aliases": [
+   "KAN",
+   "Kolmogorov–Arnold Networks"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Vision transformer",
+  "aliases": [
+   "ViT"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Siamese neural network",
+  "aliases": [
+   "Siamese network"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Time delay neural network",
+  "aliases": [
+   "TDNN"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Recurrent neural network",
+  "aliases": [
+   "RNN",
+   "vanilla RNN"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Learning Vector Quantization",
+  "aliases": [
+   "LVQ"
+  ],
+  "tier": "Heisenbug"
+ }
+]

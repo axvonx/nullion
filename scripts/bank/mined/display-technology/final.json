@@ -1,0 +1,541 @@
+{
+ "display-technology": [
+  {
+   "name": "Liquid-crystal display",
+   "aliases": [
+    "LCD"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OLED",
+   "aliases": [
+    "AMOLED"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cathode ray tube",
+   "aliases": [
+    "CRT"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Plasma display",
+   "aliases": [
+    "PDP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "E Ink",
+   "aliases": [
+    "Electronic paper"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "3LCD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Digital light processing",
+   "aliases": [
+    "DLP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Liquid crystal on silicon",
+   "aliases": [
+    "LCoS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [
+    "Nixie"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Vacuum fluorescent display",
+   "aliases": [
+    "VFD"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MicroLED",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Flip-disc display",
+   "aliases": [
+    "Flip-dot display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Electroluminescent display",
+   "aliases": [
+    "ELD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Field-emission display",
+   "aliases": [
+    "FED"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Electrowetting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Storage tube",
+   "aliases": [
+    "Tektronix storage tube",
+    "Direct-view bistable storage tube"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Split-flap display",
+   "aliases": [
+    "Solari board"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Surface-conduction electron-emitter display",
+   "aliases": [
+    "SED"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transflective liquid-crystal display",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "In-plane switching",
+   "aliases": [
+    "IPS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "STN display",
+   "aliases": [
+    "Super-twisted nematic",
+    "DSTN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ferroelectric liquid crystal display",
+   "aliases": [
+    "FLCD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blue phase mode LCD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dynamic scattering mode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Segmented liquid-crystal display",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TFT LCD",
+   "aliases": [
+    "Active-matrix liquid-crystal display"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Quantum dot display",
+   "aliases": [
+    "QD display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LED display",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Eidophor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Heliodisplay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grating light valve",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interferometric modulator display",
+   "aliases": [
+    "IMOD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Holographic display",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Volumetric display",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virtual retinal display",
+   "aliases": [
+    "VRD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Liquid vapor display",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scotophor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skiatron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Charactron",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Chromatron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Penetron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beam-index tube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aiken tube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dekatron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nimo tube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magic eye tube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trinitron",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gyricon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Twisted nematic field effect",
+   "aliases": [
+    "Twisted nematic"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Guest-host display",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phosphorescent organic light-emitting diode",
+   "aliases": [
+    "PHOLED"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Segment display",
+   "aliases": [
+    "Seven-segment display"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dot-matrix display",
+   "aliases": [
+    "Dot matrix"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Crystal LED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flying-spot store",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quintrix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Lightguide display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Fog display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Fiber-optic display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Storage tube ← Direct-view bistable storage tube"
+  ],
+  "decisions": [
+   {
+    "a": "Liquid-crystal display",
+    "b": "Liquid crystal on silicon",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Liquid-crystal display",
+    "b": "Transflective liquid-crystal display",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Liquid-crystal display",
+    "b": "Ferroelectric liquid crystal display",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Liquid-crystal display",
+    "b": "Blue phase mode LCD",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Liquid-crystal display",
+    "b": "Segmented liquid-crystal display",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Liquid-crystal display",
+    "b": "TFT LCD",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Liquid-crystal display",
+    "b": "Liquid vapor display",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flip-disc display",
+    "b": "Quantum dot display",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flip-disc display",
+    "b": "LED display",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flip-disc display",
+    "b": "Dot-matrix display",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flip-disc display",
+    "b": "Fog display",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flip-disc display",
+    "b": "Fiber-optic display",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electroluminescent display",
+    "b": "Field-emission display",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storage tube",
+    "b": "Direct-view bistable storage tube",
+    "score": 1.88,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Transflective liquid-crystal display",
+    "b": "Ferroelectric liquid crystal display",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Transflective liquid-crystal display",
+    "b": "Segmented liquid-crystal display",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Transflective liquid-crystal display",
+    "b": "TFT LCD",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STN display",
+    "b": "Twisted nematic field effect",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STN display",
+    "b": "Segment display",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ferroelectric liquid crystal display",
+    "b": "Segmented liquid-crystal display",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ferroelectric liquid crystal display",
+    "b": "TFT LCD",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Segmented liquid-crystal display",
+    "b": "TFT LCD",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quantum dot display",
+    "b": "LED display",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quantum dot display",
+    "b": "Dot-matrix display",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "display-technology": [
+   "display",
+   "screen"
+  ]
+ }
+}

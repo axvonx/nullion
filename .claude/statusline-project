@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""nullion's line for the Claude Code status line (~/.claude/bin/statusline.py runs it from the repo root).
+
+Category builds touched in the last 12 hours, from scripts/bank/runs/<id>/state.json (204 files read in ~40 ms):
+running (and at which stage), stopped at a quality gate, failed, built; a "running" stage whose state has not
+changed for 30 minutes belongs to a dead process and counts as stale. Nothing recent: no line.
+"""
+import collections
+import json
+import pathlib
+import time
+
+RECENT, STALE = 12 * 3600, 30 * 60
+I_BANK, I_RUN, I_GATE, I_FAIL, I_OK, I_STALE, I_AGE = "\U000f01bc", "", "", "", "", "", ""
+RST = "\033[0m"
+
+
+def c(code, s):
+    return f"\033[{code}m{s}{RST}"
+
+
+def ago(sec):
+    return f"{int(sec)}s" if sec < 60 else f"{int(sec // 60)}m" if sec < 3600 else f"{int(sec // 3600)}h"
+
+
+now = time.time()
+run, gate, fail, ok, stale = collections.Counter(), [], [], [], []
+newest = 0.0
+for p in pathlib.Path("scripts/bank/runs").glob("*/state.json"):
+    age = now - p.stat().st_mtime
+    if age > RECENT:
+        continue
+    newest = max(newest, p.stat().st_mtime)
+    st = json.loads(p.read_text())
+    stages = st.get("stages", {})
+    gated = any(g.get("level") == "fail" for g in st.get("gates", {}).values())
+    cid = p.parent.name
+    running = [s for s, v in stages.items() if v.get("status") == "running"]
+    failed = [v for v in stages.values() if v.get("status") in ("failed", "interrupted")]
+    if running and age < STALE:
+        run[running[0]] += 1
+    elif running:
+        stale.append(cid)
+    elif failed:
+        (gate if gated else fail).append(cid)
+    elif stages.get("report", {}).get("status") == "done":
+        ok.append(cid)
+
+if newest:
+    bits = [c("1;36", f"{I_BANK} bank")]
+    if run:
+        where = " · ".join(f"{s} {n}" for s, n in run.most_common(3))
+        bits.append(c("33", f"{I_RUN} {sum(run.values())}") + c("90", f" ({where})"))
+    if gate:
+        bits.append(c("33", f"{I_GATE} {len(gate)} gate"))
+    if fail:
+        bits.append(c("31", f"{I_FAIL} {len(fail)} failed"))
+    if stale:
+        bits.append(c("90", f"{I_STALE} {len(stale)} stale"))
+    if ok:
+        bits.append(c("32", f"{I_OK} {len(ok)} built"))
+    bits.append(c("90", f"{I_AGE} {ago(now - newest)}"))
+    print("  ".join(bits))

@@ -1,0 +1,15 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py display-technology /Users/axvon/nullion/scripts/bank/mined/display-technology/final.json /Users/axvon/nullion/scripts/bank/mined/display-technology/agreed /Users/axvon/nullion/scripts/bank/mined/display-technology/resolved  [0s, exit 0]
+note: Gyricon: batches disagree (heisenbug vs leak); keeping the shallower
+note: Storage tube: batches disagree (race vs heisenbug); keeping the shallower
+display-technology: 60 new candidates -> /Users/axvon/nullion/scripts/bank/mined/display-technology/final.json; 0 aliases added to bank/everyday-computing/display-technology.md
+
+--- haiku call, 4s, exit 0, prompt 1051 chars, stdout 121 chars
+{"0": "same", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different"}
+stderr: usage: 1737 in, 460 out
+--- haiku call, 10s, exit 0, prompt 6192 chars, stdout 1327 chars
+{"bitflip": {"name": "Charactron", "why": "A real 1950s shaped-beam CRT that projected pre-formed character stencils, so almost nobody would name it, yet it is well documented."}, "womm": [{"name": "Nixie tube", "why": "Glowing numeral tubes with a cult following in retro and clock-building circles, a famous oddity that show-offs reach for to sound like hardware nerds."}], "contenders": {"bitflip": [{"name": "Scotophor", "why": "A real phosphor that holds a dark image rather than emitting light, but it is a material name that few people would type."}, {"name": "Skiatron", "why": "A real dark-trace CRT built on scotophor, verifiable but far too obscure to be a crowd-pleaser."}, {"name": "Chromatron", "why": "A real 1950s colour tube that used focusing wires instead of a shadow mask, rare enough to be exotic but documented."}], "womm": [{"name": "Split-flap display", "why": "Clattering departure boards with a strong nostalgia and in-joke appeal, though less of a show-off reach than the Nixie tube."}, {"name": "E Ink", "why": "Widely known as e-reader paper, so it is safe rather than clever, and most players would name it without thinking."}, {"name": "Vacuum fluorescent display", "why": "A retro glowing-green display found in old hi-fi and car stereos, recognisable to enthusiasts but not a famous story."}]}}
+stderr: usage: 3952 in, 1777 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/display-technology/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+display-technology: filled 59 answers
+then: npm run bank:index && npm test
+

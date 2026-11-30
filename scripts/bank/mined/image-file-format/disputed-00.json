@@ -1,0 +1,173 @@
+[
+ {
+  "name": "PNM",
+  "a": {
+   "name": "PNM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "pnm (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "b": {
+   "name": "PNM",
+   "aliases": [
+    "Netpbm"
+   ],
+   "judge": "race",
+   "evidence": "pnm (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JBIG",
+  "a": {
+   "name": "JBIG",
+   "aliases": [
+    "Joint Bi-level Image Experts Group"
+   ],
+   "judge": "leak",
+   "evidence": "jbig (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JBIG2",
+  "a": {
+   "name": "JBIG2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JBIG2 (Wikipedia Category:Computer file formats (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DIB",
+  "a": {
+   "name": "DIB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dib (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FITS",
+  "a": {
+   "name": "FITS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fits (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VML",
+  "a": {
+   "name": "VML",
+   "aliases": [
+    "Vector Markup Language"
+   ],
+   "judge": "leak",
+   "evidence": "Vector Markup Language (Wikipedia Category:Computer file formats (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RLA",
+  "a": {
+   "name": "RLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rla (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CALS Raster",
+  "a": {
+   "name": "CALS Raster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CALS Raster file format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CUT",
+  "a": {
+   "name": "CUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cut (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cartesian Perceptual Compression",
+  "a": {
+   "name": "Cartesian Perceptual Compression",
+   "aliases": [
+    "CIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cip (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CALS",
+  "a": null,
+  "b": {
+   "name": "CALS",
+   "aliases": [
+    "CALS Raster file format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cals (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CIFF",
+  "a": null,
+  "b": {
+   "name": "CIFF",
+   "aliases": [
+    "Camera Image File Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Camera Image File Format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HRZ",
+  "a": null,
+  "b": {
+   "name": "HRZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hrz (ImageMagick/ImageMagick/coders (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ICO",
+  "a": null,
+  "b": {
+   "name": "ICO",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ }
+]

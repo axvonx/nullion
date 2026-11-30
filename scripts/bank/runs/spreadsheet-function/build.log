@@ -1,0 +1,73 @@
+drafted scripts/bank/scopes/spreadsheet-function.md (LLM draft: the owner vetoes)
+
+== pipeline spreadsheet-function: scripts/bank/pipeline.py spreadsheet-function
+[spreadsheet-function] plan: running...
+[spreadsheet-function] plan: done in 13s
+[spreadsheet-function] harvest: running...
+[spreadsheet-function] harvest: done in 1s
+[spreadsheet-function] filter: running...
+  spreadsheet-function: batch-00.a: 106 kept
+  spreadsheet-function: batch-00.b: 107 kept
+[spreadsheet-function] filter: done in 37s
+[spreadsheet-function] compare: running...
+[spreadsheet-function] compare: done in 0s
+[spreadsheet-function] escalate: running...
+[spreadsheet-function] escalate: done in 25s
+[spreadsheet-function] merge: running...
+[spreadsheet-function] merge: done in 12s
+[spreadsheet-function] aliases: running...
+[spreadsheet-function] aliases: done in 27s
+[spreadsheet-function] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 48/82 real probe answers playable (59%); 0 Inbox-only, 34 added to the Inbox; misses: STDEV.S, MEDIAN, PERCENTILE.INC, LINEST, MDETERM, XMATCH, AREAS, CHOOSECOLS, REGEXEXTRACT, PROPER, EXACT, REGEXREPLACE ... (design/recall/spreadsheet-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! spreadsheet-function: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox spreadsheet-function: scripts/bank/promote-inbox.py spreadsheet-function
+spreadsheet-function: 2 promoted
+  stays (no source names it): - NUMBERVALUE (suggested: race)
+  stays (no source names it): - STDEV.S (suggested: race)
+  stays (no source names it): - MEDIAN (suggested: off-by-one)
+  stays (no source names it): - PERCENTILE.INC (suggested: heisenbug)
+  stays (no source names it): - LINEST (suggested: leak)
+  stays (no source names it): - MDETERM (suggested: leak)
+  stays (no source names it): - XMATCH (suggested: heisenbug)
+  stays (no source names it): - AREAS (suggested: heisenbug)
+  stays (no source names it): - CHOOSECOLS (suggested: race)
+  stays (no source names it): - REGEXEXTRACT (suggested: race)
+  stays (no source names it): - PROPER (suggested: npe)
+  stays (no source names it): - EXACT (suggested: npe)
+  stays (no source names it): - REGEXREPLACE (suggested: race)
+  stays (no source names it): - UNICHAR (suggested: leak)
+  stays (no source names it): - ENCODEURL (suggested: heisenbug)
+  stays (no source names it): - NETWORKDAYS (suggested: leak)
+  stays (no source names it): - ISOWEEKNUM (suggested: heisenbug)
+  stays (no source names it): - WORKDAY.INTL (suggested: race)
+  stays (no source names it): - YEARFRAC (suggested: leak)
+  stays (no source names it): - ISNUMBER (suggested: npe)
+  stays (no source names it): - IFNA (suggested: leak)
+  stays (no source names it): - ISREF (suggested: heisenbug)
+  stays (no source names it): - ISFORMULA (suggested: race)
+  stays (no source names it): - XIRR (suggested: race)
+  stays (no source names it): - XNPV (suggested: leak)
+  stays (no source names it): - IMPRODUCT (suggested: heisenbug)
+  stays (no source names it): - LET (suggested: race)
+  stays (no source names it): - RANDARRAY (suggested: race)
+  stays (no source names it): - IMPORTRANGE (suggested: leak)
+  stays (no source names it): - SCAN (suggested: heisenbug)
+  stays (no source names it): - REDUCE (suggested: heisenbug)
+  stays (no source names it): - GROUPBY (suggested: heisenbug)
+  stays (no source names it): - GOOGLEFINANCE (suggested: leak)
+  new answers need the names stages (links, search): LAMBDA, MAP
+2 lines promoted
+
+== pipeline spreadsheet-function (from recall): scripts/bank/pipeline.py spreadsheet-function --from recall
+[spreadsheet-function] plan: done (skipped)
+[spreadsheet-function] harvest: done (skipped)
+[spreadsheet-function] filter: done (skipped)
+[spreadsheet-function] compare: done (skipped)
+[spreadsheet-function] escalate: done (skipped)
+[spreadsheet-function] merge: done (skipped)
+[spreadsheet-function] aliases: done (skipped)
+[spreadsheet-function] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 50/82 real probe answers playable (61%); 32 Inbox-only, 0 added to the Inbox; misses: STDEV.S, MEDIAN, PERCENTILE.INC, LINEST, MDETERM, XMATCH, AREAS, CHOOSECOLS, REGEXEXTRACT, PROPER, EXACT, REGEXREPLACE ... (design/recall/spreadsheet-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

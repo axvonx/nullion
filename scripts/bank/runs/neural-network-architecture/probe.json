@@ -1,0 +1,609 @@
+[
+ {
+  "name": "Perceptron",
+  "aliases": [
+   "perceptrons",
+   "single-layer perceptron",
+   "Rosenblatt perceptron"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "common"
+ },
+ {
+  "name": "Multilayer perceptron",
+  "aliases": [
+   "MLP",
+   "multi-layer perceptron"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "common"
+ },
+ {
+  "name": "Feedforward neural network",
+  "aliases": [
+   "feedforward network",
+   "feed-forward neural network",
+   "FNN"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "common"
+ },
+ {
+  "name": "Siamese network",
+  "aliases": [
+   "siamese neural network",
+   "Siamese neural network"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "common"
+ },
+ {
+  "name": "Radial basis function network",
+  "aliases": [
+   "RBF network",
+   "RBFN"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Highway network",
+  "aliases": [
+   "highway neural network"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Spiking neural network",
+  "aliases": [
+   "SNN",
+   "spiking network"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Neural ODE",
+  "aliases": [
+   "neural ordinary differential equation",
+   "neural differential equations"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Kohonen self-organizing map",
+  "aliases": [
+   "self-organizing map",
+   "SOM"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Extreme learning machine",
+  "aliases": [
+   "ELM"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Cascade-correlation network",
+  "aliases": [
+   "cascade correlation",
+   "cascade-correlation"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Hypernetwork",
+  "aliases": [
+   "hypernetworks",
+   "hyper network"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Mixture density network",
+  "aliases": [
+   "MDN",
+   "mixture density"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Learning vector quantization",
+  "aliases": [
+   "LVQ"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Adaptive resonance theory",
+  "aliases": [
+   "ART network",
+   "adaptive resonance"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Neural gas",
+  "aliases": [
+   "neural gas network"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Counter-propagation network",
+  "aliases": [
+   "counterpropagation network",
+   "CPN"
+  ],
+  "sub_kind": "feedforward networks",
+  "depth": "deep"
+ },
+ {
+  "name": "CNN",
+  "aliases": [
+   "convolutional neural network",
+   "ConvNet",
+   "convnet"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "common"
+ },
+ {
+  "name": "LeNet",
+  "aliases": [
+   "LeNet-5",
+   "lenet"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "common"
+ },
+ {
+  "name": "AlexNet",
+  "aliases": [
+   "Alex net",
+   "alexnet"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "common"
+ },
+ {
+  "name": "VGG",
+  "aliases": [
+   "VGGNet",
+   "VGG-16"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "common"
+ },
+ {
+  "name": "GoogLeNet",
+  "aliases": [
+   "Inception",
+   "Inception v1"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "common"
+ },
+ {
+  "name": "ResNet",
+  "aliases": [
+   "residual network",
+   "Residual network"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "common"
+ },
+ {
+  "name": "U-Net",
+  "aliases": [
+   "UNet",
+   "U Net"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "common"
+ },
+ {
+  "name": "Capsule network",
+  "aliases": [
+   "CapsNet",
+   "capsule net"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "common"
+ },
+ {
+  "name": "WaveNet",
+  "aliases": [
+   "wavenet"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "deep"
+ },
+ {
+  "name": "PixelCNN",
+  "aliases": [
+   "Pixel CNN",
+   "PixelCNN++"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Spatial transformer network",
+  "aliases": [
+   "STN",
+   "spatial transformer"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Neocognitron",
+  "aliases": [
+   "neo-cognitron"
+  ],
+  "sub_kind": "convolutional networks",
+  "depth": "deep"
+ },
+ {
+  "name": "RNN",
+  "aliases": [
+   "recurrent neural network",
+   "Recurrent neural network",
+   "vanilla RNN"
+  ],
+  "sub_kind": "recurrent networks",
+  "depth": "common"
+ },
+ {
+  "name": "LSTM",
+  "aliases": [
+   "long short-term memory",
+   "Long short-term memory",
+   "long short term memory"
+  ],
+  "sub_kind": "recurrent networks",
+  "depth": "common"
+ },
+ {
+  "name": "GRU",
+  "aliases": [
+   "gated recurrent unit",
+   "Gated recurrent unit"
+  ],
+  "sub_kind": "recurrent networks",
+  "depth": "common"
+ },
+ {
+  "name": "Elman network",
+  "aliases": [
+   "Elman RNN",
+   "simple recurrent network",
+   "SRN"
+  ],
+  "sub_kind": "recurrent networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Bidirectional RNN",
+  "aliases": [
+   "BRNN",
+   "bidirectional recurrent neural network"
+  ],
+  "sub_kind": "recurrent networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Time delay neural network",
+  "aliases": [
+   "TDNN"
+  ],
+  "sub_kind": "recurrent networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Echo state network",
+  "aliases": [
+   "ESN",
+   "echo state"
+  ],
+  "sub_kind": "recurrent networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Transformer",
+  "aliases": [
+   "transformer network",
+   "transformer model"
+  ],
+  "sub_kind": "attention and transformer networks",
+  "depth": "common"
+ },
+ {
+  "name": "BERT",
+  "aliases": [
+   "Bidirectional Encoder Representations from Transformers",
+   "bert"
+  ],
+  "sub_kind": "attention and transformer networks",
+  "depth": "common"
+ },
+ {
+  "name": "Vision Transformer",
+  "aliases": [
+   "ViT",
+   "vision transformer"
+  ],
+  "sub_kind": "attention and transformer networks",
+  "depth": "common"
+ },
+ {
+  "name": "Swin Transformer",
+  "aliases": [
+   "Swin"
+  ],
+  "sub_kind": "attention and transformer networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Perceiver",
+  "aliases": [
+   "Perceiver IO"
+  ],
+  "sub_kind": "attention and transformer networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Longformer",
+  "aliases": [
+   "long-document Transformer"
+  ],
+  "sub_kind": "attention and transformer networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Transformer-XL",
+  "aliases": [
+   "TransformerXL",
+   "Transformer XL"
+  ],
+  "sub_kind": "attention and transformer networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Reformer",
+  "aliases": [
+   "Reformer network"
+  ],
+  "sub_kind": "attention and transformer networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Pointer network",
+  "aliases": [
+   "Ptr-Net",
+   "pointer networks"
+  ],
+  "sub_kind": "attention and transformer networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Mamba",
+  "aliases": [
+   "Mamba SSM",
+   "mamba model"
+  ],
+  "sub_kind": "state-space sequence models",
+  "depth": "common"
+ },
+ {
+  "name": "S4",
+  "aliases": [
+   "structured state space sequence model",
+   "structured state space"
+  ],
+  "sub_kind": "state-space sequence models",
+  "depth": "mid"
+ },
+ {
+  "name": "RWKV",
+  "aliases": [
+   "Receptance Weighted Key Value"
+  ],
+  "sub_kind": "state-space sequence models",
+  "depth": "mid"
+ },
+ {
+  "name": "H3",
+  "aliases": [
+   "Hungry Hungry Hippos"
+  ],
+  "sub_kind": "state-space sequence models",
+  "depth": "deep"
+ },
+ {
+  "name": "Hyena",
+  "aliases": [
+   "Hyena hierarchy",
+   "HyenaDNA"
+  ],
+  "sub_kind": "state-space sequence models",
+  "depth": "deep"
+ },
+ {
+  "name": "GCN",
+  "aliases": [
+   "graph convolutional network",
+   "Graph convolutional network",
+   "graph convolution network"
+  ],
+  "sub_kind": "graph neural networks",
+  "depth": "common"
+ },
+ {
+  "name": "GAT",
+  "aliases": [
+   "graph attention network",
+   "Graph attention network"
+  ],
+  "sub_kind": "graph neural networks",
+  "depth": "common"
+ },
+ {
+  "name": "Graph neural network",
+  "aliases": [
+   "GNN",
+   "graph neural networks"
+  ],
+  "sub_kind": "graph neural networks",
+  "depth": "mid"
+ },
+ {
+  "name": "GraphSAGE",
+  "aliases": [
+   "graph sample and aggregate",
+   "SAGE"
+  ],
+  "sub_kind": "graph neural networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Message passing neural network",
+  "aliases": [
+   "MPNN",
+   "message passing network"
+  ],
+  "sub_kind": "graph neural networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Graph isomorphism network",
+  "aliases": [
+   "GIN"
+  ],
+  "sub_kind": "graph neural networks",
+  "depth": "deep"
+ },
+ {
+  "name": "GAN",
+  "aliases": [
+   "generative adversarial network",
+   "Generative adversarial network"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "common"
+ },
+ {
+  "name": "Autoencoder",
+  "aliases": [
+   "auto-encoder",
+   "autoencoder network"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "common"
+ },
+ {
+  "name": "Variational autoencoder",
+  "aliases": [
+   "VAE",
+   "variational auto-encoder"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "common"
+ },
+ {
+  "name": "Hopfield network",
+  "aliases": [
+   "Hopfield net",
+   "modern Hopfield network"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "common"
+ },
+ {
+  "name": "Boltzmann machine",
+  "aliases": [
+   "Boltzmann machines"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "mid"
+ },
+ {
+  "name": "Restricted Boltzmann machine",
+  "aliases": [
+   "RBM"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "mid"
+ },
+ {
+  "name": "Deep belief network",
+  "aliases": [
+   "DBN"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "mid"
+ },
+ {
+  "name": "Stacked autoencoder",
+  "aliases": [
+   "stacked auto-encoder"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "mid"
+ },
+ {
+  "name": "Denoising autoencoder",
+  "aliases": [
+   "denoising auto-encoder",
+   "DAE"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "deep"
+ },
+ {
+  "name": "Deep Boltzmann machine",
+  "aliases": [
+   "DBM"
+  ],
+  "sub_kind": "generative and energy-based models",
+  "depth": "deep"
+ },
+ {
+  "name": "Memory network",
+  "aliases": [
+   "MemNN",
+   "end-to-end memory network"
+  ],
+  "sub_kind": "memory-augmented networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Neural Turing machine",
+  "aliases": [
+   "NTM"
+  ],
+  "sub_kind": "memory-augmented networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Differentiable neural computer",
+  "aliases": [
+   "DNC"
+  ],
+  "sub_kind": "memory-augmented networks",
+  "depth": "deep"
+ }
+]

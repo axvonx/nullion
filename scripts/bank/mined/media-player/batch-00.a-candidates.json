@@ -1,0 +1,819 @@
+{
+ "media-player": [
+  {
+   "name": "VLC",
+   "aliases": [
+    "VLC media player"
+   ],
+   "judge": "off-by-one",
+   "evidence": "media-video/vlc (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Winamp",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Winamp (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "foobar2000",
+   "aliases": [
+    "Foobar2000"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Foobar2000 (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "QuickTime Player",
+   "aliases": [
+    "QuickTime"
+   ],
+   "judge": "off-by-one",
+   "evidence": "QuickTime (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Kodi",
+   "aliases": [
+    "Kodi (software)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Kodi (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "MPlayer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "media-video/mplayer (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "mpv",
+   "aliases": [
+    "Mpv (media player)"
+   ],
+   "judge": "npe",
+   "evidence": "mpv-android (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Audacious",
+   "aliases": [
+    "Audacious (software)"
+   ],
+   "judge": "npe",
+   "evidence": "media-sound/audacious (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Amarok",
+   "aliases": [
+    "Amarok (software)"
+   ],
+   "judge": "npe",
+   "evidence": "media-sound/amarok (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Totem",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "media-video/totem (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Rhythmbox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "media-sound/rhythmbox (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Miro",
+   "aliases": [
+    "Miro (video software)"
+   ],
+   "judge": "leak",
+   "evidence": "Miro (video software) (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "SMPlayer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "media-video/smplayer (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Clementine",
+   "aliases": [
+    "Clementine (software)"
+   ],
+   "judge": "leak",
+   "evidence": "clementine (Repology opensuse_multimedia_apps_tumbleweed category Productivity/Multimedia/Sound/Players (package names))"
+  },
+  {
+   "name": "XBMC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "GNOME Videos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GNOME Videos (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Media Player Classic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Media Player Classic (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "iTunes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ITunes (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "RealPlayer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RealPlayer (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "cmus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cmus music player (android) (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "moc",
+   "aliases": [
+    "Music on Console"
+   ],
+   "judge": "heisenbug",
+   "evidence": "media-sound/moc (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "mpg123",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/mpg123 (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Windows Media Player",
+   "aliases": [
+    "Windows Media Player (2022)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Media Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "AIMP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AIMP (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "ALLPlayer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ALLPlayer (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Audion",
+   "aliases": [
+    "Audion (software)"
+   ],
+   "judge": "race",
+   "evidence": "Audion (software) (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Cog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cog (software) (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "DeaDBeeF",
+   "aliases": [
+    "deadbeef"
+   ],
+   "judge": "race",
+   "evidence": "media-sound/deadbeef (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Dragon Player",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dragon Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Ecoute",
+   "aliases": [
+    "Ecoute (application)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ecoute (application) (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Elmedia Player",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elmedia Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Exaile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "exaile (Repology mageia_cauldron category Sound/Players (package names))"
+  },
+  {
+   "name": "Front Row",
+   "aliases": [
+    "Front Row (software)"
+   ],
+   "judge": "race",
+   "evidence": "Front Row (software) (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "GOM Player",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GOM Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Guayadeque Music Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guayadeque Music Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "IINA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IINA (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "JRiver Media Center",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JRiver Media Center (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "JetAudio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JetAudio (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "JuK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "juk (Repology mageia_cauldron category Sound/Players (package names))"
+  },
+  {
+   "name": "KMPlayer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KMPlayer (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Kaffeine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "media-video/kaffeine (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "LiViD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LiViD (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "LinDVD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LinDVD (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "MacAmp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MacAmp (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "MediaMonkey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MediaMonkey (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "MusicBee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MusicBee (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Muine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Muine (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "MusikCube",
+   "aliases": [
+    "musikcube"
+   ],
+   "judge": "heisenbug",
+   "evidence": "media-sound/musikcube (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Nightingale",
+   "aliases": [
+    "Nightingale (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nightingale (software) (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Ogle DVD Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ogle DVD Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "PotPlayer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PotPlayer (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "PowerDVD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PowerDVD (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Qmmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/qmmp (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Quod Libet",
+   "aliases": [
+    "quodlibet",
+    "Quod Libet (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "media-sound/quodlibet (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Quintessential Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quintessential Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "RealJukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RealJukebox (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "SoundApp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoundApp (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "SoundJam MP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoundJam MP (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Songbird",
+   "aliases": [
+    "Songbird (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Songbird (software) (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Sonique",
+   "aliases": [
+    "Sonique (media player)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sonique (media player) (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Stremio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "media-video/stremio (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Tomahawk",
+   "aliases": [
+    "Tomahawk (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tomahawk (software) (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Viewpoint Media Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Viewpoint Media Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "WinPlay3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WinPlay3 (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "XMMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XMMS (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "XMPlay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XMPlay (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Xine",
+   "aliases": [
+    "xine-ui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "media-video/xine-ui (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Yahoo Music Jukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yahoo Music Jukebox (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Windows Media Center",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Media Center (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Boxee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boxee (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "The Core Pocket Media Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Core Pocket Media Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Xbox Media Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xbox Media Player (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Musicmatch Jukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Musicmatch Jukebox (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Groove Music (Wikipedia Category:Media players (article titles))"
+  },
+  {
+   "name": "Tauon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/Tauon (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Amberol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/amberol (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Aqualung",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/aqualung (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "alsaplayer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/alsaplayer (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Decibels",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "decibels (Repology mageia_cauldron category Sound/Players (package names))"
+  },
+  {
+   "name": "g4music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "g4music (Repology mageia_cauldron category Sound/Players (package names))"
+  },
+  {
+   "name": "goobox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "goobox (Repology mageia_cauldron category Sound/Players (package names))"
+  },
+  {
+   "name": "gogglesmm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/gogglesmm (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "gst123",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/gst123 (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "gmusicbrowser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmusicbrowser (Repology opensuse_multimedia_apps_tumbleweed category Productivity/Multimedia/Sound/Players (package names))"
+  },
+  {
+   "name": "kew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/kew (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "lollypop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/lollypop (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "lxmusic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/lxmusic (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "madplay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/madplay (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "mikmod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/mikmod (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "mpg321",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/mpg321 (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "musique",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/musique (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Nuclear",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/nuclear-bin (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "openmpt123",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/openmpt123 (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "sayonara",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sayonara (Repology opensuse_multimedia_apps_tumbleweed category Productivity/Multimedia/Sound/Players (package names))"
+  },
+  {
+   "name": "Silverjuke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "silverjuke (Repology opensuse_multimedia_apps_tumbleweed category Productivity/Multimedia/Sound/Players (package names))"
+  },
+  {
+   "name": "Strawberry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/strawberry (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "xmms2",
+   "aliases": [
+    "XMMS2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "media-sound/xmms2 (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "xmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xmp (Repology opensuse_multimedia_apps_tumbleweed category Productivity/Multimedia/Sound/Players (package names))"
+  },
+  {
+   "name": "Yarock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/yarock (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "ocp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ocp (Repology opensuse_multimedia_apps_tumbleweed category Productivity/Multimedia/Sound/Players (package names))"
+  },
+  {
+   "name": "sidplayfp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/sidplayfp (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Timidity++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/timidity++ (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "mp3blaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/mp3blaster (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Elisa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/elisa (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Fooyin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/fooyin (Repology liguros_stable category media-sound (package names))"
+  },
+  {
+   "name": "Auxio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Auxio (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Vanilla Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vanilla Music (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Phonograph Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phonograph Plus (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Retro Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Retro Music (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Phiola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phiola (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Gramophone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gramophone (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Void Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Void Player (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Symphony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symphony (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Odyssey Music Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odyssey Music Player (Repology fdroid category Local Media Player (package names))"
+  },
+  {
+   "name": "Celluloid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-video/celluloid (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Parole",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-video/parole (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Haruna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-video/haruna (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Clapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-video/clapper (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "MPC-Qt",
+   "aliases": [
+    "mpc-qt"
+   ],
+   "judge": "race",
+   "evidence": "media-video/mpc-qt (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "QMPlay2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-video/qmplay2 (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Showtime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-video/showtime (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "Bino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-video/bino (Repology liguros_develop category media-video (package names))"
+  },
+  {
+   "name": "kawaii-player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kawaii-player (Repology opensuse_leap_15_5 category Productivity/Multimedia/Video/Players (package names))"
+  },
+  {
+   "name": "deepin-movie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "deepin-movie (Repology opensuse_leap_15_5 category Productivity/Multimedia/Video/Players (package names))"
+  },
+  {
+   "name": "epymc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "epymc (Repology opensuse_leap_15_5 category Productivity/Multimedia/Video/Players (package names))"
+  },
+  {
+   "name": "xplayer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xplayer (Repology opensuse_leap_15_5 category Productivity/Multimedia/Video/Players (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "cmus",
+  "XMMS",
+  "moc"
+ ],
+ "bitflip_candidates": [
+  "Nuclear",
+  "sidplayfp",
+  "Timidity++"
+ ]
+}

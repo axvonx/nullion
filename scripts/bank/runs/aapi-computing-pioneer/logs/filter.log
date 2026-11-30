@@ -1,0 +1,12 @@
+--- haiku call, 9s, exit 0, prompt 17857 chars, stdout 154 chars
+{"aapi-computing-pioneer": [{"name": "Jensen Huang", "aliases": [], "judge": "off-by-one", "src": true}], "womm_candidates": [], "bitflip_candidates": []}
+stderr: usage: 10033 in, 1358 out
+--- gemini via claude:claude-haiku-5-5 call, 11s, exit 0, prompt 6139 chars, stdout 232 chars
+{"files": {"scripts/bank/mined/aapi-computing-pioneer/batch-00.a-candidates.json": {"aapi-computing-pioneer": [{"name": "Jensen Huang", "aliases": [], "judge": "npe", "src": true}], "womm_candidates": [], "bitflip_candidates": []}}}
+stderr: usage: 10055 in, 1491 out
+--- haiku call, 12s, exit 0, prompt 20260 chars, stdout 733 chars
+{"aapi-computing-pioneer": [{"name": "Jensen Huang", "aliases": [], "judge": "npe", "src": true}, {"name": "Jerry Yang", "aliases": [], "judge": "off-by-one", "src": false}, {"name": "An Wang", "aliases": [], "judge": "npe", "src": false}, {"name": "Vinod Khosla", "aliases": [], "judge": "leak", "src": false}, {"name": "Raj Reddy", "aliases": [], "judge": "race", "src": false}, {"name": "Fei-Fei Li", "aliases": [], "judge": "heisenbug", "src": false}, {"name": "Pradeep Sindhu", "aliases": [], "judge": "race", "src": false}, {"name": "Kai-Fu Lee", "aliases": [], "judge": "leak", "src": false}], "womm_candidates": ["Jerry Yang", "An Wang", "Jensen Huang"], "bitflip_candidates": ["Pradeep Sindhu", "Raj Reddy", "Vinod Khosla"]}
+stderr: usage: 11390 in, 2257 out
+--- gemini via claude:claude-haiku-5-5 call, 13s, exit 0, prompt 6139 chars, stdout 817 chars
+{"files": {"scripts/bank/mined/aapi-computing-pioneer/batch-00.a-candidates.json": {"aapi-computing-pioneer": [{"name": "Jensen Huang", "aliases": [], "judge": "npe", "src": true}, {"name": "Jerry Yang", "aliases": [], "judge": "off-by-one", "src": false}, {"name": "An Wang", "aliases": [], "judge": "npe", "src": false}, {"name": "Vinod Khosla", "aliases": [], "judge": "leak", "src": false}, {"name": "Raj Reddy", "aliases": [], "judge": "race", "src": false}, {"name": "Pradeep Sindhu", "aliases": [], "judge": "race", "src": false}, {"name": "Kai-Fu Lee", "aliases": [], "judge": "leak", "src": false}, {"name": "Fei-Fei Li", "aliases": [], "judge": "heisenbug", "src": false}], "womm_candidates": ["Pradeep Sindhu", "Raj Reddy", "An Wang"], "bitflip_candidates": ["Pradeep Sindhu", "Kai-Fu Lee", "Raj Reddy"]}}}
+stderr: usage: 11412 in, 2616 out

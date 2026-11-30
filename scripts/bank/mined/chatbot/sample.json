@@ -1,0 +1,136 @@
+[
+ {
+  "name": "Xiaoice",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Kimi",
+  "aliases": [
+   "Kimi (AI)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Alexa",
+  "aliases": [
+   "Amazon Alexa",
+   "Alexa assistant"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "IBM Watson Assistant",
+  "aliases": [
+   "Watson Assistant",
+   "Watson Assistant AI"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Meta AI",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Intercom Fin",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Kuki AI",
+  "aliases": [
+   "Mitsuku"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ernie Bot",
+  "aliases": [
+   "Wenxin Yiyan",
+   "文心一言"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Replika",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Dr. Sbaitso",
+  "aliases": [
+   "Sbaitso"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Poe",
+  "aliases": [
+   "Quora Poe",
+   "Poe.com"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Viv",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pi",
+  "aliases": [
+   "Inflection Pi"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DeepSeek",
+  "aliases": [
+   "DeepSeek (AI)"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Bixby",
+  "aliases": [
+   "Samsung Bixby"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SmarterChild",
+  "aliases": [
+   "SmarterChild bot"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Artificial Linguistic Internet Computer Entity",
+  "aliases": [
+   "A.L.I.C.E."
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BlenderBot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cortana",
+  "aliases": [
+   "Microsoft Cortana"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Microsoft Copilot",
+  "aliases": [
+   "Sydney (Microsoft)",
+   "Copilot",
+   "Bing Chat"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

@@ -1,0 +1,316 @@
+{
+ "file-sharing": [
+  {
+   "name": "Napster",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Napster (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "OpenNap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenNap (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Hotline",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hotline Communications (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Direct Connect",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Direct Connect (protocol) (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "DC++",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DC++ (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "EiskaltDC++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DC++ (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Gnutella",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "gtk-gnutella (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  {
+   "name": "Gnutella2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gnutella2 (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "gtk-gnutella",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gtk-gnutella (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  {
+   "name": "GiFT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GiFT (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "GnucDNA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GnucDNA (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Foxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Foxy (P2P) (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "FastTrack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FastTrack (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "eDonkey",
+   "aliases": [
+    "EDonkey network"
+   ],
+   "judge": "npe",
+   "evidence": "EDonkey network (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Kad",
+   "aliases": [
+    "Kad network"
+   ],
+   "judge": "race",
+   "evidence": "Kad network (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Freenet",
+   "aliases": [
+    "Hyphanet"
+   ],
+   "judge": "npe",
+   "evidence": "Hyphanet (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "GNUnet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gnunet (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  {
+   "name": "RetroShare",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "retroshare (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  {
+   "name": "WASTE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WASTE (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Winny",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Winny (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "WinMX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WinMX (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Shareaza",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shareaza (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Soribada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Soribada (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Perfect Dark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Perfect Dark (P2P) (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "StealthNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StealthNet (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "StegoShare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StegoShare (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Bitblinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bitblinder (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Osiris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Osiris (software) (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "ZeroNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZeroNet (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "BitTorrent",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "BitTorrent (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Transmission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "transmission (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  {
+   "name": "qBittorrent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "qbittorrent (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  {
+   "name": "Deluge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "deluge (Repology opensuse_leap_15_6 category Productivity/Networking/File-Sharing (package names))"
+  },
+  {
+   "name": "rtorrent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rtorrent (Repology opensuse_leap_15_6 category Productivity/Networking/File-Sharing (package names))"
+  },
+  {
+   "name": "ktorrent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ktorrent (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  {
+   "name": "ctorrent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ctorrent (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  {
+   "name": "Tribler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tribler (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "WebTorrent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WebTorrent (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "aMule",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "amule (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  {
+   "name": "Wirehog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wirehog (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Turtle F2F",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turtle F2F (Wikipedia Category:File sharing networks (article titles))"
+  },
+  {
+   "name": "Resilio Sync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Resilio Sync (Wikipedia Category:File sharing services (article titles))"
+  },
+  {
+   "name": "Syncthing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "syncthing (Repology opensuse_leap_15_6 category Productivity/Networking/File-Sharing (package names))"
+  },
+  {
+   "name": "Kazaa",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Soulseek",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "LimeWire",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "eMule",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Ares Galaxy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Vuze",
+   "aliases": [
+    "Azureus"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Freenet",
+  "GNUnet",
+  "Winny"
+ ],
+ "bitflip_candidates": [
+  "Turtle F2F",
+  "StegoShare",
+  "Bitblinder"
+ ]
+}

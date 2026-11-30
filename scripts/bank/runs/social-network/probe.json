@@ -1,0 +1,634 @@
+[
+ {
+  "name": "Facebook",
+  "aliases": [
+   "The Facebook",
+   "facebook.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Myspace",
+  "aliases": [
+   "MySpace",
+   "My Space"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Twitter",
+  "aliases": [
+   "Twitter/X",
+   "twitter.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Friendster",
+  "aliases": [
+   "Friendster.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Orkut",
+  "aliases": [
+   "Orkut.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Bebo",
+  "aliases": [
+   "Bebo.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Hi5",
+  "aliases": [
+   "Hi-5",
+   "Hi 5"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Google+",
+  "aliases": [
+   "Google Plus",
+   "GooglePlus"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Tumblr",
+  "aliases": [
+   "Tumbler",
+   "tumblr.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Threads",
+  "aliases": [
+   "Threads.net",
+   "Threads app"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Foursquare",
+  "aliases": [
+   "Four Square",
+   "foursquare.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Nextdoor",
+  "aliases": [
+   "Next Door",
+   "nextdoor.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Mastodon",
+  "aliases": [
+   "Mastodon social",
+   "mastodon.social"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Bluesky",
+  "aliases": [
+   "Bluesky Social",
+   "BlueSky"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Diaspora",
+  "aliases": [
+   "Diaspora*",
+   "diaspora social"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Gab",
+  "aliases": [
+   "Gab.com",
+   "Gab social"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Truth Social",
+  "aliases": [
+   "TruthSocial",
+   "Truth.Social"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Plurk",
+  "aliases": [
+   "Plurk.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Pownce",
+  "aliases": [
+   "Pownce.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Jaiku",
+  "aliases": [
+   "Jaiku.com"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Identi.ca",
+  "aliases": [
+   "Identica",
+   "Identi.ca social"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Ello",
+  "aliases": [
+   "Ello.co"
+  ],
+  "sub_kind": "general-purpose platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "LinkedIn",
+  "aliases": [
+   "Linked In",
+   "linkedin.com"
+  ],
+  "sub_kind": "professional networks",
+  "depth": "common"
+ },
+ {
+  "name": "Xing",
+  "aliases": [
+   "XING",
+   "Xing.com"
+  ],
+  "sub_kind": "professional networks",
+  "depth": "common"
+ },
+ {
+  "name": "AngelList",
+  "aliases": [
+   "Angel List",
+   "Wellfound"
+  ],
+  "sub_kind": "professional networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Academia.edu",
+  "aliases": [
+   "Academia",
+   "academia.edu"
+  ],
+  "sub_kind": "professional networks",
+  "depth": "mid"
+ },
+ {
+  "name": "ResearchGate",
+  "aliases": [
+   "Research Gate",
+   "researchgate.net"
+  ],
+  "sub_kind": "professional networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Viadeo",
+  "aliases": [
+   "Viadeo.com"
+  ],
+  "sub_kind": "professional networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Plaxo",
+  "aliases": [
+   "Plaxo.com"
+  ],
+  "sub_kind": "professional networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Ryze",
+  "aliases": [
+   "Ryze.com"
+  ],
+  "sub_kind": "professional networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Naymz",
+  "aliases": [
+   "Naymz.com"
+  ],
+  "sub_kind": "professional networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Instagram",
+  "aliases": [
+   "Insta",
+   "instagram.com"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "common"
+ },
+ {
+  "name": "TikTok",
+  "aliases": [
+   "Tik Tok",
+   "Douyin"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "common"
+ },
+ {
+  "name": "Flickr",
+  "aliases": [
+   "Flickr.com"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "common"
+ },
+ {
+  "name": "Pinterest",
+  "aliases": [
+   "Pinterest.com"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "common"
+ },
+ {
+  "name": "Vine",
+  "aliases": [
+   "Vine.co"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "common"
+ },
+ {
+  "name": "Last.fm",
+  "aliases": [
+   "Lastfm",
+   "Last FM"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Dribbble",
+  "aliases": [
+   "Dribbble.com"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Behance",
+  "aliases": [
+   "Behance.net"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "mid"
+ },
+ {
+  "name": "DeviantArt",
+  "aliases": [
+   "Deviantart"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Photobucket",
+  "aliases": [
+   "Photo Bucket"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Goodreads",
+  "aliases": [
+   "Good Reads"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Fotolog",
+  "aliases": [
+   "Fotolog.com"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Musical.ly",
+  "aliases": [
+   "Musically",
+   "Musical ly"
+  ],
+  "sub_kind": "media-sharing networks",
+  "depth": "deep"
+ },
+ {
+  "name": "VKontakte",
+  "aliases": [
+   "Vkontakte",
+   "VKontakte.ru"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "common"
+ },
+ {
+  "name": "Renren",
+  "aliases": [
+   "Ren Ren",
+   "Renren.com"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "common"
+ },
+ {
+  "name": "Mixi",
+  "aliases": [
+   "Mixi.jp"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "common"
+ },
+ {
+  "name": "Cyworld",
+  "aliases": [
+   "Cy World"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "common"
+ },
+ {
+  "name": "Tagged",
+  "aliases": [
+   "Tagged.com"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "common"
+ },
+ {
+  "name": "Sina Weibo",
+  "aliases": [
+   "Weibo",
+   "Weibo.com"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "common"
+ },
+ {
+  "name": "Odnoklassniki",
+  "aliases": [
+   "OK.ru",
+   "Odnoklassniki.ru"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Qzone",
+  "aliases": [
+   "QZone",
+   "Qzone.qq.com"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Douban",
+  "aliases": [
+   "Douban.com"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Friends Reunited",
+  "aliases": [
+   "FriendsReunited",
+   "Friends Reunited UK"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Hyves",
+  "aliases": [
+   "Hyves.nl"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Xiaonei",
+  "aliases": [
+   "Xiao Nei"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Tuenti",
+  "aliases": [
+   "Tuenti.com"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Skyrock",
+  "aliases": [
+   "Skyrock.com"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Nasza-klasa",
+  "aliases": [
+   "Nasza Klasa",
+   "Nasza klasa"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "deep"
+ },
+ {
+  "name": "iWiW",
+  "aliases": [
+   "IWIW",
+   "iwiw.hu"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Kaixin001",
+  "aliases": [
+   "Kaixin",
+   "Kaixin 001"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Lunarstorm",
+  "aliases": [
+   "Lunarstorm.se"
+  ],
+  "sub_kind": "regional and national networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Geocities",
+  "aliases": [
+   "GeoCities",
+   "Geo Cities"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "common"
+ },
+ {
+  "name": "Classmates.com",
+  "aliases": [
+   "Classmates",
+   "classmates.com"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "common"
+ },
+ {
+  "name": "Xanga",
+  "aliases": [
+   "Xanga.com"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "common"
+ },
+ {
+  "name": "LiveJournal",
+  "aliases": [
+   "Live Journal",
+   "LiveJournal.com"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "common"
+ },
+ {
+  "name": "The WELL",
+  "aliases": [
+   "WELL",
+   "Whole Earth Lectronic Link"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "deep"
+ },
+ {
+  "name": "SixDegrees",
+  "aliases": [
+   "Six Degrees",
+   "SixDegrees.com"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "deep"
+ },
+ {
+  "name": "theglobe.com",
+  "aliases": [
+   "TheGlobe",
+   "The Globe"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "deep"
+ },
+ {
+  "name": "Open Diary",
+  "aliases": [
+   "OpenDiary"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "deep"
+ },
+ {
+  "name": "Yahoo! 360",
+  "aliases": [
+   "Yahoo 360",
+   "Yahoo360"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "deep"
+ },
+ {
+  "name": "AsianAvenue",
+  "aliases": [
+   "Asian Avenue"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "deep"
+ },
+ {
+  "name": "BlackPlanet",
+  "aliases": [
+   "Black Planet"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "deep"
+ },
+ {
+  "name": "MiGente",
+  "aliases": [
+   "Mi Gente"
+  ],
+  "sub_kind": "early online communities",
+  "depth": "deep"
+ }
+]

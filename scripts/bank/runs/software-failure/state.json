@@ -1,0 +1,174 @@
+{
+ "id": "software-failure",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:08+00:00",
+   "seconds": 6,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:14+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:14+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:14+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:14+00:00",
+   "seconds": 26,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:40+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:07:40+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:41+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:07:41+00:00",
+   "seconds": 15,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:55+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:07:55+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:04+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:18:53+00:00",
+   "seconds": 24,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:17+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:23:02+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:02+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:23:02+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:03+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:23:03+00:00",
+   "seconds": 31,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:34+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:23:34+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:34+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:23:34+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:34+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 12, pass B kept 15 of 576 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "5/5 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 19/21 common and mid probe answers playable (90%); all depths 41/43 (95%); 2 Inbox-only, 0 added to the Inbox; misses: Year 2038 problem, GPS week number rollover (design/recall/software-failure-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "6/51 answers have an article (0 found now) (12%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/software-failure.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Ripple20; Therac-25): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 576,
+  "summary": "software-failure: 574 mined lines from 2 sources -> 1 batches in scripts/bank/mined/software-failure"
+ },
+ "filter": [
+  "batch-00.a: 12 kept",
+  "batch-00.b: 15 kept"
+ ],
+ "compare": "software-failure: 7 agreed, 9 disputed (56%) across 1 batches",
+ "escalate": "9 disputes in 1 calls -> 9 kept (4 low-confidence -> Inbox), 0 dropped",
+ "samename": "0 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Ripple20",
+  "womm": [
+   "Therac-25"
+  ]
+ },
+ "merge": "12 tiered answers, 4 in the Inbox",
+ "aliases": "1 categories: 14 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "software-failure: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "2 listed answers the bank lacks; 6 proposed sources exist (design/source-audit/software-failure.md)",
+ "recall": {
+  "head_share": 0.905,
+  "playable": 41,
+  "real": 43,
+  "inbox_only": 2,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/software-failure-probe.md"
+ },
+ "links": "6/51 answers have an article (0 found now)",
+ "search": "software-failure: 51 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/software-failure.md"
+}

@@ -1,0 +1,145 @@
+[
+ {
+  "name": "MiniDVD",
+  "a": {
+   "name": "MiniDVD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MiniDVD (Wikipedia Category:Optical discs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VCDHD",
+  "a": {
+   "name": "VCDHD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VCDHD (Wikipedia Category:Optical discs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blu-spec",
+  "a": {
+   "name": "Blu-spec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blu-spec (Wikipedia Category:Optical discs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Super Density Disc",
+  "a": {
+   "name": "Super Density Disc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Density Disc (Wikipedia Category:Optical discs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Total Hi Def",
+  "a": {
+   "name": "Total Hi Def",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Total Hi Def (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HD NVD",
+  "a": {
+   "name": "HD NVD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HD NVD (Wikipedia Category:Optical discs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MovieCD",
+  "a": {
+   "name": "MovieCD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MovieCD (Wikipedia Category:Optical discs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hyper CD-ROM",
+  "a": {
+   "name": "Hyper CD-ROM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hyper CD-ROM (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Optical disc",
+  "a": {
+   "name": "Optical disc",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Compressed audio optical disc (Wikipedia Category:Optical discs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DVD-Video",
+  "a": null,
+  "b": {
+   "name": "DVD-Video",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DVD-Video (Wikipedia Category:Optical discs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Enhanced Versatile Disc",
+  "a": null,
+  "b": {
+   "name": "Enhanced Versatile Disc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enhanced Versatile Disc (Wikipedia Category:Optical discs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Distribution Media Format",
+  "a": null,
+  "b": {
+   "name": "Distribution Media Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Distribution Media Format (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM Extended Density Format",
+  "a": null,
+  "b": {
+   "name": "IBM Extended Density Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM Extended Density Format (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

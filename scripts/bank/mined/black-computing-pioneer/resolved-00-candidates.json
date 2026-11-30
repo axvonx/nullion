@@ -1,0 +1,55 @@
+{
+ "black-computing-pioneer": [
+  {
+   "name": "Philip Emeagwali",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Parallel computing pioneer; documented computing work."
+  },
+  {
+   "name": "Christine Darden",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Aerodynamics and computational fluid work; borderline."
+  },
+  {
+   "name": "Katherine Johnson",
+   "aliases": [
+    "Katherine G. Johnson"
+   ],
+   "judge": "off-by-one",
+   "why": "Spec example; trajectory calculations."
+  },
+  {
+   "name": "Mark Dean",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Spec example; ISA bus co-inventor."
+  },
+  {
+   "name": "Dorothy Vaughan",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Spec example; NASA human computer."
+  },
+  {
+   "name": "Gerald Lawson",
+   "aliases": [],
+   "judge": "race",
+   "why": "Spec example; Channel F cartridge engineer."
+  },
+  {
+   "name": "Marian Croak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spec example; VoIP research."
+  },
+  {
+   "name": "Ayanna Howard",
+   "aliases": [],
+   "judge": "race",
+   "why": "Spec example; robotics research."
+  }
+ ]
+}

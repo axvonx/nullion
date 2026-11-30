@@ -1,0 +1,41 @@
+{
+ "software-failure": [
+  {
+   "name": "Therac-25",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Heartbleed",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cloudbleed",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Log4Shell",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Shellshock",
+   "aliases": [
+    "Shellshock (software bug)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dirty COW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KRACK",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

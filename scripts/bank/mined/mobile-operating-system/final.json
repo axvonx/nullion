@@ -1,0 +1,648 @@
+{
+ "mobile-operating-system": [
+  {
+   "name": "Android",
+   "aliases": [
+    "Android (operating system)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iOS",
+   "aliases": [
+    "iPhone OS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPadOS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Symbian",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EPOC",
+   "aliases": [
+    "EPOC (operating system)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Series 40",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palm OS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [
+    "GEOS (16-bit operating system)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlackBerry OS",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BlackBerry 10",
+   "aliases": [
+    "BB10"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BlackBerry Tablet OS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows CE",
+   "aliases": [
+    "Windows CE 5.0",
+    "Windows Embedded CE 6.0",
+    "Windows Embedded Compact 7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [
+    "Windows Mobile 2003",
+    "Windows Mobile 5.0",
+    "Windows Mobile 6.0",
+    "Windows Mobile 6.1",
+    "Windows Mobile 6.5"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [
+    "Windows Phone 7",
+    "Windows Phone 8",
+    "Windows Phone 8.1",
+    "Windows Phone 8.x"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Windows 10 Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fire OS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Firefox OS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KaiOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "webOS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LuneOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tizen",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bada",
+   "aliases": [
+    "Bada (operating system)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HarmonyOS",
+   "aliases": [
+    "HarmonyOS 5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sailfish OS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mer",
+   "aliases": [
+    "Mer (software distribution)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MeeGo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Maemo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ubuntu Touch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mobian",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Replicant",
+   "aliases": [
+    "Replicant (operating system)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LineageOS",
+   "aliases": [
+    "CyanogenMod"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GrapheneOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CalyxOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CopperheadOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DivestOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "/e/",
+   "aliases": [
+    "/e/ (operating system)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Paranoid Android",
+   "aliases": [
+    "Paranoid Android (operating system)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OmniROM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crDroid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PixelExperience",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Resurrection Remix OS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BharOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IodéOS",
+   "aliases": [
+    "IodeOS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aurora OS",
+   "aliases": [
+    "Aurora OS (Russian mobile platform)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qt Extended",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "REX OS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magic Cap",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "PenPoint OS",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Access Linux Platform",
+   "aliases": [
+    "ALP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mobilinux",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Series 30",
+   "aliases": [
+    "Nokia Series 30",
+    "Series 30+"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S60",
+   "aliases": [
+    "S60 (software platform)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Series 80",
+   "aliases": [
+    "Series 80 (software platform)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Series 90",
+   "aliases": [
+    "Series 90 (software platform)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia Asha platform",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenHarmony",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Moblin",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Nokia X platform",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "AliOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OPhone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Openmoko Linux",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MotoMagx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SHR",
+   "aliases": [
+    "SHR (operating system)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nura",
+   "aliases": [
+    "Nura (operating system)"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "AOKP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "SlimRoms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Android",
+    "b": "EPOC",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Android",
+    "b": "Bada",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Android",
+    "b": "/e/",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Android",
+    "b": "Paranoid Android",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Android",
+    "b": "SHR",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Android",
+    "b": "Nura",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iOS",
+    "b": "IodéOS",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EPOC",
+    "b": "GEOS",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EPOC",
+    "b": "Bada",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EPOC",
+    "b": "Replicant",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EPOC",
+    "b": "/e/",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EPOC",
+    "b": "SHR",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EPOC",
+    "b": "Nura",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GEOS",
+    "b": "Replicant",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GEOS",
+    "b": "/e/",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GEOS",
+    "b": "SHR",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BlackBerry OS",
+    "b": "BlackBerry 10",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BlackBerry OS",
+    "b": "BlackBerry Tablet OS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows CE",
+    "b": "Windows Mobile",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows CE",
+    "b": "Windows Phone",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Mobile",
+    "b": "Windows 10 Mobile",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fire OS",
+    "b": "Firefox OS",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bada",
+    "b": "/e/",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bada",
+    "b": "SHR",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bada",
+    "b": "Nura",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Replicant",
+    "b": "/e/",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Replicant",
+    "b": "SHR",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Replicant",
+    "b": "Nura",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "/e/",
+    "b": "SHR",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "/e/",
+    "b": "Nura",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S60",
+    "b": "Series 80",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S60",
+    "b": "Series 90",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nokia Asha platform",
+    "b": "Nokia X platform",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHR",
+    "b": "Nura",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "mobile-operating-system": [
+   "operating system"
+  ]
+ }
+}

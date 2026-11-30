@@ -1,0 +1,146 @@
+[
+ {
+  "name": "Mini SAS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "D-subminiature",
+  "aliases": [
+   "D-subminiature military",
+   "D-subminiature (professional audio)"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "USB",
+  "aliases": [
+   "usb port",
+   "usb connector",
+   "USB-A",
+   "USB Type-A"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Micro HDMI",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "USB Type-C",
+  "aliases": [
+   "usb type-c connector",
+   "type-c connector",
+   "USB-C",
+   "USB-C port"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ATX 24-pin",
+  "aliases": [
+   "24-pin ATX"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DVI",
+  "aliases": [
+   "Digital Visual Interface",
+   "dvi connector",
+   "DVI-D",
+   "DVI-I"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "RJ-12",
+  "aliases": [
+   "6P6C"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SATA Express",
+  "aliases": [
+   "SATAe"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MICTOR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TOSLINK",
+  "aliases": [
+   "Toshiba Link",
+   "optical audio",
+   "S/PDIF optical"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DIN-5",
+  "aliases": [
+   "DIN 41524",
+   "MIDI connector"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DD-50",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RCA",
+  "aliases": [
+   "RCA connector",
+   "phono connector",
+   "cinch connector",
+   "RCA jack"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Amphenol connector",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "UEXT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IEC C13",
+  "aliases": [
+   "IEC 60320 C13",
+   "C13 socket",
+   "kettle lead socket"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Edison plug",
+  "aliases": [
+   "NEMA 1-15"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SCSI connector",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Attachment Unit Interface",
+  "aliases": [
+   "Apple Attachment Unit Interface"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

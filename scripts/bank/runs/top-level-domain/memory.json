@@ -1,0 +1,641 @@
+{
+ "subkinds": [
+  {
+   "name": "generic",
+   "answers": [
+    {
+     "name": "com",
+     "aliases": [
+      ".com",
+      "dotcom"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "org",
+     "aliases": [
+      ".org",
+      "dotorg"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "net",
+     "aliases": [
+      ".net",
+      "dotnet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "info",
+     "aliases": [
+      ".info",
+      "dotinfo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "dev",
+     "aliases": [
+      ".dev",
+      "dotdev"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "app",
+     "aliases": [
+      ".app",
+      "dotapp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "blog",
+     "aliases": [
+      ".blog",
+      "dotblog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xyz",
+     "aliases": [
+      ".xyz",
+      "dotxyz"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Generic top-level domains",
+     "why": "enumerates unrestricted gTLDs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Top-level domains",
+     "why": "broad TLD category with generic members"
+    }
+   ]
+  },
+  {
+   "name": "restricted and sponsored",
+   "answers": [
+    {
+     "name": "gov",
+     "aliases": [
+      ".gov",
+      "government"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "edu",
+     "aliases": [
+      ".edu",
+      "education"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "mil",
+     "aliases": [
+      ".mil",
+      "military"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "int",
+     "aliases": [
+      ".int",
+      "international"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "biz",
+     "aliases": [
+      ".biz",
+      "business"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "aero",
+     "aliases": [
+      ".aero",
+      "aviation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "travel",
+     "aliases": [
+      ".travel",
+      "dottravel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "name",
+     "aliases": [
+      ".name",
+      "dotname"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "asia",
+     "aliases": [
+      ".asia",
+      "dotasia"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "museum",
+     "aliases": [
+      ".museum",
+      "museums"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "coop",
+     "aliases": [
+      ".coop",
+      "cooperatives"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cat",
+     "aliases": [
+      ".cat",
+      "catalan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tel",
+     "aliases": [
+      ".tel",
+      "telephone"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sponsored top-level domains",
+     "why": "lists sponsored and restricted TLDs"
+    }
+   ]
+  },
+  {
+   "name": "infrastructure",
+   "answers": [
+    {
+     "name": "arpa",
+     "aliases": [
+      ".arpa",
+      "Address and Routing Parameter Area"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/arpa",
+     "why": "IANA record for the infrastructure TLD"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Top-level domains",
+     "why": "broad TLD category covering arpa"
+    }
+   ]
+  },
+  {
+   "name": "country-code",
+   "answers": [
+    {
+     "name": "uk",
+     "aliases": [
+      ".uk",
+      "united kingdom"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "de",
+     "aliases": [
+      ".de",
+      "germany"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "jp",
+     "aliases": [
+      ".jp",
+      "japan"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "us",
+     "aliases": [
+      ".us",
+      "united states"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fr",
+     "aliases": [
+      ".fr",
+      "france"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ca",
+     "aliases": [
+      ".ca",
+      "canada"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "au",
+     "aliases": [
+      ".au",
+      "australia"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ru",
+     "aliases": [
+      ".ru",
+      "russia"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "cn",
+     "aliases": [
+      ".cn",
+      "china"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ch",
+     "aliases": [
+      ".ch",
+      "switzerland"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "nl",
+     "aliases": [
+      ".nl",
+      "netherlands"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "it",
+     "aliases": [
+      ".it",
+      "italy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "in",
+     "aliases": [
+      ".in",
+      "india"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "br",
+     "aliases": [
+      ".br",
+      "brazil"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "kr",
+     "aliases": [
+      ".kr",
+      "south korea"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "es",
+     "aliases": [
+      ".es",
+      "spain"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "io",
+     "aliases": [
+      ".io",
+      "indian ocean"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tv",
+     "aliases": [
+      ".tv",
+      "tuvalu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ly",
+     "aliases": [
+      ".ly",
+      "libya"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ai",
+     "aliases": [
+      ".ai",
+      "anguilla"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "me",
+     "aliases": [
+      ".me",
+      "montenegro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ua",
+     "aliases": [
+      ".ua",
+      "ukraine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tk",
+     "aliases": [
+      ".tk",
+      "tokelau"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cc",
+     "aliases": [
+      ".cc",
+      "cocos islands"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "to",
+     "aliases": [
+      ".to",
+      "tonga"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ws",
+     "aliases": [
+      ".ws",
+      "samoa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "gg",
+     "aliases": [
+      ".gg",
+      "guernsey"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ms",
+     "aliases": [
+      ".ms",
+      "montserrat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pn",
+     "aliases": [
+      ".pn",
+      "pitcairn"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ps",
+     "aliases": [
+      ".ps",
+      "palestine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "su",
+     "aliases": [
+      ".su",
+      "USSR",
+      "Soviet Union"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Country codes",
+     "why": "lists ISO 3166-based country codes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/domains/root/db",
+     "why": "IANA root-zone database of delegated ccTLDs"
+    }
+   ]
+  },
+  {
+   "name": "internationalised country-code",
+   "answers": [
+    {
+     "name": "рф",
+     "aliases": [
+      "xn--p1ai",
+      "russia"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "中国",
+     "aliases": [
+      "xn--fiqs8s",
+      "China"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "日本",
+     "aliases": [
+      "xn--wgv71a",
+      "Japan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "한국",
+     "aliases": [
+      "xn--3e0b707e",
+      "Korea"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "भारत",
+     "aliases": [
+      "xn--h2brj9c",
+      "India"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "مصر",
+     "aliases": [
+      "xn--wgbh1c",
+      "Egypt"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "台湾",
+     "aliases": [
+      "xn--kpry57d",
+      "Taiwan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ישראל",
+     "aliases": [
+      "xn--4dbrk0ce",
+      "Israel"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internationalized country code top-level domain",
+     "why": "lists IDN ccTLDs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internationalized country code top-level domain in Cyrillic script",
+     "why": "lists Cyrillic IDN ccTLDs"
+    }
+   ]
+  },
+  {
+   "name": "retired",
+   "answers": [
+    {
+     "name": "yu",
+     "aliases": [
+      ".yu",
+      "Yugoslavia"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zr",
+     "aliases": [
+      ".zr",
+      "Zaire"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cs",
+     "aliases": [
+      ".cs",
+      "Serbia and Montenegro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "an",
+     "aliases": [
+      ".an",
+      "Netherlands Antilles"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tp",
+     "aliases": [
+      ".tp",
+      "East Timor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bu",
+     "aliases": [
+      ".bu",
+      "Burma"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fx",
+     "aliases": [
+      ".fx",
+      "Metropolitan France"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Former country code top-level domains",
+     "why": "lists removed ccTLDs"
+    }
+   ]
+  }
+ ]
+}

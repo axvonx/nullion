@@ -1,0 +1,172 @@
+[
+ {
+  "name": "JAWS",
+  "aliases": [
+   "Job Access With Speech",
+   "Jaws for Windows"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "NVDA",
+  "aliases": [
+   "NonVisual Desktop Access",
+   "NV Access"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Narrator",
+  "aliases": [
+   "Windows Narrator"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "VoiceOver",
+  "aliases": [
+   "VO",
+   "Voice Over",
+   "Apple VoiceOver"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TalkBack",
+  "aliases": [
+   "Android TalkBack",
+   "Google TalkBack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Orca",
+  "aliases": [
+   "GNOME Orca",
+   "Orca screen reader"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ZoomText",
+  "aliases": [
+   "Zoomtext",
+   "ZoomText Magnifier"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows Magnifier",
+  "aliases": [
+   "Magnifier",
+   "Microsoft Magnifier"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "macOS Zoom",
+  "aliases": [
+   "Mac Zoom",
+   "Screen Zoom"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Increase Contrast",
+  "aliases": [
+   "macOS Increase Contrast"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Braille display",
+  "aliases": [
+   "Refreshable braille display",
+   "Refreshable Braille"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BRLTTY",
+  "aliases": [
+   "Braille TTY",
+   "brltty"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sticky Keys",
+  "aliases": [
+   "StickyKeys",
+   "Sticky key"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Filter Keys",
+  "aliases": [
+   "FilterKeys"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Slow Keys",
+  "aliases": [
+   "SlowKeys"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mouse Keys",
+  "aliases": [
+   "MouseKeys"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Switch Control",
+  "aliases": [
+   "macOS Switch Control"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Switch Access",
+  "aliases": [
+   "Android Switch Access"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dragon NaturallySpeaking",
+  "aliases": [
+   "Dragon",
+   "Dragon Naturally Speaking",
+   "DNS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Speech Recognition",
+  "aliases": [
+   "WSR",
+   "Speech Recognition"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Voice Access",
+  "aliases": [
+   "Android Voice Access"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tobii Dynavox",
+  "aliases": [
+   "Tobii",
+   "Tobii Eye Tracker"
+  ],
+  "tier": "npe"
+ }
+]

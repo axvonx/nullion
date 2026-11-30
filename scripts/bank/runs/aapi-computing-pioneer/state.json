@@ -1,0 +1,77 @@
+{
+ "id": "aapi-computing-pioneer",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:27+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:34+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:34+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:34+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:34+00:00",
+   "seconds": 13,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:47+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:07:47+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:47+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:07:47+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:47+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-30T22:07:47+00:00",
+   "seconds": 0,
+   "error": "aapi-computing-pioneer: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 8, pass B kept 8 of 742 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/aapi-computing-pioneer.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 742,
+  "summary": "aapi-computing-pioneer: 738 mined lines from 4 sources -> 1 batches in scripts/bank/mined/aapi-computing-pioneer"
+ },
+ "filter": [
+  "batch-00.a: 8 kept",
+  "batch-00.b: 8 kept"
+ ],
+ "compare": "aapi-computing-pioneer: 8 agreed, 0 disputed (0%) across 1 batches",
+ "escalate": "no disputes",
+ "samename": "0 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined"
+}

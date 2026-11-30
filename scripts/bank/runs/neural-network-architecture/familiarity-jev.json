@@ -1,0 +1,438 @@
+{
+ "AlexNet": {
+  "score": 3.33,
+  "confidence": 0.54
+ },
+ "Multilayer perceptron": {
+  "score": 3.27,
+  "confidence": 0.55
+ },
+ "Autoencoder": {
+  "score": 3.1,
+  "confidence": 0.6
+ },
+ "Convolutional neural network": {
+  "score": 4.61,
+  "confidence": 0.62
+ },
+ "Graph neural network": {
+  "score": 2.31,
+  "confidence": 0.66
+ },
+ "Long short-term memory": {
+  "score": 3.76,
+  "confidence": 0.48
+ },
+ "Recurrent neural network": {
+  "score": 4.06,
+  "confidence": 0.44
+ },
+ "Residual neural network": {
+  "score": 3.91,
+  "confidence": 0.4
+ },
+ "Spiking neural network": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "Transformer": {
+  "score": 4.92,
+  "confidence": 0.67
+ },
+ "VGGNet": {
+  "score": 3.08,
+  "confidence": 0.57
+ },
+ "Perceptron": {
+  "score": 3.35,
+  "confidence": 0.28
+ },
+ "Feedforward neural network": {
+  "score": 3.23,
+  "confidence": 0.32
+ },
+ "LeNet": {
+  "score": 2.54,
+  "confidence": 0.56
+ },
+ "BERT": {
+  "score": 3.7,
+  "confidence": 0.48
+ },
+ "GCN": {
+  "score": 1.72,
+  "confidence": 0.68
+ },
+ "GAT": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "Gated recurrent unit": {
+  "score": 2.89,
+  "confidence": 0.66
+ },
+ "Generative adversarial network": {
+  "score": 3.57,
+  "confidence": 0.54
+ },
+ "Mamba": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "Probabilistic neural network": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "Recursive neural network": {
+  "score": 1.74,
+  "confidence": 0.68
+ },
+ "Restricted Boltzmann machine": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "Time delay neural network": {
+  "score": 0.93,
+  "confidence": 0.76
+ },
+ "U-Net": {
+  "score": 2.64,
+  "confidence": 0.6
+ },
+ "Variational autoencoder": {
+  "score": 2.73,
+  "confidence": 0.57
+ },
+ "Vision transformer": {
+  "score": 3.14,
+  "confidence": 0.63
+ },
+ "Inception": {
+  "score": 3.44,
+  "confidence": 0.54
+ },
+ "EfficientNet": {
+  "score": 2.69,
+  "confidence": 0.58
+ },
+ "Capsule neural network": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "Self-organizing map": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "Cellular neural network": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Kolmogorov–Arnold network": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "DenseNet": {
+  "score": 2.5,
+  "confidence": 0.64
+ },
+ "MobileNet": {
+  "score": 2.94,
+  "confidence": 0.46
+ },
+ "RegNet": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "Swin Transformer": {
+  "score": 2.16,
+  "confidence": 0.66
+ },
+ "MaxViT": {
+  "score": 0.86,
+  "confidence": 0.77
+ },
+ "MNASNet": {
+  "score": 1.23,
+  "confidence": 0.76
+ },
+ "NASNet": {
+  "score": 1.68,
+  "confidence": 0.61
+ },
+ "Xception": {
+  "score": 1.83,
+  "confidence": 0.68
+ },
+ "Bidirectional recurrent neural network": {
+  "score": 2.45,
+  "confidence": 0.62
+ },
+ "General regression neural network": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Siamese neural network": {
+  "score": 2.09,
+  "confidence": 0.69
+ },
+ "MobileNetV2": {
+  "score": 2.44,
+  "confidence": 0.62
+ },
+ "ShuffleNetV2": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "Region-based convolutional neural network": {
+  "score": 1.99,
+  "confidence": 0.64
+ },
+ "Modular neural network": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "Elman network": {
+  "score": 1.13,
+  "confidence": 0.75
+ },
+ "Denoising autoencoder": {
+  "score": 1.76,
+  "confidence": 0.67
+ },
+ "Neural ODE": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "Perceiver": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "Transformer-XL": {
+  "score": 1.7,
+  "confidence": 0.56
+ },
+ "Deep belief network": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "Echo state network": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "Radial basis function network": {
+  "score": 1.78,
+  "confidence": 0.68
+ },
+ "Hierarchical temporal memory": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "ConvNeXt": {
+  "score": 1.87,
+  "confidence": 0.67
+ },
+ "SqueezeNet": {
+  "score": 1.85,
+  "confidence": 0.7
+ },
+ "Tensor product network": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Relation network": {
+  "score": 0.94,
+  "confidence": 0.78
+ },
+ "Convolutional deep belief network": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "Hyper basis function network": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Cerebellar model articulation controller": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Efficiently updatable neural network": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Adaptive neuro fuzzy inference system": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "MobileNetV3": {
+  "score": 1.95,
+  "confidence": 0.71
+ },
+ "WaveNet": {
+  "score": 2.22,
+  "confidence": 0.66
+ },
+ "Deep Boltzmann machine": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "Cascade-correlation network": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Hypernetwork": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "Mixture density network": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "PixelCNN": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "Spatial transformer network": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "Longformer": {
+  "score": 1.45,
+  "confidence": 0.69
+ },
+ "Reformer": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "Pointer network": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "S4": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "RWKV": {
+  "score": 0.97,
+  "confidence": 0.75
+ },
+ "GraphSAGE": {
+  "score": 1.27,
+  "confidence": 0.73
+ },
+ "Message passing neural network": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "Graph isomorphism network": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "Stacked autoencoder": {
+  "score": 1.88,
+  "confidence": 0.68
+ },
+ "Memory network": {
+  "score": 1.37,
+  "confidence": 0.69
+ },
+ "Boltzmann machine": {
+  "score": 1.43,
+  "confidence": 0.71
+ },
+ "Differentiable neural computer": {
+  "score": 0.72,
+  "confidence": 0.75
+ },
+ "Highway network": {
+  "score": 0.93,
+  "confidence": 0.76
+ },
+ "Neural Turing machine": {
+  "score": 1.01,
+  "confidence": 0.75
+ },
+ "Neocognitron": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Extreme learning machine": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "Liquid state machine": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Helmholtz machine": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Bidirectional associative memory": {
+  "score": 0.63,
+  "confidence": 0.74
+ },
+ "Oscillatory neural network": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Modern Hopfield network": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Wasserstein GAN": {
+  "score": 1.78,
+  "confidence": 0.64
+ },
+ "Neural gas": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Adaptive resonance theory": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "Grossberg network": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Random neural network": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "Interactive activation and competition networks": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "ADALINE": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "Inception-ResNet-v2": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "Group method of data handling": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Early-exit network": {
+  "score": 0.83,
+  "confidence": 0.77
+ },
+ "Receptron": {
+  "score": 1.95,
+  "confidence": 0.05
+ },
+ "Counter-propagation network": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Hyena": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Learning Vector Quantization": {
+  "score": 0.88,
+  "confidence": 0.78
+ }
+}

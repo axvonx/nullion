@@ -1,0 +1,95 @@
+{
+ "image-file-format": [
+  {
+   "name": "PNM",
+   "aliases": [],
+   "judge": "race",
+   "why": "Umbrella name for PBM/PGM/PPM"
+  },
+  {
+   "name": "JBIG",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standard bi-level raster format"
+  },
+  {
+   "name": "JBIG2",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Standard, mostly embedded; codec-like"
+  },
+  {
+   "name": "DIB",
+   "aliases": [
+    "Device Independent Bitmap"
+   ],
+   "judge": "race",
+   "why": "Windows device-independent bitmap format"
+  },
+  {
+   "name": "FITS",
+   "aliases": [
+    "Flexible Image Transport System"
+   ],
+   "judge": "race",
+   "why": "Astronomy image array format"
+  },
+  {
+   "name": "VML",
+   "aliases": [
+    "Vector Markup Language"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Vector markup, not standalone file"
+  },
+  {
+   "name": "RLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wavefront raster image format"
+  },
+  {
+   "name": "CALS Raster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CALS Type I raster file format"
+  },
+  {
+   "name": "CUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dr. Halo raster image format"
+  },
+  {
+   "name": "Cartesian Perceptual Compression",
+   "aliases": [
+    "CIP"
+   ],
+   "judge": "heisenbug",
+   "why": "Named raster image format"
+  },
+  {
+   "name": "CIFF",
+   "aliases": [
+    "Camera Image File Format"
+   ],
+   "judge": "heisenbug",
+   "why": "Camera raw image container format"
+  },
+  {
+   "name": "HRZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Slow-scan TV raster format"
+  },
+  {
+   "name": "ICO",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Windows icon image; evidence unverified"
+  }
+ ]
+}

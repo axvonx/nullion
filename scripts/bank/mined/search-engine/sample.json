@@ -1,0 +1,131 @@
+[
+ {
+  "name": "Kiddle",
+  "aliases": [
+   "Kiddle (search engine)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Quaero",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Leit.is",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MetaCrawler",
+  "aliases": [
+   "MetaCrawler.com"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Kagi",
+  "aliases": [
+   "Kagi Search",
+   "kagi.com"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Krugle",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Openverse",
+  "aliases": [
+   "CC Search"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DuckDuckGo",
+  "aliases": [
+   "DDG"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Live Search",
+  "aliases": [
+   "Windows Live Search",
+   "MSN Search"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Google",
+  "aliases": [
+   "Google Search",
+   "google.com"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Shodan",
+  "aliases": [
+   "Shodan (website)",
+   "Shodan.io",
+   "Shodan Search"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Kartoo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Inktomi",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kayak",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AltaVista",
+  "aliases": [
+   "AltaVista Search"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "TinEye",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Google Blog Search",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Excite",
+  "aliases": [
+   "Excite (web portal)",
+   "Excite Search",
+   "Excite.com"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Fireball",
+  "aliases": [
+   "Fireball (search engine)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Technorati",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

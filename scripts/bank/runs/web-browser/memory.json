@@ -1,0 +1,479 @@
+{
+ "subkinds": [
+  {
+   "name": "graphical desktop browsers",
+   "answers": [
+    {
+     "name": "Chrome",
+     "aliases": [
+      "Google Chrome"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Firefox",
+     "aliases": [
+      "Mozilla Firefox"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Safari",
+     "aliases": [
+      "Apple Safari"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Edge",
+     "aliases": [
+      "Microsoft Edge",
+      "MS Edge"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Internet Explorer",
+     "aliases": [
+      "MSIE",
+      "Microsoft Internet Explorer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Netscape Navigator",
+     "aliases": [
+      "Netscape",
+      "Netscape Communicator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mosaic",
+     "aliases": [
+      "NCSA Mosaic",
+      "Mosaic browser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Opera",
+     "aliases": [
+      "Opera Browser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chromium",
+     "aliases": [
+      "Chromium Browser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Vivaldi",
+     "aliases": [
+      "Vivaldi Browser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Yandex Browser",
+     "aliases": [
+      "Yandex"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GNOME Web",
+     "aliases": [
+      "Epiphany"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Camino",
+     "aliases": [
+      "Camino Browser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Galeon",
+     "aliases": [
+      "Galeon Browser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Flock",
+     "aliases": [
+      "Flock Browser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WorldWideWeb",
+     "aliases": [
+      "WWW browser",
+      "Nexus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cyberdog",
+     "aliases": [
+      "Cyberdog browser"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Web browsers",
+     "why": "general browser category covering desktop products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS web browsers",
+     "why": "Mac desktop browsers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:OS/2 web browsers",
+     "why": "historical desktop browsers on OS/2"
+    }
+   ]
+  },
+  {
+   "name": "text-mode browsers",
+   "answers": [
+    {
+     "name": "Lynx",
+     "aliases": [
+      "Lynx browser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "w3m",
+     "aliases": [
+      "w3m browser",
+      "W3M"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ELinks",
+     "aliases": [
+      "Elinks"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Links",
+     "aliases": [
+      "Links browser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Edbrowse",
+     "aliases": [
+      "ed browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Netrik",
+     "aliases": [
+      "netrik browser"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Web browsers",
+     "why": "text-mode members appear in the general browser list"
+    }
+   ]
+  },
+  {
+   "name": "mobile browsers",
+   "answers": [
+    {
+     "name": "Opera Mini",
+     "aliases": [
+      "Opera Mini browser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Samsung Internet",
+     "aliases": [
+      "Samsung Browser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UC Browser",
+     "aliases": [
+      "UCWeb"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dolphin",
+     "aliases": [
+      "Dolphin Browser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Silk",
+     "aliases": [
+      "Amazon Silk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Puffin",
+     "aliases": [
+      "Puffin Browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Skyfire",
+     "aliases": [
+      "Skyfire Browser"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS web browsers",
+     "why": "iOS mobile browsers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued mobile web browsers",
+     "why": "retired mobile browsers"
+    }
+   ]
+  },
+  {
+   "name": "privacy and forked browsers",
+   "answers": [
+    {
+     "name": "Tor Browser",
+     "aliases": [
+      "Tor Browser Bundle"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Brave",
+     "aliases": [
+      "Brave Browser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LibreWolf",
+     "aliases": [
+      "Librewolf browser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Waterfox",
+     "aliases": [
+      "Waterfox Browser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pale Moon",
+     "aliases": [
+      "Palemoon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mullvad Browser",
+     "aliases": [
+      "Mullvad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DuckDuckGo Browser",
+     "aliases": [
+      "DuckDuckGo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SeaMonkey",
+     "aliases": [
+      "Sea Monkey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Iceweasel",
+     "aliases": [
+      "Debian Iceweasel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IceCat",
+     "aliases": [
+      "GNU IceCat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ungoogled Chromium",
+     "aliases": [
+      "Ungoogled-Chromium"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Iridium",
+     "aliases": [
+      "Iridium Browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Epic Privacy Browser",
+     "aliases": [
+      "Epic Browser"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free web browsers",
+     "why": "open-source and forked browsers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Web browsers",
+     "why": "general browser list including privacy builds"
+    }
+   ]
+  },
+  {
+   "name": "independent-engine browsers",
+   "answers": [
+    {
+     "name": "Konqueror",
+     "aliases": [
+      "KDE Konqueror"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ladybird",
+     "aliases": [
+      "Ladybird Browser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dillo",
+     "aliases": [
+      "Dillo Browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetSurf",
+     "aliases": [
+      "Net Surf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amaya",
+     "aliases": [
+      "W3C Amaya"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free web browsers",
+     "why": "free browsers including small own-engine projects"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Web browsers",
+     "why": "general browser list"
+    }
+   ]
+  },
+  {
+   "name": "early hypertext browsers",
+   "answers": [
+    {
+     "name": "ViolaWWW",
+     "aliases": [
+      "Viola",
+      "Viola browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cello",
+     "aliases": [
+      "Cello browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Erwise",
+     "aliases": [
+      "Erwise browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MidasWWW",
+     "aliases": [
+      "Midas WWW"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arena",
+     "aliases": [
+      "W3C Arena"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Web browsers",
+     "why": "general list containing early Web browsers"
+    }
+   ]
+  }
+ ]
+}

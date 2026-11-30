@@ -1,0 +1,15 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py neural-network-architecture sample  [0s, exit 0]
+neural-network-architecture: sampled 20 of 109 unconfirmed answers -> scripts/bank/mined/neural-network-architecture/sample.json
+
+--- haiku call, 32s, exit 0, prompt 11978 chars, stdout 4601 chars
+med architecture (Lee et al. 2009) in the Wikipedia category with its own article. CDBN is an acronym alias. Niche beyond DBN, so race fits."}, "Kolmogorov–Arnold network": {"member": true, "tier_ok": true, "why": "Named architecture (Liu et al. 2024) in the Wikipedia category; the plural form is only an inflection alias. KAN is known to ML people, so leak fits."}, "Vision transformer": {"member": true, "tier_ok": false, "why": "Listed in scope as Vision Transformer; torchvision and Wikipedia sources support it. It is as widely known as ResNet and Transformer, so npe fits better than memory leak."}, "Siamese neural network": {"member": true, "tier_ok": true, "why": "Named architecture in both Wikipedia categories with its own article. Widely used for one-shot and similarity tasks, so memory leak fits."}, "Time delay neural network": {"member": true, "tier_ok": false, "why": "Real classic speech architecture (Waibel 1989), in both Wikipedia categories. It is niche outside speech, so race fits better than memory leak."}, "Recurrent neural network": {"member": true, "tier_ok": false, "why": "Core in-scope recurrent family, in both Wikipedia categories with its own article. RNN is about as famous as CNN and Transformer, so it should be off-by-one, not npe."}, "Learning Vector Quantization": {"member": true, "tier_ok": true, "why": "Kohonen's LVQ prototype-based network, in the Wikipedia artificial neural networks category with its own article. Niche, so heisenbug is plausible."}}
+stderr: usage: 5601 in, 7370 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py neural-network-architecture score  [0s, exit 0]
+neural-network-architecture: precision 100% (20/20), tier ok 14/20
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py neural-network-architecture sample  [0s, exit 0]
+neural-network-architecture: sampled 20 of 109 unconfirmed answers -> scripts/bank/mined/neural-network-architecture/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py neural-network-architecture score  [0s, exit 0]
+neural-network-architecture: precision 100% (20/20), tier ok 14/20
+

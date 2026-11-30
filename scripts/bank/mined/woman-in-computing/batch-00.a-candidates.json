@@ -1,0 +1,200 @@
+{
+ "woman-in-computing": [
+  {
+   "name": "Grace Hopper",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Grace Hopper (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Barbara Liskov",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Barbara Liskov (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Frances Allen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Frances Allen (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Mary Shaw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mary Shaw (computer scientist) (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Monica S. Lam",
+   "aliases": [
+    "Monica Lam"
+   ],
+   "judge": "race",
+   "evidence": "Monica S. Lam (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Susan L. Graham",
+   "aliases": [
+    "Susan Graham"
+   ],
+   "judge": "race",
+   "evidence": "Susan L. Graham (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Stephanie Forrest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stephanie Forrest (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Mary Jean Harrold",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mary Jean Harrold (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Radhia Cousot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radhia Cousot (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Sue Black (computer scientist)",
+   "aliases": [
+    "Sue Black"
+   ],
+   "judge": "leak",
+   "evidence": "Sue Black (computer scientist) (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Jane Cleland-Huang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jane Cleland-Huang (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Claire Le Goues",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Claire Le Goues (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Amy J. Ko",
+   "aliases": [
+    "Amy Ko"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amy J. Ko (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Margaret-Anne Storey",
+   "aliases": [
+    "Margaret Anne Storey"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Margaret-Anne Storey (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Laurie Williams (software engineer)",
+   "aliases": [
+    "Laurie Williams"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Laurie Williams (software engineer) (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Tsong Yueh Chen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tsong Yueh Chen (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Robyn Lutz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robyn Lutz (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Sandra Slaughter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sandra Slaughter (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Doris Carver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Doris Carver (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Rosemary Kisembo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rosemary Kisembo (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Paola Inverardi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paola Inverardi (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Dorina Petriu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dorina Petriu (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Tiziana Margaria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tiziana Margaria (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Letizia Jaccheri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Letizia Jaccheri (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Magy Seif El-Nasr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magy Seif El-Nasr (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Lin Tan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lin Tan (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Birgit Penzenstadler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Birgit Penzenstadler (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Anita Carleton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anita Carleton (Wikipedia Category:Software engineers (article titles))"
+  },
+  {
+   "name": "Arlene Minkiewicz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arlene Minkiewicz (Wikipedia Category:Software engineers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Grace Hopper",
+  "Barbara Liskov",
+  "Frances Allen"
+ ],
+ "bitflip_candidates": [
+  "Tsong Yueh Chen",
+  "Doris Carver",
+  "Anita Carleton"
+ ]
+}

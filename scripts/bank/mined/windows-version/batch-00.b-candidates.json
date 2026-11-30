@@ -1,0 +1,116 @@
+{
+ "windows-version": [
+  {
+   "name": "Windows 10 Mobile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows 10 Mobile (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Mobile (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 2003",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Mobile 2003 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 5.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 5.0 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 6.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 6.0 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 6.1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 6.1 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 6.5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 6.5 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone 7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Windows Phone 7 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone 8",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Phone 8 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Phone 8.1 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Embedded Automotive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Embedded Automotive (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows 10X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows 10X (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Longhorn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Cairo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Chicago",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Neptune",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Blackcomb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Longhorn",
+  "Cairo",
+  "Windows 10X"
+ ],
+ "bitflip_candidates": [
+  "Chicago",
+  "Neptune",
+  "Windows Embedded Automotive"
+ ]
+}

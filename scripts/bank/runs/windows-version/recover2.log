@@ -1,0 +1,21 @@
+[windows-version] plan: done (skipped)
+[windows-version] harvest: done (skipped)
+[windows-version] filter: done (skipped)
+[windows-version] compare: done (skipped)
+[windows-version] escalate: done (skipped)
+[windows-version] merge: done (skipped)
+[windows-version] aliases: done (skipped)
+[windows-version] recall: running...
+[windows-version] recall: done in 0s
+[windows-version] links: running...
+[windows-version] links: done in 0s
+[windows-version] precision: running...
+[windows-version] precision: done in 14s
+[windows-version] search: running...
+[windows-version] search: done in 0s
+[windows-version] report: running...
+[windows-version] report: done in 0s
+[windows-version] COMPLETE (still status: draft). Report: bank/reports/windows-version.md
+[windows-version] NEEDS A LOOK: link coverage: 10/53 answers have an article (0 found now) (19%); score.py looks up the rest itself
+[windows-version] NEEDS A LOOK: scripts/bank/plans/windows-version.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[windows-version] NEEDS A LOOK: Bit Flip / Works on my machine are PRELIMINARY (Windows Embedded Automotive; Longhorn): the owner confirms or swaps them (reasons and contenders in the report)

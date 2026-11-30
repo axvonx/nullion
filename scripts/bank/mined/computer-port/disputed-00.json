@@ -1,0 +1,336 @@
+[
+ {
+  "name": "Phone connector (audio)",
+  "a": {
+   "name": "Phone connector (audio)",
+   "aliases": [
+    "headphone jack",
+    "audio jack"
+   ],
+   "judge": "race",
+   "evidence": "Phone connector (audio) (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "b": {
+   "name": "Phone connector (audio)",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Phone connector (audio) (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DIN 41612",
+  "a": {
+   "name": "DIN 41612",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIN 41612 (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIDI",
+  "a": {
+   "name": "MIDI",
+   "aliases": [
+    "midi port"
+   ],
+   "judge": "race",
+   "evidence": "9  midi port (kernel (head nouns: port, connector, jack))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MHV connector",
+  "a": {
+   "name": "MHV connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MHV connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EAD socket",
+  "a": {
+   "name": "EAD socket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EAD socket (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Edge connector",
+  "a": {
+   "name": "Edge connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Edge connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Modular connector",
+  "a": {
+   "name": "Modular connector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Modular connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Banana connector",
+  "a": {
+   "name": "Banana connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Banana connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Euroblock",
+  "a": {
+   "name": "Euroblock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Euroblock (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "D-Terminal",
+  "a": {
+   "name": "D-Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "D-Terminal (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UEXT",
+  "a": {
+   "name": "UEXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UEXT (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pmod Interface",
+  "a": {
+   "name": "Pmod Interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pmod Interface (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Data link connector",
+  "a": {
+   "name": "Data link connector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Data link connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Multimedia extension connector",
+  "a": {
+   "name": "Multimedia extension connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Multimedia extension connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JST connector",
+  "a": {
+   "name": "JST connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JST connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HDCI",
+  "a": {
+   "name": "HDCI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HDCI (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Planar Crown connector",
+  "a": {
+   "name": "Planar Crown connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Planar Crown connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EEG DIN connector",
+  "a": {
+   "name": "EEG DIN connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EEG DIN connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UHF connector",
+  "a": {
+   "name": "UHF connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Miniature UHF connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  "b": {
+   "name": "UHF connector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Miniature UHF connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "C connector",
+  "a": {
+   "name": "C connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Parallel ATA",
+  "a": null,
+  "b": {
+   "name": "Parallel ATA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Parallel ATA (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mobile High-Definition Link",
+  "a": null,
+  "b": {
+   "name": "Mobile High-Definition Link",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mobile High-Definition Link (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Micro-DVI",
+  "a": null,
+  "b": {
+   "name": "Micro-DVI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micro-DVI (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VESA Enhanced Video Connector",
+  "a": null,
+  "b": {
+   "name": "VESA Enhanced Video Connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VESA Enhanced Video Connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VESA Digital Flat Panel",
+  "a": null,
+  "b": {
+   "name": "VESA Digital Flat Panel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VESA Digital Flat Panel (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CCJ connector",
+  "a": null,
+  "b": {
+   "name": "CCJ connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CCJ connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amphenol connector",
+  "a": null,
+  "b": {
+   "name": "Amphenol connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amphenol connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Type 2 connector",
+  "a": null,
+  "b": {
+   "name": "Type 2 connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Type 2 connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GR connector",
+  "a": null,
+  "b": {
+   "name": "GR connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GR connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

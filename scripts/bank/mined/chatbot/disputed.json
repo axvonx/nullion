@@ -1,0 +1,447 @@
+[
+ {
+  "name": "ChatGPT",
+  "a": null,
+  "b": {
+   "name": "ChatGPT",
+   "aliases": [
+    "GPT-4",
+    "GPT-4.5",
+    "GPT-4o",
+    "GPT-5",
+    "GPT-5.1",
+    "GPT-5.2",
+    "GPT-5.4",
+    "GPT-5.5"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ChatGPT (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Claude",
+  "a": null,
+  "b": {
+   "name": "Claude",
+   "aliases": [
+    "Claude (AI)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Claude (AI) (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ELIZA",
+  "a": null,
+  "b": {
+   "name": "ELIZA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ELIZA (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cleverbot",
+  "a": null,
+  "b": {
+   "name": "Cleverbot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cleverbot (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SmarterChild",
+  "a": null,
+  "b": {
+   "name": "SmarterChild",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SmarterChild (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jabberwacky",
+  "a": null,
+  "b": {
+   "name": "Jabberwacky",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jabberwacky (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PARRY",
+  "a": null,
+  "b": {
+   "name": "PARRY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PARRY (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Racter",
+  "a": null,
+  "b": {
+   "name": "Racter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Racter (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Replika",
+  "a": null,
+  "b": {
+   "name": "Replika",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Replika (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xiaoice",
+  "a": null,
+  "b": {
+   "name": "Xiaoice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Xiaoice (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tay",
+  "a": null,
+  "b": {
+   "name": "Tay",
+   "aliases": [
+    "Tay (chatbot)"
+   ],
+   "judge": "race",
+   "evidence": "Tay (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zo",
+  "a": null,
+  "b": {
+   "name": "Zo",
+   "aliases": [
+    "Zo (chatbot)"
+   ],
+   "judge": "race",
+   "evidence": "Zo (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Eugene Goostman",
+  "a": null,
+  "b": {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eugene Goostman (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mark V. Shaney",
+  "a": null,
+  "b": {
+   "name": "Mark V. Shaney",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mark V. Shaney (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MegaHAL",
+  "a": null,
+  "b": {
+   "name": "MegaHAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MegaHAL (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dr. Sbaitso",
+  "a": null,
+  "b": {
+   "name": "Dr. Sbaitso",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dr. Sbaitso (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microsoft Copilot",
+  "a": null,
+  "b": {
+   "name": "Microsoft Copilot",
+   "aliases": [
+    "Sydney (Microsoft)"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Copilot (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Gemini",
+  "a": null,
+  "b": {
+   "name": "Google Gemini",
+   "aliases": [
+    "Gemini (language model)"
+   ],
+   "judge": "npe",
+   "evidence": "Gemini (language model) (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Meta AI",
+  "a": null,
+  "b": {
+   "name": "Meta AI",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Meta AI (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Grok",
+  "a": null,
+  "b": {
+   "name": "Grok",
+   "aliases": [
+    "Grok (chatbot)"
+   ],
+   "judge": "npe",
+   "evidence": "Grok (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DeepSeek",
+  "a": null,
+  "b": {
+   "name": "DeepSeek",
+   "aliases": [
+    "DeepSeek (AI)"
+   ],
+   "judge": "npe",
+   "evidence": "DeepSeek (AI) (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Perplexity AI",
+  "a": null,
+  "b": {
+   "name": "Perplexity AI",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Perplexity AI (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Character.ai",
+  "a": null,
+  "b": {
+   "name": "Character.ai",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Character.ai (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chai AI",
+  "a": null,
+  "b": {
+   "name": "Chai AI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chai AI (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kuki AI",
+  "a": null,
+  "b": {
+   "name": "Kuki AI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kuki AI (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SimSimi",
+  "a": null,
+  "b": {
+   "name": "SimSimi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SimSimi (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ernie Bot",
+  "a": null,
+  "b": {
+   "name": "Ernie Bot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ernie Bot (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Doubao",
+  "a": null,
+  "b": {
+   "name": "Doubao",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Doubao (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kimi",
+  "a": null,
+  "b": {
+   "name": "Kimi",
+   "aliases": [
+    "Kimi (AI)"
+   ],
+   "judge": "leak",
+   "evidence": "Kimi (AI) (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GigaChat",
+  "a": null,
+  "b": {
+   "name": "GigaChat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GigaChat (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sparrow",
+  "a": null,
+  "b": {
+   "name": "Sparrow",
+   "aliases": [
+    "Sparrow (chatbot)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sparrow (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Genial Understander System",
+  "a": null,
+  "b": {
+   "name": "Genial Understander System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genial Understander System (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Artificial Linguistic Internet Computer Entity",
+  "a": null,
+  "b": {
+   "name": "Artificial Linguistic Internet Computer Entity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artificial Linguistic Internet Computer Entity (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Neuro-sama",
+  "a": null,
+  "b": {
+   "name": "Neuro-sama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neuro-sama (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robot Monk Xian'er",
+  "a": null,
+  "b": {
+   "name": "Robot Monk Xian'er",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robot Monk Xian'er (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ultra Hal",
+  "a": null,
+  "b": {
+   "name": "Ultra Hal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ultra Hal (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amazon Q",
+  "a": null,
+  "b": {
+   "name": "Amazon Q",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amazon Q (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Brave Leo",
+  "a": null,
+  "b": {
+   "name": "Brave Leo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brave Leo (Wikipedia Category:Chatbots (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

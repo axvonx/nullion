@@ -1,0 +1,573 @@
+[
+ {
+  "name": "CD",
+  "aliases": [
+   "Compact Disc",
+   "Compact Disk"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "DVD",
+  "aliases": [
+   "Digital Versatile Disc",
+   "Digital Video Disc"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "CD-ROM",
+  "aliases": [
+   "CDROM",
+   "Compact Disc Read-Only Memory"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "Blu-ray",
+  "aliases": [
+   "Blu-ray Disc",
+   "Bluray",
+   "BD"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "CD-R",
+  "aliases": [
+   "CD Recordable",
+   "CDR"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "DVD-RAM",
+  "aliases": [
+   "DVDRAM",
+   "DVD RAM"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "LaserDisc",
+  "aliases": [
+   "Laser Disc",
+   "Laserdisc"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "HD DVD",
+  "aliases": [
+   "High Definition DVD",
+   "HDDVD"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "CD-RW",
+  "aliases": [
+   "CD Rewritable",
+   "CDRW"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "Video CD",
+  "aliases": [
+   "VCD",
+   "Video Compact Disc"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "Photo CD",
+  "aliases": [
+   "Kodak Photo CD",
+   "PhotoCD"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "Super Audio CD",
+  "aliases": [
+   "SACD",
+   "Super Audio Compact Disc"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "DVD+RW",
+  "aliases": [
+   "DVD plus RW",
+   "DVD plus Rewritable"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "BD-RE",
+  "aliases": [
+   "Blu-ray Rewritable",
+   "BDRE"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "DVD-R",
+  "aliases": [
+   "DVD Recordable",
+   "DVDR"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "DVD-ROM",
+  "aliases": [
+   "DVDROM",
+   "DVD Read-Only"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "CD-DA",
+  "aliases": [
+   "Compact Disc Digital Audio",
+   "CD Audio",
+   "Red Book"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "GD-ROM",
+  "aliases": [
+   "GDROM",
+   "GD ROM"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "DVD-Video",
+  "aliases": [
+   "DVD Video",
+   "DVD-V"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "Enhanced CD",
+  "aliases": [
+   "Enhanced Compact Disc",
+   "CD Plus"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "Mini DVD",
+  "aliases": [
+   "DVD mini",
+   "8cm DVD"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "Ultra Density Optical",
+  "aliases": [
+   "UDO",
+   "Ultra Density Optical disc"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "DVD-Audio",
+  "aliases": [
+   "DVD-A",
+   "DVD Audio"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "DVD-RW",
+  "aliases": [
+   "DVDRW",
+   "DVD Rewritable"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "DVD+R DL",
+  "aliases": [
+   "DVD+R Double Layer",
+   "DVD plus R DL"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "BD-R LTH",
+  "aliases": [
+   "Blu-ray Recordable LTH",
+   "BD-R Low to High"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "BD-XL",
+  "aliases": [
+   "Blu-ray XL",
+   "BDXL"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "Archival Disc",
+  "aliases": [
+   "ArchivalDisc",
+   "Blu-ray Archival Disc"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "M-DISC",
+  "aliases": [
+   "MDISC",
+   "M DISC"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "Dual Disc",
+  "aliases": [
+   "DualDisc",
+   "Dual Disc Format"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "8cm CD",
+  "aliases": [
+   "8 cm CD",
+   "Mini CD"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "CD+G",
+  "aliases": [
+   "CD+Graphics",
+   "CDG"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "CD-i",
+  "aliases": [
+   "CD Interactive",
+   "CDi"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "CD-WO",
+  "aliases": [
+   "CD Write-Once",
+   "CDWO"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "MMCD",
+  "aliases": [
+   "Multimedia CD",
+   "Multi-media Compact Disc"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "EVD",
+  "aliases": [
+   "Enhanced Versatile Disc",
+   "Enhanced Video Disc"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "DVD-VR",
+  "aliases": [
+   "DVD VR",
+   "DVD Video Recording"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "Panasonic PD",
+  "aliases": [
+   "Phase-change Dual",
+   "PD disc"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "DataPlay",
+  "aliases": [
+   "DataPlay disc",
+   "DataPlay micro-optical"
+  ],
+  "sub_kind": "Optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "MiniDisc",
+  "aliases": [
+   "Mini Disc",
+   "Minidisc"
+  ],
+  "sub_kind": "Magneto-optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "MO disc",
+  "aliases": [
+   "Magneto-optical disc",
+   "Magneto-optical disk"
+  ],
+  "sub_kind": "Magneto-optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "UMD",
+  "aliases": [
+   "Universal Media Disc",
+   "Universal Media Disk"
+  ],
+  "sub_kind": "Magneto-optical discs",
+  "depth": "common"
+ },
+ {
+  "name": "Hi-MD",
+  "aliases": [
+   "HiMD",
+   "Hi-MD disc"
+  ],
+  "sub_kind": "Magneto-optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "Sony MD Data",
+  "aliases": [
+   "MD Data",
+   "Sony MiniDisc Data"
+  ],
+  "sub_kind": "Magneto-optical discs",
+  "depth": "mid"
+ },
+ {
+  "name": "MD Data2",
+  "aliases": [
+   "MD Data 2",
+   "MDData2"
+  ],
+  "sub_kind": "Magneto-optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "CD-MO",
+  "aliases": [
+   "CD magneto-optical",
+   "CDMO"
+  ],
+  "sub_kind": "Magneto-optical discs",
+  "depth": "deep"
+ },
+ {
+  "name": "floppy disk",
+  "aliases": [
+   "Floppy",
+   "Floppy disc",
+   "Diskette"
+  ],
+  "sub_kind": "Floppy disks",
+  "depth": "common"
+ },
+ {
+  "name": "3.5-inch floppy disk",
+  "aliases": [
+   "3.5 inch floppy disk",
+   "3.5in floppy"
+  ],
+  "sub_kind": "Floppy disks",
+  "depth": "common"
+ },
+ {
+  "name": "8-inch floppy disk",
+  "aliases": [
+   "8 inch floppy",
+   "8-inch floppy"
+  ],
+  "sub_kind": "Floppy disks",
+  "depth": "mid"
+ },
+ {
+  "name": "5.25-inch floppy disk",
+  "aliases": [
+   "5.25 inch floppy",
+   "5 1/4 floppy"
+  ],
+  "sub_kind": "Floppy disks",
+  "depth": "mid"
+ },
+ {
+  "name": "floptical",
+  "aliases": [
+   "Floptical disk",
+   "Floptical disc"
+  ],
+  "sub_kind": "Floppy disks",
+  "depth": "mid"
+ },
+ {
+  "name": "HiFD",
+  "aliases": [
+   "Sony HiFD",
+   "Hi-FD"
+  ],
+  "sub_kind": "Floppy disks",
+  "depth": "deep"
+ },
+ {
+  "name": "Zip",
+  "aliases": [
+   "Iomega Zip",
+   "Zip disk"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "common"
+ },
+ {
+  "name": "Jaz",
+  "aliases": [
+   "Iomega Jaz",
+   "Jaz disk"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "common"
+ },
+ {
+  "name": "SuperDisk",
+  "aliases": [
+   "LS-120",
+   "LS120",
+   "Super Disk"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "common"
+ },
+ {
+  "name": "SyQuest EZ135",
+  "aliases": [
+   "EZ135",
+   "SyQuest EZ-135"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "common"
+ },
+ {
+  "name": "SyQuest SparQ",
+  "aliases": [
+   "SparQ",
+   "SyQuest SparQ 1GB"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "mid"
+ },
+ {
+  "name": "Bernoulli Box",
+  "aliases": [
+   "Bernoulli",
+   "Bernoulli Disk"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "mid"
+ },
+ {
+  "name": "Iomega Clik!",
+  "aliases": [
+   "Clik!",
+   "Iomega Clik"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "mid"
+ },
+ {
+  "name": "Iomega REV",
+  "aliases": [
+   "REV disk",
+   "Iomega REV 35GB"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "deep"
+ },
+ {
+  "name": "Iomega PocketZip",
+  "aliases": [
+   "PocketZip",
+   "Pocket Zip"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "deep"
+ },
+ {
+  "name": "Castlewood Orb",
+  "aliases": [
+   "Orb",
+   "Castlewood Orb drive"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "deep"
+ },
+ {
+  "name": "SyQuest SyJet",
+  "aliases": [
+   "SyJet",
+   "SyJet disk"
+  ],
+  "sub_kind": "Removable cartridge disks",
+  "depth": "deep"
+ }
+]

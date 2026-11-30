@@ -1,0 +1,61 @@
+drafted scripts/bank/scopes/computer-port.md (LLM draft: the owner vetoes)
+
+== pipeline computer-port: scripts/bank/pipeline.py computer-port
+[computer-port] plan: running...
+[computer-port] plan: done in 11s
+[computer-port] harvest: running...
+[computer-port] harvest: done in 23s
+[computer-port] filter: running...
+  computer-port: batch-00.b: 69 kept
+  computer-port: batch-00.a: 78 kept
+[computer-port] filter: done in 64s
+[computer-port] compare: running...
+[computer-port] compare: done in 0s
+[computer-port] escalate: running...
+[computer-port] escalate: done in 30s
+[computer-port] merge: running...
+[computer-port] merge: done in 14s
+[computer-port] aliases: running...
+[computer-port] aliases: done in 34s
+[computer-port] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 33/64 real probe answers playable (52%); 0 Inbox-only, 31 added to the Inbox; misses: Micro HDMI, Mini HDMI, DB-25, Centronics, GPIB connector, Commodore serial port, ADB, DIN-5, Mini-TOSLINK, 2.5 mm TRS, RJ-11, RJ-12 ... (design/recall/computer-port-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! computer-port: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox computer-port: scripts/bank/promote-inbox.py computer-port
+computer-port: 21 promoted
+  stays (no source names it): - Mini HDMI (suggested: leak)
+  stays (no source names it): - Centronics (suggested: leak)
+  stays (no source names it): - GPIB (IEEE-488) | GPIB connector (suggested: heisenbug)
+  stays (no source names it): - Commodore serial bus port | Commodore serial port (suggested: heisenbug)
+  stays (no source names it): - ADB (suggested: leak)
+  stays (no source names it): - 2.5 mm TRS (suggested: race)
+  stays (no source names it): - LC connector (suggested: leak)
+  stays (no source names it): - SC connector (suggested: leak)
+  stays (no source names it): - ST connector (suggested: leak)
+  stays (no source names it): - Mini SAS (suggested: race)
+  stays (no source names it): - HD-68 (suggested: heisenbug)
+  stays (no source names it): - IEC C14 (suggested: race)
+  stays (no source names it): - Edison plug (suggested: heisenbug)
+  stays (no source names it): - NEMA 5-15 (suggested: leak)
+  stays (no source names it): - Schuko (suggested: leak)
+  stays (no source names it): - ATX 24-pin (suggested: leak)
+  stays (no source names it): - MagSafe (suggested: npe)
+  stays (no source names it): - Micro-USB (suggested: off-by-one)
+  stays (no source names it): - USB Type-B (suggested: leak)
+  stays (no source names it): - USB Micro-A (suggested: race)
+  stays (no source names it): - Dock connector (suggested: race)
+  new answers need the names stages (links, search): Amphenol connector, Banana connector, CCJ connector, D-Terminal, DB-25, DD-50, DIN 41612, DIN-5, Data link connector, EAD socket, Edge connector, HDCI, Micro HDMI, Mini-TOSLINK, Mini-USB, PL-259, Pmod Interface, RJ-11, RJ-12, RJ-48, UEXT
+21 lines promoted
+
+== pipeline computer-port (from recall): scripts/bank/pipeline.py computer-port --from recall
+[computer-port] plan: done (skipped)
+[computer-port] harvest: done (skipped)
+[computer-port] filter: done (skipped)
+[computer-port] compare: done (skipped)
+[computer-port] escalate: done (skipped)
+[computer-port] merge: done (skipped)
+[computer-port] aliases: done (skipped)
+[computer-port] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 43/64 real probe answers playable (67%); 21 Inbox-only, 0 added to the Inbox; misses: Mini HDMI, Centronics, GPIB connector, Commodore serial port, ADB, 2.5 mm TRS, LC connector, SC connector, ST connector, Mini SAS, HD-68, IEC C14 ... (design/recall/computer-port-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

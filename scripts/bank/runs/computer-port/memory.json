@@ -1,0 +1,701 @@
+{
+ "subkinds": [
+  {
+   "name": "video and display",
+   "answers": [
+    {
+     "name": "HDMI",
+     "aliases": [
+      "High-Definition Multimedia Interface",
+      "HDMI port"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DisplayPort",
+     "aliases": [
+      "DP",
+      "Display Port"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "VGA",
+     "aliases": [
+      "DE-15",
+      "D-Sub 15",
+      "Video Graphics Array"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DVI",
+     "aliases": [
+      "Digital Visual Interface",
+      "DVI-D",
+      "DVI-I"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SCART",
+     "aliases": [
+      "Peritel",
+      "EUROCONNECTOR",
+      "SCART plug"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "S-Video",
+     "aliases": [
+      "Super-Video",
+      "S Video",
+      "mini-DIN 4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mini DisplayPort",
+     "aliases": [
+      "mDP",
+      "Mini DP",
+      "Mini Display Port"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Micro HDMI",
+     "aliases": [
+      "HDMI Type D",
+      "Type-D HDMI",
+      "micro-HDMI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mini HDMI",
+     "aliases": [
+      "HDMI Type C",
+      "Type-C HDMI",
+      "mini-HDMI"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audiovisual connectors",
+     "why": "lists A/V and display connector families"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer connectors",
+     "why": "covers computer video ports"
+    }
+   ]
+  },
+  {
+   "name": "serial and parallel",
+   "answers": [
+    {
+     "name": "DE-9",
+     "aliases": [
+      "DB-9",
+      "DB9",
+      "D-Sub 9",
+      "RS-232 port"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DB-25",
+     "aliases": [
+      "DB25",
+      "D-Sub 25",
+      "DB-25 parallel",
+      "LPT port"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Centronics",
+     "aliases": [
+      "Centronics connector",
+      "Amphenol 36",
+      "parallel printer port"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DE-37",
+     "aliases": [
+      "DB-37",
+      "D-Sub 37",
+      "37-pin D-sub"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GPIB connector",
+     "aliases": [
+      "IEEE-488 connector",
+      "HP-IB connector",
+      "GPIB port"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Commodore serial port",
+     "aliases": [
+      "Commodore IEC port",
+      "Commodore serial bus",
+      "IEC serial port"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer connectors",
+     "why": "covers serial and parallel port connectors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electrical connectors",
+     "why": "covers D-subminiature and related families"
+    }
+   ]
+  },
+  {
+   "name": "legacy input",
+   "answers": [
+    {
+     "name": "PS/2",
+     "aliases": [
+      "PS2",
+      "PS/2 port",
+      "mini-DIN 6"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ADB",
+     "aliases": [
+      "Apple Desktop Bus",
+      "Apple ADB port",
+      "ADB port"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DIN-5",
+     "aliases": [
+      "DIN 5",
+      "5-pin DIN",
+      "MIDI DIN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mini-DIN",
+     "aliases": [
+      "Mini DIN",
+      "miniDIN",
+      "mini-DIN connector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Game port",
+     "aliases": [
+      "DA-15",
+      "Gameport",
+      "joystick port"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Atari joystick port",
+     "aliases": [
+      "Atari DE-9",
+      "Atari 9-pin joystick",
+      "Atari joystick connector"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer connectors",
+     "why": "covers keyboard, mouse and joystick connectors"
+    }
+   ]
+  },
+  {
+   "name": "audio and optical",
+   "answers": [
+    {
+     "name": "3.5 mm jack",
+     "aliases": [
+      "3.5mm jack",
+      "headphone jack",
+      "TRS jack",
+      "audio jack"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RCA",
+     "aliases": [
+      "phono connector",
+      "cinch connector",
+      "RCA jack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TOSLINK",
+     "aliases": [
+      "optical audio",
+      "S/PDIF optical",
+      "Toshiba Link"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "XLR",
+     "aliases": [
+      "XLR3",
+      "Cannon connector",
+      "XLR plug"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mini-TOSLINK",
+     "aliases": [
+      "mini optical",
+      "Minijack optical",
+      "TOSLINK mini"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "2.5 mm TRS",
+     "aliases": [
+      "2.5mm jack",
+      "subminiature TRS",
+      "2.5 mm jack"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audiovisual connectors",
+     "why": "covers audio jacks and optical connectors"
+    }
+   ]
+  },
+  {
+   "name": "network and telecom",
+   "answers": [
+    {
+     "name": "RJ-45",
+     "aliases": [
+      "RJ45",
+      "8P8C",
+      "8P8C modular"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RJ-11",
+     "aliases": [
+      "RJ11",
+      "6P4C",
+      "telephone jack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AUI",
+     "aliases": [
+      "Attachment Unit Interface",
+      "DIX connector",
+      "15-pin AUI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BNC",
+     "aliases": [
+      "Bayonet Neill-Concelman",
+      "British Naval Connector",
+      "BNC connector"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "F-type",
+     "aliases": [
+      "F connector",
+      "F-type coaxial",
+      "F-connector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RJ-12",
+     "aliases": [
+      "RJ12",
+      "6P6C",
+      "RJ-12 modular"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RJ-48",
+     "aliases": [
+      "RJ48",
+      "8P8C T1 jack",
+      "RJ-48C"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LC connector",
+     "aliases": [
+      "Lucent connector",
+      "LC fiber",
+      "LC fibre"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SC connector",
+     "aliases": [
+      "Subscriber Connector",
+      "SC fiber",
+      "SC fibre"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ST connector",
+     "aliases": [
+      "Straight Tip",
+      "ST fiber",
+      "ST fibre"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "N-type connector",
+     "aliases": [
+      "N connector",
+      "Type N",
+      "N-type coaxial"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PL-259",
+     "aliases": [
+      "UHF connector",
+      "PL259",
+      "SO-239"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electrical connectors",
+     "why": "covers modular, fibre and coaxial connectors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:RF connectors",
+     "why": "covers coaxial RF connector families"
+    }
+   ]
+  },
+  {
+   "name": "storage",
+   "answers": [
+    {
+     "name": "SATA",
+     "aliases": [
+      "Serial ATA",
+      "SATA port",
+      "SATA connector"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "eSATA",
+     "aliases": [
+      "External SATA",
+      "eSATA port",
+      "ext SATA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "40-pin IDE",
+     "aliases": [
+      "IDE ribbon",
+      "ATA 40-pin",
+      "PATA connector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SCSI 50-pin",
+     "aliases": [
+      "SCSI-2 50-pin",
+      "Centronics 50",
+      "SCSI connector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mini SAS",
+     "aliases": [
+      "SFF-8087",
+      "Mini-SAS",
+      "miniSAS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HD-68",
+     "aliases": [
+      "HD68",
+      "SCSI-3 wide",
+      "68-pin HD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DD-50",
+     "aliases": [
+      "DD50",
+      "50-pin SCSI DD",
+      "SCSI DD-50"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer connectors",
+     "why": "covers drive and storage interface connectors"
+    }
+   ]
+  },
+  {
+   "name": "power",
+   "answers": [
+    {
+     "name": "IEC C13",
+     "aliases": [
+      "IEC 60320 C13",
+      "C13 socket",
+      "kettle lead socket"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IEC C14",
+     "aliases": [
+      "IEC 60320 C14",
+      "C14 inlet",
+      "C14 plug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Barrel jack",
+     "aliases": [
+      "DC barrel jack",
+      "power jack",
+      "barrel connector"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Molex",
+     "aliases": [
+      "Molex connector",
+      "Molex 4-pin",
+      "Molex power"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Edison plug",
+     "aliases": [
+      "NEMA 1-15",
+      "Edison mains plug",
+      "two-pin mains plug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NEMA 5-15",
+     "aliases": [
+      "NEMA 5-15 plug",
+      "NEMA 5-15R",
+      "US mains plug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Schuko",
+     "aliases": [
+      "CEE 7/4",
+      "Schuko plug",
+      "Type F plug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ATX 24-pin",
+     "aliases": [
+      "ATX power connector",
+      "24-pin ATX",
+      "ATX motherboard power"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MagSafe",
+     "aliases": [
+      "MagSafe 1",
+      "Apple MagSafe",
+      "MagSafe connector"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electrical connectors",
+     "why": "covers mains and DC power connector families"
+    }
+   ]
+  },
+  {
+   "name": "universal and proprietary",
+   "answers": [
+    {
+     "name": "USB-A",
+     "aliases": [
+      "USB Type-A",
+      "USB A",
+      "USB"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "USB-C",
+     "aliases": [
+      "USB Type-C",
+      "USB C",
+      "USB-C port"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Lightning",
+     "aliases": [
+      "Apple Lightning",
+      "Lightning connector",
+      "Lightning port"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Thunderbolt",
+     "aliases": [
+      "Thunderbolt 3",
+      "Thunderbolt port",
+      "TB3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FireWire",
+     "aliases": [
+      "IEEE 1394",
+      "FireWire 400",
+      "i.LINK"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Micro-USB",
+     "aliases": [
+      "micro USB",
+      "USB Micro-B",
+      "Micro USB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mini-USB",
+     "aliases": [
+      "mini USB",
+      "USB Mini-B",
+      "Mini USB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "USB Type-B",
+     "aliases": [
+      "USB-B",
+      "USB B",
+      "Type-B USB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "USB Micro-A",
+     "aliases": [
+      "micro-A",
+      "USB Micro A",
+      "Micro-A USB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dock connector",
+     "aliases": [
+      "Apple 30-pin dock",
+      "30-pin dock",
+      "iPod dock connector"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer connectors",
+     "why": "covers USB, Apple and FireWire connector families"
+    }
+   ]
+  }
+ ]
+}

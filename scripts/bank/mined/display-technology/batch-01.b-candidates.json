@@ -1,0 +1,72 @@
+{
+ "display-technology": [
+  {
+   "name": "LCD",
+   "aliases": [
+    "liquid crystal display"
+   ],
+   "judge": "off-by-one",
+   "evidence": "7  lcd display (kernel (head nouns: display, panel, tube))"
+  },
+  {
+   "name": "CRT",
+   "aliases": [
+    "cathode ray tube"
+   ],
+   "judge": "off-by-one",
+   "evidence": "3  cathode ray tube (kernel (head nouns: display, panel, tube))"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "VFD",
+   "aliases": [
+    "vacuum fluorescent display"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "electrowetting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Gyricon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SED",
+   "aliases": [
+    "surface-conduction electron-emitter display"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Tektronix storage tube",
+   "aliases": [
+    "storage tube"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Nixie tube",
+  "VFD",
+  "electrowetting"
+ ],
+ "bitflip_candidates": [
+  "Gyricon",
+  "SED",
+  "Tektronix storage tube"
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "Sonique": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Windows audio/video player; listed in Wikipedia media player categories."
+ },
+ "Amarok": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Desktop audio player; in Repology sound/players lists and Wikipedia. Matches the npe example."
+ },
+ "foobar2000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Desktop audio player; in Wikipedia media player categories. Matches the off-by-one example."
+ },
+ "Clapper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GNOME video player; in Repology media-video. Heisenbug is plausible for a niche player."
+ },
+ "GOM Player": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Desktop video player; in Repology media-sound and Wikipedia media player categories."
+ },
+ "xmms2": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A client-server music daemon like MPD, which the scope excludes as a playback server rather than the player application."
+ },
+ "Gramophone": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Local media player in Repology fdroid. Heisenbug is plausible for an Android-niche player."
+ },
+ "Groove Music": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows music player; in Wikipedia media player categories. Race fits."
+ },
+ "Musicmatch Jukebox": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Windows audio player; in Wikipedia media player categories. Race fits."
+ },
+ "Cog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "macOS audio player; in Wikipedia media player categories. Race fits."
+ },
+ "Banshee": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Desktop audio player that exists per Wikipedia. Scope lists it as a leak example, not an npe."
+ },
+ "Rhythmbox": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GNOME audio player; in Repology and Wikipedia. Matches the leak example."
+ },
+ "Qmmp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Qt audio player; in Repology media-sound and opensuse multimedia lists. Race fits."
+ },
+ "gst123": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Command-line player; in Repology media-sound and opensuse lists. Heisenbug fits a terminal player."
+ },
+ "Elmedia Player": {
+  "member": true,
+  "tier_ok": true,
+  "why": "macOS video player; in Wikipedia media player categories. Race fits."
+ },
+ "LiViD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux video player; in Wikipedia media player categories. Heisenbug fits a niche player."
+ },
+ "AIMP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows audio player; in Wikipedia media player categories. Race fits."
+ },
+ "SoundApp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Mac audio player; in Wikipedia media player categories. Race fits."
+ },
+ "Stremio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Video player/media center app; in Repology media-video and Wikipedia media player categories. Race fits."
+ },
+ "PowerDVD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows DVD/video player; in Wikipedia media player categories. Race fits."
+ }
+}

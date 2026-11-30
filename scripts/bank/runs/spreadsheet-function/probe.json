@@ -1,0 +1,660 @@
+[
+ {
+  "name": "SUM",
+  "aliases": [
+   "sum"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "common"
+ },
+ {
+  "name": "AVERAGE",
+  "aliases": [
+   "average"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "common"
+ },
+ {
+  "name": "ROUND",
+  "aliases": [
+   "round"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "common"
+ },
+ {
+  "name": "MAX",
+  "aliases": [
+   "max"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "common"
+ },
+ {
+  "name": "SUMPRODUCT",
+  "aliases": [
+   "sumproduct"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "common"
+ },
+ {
+  "name": "COUNTIF",
+  "aliases": [
+   "countif"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "common"
+ },
+ {
+  "name": "STDEV.S",
+  "aliases": [
+   "STDEV",
+   "stdev.s"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "mid"
+ },
+ {
+  "name": "MEDIAN",
+  "aliases": [
+   "median"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "mid"
+ },
+ {
+  "name": "PERCENTILE.INC",
+  "aliases": [
+   "PERCENTILE",
+   "percentile.inc"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "mid"
+ },
+ {
+  "name": "CEILING.MATH",
+  "aliases": [
+   "ceiling.math"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "mid"
+ },
+ {
+  "name": "LINEST",
+  "aliases": [
+   "linest"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "deep"
+ },
+ {
+  "name": "MDETERM",
+  "aliases": [
+   "mdeterm"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "deep"
+ },
+ {
+  "name": "FORECAST",
+  "aliases": [
+   "forecast"
+  ],
+  "sub_kind": "math and statistics",
+  "depth": "deep"
+ },
+ {
+  "name": "VLOOKUP",
+  "aliases": [
+   "vlookup"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "common"
+ },
+ {
+  "name": "HLOOKUP",
+  "aliases": [
+   "hlookup"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "common"
+ },
+ {
+  "name": "INDEX",
+  "aliases": [
+   "index"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "common"
+ },
+ {
+  "name": "MATCH",
+  "aliases": [
+   "match"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "common"
+ },
+ {
+  "name": "XLOOKUP",
+  "aliases": [
+   "xlookup"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "common"
+ },
+ {
+  "name": "OFFSET",
+  "aliases": [
+   "offset"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "mid"
+ },
+ {
+  "name": "INDIRECT",
+  "aliases": [
+   "indirect"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "mid"
+ },
+ {
+  "name": "XMATCH",
+  "aliases": [
+   "xmatch"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "mid"
+ },
+ {
+  "name": "LOOKUP",
+  "aliases": [
+   "lookup"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "mid"
+ },
+ {
+  "name": "AREAS",
+  "aliases": [
+   "areas"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "deep"
+ },
+ {
+  "name": "CHOOSECOLS",
+  "aliases": [
+   "choosecols"
+  ],
+  "sub_kind": "lookup and reference",
+  "depth": "deep"
+ },
+ {
+  "name": "LEFT",
+  "aliases": [
+   "left"
+  ],
+  "sub_kind": "text",
+  "depth": "common"
+ },
+ {
+  "name": "CONCATENATE",
+  "aliases": [
+   "concatenate"
+  ],
+  "sub_kind": "text",
+  "depth": "common"
+ },
+ {
+  "name": "CONCAT",
+  "aliases": [
+   "concat"
+  ],
+  "sub_kind": "text",
+  "depth": "common"
+ },
+ {
+  "name": "TEXTJOIN",
+  "aliases": [
+   "textjoin"
+  ],
+  "sub_kind": "text",
+  "depth": "common"
+ },
+ {
+  "name": "TRIM",
+  "aliases": [
+   "trim"
+  ],
+  "sub_kind": "text",
+  "depth": "common"
+ },
+ {
+  "name": "SUBSTITUTE",
+  "aliases": [
+   "substitute"
+  ],
+  "sub_kind": "text",
+  "depth": "mid"
+ },
+ {
+  "name": "REGEXEXTRACT",
+  "aliases": [
+   "regexextract"
+  ],
+  "sub_kind": "text",
+  "depth": "mid"
+ },
+ {
+  "name": "PROPER",
+  "aliases": [
+   "proper"
+  ],
+  "sub_kind": "text",
+  "depth": "mid"
+ },
+ {
+  "name": "EXACT",
+  "aliases": [
+   "exact"
+  ],
+  "sub_kind": "text",
+  "depth": "deep"
+ },
+ {
+  "name": "REGEXREPLACE",
+  "aliases": [
+   "regexreplace"
+  ],
+  "sub_kind": "text",
+  "depth": "deep"
+ },
+ {
+  "name": "UNICHAR",
+  "aliases": [
+   "unichar"
+  ],
+  "sub_kind": "text",
+  "depth": "deep"
+ },
+ {
+  "name": "ENCODEURL",
+  "aliases": [
+   "encodeurl"
+  ],
+  "sub_kind": "text",
+  "depth": "deep"
+ },
+ {
+  "name": "TODAY",
+  "aliases": [
+   "today"
+  ],
+  "sub_kind": "date and time",
+  "depth": "common"
+ },
+ {
+  "name": "DATE",
+  "aliases": [
+   "date"
+  ],
+  "sub_kind": "date and time",
+  "depth": "common"
+ },
+ {
+  "name": "DATEDIF",
+  "aliases": [
+   "datedif"
+  ],
+  "sub_kind": "date and time",
+  "depth": "common"
+ },
+ {
+  "name": "EDATE",
+  "aliases": [
+   "edate"
+  ],
+  "sub_kind": "date and time",
+  "depth": "common"
+ },
+ {
+  "name": "NETWORKDAYS",
+  "aliases": [
+   "networkdays"
+  ],
+  "sub_kind": "date and time",
+  "depth": "mid"
+ },
+ {
+  "name": "ISOWEEKNUM",
+  "aliases": [
+   "isoweeknum"
+  ],
+  "sub_kind": "date and time",
+  "depth": "mid"
+ },
+ {
+  "name": "WORKDAY.INTL",
+  "aliases": [
+   "workday.intl"
+  ],
+  "sub_kind": "date and time",
+  "depth": "deep"
+ },
+ {
+  "name": "YEARFRAC",
+  "aliases": [
+   "yearfrac"
+  ],
+  "sub_kind": "date and time",
+  "depth": "deep"
+ },
+ {
+  "name": "DAYS360",
+  "aliases": [
+   "days360"
+  ],
+  "sub_kind": "date and time",
+  "depth": "deep"
+ },
+ {
+  "name": "IF",
+  "aliases": [
+   "if"
+  ],
+  "sub_kind": "logical and information",
+  "depth": "common"
+ },
+ {
+  "name": "IFERROR",
+  "aliases": [
+   "iferror"
+  ],
+  "sub_kind": "logical and information",
+  "depth": "common"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "and"
+  ],
+  "sub_kind": "logical and information",
+  "depth": "common"
+ },
+ {
+  "name": "OR",
+  "aliases": [
+   "or"
+  ],
+  "sub_kind": "logical and information",
+  "depth": "common"
+ },
+ {
+  "name": "ISBLANK",
+  "aliases": [
+   "isblank"
+  ],
+  "sub_kind": "logical and information",
+  "depth": "common"
+ },
+ {
+  "name": "ISNUMBER",
+  "aliases": [
+   "isnumber"
+  ],
+  "sub_kind": "logical and information",
+  "depth": "mid"
+ },
+ {
+  "name": "IFNA",
+  "aliases": [
+   "ifna"
+  ],
+  "sub_kind": "logical and information",
+  "depth": "mid"
+ },
+ {
+  "name": "ISREF",
+  "aliases": [
+   "isref"
+  ],
+  "sub_kind": "logical and information",
+  "depth": "deep"
+ },
+ {
+  "name": "ISFORMULA",
+  "aliases": [
+   "isformula"
+  ],
+  "sub_kind": "logical and information",
+  "depth": "deep"
+ },
+ {
+  "name": "PMT",
+  "aliases": [
+   "pmt"
+  ],
+  "sub_kind": "financial",
+  "depth": "common"
+ },
+ {
+  "name": "NPV",
+  "aliases": [
+   "npv"
+  ],
+  "sub_kind": "financial",
+  "depth": "mid"
+ },
+ {
+  "name": "RATE",
+  "aliases": [
+   "rate"
+  ],
+  "sub_kind": "financial",
+  "depth": "mid"
+ },
+ {
+  "name": "XIRR",
+  "aliases": [
+   "xirr"
+  ],
+  "sub_kind": "financial",
+  "depth": "deep"
+ },
+ {
+  "name": "XNPV",
+  "aliases": [
+   "xnpv"
+  ],
+  "sub_kind": "financial",
+  "depth": "deep"
+ },
+ {
+  "name": "MIRR",
+  "aliases": [
+   "mirr"
+  ],
+  "sub_kind": "financial",
+  "depth": "deep"
+ },
+ {
+  "name": "DEC2HEX",
+  "aliases": [
+   "dec2hex"
+  ],
+  "sub_kind": "engineering",
+  "depth": "mid"
+ },
+ {
+  "name": "HEX2DEC",
+  "aliases": [
+   "hex2dec"
+  ],
+  "sub_kind": "engineering",
+  "depth": "mid"
+ },
+ {
+  "name": "BESSELJ",
+  "aliases": [
+   "besselj"
+  ],
+  "sub_kind": "engineering",
+  "depth": "deep"
+ },
+ {
+  "name": "IMPRODUCT",
+  "aliases": [
+   "improduct"
+  ],
+  "sub_kind": "engineering",
+  "depth": "deep"
+ },
+ {
+  "name": "COMPLEX",
+  "aliases": [
+   "complex"
+  ],
+  "sub_kind": "engineering",
+  "depth": "deep"
+ },
+ {
+  "name": "DSUM",
+  "aliases": [
+   "dsum"
+  ],
+  "sub_kind": "database",
+  "depth": "mid"
+ },
+ {
+  "name": "DCOUNT",
+  "aliases": [
+   "dcount"
+  ],
+  "sub_kind": "database",
+  "depth": "mid"
+ },
+ {
+  "name": "DGET",
+  "aliases": [
+   "dget"
+  ],
+  "sub_kind": "database",
+  "depth": "deep"
+ },
+ {
+  "name": "DPRODUCT",
+  "aliases": [
+   "dproduct"
+  ],
+  "sub_kind": "database",
+  "depth": "deep"
+ },
+ {
+  "name": "FILTER",
+  "aliases": [
+   "filter"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "common"
+ },
+ {
+  "name": "UNIQUE",
+  "aliases": [
+   "unique"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "common"
+ },
+ {
+  "name": "SORT",
+  "aliases": [
+   "sort"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "common"
+ },
+ {
+  "name": "SEQUENCE",
+  "aliases": [
+   "sequence"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "common"
+ },
+ {
+  "name": "LET",
+  "aliases": [
+   "let"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "mid"
+ },
+ {
+  "name": "RANDARRAY",
+  "aliases": [
+   "randarray"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "mid"
+ },
+ {
+  "name": "IMPORTRANGE",
+  "aliases": [
+   "importrange"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "mid"
+ },
+ {
+  "name": "SCAN",
+  "aliases": [
+   "scan"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "deep"
+ },
+ {
+  "name": "REDUCE",
+  "aliases": [
+   "reduce"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "deep"
+ },
+ {
+  "name": "MAP",
+  "aliases": [
+   "map"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "deep"
+ },
+ {
+  "name": "GROUPBY",
+  "aliases": [
+   "groupby"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "deep"
+ },
+ {
+  "name": "LAMBDA",
+  "aliases": [
+   "lambda"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "deep"
+ },
+ {
+  "name": "GOOGLEFINANCE",
+  "aliases": [
+   "googlefinance"
+  ],
+  "sub_kind": "dynamic arrays, lambdas and web data",
+  "depth": "deep"
+ }
+]

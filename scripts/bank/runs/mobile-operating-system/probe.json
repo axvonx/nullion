@@ -1,0 +1,465 @@
+[
+ {
+  "name": "iOS",
+  "aliases": [
+   "Apple iOS",
+   "IOS"
+  ],
+  "sub_kind": "Apple",
+  "depth": "common"
+ },
+ {
+  "name": "iPadOS",
+  "aliases": [
+   "iPad OS"
+  ],
+  "sub_kind": "Apple",
+  "depth": "common"
+ },
+ {
+  "name": "iPhone OS",
+  "aliases": [
+   "iPhoneOS",
+   "original iPhone OS"
+  ],
+  "sub_kind": "Apple",
+  "depth": "common"
+ },
+ {
+  "name": "Symbian",
+  "aliases": [
+   "Symbian OS",
+   "SymbianOS"
+  ],
+  "sub_kind": "Symbian and EPOC",
+  "depth": "common"
+ },
+ {
+  "name": "EPOC",
+  "aliases": [
+   "EPOC32",
+   "EPOC OS"
+  ],
+  "sub_kind": "Symbian and EPOC",
+  "depth": "deep"
+ },
+ {
+  "name": "Series 40",
+  "aliases": [
+   "S40",
+   "Nokia Series 40"
+  ],
+  "sub_kind": "Symbian and EPOC",
+  "depth": "mid"
+ },
+ {
+  "name": "Palm OS",
+  "aliases": [
+   "PalmOS",
+   "Palm Pilot OS"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "common"
+ },
+ {
+  "name": "Newton OS",
+  "aliases": [
+   "Newton",
+   "Apple Newton OS"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "mid"
+ },
+ {
+  "name": "GEOS",
+  "aliases": [
+   "GeoWorks",
+   "GEOS OS"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "mid"
+ },
+ {
+  "name": "BlackBerry OS",
+  "aliases": [
+   "Blackberry OS",
+   "BB OS"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "common"
+ },
+ {
+  "name": "BlackBerry 10",
+  "aliases": [
+   "BB10",
+   "BlackBerry10"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "mid"
+ },
+ {
+  "name": "BlackBerry Tablet OS",
+  "aliases": [
+   "PlayBook OS",
+   "BB Tablet OS"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "mid"
+ },
+ {
+  "name": "Magic Cap",
+  "aliases": [
+   "MagicCap",
+   "Magic Cap OS"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "deep"
+ },
+ {
+  "name": "PenPoint OS",
+  "aliases": [
+   "PenPoint",
+   "GO PenPoint"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "deep"
+ },
+ {
+  "name": "Hiptop OS",
+  "aliases": [
+   "Hiptop",
+   "Sidekick OS"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "deep"
+ },
+ {
+  "name": "Familiar Linux",
+  "aliases": [
+   "Familiar",
+   "Familiar Linux distribution"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenZaurus",
+  "aliases": [
+   "Zaurus Linux",
+   "OpenZaurus OS"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "deep"
+ },
+ {
+  "name": "Qtopia",
+  "aliases": [
+   "Qt Extended",
+   "Qtopia OS"
+  ],
+  "sub_kind": "PDA and handheld",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Phone",
+  "aliases": [
+   "WP7",
+   "Windows Phone 8"
+  ],
+  "sub_kind": "Microsoft mobile",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Mobile",
+  "aliases": [
+   "WinMo",
+   "Windows Mobile 6.5"
+  ],
+  "sub_kind": "Microsoft mobile",
+  "depth": "common"
+ },
+ {
+  "name": "Windows CE",
+  "aliases": [
+   "WinCE",
+   "Windows Embedded CE"
+  ],
+  "sub_kind": "Microsoft mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows 10 Mobile",
+  "aliases": [
+   "Win10 Mobile",
+   "WM10"
+  ],
+  "sub_kind": "Microsoft mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Embedded Handheld",
+  "aliases": [
+   "WEH",
+   "Windows Embedded Handheld 6.5"
+  ],
+  "sub_kind": "Microsoft mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "Android",
+  "aliases": [
+   "Google Android",
+   "Android OS"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "common"
+ },
+ {
+  "name": "Sailfish OS",
+  "aliases": [
+   "SailfishOS",
+   "Sailfish"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "common"
+ },
+ {
+  "name": "Tizen",
+  "aliases": [
+   "Samsung Tizen",
+   "Tizen OS"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "common"
+ },
+ {
+  "name": "Ubuntu Touch",
+  "aliases": [
+   "Ubuntu Phone",
+   "UBports"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Plasma Mobile",
+  "aliases": [
+   "KDE Plasma Mobile",
+   "Plasma Phone"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Mer",
+  "aliases": [
+   "Mer Project",
+   "Mer OS"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "deep"
+ },
+ {
+  "name": "MeeGo",
+  "aliases": [
+   "Meego",
+   "Nokia MeeGo"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Maemo",
+  "aliases": [
+   "Maemo OS",
+   "Nokia Maemo"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "LineageOS",
+  "aliases": [
+   "Lineage OS",
+   "LOS"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Cyanogen OS",
+  "aliases": [
+   "CyanogenMod",
+   "Cyanogen"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Replicant",
+  "aliases": [
+   "Replicant OS"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "deep"
+ },
+ {
+  "name": "postmarketOS",
+  "aliases": [
+   "postmarket OS",
+   "pmOS"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Mobian",
+  "aliases": [
+   "Mobian OS"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Droidian",
+  "aliases": [
+   "Droidian OS"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Nemo Mobile",
+  "aliases": [
+   "NemoMobile",
+   "Nemo"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenMoko",
+  "aliases": [
+   "Openmoko Linux",
+   "FreeRunner OS"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Moblin",
+  "aliases": [
+   "Mobile Linux Moblin",
+   "Moblin Linux"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "LiMo",
+  "aliases": [
+   "LiMo OS",
+   "Linux Mobile"
+  ],
+  "sub_kind": "Linux-based phone systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Firefox OS",
+  "aliases": [
+   "FirefoxOS",
+   "Boot to Gecko"
+  ],
+  "sub_kind": "Web-runtime systems",
+  "depth": "common"
+ },
+ {
+  "name": "KaiOS",
+  "aliases": [
+   "Kai OS"
+  ],
+  "sub_kind": "Web-runtime systems",
+  "depth": "common"
+ },
+ {
+  "name": "webOS",
+  "aliases": [
+   "WebOS",
+   "HP webOS"
+  ],
+  "sub_kind": "Web-runtime systems",
+  "depth": "common"
+ },
+ {
+  "name": "LuneOS",
+  "aliases": [
+   "Lune OS",
+   "LuneOS Linux"
+  ],
+  "sub_kind": "Web-runtime systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Open webOS",
+  "aliases": [
+   "OpenWebOS",
+   "Open webOS Project"
+  ],
+  "sub_kind": "Web-runtime systems",
+  "depth": "deep"
+ },
+ {
+  "name": "HarmonyOS",
+  "aliases": [
+   "Huawei HarmonyOS",
+   "Harmony OS"
+  ],
+  "sub_kind": "Other vendor systems",
+  "depth": "common"
+ },
+ {
+  "name": "Bada",
+  "aliases": [
+   "Samsung Bada",
+   "Bada OS"
+  ],
+  "sub_kind": "Other vendor systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Fire OS",
+  "aliases": [
+   "FireOS",
+   "Amazon Fire OS"
+  ],
+  "sub_kind": "Other vendor systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Fuchsia",
+  "aliases": [
+   "Google Fuchsia",
+   "Fuchsia OS"
+  ],
+  "sub_kind": "Other vendor systems",
+  "depth": "deep"
+ },
+ {
+  "name": "BREW",
+  "aliases": [
+   "Qualcomm BREW",
+   "Binary Runtime for Wireless"
+  ],
+  "sub_kind": "Other vendor systems",
+  "depth": "deep"
+ },
+ {
+  "name": "YunOS",
+  "aliases": [
+   "Yun OS",
+   "AliOS"
+  ],
+  "sub_kind": "Other vendor systems",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "name": "Deluge",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "IPFS",
+  "aliases": [
+   "InterPlanetary File System"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "aMule",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "GiFT",
+  "aliases": [
+   "GIFT Internet File Transfer"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Phex",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "StealthNet",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ZeroNet",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Scour",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Foxy",
+  "aliases": [
+   "Foxy (P2P)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Popcorn Time",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Winny",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "eMule",
+  "aliases": [
+   "eMule client"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "WASTE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BitTorrent",
+  "aliases": [
+   "BT protocol",
+   "Bram Cohen BitTorrent"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "BearShare",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Transmission",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EiskaltDC++",
+  "aliases": [
+   "EiskaltDCPP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ktorrent",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Morpheus",
+  "aliases": [
+   "Morpheus client",
+   "Morpheus P2P"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Gnutella",
+  "aliases": [
+   "Gnutella network",
+   "Gnutella protocol"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

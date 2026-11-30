@@ -1,0 +1,53 @@
+{
+ "heads": [
+  "floppy disk",
+  "optical disc",
+  "magneto-optical disk",
+  "CD-ROM",
+  "DVD"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Optical discs",
+  "Category:Optical computer storage media",
+  "Category:Floppy disk computer storage",
+  "Category:Floppy disk drives",
+  "Category:Optical disc authoring"
+ ],
+ "covers": {
+  "Optical discs": [
+   "Category:Optical discs",
+   "Category:Optical computer storage media",
+   "Category:Optical disc authoring",
+   "kernel",
+   "src/linux"
+  ],
+  "Magneto-optical discs": [
+   "Category:Optical computer storage media",
+   "kernel",
+   "src/linux"
+  ],
+  "Floppy disks": [
+   "Category:Floppy disk computer storage",
+   "Category:Floppy disk drives",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Removable cartridge disks": [
+   "Category:Optical computer storage media",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ]
+ },
+ "context": [
+  "disc",
+  "disk",
+  "floppy"
+ ]
+}

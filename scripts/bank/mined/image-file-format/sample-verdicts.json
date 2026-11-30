@@ -1,0 +1,102 @@
+{
+ "JPEG 2000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Raster image format; ImageMagick coder jp2 and Wikipedia category/article confirm it. JP2 is its abbreviation."
+ },
+ "Ultra HDR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Google's JPEG-based HDR image format; listed in the Wikipedia computer file formats category with its own article."
+ },
+ "FLIF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Free Lossless Image Format; ImageMagick flif coder and Wikipedia article confirm it. The expansion is a plain alias."
+ },
+ "JPEG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core raster format; ImageMagick jpeg coder and Wikipedia article confirm it. Off-by-one tier matches the scope examples."
+ },
+ "GIF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core raster format; ImageMagick gif coder and Wikipedia article confirm it. Off-by-one tier matches the scope examples."
+ },
+ "OpenEXR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "High-dynamic-range raster format; ImageMagick exr coder and Wikipedia article confirm it. EXR is its abbreviation."
+ },
+ "ICNS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple icon image format; Wikipedia category lists 'Apple Icon Image format' and ICNS is its standard abbreviation."
+ },
+ "VIFF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Visualization Image File Format; ImageMagick viff coder and Wikipedia disambiguation page confirm it."
+ },
+ "BPG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Better Portable Graphics image format; Wikipedia category lists it and the BPG disambiguation page names it."
+ },
+ "JPEG XT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ISO backward-compatible extension of JPEG; Wikipedia category and article confirm it."
+ },
+ "Sixel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bitmap image format for terminals; ImageMagick sixel coder and Wikipedia article confirm it."
+ },
+ "TGA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Truevision TGA raster format; ImageMagick tga coder and disambiguation page confirm it. Leak tier matches the scope examples."
+ },
+ "EMF": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Enhanced Metafile vector format; ImageMagick emf coder confirms it. The scope spec lists EMF as a race-tier example, not heisenbug."
+ },
+ "AVS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AVS image format from the AVS visualization system; ImageMagick avs coder and disambiguation page confirm it."
+ },
+ "JBIG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bilevel image file format from the JBIG group; ImageMagick jbig coder and Wikipedia category/article confirm it."
+ },
+ "JPEG XR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft HD Photo / Windows Media Photo raster format; Wikipedia category and article confirm it. The aliases are vendor names for the same format."
+ },
+ "PBM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Portable Bitmap, a netpbm pixel-map format named in the scope spec's sub-kinds. No source line names it, so the evidence is the scope spec."
+ },
+ "IVUE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Image file format; Wikipedia category lists it and an article exists. Heisenbug tier fits its obscurity."
+ },
+ "SVG": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scalable Vector Graphics; ImageMagick svg coder and Wikipedia confirm it. The scope spec lists SVG as an off-by-one example, not null pointer exception."
+ },
+ "WMF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows Metafile vector format; ImageMagick wmf coder and Wikipedia category confirm it. Leak tier matches the scope examples."
+ }
+}

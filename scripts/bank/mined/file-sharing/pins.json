@@ -1,0 +1,34 @@
+{
+ "bitflip": {
+  "name": "Turtle F2F",
+  "why": "A small, real friend-to-friend sharing program that almost nobody would type, and its existence is easy to verify from its project page and documentation."
+ },
+ "womm": [
+  {
+   "name": "Freenet",
+   "why": "Ian Clarke's 1999 anonymous, censorship-resistant network is a cypherpunk classic that show-offs cite as the original decentralized darknet."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "StegoShare",
+    "why": "A real steganography-based sharing tool that hides files in images, but it is more widely known in security circles than Turtle F2F."
+   },
+   {
+    "name": "Bitblinder",
+    "why": "An obscure real sharing client, though its verifiability and documentation are thinner than Turtle F2F's."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Winny",
+    "why": "The Japanese P2P network became famous through the developer's landmark Japanese copyright case, a story people retell, though it is mostly known within Japan."
+   },
+   {
+    "name": "GNUnet",
+    "why": "A respected GNU anonymous network with a cult following among privacy researchers, but it lacks Freenet's broad retold-story appeal."
+   }
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "id": "web-browser",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:11+00:00",
+   "seconds": 11,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:22+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:22+00:00",
+   "seconds": 2,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:24+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:24+00:00",
+   "seconds": 46,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:10+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:08:10+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:10+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:08:10+00:00",
+   "seconds": 16,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:26+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:08:26+00:00",
+   "seconds": 16,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:42+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:08:42+00:00",
+   "seconds": 35,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:18+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:09:18+00:00",
+   "seconds": 53,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:10:11+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:10:11+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:10:11+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:10:11+00:00",
+   "seconds": 14,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:10:25+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:10:25+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:10:26+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:10:26+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:10:26+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 108, pass B kept 109 of 1039 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "18/18 obvious answers accepted; skipped: Netscape Navigator (its names match 2 different answers)"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "45/52 real probe answers playable (87%); 0 Inbox-only, 7 added to the Inbox; misses: Cyberdog, Edbrowse, Skyfire, Mullvad Browser, DuckDuckGo Browser, Iceweasel, Iridium (design/recall/web-browser-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "114/120 answers have an article (114 found now) (95%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/web-browser.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Erwise; Lynx): the owner confirms or swaps them (reasons and contenders in the report)"
+  },
+  {
+   "stage": "recall",
+   "text": "scripts/bank/obvious-draft/web-browser.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 1039,
+  "summary": "web-browser: 1029 mined lines from 10 sources -> 1 batches in scripts/bank/mined/web-browser"
+ },
+ "filter": [
+  "batch-00.a: 108 kept",
+  "batch-00.b: 109 kept"
+ ],
+ "compare": "web-browser: 93 agreed, 31 disputed (25%) across 1 batches",
+ "escalate": "31 disputes in 1 calls -> 31 kept (2 low-confidence -> Inbox), 0 dropped",
+ "samename": "460 look-alike pairs asked; 0 lines took new aliases, 2 candidates joined",
+ "pins": {
+  "bitflip": "Erwise",
+  "womm": [
+   "Lynx"
+  ]
+ },
+ "merge": "120 tiered answers, 2 in the Inbox",
+ "aliases": "1 categories: 17 entries got aliases, 0 proposals",
+ "obvious_origin": "llm-drafted",
+ "obvious": "web-browser: 12 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Netscape Navigator (its names match 2 different answers)",
+ "sources": "9 listed answers the bank lacks; 11 proposed sources exist (design/source-audit/web-browser.md)",
+ "recall": {
+  "playable": 45,
+  "real": 52,
+  "inbox_only": 0,
+  "added": 7,
+  "not_members": 1,
+  "report": "design/recall/web-browser-probe.md"
+ },
+ "links": "114/120 answers have an article (114 found now)",
+ "search": "web-browser: 120 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/web-browser.md"
+}

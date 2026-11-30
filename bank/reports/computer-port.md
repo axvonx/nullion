@@ -1,0 +1,282 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: port, connector, socket, plug.
+
+## computer-port
+
+77 candidates; 55 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| USB | 242 | 15 | 26 | 1.00 | off-by-one | counts | off-by-one | — |
+| serial port | 139 | 13 | 11 | 1.00 | off-by-one | counts | npe | — |
+| parallel port ⚠ counts said off-by-one | 157 | 10 | 6 | 1.00 | leak | judge (override) | leak | — |
+| HDMI | 50 | 2 | 4 | 0.67 | npe | counts | off-by-one | — |
+| VGA ⚠ counts said leak | 13 | 1 | 4 | 0.55 | off-by-one | judge (override) | off-by-one | — |
+| RCA | 1 | 0 | 6 | 0.43 | off-by-one | judge | off-by-one | — |
+| Modular connector | 0 | 3 | 1 | 0.37 | leak | judge | leak | — |
+| SATA | 25 | 0 | 2 | 0.36 | leak | counts | npe | — |
+| S-Video | 4 | 0 | 3 | 0.35 | leak | judge | leak | — |
+| USB Type-C ⚠ counts said race | 29 | 1 | 0 | 0.25 | off-by-one | judge (override) | off-by-one | — |
+| game port | 15 | 1 | 0 | 0.23 | race | counts | leak | — |
+| SMA connector | 2 | 2 | 0 | 0.23 | leak | judge | leak | — |
+| F connector | 2 | 1 | 0 | 0.16 | leak | judge | leak | — |
+| Attachment Unit Interface | 0 | 0 | 1 | 0.14 | npe | judge | npe | — |
+| N connector | 0 | 0 | 1 | 0.14 | race | judge | race | — |
+| Parallel ATA | 0 | 0 | 1 | 0.14 | leak | judge | leak | — |
+| Edge connector | 0 | 1 | 0 | 0.12 | race | judge | race | — |
+| DVI ⚠ counts said heisenbug | 15 | 0 | 0 | 0.11 | npe | judge (override) | npe | — |
+| DisplayPort ⚠ counts said heisenbug | 13 | 0 | 0 | 0.11 | off-by-one | judge (override) | off-by-one | — |
+| FireWire | 7 | 0 | 0 | 0.08 | leak | judge | leak | — |
+| PS/2 | 4 | 0 | 0 | 0.07 | off-by-one | judge | off-by-one | — |
+| BNC connector | 4 | 0 | 0 | 0.07 | leak | judge | leak | — |
+| Phone connector | 4 | 0 | 0 | 0.07 | npe | judge | npe | — |
+| TOSLINK | 2 | 0 | 0 | 0.04 | npe | judge | npe | — |
+| SCART | 1 | 0 | 0 | 0.03 | npe | judge | npe | — |
+| SCSI connector | 1 | 0 | 0 | 0.03 | leak | judge | leak | — |
+| Mini DisplayPort ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Mini-DVI ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mini-VGA ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| XLR ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| D-subminiature ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| DB13W3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mini-DIN connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DIN connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Molex connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SATA Express ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| U.2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Very-high-density cable interconnect ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TNC connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MCX connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MMCX connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SMB connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SHV connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LEMO ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hirose U.FL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Belling-Lee connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Registered jack ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Speakon connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| EtherCON ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Berg connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amiga video connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Apple Display Connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| XJACK ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Micro ribbon connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| HDI-45 connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MICTOR ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DMS-59 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nokia Pop-Port ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CXP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Concentric twinax connector | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Coaxial power connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Microdot connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mobile High-Definition Link ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Micro-DVI ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| VESA Enhanced Video Connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| VESA Digital Flat Panel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| JST connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DIN 41612 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EAD socket ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Banana connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| D-Terminal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| UEXT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pmod Interface ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Data link connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| HDCI ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CCJ connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amphenol connector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): VGA (counts said leak, now off-by-one), USB Type-C (counts said race, now off-by-one), DisplayPort (counts said heisenbug, now off-by-one), DVI (counts said heisenbug, now npe), parallel port (counts said off-by-one, now leak)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## computer-port
+_Name a computer port or connector_
+
+Works on my machine:
+- [ ] Registered jack
+- [ ] Attachment Unit Interface
+- [ ] Very-high-density cable interconnect
+- [ ] MICTOR
+- [ ] Speakon connector
+- [ ] DMS-59
+- [ ] other: 
+
+Bit Flip:
+- [ ] Concentric twinax connector
+- [ ] Micro ribbon connector
+- [ ] Nokia Pop-Port
+- [ ] Apple Display Connector
+- [ ] XJACK
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 11 |
+| harvest | done | 23 |
+| filter | done | 64 |
+| compare | done | 0 |
+| escalate | done | 30 |
+| merge | done | 14 |
+| aliases | done | 34 |
+| recall | failed | 76 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## computer-port
+_Name a computer port or connector_
+
+Works on my machine:
+- [ ] Registered jack
+- [ ] Attachment Unit Interface
+- [ ] Very-high-density cable interconnect
+- [ ] MICTOR
+- [ ] Speakon connector
+- [ ] DMS-59
+- [ ] other: 
+
+Bit Flip:
+- [ ] Concentric twinax connector
+- [ ] Micro ribbon connector
+- [ ] Nokia Pop-Port
+- [ ] Apple Display Connector
+- [ ] XJACK
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 11 |
+| harvest | done | 23 |
+| filter | done | 64 |
+| compare | done | 0 |
+| escalate | done | 30 |
+| merge | done | 14 |
+| aliases | done | 34 |
+| recall | failed | 5 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 22:18 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (13): Centronics, GPIB (IEEE-488), Commodore serial bus port, ADB, Mini SAS, HD-68, IEC C14, Edison plug, Schuko, ATX 24-pin, MagSafe, Micro-USB, USB Type-B.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/computer-port.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-30 22:19 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/computer-port.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (Concentric twinax connector; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 78, pass B kept 69 of 1030 harvested lines |
+| obvious coverage | PASS | 23/23 obvious answers accepted |
+| head recall | PASS | head 41/42 common and mid probe answers playable (98%); all depths 56/64 (88%); 8 Inbox-only, 0 added to the Inbox; misses: Mini HDMI, 2.5 mm TRS, LC connector, SC connector, ST connector, NEMA 5-15, USB Micro-A, Dock connector (design/recall/computer-port-probe.md) |
+| link coverage | PASS | 75/105 answers have an article (0 found now) (71%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
+| answer count | PASS | 105 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 8 | 8 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 16 | 16 |
+| Memory leak | 20 | 20 |
+| Race condition | 21 | 21 |
+| Heisenbug | 39 | 39 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 8.
+
+Source gaps (report only, adopting a source is the owner's call): 10 listed answers the bank lacks; 11 proposed sources exist (design/source-audit/computer-port.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: Concentric twinax connector**: A real but rarely seen coaxial-style connector with a concentric pin-and-shell layout that almost nobody would name unprompted.
+- **Works on my machine: none**: No candidate is a famous oddity, in-joke, or cult story; the strongest names are just obscure or historically notable, which the rule says does not qualify.
+
+Contenders:
+
+- Bit Flip: Micro ribbon connector: A real, obscure D-style ribbon connector family that is almost never named outside specialist or legacy contexts.
+- Bit Flip: XJACK: A little-known proprietary panel jack that few players would recognise, making it a plausible deep-cut pick.
+- Bit Flip: Nokia Pop-Port: A proprietary Nokia phone connector that is real and verifiable but uncommon outside mobile-history trivia.
+- Works on my machine: Banana connector: Its fruit-shaped name is whimsical, but it is a plain, common plug rather than a known oddity or story.
+- Works on my machine: Registered jack: The RJ-family name is widely known and sometimes misused, but it is ordinary networking knowledge rather than a clever reach.
+- Works on my machine: Belling-Lee connector: Its name comes from a British company and is a neat trivia tidbit, though it is not a famous in-joke or cult reference.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## computer-port
+_Name a computer port or connector_
+
+Works on my machine:
+- [ ] Registered jack
+- [ ] Attachment Unit Interface
+- [ ] Very-high-density cable interconnect
+- [ ] MICTOR
+- [ ] Speakon connector
+- [ ] DMS-59
+- [ ] other: 
+
+Bit Flip:
+- [ ] Concentric twinax connector
+- [ ] Micro ribbon connector
+- [ ] Nokia Pop-Port
+- [ ] Apple Display Connector
+- [ ] XJACK
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 11 |
+| harvest | done | 23 |
+| filter | done | 64 |
+| compare | done | 0 |
+| escalate | done | 30 |
+| merge | done | 14 |
+| aliases | done | 33 |
+| recall | done | 4 |
+| links | done | 0 |
+| precision | done | 22 |
+| search | done | 0 |
+| report | running |  |

@@ -1,0 +1,177 @@
+{
+ "id": "video-game-console",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:09+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:17+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:17+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:17+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:17+00:00",
+   "seconds": 116,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:13+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:09:13+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:13+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:09:13+00:00",
+   "seconds": 56,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:10:09+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:10:09+00:00",
+   "seconds": 21,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:10:30+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:10:30+00:00",
+   "seconds": 56,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:11:26+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:11:26+00:00",
+   "seconds": 66,
+   "pipeline": 1,
+   "commit": "90d7556",
+   "finished": "2026-11-30T22:12:32+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:12:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "90d7556",
+   "finished": "2026-11-30T22:12:32+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:12:32+00:00",
+   "seconds": 33,
+   "pipeline": 1,
+   "commit": "90d7556",
+   "finished": "2026-11-30T22:13:06+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:13:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "90d7556",
+   "finished": "2026-11-30T22:13:06+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:13:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "90d7556",
+   "finished": "2026-11-30T22:13:06+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 174, pass B kept 214 of 981 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "34/34 obvious answers accepted; skipped: Nintendo 3DS (its names match 2 different answers)"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "72/77 real probe answers playable (94%); 0 Inbox-only, 5 added to the Inbox; misses: Videosmart, Benesse Pocket Challenge V2, Atari Home Pong, Mattel Intellivision II, Sears Tele-Games (design/recall/video-game-console-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "196/196 answers have an article (196 found now) (100%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 20/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/video-game-console.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Barcode Battler; Virtual Boy): the owner confirms or swaps them (reasons and contenders in the report)"
+  },
+  {
+   "stage": "recall",
+   "text": "scripts/bank/obvious-draft/video-game-console.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 981,
+  "summary": "video-game-console: 974 mined lines from 7 sources -> 1 batches in scripts/bank/mined/video-game-console"
+ },
+ "filter": [
+  "batch-00.a: 174 kept",
+  "batch-00.b: 214 kept"
+ ],
+ "compare": "video-game-console: 158 agreed, 66 disputed (29%) across 1 batches",
+ "escalate": "66 disputes in 2 calls -> 62 kept (23 low-confidence -> Inbox), 4 dropped",
+ "samename": "93 look-alike pairs asked; 0 lines took new aliases, 1 candidates joined",
+ "pins": {
+  "bitflip": "Barcode Battler",
+  "womm": [
+   "Virtual Boy"
+  ]
+ },
+ "merge": "196 tiered answers, 22 in the Inbox",
+ "aliases": "1 categories: 38 entries got aliases, 1 proposals",
+ "obvious_origin": "llm-drafted",
+ "obvious": "video-game-console: 34 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Nintendo 3DS (its names match 2 different answers)",
+ "sources": "6 listed answers the bank lacks; 2 proposed sources exist (design/source-audit/video-game-console.md)",
+ "recall": {
+  "playable": 72,
+  "real": 77,
+  "inbox_only": 0,
+  "added": 5,
+  "not_members": 1,
+  "report": "design/recall/video-game-console-probe.md"
+ },
+ "links": "196/196 answers have an article (196 found now)",
+ "search": "video-game-console: 196 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/video-game-console.md"
+}

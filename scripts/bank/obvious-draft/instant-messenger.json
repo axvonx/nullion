@@ -1,0 +1,105 @@
+[
+ {
+  "name": "WhatsApp",
+  "aliases": [
+   "Whats App",
+   "WhatsApp Messenger"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ICQ",
+  "aliases": [
+   "I Seek You"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AIM",
+  "aliases": [
+   "AOL Instant Messenger",
+   "AOL IM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Skype",
+  "aliases": [
+   "Skype Messenger"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Telegram",
+  "aliases": [
+   "Telegram Messenger"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Yahoo! Messenger",
+  "aliases": [
+   "Yahoo Messenger",
+   "Yahoo IM",
+   "YIM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Signal",
+  "aliases": [
+   "Signal Messenger",
+   "Signal App"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Talk",
+  "aliases": [
+   "GTalk",
+   "Gtalk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Slack",
+  "aliases": [
+   "Slack chat",
+   "Slack Technologies"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pidgin",
+  "aliases": [
+   "Gaim",
+   "Pidgin IM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Trillian",
+  "aliases": [
+   "Trillian Astra",
+   "Trillian Messenger"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MSN Messenger",
+  "aliases": [
+   "Windows Live Messenger",
+   "WLM",
+   "MSN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XMPP",
+  "aliases": [
+   "Jabber",
+   "Extensible Messaging and Presence Protocol"
+  ],
+  "tier": "npe"
+ }
+]

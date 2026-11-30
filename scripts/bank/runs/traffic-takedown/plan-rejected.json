@@ -1,0 +1,42 @@
+{
+ "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 86 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest",
+ "plan": {
+  "heads": [
+   "effect",
+   "hug of death",
+   "flash crowd",
+   "launch"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "context": [
+   "traffic",
+   "visitors"
+  ],
+  "covers": {
+   "named referral effects": [
+    "kernel",
+    "src/linux",
+    "src/freebsd"
+   ],
+   "flash crowd": [
+    "kernel",
+    "src/linux",
+    "src/freebsd"
+   ],
+   "product and service launches": [
+    "kernel",
+    "src/linux",
+    "src/freebsd"
+   ],
+   "ticketing and sale rushes": [
+    "kernel",
+    "src/linux",
+    "src/freebsd"
+   ]
+  }
+ }
+}

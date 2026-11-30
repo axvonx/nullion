@@ -1,0 +1,418 @@
+{
+ "VGA": {
+  "score": 4.85,
+  "confidence": 0.38
+ },
+ "USB": {
+  "score": 6.58,
+  "confidence": 0.8
+ },
+ "USB Type-C": {
+  "score": 5.24,
+  "confidence": 0.56
+ },
+ "PS/2": {
+  "score": 3.01,
+  "confidence": 0.4
+ },
+ "DisplayPort": {
+  "score": 4.04,
+  "confidence": 0.4
+ },
+ "RCA": {
+  "score": 2.18,
+  "confidence": 0.57
+ },
+ "serial port": {
+  "score": 3.75,
+  "confidence": 0.36
+ },
+ "Micro-USB": {
+  "score": 4.98,
+  "confidence": 0.42
+ },
+ "HDMI": {
+  "score": 5.82,
+  "confidence": 0.74
+ },
+ "DVI": {
+  "score": 3.39,
+  "confidence": 0.26
+ },
+ "SCART": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "TOSLINK": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "D-subminiature": {
+  "score": 1.75,
+  "confidence": 0.45
+ },
+ "Attachment Unit Interface": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "Registered jack": {
+  "score": 2.23,
+  "confidence": 0.36
+ },
+ "Phone connector": {
+  "score": 3.63,
+  "confidence": 0.05
+ },
+ "DE-9": {
+  "score": 2.49,
+  "confidence": 0.46
+ },
+ "eSATA": {
+  "score": 2.07,
+  "confidence": 0.61
+ },
+ "IEC C13": {
+  "score": 1.61,
+  "confidence": 0.51
+ },
+ "Lightning": {
+  "score": 4.5,
+  "confidence": 0.48
+ },
+ "Thunderbolt": {
+  "score": 3.71,
+  "confidence": 0.3
+ },
+ "RJ-11": {
+  "score": 2.54,
+  "confidence": 0.52
+ },
+ "Mini-USB": {
+  "score": 4.03,
+  "confidence": 0.33
+ },
+ "MagSafe": {
+  "score": 2.52,
+  "confidence": 0.52
+ },
+ "Mini DisplayPort": {
+  "score": 2.79,
+  "confidence": 0.5
+ },
+ "S-Video": {
+  "score": 2.12,
+  "confidence": 0.58
+ },
+ "parallel port": {
+  "score": 3.22,
+  "confidence": 0.29
+ },
+ "SATA": {
+  "score": 3.25,
+  "confidence": 0.57
+ },
+ "SCSI connector": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "BNC connector": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "F connector": {
+  "score": 1.67,
+  "confidence": 0.58
+ },
+ "SMA connector": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "FireWire": {
+  "score": 2.93,
+  "confidence": 0.44
+ },
+ "Modular connector": {
+  "score": 3.9,
+  "confidence": 0.27
+ },
+ "Parallel ATA": {
+  "score": 1.89,
+  "confidence": 0.51
+ },
+ "Data link connector": {
+  "score": 1.26,
+  "confidence": 0.68
+ },
+ "Micro HDMI": {
+  "score": 2.61,
+  "confidence": 0.54
+ },
+ "Mini-TOSLINK": {
+  "score": 0.8,
+  "confidence": 0.73
+ },
+ "RJ-12": {
+  "score": 1.31,
+  "confidence": 0.66
+ },
+ "Centronics": {
+  "score": 1.67,
+  "confidence": 0.52
+ },
+ "ADB": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "Schuko": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "ATX 24-pin": {
+  "score": 1.93,
+  "confidence": 0.48
+ },
+ "USB Type-B": {
+  "score": 3.14,
+  "confidence": 0.26
+ },
+ "Mini-DVI": {
+  "score": 1.49,
+  "confidence": 0.65
+ },
+ "Mini-VGA": {
+  "score": 1.86,
+  "confidence": 0.48
+ },
+ "XLR": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "game port": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "Mini-DIN connector": {
+  "score": 2.21,
+  "confidence": 0.36
+ },
+ "DIN connector": {
+  "score": 1.97,
+  "confidence": 0.46
+ },
+ "Molex connector": {
+  "score": 2.13,
+  "confidence": 0.6
+ },
+ "U.2": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "N connector": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "TNC connector": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "SMB connector": {
+  "score": 1.12,
+  "confidence": 0.6
+ },
+ "Speakon connector": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Micro ribbon connector": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "Coaxial power connector": {
+  "score": 2.8,
+  "confidence": 0.43
+ },
+ "Mobile High-Definition Link": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "JST connector": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "Edge connector": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "Banana connector": {
+  "score": 1.15,
+  "confidence": 0.69
+ },
+ "DIN-5": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "Mini SAS": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "IEC C14": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "DB13W3": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "SATA Express": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "Very-high-density cable interconnect": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "MCX connector": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "MMCX connector": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "SHV connector": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "LEMO": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Hirose U.FL": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "Belling-Lee connector": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "EtherCON": {
+  "score": 1.11,
+  "confidence": 0.69
+ },
+ "Berg connector": {
+  "score": 1.57,
+  "confidence": 0.5
+ },
+ "Amiga video connector": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Apple Display Connector": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "XJACK": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "HDI-45 connector": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "MICTOR": {
+  "score": 1.86,
+  "confidence": 0.06
+ },
+ "DMS-59": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "Nokia Pop-Port": {
+  "score": 0.98,
+  "confidence": 0.77
+ },
+ "CXP": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Microdot connector": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Micro-DVI": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "VESA Enhanced Video Connector": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "VESA Digital Flat Panel": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "DIN 41612": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "EAD socket": {
+  "score": 1.33,
+  "confidence": 0.34
+ },
+ "D-Terminal": {
+  "score": 2.02,
+  "confidence": 0.36
+ },
+ "UEXT": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "Pmod Interface": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "HDCI": {
+  "score": 1.78,
+  "confidence": 0.1
+ },
+ "CCJ connector": {
+  "score": 0.91,
+  "confidence": 0.52
+ },
+ "Amphenol connector": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "DB-25": {
+  "score": 2.65,
+  "confidence": 0.48
+ },
+ "RJ-48": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "PL-259": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "DD-50": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "GPIB (IEEE-488)": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Commodore serial bus port": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "HD-68": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Edison plug": {
+  "score": 0.83,
+  "confidence": 0.59
+ }
+}

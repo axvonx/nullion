@@ -1,0 +1,77 @@
+{
+ "id": "black-computing-pioneer",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:37+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:45+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:45+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:46+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:46+00:00",
+   "seconds": 18,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:04+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:08:04+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:04+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:08:04+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:14+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-30T22:08:14+00:00",
+   "seconds": 0,
+   "error": "black-computing-pioneer: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 3, pass B kept 7 of 1132 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/black-computing-pioneer.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 1132,
+  "summary": "black-computing-pioneer: 1129 mined lines from 3 sources -> 1 batches in scripts/bank/mined/black-computing-pioneer"
+ },
+ "filter": [
+  "batch-00.a: 3 kept",
+  "batch-00.b: 7 kept"
+ ],
+ "compare": "black-computing-pioneer: 1 agreed, 8 disputed (89%) across 1 batches",
+ "escalate": "8 disputes in 1 calls -> 8 kept (1 low-confidence -> Inbox), 0 dropped",
+ "samename": "0 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined"
+}

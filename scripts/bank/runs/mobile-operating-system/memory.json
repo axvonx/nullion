@@ -1,0 +1,534 @@
+{
+ "subkinds": [
+  {
+   "name": "Apple",
+   "answers": [
+    {
+     "name": "iOS",
+     "aliases": [
+      "Apple iOS",
+      "IOS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "iPadOS",
+     "aliases": [
+      "iPad OS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPhone OS",
+     "aliases": [
+      "iPhoneOS",
+      "original iPhone OS"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile operating systems",
+     "why": "Broad mobile OS members, includes Apple systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IOS_version_history",
+     "why": "Lists iPhone OS through iOS and iPadOS releases"
+    }
+   ]
+  },
+  {
+   "name": "Symbian and EPOC",
+   "answers": [
+    {
+     "name": "Symbian",
+     "aliases": [
+      "Symbian OS",
+      "SymbianOS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "EPOC",
+     "aliases": [
+      "EPOC32",
+      "EPOC OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Series 40",
+     "aliases": [
+      "S40",
+      "Nokia Series 40"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Symbian",
+     "why": "Symbian family articles and related platforms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Symbian",
+     "why": "Symbian history covering EPOC and Series 40 lineage"
+    }
+   ]
+  },
+  {
+   "name": "PDA and handheld",
+   "answers": [
+    {
+     "name": "Palm OS",
+     "aliases": [
+      "PalmOS",
+      "Palm Pilot OS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Newton OS",
+     "aliases": [
+      "Newton",
+      "Apple Newton OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GEOS",
+     "aliases": [
+      "GeoWorks",
+      "GEOS OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlackBerry OS",
+     "aliases": [
+      "Blackberry OS",
+      "BB OS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BlackBerry 10",
+     "aliases": [
+      "BB10",
+      "BlackBerry10"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlackBerry Tablet OS",
+     "aliases": [
+      "PlayBook OS",
+      "BB Tablet OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Magic Cap",
+     "aliases": [
+      "MagicCap",
+      "Magic Cap OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PenPoint OS",
+     "aliases": [
+      "PenPoint",
+      "GO PenPoint"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hiptop OS",
+     "aliases": [
+      "Hiptop",
+      "Sidekick OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Familiar Linux",
+     "aliases": [
+      "Familiar",
+      "Familiar Linux distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenZaurus",
+     "aliases": [
+      "Zaurus Linux",
+      "OpenZaurus OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Qtopia",
+     "aliases": [
+      "Qt Extended",
+      "Qtopia OS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Personal digital assistants",
+     "why": "PDA and handheld device platforms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "Enumerates named operating systems including handheld ones"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft mobile",
+   "answers": [
+    {
+     "name": "Windows Phone",
+     "aliases": [
+      "WP7",
+      "Windows Phone 8"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows Mobile",
+     "aliases": [
+      "WinMo",
+      "Windows Mobile 6.5"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows CE",
+     "aliases": [
+      "WinCE",
+      "Windows Embedded CE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 10 Mobile",
+     "aliases": [
+      "Win10 Mobile",
+      "WM10"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Embedded Handheld",
+     "aliases": [
+      "WEH",
+      "Windows Embedded Handheld 6.5"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Mobile",
+     "why": "Windows Mobile and Pocket PC family articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Phone",
+     "why": "Windows Phone family articles"
+    }
+   ]
+  },
+  {
+   "name": "Linux-based phone systems",
+   "answers": [
+    {
+     "name": "Android",
+     "aliases": [
+      "Google Android",
+      "Android OS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sailfish OS",
+     "aliases": [
+      "SailfishOS",
+      "Sailfish"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tizen",
+     "aliases": [
+      "Samsung Tizen",
+      "Tizen OS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ubuntu Touch",
+     "aliases": [
+      "Ubuntu Phone",
+      "UBports"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Plasma Mobile",
+     "aliases": [
+      "KDE Plasma Mobile",
+      "Plasma Phone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mer",
+     "aliases": [
+      "Mer Project",
+      "Mer OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MeeGo",
+     "aliases": [
+      "Meego",
+      "Nokia MeeGo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Maemo",
+     "aliases": [
+      "Maemo OS",
+      "Nokia Maemo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LineageOS",
+     "aliases": [
+      "Lineage OS",
+      "LOS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cyanogen OS",
+     "aliases": [
+      "CyanogenMod",
+      "Cyanogen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Replicant",
+     "aliases": [
+      "Replicant OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "postmarketOS",
+     "aliases": [
+      "postmarket OS",
+      "pmOS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mobian",
+     "aliases": [
+      "Mobian OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Droidian",
+     "aliases": [
+      "Droidian OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nemo Mobile",
+     "aliases": [
+      "NemoMobile",
+      "Nemo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenMoko",
+     "aliases": [
+      "Openmoko Linux",
+      "FreeRunner OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Moblin",
+     "aliases": [
+      "Mobile Linux Moblin",
+      "Moblin Linux"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LiMo",
+     "aliases": [
+      "LiMo OS",
+      "Linux Mobile"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile Linux",
+     "why": "Linux-based mobile OS articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smartphone operating systems",
+     "why": "Smartphone OS members, many Linux-based"
+    }
+   ]
+  },
+  {
+   "name": "Web-runtime systems",
+   "answers": [
+    {
+     "name": "Firefox OS",
+     "aliases": [
+      "FirefoxOS",
+      "Boot to Gecko"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KaiOS",
+     "aliases": [
+      "Kai OS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "webOS",
+     "aliases": [
+      "WebOS",
+      "HP webOS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LuneOS",
+     "aliases": [
+      "Lune OS",
+      "LuneOS Linux"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open webOS",
+     "aliases": [
+      "OpenWebOS",
+      "Open webOS Project"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "Enumerates named operating systems including web-runtime phone systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile operating systems",
+     "why": "General mobile OS members"
+    }
+   ]
+  },
+  {
+   "name": "Other vendor systems",
+   "answers": [
+    {
+     "name": "HarmonyOS",
+     "aliases": [
+      "Huawei HarmonyOS",
+      "Harmony OS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bada",
+     "aliases": [
+      "Samsung Bada",
+      "Bada OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fire OS",
+     "aliases": [
+      "FireOS",
+      "Amazon Fire OS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fuchsia",
+     "aliases": [
+      "Google Fuchsia",
+      "Fuchsia OS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BREW",
+     "aliases": [
+      "Qualcomm BREW",
+      "Binary Runtime for Wireless"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "YunOS",
+     "aliases": [
+      "Yun OS",
+      "AliOS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile operating systems",
+     "why": "Vendor-specific mobile OS members"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_operating_systems.json",
+     "why": "Enumerates named operating systems across vendors"
+    }
+   ]
+  }
+ ]
+}

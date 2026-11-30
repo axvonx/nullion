@@ -1,0 +1,146 @@
+[
+ {
+  "name": "Windows CE",
+  "aliases": [
+   "Windows Embedded CE"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows 3.1",
+  "aliases": [
+   "Win3.1"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Windows Embedded Compact",
+  "aliases": [
+   "WEC"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows Mobile 6.1",
+  "aliases": [
+   "WM6.1"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows 98",
+  "aliases": [
+   "Win98"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Windows 11",
+  "aliases": [
+   "Win11"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Windows 7",
+  "aliases": [
+   "Win7"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows 10 Mobile",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows Me",
+  "aliases": [
+   "Windows Millennium Edition",
+   "WinME"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Windows Server 2025",
+  "aliases": [
+   "Win2025"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows 2.0",
+  "aliases": [
+   "Windows 2"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows Phone 8.1",
+  "aliases": [
+   "WP8.1"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows Server 2022",
+  "aliases": [
+   "Win2022"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows Phone 7",
+  "aliases": [
+   "WP7"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Windows Server 2003",
+  "aliases": [
+   "Win2003"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows Mobile 2003",
+  "aliases": [
+   "WM2003"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows 8.1",
+  "aliases": [
+   "Windows Blue",
+   "Win8.1"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Windows Home Server",
+  "aliases": [
+   "WHS"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows XP",
+  "aliases": [
+   "WinXP",
+   "Windows Experience"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Windows 2000",
+  "aliases": [
+   "Win2K",
+   "W2K",
+   "Win2000",
+   "Windows NT 5.0"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

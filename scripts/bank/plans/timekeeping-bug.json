@@ -1,0 +1,79 @@
+{
+ "heads": [
+  "bug",
+  "rollover",
+  "overflow",
+  "wraparound"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/cpython",
+  "src/postgres",
+  "src/redis",
+  "src/systemd",
+  "src/illumos-gate",
+  "src/openjdk",
+  "src/win32",
+  "src/windows-driver-docs"
+ ],
+ "wiki": [
+  "Category:Timekeeping",
+  "Category:Timekeeping components",
+  "Category:History of timekeeping"
+ ],
+ "context": [
+  "bug"
+ ],
+ "covers": {
+  "date-field rollover": [
+   "Category:Timekeeping",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "src/cpython",
+   "src/postgres",
+   "src/openjdk"
+  ],
+  "binary counter overflow": [
+   "Category:Timekeeping",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "src/redis",
+   "src/systemd",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "week-counter rollover": [
+   "Category:Timekeeping",
+   "Category:History of timekeeping",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/illumos-gate"
+  ],
+  "leap time": [
+   "Category:Timekeeping",
+   "Category:History of timekeeping",
+   "kernel",
+   "src/linux",
+   "src/systemd",
+   "src/cpython",
+   "src/openjdk"
+  ],
+  "clock arithmetic drift": [
+   "Category:Timekeeping",
+   "Category:Timekeeping components",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "src/win32"
+  ]
+ }
+}

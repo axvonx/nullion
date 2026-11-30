@@ -1,0 +1,196 @@
+{
+ "keyboard-layout": [
+  {
+   "name": "AZERTY",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Albanian keyboard layout",
+   "aliases": [
+    "Tastiera shqip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bit-paired keyboard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blickensderfer",
+   "aliases": [
+    "Blickensderfer typewriter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BÉPO",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Colemak",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Dvorak",
+   "aliases": [
+    "Dvorak keyboard layout"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ECMA-23",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EurKEY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HCESAR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Icelandic",
+   "aliases": [
+    "Icelandic keyboard layout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "InScript",
+   "aliases": [
+    "InScript keyboard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intellark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JCUKEN",
+   "aliases": [
+    "ЙЦУКЕН"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Jawi",
+   "aliases": [
+    "Jawi keyboard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KALQ",
+   "aliases": [
+    "KALQ keyboard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Khmer",
+   "aliases": [
+    "Khmer keyboard",
+    "Khmer keyboard layout"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Latin International",
+   "aliases": [
+    "Latin International keyboard layout"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MessagEase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neo",
+   "aliases": [
+    "Neo (keyboard layout)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PLUM",
+   "aliases": [
+    "PLUM keyboard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Romanian",
+   "aliases": [
+    "Romanian keyboard layout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "QWERTY",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "QWERTZ",
+   "aliases": [
+    "German keyboard layout"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "German extended",
+   "aliases": [
+    "German extended keyboard layout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SKY",
+   "aliases": [
+    "SKY (keyboard layout)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Swarachakra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tamil 99",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kedmanee",
+   "aliases": [
+    "Thai Kedmanee keyboard layout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pattachote",
+   "aliases": [
+    "Thai Pattachote keyboard layout"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turkish F-keyboard",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

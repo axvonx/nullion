@@ -1,0 +1,73 @@
+[
+ {
+  "name": "CSA keyboard",
+  "a": {
+   "name": "CSA keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CSA keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dzongkha",
+  "a": {
+   "name": "Dzongkha",
+   "aliases": [
+    "Dzongkha keyboard layout"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dzongkha keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  "b": {
+   "name": "Dzongkha keyboard layout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dzongkha keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FITALY",
+  "a": {
+   "name": "FITALY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FITALY (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  "b": {
+   "name": "FITALY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FITALY (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Georgian",
+  "a": {
+   "name": "Georgian",
+   "aliases": [
+    "Georgian keyboard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Georgian keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Urdu",
+  "a": {
+   "name": "Urdu",
+   "aliases": [
+    "Urdu keyboard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Urdu keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

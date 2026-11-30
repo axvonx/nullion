@@ -1,0 +1,567 @@
+{
+ "image-file-format": [
+  {
+   "name": "PNG",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "JPEG",
+   "aliases": [
+    "JPEG File Interchange Format"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GIF",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BMP",
+   "aliases": [
+    "DIB",
+    "Device Independent Bitmap"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SVG",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TIFF",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WebP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EPS",
+   "aliases": [
+    "Encapsulated PostScript",
+    "EPT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "XPM",
+   "aliases": [
+    "X PixMap"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TGA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PCX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ILBM",
+   "aliases": [
+    "Interchange File Format"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WMF",
+   "aliases": [
+    "Windows Metafile"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CGM",
+   "aliases": [
+    "Computer Graphics Metafile"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "QOI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JPEG XL",
+   "aliases": [
+    "JXL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EMF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XBM",
+   "aliases": [
+    "X BitMap"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "GEM IMG",
+   "aliases": [
+    "IMG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PICT",
+   "aliases": [
+    "PICtor PIC",
+    "PICtor PIC image format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SGI RGB",
+   "aliases": [
+    "Silicon Graphics Image",
+    "SGI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Utah RLE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sun Raster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JPEG 2000",
+   "aliases": [
+    "JP2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "JPEG XR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JPEG XT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HEIC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ICNS",
+   "aliases": [
+    "Apple Icon Image format"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DDS",
+   "aliases": [
+    "DirectDraw Surface"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DNG",
+   "aliases": [
+    "Digital Negative"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DPX",
+   "aliases": [
+    "Digital Picture Exchange"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenEXR",
+   "aliases": [
+    "EXR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FLIF",
+   "aliases": [
+    "Free Lossless Image Format"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FlashPix",
+   "aliases": [
+    "FPX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RGBE",
+   "aliases": [
+    "RGBE image format"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MIFF",
+   "aliases": [
+    "Magick Image File Format"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MTV",
+   "aliases": [
+    "MTV Ray Tracer graphic file"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenRaster",
+   "aliases": [
+    "ORA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCD",
+   "aliases": [
+    "Photo CD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PSD",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ultra HDR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Farbfeld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Sixel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VICAR",
+   "aliases": [
+    "VICAR file format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIFF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WBMP",
+   "aliases": [
+    "Wireless Application Protocol Bitmap Format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WPG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XWD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AVS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AAI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ART",
+   "aliases": [
+    "ART image file format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BPG",
+   "aliases": [
+    "Better Portable Graphics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PGF",
+   "aliases": [
+    "Progressive Graphics File"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Scitex CT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IVUE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cineon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XCF",
+   "aliases": [
+    "XCF (file format)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PNM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JBIG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JBIG2",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "FITS",
+   "aliases": [
+    "Flexible Image Transport System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VML",
+   "aliases": [
+    "Vector Markup Language"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "RLA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CALS Raster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CUT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cartesian Perceptual Compression",
+   "aliases": [
+    "CIP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIFF",
+   "aliases": [
+    "Camera Image File Format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HRZ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICO",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "PICT ← PICtor PIC"
+  ],
+  "decisions": [
+   {
+    "a": "JPEG",
+    "b": "ILBM",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JPEG",
+    "b": "JPEG XL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JPEG",
+    "b": "JPEG 2000",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JPEG",
+    "b": "JPEG XR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JPEG",
+    "b": "JPEG XT",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BMP",
+    "b": "WBMP",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JPEG XL",
+    "b": "JPEG 2000",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JPEG XL",
+    "b": "JPEG XR",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JPEG XL",
+    "b": "JPEG XT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PICT",
+    "b": "PICtor PIC",
+    "score": 1.77,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "JPEG 2000",
+    "b": "JPEG XR",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JPEG 2000",
+    "b": "JPEG XT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JPEG XR",
+    "b": "JPEG XT",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ICNS",
+    "b": "PICtor PIC",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIFF",
+    "b": "ART",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIFF",
+    "b": "CIFF",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ART",
+    "b": "CIFF",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JBIG",
+    "b": "JBIG2",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "image-file-format": [
+   "image"
+  ]
+ }
+}

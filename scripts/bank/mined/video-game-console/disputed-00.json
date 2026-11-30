@@ -1,0 +1,478 @@
+[
+ {
+  "name": "Advanced Programmable Video System",
+  "a": {
+   "name": "Advanced Programmable Video System",
+   "aliases": [
+    "APF-MP1000"
+   ],
+   "judge": "race",
+   "evidence": "1292 Advanced Programmable Video System (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Action Max",
+  "a": {
+   "name": "Action Max",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Action Max (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Coleco Telstar",
+  "a": {
+   "name": "Coleco Telstar",
+   "aliases": [
+    "Coleco Telstar series"
+   ],
+   "judge": "race",
+   "evidence": "Coleco Telstar Arcade (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Color TV-Game",
+  "a": {
+   "name": "Color TV-Game",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Color TV-Game (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Indrema",
+  "a": {
+   "name": "Indrema",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Indrema (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": {
+   "name": "Indrema",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Indrema (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Konix Multisystem",
+  "a": {
+   "name": "Konix Multisystem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Konix Multisystem (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": {
+   "name": "Konix Multisystem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Konix Multisystem (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LaserActive",
+  "a": {
+   "name": "LaserActive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LaserActive (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": {
+   "name": "LaserActive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LaserActive (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Magnavox Odyssey 2",
+  "a": {
+   "name": "Magnavox Odyssey 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Magnavox Odyssey 2 (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "N-Gage",
+  "a": {
+   "name": "N-Gage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "N-Gage (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": {
+   "name": "N-Gage",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "N-Gage (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ouya",
+  "a": {
+   "name": "Ouya",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ouya (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": {
+   "name": "Ouya",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ouya (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PlayStation TV",
+  "a": {
+   "name": "PlayStation TV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PlayStation TV (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Playdia",
+  "a": {
+   "name": "Playdia",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Playdia (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": {
+   "name": "Playdia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playdia (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Philips Tele-Game series",
+  "a": {
+   "name": "Philips Tele-Game series",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Philips Tele-Game series (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phantom Entertainment",
+  "a": {
+   "name": "Phantom Entertainment",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Phantom Entertainment (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TV Tennis Electrotennis",
+  "a": {
+   "name": "TV Tennis Electrotennis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TV Tennis Electrotennis (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xbox Series X",
+  "a": {
+   "name": "Xbox Series X",
+   "aliases": [
+    "Xbox Series S"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Xbox Series X and Series S (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xbox Series X and Series S",
+  "a": null,
+  "b": {
+   "name": "Xbox Series X and Series S",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Xbox Series X and Series S (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apple Pippin",
+  "a": null,
+  "b": {
+   "name": "Apple Pippin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Pippin (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Arcadia 2001",
+  "a": null,
+  "b": {
+   "name": "Arcadia 2001",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arcadia 2001 (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "New Nintendo 3DS",
+  "a": null,
+  "b": {
+   "name": "New Nintendo 3DS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New Nintendo 3DS (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atari 2700",
+  "a": null,
+  "b": {
+   "name": "Atari 2700",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atari 2700 (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atari Game Brain",
+  "a": null,
+  "b": {
+   "name": "Atari Game Brain",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atari Game Brain (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Commodore 64 Games System",
+  "a": null,
+  "b": {
+   "name": "Commodore 64 Games System",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Commodore 64 Games System (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chameleon (console)",
+  "a": null,
+  "b": {
+   "name": "Chameleon (console)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chameleon (console) (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Children's Discovery System",
+  "a": null,
+  "b": {
+   "name": "Children's Discovery System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Children's Discovery System (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cybiko",
+  "a": null,
+  "b": {
+   "name": "Cybiko",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cybiko (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dingoo",
+  "a": null,
+  "b": {
+   "name": "Dingoo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dingoo (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Digi Casse",
+  "a": null,
+  "b": {
+   "name": "Digi Casse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digi Casse (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fuze Tomahawk F1",
+  "a": null,
+  "b": {
+   "name": "Fuze Tomahawk F1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fuze Tomahawk F1 (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Game Axe",
+  "a": null,
+  "b": {
+   "name": "Game Axe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Game Axe (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hasbro iON",
+  "a": null,
+  "b": {
+   "name": "Hasbro iON",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hasbro iON (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jungle (console)",
+  "a": null,
+  "b": {
+   "name": "Jungle (console)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jungle (console) (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mi2 (console)",
+  "a": null,
+  "b": {
+   "name": "Mi2 (console)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mi2 (console) (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mojo (microconsole)",
+  "a": null,
+  "b": {
+   "name": "Mojo (microconsole)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mojo (microconsole) (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "My Vision",
+  "a": null,
+  "b": {
+   "name": "My Vision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "My Vision (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Palladium Tele-Cassetten Game",
+  "a": null,
+  "b": {
+   "name": "Palladium Tele-Cassetten Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palladium Tele-Cassetten Game (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pixter",
+  "a": null,
+  "b": {
+   "name": "Pixter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pixter (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pocket Dream Console",
+  "a": null,
+  "b": {
+   "name": "Pocket Dream Console",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket Dream Console (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Red Jade",
+  "a": null,
+  "b": {
+   "name": "Red Jade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Red Jade (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SHG Black Point FS 1003/FS 2000",
+  "a": null,
+  "b": {
+   "name": "SHG Black Point FS 1003/FS 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHG Black Point FS 1003/FS 2000 (Wikipedia Category:Video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

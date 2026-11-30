@@ -1,0 +1,269 @@
+{
+ "chatbot": [
+  {
+   "name": "ChatGPT",
+   "aliases": [
+    "GPT-4",
+    "GPT-4.5",
+    "GPT-4o",
+    "GPT-5",
+    "GPT-5.1",
+    "GPT-5.2",
+    "GPT-5.4",
+    "GPT-5.5"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ChatGPT (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Claude",
+   "aliases": [
+    "Claude (AI)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Claude (AI) (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "ELIZA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ELIZA (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Cleverbot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cleverbot (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "SmarterChild",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SmarterChild (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Jabberwacky",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jabberwacky (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "PARRY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PARRY (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Racter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Racter (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Replika",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Replika (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Xiaoice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Xiaoice (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Tay",
+   "aliases": [
+    "Tay (chatbot)"
+   ],
+   "judge": "race",
+   "evidence": "Tay (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Zo",
+   "aliases": [
+    "Zo (chatbot)"
+   ],
+   "judge": "race",
+   "evidence": "Zo (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eugene Goostman (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Mark V. Shaney",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mark V. Shaney (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "MegaHAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MegaHAL (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Dr. Sbaitso",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dr. Sbaitso (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Microsoft Copilot",
+   "aliases": [
+    "Sydney (Microsoft)"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Copilot (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Google Gemini",
+   "aliases": [
+    "Gemini (language model)"
+   ],
+   "judge": "npe",
+   "evidence": "Gemini (language model) (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Meta AI",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Meta AI (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Grok",
+   "aliases": [
+    "Grok (chatbot)"
+   ],
+   "judge": "npe",
+   "evidence": "Grok (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "DeepSeek",
+   "aliases": [
+    "DeepSeek (AI)"
+   ],
+   "judge": "npe",
+   "evidence": "DeepSeek (AI) (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Perplexity AI",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Perplexity AI (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Character.ai",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Character.ai (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Chai AI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chai AI (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Kuki AI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kuki AI (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "SimSimi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SimSimi (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Ernie Bot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ernie Bot (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Doubao",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Doubao (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Kimi",
+   "aliases": [
+    "Kimi (AI)"
+   ],
+   "judge": "leak",
+   "evidence": "Kimi (AI) (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "GigaChat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GigaChat (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [
+    "Sparrow (chatbot)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sparrow (chatbot) (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Genial Understander System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genial Understander System (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Artificial Linguistic Internet Computer Entity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artificial Linguistic Internet Computer Entity (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Neuro-sama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neuro-sama (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Robot Monk Xian'er",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robot Monk Xian'er (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Ultra Hal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ultra Hal (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Amazon Q",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amazon Q (Wikipedia Category:Chatbots (article titles))"
+  },
+  {
+   "name": "Brave Leo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brave Leo (Wikipedia Category:Chatbots (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Racter",
+  "Jabberwacky",
+  "Mark V. Shaney"
+ ],
+ "bitflip_candidates": [
+  "Genial Understander System",
+  "Artificial Linguistic Internet Computer Entity",
+  "Robot Monk Xian'er"
+ ]
+}

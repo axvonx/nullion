@@ -1,0 +1,102 @@
+{
+ "Compact disc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the optical discs source list and has a Wikipedia article; CD is an in-scope optical disc, and the tier matches the off-by-one example."
+ },
+ "Super Density Disc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the optical discs source list and has a Wikipedia article; a real obscure optical disc format, so heisenbug fits."
+ },
+ "Blu-ray": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in the optical discs source list and has a Wikipedia article; the scope spec's examples place Blu-ray at npe, not off-by-one."
+ },
+ "DVD-RAM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in two optical source lists and has a Wikipedia article; listed as npe in the scope examples."
+ },
+ "BD-R LTH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kept from memory with no source line, but BD-R LTH is a named Blu-ray recordable media type; heisenbug fits a specialist format."
+ },
+ "Archival Disc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the optical computer storage media source list and has a Wikipedia article; Optical Disc Archive is a name variant listed as its alias. Race condition fits a specialist archival format."
+ },
+ "Super Video CD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the optical computer storage media source list and has a Wikipedia article; a distinct disc format from Video CD, so leak fits."
+ },
+ "DVD+R DL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the optical discs source list and has a Wikipedia article; a dual-layer recordable DVD format with its own standard name."
+ },
+ "DVD+RW": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in two optical source lists and has a Wikipedia article; a rewritable DVD format, so npe fits."
+ },
+ "Floppy disk": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in the floppy disk source list and has a Wikipedia article; the scope spec's examples place floppy disk at off-by-one, not npe."
+ },
+ "DiscoVision": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the optical discs source list and has a Wikipedia article; a historical LaserDisc product line, so leak fits."
+ },
+ "DualDisc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in two optical source lists and has a Wikipedia article; a two-sided disc format, so leak fits."
+ },
+ "CD-WO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kept from memory with no source line, but CD-WO (write-once CD, Orange Book) is a named disc format; race condition fits."
+ },
+ "BD-RE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kept from memory with no source line, but BD-RE is a named rewritable Blu-ray format; race condition fits."
+ },
+ "DVD-ROM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kept from memory with no source line, but DVD-ROM is a named read-only DVD format; npe fits."
+ },
+ "Ultra Density Optical": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in two optical source lists and has a Wikipedia article; a real high-capacity optical format, so race condition fits."
+ },
+ "Total Hi Def": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the optical computer storage media source list and has a Wikipedia article; a real Toshiba HD disc format, so heisenbug fits."
+ },
+ "BD-XL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kept from memory with no source line, but BD-XL is a named high-capacity Blu-ray format; race condition fits."
+ },
+ "Phase-change Dual": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the optical computer storage media source list and has a Wikipedia article; a real dual-layer phase-change disc format, so race condition fits."
+ },
+ "Hi-MD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the optical discs source list and has a Wikipedia article; Sony's MiniDisc successor format, so leak fits."
+ }
+}

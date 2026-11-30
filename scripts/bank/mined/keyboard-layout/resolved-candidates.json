@@ -1,0 +1,42 @@
+{
+ "keyboard-layout": [
+  {
+   "name": "CSA keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Czechoslovak standard layout, named for its standard body"
+  },
+  {
+   "name": "Dzongkha",
+   "aliases": [
+    "Dzongkha keyboard layout"
+   ],
+   "judge": "heisenbug",
+   "why": "Named regional layout, evidence present"
+  },
+  {
+   "name": "FITALY",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named alternative ergonomic layout"
+  },
+  {
+   "name": "Georgian",
+   "aliases": [
+    "Georgian keyboard"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Language-named layout, but bare name ambiguous"
+  },
+  {
+   "name": "Urdu",
+   "aliases": [
+    "Urdu keyboard"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Language-named layout, but bare name ambiguous"
+  }
+ ]
+}

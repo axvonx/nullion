@@ -1,0 +1,57 @@
+drafted scripts/bank/scopes/removable-storage.md (LLM draft: the owner vetoes)
+
+== pipeline removable-storage: scripts/bank/pipeline.py removable-storage
+[removable-storage] plan: running...
+[removable-storage] plan: done in 10s
+[removable-storage] harvest: running...
+[removable-storage] harvest: done in 19s
+[removable-storage] filter: running...
+  removable-storage: batch-00.a: 62 kept
+  removable-storage: batch-00.b: 57 kept
+[removable-storage] filter: done in 41s
+[removable-storage] compare: running...
+[removable-storage] compare: done in 0s
+[removable-storage] escalate: running...
+[removable-storage] escalate: done in 17s
+[removable-storage] merge: running...
+[removable-storage] merge: done in 18s
+[removable-storage] aliases: running...
+[removable-storage] aliases: done in 24s
+[removable-storage] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 43/63 real probe answers playable (68%); 0 Inbox-only, 20 added to the Inbox; misses: DVD+RW, BD-RE, DVD-R, DVD-ROM, CD-DA, DVD-RW, BD-R LTH, BD-XL, CD-WO, MMCD, DVD-VR, MD Data2 ... (design/recall/removable-storage-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! removable-storage: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox removable-storage: scripts/bank/promote-inbox.py removable-storage
+removable-storage: 15 promoted
+  stays (no source names it): - CD-DA (suggested: leak)
+  stays (no source names it): - MD Data 2 (suggested: heisenbug)
+  stays (no source names it): - SyQuest SparQ (suggested: heisenbug)
+  stays (no source names it): - Iomega Clik! (suggested: race)
+  stays (no source names it): - Iomega REV (suggested: heisenbug)
+  stays (no source names it): - Castlewood Orb (suggested: heisenbug)
+  stays (no source names it): - SyQuest SyJet (suggested: heisenbug)
+  new answers need the names stages (links, search): 5.25-inch floppy disk, 8-inch floppy disk, BD-R LTH, BD-RE, BD-XL, CD-MO, CD-WO, DVD+RW, DVD-R, DVD-ROM, DVD-RW, DVD-VR, Hyper CD-ROM, MMCD, MovieCD
+15 lines promoted
+
+== pipeline removable-storage (from recall): scripts/bank/pipeline.py removable-storage --from recall
+[removable-storage] plan: done (skipped)
+[removable-storage] harvest: done (skipped)
+[removable-storage] filter: done (skipped)
+[removable-storage] compare: done (skipped)
+[removable-storage] escalate: done (skipped)
+[removable-storage] merge: done (skipped)
+[removable-storage] aliases: done (skipped)
+[removable-storage] recall: running...
+[removable-storage] recall: done in 0s
+[removable-storage] links: running...
+[removable-storage] links: done in 0s
+[removable-storage] precision: running...
+[removable-storage] precision: done in 16s
+[removable-storage] search: running...
+[removable-storage] search: done in 4s
+[removable-storage] report: running...
+[removable-storage] report: done in 0s
+[removable-storage] COMPLETE (still status: draft). Report: bank/reports/removable-storage.md
+[removable-storage] NEEDS A LOOK: scripts/bank/plans/removable-storage.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[removable-storage] NEEDS A LOOK: Bit Flip / Works on my machine are PRELIMINARY (Stacked Volumetric Optical Disc; Bernoulli Box): the owner confirms or swaps them (reasons and contenders in the report)

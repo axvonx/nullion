@@ -1,0 +1,447 @@
+{
+ "image-file-format": [
+  {
+   "name": "PNG",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "png (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "JPEG",
+   "aliases": [
+    "JPEG File Interchange Format"
+   ],
+   "judge": "off-by-one",
+   "evidence": "jpeg (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "GIF",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "gif (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "BMP",
+   "aliases": [
+    "DIB"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bmp (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "SVG",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "svg (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "TIFF",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tiff (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "WebP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "webp (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Encapsulated PostScript",
+   "aliases": [
+    "EPS",
+    "EPT"
+   ],
+   "judge": "npe",
+   "evidence": "ept (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "PNM",
+   "aliases": [
+    "Netpbm"
+   ],
+   "judge": "race",
+   "evidence": "pnm (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "XPM",
+   "aliases": [
+    "X PixMap"
+   ],
+   "judge": "npe",
+   "evidence": "xpm (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "TGA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tga (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "PCX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pcx (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "ILBM",
+   "aliases": [
+    "Interchange File Format"
+   ],
+   "judge": "leak",
+   "evidence": "Audio Interchange File Format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "WMF",
+   "aliases": [
+    "Windows Metafile"
+   ],
+   "judge": "leak",
+   "evidence": "wmf (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "CGM",
+   "aliases": [
+    "Computer Graphics Metafile"
+   ],
+   "judge": "leak",
+   "evidence": "Computer Graphics Metafile (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "QOI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qoi (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "JPEG XL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JPEG XL (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "EMF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emf (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "XBM",
+   "aliases": [
+    "X BitMap"
+   ],
+   "judge": "race",
+   "evidence": "xbm (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "GEM IMG",
+   "aliases": [
+    "IMG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Garmin .img (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "PICT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pict (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Silicon Graphics Image",
+   "aliases": [
+    "SGI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sgi (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Utah RLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rle (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Sun Raster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sun Raster (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "AAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "aai (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "ART",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "art (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "AVS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "avs (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Cineon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cineon (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "CALS",
+   "aliases": [
+    "CALS Raster file format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cals (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "CIFF",
+   "aliases": [
+    "Camera Image File Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Camera Image File Format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "DDS",
+   "aliases": [
+    "DirectDraw Surface"
+   ],
+   "judge": "leak",
+   "evidence": "dds (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "DPX",
+   "aliases": [
+    "Digital Picture Exchange"
+   ],
+   "judge": "race",
+   "evidence": "dpx (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "DNG",
+   "aliases": [
+    "Digital Negative"
+   ],
+   "judge": "leak",
+   "evidence": "dng (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "OpenEXR",
+   "aliases": [
+    "EXR"
+   ],
+   "judge": "race",
+   "evidence": "exr (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Farbfeld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "farbfeld (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "FLIF",
+   "aliases": [
+    "Free Lossless Image Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "flif (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "FlashPix",
+   "aliases": [
+    "FPX"
+   ],
+   "judge": "race",
+   "evidence": "fpx (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "HEIC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "heic (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "HRZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hrz (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "IVUE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IVUE (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "JPEG 2000",
+   "aliases": [
+    "JP2"
+   ],
+   "judge": "race",
+   "evidence": "jp2 (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "JPEG XR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JPEG XR (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "JPEG XT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JPEG XT (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "Ultra HDR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ultra HDR (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "Better Portable Graphics",
+   "aliases": [
+    "BPG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Better Portable Graphics (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "ICNS",
+   "aliases": [
+    "Apple Icon Image format"
+   ],
+   "judge": "race",
+   "evidence": "Apple Icon Image format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "ICO",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "MIFF",
+   "aliases": [
+    "Magick Image File Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "miff (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "MTV",
+   "aliases": [
+    "MTV Ray Tracer graphic file"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mtv (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Photo CD",
+   "aliases": [
+    "PCD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pcd (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "Progressive Graphics File",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Progressive Graphics File (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "PICtor PIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PICtor PIC image format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "OpenRaster",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenRaster (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "PSD",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "psd (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "XCF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "xcf (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "RGBE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RGBE image format (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "Scitex CT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scitex CT (Wikipedia Category:Computer file formats (article titles))"
+  },
+  {
+   "name": "Sixel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sixel (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "VICAR",
+   "aliases": [
+    "VICAR file format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vicar (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "VIFF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "viff (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "WBMP",
+   "aliases": [
+    "Wireless Application Protocol Bitmap Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wbmp (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "WPG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wpg (ImageMagick/ImageMagick/coders (file names))"
+  },
+  {
+   "name": "XWD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xwd (ImageMagick/ImageMagick/coders (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "ILBM",
+  "TGA",
+  "PCX"
+ ],
+ "bitflip_candidates": [
+  "Farbfeld",
+  "Utah RLE",
+  "GEM IMG"
+ ]
+}

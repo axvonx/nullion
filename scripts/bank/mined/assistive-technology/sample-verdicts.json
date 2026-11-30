@@ -1,0 +1,102 @@
+{
+ "Intel Reader": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the Assistive technology category source line and has a Wikipedia article; a reading aid for blind users, in scope."
+ },
+ "VisioBraille": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named braille display driver in the brltty Drivers/Braille directory listing; a braille hardware aid, in scope. Obscure, so Heisenbug is plausible."
+ },
+ "Footmouse": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in the Assistive technology category and has a Wikipedia article; a foot-operated pointing aid made for disabled users, so in scope. Specialist-known rather than deep-internals, so Heisenbug is too deep."
+ },
+ "Tecla Shield": {
+  "member": true,
+  "tier_ok": false,
+  "why": "No source line; kept from memory. I am confident it is a real switch-access interface for iPad made by Tecla, so in scope. Specialist-known, so Heisenbug is too deep."
+ },
+ "Live Caption": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named explicitly in the In list (captioning aid) and in the scope's race examples."
+ },
+ "JAWS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named screen reader in the Screen readers category and the scope's own example. The scope places it in off-by-one, so Null pointer exception is too deep."
+ },
+ "Voice Access": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Android speech/voice control feature; the scope lists it as a leak example. Android Voice Access is an alias of the same entry."
+ },
+ "Perkins Brailler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the Assistive technology and Braille categories with a Wikipedia article; a mechanical braille writing aid, in scope. Known within braille communities, so Memory leak fits."
+ },
+ "TalkBack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the Screen readers category; Android screen reader, in scope. Matches the scope's leak example."
+ },
+ "Kurzweil 1000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named explicitly in the In list (reading aid) and in the scope's heisenbug examples."
+ },
+ "Yasr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Repology accessibility package names list yasr, a Linux console screen reader; in scope. Obscure, so Heisenbug fits."
+ },
+ "DECtalk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the Assistive technology category and has a Wikipedia article; a speech synthesizer used as an assistive aid, in scope. Specialist-known, so Race condition fits."
+ },
+ "Focus Braille": {
+  "member": true,
+  "tier_ok": true,
+  "why": "No source line; kept from memory. I am confident it is a real braille display line by Freedom Scientific, so in scope. Specialist-known, so Race condition fits."
+ },
+ "OutSpoken": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the Screen readers category with a Wikipedia article; historical Mac screen reader, in scope. Obscure, so Heisenbug fits."
+ },
+ "Liblouis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the Repology accessibility category; open-source braille translation software used by screen readers, a named assistive product. Specialist-known, so Race condition fits."
+ },
+ "BrailleNote": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the NVDA brailleDisplayDrivers and brltty Drivers/Braille listings and has a Wikipedia article; a braille note-taker, in scope. Specialist-known, so Race condition fits."
+ },
+ "tdsr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the Repology accessibility package names; a console screen reader for Linux, in scope. Obscure, so Heisenbug fits."
+ },
+ "OrCam device": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the Assistive technology category and has a Wikipedia article; a wearable reading aid for the visually impaired, in scope. Alias OrCam is the same entry."
+ },
+ "Narrator": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in the Screen readers category; Windows built-in screen reader, in scope. The scope places it in off-by-one, so Null pointer exception is too deep."
+ },
+ "Ease of Access": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Name of the Windows built-in accessibility feature set (source-less, from memory); in scope as an OS built-in feature. Widely known to Windows users, so Memory leak is too deep."
+ }
+}

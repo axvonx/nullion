@@ -1,0 +1,260 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: chatbot, conversational agent, assistant.
+
+## chatbot
+
+37 candidates; 17 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| ChatGPT | 0 | 242 | 1452 | 0.80 | npe | counts | off-by-one | — |
+| DeepSeek | 0 | 12 | 198 | 0.80 | npe | counts | npe | — |
+| Claude | 0 | 9 | 459 | 0.76 | npe | counts | off-by-one | — |
+| Tay | 0 | 12 | 6 | 0.55 | leak | counts | race | — |
+| ELIZA ⚠ counts said leak | 0 | 9 | 10 | 0.54 | off-by-one | judge (override) | off-by-one | — |
+| Replika | 0 | 6 | 20 | 0.53 | leak | counts | leak | — |
+| Grok | 0 | 3 | 54 | 0.52 | leak | counts | npe | — |
+| Xiaoice | 0 | 4 | 5 | 0.39 | leak | judge | leak | — |
+| Character.ai | 0 | 2 | 15 | 0.38 | leak | counts | npe | — |
+| Google Gemini | 0 | 1 | 27 | 0.36 | leak | counts | npe | — |
+| Sparrow | 0 | 5 | 1 | 0.33 | heisenbug | judge | heisenbug | — |
+| Microsoft Copilot ⚠ counts said race | 0 | 1 | 14 | 0.31 | npe | judge (override) | npe | — |
+| Meta AI | 0 | 1 | 6 | 0.26 | npe | judge | npe | — |
+| Kimi | 0 | 0 | 24 | 0.24 | race | counts | leak | — |
+| Doubao | 0 | 0 | 7 | 0.16 | leak | judge | leak | — |
+| Zo | 0 | 0 | 4 | 0.12 | race | judge | race | — |
+| Perplexity AI | 0 | 0 | 2 | 0.08 | npe | judge | npe | — |
+| Ernie Bot | 0 | 0 | 2 | 0.08 | leak | judge | leak | — |
+| Amazon Q | 0 | 0 | 2 | 0.08 | leak | judge | leak | — |
+| PARRY | 0 | 0 | 1 | 0.05 | heisenbug | judge | heisenbug | — |
+| Cleverbot ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| SmarterChild ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Jabberwacky ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Racter | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| Eugene Goostman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MegaHAL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dr. Sbaitso ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Chai AI ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Kuki AI ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SimSimi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| GigaChat ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Genial Understander System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Artificial Linguistic Internet Computer Entity ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Neuro-sama ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Robot Monk Xian'er | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Ultra Hal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Brave Leo ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): ELIZA (counts said leak, now off-by-one), Microsoft Copilot (counts said race, now npe)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## chatbot
+_Name a chatbot or AI assistant_
+
+Works on my machine:
+- [ ] Racter
+- [ ] Jabberwacky
+- [ ] Mark V. Shaney
+- [ ] other: 
+
+Bit Flip:
+- [ ] Genial Understander System
+- [ ] Artificial Linguistic Internet Computer Entity
+- [ ] Robot Monk Xian'er
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 13 |
+| harvest | done | 16 |
+| filter | done | 26 |
+| compare | done | 0 |
+| escalate | done | 20 |
+| merge | done | 11 |
+| aliases | done | 20 |
+| recall | failed | 77 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## chatbot
+_Name a chatbot or AI assistant_
+
+Works on my machine:
+- [ ] Racter
+- [ ] Jabberwacky
+- [ ] Mark V. Shaney
+- [ ] other: 
+
+Bit Flip:
+- [ ] Genial Understander System
+- [ ] Artificial Linguistic Internet Computer Entity
+- [ ] Robot Monk Xian'er
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 13 |
+| harvest | done | 16 |
+| filter | done | 26 |
+| compare | done | 0 |
+| escalate | done | 20 |
+| merge | done | 11 |
+| aliases | done | 20 |
+| recall | failed | 13 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 22:17 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (17): Woebot, Bixby, Mycroft, Hound, Almond, S Voice, Viv, Clova, Meena, BlenderBot, Le Chat, Pi, HuggingChat, Tongyi Qianwen, Amelia, Intercom Fin, Poe.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/chatbot.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## chatbot
+_Name a chatbot or AI assistant_
+
+Works on my machine:
+- [ ] Racter
+- [ ] Jabberwacky
+- [ ] Mark V. Shaney
+- [ ] other: 
+
+Bit Flip:
+- [ ] Genial Understander System
+- [ ] Artificial Linguistic Internet Computer Entity
+- [ ] Robot Monk Xian'er
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 13 |
+| harvest | done | 16 |
+| filter | done | 26 |
+| compare | done | 0 |
+| escalate | done | 20 |
+| merge | done | 11 |
+| aliases | done | 15 |
+| recall | failed | 0 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-30 22:23 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/chatbot.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (Robot Monk Xian'er; Racter): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 0, pass B kept 38 of 161 harvested lines |
+| obvious coverage | PASS | 12/12 obvious answers accepted |
+| head recall | PASS | head 31/31 common and mid probe answers playable (100%); all depths 50/53 (94%); 3 Inbox-only, 0 added to the Inbox; misses: Julia, Nina, Einstein Bots (design/recall/chatbot-probe.md) |
+| link coverage | PASS | 44/59 answers have an article (0 found now) (75%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
+| answer count | PASS | 59 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 12 | 12 |
+| Memory leak | 17 | 17 |
+| Race condition | 14 | 14 |
+| Heisenbug | 11 | 11 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 3.
+
+Source gaps (report only, adopting a source is the owner's call): 7 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/chatbot.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: Robot Monk Xian'er**: A 2017 chatbot run by a Buddhist temple in China, real and checkable, that almost nobody would name off the top of their head.
+- **Works on my machine: Racter**: A 1980s program whose machine-written book The Policeman's Beard Is Half Constructed became a cult oddity people still retell as a curiosity of early AI.
+
+Contenders:
+
+- Bit Flip: Genial Understander System: An obscure 1970s SRI natural-language dialogue system, real and verifiable, but more known to researchers than to a quiz crowd.
+- Bit Flip: Artificial Linguistic Internet Computer Entity: A famous Loebner Prize winner, but its name is widely known enough that it is less exotic than Xian'er.
+- Works on my machine: ELIZA: The original 1966 chatbot and Weizenbaum's secretary anecdote make it a classic in-joke, though it is so mainstream that it reads as a safe answer.
+- Works on my machine: Tay: Microsoft's 2016 Twitter bot that was taught to post offensive content within hours is a story people retell, but it is more a cautionary news item than a show-off pick.
+- Works on my machine: Jabberwacky: A learning chatbot from the 1980s to 2000s with an odd history, but it lacks the cult status that would make it a clever pick.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## chatbot
+_Name a chatbot or AI assistant_
+
+Works on my machine:
+- [ ] Racter
+- [ ] Jabberwacky
+- [ ] Mark V. Shaney
+- [ ] other: 
+
+Bit Flip:
+- [ ] Genial Understander System
+- [ ] Artificial Linguistic Internet Computer Entity
+- [ ] Robot Monk Xian'er
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 13 |
+| harvest | done | 16 |
+| filter | done | 26 |
+| compare | done | 0 |
+| escalate | done | 20 |
+| merge | done | 11 |
+| aliases | done | 15 |
+| recall | done | 11 |
+| links | done | 0 |
+| precision | done | 21 |
+| search | done | 0 |
+| report | running |  |

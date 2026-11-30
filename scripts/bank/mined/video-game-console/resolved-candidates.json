@@ -1,0 +1,404 @@
+{
+ "video-game-console": [
+  {
+   "name": "Advanced Programmable Video System",
+   "aliases": [
+    "APF-MP1000"
+   ],
+   "judge": "race",
+   "why": "Dedicated home console; model alias"
+  },
+  {
+   "name": "Action Max",
+   "aliases": [],
+   "judge": "race",
+   "why": "Released home console"
+  },
+  {
+   "name": "Coleco Telstar",
+   "aliases": [],
+   "judge": "race",
+   "why": "Dedicated home console"
+  },
+  {
+   "name": "Color TV-Game",
+   "aliases": [],
+   "judge": "race",
+   "why": "Nintendo dedicated home console"
+  },
+  {
+   "name": "Konix Multisystem",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Released 1989 UK home console"
+  },
+  {
+   "name": "LaserActive",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Pioneer home console, released"
+  },
+  {
+   "name": "Magnavox Odyssey 2",
+   "aliases": [],
+   "judge": "race",
+   "why": "Released home console, Videopac regional"
+  },
+  {
+   "name": "N-Gage",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Handheld, but phone-hybrid"
+  },
+  {
+   "name": "Ouya",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Released Android home console"
+  },
+  {
+   "name": "PlayStation TV",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sony released microconsole"
+  },
+  {
+   "name": "Playdia",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Bandai released home console"
+  },
+  {
+   "name": "Philips Tele-Game series",
+   "aliases": [],
+   "judge": "race",
+   "why": "Dedicated Philips home consoles"
+  },
+  {
+   "name": "TV Tennis Electrotennis",
+   "aliases": [],
+   "judge": "race",
+   "why": "Dedicated home console"
+  },
+  {
+   "name": "Xbox Series X",
+   "aliases": [
+    "Xbox Series S",
+    "Xbox Series X and Series S"
+   ],
+   "judge": "off-by-one",
+   "why": "Home console; Series S alias"
+  },
+  {
+   "name": "Apple Pippin",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named leak example, released console"
+  },
+  {
+   "name": "Arcadia 2001",
+   "aliases": [],
+   "judge": "race",
+   "why": "Emerson dedicated console"
+  },
+  {
+   "name": "New Nintendo 3DS",
+   "aliases": [],
+   "judge": "leak",
+   "why": "3DS hardware model, handheld"
+  },
+  {
+   "name": "Atari 2700",
+   "aliases": [],
+   "judge": "race",
+   "why": "Atari 2600 variant console"
+  },
+  {
+   "name": "Atari Game Brain",
+   "aliases": [],
+   "judge": "race",
+   "why": "Released Atari handheld console"
+  },
+  {
+   "name": "Commodore 64 Games System",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "C64 console variant, not computer"
+  },
+  {
+   "name": "Chameleon (console)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named console; generic name"
+  },
+  {
+   "name": "Children's Discovery System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named children's console"
+  },
+  {
+   "name": "Cybiko",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Handheld; closer to PDA"
+  },
+  {
+   "name": "Dingoo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Released handheld gaming console"
+  },
+  {
+   "name": "Digi Casse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named console in category"
+  },
+  {
+   "name": "Fuze Tomahawk F1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named handheld console"
+  },
+  {
+   "name": "Game Axe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named console in category"
+  },
+  {
+   "name": "Hasbro iON",
+   "aliases": [],
+   "judge": "race",
+   "why": "Hasbro released handheld console"
+  },
+  {
+   "name": "Jungle (console)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named console in category"
+  },
+  {
+   "name": "Mi2 (console)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named console in category"
+  },
+  {
+   "name": "Mojo (microconsole)",
+   "aliases": [],
+   "judge": "race",
+   "why": "Released Android microconsole"
+  },
+  {
+   "name": "My Vision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named console in category"
+  },
+  {
+   "name": "Palladium Tele-Cassetten Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named console in category"
+  },
+  {
+   "name": "Pixter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named console in category"
+  },
+  {
+   "name": "Pocket Dream Console",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named handheld console"
+  },
+  {
+   "name": "Red Jade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named console; little verifiable"
+  },
+  {
+   "name": "SHG Black Point FS 1003/FS 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named console; model-number name"
+  },
+  {
+   "name": "Ultravision Video Arcade System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dedicated 1970s home console"
+  },
+  {
+   "name": "1292 Advanced Programmable Video System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dedicated home console, Radofin lineage"
+  },
+  {
+   "name": "Arduboy",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open-source handheld game console"
+  },
+  {
+   "name": "Logitech G Cloud",
+   "aliases": [],
+   "judge": "race",
+   "why": "Branded gaming handheld console"
+  },
+  {
+   "name": "Caanoo",
+   "aliases": [],
+   "judge": "race",
+   "why": "GP2X-lineage handheld console"
+  },
+  {
+   "name": "GCW Zero",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open-source handheld console"
+  },
+  {
+   "name": "Game Gadget",
+   "aliases": [],
+   "judge": "race",
+   "why": "Handheld console, model name"
+  },
+  {
+   "name": "Merlin (console)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Parker Brothers handheld game unit"
+  },
+  {
+   "name": "Swinxs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Console article; unsure of membership"
+  },
+  {
+   "name": "Tele-Fever",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Console article; unsure of membership"
+  },
+  {
+   "name": "VG Pocket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Handheld; unsure of membership"
+  },
+  {
+   "name": "XGP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Console article; unsure of membership"
+  },
+  {
+   "name": "Atari Joystick Controller TV Video Game System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Atari-branded dedicated console; unsure"
+  },
+  {
+   "name": "Anbernic RG351",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Emulation handheld; PC-based or console?"
+  },
+  {
+   "name": "Anbernic RG35XXSP",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Emulation handheld; PC-based or console?"
+  },
+  {
+   "name": "Anbernic RG552",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Emulation handheld; PC-based or console?"
+  },
+  {
+   "name": "Ayn Odin",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Android handheld; PC-based or console?"
+  },
+  {
+   "name": "GPD XD",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Android handheld; PC-based or console?"
+  },
+  {
+   "name": "JXD S5100",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Android handheld; PC-based or console?"
+  },
+  {
+   "name": "Retroid Pocket 2",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Emulation handheld; PC-based or console?"
+  },
+  {
+   "name": "TRDR Pocket",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Retro handheld; PC-based or console?"
+  },
+  {
+   "name": "CT510",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Console article; unsure of membership"
+  },
+  {
+   "name": "Control-Vision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Console article; unsure of membership"
+  },
+  {
+   "name": "Computer Mah-jong Yakuman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mahjong device; console status unclear"
+  },
+  {
+   "name": "EVO Smart Console",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Android console; PC-based or console?"
+  }
+ ]
+}

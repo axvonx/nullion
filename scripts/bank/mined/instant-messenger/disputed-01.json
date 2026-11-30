@@ -1,0 +1,57 @@
+[
+ {
+  "name": "Gadu-Gadu",
+  "a": {
+   "name": "Gadu-Gadu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Message Session Relay Protocol",
+  "a": {
+   "name": "Message Session Relay Protocol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Message Session Relay Protocol (Wikipedia Category:VoIP protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OMA Instant Messaging and Presence Service",
+  "a": {
+   "name": "OMA Instant Messaging and Presence Service",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OMA Instant Messaging and Presence Service (Wikipedia Category:IMS services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CenterIM",
+  "a": {
+   "name": "CenterIM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ICQ",
+  "a": null,
+  "b": {
+   "name": "ICQ",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,236 @@
+{
+ "keyboard-layout": [
+  {
+   "name": "AZERTY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AZERTY (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Albanian keyboard layout",
+   "aliases": [
+    "Tastiera shqip"
+   ],
+   "judge": "leak",
+   "evidence": "Albanian keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Bit-paired keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bit-paired keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Blickensderfer",
+   "aliases": [
+    "Blickensderfer typewriter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blickensderfer typewriter (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "BÉPO",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BÉPO (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Colemak",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Colemak (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Dvorak",
+   "aliases": [
+    "Dvorak keyboard layout"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Dvorak keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Dzongkha keyboard layout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dzongkha keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "ECMA-23",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECMA-23 (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "EurKEY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EurKEY (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "FITALY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FITALY (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "German extended keyboard layout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "German extended keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "HCESAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HCESAR (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Icelandic keyboard layout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Icelandic keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "InScript",
+   "aliases": [
+    "InScript keyboard"
+   ],
+   "judge": "leak",
+   "evidence": "InScript keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Intellark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intellark (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "ЙЦУКЕН",
+   "aliases": [
+    "JCUKEN"
+   ],
+   "judge": "npe",
+   "evidence": "JCUKEN (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Jawi keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jawi keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "KALQ",
+   "aliases": [
+    "KALQ keyboard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KALQ keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Khmer keyboard layout",
+   "aliases": [
+    "Khmer keyboard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Khmer keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Latin International",
+   "aliases": [
+    "Latin International keyboard layout"
+   ],
+   "judge": "race",
+   "evidence": "Latin International keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "MessagEase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MessagEase (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Neo",
+   "aliases": [
+    "Neo (keyboard layout)"
+   ],
+   "judge": "npe",
+   "evidence": "Neo (keyboard layout) (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "PLUM",
+   "aliases": [
+    "PLUM keyboard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PLUM keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "QWERTY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "QWERTY (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "QWERTZ",
+   "aliases": [
+    "German keyboard layout"
+   ],
+   "judge": "off-by-one",
+   "evidence": "German keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Romanian keyboard layout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Romanian keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "SKY",
+   "aliases": [
+    "SKY (keyboard layout)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SKY (keyboard layout) (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Swarachakra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swarachakra (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Tamil 99",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tamil 99 (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Thai Kedmanee keyboard layout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thai Kedmanee keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Thai Pattachote keyboard layout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thai Pattachote keyboard layout (Wikipedia Category:Keyboard layouts (article titles))"
+  },
+  {
+   "name": "Turkish F-keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turkish F-keyboard (Wikipedia Category:Keyboard layouts (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Dvorak",
+  "Colemak",
+  "BÉPO"
+ ],
+ "bitflip_candidates": [
+  "Blickensderfer",
+  "Bit-paired keyboard",
+  "Swarachakra"
+ ]
+}

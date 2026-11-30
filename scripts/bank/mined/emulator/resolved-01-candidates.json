@@ -1,0 +1,17 @@
+{
+ "emulator": [
+  {
+   "name": "openMSX",
+   "aliases": [],
+   "judge": "race",
+   "why": "MSX home-computer emulator, packaged by pkgsrc"
+  },
+  {
+   "name": "Mac286",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wikipedia x86 emulator; hardware scope unverified"
+  }
+ ]
+}

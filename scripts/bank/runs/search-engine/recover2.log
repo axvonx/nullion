@@ -1,0 +1,20 @@
+[search-engine] plan: done (skipped)
+[search-engine] harvest: done (skipped)
+[search-engine] filter: done (skipped)
+[search-engine] compare: done (skipped)
+[search-engine] escalate: done (skipped)
+[search-engine] merge: done (skipped)
+[search-engine] aliases: done (skipped)
+[search-engine] recall: running...
+[search-engine] recall: done in 1s
+[search-engine] links: running...
+[search-engine] links: done in 0s
+[search-engine] precision: running...
+[search-engine] precision: done in 0s
+[search-engine] search: running...
+[search-engine] search: done in 0s
+[search-engine] report: running...
+[search-engine] report: done in 0s
+[search-engine] COMPLETE (still status: draft). Report: bank/reports/search-engine.md
+[search-engine] NEEDS A LOOK: scripts/bank/plans/search-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[search-engine] NEEDS A LOOK: Bit Flip / Works on my machine are PRELIMINARY (Veronica; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)

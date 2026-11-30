@@ -1,0 +1,21 @@
+--- haiku call, 39s, exit 0, prompt 8918 chars, stdout 5960 chars
+d sharing programs", "answers": [{"name": "Soulseek", "aliases": ["SoulSeek", "Soulseek client"], "depth": "off-by-one"}, {"name": "Kazaa", "aliases": ["KaZaA", "Kazaa Media Desktop"], "depth": "off-by-one"}, {"name": "LimeWire", "aliases": ["Limewire", "LimeWire client"], "depth": "npe"}, {"name": "eMule", "aliases": ["eMule client", "Emule"], "depth": "npe"}, {"name": "Morpheus", "aliases": ["Morpheus client", "Morpheus P2P"], "depth": "npe"}, {"name": "Shareaza", "aliases": ["Shareaza client", "Shareaza P2P"], "depth": "mid"}, {"name": "WinMX", "aliases": ["WinMX client", "Winmx"], "depth": "mid"}, {"name": "Ares Galaxy", "aliases": ["Ares", "Ares P2P"], "depth": "mid"}, {"name": "iMesh", "aliases": ["iMesh client", "iMesh P2P"], "depth": "mid"}, {"name": "BearShare", "aliases": ["Bearshare", "BearShare client"], "depth": "mid"}, {"name": "Grokster", "aliases": ["Grokster client", "Grokster P2P"], "depth": "deep"}, {"name": "Aimster", "aliases": ["Aimster client", "Aimster P2P"], "depth": "deep"}, {"name": "Gnucleus", "aliases": ["Gnucleus client", "Gnucleus Gnutella"], "depth": "deep"}, {"name": "Phex", "aliases": ["Phex client", "Phex Gnutella"], "depth": "deep"}, {"name": "EarthStation 5", "aliases": ["EarthStation5", "ES5"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:File sharing networks", "why": "named sharing programs and clients"}, {"kind": "wiki", "ref": "Category:File sharing communities", "why": "community sharing clients and programs"}]}]}
+stderr: usage: 5169 in, 9447 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py file-sharing  [1s, exit 0]
+file-sharing: 17 aliases, 2 new answers, 0 promoted from the Inbox
+
+--- haiku call, 14s, exit 0, prompt 3359 chars, stdout 2655 chars
+07 academic paper."},{"guess": "Swarmcast", "member": true, "name": "Swarmcast", "tier": "heisenbug", "why": "Swarm-based content distribution system that downloads from multiple peers."},{"guess": "I2PSnark", "member": true, "name": "I2PSnark", "tier": "heisenbug", "why": "BitTorrent client bundled with the I2P anonymity network for sharing files."},{"guess": "Mainline DHT", "member": true, "name": "Mainline DHT", "tier": "race", "why": "The distributed hash table peer network used by BitTorrent clients."},{"guess": "Mojo Nation", "member": true, "name": "Mojo Nation", "tier": "race", "why": "Early P2P file-sharing system that used micropayments to reward peers."},{"guess": "iMesh", "member": true, "name": "iMesh", "tier": "heisenbug", "why": "Early P2P file-sharing client, listed in the scope's examples."},{"guess": "BearShare", "member": true, "name": "BearShare", "tier": "leak", "why": "Gnutella-network file-sharing client from the early 2000s."},{"guess": "Grokster", "member": true, "name": "Grokster", "tier": "leak", "why": "P2P file-sharing client, central to the MGM v. Grokster case."},{"guess": "Aimster", "member": true, "name": "Aimster", "tier": "race", "why": "P2P file-sharing service that ran over AOL Instant Messenger."},{"guess": "Gnucleus", "member": true, "name": "Gnucleus", "tier": "heisenbug", "why": "Gnutella client for file sharing."},{"guess": "Phex", "member": true, "name": "Phex", "tier": "heisenbug", "why": "Java-based Gnutella peer-to-peer client."}]
+stderr: usage: 2753 in, 3040 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py file-sharing  [0s, exit 0]
+file-sharing: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 2s, exit 0, prompt 3174 chars, stdout 193 chars
+[{"guess": "Filetopia", "member": false, "name": "Filetopia", "tier": "", "why": "I can't identify a real, named file-sharing network, protocol or client by this name, so I can't confirm it."}]
+stderr: usage: 2636 in, 128 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py file-sharing  [0s, exit 0]
+file-sharing: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 3s, exit 0, prompt 3174 chars, stdout 177 chars
+[{"guess": "Filetopia", "member": false, "name": "Filetopia", "tier": null, "why": "I don't know of any peer-to-peer or file-sharing network, protocol or client by this name."}]
+stderr: usage: 2636 in, 213 out

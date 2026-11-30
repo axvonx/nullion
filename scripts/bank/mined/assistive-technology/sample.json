@@ -1,0 +1,120 @@
+[
+ {
+  "name": "Intel Reader",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VisioBraille",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Footmouse",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tecla Shield",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Live Caption",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JAWS",
+  "aliases": [
+   "JAWS (screen reader)",
+   "Job Access With Speech",
+   "Jaws for Windows"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Voice Access",
+  "aliases": [
+   "Android Voice Access"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Perkins Brailler",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "TalkBack",
+  "aliases": [
+   "Android TalkBack",
+   "Google TalkBack"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Kurzweil 1000",
+  "aliases": [
+   "K1000"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Yasr",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DECtalk",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Focus Braille",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OutSpoken",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Liblouis",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BrailleNote",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "tdsr",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OrCam device",
+  "aliases": [
+   "OrCam"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Narrator",
+  "aliases": [
+   "Narrator (Windows)",
+   "Windows Narrator"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Ease of Access",
+  "aliases": [
+   "Easy Access"
+  ],
+  "tier": "Memory leak"
+ }
+]

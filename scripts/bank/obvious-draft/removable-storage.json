@@ -1,0 +1,157 @@
+[
+ {
+  "name": "CD",
+  "aliases": [
+   "Compact Disc",
+   "Compact Disk"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DVD",
+  "aliases": [
+   "Digital Versatile Disc",
+   "Digital Video Disc"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CD-ROM",
+  "aliases": [
+   "CDROM",
+   "Compact Disc Read-Only Memory"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Blu-ray",
+  "aliases": [
+   "Blu-ray Disc",
+   "Bluray",
+   "BD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CD-R",
+  "aliases": [
+   "CD Recordable",
+   "CDR"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DVD-RAM",
+  "aliases": [
+   "DVDRAM",
+   "DVD RAM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LaserDisc",
+  "aliases": [
+   "Laser Disc",
+   "Laserdisc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HD DVD",
+  "aliases": [
+   "High Definition DVD",
+   "HDDVD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CD-RW",
+  "aliases": [
+   "CD Rewritable",
+   "CDRW"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Video CD",
+  "aliases": [
+   "VCD",
+   "Video Compact Disc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MiniDisc",
+  "aliases": [
+   "Mini Disc",
+   "Minidisc"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MO disc",
+  "aliases": [
+   "Magneto-optical disc",
+   "Magneto-optical disk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UMD",
+  "aliases": [
+   "Universal Media Disc",
+   "Universal Media Disk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "floppy disk",
+  "aliases": [
+   "Floppy",
+   "Floppy disc",
+   "Diskette"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "3.5-inch floppy disk",
+  "aliases": [
+   "3.5 inch floppy disk",
+   "3.5in floppy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zip",
+  "aliases": [
+   "Iomega Zip",
+   "Zip disk"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Jaz",
+  "aliases": [
+   "Iomega Jaz",
+   "Jaz disk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SuperDisk",
+  "aliases": [
+   "LS-120",
+   "LS120",
+   "Super Disk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SyQuest EZ135",
+  "aliases": [
+   "EZ135",
+   "SyQuest EZ-135"
+  ],
+  "tier": "npe"
+ }
+]

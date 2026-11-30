@@ -1,0 +1,488 @@
+[
+ {
+  "name": "FriendFeed",
+  "a": {
+   "name": "FriendFeed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FriendFeed (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": {
+   "name": "FriendFeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FriendFeed (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yik Yak",
+  "a": {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Yik Yak (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yik Yak (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Skyrock",
+  "a": {
+   "name": "Skyrock",
+   "aliases": [
+    "Skyrock (social network site)"
+   ],
+   "judge": "leak",
+   "evidence": "Skyrock (social network site) (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": {
+   "name": "Skyrock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Skyrock (social network site) (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "StudiVZ",
+  "a": {
+   "name": "StudiVZ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StudiVZ (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ask.fm",
+  "a": {
+   "name": "Ask.fm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ask.fm (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": {
+   "name": "Ask.fm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ask.fm (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Taringa!",
+  "a": {
+   "name": "Taringa!",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Taringa! (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": {
+   "name": "Taringa!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taringa! (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Habbo",
+  "a": {
+   "name": "Habbo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Habbo (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": {
+   "name": "Habbo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Habbo (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gowalla",
+  "a": {
+   "name": "Gowalla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gowalla (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": {
+   "name": "Gowalla",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gowalla (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BeReal",
+  "a": {
+   "name": "BeReal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BeReal (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Lapse",
+  "a": {
+   "name": "Lapse",
+   "aliases": [
+    "Lapse (social network)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lapse (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Vero",
+  "a": {
+   "name": "Vero",
+   "aliases": [
+    "Vero (app)"
+   ],
+   "judge": "race",
+   "evidence": "Vero (app) (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Letterboxd",
+  "a": {
+   "name": "Letterboxd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Letterboxd (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Spoutible",
+  "a": {
+   "name": "Spoutible",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spoutible (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ibibo",
+  "a": {
+   "name": "Ibibo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ibibo (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Rate Your Music",
+  "a": {
+   "name": "Rate Your Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rate Your Music (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Movim",
+  "a": {
+   "name": "Movim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Movim (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Qeep",
+  "a": {
+   "name": "Qeep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qeep (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zynn",
+  "a": {
+   "name": "Zynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zynn (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gettr",
+  "a": {
+   "name": "Gettr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gettr (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tbh",
+  "a": {
+   "name": "Tbh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tbh (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yubo",
+  "a": {
+   "name": "Yubo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Yubo (Wikipedia Category:Social networking services (article titles))"
+  },
+  "b": {
+   "name": "Yubo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yubo (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TikTok",
+  "a": null,
+  "b": {
+   "name": "TikTok",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Anderson v. TikTok (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ConnectU",
+  "a": null,
+  "b": {
+   "name": "ConnectU",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConnectU (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fanfou",
+  "a": null,
+  "b": {
+   "name": "Fanfou",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fanfou (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Musical.ly",
+  "a": null,
+  "b": {
+   "name": "Musical.ly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Musical.ly (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dubsmash",
+  "a": null,
+  "b": {
+   "name": "Dubsmash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dubsmash (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pebble",
+  "a": null,
+  "b": {
+   "name": "Pebble",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pebble (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Whisper",
+  "a": null,
+  "b": {
+   "name": "Whisper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whisper (app) (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Secret",
+  "a": null,
+  "b": {
+   "name": "Secret",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Secret (app) (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Brightkite",
+  "a": null,
+  "b": {
+   "name": "Brightkite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brightkite (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dodgeball",
+  "a": null,
+  "b": {
+   "name": "Dodgeball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dodgeball (service) (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Keek",
+  "a": null,
+  "b": {
+   "name": "Keek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keek (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Anobii",
+  "a": null,
+  "b": {
+   "name": "Anobii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anobii (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Baidu Space",
+  "a": null,
+  "b": {
+   "name": "Baidu Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baidu Space (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ShareChat",
+  "a": null,
+  "b": {
+   "name": "ShareChat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ShareChat (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fling",
+  "a": null,
+  "b": {
+   "name": "Fling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fling (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Faves.com",
+  "a": null,
+  "b": {
+   "name": "Faves.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Faves.com (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Faces",
+  "a": null,
+  "b": {
+   "name": "Faces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AncientFaces (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Whyville",
+  "a": null,
+  "b": {
+   "name": "Whyville",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whyville (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wimkin",
+  "a": null,
+  "b": {
+   "name": "Wimkin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wimkin (Wikipedia Category:Social networking services (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "name": "iOS",
+  "aliases": [
+   "Apple iOS",
+   "IOS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "iPadOS",
+  "aliases": [
+   "iPad OS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iPhone OS",
+  "aliases": [
+   "iPhoneOS",
+   "original iPhone OS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Symbian",
+  "aliases": [
+   "Symbian OS",
+   "SymbianOS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Palm OS",
+  "aliases": [
+   "PalmOS",
+   "Palm Pilot OS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BlackBerry OS",
+  "aliases": [
+   "Blackberry OS",
+   "BB OS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows Phone",
+  "aliases": [
+   "WP7",
+   "Windows Phone 8"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows Mobile",
+  "aliases": [
+   "WinMo",
+   "Windows Mobile 6.5"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Android",
+  "aliases": [
+   "Google Android",
+   "Android OS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Sailfish OS",
+  "aliases": [
+   "SailfishOS",
+   "Sailfish"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tizen",
+  "aliases": [
+   "Samsung Tizen",
+   "Tizen OS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Firefox OS",
+  "aliases": [
+   "FirefoxOS",
+   "Boot to Gecko"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KaiOS",
+  "aliases": [
+   "Kai OS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "webOS",
+  "aliases": [
+   "WebOS",
+   "HP webOS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HarmonyOS",
+  "aliases": [
+   "Huawei HarmonyOS",
+   "Harmony OS"
+  ],
+  "tier": "npe"
+ }
+]

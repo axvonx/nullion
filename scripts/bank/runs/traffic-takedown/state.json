@@ -1,0 +1,36 @@
+{
+ "id": "traffic-takedown",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:42+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:52+00:00"
+  },
+  "harvest": {
+   "status": "failed",
+   "started": "2026-11-30T22:07:52+00:00",
+   "seconds": 10,
+   "error": "harvest produced 3 lines in 1 batches: the plan's sources are too thin"
+  }
+ },
+ "gates": {},
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/traffic-takedown.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 86,
+  "summary": "traffic-takedown: 83 mined lines from 3 sources -> 1 batches in scripts/bank/mined/traffic-takedown"
+ },
+ "filter": [
+  "batch-00.a: 0 kept",
+  "batch-00.b: 0 kept"
+ ]
+}

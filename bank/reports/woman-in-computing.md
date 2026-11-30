@@ -1,0 +1,264 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+## woman-in-computing
+
+31 candidates; 21 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Grace Hopper | 2 | 29 | 25 | 0.40 | womm | pin | npe | — |
+| Barbara Liskov | 2 | 4 | 0 | 0.40 | leak | judge | leak | — |
+| Tiziana Margaria | 0 | 3 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| Mary Jean Harrold | 0 | 2 | 0 | 0.32 | race | judge | race | — |
+| Amy J. Ko | 0 | 2 | 0 | 0.32 | heisenbug | judge | heisenbug | — |
+| Laurie Williams | 0 | 2 | 0 | 0.32 | heisenbug | judge | heisenbug | — |
+| Stephanie Forrest | 0 | 1 | 0 | 0.20 | race | judge | race | — |
+| Jane Cleland-Huang | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Mary Shaw | 0 | 1 | 0 | 0.20 | race | judge | race | — |
+| Tsong Yueh Chen | 0 | 1 | 0 | 0.20 | bitflip | pin | heisenbug | — |
+| Frances Allen ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Monica S. Lam ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Susan L. Graham ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Radhia Cousot ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Claire Le Goues ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Margaret-Anne Storey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Robyn Lutz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sandra Slaughter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Doris Carver ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rosemary Kisembo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Paola Inverardi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dorina Petriu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Letizia Jaccheri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Magy Seif El-Nasr ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lin Tan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Birgit Penzenstadler ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anita Carleton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arlene Minkiewicz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sue Black ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Barbara Kitchenham ⚠ no evidence | 0 | 0 | 1 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mona Demaidi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## woman-in-computing
+_Name a woman in computing_
+
+Works on my machine:
+- [ ] Grace Hopper
+- [ ] Barbara Liskov
+- [ ] Frances Allen
+- [ ] other: 
+
+Bit Flip:
+- [ ] Tsong Yueh Chen
+- [ ] Doris Carver
+- [ ] Anita Carleton
+- [ ] Radhia Cousot
+- [ ] Stephanie Forrest
+- [ ] Paola Inverardi
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 7 |
+| harvest | done | 0 |
+| filter | done | 23 |
+| compare | done | 0 |
+| escalate | done | 14 |
+| merge | done | 10 |
+| aliases | done | 13 |
+| recall | failed | 72 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## woman-in-computing
+_Name a woman in computing_
+
+Works on my machine:
+- [ ] Grace Hopper
+- [ ] Barbara Liskov
+- [ ] Frances Allen
+- [ ] other: 
+
+Bit Flip:
+- [ ] Tsong Yueh Chen
+- [ ] Doris Carver
+- [ ] Anita Carleton
+- [ ] Radhia Cousot
+- [ ] Stephanie Forrest
+- [ ] Paola Inverardi
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 7 |
+| harvest | done | 0 |
+| filter | done | 23 |
+| compare | done | 0 |
+| escalate | done | 14 |
+| merge | done | 10 |
+| aliases | done | 13 |
+| recall | failed | 7 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 22:19 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): Kathleen Booth, Ida Rhodes, Jean Bartik, Ruth Teitelbaum, Cynthia Dwork, Lenore Blum, Anna Karlin, Dana Angluin, Joan Feigenbaum, Nancy Lynch, Sophie Wilson, Lynn Conway, Evelyn Berezin, Mary Allen Wilkes, Erna Schneider Hoover, Jennifer Rexford, Mary Jane Irwin, Adele Goldberg, Anita Borg, Irene Greif, Valerie Taylor, Timnit Gebru, Joy Buolamwini, Daphne Koller, Wendy Hall, Dorothy Denning, Barbara Grosz, Susan Dumais, Mary Lou Soffa, Ruzena Bajcsy, Margaret Martonosi, Cynthia Breazeal, Julia Hirschberg, Eva Tardos, Maria Klawe, Ayanna Howard, Jeannette Wing, Mary Lou Jepsen.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/woman-in-computing.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## woman-in-computing
+_Name a woman in computing_
+
+Works on my machine:
+- [ ] Grace Hopper
+- [ ] Barbara Liskov
+- [ ] Frances Allen
+- [ ] other: 
+
+Bit Flip:
+- [ ] Tsong Yueh Chen
+- [ ] Doris Carver
+- [ ] Anita Carleton
+- [ ] Radhia Cousot
+- [ ] Stephanie Forrest
+- [ ] Paola Inverardi
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 7 |
+| harvest | done | 0 |
+| filter | done | 23 |
+| compare | done | 0 |
+| escalate | done | 14 |
+| merge | done | 10 |
+| aliases | done | 21 |
+| recall | failed | 0 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 7/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-30 22:23 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/woman-in-computing.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (Tsong Yueh Chen; Grace Hopper): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 29, pass B kept 30 of 2462 harvested lines |
+| obvious coverage | PASS | 10/10 obvious answers accepted |
+| head recall | PASS | head 29/29 common and mid probe answers playable (100%); all depths 49/52 (94%); 3 Inbox-only, 0 added to the Inbox; misses: Kathleen McNulty, Frances Holberton, Lucy Suchman (design/recall/woman-in-computing-probe.md) |
+| link coverage | PASS | 32/76 answers have an article (0 found now) (42%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 7/20 with acceptable tier |
+| answer count | PASS | 76 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 1 | 1 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 6 | 6 |
+| Memory leak | 5 | 5 |
+| Race condition | 16 | 16 |
+| Heisenbug | 46 | 46 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 3.
+
+Source gaps (report only, adopting a source is the owner's call): 3 listed answers the bank lacks; 13 proposed sources exist (design/source-audit/woman-in-computing.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: Tsong Yueh Chen**: A software testing researcher who co-invented metamorphic testing, a real and verifiable method for checking programs without a known correct output, that almost nobody would name unprompted.
+- **Works on my machine: Grace Hopper**: The famous moth found in the Harvard Mark II, often retold as the origin of the word "debugging", makes her the clever pick for a show-off.
+
+Contenders:
+
+- Bit Flip: Radhia Cousot: A co-founder of abstract interpretation, a foundational static-analysis theory, but she is well known enough in programming-language circles that a trivia player might name her.
+- Bit Flip: Stephanie Forrest: A computer scientist known for genetic algorithms and computational immunology, a real and unusual choice that few would type.
+- Bit Flip: Doris Carver: A software engineering researcher known for work on software testing and debugging, a real name that few players would recall.
+- Works on my machine: Barbara Liskov: The Liskov substitution principle is a well-known programming maxim that a show-off might cite, though her name is less of a retold story than Hopper's.
+- Works on my machine: Frances Allen: The first woman to win the Turing Award and a pioneer of compiler optimisation, respected but less of a story or in-joke for players to reach for.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## woman-in-computing
+_Name a woman in computing_
+
+Works on my machine:
+- [ ] Grace Hopper
+- [ ] Barbara Liskov
+- [ ] Frances Allen
+- [ ] other: 
+
+Bit Flip:
+- [ ] Tsong Yueh Chen
+- [ ] Doris Carver
+- [ ] Anita Carleton
+- [ ] Radhia Cousot
+- [ ] Stephanie Forrest
+- [ ] Paola Inverardi
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 7 |
+| harvest | done | 0 |
+| filter | done | 23 |
+| compare | done | 0 |
+| escalate | done | 14 |
+| merge | done | 10 |
+| aliases | done | 21 |
+| recall | done | 1 |
+| links | done | 0 |
+| precision | done | 13 |
+| search | done | 0 |
+| report | running |  |

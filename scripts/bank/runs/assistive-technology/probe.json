@@ -1,0 +1,549 @@
+[
+ {
+  "name": "JAWS",
+  "aliases": [
+   "Job Access With Speech",
+   "Jaws for Windows"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "common"
+ },
+ {
+  "name": "NVDA",
+  "aliases": [
+   "NonVisual Desktop Access",
+   "NV Access"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "common"
+ },
+ {
+  "name": "Narrator",
+  "aliases": [
+   "Windows Narrator"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "common"
+ },
+ {
+  "name": "VoiceOver",
+  "aliases": [
+   "VO",
+   "Voice Over",
+   "Apple VoiceOver"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "common"
+ },
+ {
+  "name": "TalkBack",
+  "aliases": [
+   "Android TalkBack",
+   "Google TalkBack"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "common"
+ },
+ {
+  "name": "Orca",
+  "aliases": [
+   "GNOME Orca",
+   "Orca screen reader"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "common"
+ },
+ {
+  "name": "ChromeVox",
+  "aliases": [
+   "Chrome Vox",
+   "Chromebook ChromeVox"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "mid"
+ },
+ {
+  "name": "System Access",
+  "aliases": [
+   "Serotek System Access"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "mid"
+ },
+ {
+  "name": "Hal",
+  "aliases": [
+   "IBM Hal",
+   "Hal screen reader"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "mid"
+ },
+ {
+  "name": "Voice Dream Reader",
+  "aliases": [
+   "Voice Dream",
+   "VDR"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "mid"
+ },
+ {
+  "name": "Kurzweil 3000",
+  "aliases": [
+   "Kurzweil",
+   "Kurzweil3000"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "deep"
+ },
+ {
+  "name": "Window-Eyes",
+  "aliases": [
+   "Window Eyes",
+   "WindowEyes"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "deep"
+ },
+ {
+  "name": "Emacspeak",
+  "aliases": [
+   "Emacs Speak"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "deep"
+ },
+ {
+  "name": "Speakup",
+  "aliases": [
+   "speakup kernel",
+   "Speakup console"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "deep"
+ },
+ {
+  "name": "Fenrir",
+  "aliases": [
+   "Fenrir console screen reader"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "deep"
+ },
+ {
+  "name": "Screen Reader/2",
+  "aliases": [
+   "Screen Reader 2",
+   "IBM Screen Reader/2",
+   "SR/2"
+  ],
+  "sub_kind": "Screen readers",
+  "depth": "deep"
+ },
+ {
+  "name": "ZoomText",
+  "aliases": [
+   "Zoomtext",
+   "ZoomText Magnifier"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Magnifier",
+  "aliases": [
+   "Magnifier",
+   "Microsoft Magnifier"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "common"
+ },
+ {
+  "name": "macOS Zoom",
+  "aliases": [
+   "Mac Zoom",
+   "Screen Zoom"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "common"
+ },
+ {
+  "name": "Increase Contrast",
+  "aliases": [
+   "macOS Increase Contrast"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "common"
+ },
+ {
+  "name": "Dolphin SuperNova",
+  "aliases": [
+   "SuperNova",
+   "Dolphin Supernova"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "mid"
+ },
+ {
+  "name": "ZoomText Fusion",
+  "aliases": [
+   "Fusion"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "mid"
+ },
+ {
+  "name": "MAGic",
+  "aliases": [
+   "MAGic Screen Magnifier",
+   "Freedom Scientific MAGic"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows High Contrast",
+  "aliases": [
+   "High Contrast",
+   "Windows High Contrast mode"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "mid"
+ },
+ {
+  "name": "Color Filters",
+  "aliases": [
+   "macOS Color Filters"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "mid"
+ },
+ {
+  "name": "CloseView",
+  "aliases": [
+   "Close View",
+   "Mac CloseView"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "deep"
+ },
+ {
+  "name": "Gnopernicus",
+  "aliases": [
+   "GNOME Gnopernicus",
+   "Gnopernicus magnifier"
+  ],
+  "sub_kind": "Magnification and display accommodations",
+  "depth": "deep"
+ },
+ {
+  "name": "Braille display",
+  "aliases": [
+   "Refreshable braille display",
+   "Refreshable Braille"
+  ],
+  "sub_kind": "Braille",
+  "depth": "common"
+ },
+ {
+  "name": "BRLTTY",
+  "aliases": [
+   "Braille TTY",
+   "brltty"
+  ],
+  "sub_kind": "Braille",
+  "depth": "common"
+ },
+ {
+  "name": "Braille Sense",
+  "aliases": [
+   "BrailleSense",
+   "HumanWare Braille Sense"
+  ],
+  "sub_kind": "Braille",
+  "depth": "mid"
+ },
+ {
+  "name": "Focus Braille",
+  "aliases": [
+   "Focus 40 Braille",
+   "Freedom Scientific Focus"
+  ],
+  "sub_kind": "Braille",
+  "depth": "mid"
+ },
+ {
+  "name": "BrailleNote",
+  "aliases": [
+   "Braille Note",
+   "BrailleNote Touch"
+  ],
+  "sub_kind": "Braille",
+  "depth": "mid"
+ },
+ {
+  "name": "Perkins Brailler",
+  "aliases": [
+   "Perkins brailler",
+   "Perkins Braille writer"
+  ],
+  "sub_kind": "Braille",
+  "depth": "deep"
+ },
+ {
+  "name": "Orbit Reader",
+  "aliases": [
+   "Orbit Reader 20"
+  ],
+  "sub_kind": "Braille",
+  "depth": "deep"
+ },
+ {
+  "name": "Braille Edge",
+  "aliases": [
+   "Freedom Scientific Braille Edge",
+   "Braille Edge 40"
+  ],
+  "sub_kind": "Braille",
+  "depth": "deep"
+ },
+ {
+  "name": "Sticky Keys",
+  "aliases": [
+   "StickyKeys",
+   "Sticky key"
+  ],
+  "sub_kind": "Keyboard and pointer accommodations",
+  "depth": "common"
+ },
+ {
+  "name": "Filter Keys",
+  "aliases": [
+   "FilterKeys"
+  ],
+  "sub_kind": "Keyboard and pointer accommodations",
+  "depth": "common"
+ },
+ {
+  "name": "Slow Keys",
+  "aliases": [
+   "SlowKeys"
+  ],
+  "sub_kind": "Keyboard and pointer accommodations",
+  "depth": "common"
+ },
+ {
+  "name": "Mouse Keys",
+  "aliases": [
+   "MouseKeys"
+  ],
+  "sub_kind": "Keyboard and pointer accommodations",
+  "depth": "common"
+ },
+ {
+  "name": "Toggle Keys",
+  "aliases": [
+   "ToggleKeys",
+   "Toggle key"
+  ],
+  "sub_kind": "Keyboard and pointer accommodations",
+  "depth": "mid"
+ },
+ {
+  "name": "Accessibility Keyboard",
+  "aliases": [
+   "Mac Accessibility Keyboard"
+  ],
+  "sub_kind": "Keyboard and pointer accommodations",
+  "depth": "mid"
+ },
+ {
+  "name": "Bounce Keys",
+  "aliases": [
+   "BounceKeys"
+  ],
+  "sub_kind": "Keyboard and pointer accommodations",
+  "depth": "deep"
+ },
+ {
+  "name": "Dwell Click",
+  "aliases": [
+   "Dwell clicking",
+   "DwellClick"
+  ],
+  "sub_kind": "Keyboard and pointer accommodations",
+  "depth": "deep"
+ },
+ {
+  "name": "Easy Access",
+  "aliases": [
+   "Apple Easy Access",
+   "Mac Easy Access"
+  ],
+  "sub_kind": "Keyboard and pointer accommodations",
+  "depth": "deep"
+ },
+ {
+  "name": "Switch Control",
+  "aliases": [
+   "macOS Switch Control"
+  ],
+  "sub_kind": "Switch access and scanning",
+  "depth": "common"
+ },
+ {
+  "name": "Switch Access",
+  "aliases": [
+   "Android Switch Access"
+  ],
+  "sub_kind": "Switch access and scanning",
+  "depth": "common"
+ },
+ {
+  "name": "AssistiveTouch",
+  "aliases": [
+   "Assistive Touch",
+   "iOS AssistiveTouch"
+  ],
+  "sub_kind": "Switch access and scanning",
+  "depth": "mid"
+ },
+ {
+  "name": "Tecla Shield",
+  "aliases": [
+   "Tecla",
+   "Tecla switch"
+  ],
+  "sub_kind": "Switch access and scanning",
+  "depth": "deep"
+ },
+ {
+  "name": "Dragon NaturallySpeaking",
+  "aliases": [
+   "Dragon",
+   "Dragon Naturally Speaking",
+   "DNS"
+  ],
+  "sub_kind": "Speech and voice control",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Speech Recognition",
+  "aliases": [
+   "WSR",
+   "Speech Recognition"
+  ],
+  "sub_kind": "Speech and voice control",
+  "depth": "common"
+ },
+ {
+  "name": "Voice Access",
+  "aliases": [
+   "Android Voice Access"
+  ],
+  "sub_kind": "Speech and voice control",
+  "depth": "common"
+ },
+ {
+  "name": "Voice Control",
+  "aliases": [
+   "macOS Voice Control",
+   "Mac Voice Control"
+  ],
+  "sub_kind": "Speech and voice control",
+  "depth": "mid"
+ },
+ {
+  "name": "Dragon Dictate",
+  "aliases": [
+   "Dragon Dictate for Mac"
+  ],
+  "sub_kind": "Speech and voice control",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM ViaVoice",
+  "aliases": [
+   "Via Voice",
+   "ViaVoice"
+  ],
+  "sub_kind": "Speech and voice control",
+  "depth": "deep"
+ },
+ {
+  "name": "Tobii Dynavox",
+  "aliases": [
+   "Tobii",
+   "Tobii Eye Tracker"
+  ],
+  "sub_kind": "Alternative input for severe disability",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Eye Control",
+  "aliases": [
+   "Eye Control"
+  ],
+  "sub_kind": "Alternative input for severe disability",
+  "depth": "mid"
+ },
+ {
+  "name": "Sip-and-puff",
+  "aliases": [
+   "sip and puff",
+   "sip puff"
+  ],
+  "sub_kind": "Alternative input for severe disability",
+  "depth": "mid"
+ },
+ {
+  "name": "Tobii Pathfinder",
+  "aliases": [
+   "Pathfinder"
+  ],
+  "sub_kind": "Alternative input for severe disability",
+  "depth": "mid"
+ },
+ {
+  "name": "HeadMouse",
+  "aliases": [
+   "Head Mouse"
+  ],
+  "sub_kind": "Alternative input for severe disability",
+  "depth": "deep"
+ },
+ {
+  "name": "Camera Mouse",
+  "aliases": [
+   "CameraMouse"
+  ],
+  "sub_kind": "Alternative input for severe disability",
+  "depth": "deep"
+ },
+ {
+  "name": "Eyegaze Edge",
+  "aliases": [
+   "LC Technologies Eyegaze",
+   "Eyegaze"
+  ],
+  "sub_kind": "Alternative input for severe disability",
+  "depth": "deep"
+ },
+ {
+  "name": "OptiKey",
+  "aliases": [
+   "Opti Key"
+  ],
+  "sub_kind": "Alternative input for severe disability",
+  "depth": "deep"
+ },
+ {
+  "name": "Dasher",
+  "aliases": [
+   "Dasher text entry"
+  ],
+  "sub_kind": "Alternative input for severe disability",
+  "depth": "deep"
+ }
+]

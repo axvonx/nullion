@@ -1,0 +1,42 @@
+{
+ "bitflip": {
+  "name": "Gnopernicus",
+  "why": "A real GNOME-era Linux screen reader from the early 2000s that almost no one would name, and it is easy to verify in GNOME accessibility history."
+ },
+ "womm": [
+  {
+   "name": "Emacspeak",
+   "why": "Raman's Emacs speech layer is a famous cult oddity that hackers retell, since a full desktop is driven by audio inside a text editor."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Optophone",
+    "why": "A 1913 device that turns printed letters into tones for blind readers, real and historic but better known than Gnopernicus."
+   },
+   {
+    "name": "Optacon",
+    "why": "A 1970s tactile reader that vibrates pin arrays under the finger, obscure but well documented and no longer widely used."
+   },
+   {
+    "name": "Lightwriter",
+    "why": "An early speech-output communication device for people who cannot speak, real but rarely typed by anyone outside AAC history."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Dasher",
+    "why": "A zoom-based predictive text interface that players find delightful to show off, though it lacks the in-joke status of Emacspeak."
+   },
+   {
+    "name": "BRLTTY",
+    "why": "A console braille daemon that many Linux users know, but it reads as solid infrastructure rather than a show-off pick."
+   },
+   {
+    "name": "Speakup",
+    "why": "The Linux kernel's console screen reader, a cult favourite among specialists but too niche for most players to reach for."
+   }
+  ]
+ }
+}

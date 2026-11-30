@@ -1,0 +1,66 @@
+{
+ "software-failure": [
+  {
+   "name": "Stagefright",
+   "aliases": [
+    "Stagefright (bug)"
+   ],
+   "judge": "leak",
+   "why": "Named Android vulnerability with documented story"
+  },
+  {
+   "name": "BlueKeep",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named RDP vulnerability with documented history"
+  },
+  {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "SSL 3.0 attack; named failure borderline"
+  },
+  {
+   "name": "Zerologon",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named Netlogon vulnerability, documented story"
+  },
+  {
+   "name": "Windows Metafile vulnerability",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic-sounding Windows vulnerability; unclear name"
+  },
+  {
+   "name": "PrintNightmare",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named Print Spooler vulnerability, documented story"
+  },
+  {
+   "name": "Hertzbleed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CPU side-channel attack; named failure borderline"
+  },
+  {
+   "name": "Ripple20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Treck TCP/IP library vulnerabilities"
+  },
+  {
+   "name": "DROWN attack",
+   "aliases": [
+    "DROWN"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SSLv2 attack; named failure borderline"
+  }
+ ]
+}

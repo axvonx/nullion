@@ -1,0 +1,20 @@
+{
+ "instant-messenger": [
+  {
+   "name": "ICQ",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Miranda NG",
+  "Tox",
+  "Centericq"
+ ],
+ "bitflip_candidates": [
+  "Movim",
+  "Fama IM",
+  "Libervia"
+ ]
+}

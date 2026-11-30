@@ -1,0 +1,102 @@
+{
+ "Stacked autoencoder": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named deep autoencoder family (Bengio, Vincent et al.); SAE is an acronym alias. Disambiguation page of SAE is the only evidence, but the architecture is well documented. Race fits specialists."
+ },
+ "Hypernetwork": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named design where one network generates another's weights (Ha et al. 2016). Kept from memory with no article or source line, but it clearly exists. Race fits specialists."
+ },
+ "Neural ODE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named continuous-depth architecture (Chen et al. 2018, NeurIPS best paper). Wikipedia 'Neural differential equation' supports it. The long form is an alias. Leak fits domain people."
+ },
+ "Recursive neural network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both Wikipedia neural-network categories and has its own article. Socher-style tree-structured architecture. Leak fits domain people."
+ },
+ "Perceiver": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named architecture (Jaegle et al. 2021) in the scope's attention and transformer sub-kind. Wikipedia article supports it. Leak fits domain people."
+ },
+ "Residual neural network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Full name of ResNet, which is in scope; torchvision and Keras source lines support it. ResNet is well known, so npe fits."
+ },
+ "MobileNetV3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named CNN architecture from the MobileNet family; torchvision models source line 'mobilenetv3' supports it. Specialist knowledge fits race."
+ },
+ "General regression neural network": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real GRNN (Specht 1991), supported by both Wikipedia category lines and its own article. Memory leak is too easy for a niche RBF-style regression net; race or heisenbug fits better, since RBF network is already race."
+ },
+ "ADALINE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real classic single-layer network (Widrow and Hoff); Wikipedia category and article support it. It is taught in intro courses, so heisenbug (deep internals only) is too deep. Leak or race fits better."
+ },
+ "S4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Structured state space sequence model (Gu et al. 2021), in scope under state-space sequence models. Disambiguation page supports it. Less famous than Mamba, so race fits."
+ },
+ "U-Net": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real convolutional architecture, in both Wikipedia categories with its own article. The scope spec places U-Net in npe, not memory leak."
+ },
+ "Cellular neural network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named family (Chua and Yang 1988), in the Wikipedia neural-network category with its own article. CeNN is a short abbreviation alias. Niche, but domain people know it, so leak fits."
+ },
+ "GraphSAGE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graph network (Hamilton et al. 2017) in scope under graph neural networks. Kept from memory, and it clearly exists. Less famous than GCN, which is leak, so race fits."
+ },
+ "Convolutional deep belief network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named architecture (Lee et al. 2009) in the Wikipedia category with its own article. CDBN is an acronym alias. Niche beyond DBN, so race fits."
+ },
+ "Kolmogorov–Arnold network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named architecture (Liu et al. 2024) in the Wikipedia category; the plural form is only an inflection alias. KAN is known to ML people, so leak fits."
+ },
+ "Vision transformer": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in scope as Vision Transformer; torchvision and Wikipedia sources support it. It is as widely known as ResNet and Transformer, so npe fits better than memory leak."
+ },
+ "Siamese neural network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named architecture in both Wikipedia categories with its own article. Widely used for one-shot and similarity tasks, so memory leak fits."
+ },
+ "Time delay neural network": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real classic speech architecture (Waibel 1989), in both Wikipedia categories. It is niche outside speech, so race fits better than memory leak."
+ },
+ "Recurrent neural network": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Core in-scope recurrent family, in both Wikipedia categories with its own article. RNN is about as famous as CNN and Transformer, so it should be off-by-one, not npe."
+ },
+ "Learning Vector Quantization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kohonen's LVQ prototype-based network, in the Wikipedia artificial neural networks category with its own article. Niche, so heisenbug is plausible."
+ }
+}

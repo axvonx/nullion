@@ -1,0 +1,38 @@
+{
+ "bitflip": {
+  "name": "BitlBee",
+  "why": "An IRC server that bridges IM networks such as XMPP, ICQ and MSN into IRC channels, so almost nobody would name it as an instant messenger."
+ },
+ "womm": [],
+ "womm_none": "No accepted messenger has the iconic, retold status of the owner's picks; the obscure ones (Tox, Gadu-Gadu, Centericq) are niche but not clever oddities or in-jokes.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Finch",
+    "why": "A text-mode ncurses front end to libpurple that runs multi-network chat in a terminal, but it is mostly a niche Pidgin sibling."
+   },
+   {
+    "name": "Mcabber",
+    "why": "A small console XMPP client that is real and exotic, though it is barely known outside Unix terminal users."
+   },
+   {
+    "name": "Tkabber",
+    "why": "A Tcl/Tk XMPP client from the Jabber era, real and verifiable, but rarely typed by anyone."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Tox",
+    "why": "A serverless, encrypted messenger protocol with a cult following and a history of ambitious, abandoned forks, but no famous joke or anecdote."
+   },
+   {
+    "name": "Gadu-Gadu",
+    "why": "Poland's long-running messenger, known for its well-known bugs and the national nostalgia around it, though it is regional rather than a show-off pick."
+   },
+   {
+    "name": "Centericq",
+    "why": "A cult console ICQ client from the Unix world that nerds remember fondly, but it is not a famous oddity."
+   }
+  ]
+ }
+}

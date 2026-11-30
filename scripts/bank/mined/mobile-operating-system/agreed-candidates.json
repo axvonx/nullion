@@ -1,0 +1,299 @@
+{
+ "mobile-operating-system": [
+  {
+   "name": "Android",
+   "aliases": [
+    "Android (operating system)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iOS",
+   "aliases": [
+    "iPhone OS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPadOS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Symbian",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EPOC",
+   "aliases": [
+    "EPOC (operating system)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Series 40",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palm OS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [
+    "GEOS (16-bit operating system)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlackBerry OS",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BlackBerry 10",
+   "aliases": [
+    "BB10"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BlackBerry Tablet OS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows CE",
+   "aliases": [
+    "Windows CE 5.0",
+    "Windows Embedded CE 6.0",
+    "Windows Embedded Compact 7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [
+    "Windows Mobile 2003",
+    "Windows Mobile 5.0",
+    "Windows Mobile 6.0",
+    "Windows Mobile 6.1",
+    "Windows Mobile 6.5"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [
+    "Windows Phone 7",
+    "Windows Phone 8",
+    "Windows Phone 8.1",
+    "Windows Phone 8.x"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Windows 10 Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fire OS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Firefox OS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KaiOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "webOS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LuneOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tizen",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bada",
+   "aliases": [
+    "Bada (operating system)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HarmonyOS",
+   "aliases": [
+    "HarmonyOS 5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sailfish OS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mer",
+   "aliases": [
+    "Mer (software distribution)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MeeGo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Maemo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ubuntu Touch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mobian",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Replicant",
+   "aliases": [
+    "Replicant (operating system)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LineageOS",
+   "aliases": [
+    "CyanogenMod"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GrapheneOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CalyxOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CopperheadOS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DivestOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "/e/",
+   "aliases": [
+    "/e/ (operating system)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Paranoid Android",
+   "aliases": [
+    "Paranoid Android (operating system)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OmniROM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crDroid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PixelExperience",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Resurrection Remix OS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BharOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IodéOS",
+   "aliases": [
+    "IodeOS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aurora OS",
+   "aliases": [
+    "Aurora OS (Russian mobile platform)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qt Extended",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "REX OS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magic Cap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PenPoint OS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access Linux Platform",
+   "aliases": [
+    "ALP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mobilinux",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

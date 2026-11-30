@@ -1,0 +1,42 @@
+{
+ "bitflip": {
+  "name": "Farbfeld",
+  "why": "A deliberately minimal 2008 suckless format with a fixed header and raw RGBA16 pixels, so almost no one has heard of it, yet it is real and verifiable."
+ },
+ "womm": [
+  {
+   "name": "XBM",
+   "why": "The X Bitmap format is plain C source, a header of #define lines and a byte array, so an image file is also valid code that people love to show off."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Utah RLE",
+    "why": "A real 1980s University of Utah run-length format that is obscure enough to surprise most people."
+   },
+   {
+    "name": "Sun Raster",
+    "why": "A real Sun Microsystems raster format, known to Unix veterans but rarely named by others."
+   },
+   {
+    "name": "Scitex CT",
+    "why": "A real continuous-tone format from the Scitex prepress systems, exotic and rarely typed."
+   }
+  ],
+  "womm": [
+   {
+    "name": "PCX",
+    "why": "The PC Paintbrush format is famous in DOS circles but is a mid-tier name rather than a true oddity."
+   },
+   {
+    "name": "ILBM",
+    "why": "The Amiga IFF bitmap format is a cult favourite among retro fans, though it is less of a clever in-joke than XBM."
+   },
+   {
+    "name": "TGA",
+    "why": "Truevision's Targa format is a well-known legacy format with a retold story, but it is more standard than clever."
+   }
+  ]
+ }
+}

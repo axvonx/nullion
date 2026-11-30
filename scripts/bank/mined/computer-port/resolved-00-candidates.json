@@ -1,0 +1,140 @@
+{
+ "computer-port": [
+  {
+   "name": "Phone connector (audio)",
+   "aliases": [
+    "headphone jack",
+    "audio jack"
+   ],
+   "judge": "npe",
+   "why": "3.5 mm TRS jack family"
+  },
+  {
+   "name": "Modular connector",
+   "aliases": [],
+   "judge": "leak",
+   "why": "RJ-45/RJ-11 family, modular plugs"
+  },
+  {
+   "name": "Parallel ATA",
+   "aliases": [
+    "PATA"
+   ],
+   "judge": "leak",
+   "why": "40-pin IDE ribbon standard"
+  },
+  {
+   "name": "Mobile High-Definition Link",
+   "aliases": [
+    "MHL"
+   ],
+   "judge": "race",
+   "why": "micro-USB-based display connector"
+  },
+  {
+   "name": "Micro-DVI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Compact DVI video connector"
+  },
+  {
+   "name": "VESA Enhanced Video Connector",
+   "aliases": [
+    "EVC"
+   ],
+   "judge": "heisenbug",
+   "why": "VESA display connector standard"
+  },
+  {
+   "name": "VESA Digital Flat Panel",
+   "aliases": [
+    "DFP"
+   ],
+   "judge": "heisenbug",
+   "why": "VESA flat-panel display connector"
+  },
+  {
+   "name": "JST connector",
+   "aliases": [],
+   "judge": "race",
+   "why": "small wire-to-board connector family"
+  },
+  {
+   "name": "DIN 41612",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "backplane connector; may be internal"
+  },
+  {
+   "name": "EAD socket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "role unverified; unsure of membership"
+  },
+  {
+   "name": "Edge connector",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "card-edge; may be internal slot"
+  },
+  {
+   "name": "Banana connector",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "test/speaker plug; not computer-specific"
+  },
+  {
+   "name": "D-Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Japanese AV connector; computer use unclear"
+  },
+  {
+   "name": "UEXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "embedded board peripheral connector"
+  },
+  {
+   "name": "Pmod Interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "FPGA peripheral connector standard"
+  },
+  {
+   "name": "Data link connector",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "OBD-II diagnostic connector; generic term"
+  },
+  {
+   "name": "HDCI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; computer use unclear"
+  },
+  {
+   "name": "CCJ connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; computer use unverified"
+  },
+  {
+   "name": "Amphenol connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "vendor family; may be generic"
+  }
+ ]
+}

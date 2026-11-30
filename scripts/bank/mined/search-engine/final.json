@@ -1,0 +1,778 @@
+{
+ "search-engine": [
+  {
+   "name": "Google",
+   "aliases": [
+    "Google Search"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bing",
+   "aliases": [
+    "Microsoft Bing"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DuckDuckGo",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Yahoo Search",
+   "aliases": [
+    "Yahoo"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Baidu",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lycos",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Excite",
+   "aliases": [
+    "Excite (web portal)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ask Jeeves",
+   "aliases": [
+    "Ask.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Kagi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dogpile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MetaCrawler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Scholar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HotBot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Startpage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ecosia",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Technorati",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shodan",
+   "aliases": [
+    "Shodan (website)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PubMed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Searx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SearXNG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Images",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WebCrawler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seznam",
+   "aliases": [
+    "Seznam.cz"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sogou",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Naver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Qwant",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gigablast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mojeek",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neeva",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "You.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brave Search",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Swisscows",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "YaCy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cliqz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Million Short",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ahmia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quaero",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exalead",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Daum",
+   "aliases": [
+    "Daum (web portal)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rambler",
+   "aliases": [
+    "Rambler (portal)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Goo",
+   "aliases": [
+    "Goo (search engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Najdi.si",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Search.ch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Parsijoo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Semantic Scholar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CiteSeerX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Academic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Openverse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TinEye",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Swoogle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BlogScope",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BlogPulse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IceRocket",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Koders",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Krugle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Code Search",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kiddle",
+   "aliases": [
+    "Kiddle (search engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KidRex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Picsearch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yippy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fireball",
+   "aliases": [
+    "Fireball (search engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sproose",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shenma",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Info.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Presearch",
+   "aliases": [
+    "Presearch (search engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Marginalia",
+   "aliases": [
+    "Marginalia (search engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AltaVista",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Infoseek",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cuil",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kayak",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Yandex",
+   "aliases": [
+    "Yandex Search"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Accoona",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Science.gov",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "searchcode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MetaGer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Blog Search",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chomp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yebol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Momondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Skyscanner",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Trivago",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "HotelsCombined",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Archie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Veronica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Yep",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google News",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bing Images",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mahalo.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BASE",
+   "aliases": [
+    "BASE (search engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sourcegraph",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Perplexity AI",
+   "aliases": [
+    "Perplexity"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Petal Search",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zoo.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Q-go",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leit.is",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wikiwix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Podscope",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Musipedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seeks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pubget",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PubSub",
+   "aliases": [
+    "PubSub (website)"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Google",
+    "b": "Google Scholar",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google",
+    "b": "Google Images",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google",
+    "b": "Goo",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google",
+    "b": "Google Code Search",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google",
+    "b": "Google Blog Search",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google",
+    "b": "Google News",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Bing",
+    "b": "Bing Images",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Excite",
+    "b": "Daum",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Searx",
+    "b": "SearXNG",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Brave Search",
+    "b": "Presearch",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Goo",
+    "b": "Google Code Search",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Goo",
+    "b": "Kiddle",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Goo",
+    "b": "Fireball",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Goo",
+    "b": "Presearch",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Goo",
+    "b": "Marginalia",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Goo",
+    "b": "Google Blog Search",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Goo",
+    "b": "BASE",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Search.ch",
+    "b": "searchcode",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code Search",
+    "b": "Google Blog Search",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kiddle",
+    "b": "Fireball",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kiddle",
+    "b": "Presearch",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kiddle",
+    "b": "Marginalia",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kiddle",
+    "b": "BASE",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fireball",
+    "b": "Presearch",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fireball",
+    "b": "Marginalia",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fireball",
+    "b": "BASE",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Presearch",
+    "b": "Marginalia",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Presearch",
+    "b": "BASE",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Presearch",
+    "b": "Petal Search",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marginalia",
+    "b": "BASE",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "search-engine": [
+   "search engine"
+  ]
+ }
+}

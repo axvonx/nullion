@@ -1,0 +1,269 @@
+{
+ "instant-messenger": [
+  {
+   "name": "Pidgin",
+   "aliases": [
+    "Pidgin (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Gajim",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Psi",
+   "aliases": [
+    "Psi (instant messaging client)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Kopete",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Adium",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Trillian",
+   "aliases": [
+    "Trillian (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Miranda NG",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Empathy",
+   "aliases": [
+    "Empathy (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Finch",
+   "aliases": [
+    "Finch (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Instantbird",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tkabber",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Conversations",
+   "aliases": [
+    "Conversations (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Talk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Facebook Messenger",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IChat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Skype",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Viber",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Telegram",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Wire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Discord",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Slack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hangouts",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Olvid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ayttm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BitlBee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Centericq",
+   "aliases": [
+    "CenterIM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Licq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spark",
+   "aliases": [
+    "Spark (XMPP client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xabber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mcabber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Profanity",
+   "aliases": [
+    "Profanity (instant messaging client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vacuum-IM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qTox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tox",
+   "aliases": [
+    "Tox (protocol)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Matrix",
+   "aliases": [
+    "Matrix (protocol)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NeoChat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quaternion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ruqola",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gadu-Gadu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Message Session Relay Protocol",
+   "aliases": [
+    "MSRP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OMA Instant Messaging and Presence Service",
+   "aliases": [
+    "IMPS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ICQ",
+   "aliases": [],
+   "judge": "off-by-one"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Centericq ← CenterIM"
+  ],
+  "decisions": [
+   {
+    "a": "Psi",
+    "b": "Profanity",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centericq",
+    "b": "CenterIM",
+    "score": 1.09,
+    "vetted": "same",
+    "same": true
+   }
+  ]
+ }
+}

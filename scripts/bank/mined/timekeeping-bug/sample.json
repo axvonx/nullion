@@ -1,0 +1,97 @@
+[
+ {
+  "name": "Excel 1900 leap year bug",
+  "aliases": [
+   "Excel 1900 date bug"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "NTP era rollover 2036",
+  "aliases": [
+   "Network Time Protocol era rollover"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Patriot missile failure at Dhahran",
+  "aliases": [
+   "Patriot missile Dhahran failure"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "NTP era rollover",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Boeing 787 248-day bug",
+  "aliases": [
+   "787 248-day bug",
+   "787 Dreamliner 248-day bug"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Year 10,000 problem",
+  "aliases": [
+   "Y10K"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Year 2038 problem",
+  "aliases": [
+   "Y2038",
+   "Y2038 problem",
+   "2038 problem",
+   "Y2K38",
+   "Epochalypse",
+   "2038 bug"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Cloudflare 2017 leap second",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "2012 leap second",
+  "aliases": [
+   "leap second 2012",
+   "2012 leap second bug",
+   "June 2012 leap second"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Y2K22 bug",
+  "aliases": [
+   "Y2K22",
+   "Y22K",
+   "Y2K22 problem"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Year 2000 problem",
+  "aliases": [
+   "Y2K",
+   "Millennium bug",
+   "Y2K bug",
+   "Y2K problem"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "GPS week number rollover",
+  "aliases": [
+   "GPS week rollover",
+   "1999 GPS week rollover",
+   "2019 GPS week rollover"
+  ],
+  "tier": "Memory leak"
+ }
+]

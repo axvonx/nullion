@@ -1,0 +1,571 @@
+{
+ "keyboard-layout": [
+  {
+   "name": "AZERTY",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Albanian keyboard layout",
+   "aliases": [
+    "Tastiera shqip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bit-paired keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Blickensderfer",
+   "aliases": [
+    "Blickensderfer typewriter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BÉPO",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Colemak",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Dvorak",
+   "aliases": [
+    "Dvorak keyboard layout"
+   ],
+   "judge": "off-by-one",
+   "pin": "womm"
+  },
+  {
+   "name": "ECMA-23",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EurKEY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HCESAR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Icelandic",
+   "aliases": [
+    "Icelandic keyboard layout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "InScript",
+   "aliases": [
+    "InScript keyboard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intellark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JCUKEN",
+   "aliases": [
+    "ЙЦУКЕН"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Jawi",
+   "aliases": [
+    "Jawi keyboard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KALQ",
+   "aliases": [
+    "KALQ keyboard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Khmer",
+   "aliases": [
+    "Khmer keyboard",
+    "Khmer keyboard layout"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Latin International",
+   "aliases": [
+    "Latin International keyboard layout"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MessagEase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neo",
+   "aliases": [
+    "Neo (keyboard layout)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PLUM",
+   "aliases": [
+    "PLUM keyboard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Romanian",
+   "aliases": [
+    "Romanian keyboard layout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "QWERTY",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "QWERTZ",
+   "aliases": [
+    "German keyboard layout"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "German extended",
+   "aliases": [
+    "German extended keyboard layout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SKY",
+   "aliases": [
+    "SKY (keyboard layout)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Swarachakra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tamil 99",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kedmanee",
+   "aliases": [
+    "Thai Kedmanee keyboard layout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pattachote",
+   "aliases": [
+    "Thai Pattachote keyboard layout"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turkish F-keyboard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSA keyboard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dzongkha",
+   "aliases": [
+    "Dzongkha keyboard layout"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FITALY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Georgian",
+   "aliases": [
+    "Georgian keyboard"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Urdu",
+   "aliases": [
+    "Urdu keyboard"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Albanian keyboard layout",
+    "b": "Dvorak",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Albanian keyboard layout",
+    "b": "Icelandic",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Albanian keyboard layout",
+    "b": "Khmer",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Albanian keyboard layout",
+    "b": "Neo",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Albanian keyboard layout",
+    "b": "Romanian",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Albanian keyboard layout",
+    "b": "QWERTZ",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Albanian keyboard layout",
+    "b": "SKY",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Albanian keyboard layout",
+    "b": "Dzongkha",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dvorak",
+    "b": "Icelandic",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dvorak",
+    "b": "Khmer",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dvorak",
+    "b": "Neo",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dvorak",
+    "b": "Romanian",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dvorak",
+    "b": "QWERTZ",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dvorak",
+    "b": "SKY",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dvorak",
+    "b": "Dzongkha",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Icelandic",
+    "b": "Khmer",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Icelandic",
+    "b": "Neo",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Icelandic",
+    "b": "Romanian",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Icelandic",
+    "b": "QWERTZ",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Icelandic",
+    "b": "SKY",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Icelandic",
+    "b": "Dzongkha",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jawi",
+    "b": "KALQ",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jawi",
+    "b": "CSA keyboard",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KALQ",
+    "b": "PLUM",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KALQ",
+    "b": "CSA keyboard",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Khmer",
+    "b": "Neo",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Khmer",
+    "b": "Romanian",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Khmer",
+    "b": "QWERTZ",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Khmer",
+    "b": "SKY",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Khmer",
+    "b": "Kedmanee",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Khmer",
+    "b": "Dzongkha",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Neo",
+    "b": "Romanian",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Neo",
+    "b": "QWERTZ",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Neo",
+    "b": "SKY",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Neo",
+    "b": "Dzongkha",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLUM",
+    "b": "Urdu",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Romanian",
+    "b": "QWERTZ",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Romanian",
+    "b": "German extended",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Romanian",
+    "b": "SKY",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Romanian",
+    "b": "Dzongkha",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QWERTY",
+    "b": "QWERTZ",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QWERTZ",
+    "b": "German extended",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "QWERTZ",
+    "b": "SKY",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QWERTZ",
+    "b": "Kedmanee",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QWERTZ",
+    "b": "Dzongkha",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SKY",
+    "b": "Dzongkha",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kedmanee",
+    "b": "Pattachote",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "keyboard-layout": [
+   "keyboard"
+  ]
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "top-level-domain": [
+  {
+   "name": "ac",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Active Ascension Island ccTLD, delegated"
+  },
+  {
+   "name": "be",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Belgium ccTLD, widely known"
+  },
+  {
+   "name": "es",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Spain ccTLD, widely known"
+  },
+  {
+   "name": "hk",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Hong Kong ccTLD, delegated"
+  },
+  {
+   "name": "ie",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Ireland ccTLD, widely known"
+  },
+  {
+   "name": "kr",
+   "aliases": [],
+   "judge": "npe",
+   "why": "South Korea ccTLD, widely known"
+  },
+  {
+   "name": "mx",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Mexico ccTLD, widely known"
+  },
+  {
+   "name": "no",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Norway ccTLD, widely known"
+  },
+  {
+   "name": "se",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Sweden ccTLD, widely known"
+  },
+  {
+   "name": "sg",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Singapore ccTLD, delegated"
+  },
+  {
+   "name": "tw",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Taiwan ccTLD, delegated"
+  },
+  {
+   "name": "za",
+   "aliases": [],
+   "judge": "npe",
+   "why": "South Africa ccTLD, delegated"
+  },
+  {
+   "name": "zr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired Zaire ccTLD, 2001 removal"
+  },
+  {
+   "name": "aero",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Sponsored aviation TLD, delegated"
+  },
+  {
+   "name": "google",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google-operated generic gTLD, delegated"
+  },
+  {
+   "name": "irish",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Irish-language generic gTLD, delegated"
+  },
+  {
+   "name": "frl",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Friulian TLD; delegation status unclear"
+  }
+ ]
+}

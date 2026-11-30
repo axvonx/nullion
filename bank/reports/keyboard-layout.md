@@ -1,0 +1,263 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: keyboard.
+
+## keyboard-layout
+
+36 candidates; 27 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| QWERTY | 0 | 54 | 29 | 0.80 | npe | counts | off-by-one | — |
+| AZERTY | 0 | 1 | 0 | 0.40 | off-by-one | judge | off-by-one | — |
+| Dvorak | 0 | 0 | 2 | 0.40 | womm | pin | off-by-one | — |
+| Khmer | 0 | 1 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| Swarachakra | 0 | 4 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| Urdu | 0 | 0 | 2 | 0.40 | heisenbug | judge | heisenbug | — |
+| Colemak | 0 | 0 | 1 | 0.25 | off-by-one | judge | off-by-one | — |
+| InScript | 0 | 0 | 1 | 0.25 | leak | judge | leak | — |
+| Albanian keyboard layout ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Bit-paired keyboard | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Blickensderfer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BÉPO ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| ECMA-23 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EurKEY ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| HCESAR ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Icelandic ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Intellark ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| JCUKEN ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Jawi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| KALQ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Latin International ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MessagEase ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Neo ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| PLUM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Romanian ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| QWERTZ ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| German extended ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SKY ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tamil 99 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Kedmanee ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Pattachote ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Turkish F-keyboard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CSA keyboard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dzongkha ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FITALY ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Georgian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## keyboard-layout
+_Name a keyboard layout_
+
+Works on my machine:
+- [ ] Dvorak
+- [ ] Colemak
+- [ ] Neo
+- [ ] BÉPO
+- [ ] other: 
+
+Bit Flip:
+- [ ] Blickensderfer
+- [ ] Bit-paired keyboard
+- [ ] Swarachakra
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 9 |
+| harvest | done | 18 |
+| filter | done | 33 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 11 |
+| aliases | done | 14 |
+| recall | failed | 93 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## keyboard-layout
+_Name a keyboard layout_
+
+Works on my machine:
+- [ ] Dvorak
+- [ ] Colemak
+- [ ] Neo
+- [ ] BÉPO
+- [ ] other: 
+
+Bit Flip:
+- [ ] Blickensderfer
+- [ ] Bit-paired keyboard
+- [ ] Swarachakra
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 9 |
+| harvest | done | 18 |
+| filter | done | 33 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 11 |
+| aliases | done | 14 |
+| recall | failed | 13 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 22:18 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Canadian French, Turkish Q, Capewell, Halmak, Engram, Minimak, Norman, Ergo-L, Hangul 2-set, Hangul 3-set, Japanese kana layout, NICOLA, TIS-820, ISIRI 2901, Bulgarian Phonetic.
+- Folded into an existing answer as an alias (5): UK QWERTY -> QWERTY, Spanish QWERTY -> QWERTY, Italian QWERTY -> QWERTY, Swiss German -> QWERTZ, Dvorak-Dealey -> Dvorak.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## keyboard-layout
+_Name a keyboard layout_
+
+Works on my machine:
+- [ ] Dvorak
+- [ ] Colemak
+- [ ] Neo
+- [ ] BÉPO
+- [ ] other: 
+
+Bit Flip:
+- [ ] Blickensderfer
+- [ ] Bit-paired keyboard
+- [ ] Swarachakra
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 9 |
+| harvest | done | 18 |
+| filter | done | 33 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 11 |
+| aliases | done | 15 |
+| recall | failed | 0 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-30 22:23 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/keyboard-layout.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (Bit-paired keyboard; Dvorak): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 36, pass B kept 33 of 356 harvested lines |
+| obvious coverage | PASS | 10/10 obvious answers accepted |
+| head recall | PASS | head 23/25 common and mid probe answers playable (92%); all depths 38/45 (84%); 6 Inbox-only, 1 added to the Inbox; misses: Greek, Ukrainian, Dvorak left-handed, Hangul 390, Sebeolsik, Bangla Phonetic, SI-1452 (design/recall/keyboard-layout-probe.md) |
+| link coverage | PASS | 35/56 answers have an article (0 found now) (62%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
+| answer count | PASS | 56 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 6 | 6 |
+| Memory leak | 12 | 12 |
+| Race condition | 6 | 6 |
+| Heisenbug | 27 | 27 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 7.
+
+Source gaps (report only, adopting a source is the owner's call): 9 listed answers the bank lacks; 8 proposed sources exist (design/source-audit/keyboard-layout.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: Bit-paired keyboard**: A real, obscure ergonomic proposal that pairs keys by binary bit patterns, so almost nobody has ever typed on it.
+- **Works on my machine: Dvorak**: The classic show-off layout: a famous alternative to QWERTY that people name to signal they've rethought typing from scratch.
+
+Contenders:
+
+- Bit Flip: Blickensderfer: A historical typewriter layout from the 1890s with a real, documented key order, but it's a niche history pick rather than an oddity people use.
+- Bit Flip: Swarachakra: A real Indic phonetic layout that is exotic to most players, though it has active users and is less of a pure oddity.
+- Works on my machine: Colemak: A well-known alternative to Dvorak, but it's a second-tier name without the same cult-classic status.
+- Works on my machine: Neo: A celebrated German ergonomic layout with a devoted following, though it's mainly known within German-speaking circles.
+- Works on my machine: BÉPO: A famous French ergonomic layout, respected among enthusiasts but too regional to be a general show-off reach.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## keyboard-layout
+_Name a keyboard layout_
+
+Works on my machine:
+- [ ] Dvorak
+- [ ] Colemak
+- [ ] Neo
+- [ ] BÉPO
+- [ ] other: 
+
+Bit Flip:
+- [ ] Blickensderfer
+- [ ] Bit-paired keyboard
+- [ ] Swarachakra
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 9 |
+| harvest | done | 18 |
+| filter | done | 33 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 11 |
+| aliases | done | 15 |
+| recall | done | 17 |
+| links | done | 0 |
+| precision | done | 25 |
+| search | done | 0 |
+| report | running |  |

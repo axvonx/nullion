@@ -1,0 +1,570 @@
+{
+ "subkinds": [
+  {
+   "name": "emissive panels",
+   "answers": [
+    {
+     "name": "OLED",
+     "aliases": [
+      "Organic LED",
+      "organic light-emitting diode",
+      "OLED display"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AMOLED",
+     "aliases": [
+      "Active-matrix OLED",
+      "active matrix OLED"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "QD-OLED",
+     "aliases": [
+      "QD OLED",
+      "quantum dot OLED"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MicroLED",
+     "aliases": [
+      "Micro LED",
+      "micro-LED"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LED video wall",
+     "aliases": [
+      "LED wall",
+      "LED video display"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Electroluminescent display",
+     "aliases": [
+      "ELD",
+      "EL display",
+      "electroluminescent panel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PMOLED",
+     "aliases": [
+      "Passive-matrix OLED",
+      "passive matrix OLED"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Light-emitting polymer display",
+     "aliases": [
+      "LEP display",
+      "PLED",
+      "polymer LED"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QLED",
+     "aliases": [
+      "Quantum dot LED",
+      "quantum dot light-emitting diode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PhOLED",
+     "aliases": [
+      "Phosphorescent OLED",
+      "phosphorescent organic LED"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WOLED",
+     "aliases": [
+      "White OLED",
+      "white OLED with colour filters"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Display technology",
+     "why": "core display technology articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Display devices",
+     "why": "device and panel type articles"
+    }
+   ]
+  },
+  {
+   "name": "field and surface emission",
+   "answers": [
+    {
+     "name": "FED",
+     "aliases": [
+      "Field emission display",
+      "field-emission display"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SED",
+     "aliases": [
+      "Surface-conduction electron-emitter display",
+      "surface conduction electron emitter display"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CNT-FED",
+     "aliases": [
+      "Carbon nanotube field emission display",
+      "CNT FED"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Display technology",
+     "why": "lists emission-type flat panel articles"
+    }
+   ]
+  },
+  {
+   "name": "transmissive liquid crystal",
+   "answers": [
+    {
+     "name": "LCD",
+     "aliases": [
+      "Liquid crystal display",
+      "liquid-crystal display"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TFT-LCD",
+     "aliases": [
+      "TFT LCD",
+      "thin-film transistor LCD",
+      "thin film transistor LCD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IPS",
+     "aliases": [
+      "In-plane switching",
+      "IPS LCD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TN",
+     "aliases": [
+      "Twisted nematic",
+      "TN LCD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VA",
+     "aliases": [
+      "Vertical alignment",
+      "VA LCD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "STN",
+     "aliases": [
+      "Super-twist nematic",
+      "Supertwist nematic",
+      "super twisted nematic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PALC",
+     "aliases": [
+      "Plasma-addressed liquid crystal",
+      "plasma addressed LCD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AFFS",
+     "aliases": [
+      "Advanced fringe field switching",
+      "fringe field switching",
+      "FFS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blue phase LCD",
+     "aliases": [
+      "Blue-phase LCD",
+      "blue phase liquid crystal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PLS",
+     "aliases": [
+      "Plane-to-line switching",
+      "plane to line switching"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FLCD",
+     "aliases": [
+      "Ferroelectric liquid crystal display",
+      "ferroelectric LCD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Display technology",
+     "why": "LCD mode and panel technology articles"
+    }
+   ]
+  },
+  {
+   "name": "gas discharge",
+   "answers": [
+    {
+     "name": "Plasma display",
+     "aliases": [
+      "plasma",
+      "PDP",
+      "plasma panel",
+      "plasma display panel"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nixie tube",
+     "aliases": [
+      "Nixie",
+      "nixie display"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Neon segment display",
+     "aliases": [
+      "neon segment",
+      "neon display",
+      "segment neon display"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Panaplex",
+     "aliases": [
+      "Panaplex display",
+      "Burroughs Panaplex"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Self-scan panel",
+     "aliases": [
+      "Self-scanned panel",
+      "self-scanning gas discharge display",
+      "self-scan display"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Gas discharge lamps",
+     "why": "gas discharge display types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Display technology",
+     "why": "plasma and character display articles"
+    }
+   ]
+  },
+  {
+   "name": "vacuum tube",
+   "answers": [
+    {
+     "name": "CRT",
+     "aliases": [
+      "Cathode ray tube",
+      "cathode-ray tube",
+      "CRT display"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "VFD",
+     "aliases": [
+      "Vacuum fluorescent display",
+      "vacuum fluorescent"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tektronix storage tube",
+     "aliases": [
+      "Storage tube",
+      "direct-view storage tube",
+      "Tektronix storage CRT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Charactron",
+     "aliases": [
+      "Charactron tube",
+      "Charactron CRT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Penetron",
+     "aliases": [
+      "Penetron tube",
+      "penetron CRT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Beam-index tube",
+     "aliases": [
+      "Beam index tube",
+      "beam-index CRT"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vacuum tube displays",
+     "why": "vacuum tube display types"
+    }
+   ]
+  },
+  {
+   "name": "projection",
+   "answers": [
+    {
+     "name": "DLP",
+     "aliases": [
+      "Digital Light Processing",
+      "digital light processing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LCoS",
+     "aliases": [
+      "Liquid crystal on silicon",
+      "liquid-crystal-on-silicon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "3LCD",
+     "aliases": [
+      "three LCD",
+      "3-LCD",
+      "3 LCD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eidophor",
+     "aliases": [
+      "Eidophor projection",
+      "oil film projection"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "D-ILA",
+     "aliases": [
+      "DILA",
+      "Direct-drive Image Light Amplifier",
+      "D ILA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Grating light valve",
+     "aliases": [
+      "GLV",
+      "grating light valve projection"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Liquid-crystal light valve",
+     "aliases": [
+      "LCLV",
+      "liquid crystal light valve"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Display technology",
+     "why": "projection display technology articles"
+    }
+   ]
+  },
+  {
+   "name": "reflective and bistable",
+   "answers": [
+    {
+     "name": "E-ink",
+     "aliases": [
+      "E Ink",
+      "electronic paper",
+      "e-paper",
+      "ePaper"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Electrophoretic display",
+     "aliases": [
+      "EPD",
+      "electrophoretic display",
+      "electrophoretic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Electrochromic display",
+     "aliases": [
+      "ECD",
+      "electrochromic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Electrowetting display",
+     "aliases": [
+      "Electrowetting",
+      "electrowetting"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gyricon",
+     "aliases": [
+      "Gyricon display",
+      "twisting ball display"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ch-LCD",
+     "aliases": [
+      "Cholesteric LCD",
+      "cholesteric liquid crystal display",
+      "Ch LCD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IMOD",
+     "aliases": [
+      "Interferometric modulator display",
+      "interferometric modulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bistable LCD",
+     "aliases": [
+      "Bistable liquid crystal display",
+      "bistable nematic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZBD",
+     "aliases": [
+      "Zenithal bistable display",
+      "zenithal bistable"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Display technology",
+     "why": "reflective and bistable display articles"
+    }
+   ]
+  },
+  {
+   "name": "electromechanical",
+   "answers": [
+    {
+     "name": "Flip-dot display",
+     "aliases": [
+      "flip-dot",
+      "flipdot",
+      "flip dot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Split-flap display",
+     "aliases": [
+      "split-flap",
+      "split flap display",
+      "Solari board"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Flip-disc display",
+     "aliases": [
+      "flip disc display",
+      "flip-disc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electromechanical engineering",
+     "why": "electromechanical display articles"
+    }
+   ]
+  }
+ ]
+}

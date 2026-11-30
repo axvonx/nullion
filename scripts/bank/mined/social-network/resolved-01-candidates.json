@@ -1,0 +1,235 @@
+{
+ "social-network": [
+  {
+   "name": "FriendFeed",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Friend-graph aggregator social network"
+  },
+  {
+   "name": "Skyrock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French blog and friend social network"
+  },
+  {
+   "name": "StudiVZ",
+   "aliases": [],
+   "judge": "race",
+   "why": "German student social network"
+  },
+  {
+   "name": "Ask.fm",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Profile and follow Q&A network"
+  },
+  {
+   "name": "Taringa!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Argentine social community network"
+  },
+  {
+   "name": "Habbo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Social virtual world with friends"
+  },
+  {
+   "name": "Gowalla",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Location check-in network with friends"
+  },
+  {
+   "name": "BeReal",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Friends-based social photo network"
+  },
+  {
+   "name": "Vero",
+   "aliases": [],
+   "judge": "race",
+   "why": "Follow-based social network app"
+  },
+  {
+   "name": "Letterboxd",
+   "aliases": [],
+   "judge": "race",
+   "why": "Film-sharing social network with follows"
+  },
+  {
+   "name": "Spoutible",
+   "aliases": [],
+   "judge": "race",
+   "why": "Microblogging social network with follows"
+  },
+  {
+   "name": "Ibibo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian social network and portal"
+  },
+  {
+   "name": "Rate Your Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Music social network with profiles"
+  },
+  {
+   "name": "Movim",
+   "aliases": [],
+   "judge": "race",
+   "why": "Federated XMPP social network platform"
+  },
+  {
+   "name": "Qeep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Social network with profiles and contacts"
+  },
+  {
+   "name": "Gettr",
+   "aliases": [],
+   "judge": "race",
+   "why": "Follow-based social network platform"
+  },
+  {
+   "name": "Yubo",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Teen social app with friend links"
+  },
+  {
+   "name": "TikTok",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Video-sharing social network, widely known"
+  },
+  {
+   "name": "ConnectU",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Early college social network, Facebook rival"
+  },
+  {
+   "name": "Fanfou",
+   "aliases": [],
+   "judge": "race",
+   "why": "Chinese microblogging social network"
+  },
+  {
+   "name": "Musical.ly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-TikTok profile-and-follow video network"
+  },
+  {
+   "name": "Brightkite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Location-based social network with friends"
+  },
+  {
+   "name": "Dodgeball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early location-based friend network"
+  },
+  {
+   "name": "Keek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Short-video social network with followers"
+  },
+  {
+   "name": "Anobii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Book-sharing social network with friends"
+  },
+  {
+   "name": "Baidu Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Baidu social blogging space network"
+  },
+  {
+   "name": "ShareChat",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian regional social network"
+  },
+  {
+   "name": "Faves.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Social bookmarking network with friends"
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Local anonymous posting, weak graph"
+  },
+  {
+   "name": "Lapse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Friend meetup app, uncertain network"
+  },
+  {
+   "name": "Zynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Short-video app, unclear profile graph"
+  },
+  {
+   "name": "Dubsmash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Lip-sync video app, weak graph"
+  },
+  {
+   "name": "Pebble",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Social network, name collides with watch"
+  },
+  {
+   "name": "Whisper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Anonymous app, no profile graph"
+  },
+  {
+   "name": "Fling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Social community, uncertain scope fit"
+  },
+  {
+   "name": "Whyville",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kids virtual community with profiles"
+  },
+  {
+   "name": "Wimkin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kids social network and virtual world"
+  }
+ ]
+}

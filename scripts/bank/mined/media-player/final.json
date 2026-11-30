@@ -1,0 +1,1001 @@
+{
+ "media-player": [
+  {
+   "name": "VLC",
+   "aliases": [
+    "VLC media player"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Winamp",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "foobar2000",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "QuickTime Player",
+   "aliases": [
+    "QuickTime"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kodi",
+   "aliases": [
+    "Kodi (software)",
+    "XBMC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MPlayer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mpv",
+   "aliases": [
+    "Mpv (media player)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Audacious",
+   "aliases": [
+    "Audacious (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amarok",
+   "aliases": [
+    "Amarok (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Totem",
+   "aliases": [
+    "GNOME Videos"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rhythmbox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Miro",
+   "aliases": [
+    "Miro (video software)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SMPlayer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clementine",
+   "aliases": [
+    "Clementine (software)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Media Player Classic",
+   "aliases": [
+    "MPC-HC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iTunes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RealPlayer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cmus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "moc",
+   "aliases": [
+    "Music on Console"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mpg123",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Media Player",
+   "aliases": [
+    "Windows Media Player (2022)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AIMP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ALLPlayer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cog",
+   "aliases": [
+    "Cog (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DeaDBeeF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon Player",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elmedia Player",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exaile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Front Row",
+   "aliases": [
+    "Front Row (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GOM Player",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guayadeque Music Player",
+   "aliases": [
+    "Guayadeque"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IINA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JRiver Media Center",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JetAudio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JuK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KMPlayer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kaffeine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LiViD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinDVD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacAmp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MediaMonkey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MusicBee",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Muine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MusikCube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nightingale",
+   "aliases": [
+    "Nightingale (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ogle DVD Player",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PotPlayer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PowerDVD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Qmmp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quod Libet",
+   "aliases": [
+    "Quod Libet (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quintessential Player",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SoundApp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Songbird",
+   "aliases": [
+    "Songbird (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sonique",
+   "aliases": [
+    "Sonique (media player)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tomahawk",
+   "aliases": [
+    "Tomahawk (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XMPlay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xine",
+   "aliases": [
+    "xine-ui"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Media Center",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boxee",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Musicmatch Jukebox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tauon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "alsaplayer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Decibels",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gst123",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gmusicbrowser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kew",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lollypop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "madplay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mikmod",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mpg321",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "musique",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "openmpt123",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sayonara",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Silverjuke",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Strawberry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xmp",
+   "aliases": [
+    "Xbox Media Player"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yarock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ocp",
+   "aliases": [
+    "Open Cubic Player"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "sidplayfp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elisa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fooyin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Celluloid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Parole",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Haruna",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QMPlay2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Showtime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Audion",
+   "aliases": [
+    "Audion (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ecoute",
+   "aliases": [
+    "Ecoute (application)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RealJukebox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SoundJam MP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stremio",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Viewpoint Media Player",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WinPlay3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XMMS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Yahoo Music Jukebox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Core Pocket Media Player",
+   "aliases": [
+    "Core Pocket Media Player"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amberol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aqualung",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g4music",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "goobox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gogglesmm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lxmusic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nuclear",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xmms2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timidity++",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mp3blaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Auxio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vanilla Music",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phonograph Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Retro Music",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phiola",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gramophone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Void Player",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symphony",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Odyssey Music Player",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPC-Qt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bino",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kawaii-player",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "deepin-movie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "epymc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xplayer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XBMC4Xbox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zune software",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "adplay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GNOME Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "goodvibes",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "xmp ← Xbox Media Player"
+  ],
+  "decisions": [
+   {
+    "a": "VLC",
+    "b": "mpv",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VLC",
+    "b": "Media Player Classic",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VLC",
+    "b": "Windows Media Player",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VLC",
+    "b": "Elmedia Player",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VLC",
+    "b": "Sonique",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VLC",
+    "b": "Viewpoint Media Player",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VLC",
+    "b": "Xbox Media Player",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kodi",
+    "b": "Cog",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kodi",
+    "b": "Quod Libet",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kodi",
+    "b": "Audion",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kodi",
+    "b": "XBMC4Xbox",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mpv",
+    "b": "Media Player Classic",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mpv",
+    "b": "Windows Media Player",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mpv",
+    "b": "Elmedia Player",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mpv",
+    "b": "Sonique",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mpv",
+    "b": "Viewpoint Media Player",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mpv",
+    "b": "Xbox Media Player",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Audacious",
+    "b": "Audion",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Media Player Classic",
+    "b": "Windows Media Player",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Media Player Classic",
+    "b": "Sonique",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Media Player Classic",
+    "b": "Viewpoint Media Player",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Media Player Classic",
+    "b": "Xbox Media Player",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Media Player",
+    "b": "Sonique",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Media Player",
+    "b": "Windows Media Center",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Media Player",
+    "b": "Viewpoint Media Player",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Media Player",
+    "b": "Xbox Media Player",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dragon Player",
+    "b": "GOM Player",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elmedia Player",
+    "b": "Sonique",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elmedia Player",
+    "b": "Xbox Media Player",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Guayadeque Music Player",
+    "b": "Odyssey Music Player",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JRiver Media Center",
+    "b": "Windows Media Center",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MusicBee",
+    "b": "MusikCube",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MusikCube",
+    "b": "musique",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SoundApp",
+    "b": "SoundJam MP",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sonique",
+    "b": "Viewpoint Media Player",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sonique",
+    "b": "Xbox Media Player",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Groove Music",
+    "b": "GNOME Music",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "xmp",
+    "b": "Xbox Media Player",
+    "score": 1.66,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Audion",
+    "b": "Zune software",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Viewpoint Media Player",
+    "b": "Xbox Media Player",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XMMS",
+    "b": "xmms2",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "media-player": [
+   "media",
+   "player"
+  ]
+ }
+}

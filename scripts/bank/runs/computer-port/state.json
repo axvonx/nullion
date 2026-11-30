@@ -1,0 +1,172 @@
+{
+ "id": "computer-port",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:05+00:00",
+   "seconds": 11,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:16+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:16+00:00",
+   "seconds": 23,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:39+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:39+00:00",
+   "seconds": 64,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:43+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:08:43+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:43+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:08:43+00:00",
+   "seconds": 30,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:13+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:09:13+00:00",
+   "seconds": 14,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:27+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:18:06+00:00",
+   "seconds": 33,
+   "pipeline": 1,
+   "commit": "90d7556+dirty",
+   "finished": "2026-11-30T22:18:39+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:19:25+00:00",
+   "seconds": 4,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:29+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:19:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:29+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:19:29+00:00",
+   "seconds": 22,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:51+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:19:51+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:51+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:19:51+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:52+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 78, pass B kept 69 of 1030 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "23/23 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 41/42 common and mid probe answers playable (98%); all depths 56/64 (88%); 8 Inbox-only, 0 added to the Inbox; misses: Mini HDMI, 2.5 mm TRS, LC connector, SC connector, ST connector, NEMA 5-15, USB Micro-A, Dock connector (design/recall/computer-port-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "75/105 answers have an article (0 found now) (71%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 20/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/computer-port.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Concentric twinax connector; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 1030,
+  "summary": "computer-port: 1022 mined lines from 10 sources -> 1 batches in scripts/bank/mined/computer-port"
+ },
+ "filter": [
+  "batch-00.a: 78 kept",
+  "batch-00.b: 69 kept"
+ ],
+ "compare": "computer-port: 58 agreed, 29 disputed (33%) across 1 batches",
+ "escalate": "29 disputes in 1 calls -> 19 kept (11 low-confidence -> Inbox), 10 dropped",
+ "samename": "251 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Concentric twinax connector",
+  "womm": []
+ },
+ "merge": "66 tiered answers, 11 in the Inbox",
+ "aliases": "1 categories: 20 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "computer-port: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "10 listed answers the bank lacks; 11 proposed sources exist (design/source-audit/computer-port.md)",
+ "recall": {
+  "head_share": 0.976,
+  "playable": 56,
+  "real": 64,
+  "inbox_only": 8,
+  "added": 0,
+  "not_members": 1,
+  "report": "design/recall/computer-port-probe.md"
+ },
+ "links": "75/105 answers have an article (0 found now)",
+ "search": "computer-port: 105 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/computer-port.md"
+}

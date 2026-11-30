@@ -1298,8 +1298,13 @@ def stage_recall(run: Run) -> None:
     obv = obvious_path(run.cid)
     need_obvious = not obv.exists()
     if obv.exists():
-        # The same bounds it was drafted under (a small category's list is short), not the big-category default.
-        check_obvious(json.loads(obv.read_text()), n_answers)
+        # Drafted under the bounds of the category's size THEN; it has grown since (an Inbox triage, a re-source),
+        # so the drafting minimum no longer applies: an existing list must be non-empty and within today's maximum.
+        ob = json.loads(obv.read_text())
+        hi = obvious_bounds(n_answers)[2]
+        if not isinstance(ob, list) or not 1 <= len(ob) <= hi:
+            raise PipelineError(f"{obv.relative_to(REPO)}: {len(ob) if isinstance(ob, list) else '?'} obvious answers; "
+                                f"an existing list needs 1 to {hi} for a category of {n_answers}")
     owner_probe = HERE / "probes" / f"{run.cid}.json"
     memory_path = run.dir / "memory.json"
     memory = None

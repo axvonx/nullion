@@ -1,0 +1,566 @@
+{
+ "social-network": [
+  {
+   "name": "Facebook",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Facebook (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Diary-X (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "LinkedIn",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "LinkedIn (Wikipedia Category:Social networking websites (article titles))"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tumblr (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Weibo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FreeWeibo (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Bebo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bebo (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Hi5",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hi5 (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Orkut (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Odnoklassniki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Odnoklassniki (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Google+",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Buzz (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Mastodon",
+   "aliases": [
+    "Mastodon (social network)"
+   ],
+   "judge": "race",
+   "evidence": "Mastodon (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Bluesky",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bluesky (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Xing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "XING (Wikipedia Category:Social networking websites (article titles))"
+  },
+  {
+   "name": "Viadeo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Viadeo (Wikipedia Category:Professional networks (article titles))"
+  },
+  {
+   "name": "Plaxo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Plaxo (Wikipedia Category:Professional networks (article titles))"
+  },
+  {
+   "name": "Ryze",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ryze (Wikipedia Category:Professional networks (article titles))"
+  },
+  {
+   "name": "Flickr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flickr (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Vine",
+   "aliases": [
+    "Vine (service)"
+   ],
+   "judge": "leak",
+   "evidence": "Vine (service) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Last.fm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Last.fm (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "LunarStorm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LunarStorm (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "SixDegrees",
+   "aliases": [
+    "SixDegrees.com"
+   ],
+   "judge": "race",
+   "evidence": "SixDegrees.com (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Friends Reunited",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Friends Reunited (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Hyves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hyves (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Ameba",
+   "aliases": [
+    "Ameba (website)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ameba (website) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Cloob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cloob (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Gree",
+   "aliases": [
+    "Gree (social network)"
+   ],
+   "judge": "leak",
+   "evidence": "Gree (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Diaspora",
+   "aliases": [
+    "Diaspora (social network)"
+   ],
+   "judge": "race",
+   "evidence": "Diaspora (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Friendica",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Friendica (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Ello",
+   "aliases": [
+    "Ello (social network)"
+   ],
+   "judge": "leak",
+   "evidence": "Ello (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Path",
+   "aliases": [
+    "Path (social network)"
+   ],
+   "judge": "leak",
+   "evidence": "Path (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Gab",
+   "aliases": [
+    "Gab (social network)"
+   ],
+   "judge": "race",
+   "evidence": "Gab (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Truth Social",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Truth Social (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Parler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Parler (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Threads",
+   "aliases": [
+    "Threads (social network)"
+   ],
+   "judge": "leak",
+   "evidence": "Threads (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Tencent Weibo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tencent Weibo (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Xiaohongshu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Xiaohongshu (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Imeem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imeem (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "FriendFeed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FriendFeed (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Jaiku",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jaiku (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Pownce",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pownce (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Multiply",
+   "aliases": [
+    "Multiply (website)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multiply (website) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Xanga",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Xanga (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Yik Yak (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Skyrock",
+   "aliases": [
+    "Skyrock (social network site)"
+   ],
+   "judge": "leak",
+   "evidence": "Skyrock (social network site) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Netlog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Netlog (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Nettby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nettby (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Sonico.com",
+   "aliases": [
+    "Sonico"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sonico.com (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Zorpia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zorpia (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "StudiVZ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StudiVZ (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Ask.fm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ask.fm (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Taringa!",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Taringa! (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Gaia Online",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gaia Online (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Habbo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Habbo (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Gowalla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gowalla (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Clubhouse",
+   "aliases": [
+    "Clubhouse (app)"
+   ],
+   "judge": "leak",
+   "evidence": "Clubhouse (app) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "BeReal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BeReal (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Lapse",
+   "aliases": [
+    "Lapse (social network)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lapse (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Vero",
+   "aliases": [
+    "Vero (app)"
+   ],
+   "judge": "race",
+   "evidence": "Vero (app) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Mobli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mobli (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Pheed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pheed (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Eons.com",
+   "aliases": [
+    "Eons"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eons.com (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Sevenload",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sevenload (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Goodreads",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Goodreads (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Letterboxd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Letterboxd (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Academia.edu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Academia.edu (Wikipedia Category:Professional networks (article titles))"
+  },
+  {
+   "name": "ResearchGate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ResearchGate (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Hive Social",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hive Social (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Spoutible",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spoutible (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Koo",
+   "aliases": [
+    "Koo (social network)"
+   ],
+   "judge": "race",
+   "evidence": "Koo (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Ibibo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ibibo (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Badoo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Badoo (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Peach",
+   "aliases": [
+    "Peach (social network)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peach (social network) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Rate Your Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rate Your Music (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Movim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Movim (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Qeep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qeep (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Zynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zynn (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Wretch",
+   "aliases": [
+    "Wretch (website)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wretch (website) (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Gettr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gettr (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Tbh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tbh (Wikipedia Category:Social networking services (article titles))"
+  },
+  {
+   "name": "Yubo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Yubo (Wikipedia Category:Social networking services (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Diaspora",
+   "aliases": [
+    "Diaspora (social network)"
+   ],
+   "judge": "race",
+   "src": true
+  },
+  {
+   "name": "Friendica",
+   "aliases": [],
+   "judge": "race",
+   "src": true
+  },
+  {
+   "name": "Ryze",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Hyves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  },
+  {
+   "name": "Imeem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  },
+  {
+   "name": "Cloob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "windows-version": [
+  {
+   "name": "Windows 10 Mobile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows 10 Mobile (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows 10X",
+   "aliases": [
+    "Windows 10 X"
+   ],
+   "judge": "race",
+   "evidence": "Windows 10X (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Mobile (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 2003",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Mobile 2003 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 5.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 5.0 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 6.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 6.0 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 6.1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 6.1 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 6.5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Mobile 6.5 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone 7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Windows Phone 7 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone 8",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Phone 8 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Phone 8.1 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Embedded Automotive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Embedded Automotive (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Windows 10X",
+  "Windows Embedded Automotive",
+  "Windows Mobile 5.0"
+ ],
+ "bitflip_candidates": [
+  "Windows Mobile 2003",
+  "Windows Phone 8.1",
+  "Windows Mobile 6.1"
+ ]
+}

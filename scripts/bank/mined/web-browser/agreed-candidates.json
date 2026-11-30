@@ -1,0 +1,544 @@
+{
+ "web-browser": [
+  {
+   "name": "Google Chrome",
+   "aliases": [
+    "Chrome"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Firefox",
+   "aliases": [
+    "MozillaFirefox"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Safari",
+   "aliases": [
+    "Safari (web browser)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Edge",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Netscape Navigator",
+   "aliases": [
+    "Netscape",
+    "Netscape (web browser)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Netscape Communicator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NCSA Mosaic",
+   "aliases": [
+    "Mosaic"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Opera",
+   "aliases": [
+    "Opera (web browser)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Opera Mini",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Opera Mobile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lynx",
+   "aliases": [
+    "Lynx (web browser)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "w3m",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ELinks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Links",
+   "aliases": [
+    "Links (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Brave",
+   "aliases": [
+    "Brave (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tor Browser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dillo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NetSurf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amaya",
+   "aliases": [
+    "Amaya (web editor)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [
+    "Dolphin Browser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ladybird",
+   "aliases": [
+    "Ladybird (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Konqueror",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WorldWideWeb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ViolaWWW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cello",
+   "aliases": [
+    "Cello (web browser)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erwise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MidasWWW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GNOME Web",
+   "aliases": [
+    "Epiphany",
+    "epiphany"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "qutebrowser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Falkon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Otter Browser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vivaldi",
+   "aliases": [
+    "Vivaldi (web browser)",
+    "vivaldi-stable"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pale Moon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SeaMonkey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Waterfox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LibreWolf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Chromium",
+   "aliases": [
+    "Chromium (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ungoogled Chromium",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Midori",
+   "aliases": [
+    "Midori (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Galeon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Epic",
+   "aliases": [
+    "Epic (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Arora",
+   "aliases": [
+    "Arora (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Camino",
+   "aliases": [
+    "Camino (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Flock",
+   "aliases": [
+    "Flock (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Maxthon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lunascape",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sleipnir",
+   "aliases": [
+    "Sleipnir (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yandex Browser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UC Browser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "QQ Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Naver Whale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung Browser",
+   "aliases": [
+    "Samsung Internet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kazehakase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Uzbl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Surf",
+   "aliases": [
+    "Surf (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xombrero",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Basilisk",
+   "aliases": [
+    "Basilisk (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Beaker",
+   "aliases": [
+    "Beaker (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Arachne",
+   "aliases": [
+    "Arachne (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Arena",
+   "aliases": [
+    "Arena (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Grail",
+   "aliases": [
+    "Grail (web browser)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TkWWW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Line Mode Browser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Classilla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AWeb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Abaco",
+   "aliases": [
+    "Abaco (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Minimo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dooble",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ghostzilla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fresco",
+   "aliases": [
+    "Fresco (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shiira",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blazer",
+   "aliases": [
+    "Blazer (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bolt",
+   "aliases": [
+    "Bolt (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mercury Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Iris Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ICab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OmniWeb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cliqz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Puffin Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Browsh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zen Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Floorp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fulguris",
+   "aliases": [
+    "Fulguris Web Browser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eolie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nyxt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBrowse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NetFront",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Oregano",
+   "aliases": [
+    "Oregano (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kylo",
+   "aliases": [
+    "Kylo (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Citrio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Opera Coast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yahoo Axis",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

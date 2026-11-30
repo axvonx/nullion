@@ -1,0 +1,71 @@
+drafted scripts/bank/scopes/windows-version.md (LLM draft: the owner vetoes)
+
+== pipeline windows-version: scripts/bank/pipeline.py windows-version
+[windows-version] plan: running...
+[windows-version] plan: done in 9s
+[windows-version] harvest: running...
+[windows-version] harvest: done in 1s
+[windows-version] filter: running...
+  windows-version: batch-00.a: 12 kept
+  windows-version: batch-00.b: 17 kept
+[windows-version] filter: done in 18s
+[windows-version] compare: running...
+[windows-version] compare: done in 0s
+[windows-version] escalate: running...
+[windows-version] escalate: done in 8s
+[windows-version] merge: running...
+[windows-version] merge: done in 16s
+[windows-version] aliases: running...
+[windows-version] aliases: done in 10s
+[windows-version] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 17/49 real probe answers playable (35%); 0 Inbox-only, 32 added to the Inbox; misses: Windows Me, Windows 2.0, Windows 3.0, Windows NT 4.0, Windows 2000, Windows Vista, Windows 7, Windows 8, Windows 8.1, Windows NT 3.1, Windows NT 3.5, Windows NT 3.51 ... (design/recall/windows-version-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! windows-version: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox windows-version: scripts/bank/promote-inbox.py windows-version
+windows-version: 1 promoted
+  stays (no source names it): - Windows Me (suggested: npe)
+  stays (no source names it): - Windows 2.0 (suggested: race)
+  stays (no source names it): - Windows 3.0 (suggested: leak)
+  stays (no source names it): - Windows NT 4.0 (suggested: npe)
+  stays (no source names it): - Windows 2000 (suggested: npe)
+  stays (no source names it): - Windows Vista (suggested: off-by-one)
+  stays (no source names it): - Windows 7 (suggested: leak)
+  stays (no source names it): - Windows 8 (suggested: off-by-one)
+  stays (no source names it): - Windows 8.1 (suggested: npe)
+  stays (no source names it): - Windows NT 3.1 (suggested: leak)
+  stays (no source names it): - Windows NT 3.5 (suggested: race)
+  stays (no source names it): - Windows NT 3.51 (suggested: race)
+  stays (no source names it): - Windows Server 2003 (suggested: leak)
+  stays (no source names it): - Windows Server 2008 (suggested: leak)
+  stays (no source names it): - Windows Server 2008 R2 (suggested: race)
+  stays (no source names it): - Windows Server 2012 (suggested: race)
+  stays (no source names it): - Windows Server 2012 R2 (suggested: race)
+  stays (no source names it): - Windows Server 2016 (suggested: leak)
+  stays (no source names it): - Windows Server 2019 (suggested: heisenbug)
+  stays (no source names it): - Windows Server 2022 (suggested: race)
+  stays (no source names it): - Windows Server 2025 (suggested: heisenbug)
+  stays (no source names it): - Windows Small Business Server (suggested: heisenbug)
+  stays (no source names it): - Windows Home Server (suggested: heisenbug)
+  stays (no source names it): - Windows CE (suggested: leak)
+  stays (no source names it): - Windows Embedded Compact (suggested: race)
+  stays (no source names it): - Windows XP Embedded (suggested: leak)
+  stays (no source names it): - Windows Embedded Standard (suggested: race)
+  stays (no source names it): - Windows Embedded POSReady (suggested: heisenbug)
+  stays (no source names it): - Windows Embedded for Point of Service (suggested: heisenbug)
+  stays (no source names it): - Windows Embedded Handheld (suggested: heisenbug)
+  stays (no source names it): - Windows Smartphone (suggested: race)
+  new answers need the names stages (links, search): Windows Phone 7.5
+1 lines promoted
+
+== pipeline windows-version (from recall): scripts/bank/pipeline.py windows-version --from recall
+[windows-version] plan: done (skipped)
+[windows-version] harvest: done (skipped)
+[windows-version] filter: done (skipped)
+[windows-version] compare: done (skipped)
+[windows-version] escalate: done (skipped)
+[windows-version] merge: done (skipped)
+[windows-version] aliases: done (skipped)
+[windows-version] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 18/49 real probe answers playable (37%); 31 Inbox-only, 0 added to the Inbox; misses: Windows Me, Windows 2.0, Windows 3.0, Windows NT 4.0, Windows 2000, Windows Vista, Windows 7, Windows 8, Windows 8.1, Windows NT 3.1, Windows NT 3.5, Windows NT 3.51 ... (design/recall/windows-version-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

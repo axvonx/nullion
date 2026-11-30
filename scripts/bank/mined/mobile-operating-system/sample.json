@@ -1,0 +1,133 @@
+[
+ {
+  "name": "BharOS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Plasma Mobile",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Droidian",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Openmoko Linux",
+  "aliases": [
+   "Openmoko"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SlimRoms",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "webOS",
+  "aliases": [
+   "Palm webOS",
+   "HP webOS"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AliOS",
+  "aliases": [
+   "YunOS"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows 10 Mobile",
+  "aliases": [
+   "W10M"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Familiar Linux",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nura",
+  "aliases": [
+   "Nura (operating system)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BlackBerry 10",
+  "aliases": [
+   "BB10"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Series 40",
+  "aliases": [
+   "S40"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ubuntu Touch",
+  "aliases": [
+   "Ubuntu Phone"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mobian",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows Mobile",
+  "aliases": [
+   "Windows Mobile 2003",
+   "Windows Mobile 5.0",
+   "Windows Mobile 6.0",
+   "Windows Mobile 6.1",
+   "Windows Mobile 6.5",
+   "WinMo",
+   "Windows Embedded Handheld"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DivestOS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CalyxOS",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "S60",
+  "aliases": [
+   "S60 (software platform)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SHR",
+  "aliases": [
+   "SHR (operating system)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GEOS",
+  "aliases": [
+   "GEOS (16-bit operating system)"
+  ],
+  "tier": "Heisenbug"
+ }
+]

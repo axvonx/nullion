@@ -1,0 +1,543 @@
+{
+ "subkinds": [
+  {
+   "name": "general web search",
+   "answers": [
+    {
+     "name": "Google",
+     "aliases": [
+      "Google Search",
+      "google.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bing",
+     "aliases": [
+      "Microsoft Bing",
+      "bing.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DuckDuckGo",
+     "aliases": [
+      "DDG",
+      "Duck Duck Go"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Yahoo Search",
+     "aliases": [
+      "Yahoo!",
+      "Yahoo"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Baidu",
+     "aliases": [
+      "Baidu Search",
+      "Baidu.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AltaVista",
+     "aliases": [
+      "Alta Vista",
+      "AltaVista Search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lycos",
+     "aliases": [
+      "Lycos Search",
+      "Lycos.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Excite",
+     "aliases": [
+      "Excite Search",
+      "Excite.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Infoseek",
+     "aliases": [
+      "Infoseek Search",
+      "Infoseek.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ask Jeeves",
+     "aliases": [
+      "Ask.com",
+      "Ask"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ecosia",
+     "aliases": [
+      "Ecosia Search",
+      "Ecosia.org"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HotBot",
+     "aliases": [
+      "Hot Bot",
+      "HotBot.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Yandex",
+     "aliases": [
+      "Yandex Search",
+      "Yandex.ru"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kagi",
+     "aliases": [
+      "Kagi Search",
+      "kagi.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cuil",
+     "aliases": [
+      "Cuil.com",
+      "Cuil Search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Startpage",
+     "aliases": [
+      "Startpage.com",
+      "Ixquick Startpage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Qwant",
+     "aliases": [
+      "Qwant Search",
+      "Qwant.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brave Search",
+     "aliases": [
+      "Brave",
+      "search.brave.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Seznam",
+     "aliases": [
+      "Seznam.cz",
+      "Seznam Search"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sogou",
+     "aliases": [
+      "Sogou Search",
+      "Sogou.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mojeek",
+     "aliases": [
+      "Mojeek Search",
+      "Mojeek.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Naver",
+     "aliases": [
+      "Naver Search",
+      "Naver.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Live Search",
+     "aliases": [
+      "Windows Live Search",
+      "Live.com Search"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Northern Light",
+     "aliases": [
+      "NorthernLight",
+      "Northern Light Search"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gigablast",
+     "aliases": [
+      "Gigablast Search",
+      "Gigablast.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Exalead",
+     "aliases": [
+      "Exalead Search",
+      "Exalead.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Teoma",
+     "aliases": [
+      "Teoma Search",
+      "Ask Teoma"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snap",
+     "aliases": [
+      "Snap.com",
+      "Snap Search"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Euroseek",
+     "aliases": [
+      "Euroseek.com",
+      "Euroseek Search"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hakia",
+     "aliases": [
+      "Hakia Search",
+      "Hakia.com"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "vertical search",
+   "answers": [
+    {
+     "name": "Google Scholar",
+     "aliases": [
+      "Scholar",
+      "Google Scholar Search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Images",
+     "aliases": [
+      "Google Image Search",
+      "Google Images Search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Books",
+     "aliases": [
+      "Google Book Search",
+      "Google Books Search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google News",
+     "aliases": [
+      "Google News Search",
+      "news.google.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shodan",
+     "aliases": [
+      "Shodan.io",
+      "Shodan Search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PubMed",
+     "aliases": [
+      "PubMed Search",
+      "pubmed.gov"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CiteSeerX",
+     "aliases": [
+      "CiteSeer",
+      "CiteSeer X"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Academic",
+     "aliases": [
+      "Microsoft Academic Search",
+      "MS Academic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Video",
+     "aliases": [
+      "Google Video Search",
+      "video.google.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Technorati",
+     "aliases": [
+      "Technorati Search",
+      "Technorati.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Scirus",
+     "aliases": [
+      "Scirus Search",
+      "Scirus.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Code Search",
+     "aliases": [
+      "Code Search",
+      "codesearch.google.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Searchcode",
+     "aliases": [
+      "Searchcode.com",
+      "searchcode Search"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Patents",
+     "aliases": [
+      "Patents Search",
+      "patents.google.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pipl",
+     "aliases": [
+      "Pipl.com",
+      "Pipl Search"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "metasearch engines",
+   "answers": [
+    {
+     "name": "Dogpile",
+     "aliases": [
+      "Dogpile.com",
+      "Dog Pile"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MetaCrawler",
+     "aliases": [
+      "Meta Crawler",
+      "MetaCrawler.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SearX",
+     "aliases": [
+      "Searx",
+      "SearXNG"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ixquick",
+     "aliases": [
+      "Ixquick.com",
+      "Ixquick Search"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vivisimo",
+     "aliases": [
+      "Clusty",
+      "Vivisimo Search"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MetaGer",
+     "aliases": [
+      "MetaGer.org",
+      "Meta Ger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mamma",
+     "aliases": [
+      "Mamma.com",
+      "Mamma Search"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kartoo",
+     "aliases": [
+      "KartOO",
+      "Kartoo.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yippy",
+     "aliases": [
+      "Yippy.com",
+      "Yippy Search"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "early web search",
+   "answers": [
+    {
+     "name": "WebCrawler",
+     "aliases": [
+      "Web Crawler",
+      "WebCrawler.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aliweb",
+     "aliases": [
+      "ALIWEB",
+      "Archie Like Indexing of the Web"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jumpstation",
+     "aliases": [
+      "Jump Station",
+      "Jumpstation Search"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magellan",
+     "aliases": [
+      "Magellan Search",
+      "Magellan.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Galaxy",
+     "aliases": [
+      "EINet Galaxy",
+      "Galaxy Search"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "W3Catalog",
+     "aliases": [
+      "W3 Catalog",
+      "W3Catalog Search"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wandex",
+     "aliases": [
+      "Wandex Index",
+      "World Wide Web Index"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Inktomi",
+     "aliases": [
+      "Inktomi Search",
+      "Inktomi Corporation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open Text Index",
+     "aliases": [
+      "OpenText",
+      "Open Text Search"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct search engines",
+     "why": "lists retired engines including early web indexes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_web_search_engines",
+     "why": "chronology of pre-Google web indexes"
+    }
+   ]
+  }
+ ]
+}

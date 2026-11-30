@@ -1,0 +1,121 @@
+[
+ {
+  "name": "Google Chrome",
+  "aliases": [
+   "Chrome"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Classilla",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Yahoo Axis",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Midori",
+  "aliases": [
+   "Midori (web browser)"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SeaMonkey",
+  "aliases": [
+   "Mozilla SeaMonkey"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ViolaWWW",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cello",
+  "aliases": [
+   "Cello (web browser)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Oregano",
+  "aliases": [
+   "Oregano (web browser)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TkWWW",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Firefox Focus",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "OmniWeb",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Ungoogled Chromium",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Xombrero",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WinWAP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Opera",
+  "aliases": [
+   "Opera (web browser)",
+   "Opera Browser"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "IBM WebExplorer",
+  "aliases": [
+   "WebExplorer"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WorldWideWeb",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fresco",
+  "aliases": [
+   "Fresco (web browser)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "QQ Browser",
+  "aliases": [
+   "QQ浏览器"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NetSurf",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

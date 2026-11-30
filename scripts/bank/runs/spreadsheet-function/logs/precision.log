@@ -1,0 +1,15 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py spreadsheet-function sample  [0s, exit 0]
+spreadsheet-function: sampled 20 of 164 unconfirmed answers -> scripts/bank/mined/spreadsheet-function/sample.json
+
+--- haiku call, 23s, exit 0, prompt 9746 chars, stdout 3879 chars
+member": true, "tier_ok": true, "why": "Built-in logical function; POI source line 'IfFunc' supports it. Very common, so off-by-one fits."}, "DMIN": {"member": true, "tier_ok": true, "why": "Built-in database function; POI source line 'DMin' confirms it. Heisenbug matches the database examples."}, "IMPORTRANGE": {"member": true, "tier_ok": true, "why": "Built-in Google Sheets function, listed as a leak example in the scope; certain it exists though no batch line names it. Memory leak fits."}, "ROWS": {"member": true, "tier_ok": false, "why": "Built-in reference function; POI source line 'Rows' confirms it. It is simple and widely known, closer to off-by-one (like COUNTA) than leak."}, "PMT": {"member": true, "tier_ok": true, "why": "Built-in financial function in Excel and Calc; certain it exists though no batch line names it. Widely known finance function, so npe fits."}, "FLOOR.MATH": {"member": true, "tier_ok": true, "why": "Built-in Excel and Calc math function; POI source line 'FloorMath' confirms it. FLOORMATH is a punctuation variant listed as an alias. Obscure enough for heisenbug."}, "REPT": {"member": true, "tier_ok": true, "why": "Built-in text function in all three apps; POI source line 'Rept' confirms it. Moderately known, so npe fits."}, "STDEV.S": {"member": true, "tier_ok": false, "why": "Built-in Excel and Sheets statistics function, certain it exists though no batch line names it. The name is widely used by spreadsheet users, so npe fits better than race."}}
+stderr: usage: 5285 in, 4976 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py spreadsheet-function score  [0s, exit 0]
+spreadsheet-function: precision 100% (20/20), tier ok 15/20
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py spreadsheet-function sample  [0s, exit 0]
+spreadsheet-function: sampled 20 of 164 unconfirmed answers -> scripts/bank/mined/spreadsheet-function/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py spreadsheet-function score  [0s, exit 0]
+spreadsheet-function: precision 100% (20/20), tier ok 15/20
+

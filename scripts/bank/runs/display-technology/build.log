@@ -1,0 +1,56 @@
+drafted scripts/bank/scopes/display-technology.md (LLM draft: the owner vetoes)
+
+== pipeline display-technology: scripts/bank/pipeline.py display-technology
+[display-technology] plan: running...
+[display-technology] plan: done in 13s
+[display-technology] harvest: running...
+[display-technology] harvest: done in 17s
+[display-technology] filter: running...
+  display-technology: batch-01.b: 8 kept
+  display-technology: batch-01.a: 8 kept
+  display-technology: batch-00.a: 52 kept
+  display-technology: batch-00.b: 58 kept
+[display-technology] filter: done in 51s
+[display-technology] compare: running...
+[display-technology] compare: done in 0s
+[display-technology] escalate: running...
+[display-technology] escalate: done in 25s
+[display-technology] merge: running...
+[display-technology] merge: done in 15s
+[display-technology] aliases: running...
+[display-technology] aliases: done in 16s
+[display-technology] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 35/55 real probe answers playable (64%); 0 Inbox-only, 20 added to the Inbox; misses: PMOLED, Light-emitting polymer display, QLED, WOLED, CNT-FED, VA, PALC, AFFS, Blue phase LCD, PLS, Neon segment display, Panaplex ... (design/recall/display-technology-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! display-technology: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox display-technology: scripts/bank/promote-inbox.py display-technology
+display-technology: 10 promoted
+  stays (no source names it): - Light-emitting polymer display (suggested: race)
+  stays (no source names it): - CNT-FED (suggested: heisenbug)
+  stays (no source names it): - VA (suggested: leak)
+  stays (no source names it): - PALC (suggested: heisenbug)
+  stays (no source names it): - AFFS (suggested: heisenbug)
+  stays (no source names it): - Blue phase LCD (suggested: heisenbug)
+  stays (no source names it): - PLS (suggested: heisenbug)
+  stays (no source names it): - Neon segment display (suggested: heisenbug)
+  stays (no source names it): - Self-scan panel (suggested: heisenbug)
+  stays (no source names it): - Liquid-crystal light valve (suggested: race)
+  stays (no source names it): - Electrochromic display (suggested: heisenbug)
+  stays (no source names it): - Ch-LCD (suggested: heisenbug)
+  stays (no source names it): - Bistable LCD (suggested: heisenbug)
+  stays (no source names it): - ZBD (suggested: heisenbug)
+  new answers need the names stages (links, search): D-ILA, Electrophoretic display, Fiber-optic display, Fog display, Lightguide display, PMOLED, Panaplex, QLED, Quintrix, WOLED
+10 lines promoted
+
+== pipeline display-technology (from recall): scripts/bank/pipeline.py display-technology --from recall
+[display-technology] plan: done (skipped)
+[display-technology] harvest: done (skipped)
+[display-technology] filter: done (skipped)
+[display-technology] compare: done (skipped)
+[display-technology] escalate: done (skipped)
+[display-technology] merge: done (skipped)
+[display-technology] aliases: done (skipped)
+[display-technology] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 41/55 real probe answers playable (75%); 14 Inbox-only, 0 added to the Inbox; misses: Light-emitting polymer display, CNT-FED, VA, PALC, AFFS, Blue phase LCD, PLS, Neon segment display, Self-scan panel, Liquid-crystal light valve, Electrochromic display, Ch-LCD ... (design/recall/display-technology-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

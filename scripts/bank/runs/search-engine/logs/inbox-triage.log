@@ -1,0 +1,23 @@
+--- sonnet call, 6s, exit 0, prompt 6976 chars, stdout 1740 chars
+com was a real web search engine from 2005, later defunct."},
+{"n":3,"v":"accept","why":"Euroseek was a real European multilingual web search engine."},
+{"n":4,"v":"accept","why":"Hakia was a semantic web search engine."},
+{"n":5,"v":"accept","why":"Google Video was a video search vertical, in scope like Google Images."},
+{"n":6,"v":"accept","why":"Scirus was Elsevier's science-specific vertical web search engine."},
+{"n":7,"v":"accept","why":"Google Patents is a vertical search engine for patents."},
+{"n":8,"v":"accept","why":"Pipl was a people search engine indexing the deep web."},
+{"n":9,"v":"accept","why":"Mamma.com was a metasearch engine front end."},
+{"n":10,"v":"accept","why":"Kartoo was a visual metasearch engine."},
+{"n":11,"v":"accept","why":"Aliweb is listed in scope as early web search."},
+{"n":12,"v":"accept","why":"Jumpstation is listed in scope as early web search."},
+{"n":13,"v":"accept","why":"Magellan was a web search engine and is listed in scope examples."},
+{"n":14,"v":"unsure","why":"EINet Galaxy was a web directory; bare name ambiguous, directory not clearly search."},
+{"n":15,"v":"unsure","why":"W3Catalog was an early catalog searchable by query; borderline between directory and engine."},
+{"n":16,"v":"accept","why":"Wandex was an early web index searchable by query."},
+{"n":17,"v":"accept","why":"Inktomi was a web search engine; listed in scope examples."},
+{"n":18,"v":"accept","why":"Open Text Index was a real web search engine from Open Text."}
+]}
+stderr: usage: 3842 in, 729 out
+--- haiku call, 12s, exit 0, prompt 7845 chars, stdout 1763 chars
+, and the bare alias 'Snap' is dropped as a common English word. Race fits a specialist's recall."}, "Hakia": {"member": true, "tier_ok": true, "why": "Semantic web search engine with a Wikipedia article; obscure enough for heisenbug."}, "Google Video": {"member": true, "tier_ok": true, "why": "Google's video search index (vertical search), with a Wikipedia article; race fits, like Google Images."}, "Google Patents": {"member": true, "tier_ok": true, "why": "Google's vertical patent search engine with a Wikipedia article; a specialist-level answer."}, "Mamma": {"member": true, "tier_ok": true, "why": "Mamma.com, a metasearch front end a person uses, so it is in scope. The name is obscure, so heisenbug is plausible even though Wikipedia's disambiguation points elsewhere."}, "Aliweb": {"member": true, "tier_ok": true, "why": "Pre-Google web index (1993-94) with a Wikipedia article; matches the spec's heisenbug example."}, "Jumpstation": {"member": true, "tier_ok": true, "why": "Early web search engine (1993-94) with a Wikipedia article; matches the spec's heisenbug example."}, "Wandex": {"member": true, "tier_ok": true, "why": "Early web index built by the MIT World Wide Web Wanderer (1993). No source line in the batch, so src is false, but I am confident it is real. Deep-internals tier fits."}, "Open Text Index": {"member": true, "tier_ok": true, "why": "Open Text Corporation's web search index (mid-1990s), which powered several portals. Real and obscure, so heisenbug fits."}}
+stderr: usage: 4172 in, 2475 out

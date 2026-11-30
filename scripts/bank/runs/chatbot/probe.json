@@ -1,0 +1,509 @@
+[
+ {
+  "name": "ELIZA",
+  "aliases": [
+   "Eliza",
+   "Weizenbaum ELIZA"
+  ],
+  "sub_kind": "Historical rule-based and early learning chatbots",
+  "depth": "common"
+ },
+ {
+  "name": "Cleverbot",
+  "aliases": [
+   "CleverBot",
+   "Clever Bot"
+  ],
+  "sub_kind": "Historical rule-based and early learning chatbots",
+  "depth": "common"
+ },
+ {
+  "name": "Jabberwacky",
+  "aliases": [
+   "Jabberwocky",
+   "Jabber Wacky"
+  ],
+  "sub_kind": "Historical rule-based and early learning chatbots",
+  "depth": "mid"
+ },
+ {
+  "name": "A.L.I.C.E.",
+  "aliases": [
+   "ALICE",
+   "Alice bot"
+  ],
+  "sub_kind": "Historical rule-based and early learning chatbots",
+  "depth": "mid"
+ },
+ {
+  "name": "Dr. Sbaitso",
+  "aliases": [
+   "Sbaitso",
+   "Doctor Sbaitso"
+  ],
+  "sub_kind": "Historical rule-based and early learning chatbots",
+  "depth": "mid"
+ },
+ {
+  "name": "Racter",
+  "aliases": [
+   "The Policeman's Beard Is Half Constructed"
+  ],
+  "sub_kind": "Historical rule-based and early learning chatbots",
+  "depth": "deep"
+ },
+ {
+  "name": "PARRY",
+  "aliases": [
+   "Parry",
+   "PARRY chatbot"
+  ],
+  "sub_kind": "Historical rule-based and early learning chatbots",
+  "depth": "deep"
+ },
+ {
+  "name": "MegaHAL",
+  "aliases": [
+   "Megahal",
+   "MegaHal"
+  ],
+  "sub_kind": "Historical rule-based and early learning chatbots",
+  "depth": "deep"
+ },
+ {
+  "name": "Julia",
+  "aliases": [
+   "Julia MUD bot",
+   "Julia chatterbot"
+  ],
+  "sub_kind": "Historical rule-based and early learning chatbots",
+  "depth": "deep"
+ },
+ {
+  "name": "SmarterChild",
+  "aliases": [
+   "Smarter Child",
+   "SmarterChild bot"
+  ],
+  "sub_kind": "Chat-platform bots and companions",
+  "depth": "common"
+ },
+ {
+  "name": "Xiaoice",
+  "aliases": [
+   "XiaoIce",
+   "Xiao Ice",
+   "Microsoft Xiaoice"
+  ],
+  "sub_kind": "Chat-platform bots and companions",
+  "depth": "mid"
+ },
+ {
+  "name": "Replika",
+  "aliases": [
+   "Replika AI",
+   "Replika companion"
+  ],
+  "sub_kind": "Chat-platform bots and companions",
+  "depth": "mid"
+ },
+ {
+  "name": "Tay",
+  "aliases": [
+   "Microsoft Tay",
+   "TayTweets"
+  ],
+  "sub_kind": "Chat-platform bots and companions",
+  "depth": "mid"
+ },
+ {
+  "name": "Woebot",
+  "aliases": [
+   "Woebot Health",
+   "Woebot app"
+  ],
+  "sub_kind": "Chat-platform bots and companions",
+  "depth": "mid"
+ },
+ {
+  "name": "Chai",
+  "aliases": [
+   "Chai AI",
+   "Chai app"
+  ],
+  "sub_kind": "Chat-platform bots and companions",
+  "depth": "mid"
+ },
+ {
+  "name": "Zo",
+  "aliases": [
+   "Microsoft Zo"
+  ],
+  "sub_kind": "Chat-platform bots and companions",
+  "depth": "deep"
+ },
+ {
+  "name": "Mitsuku",
+  "aliases": [
+   "Kuki",
+   "Mitsuku bot"
+  ],
+  "sub_kind": "Chat-platform bots and companions",
+  "depth": "deep"
+ },
+ {
+  "name": "SimSimi",
+  "aliases": [
+   "Sim Simi",
+   "SimSimi chatbot"
+  ],
+  "sub_kind": "Chat-platform bots and companions",
+  "depth": "deep"
+ },
+ {
+  "name": "Siri",
+  "aliases": [
+   "Apple Siri",
+   "Siri assistant"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Alexa",
+  "aliases": [
+   "Amazon Alexa",
+   "Alexa assistant"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Google Assistant",
+  "aliases": [
+   "Ok Google",
+   "Google Voice Assistant"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Cortana",
+  "aliases": [
+   "Microsoft Cortana"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Bixby",
+  "aliases": [
+   "Samsung Bixby",
+   "Bixby Voice"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Mycroft",
+  "aliases": [
+   "Mycroft AI",
+   "Mycroft voice assistant"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Hound",
+  "aliases": [
+   "SoundHound Hound"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Almond",
+  "aliases": [
+   "Stanford Almond",
+   "Almond assistant"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "S Voice",
+  "aliases": [
+   "Samsung S Voice",
+   "SVoice"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Viv",
+  "aliases": [
+   "Viv Labs",
+   "Viv assistant"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Clova",
+  "aliases": [
+   "Naver Clova",
+   "Clova AI"
+  ],
+  "sub_kind": "Voice assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "ChatGPT",
+  "aliases": [
+   "Chat GPT",
+   "OpenAI ChatGPT"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Claude",
+  "aliases": [
+   "Claude AI",
+   "Anthropic Claude"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Gemini",
+  "aliases": [
+   "Google Gemini",
+   "Gemini AI"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Copilot",
+  "aliases": [
+   "Microsoft Copilot",
+   "Bing Chat"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Meta AI",
+  "aliases": [
+   "Meta AI assistant",
+   "Meta.ai"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Grok",
+  "aliases": [
+   "xAI Grok",
+   "Grok chatbot"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Perplexity",
+  "aliases": [
+   "Perplexity AI",
+   "Perplexity chat"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "DeepSeek",
+  "aliases": [
+   "DeepSeek Chat",
+   "DeepSeek AI"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "ERNIE Bot",
+  "aliases": [
+   "Ernie Bot",
+   "Wenxin Yiyan"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Character.ai",
+  "aliases": [
+   "Character AI",
+   "c.ai"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Meena",
+  "aliases": [
+   "Google Meena"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "BlenderBot",
+  "aliases": [
+   "Blender Bot",
+   "BlenderBot 3"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Le Chat",
+  "aliases": [
+   "Mistral Le Chat",
+   "LeChat"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Doubao",
+  "aliases": [
+   "Doubao AI",
+   "ByteDance Doubao"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Kimi",
+  "aliases": [
+   "Kimi Chat",
+   "Moonshot Kimi"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Pi",
+  "aliases": [
+   "Pi AI",
+   "Inflection Pi"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Poe",
+  "aliases": [
+   "Quora Poe",
+   "Poe AI"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "HuggingChat",
+  "aliases": [
+   "Hugging Chat",
+   "HuggingFace Chat"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Tongyi Qianwen",
+  "aliases": [
+   "Qianwen",
+   "Tongyi Qianwen chat"
+  ],
+  "sub_kind": "LLM chat assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "IBM Watson Assistant",
+  "aliases": [
+   "Watson Assistant",
+   "Watson Assistant AI"
+  ],
+  "sub_kind": "Enterprise and service virtual agents",
+  "depth": "common"
+ },
+ {
+  "name": "Ada",
+  "aliases": [
+   "Ada Support",
+   "Ada chatbot"
+  ],
+  "sub_kind": "Enterprise and service virtual agents",
+  "depth": "mid"
+ },
+ {
+  "name": "Amelia",
+  "aliases": [
+   "IPsoft Amelia",
+   "Amelia AI"
+  ],
+  "sub_kind": "Enterprise and service virtual agents",
+  "depth": "mid"
+ },
+ {
+  "name": "Intercom Fin",
+  "aliases": [
+   "Fin AI agent",
+   "Intercom Fin AI"
+  ],
+  "sub_kind": "Enterprise and service virtual agents",
+  "depth": "mid"
+ },
+ {
+  "name": "Nina",
+  "aliases": [
+   "Nuance Nina",
+   "Nina virtual assistant"
+  ],
+  "sub_kind": "Enterprise and service virtual agents",
+  "depth": "deep"
+ },
+ {
+  "name": "Cognigy",
+  "aliases": [
+   "Cognigy.AI"
+  ],
+  "sub_kind": "Enterprise and service virtual agents",
+  "depth": "deep"
+ },
+ {
+  "name": "Einstein Bots",
+  "aliases": [
+   "Salesforce Einstein Bots",
+   "Einstein Bot"
+  ],
+  "sub_kind": "Enterprise and service virtual agents",
+  "depth": "deep"
+ },
+ {
+  "name": "Conversica",
+  "aliases": [
+   "Conversica AI"
+  ],
+  "sub_kind": "Enterprise and service virtual agents",
+  "depth": "deep"
+ },
+ {
+  "name": "Kore.ai",
+  "aliases": [
+   "Kore AI",
+   "Kore.ai bots"
+  ],
+  "sub_kind": "Enterprise and service virtual agents",
+  "depth": "deep"
+ }
+]

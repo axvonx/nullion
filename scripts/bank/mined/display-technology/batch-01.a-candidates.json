@@ -1,0 +1,73 @@
+{
+ "display-technology": [
+  {
+   "name": "cathode ray tube",
+   "aliases": [
+    "CRT"
+   ],
+   "judge": "off-by-one",
+   "evidence": "3  cathode ray tube (kernel (head nouns: display, panel, tube))"
+  },
+  {
+   "name": "liquid crystal display",
+   "aliases": [
+    "LCD"
+   ],
+   "judge": "off-by-one",
+   "evidence": "7  lcd display (kernel (head nouns: display, panel, tube))"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "e-ink",
+   "aliases": [
+    "E Ink",
+    "electronic paper"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "DLP",
+   "aliases": [
+    "Digital Light Processing"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Gyricon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "electrowetting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "split-flap display",
+   "aliases": [
+    "Solari board"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Nixie tube",
+  "DLP",
+  "e-ink"
+ ],
+ "bitflip_candidates": [
+  "Gyricon",
+  "electrowetting",
+  "split-flap display"
+ ]
+}

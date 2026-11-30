@@ -1,0 +1,102 @@
+{
+ "Retbleed": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named CPU speculative-execution flaw with a Wikipedia article; deep-internals tier fits."
+ },
+ "Spectre": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hardware flaw with a Wikipedia article; well known to systems and domain people, which fits the leak tier."
+ },
+ "Zerologon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Netlogon flaw listed in Category:Engineering failures; known mainly to domain and security people."
+ },
+ "Meltdown": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named CPU flaw with a Wikipedia article; kernel-memory read fits the leak tier."
+ },
+ "Pentium FDIV bug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canonical named hardware defect with a Wikipedia article; widely known, fits npe."
+ },
+ "Clementine": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Name refers to the NASA mission, not a named failure; the software fault is not the named subject."
+ },
+ "Dirty Pipe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Linux kernel vulnerability (CVE-2022-0847) with a documented history; kernel and security specialists know it."
+ },
+ "Dirty COW": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Category:Engineering failures with a Wikipedia article; a race-condition specialist tier fits."
+ },
+ "Ariane 5 Flight 501": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named incident and the scope spec's own example; npe tier matches the spec."
+ },
+ "Rowhammer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DRAM hardware flaw exposed by software, with a Wikipedia article; specialist tier fits."
+ },
+ "Mars Pathfinder priority inversion": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named defect with a documented story and the scope spec's own heisenbug example."
+ },
+ "goto fail bug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 2014 Apple SSL/TLS defect with a documented history; known to security and systems people."
+ },
+ "Ping of death": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 1996 IP stack failure with a Wikipedia article; known to systems people."
+ },
+ "PrintNightmare": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Category:Engineering failures with a Wikipedia article; known to security specialists."
+ },
+ "Phobos 1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named spacecraft loss caused by a software error, with a Wikipedia article about that failure; deep-internals tier fits."
+ },
+ "Qantas Flight 72": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named incident with a Wikipedia article, caused by faulty ADIRU software; deep-internals tier fits."
+ },
+ "Knight Capital 2012 trading loss": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named software-caused trading loss and the scope spec's own example; known to finance and tech specialists."
+ },
+ "Hertzbleed": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Category:Engineering failures with a Wikipedia article; deep CPU side-channel fits heisenbug."
+ },
+ "Downfall": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Intel CPU vulnerability (GDS) with a Wikipedia disambiguation entry; deep-internals tier fits."
+ },
+ "Windows Metafile vulnerability": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in Category:Engineering failures with a Wikipedia article; a widely reported file-format flaw, so heisenbug is too deep and the leak tier fits better."
+ }
+}

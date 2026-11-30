@@ -1,0 +1,532 @@
+{
+ "subkinds": [
+  {
+   "name": "raster bitmap formats",
+   "answers": [
+    {
+     "name": "PNG",
+     "aliases": [
+      "Portable Network Graphics"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "JPEG",
+     "aliases": [
+      "JPG",
+      "Joint Photographic Experts Group"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GIF",
+     "aliases": [
+      "Graphics Interchange Format"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BMP",
+     "aliases": [
+      "Bitmap",
+      "Windows Bitmap",
+      "DIB"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TIFF",
+     "aliases": [
+      "TIF",
+      "Tagged Image File Format"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WebP",
+     "aliases": [
+      "Web P",
+      "WEBP"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ICO",
+     "aliases": [
+      "Windows Icon",
+      "Icon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PSD",
+     "aliases": [
+      "Photoshop",
+      "Photoshop Document"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AVIF",
+     "aliases": [
+      "AV1 Image File Format"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HEIC",
+     "aliases": [
+      "High Efficiency Image Container",
+      "HEIF"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DNG",
+     "aliases": [
+      "Digital Negative"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ICNS",
+     "aliases": [
+      "Apple Icon Image"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TGA",
+     "aliases": [
+      "Targa",
+      "Truevision TGA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PCX",
+     "aliases": [
+      "ZSoft PCX",
+      "PC Paintbrush"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ILBM",
+     "aliases": [
+      "IFF",
+      "Interleaved Bitmap",
+      "Amiga IFF"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JPEG 2000",
+     "aliases": [
+      "JP2",
+      "JPEG2000"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DDS",
+     "aliases": [
+      "DirectDraw Surface"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenEXR",
+     "aliases": [
+      "EXR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Radiance HDR",
+     "aliases": [
+      "RGBE",
+      "HDR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BPG",
+     "aliases": [
+      "Better Portable Graphics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JPEG XR",
+     "aliases": [
+      "JXR",
+      "HD Photo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FITS",
+     "aliases": [
+      "Flexible Image Transport System"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XCF",
+     "aliases": [
+      "GIMP XCF",
+      "eXperimental Computing Facility"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XWD",
+     "aliases": [
+      "X Window Dump"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DPX",
+     "aliases": [
+      "Digital Picture Exchange"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PSP",
+     "aliases": [
+      "Paint Shop Pro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QOI",
+     "aliases": [
+      "Quite OK Image"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JPEG XL",
+     "aliases": [
+      "JXL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SGI RGB",
+     "aliases": [
+      "IRIS RGB",
+      "IRIS image",
+      "SGI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Utah RLE",
+     "aliases": [
+      "RLE",
+      "Utah Raster Toolkit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sun Rasterfile",
+     "aliases": [
+      "Sun Raster",
+      "RAS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GEM IMG",
+     "aliases": [
+      "GEM Image",
+      "IMG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PICT",
+     "aliases": [
+      "Macintosh PICT",
+      "QuickDraw PICT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DEGAS",
+     "aliases": [
+      "DEGAS PI1",
+      "PI1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MacPaint",
+     "aliases": [
+      "PNTG",
+      "MacPaint file"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NEOchrome",
+     "aliases": [
+      "NEO",
+      "NeoChrome"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Photo CD",
+     "aliases": [
+      "PCD",
+      "Kodak Photo CD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wavefront RLA",
+     "aliases": [
+      "RLA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MIFF",
+     "aliases": [
+      "Magick Image File Format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NIFF",
+     "aliases": [
+      "Navy Interchange File Format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CALS",
+     "aliases": [
+      "CALS raster",
+      "CAL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dr. Halo",
+     "aliases": [
+      "Dr Halo",
+      "PIC Dr. Halo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PlayStation TIM",
+     "aliases": [
+      "TIM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VICAR",
+     "aliases": [
+      "VICAR image"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SPIFF",
+     "aliases": [
+      "Still Picture Interchange File Format"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ImageMagick/ImageMagick",
+     "path": "coders",
+     "why": "ImageMagick coder per format, mostly raster"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Raster graphics file formats",
+     "why": "enumerates raster formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "why": "broad file-format list to filter for raster"
+    }
+   ]
+  },
+  {
+   "name": "vector formats",
+   "answers": [
+    {
+     "name": "SVG",
+     "aliases": [
+      "Scalable Vector Graphics"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "EPS",
+     "aliases": [
+      "Encapsulated PostScript"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WMF",
+     "aliases": [
+      "Windows Metafile",
+      "Windows Metafile Format"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CGM",
+     "aliases": [
+      "Computer Graphics Metafile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CDR",
+     "aliases": [
+      "CorelDRAW",
+      "Corel Draw"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AI",
+     "aliases": [
+      "Adobe Illustrator",
+      "Illustrator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EMF",
+     "aliases": [
+      "Enhanced Metafile",
+      "Windows Enhanced Metafile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XFig",
+     "aliases": [
+      "FIG",
+      "Xfig format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FreeHand",
+     "aliases": [
+      "Macromedia FreeHand",
+      "FH"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vector graphics file formats",
+     "why": "enumerates vector formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:GIS vector file formats",
+     "why": "vector formats in the pipeline plan"
+    },
+    {
+     "kind": "github",
+     "ref": "ImageMagick/ImageMagick",
+     "path": "coders",
+     "why": "vector-capable coders such as SVG and WMF"
+    }
+   ]
+  },
+  {
+   "name": "pixel-map and interchange families",
+   "answers": [
+    {
+     "name": "PBM",
+     "aliases": [
+      "Portable Bitmap"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PPM",
+     "aliases": [
+      "Portable Pixmap"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "XPM",
+     "aliases": [
+      "X PixMap",
+      "XPixmap"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PNM",
+     "aliases": [
+      "Portable Anymap",
+      "Netpbm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PAM",
+     "aliases": [
+      "Portable Arbitrary Map"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PGM",
+     "aliases": [
+      "Portable Graymap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XBM",
+     "aliases": [
+      "X BitMap",
+      "X11 bitmap"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer file formats",
+     "why": "broad category to pick pixel-map families from"
+    },
+    {
+     "kind": "github",
+     "ref": "ImageMagick/ImageMagick",
+     "path": "coders",
+     "why": "pnm and xpm coders live here"
+    }
+   ]
+  }
+ ]
+}

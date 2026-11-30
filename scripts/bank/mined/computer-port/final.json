@@ -1,0 +1,2221 @@
+{
+ "computer-port": [
+  {
+   "name": "HDMI",
+   "aliases": [
+    "hdmi connector"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VGA",
+   "aliases": [
+    "VGA connector",
+    "Video Graphics Array"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "USB",
+   "aliases": [
+    "usb port",
+    "usb connector"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "USB Type-C",
+   "aliases": [
+    "usb type-c connector",
+    "type-c connector"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PS/2",
+   "aliases": [
+    "PS/2 port"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DisplayPort",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mini DisplayPort",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DVI",
+   "aliases": [
+    "Digital Visual Interface",
+    "dvi connector"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mini-DVI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mini-VGA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "S-Video",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SCART",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RCA",
+   "aliases": [
+    "RCA connector"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TOSLINK",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "XLR",
+   "aliases": [
+    "XLR connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "D-subminiature",
+   "aliases": [
+    "D-subminiature military",
+    "D-subminiature (professional audio)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DB13W3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serial port",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "parallel port",
+   "aliases": [
+    "printer port",
+    "pc parallel port"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "game port",
+   "aliases": [
+    "joystick port",
+    "Atari joystick port"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mini-DIN connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DIN connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Molex connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SATA",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SATA Express",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "U.2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SCSI connector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Very-high-density cable interconnect",
+   "aliases": [
+    "VHDCI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attachment Unit Interface",
+   "aliases": [
+    "Apple Attachment Unit Interface"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "BNC connector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "F connector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "N connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SMA connector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TNC connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MCX connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MMCX connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMB connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SHV connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEMO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hirose U.FL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Belling-Lee connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FireWire",
+   "aliases": [
+    "firewire port"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Registered jack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Speakon connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EtherCON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Berg connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amiga video connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Display Connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XJACK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micro ribbon connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HDI-45 connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MICTOR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DMS-59",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia Pop-Port",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CXP",
+   "aliases": [
+    "CXP (connector)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Concentric twinax connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Coaxial power connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microdot connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phone connector",
+   "aliases": [
+    "Phone connector (audio)",
+    "headphone jack",
+    "audio jack"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Modular connector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Parallel ATA",
+   "aliases": [
+    "PATA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mobile High-Definition Link",
+   "aliases": [
+    "MHL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Micro-DVI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VESA Enhanced Video Connector",
+   "aliases": [
+    "EVC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VESA Digital Flat Panel",
+   "aliases": [
+    "DFP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JST connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DIN 41612",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "EAD socket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Edge connector",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Banana connector",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "D-Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "UEXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Pmod Interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Data link connector",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "HDCI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "CCJ connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Amphenol connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "HDMI",
+    "b": "DVI",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "Mini-DIN connector",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "DIN connector",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "SCSI connector",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "F connector",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "N connector",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "SMA connector",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "MCX connector",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "MMCX connector",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "SMB connector",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "SHV connector",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "HDI-45 connector",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDMI",
+    "b": "Edge connector",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "USB",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "DVI",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "Mini-VGA",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "RCA",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "XLR",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "DIN connector",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "BNC connector",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "F connector",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "N connector",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "SMA connector",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "TNC connector",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "MCX connector",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "SMB connector",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "SHV connector",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "Berg connector",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "CXP",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "JST connector",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "Edge connector",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "CCJ connector",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "USB Type-C",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "DVI",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "RCA",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "XLR",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "DIN connector",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "SCSI connector",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "BNC connector",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "F connector",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "N connector",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "SMA connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "TNC connector",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "MCX connector",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "SMB connector",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "SHV connector",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "Berg connector",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "CXP",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "JST connector",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB",
+    "b": "CCJ connector",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "RCA",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "BNC connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "F connector",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "N connector",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "TNC connector",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "MCX connector",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "SMB connector",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "CXP",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "Phone connector",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "JST connector",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB Type-C",
+    "b": "CCJ connector",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DisplayPort",
+    "b": "Mini DisplayPort",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "Mini-DVI",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "RCA",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "XLR",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "Mini-DIN connector",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "DIN connector",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "SCSI connector",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "BNC connector",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "F connector",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "N connector",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "SMA connector",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "TNC connector",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "MCX connector",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "SMB connector",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "SHV connector",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "HDI-45 connector",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "CXP",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "Micro-DVI",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "VESA Enhanced Video Connector",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "JST connector",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "Edge connector",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "Data link connector",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVI",
+    "b": "CCJ connector",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "XLR",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "DIN connector",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "SCSI connector",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "BNC connector",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "F connector",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "N connector",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "SMA connector",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "TNC connector",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "MCX connector",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "MMCX connector",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "SMB connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "SHV connector",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "Berg connector",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "CXP",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "JST connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA",
+    "b": "CCJ connector",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "DIN connector",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "Molex connector",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "BNC connector",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "F connector",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "N connector",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "SMA connector",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "TNC connector",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "MCX connector",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "MMCX connector",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "SMB connector",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "SHV connector",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "Berg connector",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "CXP",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "Modular connector",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "JST connector",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XLR",
+    "b": "CCJ connector",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "parallel port",
+    "b": "Parallel ATA",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mini-DIN connector",
+    "b": "DIN connector",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mini-DIN connector",
+    "b": "N connector",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "SCSI connector",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "BNC connector",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "F connector",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "N connector",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "SMA connector",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "TNC connector",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "MCX connector",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "SMB connector",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "SHV connector",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "HDI-45 connector",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "CXP",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "Phone connector",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "JST connector",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "Edge connector",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "Data link connector",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIN connector",
+    "b": "CCJ connector",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "F connector",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "N connector",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "SMA connector",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "MCX connector",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "MMCX connector",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "SMB connector",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "CXP",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "Phone connector",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "Modular connector",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Molex connector",
+    "b": "Amphenol connector",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SATA",
+    "b": "SATA Express",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "BNC connector",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "F connector",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "N connector",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "SMA connector",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "TNC connector",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "MCX connector",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "MMCX connector",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "SMB connector",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "SHV connector",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "CXP",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "JST connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SCSI connector",
+    "b": "CCJ connector",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "F connector",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "N connector",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "SMA connector",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "TNC connector",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "MCX connector",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "MMCX connector",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "SMB connector",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "SHV connector",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "Berg connector",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "CXP",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "Phone connector",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "JST connector",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "Banana connector",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BNC connector",
+    "b": "CCJ connector",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "N connector",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "SMA connector",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "TNC connector",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "MCX connector",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "MMCX connector",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "SMB connector",
+    "score": 1.35,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "SHV connector",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "Berg connector",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "HDI-45 connector",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "CXP",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "Phone connector",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "JST connector",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "Edge connector",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F connector",
+    "b": "CCJ connector",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "SMA connector",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "TNC connector",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "MCX connector",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "MMCX connector",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "SMB connector",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "SHV connector",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "Speakon connector",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "Berg connector",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "Micro ribbon connector",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "HDI-45 connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "CXP",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "Phone connector",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "JST connector",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "Edge connector",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "Banana connector",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "N connector",
+    "b": "CCJ connector",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "TNC connector",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "MCX connector",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "MMCX connector",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "SMB connector",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "SHV connector",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "Speakon connector",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "CXP",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "Modular connector",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "JST connector",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMA connector",
+    "b": "CCJ connector",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TNC connector",
+    "b": "MCX connector",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TNC connector",
+    "b": "MMCX connector",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TNC connector",
+    "b": "SMB connector",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TNC connector",
+    "b": "SHV connector",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TNC connector",
+    "b": "CXP",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TNC connector",
+    "b": "Phone connector",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TNC connector",
+    "b": "JST connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TNC connector",
+    "b": "Data link connector",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TNC connector",
+    "b": "CCJ connector",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MCX connector",
+    "b": "MMCX connector",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MCX connector",
+    "b": "SMB connector",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MCX connector",
+    "b": "SHV connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MCX connector",
+    "b": "CXP",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MCX connector",
+    "b": "Microdot connector",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MCX connector",
+    "b": "JST connector",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MCX connector",
+    "b": "CCJ connector",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MMCX connector",
+    "b": "SMB connector",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MMCX connector",
+    "b": "CXP",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MMCX connector",
+    "b": "CCJ connector",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMB connector",
+    "b": "SHV connector",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMB connector",
+    "b": "Berg connector",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMB connector",
+    "b": "CXP",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMB connector",
+    "b": "JST connector",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMB connector",
+    "b": "CCJ connector",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHV connector",
+    "b": "HDI-45 connector",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHV connector",
+    "b": "CXP",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHV connector",
+    "b": "Phone connector",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHV connector",
+    "b": "JST connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHV connector",
+    "b": "CCJ connector",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Belling-Lee connector",
+    "b": "Berg connector",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Belling-Lee connector",
+    "b": "Edge connector",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Speakon connector",
+    "b": "Phone connector",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "Edge connector",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Micro ribbon connector",
+    "b": "Microdot connector",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CXP",
+    "b": "Phone connector",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CXP",
+    "b": "JST connector",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CXP",
+    "b": "CCJ connector",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Phone connector",
+    "b": "Amphenol connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JST connector",
+    "b": "CCJ connector",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "computer-port": [
+   "port",
+   "connector",
+   "socket",
+   "plug"
+  ]
+ }
+}

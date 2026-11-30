@@ -1,0 +1,66 @@
+drafted scripts/bank/scopes/keyboard-layout.md (LLM draft: the owner vetoes)
+
+== pipeline keyboard-layout: scripts/bank/pipeline.py keyboard-layout
+[keyboard-layout] plan: running...
+[keyboard-layout] plan: done in 9s
+[keyboard-layout] harvest: running...
+[keyboard-layout] harvest: done in 18s
+[keyboard-layout] filter: running...
+  keyboard-layout: batch-00.b: 33 kept
+  keyboard-layout: batch-00.a: 36 kept
+[keyboard-layout] filter: done in 33s
+[keyboard-layout] compare: running...
+[keyboard-layout] compare: done in 0s
+[keyboard-layout] escalate: running...
+[keyboard-layout] escalate: done in 11s
+[keyboard-layout] merge: running...
+[keyboard-layout] merge: done in 11s
+[keyboard-layout] aliases: running...
+[keyboard-layout] aliases: done in 14s
+[keyboard-layout] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 15/44 real probe answers playable (34%); 0 Inbox-only, 29 added to the Inbox; misses: Canadian French, UK QWERTY, Spanish QWERTY, Italian QWERTY, Swiss German, Greek, Arabic, Hebrew, Turkish Q, Ukrainian, Programmer Dvorak, Dvorak-Dealey ... (design/recall/keyboard-layout-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! keyboard-layout: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox keyboard-layout: scripts/bank/promote-inbox.py keyboard-layout
+keyboard-layout: 5 promoted
+  stays (no source names it): - Canadian French (suggested: leak)
+  stays (no source names it): - UK QWERTY (suggested: npe)
+  stays (no source names it): - Spanish QWERTY (suggested: leak)
+  stays (no source names it): - Italian QWERTY (suggested: leak)
+  stays (no source names it): - Swiss German (suggested: leak)
+  stays (no source names it): - Greek (suggested: race)
+  stays (no source names it): - Turkish Q (suggested: leak)
+  stays (no source names it): - Ukrainian (suggested: race)
+  stays (no source names it): - Dvorak-Dealey (suggested: race)
+  stays (no source names it): - Dvorak left-handed (suggested: race)
+  stays (no source names it): - Capewell (suggested: heisenbug)
+  stays (no source names it): - Halmak (suggested: heisenbug)
+  stays (no source names it): - Engram (suggested: race)
+  stays (no source names it): - Minimak (suggested: heisenbug)
+  stays (no source names it): - Norman (suggested: heisenbug)
+  stays (no source names it): - Ergo-L (suggested: heisenbug)
+  stays (no source names it): - Hangul 2-set (suggested: leak)
+  stays (no source names it): - Hangul 3-set (suggested: heisenbug)
+  stays (no source names it): - Hangul 390 (suggested: heisenbug)
+  stays (no source names it): - Sebeolsik (suggested: heisenbug)
+  stays (no source names it): - Japanese kana layout (suggested: heisenbug)
+  stays (no source names it): - NICOLA (suggested: heisenbug)
+  stays (no source names it): - TIS-820 (suggested: heisenbug)
+  stays (no source names it): - Bangla Phonetic (suggested: race)
+  stays (no source names it): - ISIRI 2901 (suggested: heisenbug)
+  stays (no source names it): - Bulgarian Phonetic (suggested: race)
+  new answers need the names stages (links, search): Arabic, Georgian, Hebrew, Programmer Dvorak, Urdu
+5 lines promoted
+
+== pipeline keyboard-layout (from recall): scripts/bank/pipeline.py keyboard-layout --from recall
+[keyboard-layout] plan: done (skipped)
+[keyboard-layout] harvest: done (skipped)
+[keyboard-layout] filter: done (skipped)
+[keyboard-layout] compare: done (skipped)
+[keyboard-layout] escalate: done (skipped)
+[keyboard-layout] merge: done (skipped)
+[keyboard-layout] aliases: done (skipped)
+[keyboard-layout] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 18/44 real probe answers playable (41%); 26 Inbox-only, 0 added to the Inbox; misses: Canadian French, UK QWERTY, Spanish QWERTY, Italian QWERTY, Swiss German, Greek, Turkish Q, Ukrainian, Dvorak-Dealey, Dvorak left-handed, Capewell, Halmak ... (design/recall/keyboard-layout-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

@@ -1,0 +1,17 @@
+--- haiku call, 31s, exit 0, prompt 7340 chars, stdout 5698 chars
+, "madplay": "madplay MPEG audio decoder player", "mikmod": "MikMod tracker module player", "mpg321": "mpg321 command line MP3 player", "openmpt123": "openmpt123 tracker module player", "xmp": "xmp module player Extended Module", "sidplayfp": "sidplayfp Commodore 64 music player", "QMPlay2": "QMPlay2 media player", "Showtime": "Showtime media player", "Ecoute": "Ecoute music player", "RealJukebox": "RealJukebox RealNetworks", "SoundJam MP": "SoundJam MP music player Apple", "Viewpoint Media Player": "Viewpoint Media Player", "WinPlay3": "WinPlay3 media player", "Yahoo Music Jukebox": "Yahoo Music Jukebox", "The Core Pocket Media Player": "The Core Pocket Media Player", "Amberol": "Amberol music player GNOME", "Aqualung": "Aqualung music player", "g4music": "g4music music player GNOME", "goobox": "goobox CD player GNOME", "gogglesmm": "gogglesmm music player", "lxmusic": "lxmusic music player LXDE", "Nuclear": "Nuclear music player", "xmms2": "xmms2 music player", "Timidity++": "TiMidity++ MIDI player", "mp3blaster": "mp3blaster console MP3 player", "Auxio": "Auxio music player Android", "Vanilla Music": "Vanilla Music player Android", "Phonograph Plus": "Phonograph Plus music player Android", "Retro Music": "Retro Music player Android", "Phiola": "Phiola media player", "Gramophone": "Gramophone music player", "Void Player": "Void Player media player", "Symphony": "Symphony music player", "Odyssey Music Player": "Odyssey music player", "Clapper": "Clapper video player GNOME"}}
+stderr: usage: 4701 in, 8782 out
+--- haiku call, 5s, exit 0, prompt 4680 chars, stdout 328 chars
+{"aliases": {}, "queries": {"Bino": "Bino 3D video player", "kawaii-player": "Kawaii Player video player", "deepin-movie": "Deepin Movie video player Deepin Linux", "epymc": "EpyMC Enlightenment Python media center", "xplayer": "Xplayer video player Xfce", "adplay": "AdPlay AdLib music player", "ocp": "OCP Open Cubic Player"}}
+stderr: usage: 3156 in, 728 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py media-player --bare-only --with-search  [37s, exit 0]
+media-player: {'cid': 'media-player', 'applied': 15, 'proposed': 1, 'dropped': 4}
+1 categories: 15 entries got aliases, 1 proposals
+
+--- haiku call, 14s, exit 0, prompt 5849 chars, stdout 750 chars
+{"aliases": {"Beep Media Player": ["BMP"], "KMPlayer": ["KMP"], "Zune software": ["Zune"], "Ogle DVD Player": ["Ogle"]}, "queries": {"macOS Music": "macOS Music app media player", "Banshee": "Banshee music player", "aTunes": "aTunes music player", "Beep Media Player": "Beep Media Player audio player", "Zoom Player": "Zoom Player media player Windows", "BS.Player": "BS.Player media player", "Stremio": "Stremio media center app", "MythTV": "MythTV media center software", "Noatun": "Noatun KDE media player", "Bomi": "Bomi video player", "Helix Player": "Helix Player media player Linux", "Zinf": "Zinf media player", "Movist": "Movist video player macOS", "ogg123": "ogg123 command line Ogg Vorbis player", "gmu": "gmu command line music player"}}
+stderr: usage: 3862 in, 3105 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py media-player --bare-only --with-search  [15s, exit 0]
+media-player: {'cid': 'media-player', 'applied': 3, 'proposed': 0, 'dropped': 1}
+1 categories: 3 entries got aliases, 0 proposals
+

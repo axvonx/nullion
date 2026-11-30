@@ -1,0 +1,46 @@
+{
+ "hispanic-latino-computing-pioneer": [
+  {
+   "name": "Luis von Ahn",
+   "aliases": [
+    "Luis Von Ahn"
+   ],
+   "judge": "off-by-one",
+   "why": "Scope example; CAPTCHA, reCAPTCHA"
+  },
+  {
+   "name": "Manuel Blum",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Scope example; Turing Award theorist"
+  },
+  {
+   "name": "Ellen Ochoa",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Scope sub-kind; NASA engineer"
+  },
+  {
+   "name": "Gonzalo Navarro",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Scope example; compressed data structures"
+  },
+  {
+   "name": "Ricardo Baeza-Yates",
+   "aliases": [
+    "Ricardo Baeza Yates"
+   ],
+   "judge": "race",
+   "why": "Scope example; web search research"
+  },
+  {
+   "name": "Héctor García-Molina",
+   "aliases": [
+    "Hector Garcia-Molina"
+   ],
+   "judge": "heisenbug",
+   "why": "Scope example; database systems"
+  }
+ ]
+}

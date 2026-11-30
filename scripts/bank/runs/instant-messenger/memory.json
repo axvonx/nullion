@@ -1,0 +1,572 @@
+{
+ "subkinds": [
+  {
+   "name": "service",
+   "answers": [
+    {
+     "name": "WhatsApp",
+     "aliases": [
+      "Whats App",
+      "WhatsApp Messenger"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ICQ",
+     "aliases": [
+      "I Seek You"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AIM",
+     "aliases": [
+      "AOL Instant Messenger",
+      "AOL IM"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Skype",
+     "aliases": [
+      "Skype Messenger"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Telegram",
+     "aliases": [
+      "Telegram Messenger"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Yahoo! Messenger",
+     "aliases": [
+      "Yahoo Messenger",
+      "Yahoo IM",
+      "YIM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Signal",
+     "aliases": [
+      "Signal Messenger",
+      "Signal App"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Talk",
+     "aliases": [
+      "GTalk",
+      "Gtalk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Slack",
+     "aliases": [
+      "Slack chat",
+      "Slack Technologies"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iMessage",
+     "aliases": [
+      "Messages app",
+      "iMessages"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlackBerry Messenger",
+     "aliases": [
+      "BBM",
+      "BlackBerry BBM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Facebook Messenger",
+     "aliases": [
+      "Messenger",
+      "FB Messenger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WeChat",
+     "aliases": [
+      "Weixin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LINE",
+     "aliases": [
+      "LINE app",
+      "Line messenger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Viber",
+     "aliases": [
+      "Viber Messenger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kik",
+     "aliases": [
+      "Kik Messenger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Hangouts",
+     "aliases": [
+      "Hangouts"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Teams",
+     "aliases": [
+      "MS Teams",
+      "Teams"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QQ",
+     "aliases": [
+      "Tencent QQ",
+      "QQ IM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "KakaoTalk",
+     "aliases": [
+      "Kakao Talk",
+      "Kakao"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Lync",
+     "aliases": [
+      "Lync"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Messenger",
+     "aliases": [
+      "MSN Windows Messenger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Sametime",
+     "aliases": [
+      "Sametime",
+      "Lotus Sametime"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gadu-Gadu",
+     "aliases": [
+      "Gadu Gadu",
+      "Gadu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Threema",
+     "aliases": [
+      "Threema Messenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wire",
+     "aliases": [
+      "Wire Messenger",
+      "Wire app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Briar",
+     "aliases": [
+      "Briar Messenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hike Messenger",
+     "aliases": [
+      "Hike"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nimbuzz",
+     "aliases": [
+      "Nimbuzz Messenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Paltalk",
+     "aliases": [
+      "PalTalk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eBuddy",
+     "aliases": [
+      "eBuddy Messenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Session",
+     "aliases": [
+      "Session Messenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tango",
+     "aliases": [
+      "Tango Messenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MXit",
+     "aliases": [
+      "MXit Lite"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Instant messaging",
+     "why": "enumerates IM services and apps by category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IRC clients",
+     "why": "lists chat networks and clients from the pipeline plan"
+    }
+   ]
+  },
+  {
+   "name": "client",
+   "answers": [
+    {
+     "name": "Pidgin",
+     "aliases": [
+      "Gaim",
+      "Pidgin IM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Trillian",
+     "aliases": [
+      "Trillian Astra",
+      "Trillian Messenger"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MSN Messenger",
+     "aliases": [
+      "Windows Live Messenger",
+      "WLM",
+      "MSN"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Adium",
+     "aliases": [
+      "Adium X"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Miranda IM",
+     "aliases": [
+      "Miranda"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kopete",
+     "aliases": [
+      "KDE Kopete"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Psi",
+     "aliases": [
+      "Psi IM",
+      "Psi XMPP client"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Empathy",
+     "aliases": [
+      "Empathy IM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Digsby",
+     "aliases": [
+      "Digsby IM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Meebo",
+     "aliases": [
+      "Meebo Messenger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Element",
+     "aliases": [
+      "Riot",
+      "Riot.im"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gajim",
+     "aliases": [
+      "Gajim IM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Conversations",
+     "aliases": [
+      "Conversations app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Colloquy",
+     "aliases": [
+      "Colloquy IRC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tkabber",
+     "aliases": [
+      "Tkabber XMPP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ricochet",
+     "aliases": [
+      "Ricochet IM",
+      "Ricochet Messenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Beeper",
+     "aliases": [
+      "Beeper Messenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Franz",
+     "aliases": [
+      "Franz app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ferdium",
+     "aliases": [
+      "Ferdi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mIRC",
+     "aliases": [
+      "mIRC client"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kadu",
+     "aliases": [
+      "Kadu IM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QIP",
+     "aliases": [
+      "QIP Infium"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:XMPP clients",
+     "why": "lists XMPP chat clients from the pipeline plan"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IRC clients",
+     "why": "lists IRC chat clients from the pipeline plan"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_clients",
+     "why": "compares multi-network and single-network IM clients"
+    }
+   ]
+  },
+  {
+   "name": "protocol",
+   "answers": [
+    {
+     "name": "XMPP",
+     "aliases": [
+      "Jabber",
+      "Extensible Messaging and Presence Protocol"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IRC",
+     "aliases": [
+      "Internet Relay Chat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OSCAR",
+     "aliases": [
+      "Open System for Communication in Realtime"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MSNP",
+     "aliases": [
+      "MSN Protocol",
+      "MSN Messenger protocol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Matrix",
+     "aliases": [
+      "Matrix protocol",
+      "Matrix.org"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tox",
+     "aliases": [
+      "Tox protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SILC",
+     "aliases": [
+      "Secure Internet Live Conferencing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zephyr",
+     "aliases": [
+      "Zephyr protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OTR",
+     "aliases": [
+      "Off-the-Record Messaging",
+      "Off-the-Record"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SIMPLE",
+     "aliases": [
+      "SIP for IM and Presence Leveraging Extensions"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "YMSG",
+     "aliases": [
+      "Yahoo Messenger protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MTProto",
+     "aliases": [
+      "MT Proto",
+      "Telegram protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IRCv3",
+     "aliases": [
+      "IRC version 3"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.json",
+     "why": "enumerates network protocols including chat and messaging"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:VoIP protocols",
+     "why": "lists signalling and messaging protocols from the pipeline plan"
+    }
+   ]
+  }
+ ]
+}

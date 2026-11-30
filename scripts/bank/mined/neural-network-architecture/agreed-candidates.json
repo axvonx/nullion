@@ -1,0 +1,323 @@
+{
+ "neural-network-architecture": [
+  {
+   "name": "AlexNet",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Autoencoder",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Boltzmann machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Convolutional neural network",
+   "aliases": [
+    "CNN"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Deep belief network",
+   "aliases": [
+    "DBN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Differentiable neural computer",
+   "aliases": [
+    "DNC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Echo state network",
+   "aliases": [
+    "ESN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gated recurrent unit",
+   "aliases": [
+    "GRU"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Generative adversarial network",
+   "aliases": [
+    "GAN"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Graph neural network",
+   "aliases": [
+    "GNN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Highway network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hopfield network",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Long short-term memory",
+   "aliases": [
+    "LSTM"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mamba",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Multilayer perceptron",
+   "aliases": [
+    "MLP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Neural Turing machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Probabilistic neural network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Radial basis function network",
+   "aliases": [
+    "RBF network"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Recurrent neural network",
+   "aliases": [
+    "RNN"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Recursive neural network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Residual neural network",
+   "aliases": [
+    "ResNet"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Restricted Boltzmann machine",
+   "aliases": [
+    "RBM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Spiking neural network",
+   "aliases": [
+    "SNN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Time delay neural network",
+   "aliases": [
+    "TDNN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Transformer",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "U-Net",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "VGGNet",
+   "aliases": [
+    "VGG"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Variational autoencoder",
+   "aliases": [
+    "VAE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Vision transformer",
+   "aliases": [
+    "ViT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Inception",
+   "aliases": [
+    "GoogLeNet"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "EfficientNet",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Capsule neural network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neocognitron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extreme learning machine",
+   "aliases": [
+    "ELM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Liquid state machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helmholtz machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hierarchical temporal memory",
+   "aliases": [
+    "HTM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Self-organizing map",
+   "aliases": [
+    "SOM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cellular neural network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bidirectional associative memory",
+   "aliases": [
+    "BAM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Oscillatory neural network",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kolmogorov–Arnold network",
+   "aliases": [
+    "KAN",
+    "Kolmogorov–Arnold Networks"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Modern Hopfield network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Perceptron",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ConvNeXt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DenseNet",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MobileNet",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RegNet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SqueezeNet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Swin Transformer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MaxViT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MNASNet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NASNet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xception",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}

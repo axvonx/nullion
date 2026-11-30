@@ -1,0 +1,59 @@
+{
+ "black-computing-pioneer": [
+  {
+   "name": "Mary Jackson",
+   "aliases": [
+    "Mary W. Jackson"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Philip Emeagwali",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Christine Darden",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Katherine Johnson",
+   "aliases": [
+    "Katherine G. Johnson"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mark Dean",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Dorothy Vaughan",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gerald Lawson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Marian Croak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ayanna Howard",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": []
+ }
+}

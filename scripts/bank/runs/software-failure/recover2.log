@@ -1,0 +1,21 @@
+[software-failure] plan: done (skipped)
+[software-failure] harvest: done (skipped)
+[software-failure] filter: done (skipped)
+[software-failure] compare: done (skipped)
+[software-failure] escalate: done (skipped)
+[software-failure] merge: done (skipped)
+[software-failure] aliases: done (skipped)
+[software-failure] recall: running...
+[software-failure] recall: done in 0s
+[software-failure] links: running...
+[software-failure] links: done in 0s
+[software-failure] precision: running...
+[software-failure] precision: done in 31s
+[software-failure] search: running...
+[software-failure] search: done in 0s
+[software-failure] report: running...
+[software-failure] report: done in 0s
+[software-failure] COMPLETE (still status: draft). Report: bank/reports/software-failure.md
+[software-failure] NEEDS A LOOK: link coverage: 6/51 answers have an article (0 found now) (12%); score.py looks up the rest itself
+[software-failure] NEEDS A LOOK: scripts/bank/plans/software-failure.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[software-failure] NEEDS A LOOK: Bit Flip / Works on my machine are PRELIMINARY (Ripple20; Therac-25): the owner confirms or swaps them (reasons and contenders in the report)

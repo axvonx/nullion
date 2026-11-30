@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Luis von Ahn",
+  "a": {
+   "name": "Luis von Ahn",
+   "aliases": [
+    "Luis Von Ahn"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Manuel Blum",
+  "a": {
+   "name": "Manuel Blum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ellen Ochoa",
+  "a": {
+   "name": "Ellen Ochoa",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gonzalo Navarro",
+  "a": {
+   "name": "Gonzalo Navarro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ricardo Baeza-Yates",
+  "a": {
+   "name": "Ricardo Baeza-Yates",
+   "aliases": [
+    "Ricardo Baeza Yates"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Héctor García-Molina",
+  "a": {
+   "name": "Héctor García-Molina",
+   "aliases": [
+    "Hector Garcia-Molina"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

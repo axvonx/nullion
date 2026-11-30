@@ -1,0 +1,28 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py social-network /Users/axvon/nullion/scripts/bank/mined/social-network/final.json /Users/axvon/nullion/scripts/bank/mined/social-network/agreed /Users/axvon/nullion/scripts/bank/mined/social-network/resolved  [0s, exit 0]
+note: Threads: batches disagree (npe vs leak); keeping the shallower
+note: Academia.edu: batches disagree (npe vs leak); keeping the shallower
+note: ResearchGate: batches disagree (npe vs leak); keeping the shallower
+note: Gowalla: batches disagree (leak vs heisenbug); keeping the shallower
+note: BeReal: batches disagree (npe vs leak); keeping the shallower
+note: Movim: batches disagree (heisenbug vs race); keeping the shallower
+note: Brightkite: batches disagree (race vs heisenbug); keeping the shallower
+note: Dodgeball: batches disagree (race vs heisenbug); keeping the shallower
+note: ShareChat: batches disagree (leak vs race); keeping the shallower
+note: Yik Yak: batches disagree (npe vs heisenbug); keeping the shallower
+note: Roposo: batches disagree (race vs heisenbug); keeping the shallower
+note: Gaydar: batches disagree (race vs heisenbug); keeping the shallower
+note: Spaces: batches disagree (race vs heisenbug); keeping the shallower
+note: Shapr: batches disagree (leak vs heisenbug); keeping the shallower
+note: Doximity: batches disagree (leak vs race); keeping the shallower
+social-network: 173 new candidates -> /Users/axvon/nullion/scripts/bank/mined/social-network/final.json; 0 aliases added to bank/everyday-computing/social-network.md
+
+--- haiku call, 2s, exit 0, prompt 423 chars, stdout 18 chars
+{"0": "different"}
+stderr: usage: 1461 in, 10 out
+--- haiku call, 9s, exit 0, prompt 6767 chars, stdout 1404 chars
+{"bitflip": {"name": "Plazes", "why": "A real 2005 location-based social network that mapped users to places and has almost no mainstream recall, so nearly nobody would type it."}, "womm": [{"name": "Diaspora", "why": "Its 2010 Kickstarter pitch as a privacy-first Facebook alternative, with the asterisk-branded name, is a well-told cautionary tale among people who follow decentralised social media."}], "contenders": {"bitflip": [{"name": "Brightkite", "why": "A real 2007 location-based social network, but it is more documented and recognisable than Plazes, so it is less exotic."}, {"name": "WhosHere", "why": "A real early 2000s location-based social network, though it is too obscure to be a conversation piece."}, {"name": "Wretch", "why": "A real Taiwanese blogging-and-social service with a rare, verifiable name, but it is well known regionally, which dilutes the exotic pick."}], "womm": [{"name": "Mastodon", "why": "The federated fediverse flagship is a retold story of the 2022 Twitter exodus, but it is more of a mainstream-tier answer than a show-off oddity."}, {"name": "Ello", "why": "Its 2014 ad-free hype and invite-only surge is a famous in-joke, though it is less enduring as a story than Diaspora."}, {"name": "Plaxo", "why": "Known for its address-book updater spam, which is a retold oddity, but it is mostly remembered as a professional network rather than a clever pick."}]}}
+stderr: usage: 4616 in, 1527 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/social-network/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+social-network: filled 173 answers
+then: npm run bank:index && npm test
+

@@ -1,0 +1,52 @@
+drafted scripts/bank/scopes/media-player.md (LLM draft: the owner vetoes)
+
+== pipeline media-player: scripts/bank/pipeline.py media-player
+[media-player] plan: running...
+[media-player] plan: done in 6s
+[media-player] harvest: running...
+[media-player] harvest: done in 4s
+[media-player] filter: running...
+  media-player: batch-00.b: 94 kept
+  media-player: batch-00.a: 126 kept
+[media-player] filter: done in 87s
+[media-player] compare: running...
+[media-player] compare: done in 0s
+[media-player] escalate: running...
+[media-player] escalate: done in 37s
+[media-player] merge: running...
+[media-player] merge: done in 14s
+[media-player] aliases: running...
+[media-player] aliases: done in 37s
+[media-player] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 53/67 real probe answers playable (79%); 0 Inbox-only, 14 added to the Inbox; misses: aTunes, Beep Media Player, Noatun, FreeAmp, Zinf, Bomi, Zoom Player, BS.Player, Movist, Helix Player, ogg123, gmu ... (design/recall/media-player-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! media-player: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox media-player: scripts/bank/promote-inbox.py media-player
+media-player: 3 promoted
+  stays (no source names it): - aTunes (suggested: leak)
+  stays (no source names it): - Beep Media Player (suggested: leak)
+  stays (no source names it): - Noatun (suggested: race)
+  stays (no source names it): - FreeAmp (suggested: race)
+  stays (no source names it): - Zinf (suggested: heisenbug)
+  stays (no source names it): - Bomi (suggested: race)
+  stays (no source names it): - Zoom Player (suggested: leak)
+  stays (no source names it): - BS.Player (suggested: leak)
+  stays (no source names it): - Movist (suggested: heisenbug)
+  stays (no source names it): - ogg123 (suggested: heisenbug)
+  stays (no source names it): - gmu (suggested: heisenbug)
+  stays (no source names it): - Freevo (suggested: heisenbug)
+  new answers need the names stages (links, search): Helix Player, MythTV, Stremio
+3 lines promoted
+
+== pipeline media-player (from recall): scripts/bank/pipeline.py media-player --from recall
+[media-player] plan: done (skipped)
+[media-player] harvest: done (skipped)
+[media-player] filter: done (skipped)
+[media-player] compare: done (skipped)
+[media-player] escalate: done (skipped)
+[media-player] merge: done (skipped)
+[media-player] aliases: done (skipped)
+[media-player] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 55/67 real probe answers playable (82%); 12 Inbox-only, 0 added to the Inbox; misses: aTunes, Beep Media Player, Noatun, FreeAmp, Zinf, Bomi, Zoom Player, BS.Player, Movist, ogg123, gmu, Freevo (design/recall/media-player-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

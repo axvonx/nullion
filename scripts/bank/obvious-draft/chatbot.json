@@ -1,0 +1,97 @@
+[
+ {
+  "name": "ELIZA",
+  "aliases": [
+   "Eliza",
+   "Weizenbaum ELIZA"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cleverbot",
+  "aliases": [
+   "CleverBot",
+   "Clever Bot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SmarterChild",
+  "aliases": [
+   "Smarter Child",
+   "SmarterChild bot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Siri",
+  "aliases": [
+   "Apple Siri",
+   "Siri assistant"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Alexa",
+  "aliases": [
+   "Amazon Alexa",
+   "Alexa assistant"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Google Assistant",
+  "aliases": [
+   "Ok Google",
+   "Google Voice Assistant"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cortana",
+  "aliases": [
+   "Microsoft Cortana"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ChatGPT",
+  "aliases": [
+   "Chat GPT",
+   "OpenAI ChatGPT"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Claude",
+  "aliases": [
+   "Claude AI",
+   "Anthropic Claude"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gemini",
+  "aliases": [
+   "Google Gemini",
+   "Gemini AI"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Copilot",
+  "aliases": [
+   "Microsoft Copilot",
+   "Bing Chat"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IBM Watson Assistant",
+  "aliases": [
+   "Watson Assistant",
+   "Watson Assistant AI"
+  ],
+  "tier": "npe"
+ }
+]

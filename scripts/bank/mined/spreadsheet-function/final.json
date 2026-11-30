@@ -1,0 +1,817 @@
+{
+ "spreadsheet-function": [
+  {
+   "name": "BESSELJ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COMPLEX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMAGINARY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMREAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DELTA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GCD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LCM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "QUOTIENT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IRR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IPMT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PPMT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NPV",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RATE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RANK",
+   "aliases": [
+    "RANK.EQ"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NORMDIST",
+   "aliases": [
+    "NORM.DIST"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NORMINV",
+   "aliases": [
+    "NORM.INV"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NORMSDIST",
+   "aliases": [
+    "NORM.S.DIST"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NORMSINV",
+   "aliases": [
+    "NORM.S.INV"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FORECAST",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "INTERCEPT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SLOPE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CORREL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "COVAR",
+   "aliases": [
+    "COVARIANCE.P"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TREND",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FREQUENCY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MODE",
+   "aliases": [
+    "MODE.SNGL"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SUBTOTAL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AVERAGEIF",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AVERAGEIFS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "COUNTIF",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "COUNTIFS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "COUNT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "COUNTA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "COUNTBLANK",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MAXIFS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MINIFS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SUMIF",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SUMIFS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SUMPRODUCT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LOOKUP",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VLOOKUP",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HLOOKUP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MATCH",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "INDEX",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "INDIRECT",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "OFFSET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COLUMN",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "COLUMNS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ROWS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ADDRESS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CHOOSE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HYPERLINK",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NA",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ERROR.TYPE",
+   "aliases": [
+    "ERRORTYPE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CODE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "REPLACE",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "REPT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SUBSTITUTE",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VALUE",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TIMEVALUE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DATEVALUE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DAYS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DAYS360",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EDATE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EOMONTH",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TODAY",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "WEEKNUM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LOG",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DSTDEV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSTDEVP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DVAR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DVARP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DAVERAGE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCOUNT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCOUNTA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DGET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DMAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DMIN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DPRODUCT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSUM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BIN2DEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC2BIN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEC2HEX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HEX2DEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OCT2DEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQRTPI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FACTDOUBLE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ROMAN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DOLLARDE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DOLLARFR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "MIRR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PERCENTRANK",
+   "aliases": [
+    "PERCENTRANK.INC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POISSON",
+   "aliases": [
+    "POISSON.DIST"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "T.DIST",
+   "aliases": [
+    "TDIST"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STANDARDIZE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SUMX2MY2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SUMX2PY2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SUMXMY2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NUMBERVALUE",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "NOW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WEEKDAY",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DATE",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TIME",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SHEET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IF",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low"
+  },
+  {
+   "name": "FLOOR.MATH",
+   "aliases": [
+    "FLOORMATH"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FLOOR.PRECISE",
+   "aliases": [
+    "FLOORPRECISE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CEILING.MATH",
+   "aliases": [
+    "CEILINGMATH"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CEILING.PRECISE",
+   "aliases": [
+    "CEILINGPRECISE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T.DIST.2T",
+   "aliases": [
+    "TDIST2T"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T.DIST.RT",
+   "aliases": [
+    "TDISTRT"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "NORMDIST",
+    "b": "NORMSDIST",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "NORMINV",
+    "b": "NORMSINV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NORMSDIST",
+    "b": "NORMSINV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AVERAGEIF",
+    "b": "AVERAGEIFS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "COUNTIF",
+    "b": "COUNTIFS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "COUNTIF",
+    "b": "COUNT",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "COUNTIF",
+    "b": "COUNTA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COUNTIFS",
+    "b": "COUNT",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "COUNT",
+    "b": "COUNTA",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "COUNT",
+    "b": "COUNTBLANK",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COUNTA",
+    "b": "COUNTBLANK",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SUMIF",
+    "b": "SUMIFS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "COLUMN",
+    "b": "COLUMNS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TIMEVALUE",
+    "b": "TIME",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DATEVALUE",
+    "b": "DATE",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "T",
+    "b": "T.DIST",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "T",
+    "b": "T.DIST.2T",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "T",
+    "b": "T.DIST.RT",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DAYS",
+    "b": "DAYS360",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSTDEV",
+    "b": "DSTDEVP",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DVAR",
+    "b": "DVARP",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DCOUNT",
+    "b": "DCOUNTA",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DOLLARDE",
+    "b": "DOLLARFR",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "T.DIST",
+    "b": "T.DIST.2T",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "T.DIST",
+    "b": "T.DIST.RT",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SUMX2MY2",
+    "b": "SUMX2PY2",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SUMX2MY2",
+    "b": "SUMXMY2",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SUMX2PY2",
+    "b": "SUMXMY2",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "T.DIST.2T",
+    "b": "T.DIST.RT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "spreadsheet-function": [
+   "spreadsheet",
+   "formula"
+  ]
+ }
+}

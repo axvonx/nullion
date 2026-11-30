@@ -1,0 +1,316 @@
+{
+ "display-technology": [
+  {
+   "name": "Liquid-crystal display",
+   "aliases": [
+    "LCD"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OLED",
+   "aliases": [
+    "AMOLED"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cathode ray tube",
+   "aliases": [
+    "CRT"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Plasma display",
+   "aliases": [
+    "PDP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "E Ink",
+   "aliases": [
+    "Electronic paper"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "3LCD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Digital light processing",
+   "aliases": [
+    "DLP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Liquid crystal on silicon",
+   "aliases": [
+    "LCoS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [
+    "Nixie"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Vacuum fluorescent display",
+   "aliases": [
+    "VFD"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MicroLED",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Flip-disc display",
+   "aliases": [
+    "Flip-dot display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Electroluminescent display",
+   "aliases": [
+    "ELD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Field-emission display",
+   "aliases": [
+    "FED"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Electrowetting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Storage tube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Direct-view bistable storage tube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Split-flap display",
+   "aliases": [
+    "Solari board"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Surface-conduction electron-emitter display",
+   "aliases": [
+    "SED"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transflective liquid-crystal display",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "In-plane switching",
+   "aliases": [
+    "IPS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "STN display",
+   "aliases": [
+    "Super-twisted nematic",
+    "DSTN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ferroelectric liquid crystal display",
+   "aliases": [
+    "FLCD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blue phase mode LCD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dynamic scattering mode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Segmented liquid-crystal display",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TFT LCD",
+   "aliases": [
+    "Active-matrix liquid-crystal display"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Quantum dot display",
+   "aliases": [
+    "QD display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LED display",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Eidophor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Heliodisplay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grating light valve",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interferometric modulator display",
+   "aliases": [
+    "IMOD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Holographic display",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Volumetric display",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virtual retinal display",
+   "aliases": [
+    "VRD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Liquid vapor display",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scotophor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skiatron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Charactron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chromatron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Penetron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beam-index tube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aiken tube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dekatron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nimo tube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magic eye tube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trinitron",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cathode ray tube",
+   "aliases": [
+    "CRT"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "liquid crystal display",
+   "aliases": [
+    "LCD"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gyricon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "electrowetting",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

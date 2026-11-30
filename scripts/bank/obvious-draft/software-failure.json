@@ -1,0 +1,48 @@
+[
+ {
+  "name": "Ariane 5 Flight 501",
+  "aliases": [
+   "Ariane 5",
+   "Ariane 501",
+   "Flight 501",
+   "Ariane V"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mars Climate Orbiter",
+  "aliases": [
+   "MCO",
+   "Mars Climate Orbiter loss",
+   "Climate Orbiter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Y2K bug",
+  "aliases": [
+   "Y2K",
+   "Millennium bug",
+   "Year 2000 problem"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pentium FDIV bug",
+  "aliases": [
+   "FDIV bug",
+   "Pentium bug",
+   "FDIV"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Heartbleed",
+  "aliases": [
+   "Heartbleed bug",
+   "OpenSSL Heartbleed",
+   "CVE-2014-0160"
+  ],
+  "tier": "npe"
+ }
+]

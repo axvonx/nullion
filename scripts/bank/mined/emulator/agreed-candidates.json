@@ -1,0 +1,197 @@
+{
+ "emulator": [
+  {
+   "name": "MAME",
+   "aliases": [
+    "Multiple Arcade Machine Emulator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "FinalBurn Neo",
+   "aliases": [
+    "fbneo",
+    "FBNeo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mednafen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UAE",
+   "aliases": [
+    "UAE (emulator)",
+    "Unix Amiga Emulator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DOSBox",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Basilisk II",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hatari",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fuse",
+   "aliases": [
+    "fuse-emulator",
+    "Fuse emulator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "86Box",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VICE",
+   "aliases": [
+    "Versatile Commodore Emulator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [
+    "dolphin-emu",
+    "Dolphin (emulator)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bsnes",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ares",
+   "aliases": [
+    "higan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Snes9x",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PCSX2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RPCS3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mupen64Plus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cemu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ryujinx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yuzu",
+   "aliases": [
+    "Yuzu (emulator)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [
+    "Quick Emulator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bochs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hercules",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Nestopia",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Stella",
+   "aliases": [
+    "Stella (emulator)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Citra",
+   "aliases": [
+    "Citra (emulator)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ZSNES",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PPSSPP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Project64",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PearPC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multi Emulator Super System",
+   "aliases": [
+    "MESS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SoftPC",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

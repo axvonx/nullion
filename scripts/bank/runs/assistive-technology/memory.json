@@ -1,0 +1,583 @@
+{
+ "subkinds": [
+  {
+   "name": "Screen readers",
+   "answers": [
+    {
+     "name": "JAWS",
+     "aliases": [
+      "Job Access With Speech",
+      "Jaws for Windows"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "NVDA",
+     "aliases": [
+      "NonVisual Desktop Access",
+      "NV Access"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Narrator",
+     "aliases": [
+      "Windows Narrator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "VoiceOver",
+     "aliases": [
+      "VO",
+      "Voice Over",
+      "Apple VoiceOver"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TalkBack",
+     "aliases": [
+      "Android TalkBack",
+      "Google TalkBack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Orca",
+     "aliases": [
+      "GNOME Orca",
+      "Orca screen reader"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ChromeVox",
+     "aliases": [
+      "Chrome Vox",
+      "Chromebook ChromeVox"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System Access",
+     "aliases": [
+      "Serotek System Access"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hal",
+     "aliases": [
+      "IBM Hal",
+      "Hal screen reader"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Voice Dream Reader",
+     "aliases": [
+      "Voice Dream",
+      "VDR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kurzweil 3000",
+     "aliases": [
+      "Kurzweil",
+      "Kurzweil3000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Window-Eyes",
+     "aliases": [
+      "Window Eyes",
+      "WindowEyes"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Emacspeak",
+     "aliases": [
+      "Emacs Speak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Speakup",
+     "aliases": [
+      "speakup kernel",
+      "Speakup console"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fenrir",
+     "aliases": [
+      "Fenrir console screen reader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Screen Reader/2",
+     "aliases": [
+      "Screen Reader 2",
+      "IBM Screen Reader/2",
+      "SR/2"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Screen readers",
+     "why": "direct list of screen reader software"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/drivers/accessibility",
+     "why": "kernel speakup and braille console drivers"
+    }
+   ]
+  },
+  {
+   "name": "Magnification and display accommodations",
+   "answers": [
+    {
+     "name": "ZoomText",
+     "aliases": [
+      "Zoomtext",
+      "ZoomText Magnifier"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows Magnifier",
+     "aliases": [
+      "Magnifier",
+      "Microsoft Magnifier"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "macOS Zoom",
+     "aliases": [
+      "Mac Zoom",
+      "Screen Zoom"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Increase Contrast",
+     "aliases": [
+      "macOS Increase Contrast"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dolphin SuperNova",
+     "aliases": [
+      "SuperNova",
+      "Dolphin Supernova"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZoomText Fusion",
+     "aliases": [
+      "Fusion"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MAGic",
+     "aliases": [
+      "MAGic Screen Magnifier",
+      "Freedom Scientific MAGic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows High Contrast",
+     "aliases": [
+      "High Contrast",
+      "Windows High Contrast mode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Color Filters",
+     "aliases": [
+      "macOS Color Filters"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CloseView",
+     "aliases": [
+      "Close View",
+      "Mac CloseView"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gnopernicus",
+     "aliases": [
+      "GNOME Gnopernicus",
+      "Gnopernicus magnifier"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Assistive technology",
+     "why": "general assistive-tech category including magnifiers"
+    }
+   ]
+  },
+  {
+   "name": "Braille",
+   "answers": [
+    {
+     "name": "Braille display",
+     "aliases": [
+      "Refreshable braille display",
+      "Refreshable Braille"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BRLTTY",
+     "aliases": [
+      "Braille TTY",
+      "brltty"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Braille Sense",
+     "aliases": [
+      "BrailleSense",
+      "HumanWare Braille Sense"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Focus Braille",
+     "aliases": [
+      "Focus 40 Braille",
+      "Freedom Scientific Focus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BrailleNote",
+     "aliases": [
+      "Braille Note",
+      "BrailleNote Touch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Perkins Brailler",
+     "aliases": [
+      "Perkins brailler",
+      "Perkins Braille writer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Orbit Reader",
+     "aliases": [
+      "Orbit Reader 20"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Braille Edge",
+     "aliases": [
+      "Freedom Scientific Braille Edge",
+      "Braille Edge 40"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Braille technology",
+     "why": "braille devices and software"
+    },
+    {
+     "kind": "github",
+     "ref": "brltty/brltty",
+     "path": "Drivers/Braille",
+     "why": "BRLTTY braille display drivers"
+    }
+   ]
+  },
+  {
+   "name": "Keyboard and pointer accommodations",
+   "answers": [
+    {
+     "name": "Sticky Keys",
+     "aliases": [
+      "StickyKeys",
+      "Sticky key"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Filter Keys",
+     "aliases": [
+      "FilterKeys"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Slow Keys",
+     "aliases": [
+      "SlowKeys"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mouse Keys",
+     "aliases": [
+      "MouseKeys"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Toggle Keys",
+     "aliases": [
+      "ToggleKeys",
+      "Toggle key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Accessibility Keyboard",
+     "aliases": [
+      "Mac Accessibility Keyboard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bounce Keys",
+     "aliases": [
+      "BounceKeys"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dwell Click",
+     "aliases": [
+      "Dwell clicking",
+      "DwellClick"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Easy Access",
+     "aliases": [
+      "Apple Easy Access",
+      "Mac Easy Access"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Assistive technology",
+     "why": "general assistive-tech category"
+    }
+   ]
+  },
+  {
+   "name": "Switch access and scanning",
+   "answers": [
+    {
+     "name": "Switch Control",
+     "aliases": [
+      "macOS Switch Control"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Switch Access",
+     "aliases": [
+      "Android Switch Access"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AssistiveTouch",
+     "aliases": [
+      "Assistive Touch",
+      "iOS AssistiveTouch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tecla Shield",
+     "aliases": [
+      "Tecla",
+      "Tecla switch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Assistive technology",
+     "why": "general assistive-tech category including switch systems"
+    }
+   ]
+  },
+  {
+   "name": "Speech and voice control",
+   "answers": [
+    {
+     "name": "Dragon NaturallySpeaking",
+     "aliases": [
+      "Dragon",
+      "Dragon Naturally Speaking",
+      "DNS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Speech Recognition",
+     "aliases": [
+      "WSR",
+      "Speech Recognition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Voice Access",
+     "aliases": [
+      "Android Voice Access"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Voice Control",
+     "aliases": [
+      "macOS Voice Control",
+      "Mac Voice Control"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dragon Dictate",
+     "aliases": [
+      "Dragon Dictate for Mac"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM ViaVoice",
+     "aliases": [
+      "Via Voice",
+      "ViaVoice"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Speech recognition software",
+     "why": "dictation and voice control software"
+    }
+   ]
+  },
+  {
+   "name": "Alternative input for severe disability",
+   "answers": [
+    {
+     "name": "Tobii Dynavox",
+     "aliases": [
+      "Tobii",
+      "Tobii Eye Tracker"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Eye Control",
+     "aliases": [
+      "Eye Control"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sip-and-puff",
+     "aliases": [
+      "sip and puff",
+      "sip puff"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tobii Pathfinder",
+     "aliases": [
+      "Pathfinder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HeadMouse",
+     "aliases": [
+      "Head Mouse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Camera Mouse",
+     "aliases": [
+      "CameraMouse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Eyegaze Edge",
+     "aliases": [
+      "LC Technologies Eyegaze",
+      "Eyegaze"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OptiKey",
+     "aliases": [
+      "Opti Key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dasher",
+     "aliases": [
+      "Dasher text entry"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Assistive technology",
+     "why": "general assistive-tech category including eye trackers and head-tracking aids"
+    }
+   ]
+  }
+ ]
+}

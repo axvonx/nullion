@@ -1,0 +1,703 @@
+{
+ "web-browser": [
+  {
+   "name": "Firefox",
+   "aliases": [
+    "MozillaFirefox"
+   ],
+   "judge": "off-by-one",
+   "evidence": "MozillaFirefox (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "Google Chrome",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Google Chrome (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Safari",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Bubble Safari (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Microsoft Edge",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Edge (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Internet Explorer (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Opera",
+   "aliases": [
+    "opera"
+   ],
+   "judge": "npe",
+   "evidence": "opera (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "Opera Mini",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Opera Mini (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Opera Mobile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Opera Mobile (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Netscape Navigator",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Netscape Navigator (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Netscape Communicator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Netscape Communicator (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "NCSA Mosaic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NCSA Mosaic (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Lynx",
+   "aliases": [
+    "lynx"
+   ],
+   "judge": "npe",
+   "evidence": "lynx (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "w3m",
+   "aliases": [
+    "W3m"
+   ],
+   "judge": "leak",
+   "evidence": "emacs-w3m (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "ELinks",
+   "aliases": [
+    "elinks"
+   ],
+   "judge": "leak",
+   "evidence": "elinks (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "Links",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "links (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "Brave",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "brave (Repology solus category network.web.browser (package names))"
+  },
+  {
+   "name": "Tor Browser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "LibreWolf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LibreWolf (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Dillo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dillo (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "NetSurf",
+   "aliases": [
+    "netsurf"
+   ],
+   "judge": "race",
+   "evidence": "netsurf.lha (Repology os4depot category network/browser (package names))"
+  },
+  {
+   "name": "Amaya",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amaya (web editor) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Ladybird",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ladybird (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Konqueror",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Konqueror (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "ViolaWWW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ViolaWWW (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Cello",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cello (web browser) (Wikipedia Category:OS/2 web browsers (article titles))"
+  },
+  {
+   "name": "Erwise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Erwise (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "MidasWWW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MidasWWW (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "WorldWideWeb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bookmark (World Wide Web) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [
+    "Dolphin Browser"
+   ],
+   "judge": "race",
+   "evidence": "Dolphin Anty (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Samsung Internet",
+   "aliases": [
+    "Samsung Browser"
+   ],
+   "judge": "race",
+   "evidence": "Samsung Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Otter Browser",
+   "aliases": [
+    "otter-browser"
+   ],
+   "judge": "leak",
+   "evidence": "otter-browser (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "Qutebrowser",
+   "aliases": [
+    "qutebrowser"
+   ],
+   "judge": "race",
+   "evidence": "qutebrowser (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "GNOME Web",
+   "aliases": [
+    "epiphany",
+    "gnome-web"
+   ],
+   "judge": "leak",
+   "evidence": "epiphany (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "Galeon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Galeon (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Falkon",
+   "aliases": [
+    "falkon"
+   ],
+   "judge": "race",
+   "evidence": "falkon (Repology solus category network.web.browser (package names))"
+  },
+  {
+   "name": "Vivaldi",
+   "aliases": [
+    "vivaldi-stable"
+   ],
+   "judge": "leak",
+   "evidence": "vivaldi-snapshot (Repology solus category network.web.browser (package names))"
+  },
+  {
+   "name": "Midori",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Midori (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Pale Moon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pale Moon (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Waterfox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Waterfox (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "SeaMonkey",
+   "aliases": [
+    "seamonkey"
+   ],
+   "judge": "leak",
+   "evidence": "seamonkey (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "Basilisk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Basilisk (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Camino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Camino (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Arora",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arora (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Epic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Epic (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Flock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flock (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Chromium",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chromium (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Ungoogled Chromium",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ungoogled Chromium (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Iris Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Iris Browser (Wikipedia Category:Discontinued mobile web browsers (article titles))"
+  },
+  {
+   "name": "Maxthon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Maxthon (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "UC Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UC Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "QQ Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QQ Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Yandex Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yandex Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Naver Whale",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Naver Whale (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Sleipnir",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sleipnir (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Puffin Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Puffin Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Xombrero",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xombrero (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Uzbl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Uzbl (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Surf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NetSurf (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Dooble",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dooble (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Kazehakase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kazehakase (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "K-Meleon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "K-Meleon (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Grail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grail (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "AWeb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "aweb.lha (Repology os4depot category network/browser (package names))"
+  },
+  {
+   "name": "Abaco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Abaco (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Arachne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arachne (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Arena",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arena (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Beaker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beaker (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Bolt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bolt (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Blazer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blazer (web browser) (Wikipedia Category:Discontinued mobile web browsers (article titles))"
+  },
+  {
+   "name": "Classilla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Classilla (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Eww",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eww (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Floorp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Floorp (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Fresco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fresco (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Ghostzilla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ghostzilla (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "GNU IceCat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GNU IceCat (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "GreenBrowser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GreenBrowser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Kylo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kylo (web browser) (Wikipedia Category:MacOS web browsers (article titles))"
+  },
+  {
+   "name": "Lunascape",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lunascape (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Minimo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Minimo (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Mercury Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mercury Browser (Wikipedia Category:Discontinued mobile web browsers (article titles))"
+  },
+  {
+   "name": "Oregano",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oregano (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "OmniWeb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OmniWeb (Wikipedia Category:MacOS web browsers (article titles))"
+  },
+  {
+   "name": "Origyn Web Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Origyn Web Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Shiira",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shiira (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Zen Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zen Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Yahoo Axis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yahoo Axis (Wikipedia Category:IOS web browsers (article titles))"
+  },
+  {
+   "name": "Opera Coast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Opera Coast (Wikipedia Category:IOS web browsers (article titles))"
+  },
+  {
+   "name": "ICab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ICab (Wikipedia Category:MacOS web browsers (article titles))"
+  },
+  {
+   "name": "Citrio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Citrio (Wikipedia Category:MacOS web browsers (article titles))"
+  },
+  {
+   "name": "IBM WebExplorer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM WebExplorer (Wikipedia Category:OS/2 web browsers (article titles))"
+  },
+  {
+   "name": "IBrowse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBrowse (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "NetFront",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NetFront (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Beonex Communicator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beonex Communicator (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Browsh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Browsh (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Arc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arc (web browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Comet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Comet (browser) (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Cliqz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cliqz (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Mozilla Application Suite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mozilla Application Suite (Wikipedia Category:OS/2 web browsers (article titles))"
+  },
+  {
+   "name": "Fulguris Web Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fulguris Web Browser (Repology fdroid category Browser (package names))"
+  },
+  {
+   "name": "LibreLynx Lite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LibreLynx Lite (Repology fdroid category Browser (package names))"
+  },
+  {
+   "name": "Eolie",
+   "aliases": [
+    "eolie"
+   ],
+   "judge": "race",
+   "evidence": "eolie (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "Nyxt",
+   "aliases": [
+    "nyxt"
+   ],
+   "judge": "race",
+   "evidence": "nyxt (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "Conkeror",
+   "aliases": [
+    "conkeror"
+   ],
+   "judge": "race",
+   "evidence": "conkeror (Repology opensuse_leap_15_6 category Productivity/Networking/Web/Browsers (package names))"
+  },
+  {
+   "name": "TkWWW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TkWWW (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Line Mode Browser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Line Mode Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Avast Secure Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Avast Secure Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "Cốc Cốc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cốc Cốc (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "CM Browser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CM Browser (Wikipedia Category:Web browsers (article titles))"
+  },
+  {
+   "name": "SRWare Iron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SRWare Iron (Wikipedia Category:Web browsers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Lynx",
+  "w3m",
+  "Dillo"
+ ],
+ "bitflip_candidates": [
+  "ViolaWWW",
+  "Erwise",
+  "MidasWWW"
+ ]
+}

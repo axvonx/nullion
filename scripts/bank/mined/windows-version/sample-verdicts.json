@@ -1,0 +1,102 @@
+{
+ "Windows CE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CE and embedded line in scope; Wikipedia article 'Windows CE' exists; spec leak example matches the Memory leak tier."
+ },
+ "Windows 3.1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Consumer Windows, in scope; Wikipedia article exists; spec npe example matches the Null pointer exception tier."
+ },
+ "Windows Embedded Compact": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as an embedded sub-kind and a spec race example; Wikipedia article for Windows CE covers it; WEC is an abbreviation alias."
+ },
+ "Windows Mobile 6.1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mobile line in scope; source line from the Discontinued versions category and a Wikipedia article exist; a specific minor version fits the deep heisenbug tier."
+ },
+ "Windows 98": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Consumer Windows in scope; spec off-by-one example; Wikipedia article exists."
+ },
+ "Windows 11": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Consumer Windows in scope and Wikipedia article exists, but the spec lists Windows 11 as a leak example, not off-by-one."
+ },
+ "Windows 7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NT line in scope; spec leak example matches the Memory leak tier; Wikipedia article exists."
+ },
+ "Windows 10 Mobile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as a Mobile sub-kind; source line from the Discontinued versions category and a Wikipedia article exist; Mobile systems fit the leak tier."
+ },
+ "Windows Me": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Consumer Windows in scope; spec npe example; Wikipedia article exists."
+ },
+ "Windows Server 2025": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Server release in scope and listed as a Server sub-kind; spec heisenbug example; Wikipedia article exists."
+ },
+ "Windows 2.0": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released Windows version within the stated 1.0 to 11 range; Wikipedia article 'Windows 2.0' exists; specialist-level knowledge fits the race tier."
+ },
+ "Windows Phone 8.1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as a Mobile sub-kind and a spec race example; source line and Wikipedia article exist."
+ },
+ "Windows Server 2022": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Server release within the Server 2003 to 2025 range; Wikipedia article exists; race tier is consistent with the spec's Server 2012 example."
+ },
+ "Windows Phone 7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as a Mobile sub-kind and a spec npe example; source line and Wikipedia article exist."
+ },
+ "Windows Server 2003": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Server release in scope; spec leak example; Wikipedia article exists."
+ },
+ "Windows Mobile 2003": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mobile line in scope; source line from the Discontinued versions category and a Wikipedia article exist; a specialist-level version fits the race tier."
+ },
+ "Windows 8.1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as an NT-line sub-kind; Wikipedia article exists; well-known enough for the npe tier."
+ },
+ "Windows Home Server": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Server release, which the scope accepts; Wikipedia article exists; a niche product fits the heisenbug tier."
+ },
+ "Windows XP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NT-line version in scope; spec off-by-one example; Wikipedia article exists."
+ },
+ "Windows 2000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NT-line version in scope; spec npe example; Wikipedia article exists."
+ }
+}

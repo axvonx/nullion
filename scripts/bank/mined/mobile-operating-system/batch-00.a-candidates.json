@@ -1,0 +1,453 @@
+{
+ "mobile-operating-system": [
+  {
+   "name": "Android",
+   "aliases": [
+    "Android (operating system)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Android (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "iOS",
+   "aliases": [
+    "IOS",
+    "iPhone OS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "iPadOS",
+   "aliases": [
+    "IPadOS"
+   ],
+   "judge": "npe",
+   "evidence": "IPadOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Symbian",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Symbian (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "EPOC",
+   "aliases": [
+    "EPOC (operating system)"
+   ],
+   "judge": "race",
+   "evidence": "EPOC (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Series 40",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Series 40 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Series 30",
+   "aliases": [
+    "Nokia Series 30",
+    "Series 30+"
+   ],
+   "judge": "leak",
+   "evidence": "Nokia Series 30 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "S60",
+   "aliases": [
+    "S60 (software platform)"
+   ],
+   "judge": "leak",
+   "evidence": "S60 (software platform) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Series 80",
+   "aliases": [
+    "Series 80 (software platform)"
+   ],
+   "judge": "leak",
+   "evidence": "Series 80 (software platform) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Series 90",
+   "aliases": [
+    "Series 90 (software platform)"
+   ],
+   "judge": "leak",
+   "evidence": "Series 90 (software platform) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Nokia Asha platform",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nokia Asha platform (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Palm OS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Palm OS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [
+    "GEOS (16-bit operating system)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GEOS (16-bit operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "BlackBerry OS",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "BlackBerry OS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "BlackBerry 10",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlackBerry 10 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "BlackBerry Tablet OS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BlackBerry Tablet OS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Windows CE",
+   "aliases": [
+    "Windows CE 5.0",
+    "Windows Embedded CE 6.0",
+    "Windows Embedded Compact 7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows CE (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [
+    "Windows Mobile 2003",
+    "Windows Mobile 5.0",
+    "Windows Mobile 6.0",
+    "Windows Mobile 6.1",
+    "Windows Mobile 6.5"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Mobile (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [
+    "Windows Phone 7",
+    "Windows Phone 8",
+    "Windows Phone 8.1",
+    "Windows Phone 8.x"
+   ],
+   "judge": "off-by-one",
+   "evidence": "My Windows Phone (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Windows 10 Mobile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows 10 Mobile (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Fire OS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fire OS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Firefox OS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Firefox OS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "KaiOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "KaiOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "webOS",
+   "aliases": [
+    "WebOS"
+   ],
+   "judge": "npe",
+   "evidence": "WebOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "LuneOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LuneOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Tizen",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tizen (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Bada",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bada (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "HarmonyOS",
+   "aliases": [
+    "HarmonyOS 5"
+   ],
+   "judge": "leak",
+   "evidence": "HarmonyOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "OpenHarmony",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenHarmony (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Sailfish OS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sailfish OS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Mer",
+   "aliases": [
+    "Mer (software distribution)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mer (software distribution) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "MeeGo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MeeGo (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Maemo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Maemo (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Moblin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moblin (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Ubuntu Touch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ubuntu Touch (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Mobian",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mobian (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Replicant",
+   "aliases": [
+    "Replicant (operating system)"
+   ],
+   "judge": "race",
+   "evidence": "Replicant (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "LineageOS",
+   "aliases": [
+    "CyanogenMod"
+   ],
+   "judge": "leak",
+   "evidence": "CyanogenMod (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "GrapheneOS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GrapheneOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "CalyxOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CalyxOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "CopperheadOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CopperheadOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "DivestOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DivestOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "/e/",
+   "aliases": [
+    "/e/ (operating system)"
+   ],
+   "judge": "race",
+   "evidence": "/e/ (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Paranoid Android",
+   "aliases": [
+    "Paranoid Android (operating system)"
+   ],
+   "judge": "race",
+   "evidence": "Paranoid Android (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "OmniROM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OmniROM (Wikipedia Category:Smartphone operating systems (article titles))"
+  },
+  {
+   "name": "crDroid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CrDroid (Wikipedia Category:Smartphone operating systems (article titles))"
+  },
+  {
+   "name": "PixelExperience",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PixelExperience (Wikipedia Category:Smartphone operating systems (article titles))"
+  },
+  {
+   "name": "Resurrection Remix OS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Resurrection Remix OS (Wikipedia Category:Smartphone operating systems (article titles))"
+  },
+  {
+   "name": "BharOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BharOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "IodéOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IodéOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Nokia X platform",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nokia X platform (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Aurora OS",
+   "aliases": [
+    "Aurora OS (Russian mobile platform)"
+   ],
+   "judge": "race",
+   "evidence": "Aurora OS (Russian mobile platform) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "AliOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AliOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "OPhone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OPhone (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Openmoko Linux",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Openmoko Linux (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Qt Extended",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Qt Extended (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "REX OS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REX OS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Magic Cap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Magic Cap (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "PenPoint OS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PenPoint OS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Access Linux Platform",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Access Linux Platform (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "MotoMagx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MotoMagx (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Mobilinux",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mobilinux (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "SHR",
+   "aliases": [
+    "SHR (operating system)"
+   ],
+   "judge": "race",
+   "evidence": "SHR (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  {
+   "name": "Nura",
+   "aliases": [
+    "Nura (operating system)"
+   ],
+   "judge": "race",
+   "evidence": "Nura (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Maemo",
+  "Openmoko Linux",
+  "PenPoint OS"
+ ],
+ "bitflip_candidates": [
+  "Magic Cap",
+  "GEOS",
+  "Series 80"
+ ]
+}

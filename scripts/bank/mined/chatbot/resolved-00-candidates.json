@@ -1,0 +1,256 @@
+{
+ "chatbot": [
+  {
+   "name": "ChatGPT",
+   "aliases": [
+    "GPT-4",
+    "GPT-4.5",
+    "GPT-4o",
+    "GPT-5",
+    "GPT-5.1",
+    "GPT-5.2",
+    "GPT-5.4",
+    "GPT-5.5"
+   ],
+   "judge": "off-by-one",
+   "why": "OpenAI's LLM chat assistant product"
+  },
+  {
+   "name": "Claude",
+   "aliases": [
+    "Claude (AI)"
+   ],
+   "judge": "off-by-one",
+   "why": "Anthropic's LLM chat assistant"
+  },
+  {
+   "name": "ELIZA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Weizenbaum's pattern-matching therapist chatbot"
+  },
+  {
+   "name": "Cleverbot",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Learning chatbot learning from past conversations"
+  },
+  {
+   "name": "SmarterChild",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Early messenger chatbot on AIM"
+  },
+  {
+   "name": "Jabberwacky",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historical learning chatbot by Rollo Carpenter"
+  },
+  {
+   "name": "PARRY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Colby's paranoid-patient dialogue program"
+  },
+  {
+   "name": "Racter",
+   "aliases": [],
+   "judge": "race",
+   "why": "Early program generating conversational text"
+  },
+  {
+   "name": "Replika",
+   "aliases": [],
+   "judge": "leak",
+   "why": "AI companion chatbot app"
+  },
+  {
+   "name": "Xiaoice",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Microsoft China companion chatbot"
+  },
+  {
+   "name": "Tay",
+   "aliases": [
+    "Tay (chatbot)"
+   ],
+   "judge": "race",
+   "why": "Microsoft Twitter chatbot, withdrawn 2016"
+  },
+  {
+   "name": "Zo",
+   "aliases": [
+    "Zo (chatbot)"
+   ],
+   "judge": "race",
+   "why": "Microsoft English-language successor chatbot to Tay"
+  },
+  {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chatbot persona from Turing-test contest"
+  },
+  {
+   "name": "MegaHAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Markov-based conversational chatbot"
+  },
+  {
+   "name": "Dr. Sbaitso",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Sound Blaster speech-based chat program"
+  },
+  {
+   "name": "Microsoft Copilot",
+   "aliases": [
+    "Sydney (Microsoft)"
+   ],
+   "judge": "npe",
+   "why": "Microsoft's LLM assistant, earlier Bing Chat"
+  },
+  {
+   "name": "Google Gemini",
+   "aliases": [
+    "Gemini (language model)"
+   ],
+   "judge": "npe",
+   "why": "Google's LLM chat assistant product"
+  },
+  {
+   "name": "Meta AI",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Meta's LLM chat assistant"
+  },
+  {
+   "name": "Grok",
+   "aliases": [
+    "Grok (chatbot)"
+   ],
+   "judge": "npe",
+   "why": "xAI's LLM chat assistant"
+  },
+  {
+   "name": "DeepSeek",
+   "aliases": [
+    "DeepSeek (AI)"
+   ],
+   "judge": "npe",
+   "why": "DeepSeek's LLM chat assistant"
+  },
+  {
+   "name": "Perplexity AI",
+   "aliases": [],
+   "judge": "npe",
+   "why": "AI answer engine with conversational chat"
+  },
+  {
+   "name": "Character.ai",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Chat platform for AI character personas"
+  },
+  {
+   "name": "Chai AI",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Companion chatbot app"
+  },
+  {
+   "name": "Kuki AI",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Chatbot formerly known as Mitsuku"
+  },
+  {
+   "name": "SimSimi",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Popular chat-companion program"
+  },
+  {
+   "name": "Ernie Bot",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Baidu's LLM chat assistant"
+  },
+  {
+   "name": "Doubao",
+   "aliases": [],
+   "judge": "leak",
+   "why": "ByteDance LLM chat assistant"
+  },
+  {
+   "name": "Kimi",
+   "aliases": [
+    "Kimi (AI)"
+   ],
+   "judge": "leak",
+   "why": "Moonshot AI LLM chat assistant"
+  },
+  {
+   "name": "GigaChat",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Sberbank LLM chat assistant"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [
+    "Sparrow (chatbot)"
+   ],
+   "judge": "heisenbug",
+   "why": "DeepMind research dialogue agent"
+  },
+  {
+   "name": "Genial Understander System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1970s frame-based dialogue system, GUS"
+  },
+  {
+   "name": "Artificial Linguistic Internet Computer Entity",
+   "aliases": [
+    "A.L.I.C.E."
+   ],
+   "judge": "heisenbug",
+   "why": "Pattern-matching chatbot built on AIML"
+  },
+  {
+   "name": "Neuro-sama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AI streamer chatbot, low-certainty membership",
+   "confidence": "low"
+  },
+  {
+   "name": "Robot Monk Xian'er",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Temple robot answering visitor questions conversationally"
+  },
+  {
+   "name": "Ultra Hal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Conversational chatbot assistant program"
+  },
+  {
+   "name": "Amazon Q",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Amazon's AI assistant chat product"
+  },
+  {
+   "name": "Brave Leo",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Brave browser's AI chat assistant"
+  }
+ ]
+}

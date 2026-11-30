@@ -1,0 +1,38 @@
+{
+ "bitflip": {
+  "name": "Bit-paired keyboard",
+  "why": "A real, obscure ergonomic proposal that pairs keys by binary bit patterns, so almost nobody has ever typed on it."
+ },
+ "womm": [
+  {
+   "name": "Dvorak",
+   "why": "The classic show-off layout: a famous alternative to QWERTY that people name to signal they've rethought typing from scratch."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Blickensderfer",
+    "why": "A historical typewriter layout from the 1890s with a real, documented key order, but it's a niche history pick rather than an oddity people use."
+   },
+   {
+    "name": "Swarachakra",
+    "why": "A real Indic phonetic layout that is exotic to most players, though it has active users and is less of a pure oddity."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Colemak",
+    "why": "A well-known alternative to Dvorak, but it's a second-tier name without the same cult-classic status."
+   },
+   {
+    "name": "Neo",
+    "why": "A celebrated German ergonomic layout with a devoted following, though it's mainly known within German-speaking circles."
+   },
+   {
+    "name": "BÉPO",
+    "why": "A famous French ergonomic layout, respected among enthusiasts but too regional to be a general show-off reach."
+   }
+  ]
+ }
+}

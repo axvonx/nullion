@@ -1,0 +1,132 @@
+{
+ "mobile-operating-system": [
+  {
+   "name": "Series 30",
+   "aliases": [
+    "Nokia Series 30",
+    "Series 30+"
+   ],
+   "judge": "heisenbug",
+   "why": "Nokia feature-phone platform, Series 40 peer"
+  },
+  {
+   "name": "S60",
+   "aliases": [
+    "S60 (software platform)"
+   ],
+   "judge": "race",
+   "why": "Symbian-based Nokia smartphone platform"
+  },
+  {
+   "name": "Series 80",
+   "aliases": [
+    "Series 80 (software platform)"
+   ],
+   "judge": "heisenbug",
+   "why": "Symbian-based Nokia communicator platform"
+  },
+  {
+   "name": "Series 90",
+   "aliases": [
+    "Series 90 (software platform)"
+   ],
+   "judge": "heisenbug",
+   "why": "Symbian-based Nokia touchscreen platform"
+  },
+  {
+   "name": "Nokia Asha platform",
+   "aliases": [],
+   "judge": "race",
+   "why": "Nokia S40-derived smartphone platform"
+  },
+  {
+   "name": "OpenHarmony",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open-source base of HarmonyOS"
+  },
+  {
+   "name": "Moblin",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Intel mobile Linux, netbook-oriented"
+  },
+  {
+   "name": "Nokia X platform",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Android-based Nokia phone platform"
+  },
+  {
+   "name": "AliOS",
+   "aliases": [],
+   "judge": "race",
+   "why": "Alibaba Android-derived phone OS"
+  },
+  {
+   "name": "OPhone",
+   "aliases": [],
+   "judge": "race",
+   "why": "China Mobile Android-based phone OS"
+  },
+  {
+   "name": "Openmoko Linux",
+   "aliases": [],
+   "judge": "race",
+   "why": "Linux phone OS for FreeRunner"
+  },
+  {
+   "name": "MotoMagx",
+   "aliases": [],
+   "judge": "race",
+   "why": "Motorola Linux-based phone OS"
+  },
+  {
+   "name": "SHR",
+   "aliases": [
+    "SHR (operating system)"
+   ],
+   "judge": "race",
+   "why": "Linux handheld distribution, phone-focused"
+  },
+  {
+   "name": "Nura",
+   "aliases": [
+    "Nura (operating system)"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Obscure phone OS, category-listed"
+  },
+  {
+   "name": "CyanogenMod",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Android-based custom phone OS"
+  },
+  {
+   "name": "iPhone OS",
+   "aliases": [
+    "IPhone OS"
+   ],
+   "judge": "leak",
+   "why": "Original name of iOS"
+  },
+  {
+   "name": "AOKP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Community Android ROM, borderline OS"
+  },
+  {
+   "name": "SlimRoms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Community Android ROM, borderline OS"
+  }
+ ]
+}

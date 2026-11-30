@@ -1,0 +1,31 @@
+# Name a timekeeping bug
+id: timekeeping-bug · domain: everyday-computing · status: draft
+> A real date or time bug or rollover problem (Y2K, Y2038, the 2012 leap second, the GPS week rollover, the Zune leap-year freeze); time zones themselves and clock hardware are out.
+
+## Off-by-one
+- Year 2000 problem | Y2K | Millennium bug | Y2K bug | Y2K problem (auto)
+- Year 2038 problem | Y2038 | Y2038 problem | 2038 problem | Y2K38 | Epochalypse | 2038 bug (auto)
+- Patriot missile failure at Dhahran | Patriot missile Dhahran failure (auto)
+
+## Works on my machine
+- Zune leap-year freeze | Zune bug | Zune 30 bug | Zune leap year bug | Zune freeze
+
+## Null pointer exception
+- Excel 1900 leap year bug | Excel 1900 date bug (auto)
+- GPS week number rollover | GPS week rollover | 1999 GPS week rollover | 2019 GPS week rollover (auto)
+- Year 10,000 problem | Y10K (auto)
+- 2012 leap second | leap second 2012 | 2012 leap second bug | June 2012 leap second (auto)
+- Cloudflare 2017 leap second (auto)
+
+## Heisenbug
+- Y2K22 bug | Y2K22 | Y22K | Y2K22 problem (auto)
+- Boeing 787 248-day bug | 787 248-day bug | 787 Dreamliner 248-day bug (auto)
+- NTP era rollover 2036 | Network Time Protocol era rollover (auto)
+- NTP era rollover (auto)
+
+## Bit Flip
+- Windows NT 49.7-day rollover
+
+## Inbox
+- 2015 leap second (suggested: race)
+- 2106 problem (suggested: leak)

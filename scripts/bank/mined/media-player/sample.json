@@ -1,0 +1,129 @@
+[
+ {
+  "name": "Sonique",
+  "aliases": [
+   "Sonique (media player)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Amarok",
+  "aliases": [
+   "Amarok (software)",
+   "amarok player",
+   "Amarok 2"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "foobar2000",
+  "aliases": [
+   "foobar",
+   "foo2k"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Clapper",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GOM Player",
+  "aliases": [
+   "GOM",
+   "Gretech GOM Player"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "xmms2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gramophone",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Groove Music",
+  "aliases": [
+   "Xbox Music"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Musicmatch Jukebox",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cog",
+  "aliases": [
+   "Cog (software)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Banshee",
+  "aliases": [
+   "Banshee media player",
+   "banshee player"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Rhythmbox",
+  "aliases": [
+   "rhythmbox player"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Qmmp",
+  "aliases": [
+   "Qt Multimedia Music Player"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "gst123",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Elmedia Player",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LiViD",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AIMP",
+  "aliases": [
+   "Artem Izmaylov Media Player"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SoundApp",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Stremio",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PowerDVD",
+  "aliases": [
+   "CyberLink PowerDVD"
+  ],
+  "tier": "Race condition"
+ }
+]

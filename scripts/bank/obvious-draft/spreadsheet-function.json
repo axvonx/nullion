@@ -1,0 +1,212 @@
+[
+ {
+  "name": "SUM",
+  "aliases": [
+   "sum"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AVERAGE",
+  "aliases": [
+   "average"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ROUND",
+  "aliases": [
+   "round"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MAX",
+  "aliases": [
+   "max"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SUMPRODUCT",
+  "aliases": [
+   "sumproduct"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "COUNTIF",
+  "aliases": [
+   "countif"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VLOOKUP",
+  "aliases": [
+   "vlookup"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HLOOKUP",
+  "aliases": [
+   "hlookup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "INDEX",
+  "aliases": [
+   "index"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MATCH",
+  "aliases": [
+   "match"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XLOOKUP",
+  "aliases": [
+   "xlookup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LEFT",
+  "aliases": [
+   "left"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CONCATENATE",
+  "aliases": [
+   "concatenate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CONCAT",
+  "aliases": [
+   "concat"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TEXTJOIN",
+  "aliases": [
+   "textjoin"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TRIM",
+  "aliases": [
+   "trim"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TODAY",
+  "aliases": [
+   "today"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DATE",
+  "aliases": [
+   "date"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DATEDIF",
+  "aliases": [
+   "datedif"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EDATE",
+  "aliases": [
+   "edate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IF",
+  "aliases": [
+   "if"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "IFERROR",
+  "aliases": [
+   "iferror"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "and"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "OR",
+  "aliases": [
+   "or"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ISBLANK",
+  "aliases": [
+   "isblank"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PMT",
+  "aliases": [
+   "pmt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FILTER",
+  "aliases": [
+   "filter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UNIQUE",
+  "aliases": [
+   "unique"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SORT",
+  "aliases": [
+   "sort"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SEQUENCE",
+  "aliases": [
+   "sequence"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,55 @@
+drafted scripts/bank/scopes/file-sharing.md (LLM draft: the owner vetoes)
+
+== pipeline file-sharing: scripts/bank/pipeline.py file-sharing
+[file-sharing] plan: running...
+[file-sharing] plan: done in 13s
+[file-sharing] harvest: running...
+[file-sharing] harvest: done in 20s
+[file-sharing] filter: running...
+  file-sharing: batch-00.a: 49 kept
+  file-sharing: batch-00.b: 47 kept
+[file-sharing] filter: done in 48s
+[file-sharing] compare: running...
+[file-sharing] compare: done in 0s
+[file-sharing] escalate: running...
+[file-sharing] escalate: done in 19s
+[file-sharing] merge: running...
+[file-sharing] merge: done in 11s
+[file-sharing] aliases: running...
+[file-sharing] aliases: done in 19s
+[file-sharing] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 30/47 real probe answers playable (64%); 0 Inbox-only, 17 added to the Inbox; misses: Audiogalaxy, Scour, Blubster, Overnet, Frost, BitComet, BitTyrant, Swarmcast, I2PSnark, Mainline DHT, Mojo Nation, iMesh ... (design/recall/file-sharing-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! file-sharing: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox file-sharing: scripts/bank/promote-inbox.py file-sharing
+file-sharing: 7 promoted
+  stays (no source names it): - Audiogalaxy (suggested: heisenbug)
+  stays (no source names it): - Blubster (suggested: leak)
+  stays (no source names it): - Overnet (suggested: race)
+  stays (no source names it): - Frost (suggested: heisenbug)
+  stays (no source names it): - BitComet (suggested: leak)
+  stays (no source names it): - BitTyrant (suggested: heisenbug)
+  stays (no source names it): - Swarmcast (suggested: heisenbug)
+  stays (no source names it): - I2PSnark (suggested: heisenbug)
+  stays (no source names it): - Mainline DHT (suggested: race)
+  stays (no source names it): - Mojo Nation (suggested: race)
+  stays (no source names it): - iMesh (suggested: heisenbug)
+  stays (no source names it): - BearShare (suggested: leak)
+  stays (no source names it): - Grokster (suggested: leak)
+  stays (no source names it): - Aimster (suggested: race)
+  stays (no source names it): - Phex (suggested: heisenbug)
+  new answers need the names stages (links, search): Ace Stream, Gnucleus, NitroShare, Popcorn Time, Resilio Sync, Scour, Warpinator
+7 lines promoted
+
+== pipeline file-sharing (from recall): scripts/bank/pipeline.py file-sharing --from recall
+[file-sharing] plan: done (skipped)
+[file-sharing] harvest: done (skipped)
+[file-sharing] filter: done (skipped)
+[file-sharing] compare: done (skipped)
+[file-sharing] escalate: done (skipped)
+[file-sharing] merge: done (skipped)
+[file-sharing] aliases: done (skipped)
+[file-sharing] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 32/47 real probe answers playable (68%); 15 Inbox-only, 0 added to the Inbox; misses: Audiogalaxy, Blubster, Overnet, Frost, BitComet, BitTyrant, Swarmcast, I2PSnark, Mainline DHT, Mojo Nation, iMesh, BearShare ... (design/recall/file-sharing-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

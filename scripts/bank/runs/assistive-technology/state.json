@@ -1,0 +1,174 @@
+{
+ "id": "assistive-technology",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:07:14+00:00",
+   "seconds": 18,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:32+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:32+00:00",
+   "seconds": 18,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:51+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:51+00:00",
+   "seconds": 67,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:58+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:08:58+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:58+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:08:58+00:00",
+   "seconds": 22,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:21+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:09:21+00:00",
+   "seconds": 14,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:35+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:18:46+00:00",
+   "seconds": 17,
+   "pipeline": 1,
+   "commit": "90d7556+dirty",
+   "finished": "2026-11-30T22:19:03+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:23:02+00:00",
+   "seconds": 4,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:06+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:23:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:06+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:23:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:06+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:23:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:06+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:23:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:06+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 73, pass B kept 39 of 1192 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "22/22 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 40/41 common and mid probe answers playable (98%); all depths 59/62 (95%); 3 Inbox-only, 0 added to the Inbox; misses: Braille Edge, IBM ViaVoice, Tobii Pathfinder (design/recall/assistive-technology-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "32/97 answers have an article (0 found now) (33%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 15/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/assistive-technology.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Gnopernicus; Emacspeak): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 1192,
+  "summary": "assistive-technology: 1184 mined lines from 12 sources -> 1 batches in scripts/bank/mined/assistive-technology"
+ },
+ "filter": [
+  "batch-00.a: 73 kept",
+  "batch-00.b: 39 kept"
+ ],
+ "compare": "assistive-technology: 37 agreed, 38 disputed (51%) across 1 batches",
+ "escalate": "38 disputes in 1 calls -> 38 kept (4 low-confidence -> Inbox), 0 dropped",
+ "samename": "5 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Gnopernicus",
+  "womm": [
+   "Emacspeak"
+  ]
+ },
+ "merge": "71 tiered answers, 4 in the Inbox",
+ "aliases": "1 categories: 5 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "assistive-technology: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "4 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/assistive-technology.md)",
+ "recall": {
+  "head_share": 0.976,
+  "playable": 59,
+  "real": 62,
+  "inbox_only": 3,
+  "added": 0,
+  "not_members": 1,
+  "report": "design/recall/assistive-technology-probe.md"
+ },
+ "links": "32/97 answers have an article (0 found now)",
+ "search": "assistive-technology: 97 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/assistive-technology.md"
+}

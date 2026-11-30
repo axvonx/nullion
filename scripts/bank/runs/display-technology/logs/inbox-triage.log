@@ -1,0 +1,21 @@
+--- sonnet call, 6s, exit 0, prompt 5620 chars, stdout 1415 chars
+{"verdicts":[
+{"n":0,"v":"unsure","why":"Light-emitting polymer is OLED variant (PLED); not clearly separate answer."},
+{"n":1,"v":"alias","of":"FED","why":"Carbon nanotube field emission display is a FED variant."},
+{"n":2,"v":"accept","why":"Vertical alignment LCD; scope lists VA under transmissive liquid crystal."},
+{"n":3,"v":"accept","why":"Plasma-addressed liquid crystal is a real display technology by Tektronix/Sony."},
+{"n":4,"v":"alias","of":"IPS","why":"Advanced fringe field switching is a Hydis IPS-like LCD variant."},
+{"n":5,"v":"unsure","why":"Real LCD mode but experimental; owner decide whether separate from LCD."},
+{"n":6,"v":"alias","of":"IPS","why":"Plane to Line Switching is Samsung's IPS-like LCD variant."},
+{"n":7,"v":"accept","why":"Listed in scope gas discharge sub-kinds."},
+{"n":8,"v":"accept","why":"Burroughs Self-Scan is a real gas discharge display panel."},
+{"n":9,"v":"unsure","why":"Real projection device technology; borderline between component and display technology."},
+{"n":10,"v":"accept","why":"Electrochromic displays are a real reflective display technology."},
+{"n":11,"v":"accept","why":"Listed in scope as cholesteric LCD abbreviation, a race example."},
+{"n":12,"v":"alias","of":"Ch-LCD","why":"Bistable LCD generally refers to cholesteric LCDs; ZBD also bistable."},
+{"n":13,"v":"accept","why":"Zenithal bistable display is a real bistable LCD technology."}
+]}
+stderr: usage: 3476 in, 639 out
+--- haiku call, 13s, exit 0, prompt 6966 chars, stdout 1234 chars
+{"VA": {"member": true, "tier_ok": true, "why": "Vertical-alignment LCD mode, listed by name under transmissive liquid crystal in the scope spec. Tier is plausible for an LCD panel type."}, "PALC": {"member": true, "tier_ok": true, "why": "Plasma-addressed liquid crystal, a hybrid plasma/LCD panel kind with a named technology, not a product. Obscure enough for heisenbug."}, "Neon segment display": {"member": true, "tier_ok": true, "why": "Listed in the scope spec under gas discharge and as a heisenbug example."}, "Self-scan panel": {"member": true, "tier_ok": true, "why": "Burroughs self-scanned gas-discharge panel, a named display kind. Deep-specialist tier is plausible."}, "Electrochromic display": {"member": true, "tier_ok": true, "why": "Named reflective display technology (ECD) used in watches and smart glass. Heisenbug is a plausible tier for a niche kind."}, "Ch-LCD": {"member": true, "tier_ok": false, "why": "Abbreviation of the scope-listed kind cholesteric LCD. The scope spec gives Ch-LCD as a race example, not heisenbug."}, "ZBD": {"member": true, "tier_ok": true, "why": "Zenithal bistable display, a named bistable reflective display technology used in its own documentation. Deep-specialist tier fits."}}
+stderr: usage: 3982 in, 2548 out

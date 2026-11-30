@@ -1,0 +1,235 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: web browser.
+
+## web-browser
+
+122 candidates; 101 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Google Chrome | 0 | 6 | 37 | 0.80 | npe | counts | off-by-one | — |
+| Firefox | 0 | 5 | 32 | 0.80 | npe | counts | off-by-one | — |
+| Links | 0 | 8 | 23 | 0.80 | npe | counts | leak | — |
+| Chromium | 0 | 4 | 9 | 0.65 | leak | judge | leak | — |
+| Opera | 0 | 1 | 6 | 0.40 | npe | judge | npe | — |
+| Brave | 0 | 1 | 3 | 0.33 | leak | judge | leak | — |
+| Microsoft Edge | 0 | 0 | 7 | 0.26 | off-by-one | judge | off-by-one | — |
+| Tor Browser | 0 | 1 | 1 | 0.24 | leak | judge | leak | — |
+| Safari | 0 | 0 | 5 | 0.23 | off-by-one | judge | off-by-one | — |
+| Internet Explorer | 0 | 0 | 4 | 0.20 | off-by-one | judge | off-by-one | — |
+| Netscape Navigator | 0 | 1 | 0 | 0.15 | npe | judge | npe | — |
+| NCSA Mosaic | 0 | 1 | 0 | 0.15 | npe | judge | npe | — |
+| Dillo | 0 | 1 | 0 | 0.15 | leak | judge | leak | — |
+| Arena | 0 | 0 | 2 | 0.14 | race | judge | race | — |
+| Comet | 0 | 0 | 2 | 0.14 | race | judge | race | — |
+| Epic | 0 | 0 | 1 | 0.09 | race | judge | race | — |
+| Surf | 0 | 0 | 1 | 0.09 | race | judge | race | — |
+| Bolt | 0 | 0 | 1 | 0.09 | race | judge | race | — |
+| Cliqz | 0 | 0 | 1 | 0.09 | race | judge | race | — |
+| Netscape Communicator ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Opera Mini ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Opera Mobile ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Lynx | 1 | 0 | 0 | 0.00 | womm | pin | npe | — |
+| w3m ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| ELinks ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| NetSurf ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Amaya ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Dolphin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ladybird ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Konqueror ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| WorldWideWeb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ViolaWWW ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cello ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Erwise | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| MidasWWW ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GNOME Web ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| qutebrowser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Falkon ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Otter Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Vivaldi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Pale Moon ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SeaMonkey ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Waterfox ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| LibreWolf ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Ungoogled Chromium ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Midori ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Galeon ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Arora ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Camino ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Flock ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Maxthon ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Lunascape ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Sleipnir ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yandex Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| UC Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| QQ Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Naver Whale ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Samsung Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Kazehakase ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Uzbl ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Xombrero ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Basilisk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Beaker ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Arachne ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Grail ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TkWWW ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Line Mode Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Classilla ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| AWeb ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Abaco ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Minimo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Dooble ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ghostzilla ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Fresco ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Shiira ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Blazer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mercury Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Iris Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ICab ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| OmniWeb ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Puffin Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Browsh ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Zen Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Floorp ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Eolie ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nyxt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBrowse ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| NetFront ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Oregano ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kylo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Citrio ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Opera Coast ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yahoo Axis ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Dolphin Anty ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Amazon Silk ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Internet Explorer Mobile ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Vision Mobile Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WinWAP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ceno Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| EinkBro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vimb ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Timberwolf ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AmiFire ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| QtWeb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nokia Browser for Symbian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ThunderHawk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Firefox Focus ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Cake Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| K-Meleon ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Eww ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| GNU IceCat ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| GreenBrowser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM WebExplorer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Beonex Communicator ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arc ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mozilla Application Suite ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| LibreLynx Lite ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Conkeror ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Avast Secure Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cốc Cốc ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| CM Browser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SRWare Iron ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-30 22:10 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/web-browser.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (Erwise; Lynx): the owner confirms or swaps them (reasons and contenders in the report)
+- scripts/bank/obvious-draft/web-browser.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 108, pass B kept 109 of 1039 harvested lines |
+| obvious coverage | PASS | 18/18 obvious answers accepted; skipped: Netscape Navigator (its names match 2 different answers) |
+| head recall | PASS | 45/52 real probe answers playable (87%); 0 Inbox-only, 7 added to the Inbox; misses: Cyberdog, Edbrowse, Skyfire, Mullvad Browser, DuckDuckGo Browser, Iceweasel, Iridium (design/recall/web-browser-probe.md) |
+| link coverage | PASS | 114/120 answers have an article (114 found now) (95%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
+| answer count | PASS | 120 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 7 | 7 |
+| Memory leak | 27 | 27 |
+| Race condition | 64 | 64 |
+| Heisenbug | 17 | 17 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 9.
+
+Source gaps (report only, adopting a source is the owner's call): 9 listed answers the bank lacks; 11 proposed sources exist (design/source-audit/web-browser.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: Erwise**: A 1992 Helsinki University of Technology hypertext browser that few people have heard of, yet it is a verifiable early graphical Web browser.
+- **Works on my machine: Lynx**: The text-mode browser that show-offs cite as proof they live in the terminal, a long-running cult classic of the early Web.
+
+Contenders:
+
+- Bit Flip: ViolaWWW: An early X Window hypertext browser from 1992 with a small but documented following, more known than Erwise.
+- Bit Flip: MidasWWW: A 1992 SLAC browser built on the Midas toolkit, real and documented but almost never named.
+- Works on my machine: Eww: Emacs Web Wowser, an in-joke name that Emacs users reach for to sound clever, though it is less famous than Lynx.
+- Works on my machine: w3m: A respected terminal browser, but it lacks the cult status and retold-story appeal of Lynx.
+- Works on my machine: Dillo: A tiny independent-engine browser that is admired by minimalists but rarely a clever-sounding reach.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## web-browser
+_Name a web browser_
+
+Works on my machine:
+- [ ] Lynx
+- [ ] Konqueror
+- [ ] Dillo
+- [ ] w3m
+- [ ] other: 
+
+Bit Flip:
+- [ ] ViolaWWW
+- [ ] Erwise
+- [ ] MidasWWW
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 11 |
+| harvest | done | 2 |
+| filter | done | 46 |
+| compare | done | 0 |
+| escalate | done | 16 |
+| merge | done | 16 |
+| aliases | done | 35 |
+| recall | done | 53 |
+| links | done | 0 |
+| precision | done | 14 |
+| search | done | 0 |
+| report | running |  |

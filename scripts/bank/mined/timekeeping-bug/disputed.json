@@ -1,0 +1,35 @@
+[
+ {
+  "name": "Patriot missile Dhahran failure",
+  "a": {
+   "name": "Patriot missile Dhahran failure",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Patriot missile failure at Dhahran",
+  "a": null,
+  "b": {
+   "name": "Patriot missile failure at Dhahran",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NTP era rollover 2036",
+  "a": null,
+  "b": {
+   "name": "NTP era rollover 2036",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

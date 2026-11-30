@@ -1,0 +1,127 @@
+[
+ {
+  "name": "Stagefright",
+  "a": {
+   "name": "Stagefright",
+   "aliases": [
+    "Stagefright (bug)"
+   ],
+   "judge": "leak",
+   "evidence": "Stagefright (bug) (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "b": {
+   "name": "Stagefright",
+   "aliases": [
+    "Stagefright (bug)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stagefright (bug) (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BlueKeep",
+  "a": {
+   "name": "BlueKeep",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BlueKeep (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "b": {
+   "name": "BlueKeep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlueKeep (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "POODLE",
+  "a": {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "POODLE (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "b": {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "POODLE (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zerologon",
+  "a": {
+   "name": "Zerologon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zerologon (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "b": {
+   "name": "Zerologon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zerologon (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Metafile vulnerability",
+  "a": {
+   "name": "Windows Metafile vulnerability",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Metafile vulnerability (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PrintNightmare",
+  "a": null,
+  "b": {
+   "name": "PrintNightmare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PrintNightmare (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hertzbleed",
+  "a": null,
+  "b": {
+   "name": "Hertzbleed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hertzbleed (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ripple20",
+  "a": null,
+  "b": {
+   "name": "Ripple20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ripple20 (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DROWN attack",
+  "a": null,
+  "b": {
+   "name": "DROWN attack",
+   "aliases": [
+    "DROWN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DROWN attack (Wikipedia Category:Engineering failures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

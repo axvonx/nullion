@@ -1,0 +1,210 @@
+[
+ {
+  "name": "EiskaltDC++",
+  "a": {
+   "name": "EiskaltDC++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DC++ (Wikipedia Category:File sharing networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WinMX",
+  "a": {
+   "name": "WinMX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WinMX (Wikipedia Category:File sharing networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ZeroNet",
+  "a": {
+   "name": "ZeroNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZeroNet (Wikipedia Category:File sharing networks (article titles))"
+  },
+  "b": {
+   "name": "ZeroNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ZeroNet (Wikipedia Category:File sharing networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Resilio Sync",
+  "a": {
+   "name": "Resilio Sync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Resilio Sync (Wikipedia Category:File sharing services (article titles))"
+  },
+  "b": {
+   "name": "Resilio Sync",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Resilio Sync (Wikipedia Category:File sharing services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Syncthing",
+  "a": {
+   "name": "Syncthing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "syncthing (Repology opensuse_leap_15_6 category Productivity/Networking/File-Sharing (package names))"
+  },
+  "b": {
+   "name": "Syncthing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "syncthing (Repology opensuse_leap_15_6 category Productivity/Networking/File-Sharing (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kazaa",
+  "a": {
+   "name": "Kazaa",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Soulseek",
+  "a": {
+   "name": "Soulseek",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LimeWire",
+  "a": {
+   "name": "LimeWire",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eMule",
+  "a": {
+   "name": "eMule",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ares Galaxy",
+  "a": {
+   "name": "Ares Galaxy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vuze",
+  "a": {
+   "name": "Vuze",
+   "aliases": [
+    "Azureus"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EarthStation 5",
+  "a": null,
+  "b": {
+   "name": "EarthStation 5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EarthStation 5 (Wikipedia Category:File sharing networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Popcorn Time",
+  "a": null,
+  "b": {
+   "name": "Popcorn Time",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Popcorn Time (Wikipedia Category:File sharing networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ace Stream",
+  "a": null,
+  "b": {
+   "name": "Ace Stream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ace Stream (Wikipedia Category:File sharing networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Warpinator",
+  "a": null,
+  "b": {
+   "name": "Warpinator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "warpinator (Repology rosa_13 category Networking/File transfer (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NitroShare",
+  "a": null,
+  "b": {
+   "name": "NitroShare",
+   "aliases": [
+    "nitroshare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nitroshare (Repology opensuse_leap_15_6 category Productivity/Networking/File-Sharing (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IPFS",
+  "a": null,
+  "b": {
+   "name": "IPFS",
+   "aliases": [
+    "InterPlanetary File System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InterPlanetary File System (Wikipedia Category:File sharing networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

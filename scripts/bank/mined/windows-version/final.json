@@ -1,0 +1,216 @@
+{
+ "windows-version": [
+  {
+   "name": "Windows 10 Mobile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows 10X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Mobile 2003",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Mobile 5.0",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Mobile 6.0",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Mobile 6.1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Mobile 6.5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Phone 7",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Phone 8",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Embedded Automotive",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Longhorn",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Cairo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chicago",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neptune",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blackcomb",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Windows 10 Mobile",
+    "b": "Windows Mobile",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows 10 Mobile",
+    "b": "Windows Mobile 2003",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows 10 Mobile",
+    "b": "Windows Mobile 5.0",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows 10 Mobile",
+    "b": "Windows Mobile 6.0",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows 10 Mobile",
+    "b": "Windows Mobile 6.1",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows 10 Mobile",
+    "b": "Windows Mobile 6.5",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Mobile",
+    "b": "Windows Mobile 2003",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Mobile",
+    "b": "Windows Mobile 5.0",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Mobile",
+    "b": "Windows Mobile 6.0",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Mobile",
+    "b": "Windows Mobile 6.1",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Mobile",
+    "b": "Windows Mobile 6.5",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Mobile 2003",
+    "b": "Windows Mobile 5.0",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Mobile 2003",
+    "b": "Windows Mobile 6.0",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Mobile 2003",
+    "b": "Windows Mobile 6.1",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Mobile 2003",
+    "b": "Windows Mobile 6.5",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Phone 7",
+    "b": "Windows Phone 8.1",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Phone 8",
+    "b": "Windows Phone 8.1",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ }
+}

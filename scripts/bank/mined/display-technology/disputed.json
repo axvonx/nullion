@@ -1,0 +1,228 @@
+[
+ {
+  "name": "Gyricon",
+  "a": {
+   "name": "Gyricon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gyricon (Wikipedia Category:Display technology (article titles))"
+  },
+  "b": {
+   "name": "Gyricon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gyricon (Wikipedia Category:Display technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Twisted nematic field effect",
+  "a": {
+   "name": "Twisted nematic field effect",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Twisted nematic field effect (Wikipedia Category:Display technology (article titles))"
+  },
+  "b": {
+   "name": "Twisted nematic field effect",
+   "aliases": [
+    "TN",
+    "Twisted nematic"
+   ],
+   "judge": "race",
+   "evidence": "Twisted nematic field effect (Wikipedia Category:Display technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Guest-host display",
+  "a": {
+   "name": "Guest-host display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guest-host display (Wikipedia Category:Display technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phosphorescent organic light-emitting diode",
+  "a": {
+   "name": "Phosphorescent organic light-emitting diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phosphorescent organic light-emitting diode (Wikipedia Category:Display technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Segment display",
+  "a": null,
+  "b": {
+   "name": "Segment display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Segment display (Wikipedia Category:Display technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dot-matrix display",
+  "a": null,
+  "b": {
+   "name": "Dot-matrix display",
+   "aliases": [
+    "Dot matrix"
+   ],
+   "judge": "leak",
+   "evidence": "Dot matrix (Wikipedia Category:Display technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Crystal LED",
+  "a": null,
+  "b": {
+   "name": "Crystal LED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Crystal LED (Wikipedia Category:Display technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flying-spot store",
+  "a": null,
+  "b": {
+   "name": "Flying-spot store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flying-spot store (Wikipedia Category:Vacuum tube displays (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Quintrix",
+  "a": null,
+  "b": {
+   "name": "Quintrix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quintrix (Wikipedia Category:Display technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lightguide display",
+  "a": null,
+  "b": {
+   "name": "Lightguide display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lightguide display (Wikipedia Category:Display technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fog display",
+  "a": null,
+  "b": {
+   "name": "Fog display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fog display (Wikipedia Category:Display technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fiber-optic display",
+  "a": null,
+  "b": {
+   "name": "Fiber-optic display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fiber-optic display (Wikipedia Category:Display technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "e-ink",
+  "a": {
+   "name": "e-ink",
+   "aliases": [
+    "E Ink",
+    "electronic paper"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DLP",
+  "a": {
+   "name": "DLP",
+   "aliases": [
+    "Digital Light Processing"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "split-flap display",
+  "a": {
+   "name": "split-flap display",
+   "aliases": [
+    "Solari board"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VFD",
+  "a": null,
+  "b": {
+   "name": "VFD",
+   "aliases": [
+    "vacuum fluorescent display"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SED",
+  "a": null,
+  "b": {
+   "name": "SED",
+   "aliases": [
+    "surface-conduction electron-emitter display"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tektronix storage tube",
+  "a": null,
+  "b": {
+   "name": "Tektronix storage tube",
+   "aliases": [
+    "storage tube"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ }
+]

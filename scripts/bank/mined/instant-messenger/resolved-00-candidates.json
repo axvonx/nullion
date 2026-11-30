@@ -1,0 +1,259 @@
+{
+ "instant-messenger": [
+  {
+   "name": "Pidgin",
+   "aliases": [
+    "Pidgin (software)"
+   ],
+   "judge": "npe",
+   "why": "Multi-network client, spec npe example"
+  },
+  {
+   "name": "Gajim",
+   "aliases": [],
+   "judge": "race",
+   "why": "XMPP desktop client, spec race example"
+  },
+  {
+   "name": "Psi",
+   "aliases": [
+    "Psi (instant messaging client)"
+   ],
+   "judge": "npe",
+   "why": "Known XMPP desktop client"
+  },
+  {
+   "name": "Kopete",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Multi-protocol KDE client, spec leak"
+  },
+  {
+   "name": "Adium",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Multi-network macOS client, spec leak"
+  },
+  {
+   "name": "Trillian",
+   "aliases": [
+    "Trillian (software)"
+   ],
+   "judge": "npe",
+   "why": "Multi-network client, spec npe"
+  },
+  {
+   "name": "Miranda NG",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Successor to Miranda IM client"
+  },
+  {
+   "name": "Empathy",
+   "aliases": [
+    "Empathy (software)"
+   ],
+   "judge": "race",
+   "why": "GNOME multi-protocol messenger client"
+  },
+  {
+   "name": "Finch",
+   "aliases": [
+    "Finch (software)"
+   ],
+   "judge": "race",
+   "why": "Text-mode libpurple messenger client"
+  },
+  {
+   "name": "Instantbird",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mozilla-based multi-network client"
+  },
+  {
+   "name": "Tkabber",
+   "aliases": [],
+   "judge": "race",
+   "why": "Tcl/Tk XMPP client"
+  },
+  {
+   "name": "Conversations",
+   "aliases": [
+    "Conversations (software)"
+   ],
+   "judge": "race",
+   "why": "Android XMPP client, spec race"
+  },
+  {
+   "name": "Google Talk",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google IM service, spec leak"
+  },
+  {
+   "name": "Facebook Messenger",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Messaging service, separate from Facebook"
+  },
+  {
+   "name": "IChat",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apple IM client, now Messages"
+  },
+  {
+   "name": "Skype",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "IM service, spec off-by-one example"
+  },
+  {
+   "name": "Viber",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Hosted messaging service"
+  },
+  {
+   "name": "Telegram",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Hosted messaging service, spec example"
+  },
+  {
+   "name": "Wire",
+   "aliases": [],
+   "judge": "race",
+   "why": "Secure messaging service and client"
+  },
+  {
+   "name": "Discord",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Chat service for team and community messaging"
+  },
+  {
+   "name": "Slack",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Team chat, spec In list"
+  },
+  {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "race",
+   "why": "Team chat server and client"
+  },
+  {
+   "name": "Hangouts",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google chat service, Talk successor"
+  },
+  {
+   "name": "Olvid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French secure messenger, F-Droid listed"
+  },
+  {
+   "name": "Ayttm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Multi-protocol IM client"
+  },
+  {
+   "name": "BitlBee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "IRC gateway to IM networks"
+  },
+  {
+   "name": "Centericq",
+   "aliases": [],
+   "judge": "race",
+   "why": "Console multi-network IM client"
+  },
+  {
+   "name": "Licq",
+   "aliases": [],
+   "judge": "race",
+   "why": "ICQ client"
+  },
+  {
+   "name": "Spark",
+   "aliases": [
+    "Spark (XMPP client)"
+   ],
+   "judge": "heisenbug",
+   "why": "Java XMPP client"
+  },
+  {
+   "name": "Xabber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android XMPP client"
+  },
+  {
+   "name": "Mcabber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Console XMPP client"
+  },
+  {
+   "name": "Profanity",
+   "aliases": [
+    "Profanity (instant messaging client)"
+   ],
+   "judge": "heisenbug",
+   "why": "Console XMPP client"
+  },
+  {
+   "name": "Vacuum-IM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Qt XMPP client"
+  },
+  {
+   "name": "qTox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Qt client for Tox"
+  },
+  {
+   "name": "Tox",
+   "aliases": [
+    "Tox (protocol)"
+   ],
+   "judge": "heisenbug",
+   "why": "Tox wire protocol, spec example"
+  },
+  {
+   "name": "Matrix",
+   "aliases": [
+    "Matrix (protocol)"
+   ],
+   "judge": "npe",
+   "why": "Federated messaging protocol"
+  },
+  {
+   "name": "NeoChat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "KDE Matrix client"
+  },
+  {
+   "name": "Quaternion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Qt Matrix client"
+  },
+  {
+   "name": "Ruqola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "KDE Rocket.Chat client"
+  }
+ ]
+}

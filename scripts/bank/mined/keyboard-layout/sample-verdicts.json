@@ -1,0 +1,102 @@
+{
+ "Hangul 3-set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Korean layout and a scope heisenbug example; from memory, but it is a real standard layout."
+ },
+ "MessagEase": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Keyboard layouts (article titles); a real alternative layout, obscure enough for heisenbug."
+ },
+ "CSA keyboard": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both Wikipedia keyboard layout categories; the Canadian Standards Association layout. Z243.200 is its standard number, so it is an alias. Deep tier fits."
+ },
+ "Workman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named alternative layout in the scope's Out-of-scope-free sub-kinds and listed as npe in the scope examples."
+ },
+ "FITALY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both Wikipedia keyboard layout categories and has its own article; a known alternative layout, plausibly leak-tier."
+ },
+ "Arabic": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line 'Arabic keyboard' names a national layout, so the bare name counts. But it is widely used by Arabic speakers, so race is too deep; npe fits better."
+ },
+ "QWERTY": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in both keyboard layout categories. The scope lists QWERTY as off-by-one, and nearly everyone names it first; npe is too deep."
+ },
+ "Jawi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line 'Jawi keyboard' in Wikipedia keyboard layout category; a named Malay-script layout, plausibly heisenbug."
+ },
+ "Colemak": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both keyboard layout categories with its own article; the scope's off-by-one example."
+ },
+ "Tamil 99": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia keyboard layout category with its own article; a real Tamil layout, plausibly leak-tier."
+ },
+ "KALQ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both keyboard layout categories and has a disambiguation page; a real Latin-script layout, plausibly deep tier."
+ },
+ "InScript": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in keyboard layout category; the scope's leak example for the Indic InScript layout."
+ },
+ "Latin International": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both keyboard layout categories with its own article; a real layout, plausibly race-tier."
+ },
+ "Albanian keyboard layout": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in keyboard layout category with its own article; 'Tastiera shqip' is a translated alias of the same layout."
+ },
+ "Romanian": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line 'Romanian keyboard layout' in both categories; a named national standard layout, consistent with QWERTZ and ЙЦУКЕН being in scope."
+ },
+ "Dzongkha": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in keyboard layout category with its own article; a real national layout, plausibly heisenbug."
+ },
+ "SKY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both keyboard layout categories ('SKY (keyboard layout)'); a real alternative layout, plausibly heisenbug."
+ },
+ "Intellark": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in keyboard layout category with its own article; a real alternative layout, plausibly heisenbug."
+ },
+ "ISIRI 2901": {
+  "member": true,
+  "tier_ok": true,
+  "why": "No source line; from memory. It is the Iranian national standard (Persian) layout, which I am confident exists. Heisenbug fits."
+ },
+ "TIS-820": {
+  "member": true,
+  "tier_ok": true,
+  "why": "No source line; from memory. TIS 820-2538 is the Thai national standard layout, which I am confident exists. 'TIS 820-2538' is a standard-number alias. Heisenbug fits."
+ }
+}

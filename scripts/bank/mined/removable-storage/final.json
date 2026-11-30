@@ -1,0 +1,541 @@
+{
+ "removable-storage": [
+  {
+   "name": "Compact disc",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CD-ROM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CD-R",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CD-RW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CD-i",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Video CD",
+   "aliases": [
+    "CD Video"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Super Audio CD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mini CD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Photo CD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Picture CD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super Video CD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Video Single Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CD+G",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Enhanced CD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Double-density compact disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Extended Resolution Compact Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ultra Density Optical",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Holographic Versatile Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Forward Versatile Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phase-change Dual",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "China Blue High-definition Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stacked Volumetric Optical Disc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "DVD",
+   "aliases": [
+    "DVD-Video"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DVD-RAM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DVD-Audio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DVD-R DL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DVD+R DL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HD DVD",
+   "aliases": [
+    "High-Definition Versatile Disc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ultra HD Blu-ray",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Blu-ray",
+   "aliases": [
+    "Blu-ray Disc"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LaserDisc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DiscoVision",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GD-ROM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "M-DISC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MD Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hi-MD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Universal Media Disc",
+   "aliases": [
+    "UMD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DualDisc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EcoDisc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flexplay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DataPlay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Archival Disc",
+   "aliases": [
+    "Optical Disc Archive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Professional Disc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VideoNow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Floppy disk",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Floptical",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SuperDisk",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bernoulli Box",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Sony HiFD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PocketZip",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple FileWare",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Video Floppy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MiniDVD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VCDHD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blu-spec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super Density Disc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Total Hi Def",
+   "aliases": [
+    "THD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HD NVD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MovieCD",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Hyper CD-ROM",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Enhanced Versatile Disc",
+   "aliases": [
+    "EVD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Distribution Media Format",
+   "aliases": [
+    "DMF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Extended Density Format",
+   "aliases": [
+    "XDF"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Video CD ← CD Video",
+   "DVD ← DVD-Video"
+  ],
+  "decisions": [
+   {
+    "a": "Compact disc",
+    "b": "Double-density compact disc",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Compact disc",
+    "b": "Extended Resolution Compact Disc",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CD-ROM",
+    "b": "CD-R",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CD-ROM",
+    "b": "GD-ROM",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CD-ROM",
+    "b": "Hyper CD-ROM",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CD-R",
+    "b": "CD-RW",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CD-R",
+    "b": "Hyper CD-ROM",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CD Video",
+    "b": "Video CD",
+    "score": 1.69,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "CD Video",
+    "b": "Super Video CD",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CD Video",
+    "b": "DVD-Video",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Video CD",
+    "b": "Super Video CD",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Super Audio CD",
+    "b": "Super Video CD",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mini CD",
+    "b": "MiniDVD",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Holographic Versatile Disc",
+    "b": "Forward Versatile Disc",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Holographic Versatile Disc",
+    "b": "Enhanced Versatile Disc",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Forward Versatile Disc",
+    "b": "Enhanced Versatile Disc",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "China Blue High-definition Disc",
+    "b": "HD DVD",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DVD",
+    "b": "DVD-RAM",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DVD",
+    "b": "DVD-Audio",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DVD",
+    "b": "DVD-R DL",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DVD",
+    "b": "DVD+R DL",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DVD",
+    "b": "HD DVD",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVD",
+    "b": "DVD-Video",
+    "score": 1.2,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "DVD-R DL",
+    "b": "DVD+R DL",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HD DVD",
+    "b": "HD NVD",
+    "score": 1.56,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ultra HD Blu-ray",
+    "b": "Blu-ray",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "removable-storage": [
+   "disc",
+   "disk",
+   "floppy"
+  ]
+ }
+}

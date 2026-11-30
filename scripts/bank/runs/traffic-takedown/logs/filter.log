@@ -1,0 +1,6 @@
+--- haiku call, 5s, exit 0, prompt 8025 chars, stdout 73 chars
+{"traffic-takedown": [], "womm_candidates": [], "bitflip_candidates": []}
+stderr: usage: 4346 in, 550 out
+--- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 5965 chars, stdout 152 chars
+{"files": {"scripts/bank/mined/traffic-takedown/batch-00.a-candidates.json": {"traffic-takedown": [], "womm_candidates": [], "bitflip_candidates": []}}}
+stderr: usage: 4368 in, 1046 out

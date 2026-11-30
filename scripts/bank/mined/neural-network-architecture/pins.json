@@ -1,0 +1,42 @@
+{
+ "bitflip": {
+  "name": "Compositional pattern-producing network",
+  "why": "Kenneth Stanley's 2007 CPPN is a real, verifiable design used in NEAT-evolved art, and almost nobody would type it unprompted."
+ },
+ "womm": [
+  {
+   "name": "Hopfield network",
+   "why": "Its roots in spin-glass physics and John Hopfield's 2024 Nobel Prize in Physics give it a famous story that show-offs like to retell."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Neocognitron",
+    "why": "Fukushima's 1980 ancestor of the CNN is real but still recognizable to most ML people, so it is less exotic."
+   },
+   {
+    "name": "Echo state network",
+    "why": "A real reservoir-computing design, but its name is mildly obscure rather than truly exotic."
+   },
+   {
+    "name": "Liquid state machine",
+    "why": "A real spiking reservoir model with a whimsical name, but it is still a known reservoir-computing term."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Boltzmann machine",
+    "why": "Famous and physics-named, but mainstream enough that it reads as textbook rather than a clever pick."
+   },
+   {
+    "name": "Neural Turing machine",
+    "why": "The Turing-machine name sounds clever, but it is a well-known memory architecture, not an oddity."
+   },
+   {
+    "name": "Helmholtz machine",
+    "why": "A quirky physics-named design with a wake-sleep story, but too obscure for most players to recognize as clever."
+   }
+  ]
+ }
+}

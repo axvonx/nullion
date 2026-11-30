@@ -1,0 +1,574 @@
+{
+ "search-engine": [
+  {
+   "name": "Google",
+   "aliases": [
+    "Google Search"
+   ],
+   "judge": "off-by-one",
+   "evidence": "google (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Bing",
+   "aliases": [
+    "Microsoft Bing"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bing (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "DuckDuckGo",
+   "aliases": [
+    "Duck Duck Go"
+   ],
+   "judge": "off-by-one",
+   "evidence": "duckduckgo (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Yahoo Search",
+   "aliases": [
+    "Yahoo"
+   ],
+   "judge": "off-by-one",
+   "evidence": "yahoo (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Baidu",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Baidu (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Lycos",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lycos (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Excite",
+   "aliases": [
+    "Excite (web portal)"
+   ],
+   "judge": "npe",
+   "evidence": "Excite (web portal) (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "Ask.com",
+   "aliases": [
+    "Ask Jeeves"
+   ],
+   "judge": "npe",
+   "evidence": "Ask.com (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Yandex",
+   "aliases": [
+    "Yandex Search"
+   ],
+   "judge": "npe",
+   "evidence": "Yandex (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Google News",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "google_news (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Bing Images",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bing_images (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Dogpile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dogpile (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "MetaCrawler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MetaCrawler (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "Kagi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kagi (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "Google Scholar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "google_scholar (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Ecosia",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ecosia (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Shodan",
+   "aliases": [
+    "Shodan (website)"
+   ],
+   "judge": "race",
+   "evidence": "Shodan (website) (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "PubMed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pubmed (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "SearX",
+   "aliases": [
+    "Searx"
+   ],
+   "judge": "race",
+   "evidence": "searx_engine (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "SearXNG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SearXNG (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Google Images",
+   "aliases": [
+    "google_images"
+   ],
+   "judge": "race",
+   "evidence": "google_images (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Seznam",
+   "aliases": [
+    "Seznam.cz"
+   ],
+   "judge": "race",
+   "evidence": "seznam (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Naver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Naver (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Daum",
+   "aliases": [
+    "Daum (web portal)"
+   ],
+   "judge": "race",
+   "evidence": "Daum (web portal) (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Sogou",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sogou (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Qwant",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qwant (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Startpage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "startpage (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Mojeek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mojeek (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Marginalia",
+   "aliases": [
+    "Marginalia (search engine)"
+   ],
+   "judge": "race",
+   "evidence": "Marginalia (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Brave Search",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brave Search (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Presearch",
+   "aliases": [
+    "Presearch (search engine)"
+   ],
+   "judge": "race",
+   "evidence": "Presearch (search engine) (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "HotBot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HotBot (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "Info.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Info.com (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "Mahalo.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mahalo.com (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "TinEye",
+   "aliases": [
+    "tineye"
+   ],
+   "judge": "race",
+   "evidence": "tineye (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Openverse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "openverse (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Microsoft Academic",
+   "aliases": [
+    "microsoft_academic"
+   ],
+   "judge": "race",
+   "evidence": "microsoft_academic (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Semantic Scholar",
+   "aliases": [
+    "semantic_scholar"
+   ],
+   "judge": "race",
+   "evidence": "semantic_scholar (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "BASE",
+   "aliases": [
+    "BASE (search engine)"
+   ],
+   "judge": "race",
+   "evidence": "base (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Technorati",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Technorati (Wikipedia Category:Blog search engines (article titles))"
+  },
+  {
+   "name": "Google Code Search",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Code Search (Wikipedia Category:Code search engines (article titles))"
+  },
+  {
+   "name": "Sourcegraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sourcegraph (Wikipedia Category:Code search engines (article titles))"
+  },
+  {
+   "name": "Neeva",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neeva (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "You.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "You.com (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Perplexity AI",
+   "aliases": [
+    "Perplexity"
+   ],
+   "judge": "race",
+   "evidence": "Perplexity AI (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "Petal Search",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Petal Search (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Shenma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shenma (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Rambler",
+   "aliases": [
+    "Rambler (portal)"
+   ],
+   "judge": "race",
+   "evidence": "Rambler (portal) (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Kiddle",
+   "aliases": [
+    "Kiddle (search engine)"
+   ],
+   "judge": "race",
+   "evidence": "Kiddle (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "KidRex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KidRex (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Ahmia",
+   "aliases": [
+    "ahmia"
+   ],
+   "judge": "race",
+   "evidence": "ahmia (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Goo",
+   "aliases": [
+    "Goo (search engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Goo (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "WebCrawler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebCrawler (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "Gigablast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gigablast (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "YaCy",
+   "aliases": [
+    "Yacy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "yacy (searx/searx/searx/engines (file names))"
+  },
+  {
+   "name": "Swoogle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swoogle (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Sproose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sproose (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Fireball",
+   "aliases": [
+    "Fireball (search engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fireball (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Yippy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yippy (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "Zoo.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoo.com (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  {
+   "name": "Million Short",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Million Short (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Q-go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Q-go (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Cliqz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cliqz (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Parsijoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parsijoo (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Najdi.si",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Najdi.si (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Search.ch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Search.ch (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Swisscows",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swisscows (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Leit.is",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leit.is (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Wikiwix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikiwix (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Picsearch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Picsearch (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Podscope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Podscope (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Musipedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Musipedia (Wikipedia Category:Music search engines (article titles))"
+  },
+  {
+   "name": "Grub",
+   "aliases": [
+    "Grub (search engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Grub (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Seeks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seeks (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Quaero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quaero (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Exalead",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Exalead (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Pubget",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pubget (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "CiteSeerX",
+   "aliases": [
+    "citeseerx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CiteSeerX (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "Koders",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Koders (Wikipedia Category:Code search engines (article titles))"
+  },
+  {
+   "name": "Krugle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krugle (Wikipedia Category:Search engine software (article titles))"
+  },
+  {
+   "name": "BlogPulse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlogPulse (Wikipedia Category:Blog search engines (article titles))"
+  },
+  {
+   "name": "BlogScope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlogScope (Wikipedia Category:Blog search engines (article titles))"
+  },
+  {
+   "name": "IceRocket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IceRocket (Wikipedia Category:Blog search engines (article titles))"
+  },
+  {
+   "name": "PubSub",
+   "aliases": [
+    "PubSub (website)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PubSub (website) (Wikipedia Category:Blog search engines (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Ask Jeeves",
+  "Dogpile",
+  "Lycos"
+ ],
+ "bitflip_candidates": [
+  "Swoogle",
+  "Sproose",
+  "Fireball"
+ ]
+}

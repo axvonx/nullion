@@ -1,0 +1,231 @@
+{
+ "subkinds": [
+  {
+   "name": "date-field rollover",
+   "answers": [
+    {
+     "name": "Y2K bug",
+     "aliases": [
+      "Y2K",
+      "Year 2000 problem",
+      "Millennium bug",
+      "Y2K problem"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Y2K22 bug",
+     "aliases": [
+      "Y2K22",
+      "Y22K",
+      "Y2K22 problem"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Year 10000 problem",
+     "aliases": [
+      "Y10K",
+      "Y10K bug",
+      "Y10K problem"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Year 2000 problem",
+     "why": "enumerates Y2K-family bugs and their named events"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/postmortems.txt",
+     "why": "post-mortem accounts of date-field rollover incidents"
+    }
+   ]
+  },
+  {
+   "name": "binary counter overflow",
+   "answers": [
+    {
+     "name": "Y2038 problem",
+     "aliases": [
+      "Y2038",
+      "Year 2038 problem",
+      "Y2K38",
+      "Epochalypse",
+      "2038 bug"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "NTP era rollover",
+     "aliases": [
+      "NTP 2036",
+      "2036 rollover",
+      "Y2036 problem",
+      "NTP era wrap"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows NT 49.7-day rollover",
+     "aliases": [
+      "49.7-day bug",
+      "49.7 day rollover",
+      "49.7 day tick bug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "2106 problem",
+     "aliases": [
+      "Y2106",
+      "2106 bug",
+      "Unix 2106 rollover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boeing 787 248-day bug",
+     "aliases": [
+      "248-day bug",
+      "787 248 day bug",
+      "248 day rollover"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Year 2038 problem",
+     "why": "lists 32-bit time counter overflow articles and named incidents"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/kernel/time",
+     "why": "kernel time code handling counter ranges and wrap points"
+    }
+   ]
+  },
+  {
+   "name": "week-counter rollover",
+   "answers": [
+    {
+     "name": "GPS week number rollover",
+     "aliases": [
+      "GPS rollover",
+      "GPS week rollover",
+      "GPS WNRO"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "1999 GPS week rollover",
+     "aliases": [
+      "GPS 1999 rollover",
+      "first GPS rollover",
+      "GPS rollover 1999"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2019 GPS week rollover",
+     "aliases": [
+      "GPS 2019 rollover",
+      "second GPS rollover",
+      "GPS rollover 2019"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Global Positioning System",
+     "why": "covers GPS week counter wraps and receiver rollover articles"
+    }
+   ]
+  },
+  {
+   "name": "leap time",
+   "answers": [
+    {
+     "name": "2012 leap second",
+     "aliases": [
+      "leap second 2012",
+      "2012 leap second bug",
+      "June 2012 leap second"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zune leap-year freeze",
+     "aliases": [
+      "Zune bug",
+      "Zune 30 bug",
+      "Zune leap year bug",
+      "Zune freeze"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "2015 leap second",
+     "aliases": [
+      "2015 leap second bug",
+      "June 2015 leap second"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Excel 1900 leap year bug",
+     "aliases": [
+      "Excel 1900 bug",
+      "Excel leap year bug",
+      "Lotus 1-2-3 1900 bug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cloudflare 2017 leap second",
+     "aliases": [
+      "Cloudflare leap second",
+      "Cloudflare leap second outage"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Timekeeping",
+     "why": "general timekeeping articles including leap second and leap year incidents"
+    }
+   ]
+  },
+  {
+   "name": "clock arithmetic drift",
+   "answers": [
+    {
+     "name": "Patriot missile Dhahran failure",
+     "aliases": [
+      "Dhahran Patriot failure",
+      "Patriot missile bug",
+      "Patriot Dhahran bug",
+      "Patriot 100-hour bug"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:History of timekeeping",
+     "why": "historical accounts of timekeeping error accumulation and named failures"
+    }
+   ]
+  }
+ ]
+}

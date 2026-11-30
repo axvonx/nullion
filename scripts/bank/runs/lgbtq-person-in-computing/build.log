@@ -1,0 +1,30 @@
+drafted scripts/bank/scopes/lgbtq-person-in-computing.md (LLM draft: the owner vetoes)
+
+== pipeline lgbtq-person-in-computing: scripts/bank/pipeline.py lgbtq-person-in-computing
+[lgbtq-person-in-computing] plan: running...
+[lgbtq-person-in-computing] plan: done in 7s
+[lgbtq-person-in-computing] harvest: running...
+[lgbtq-person-in-computing] harvest: done in 0s
+[lgbtq-person-in-computing] filter: running...
+  lgbtq-person-in-computing: batch-00.b: 0 kept
+  lgbtq-person-in-computing: batch-00.a: 0 kept
+
+PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 758 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest
+!! lgbtq-person-in-computing: its plan's sources failed at filter (GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 758 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a l); redrafting the plan once
+
+== pipeline lgbtq-person-in-computing (new plan): scripts/bank/pipeline.py lgbtq-person-in-computing --from plan --force
+[lgbtq-person-in-computing] plan: running...
+[lgbtq-person-in-computing] plan: done in 8s
+[lgbtq-person-in-computing] harvest: running...
+[lgbtq-person-in-computing] harvest: done in 0s
+[lgbtq-person-in-computing] filter: running...
+  lgbtq-person-in-computing: batch-00.b: 0 kept
+  lgbtq-person-in-computing: batch-00.a: 4 kept
+[lgbtq-person-in-computing] filter: done in 13s
+[lgbtq-person-in-computing] compare: running...
+[lgbtq-person-in-computing] compare: done in 0s
+[lgbtq-person-in-computing] escalate: running...
+[lgbtq-person-in-computing] escalate: done in 7s
+[lgbtq-person-in-computing] merge: running...
+
+PIPELINE FAILED: lgbtq-person-in-computing: only 4 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest

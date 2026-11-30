@@ -1,0 +1,209 @@
+[
+ {
+  "name": "HDMI",
+  "aliases": [
+   "High-Definition Multimedia Interface",
+   "HDMI port"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DisplayPort",
+  "aliases": [
+   "DP",
+   "Display Port"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "VGA",
+  "aliases": [
+   "DE-15",
+   "D-Sub 15",
+   "Video Graphics Array"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DVI",
+  "aliases": [
+   "Digital Visual Interface",
+   "DVI-D",
+   "DVI-I"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SCART",
+  "aliases": [
+   "Peritel",
+   "EUROCONNECTOR",
+   "SCART plug"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DE-9",
+  "aliases": [
+   "DB-9",
+   "DB9",
+   "D-Sub 9",
+   "RS-232 port"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PS/2",
+  "aliases": [
+   "PS2",
+   "PS/2 port",
+   "mini-DIN 6"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "3.5 mm jack",
+  "aliases": [
+   "3.5mm jack",
+   "headphone jack",
+   "TRS jack",
+   "audio jack"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RCA",
+  "aliases": [
+   "phono connector",
+   "cinch connector",
+   "RCA jack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TOSLINK",
+  "aliases": [
+   "optical audio",
+   "S/PDIF optical",
+   "Toshiba Link"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XLR",
+  "aliases": [
+   "XLR3",
+   "Cannon connector",
+   "XLR plug"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RJ-45",
+  "aliases": [
+   "RJ45",
+   "8P8C",
+   "8P8C modular"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BNC",
+  "aliases": [
+   "Bayonet Neill-Concelman",
+   "British Naval Connector",
+   "BNC connector"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SATA",
+  "aliases": [
+   "Serial ATA",
+   "SATA port",
+   "SATA connector"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "eSATA",
+  "aliases": [
+   "External SATA",
+   "eSATA port",
+   "ext SATA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IEC C13",
+  "aliases": [
+   "IEC 60320 C13",
+   "C13 socket",
+   "kettle lead socket"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Barrel jack",
+  "aliases": [
+   "DC barrel jack",
+   "power jack",
+   "barrel connector"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Molex",
+  "aliases": [
+   "Molex connector",
+   "Molex 4-pin",
+   "Molex power"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "USB-A",
+  "aliases": [
+   "USB Type-A",
+   "USB A",
+   "USB"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "USB-C",
+  "aliases": [
+   "USB Type-C",
+   "USB C",
+   "USB-C port"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Lightning",
+  "aliases": [
+   "Apple Lightning",
+   "Lightning connector",
+   "Lightning port"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thunderbolt",
+  "aliases": [
+   "Thunderbolt 3",
+   "Thunderbolt port",
+   "TB3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FireWire",
+  "aliases": [
+   "IEEE 1394",
+   "FireWire 400",
+   "i.LINK"
+  ],
+  "tier": "npe"
+ }
+]

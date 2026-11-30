@@ -1,0 +1,102 @@
+{
+ "BharOS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Indian phone OS; listed in both Wikipedia mobile and smartphone OS category source lines."
+ },
+ "Plasma Mobile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux-based phone system named in the scope spec's sub-kinds and examples (race); Wikipedia article exists."
+ },
+ "Droidian": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Debian-based Linux phone distribution, real but kept from memory with no source line; its sibling Mobian is race-tier, so heisenbug looks too deep."
+ },
+ "Openmoko Linux": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Phone OS listed in both source categories; 'Openmoko' is a project-name alias, which is acceptable."
+ },
+ "SlimRoms": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Custom Android-fork ROM listed in both source categories; forks named as their own OS are in scope, and heisenbug fits a defunct niche project."
+ },
+ "webOS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Palm/HP phone OS named in the scope spec; source lines confirm it, and npe matches the spec example."
+ },
+ "AliOS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Alibaba's mobile OS (YunOS lineage) listed in the mobile OS category source line; race is plausible."
+ },
+ "Windows 10 Mobile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Successor to Windows Phone, a phone OS listed in source lines; race fits a specialist-level version name."
+ },
+ "Familiar Linux": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux distribution for PDAs/handhelds (iPAQ); Wikipedia article exists; heisenbug fits deep-internals niche."
+ },
+ "Nura": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as 'Nura (operating system)' in the mobile OS category source line; race is plausible."
+ },
+ "BlackBerry 10": {
+  "member": true,
+  "tier_ok": true,
+  "why": "QNX-based BlackBerry phone OS listed in both source categories; memory leak tier fits moderate recognition."
+ },
+ "Series 40": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nokia feature-phone platform named explicitly in the scope spec's Symbian sub-kind; heisenbug matches the spec example."
+ },
+ "Ubuntu Touch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec and both source categories; 'Ubuntu Phone' is an alias; race matches the spec example."
+ },
+ "Mobian": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Debian-based phone distribution listed in both source categories; race is plausible."
+ },
+ "Windows Mobile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec and source lines; version names are aliases; npe matches the spec example."
+ },
+ "DivestOS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Privacy-focused Android-based phone OS listed in both source categories; race is plausible."
+ },
+ "CalyxOS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Android-based privacy phone OS listed in both source categories; memory leak tier fits moderate recognition."
+ },
+ "S60": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Symbian-based smartphone platform, listed in the mobile OS category source line; it is analogous to Series 40, which the spec includes."
+ },
+ "SHR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux phone distribution ('SHR (operating system)') listed in both source categories; race is plausible."
+ },
+ "GEOS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Berkeley Softworks OS with PDA/handheld use, named in the scope spec and source line; heisenbug matches the spec example."
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "search-engine": [
+  {
+   "name": "AltaVista",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Defunct general web search engine, famous"
+  },
+  {
+   "name": "Infoseek",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Defunct general web search engine"
+  },
+  {
+   "name": "Cuil",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Defunct general web search engine"
+  },
+  {
+   "name": "Kayak",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Travel metasearch front end; borderline scope"
+  },
+  {
+   "name": "Yandex",
+   "aliases": [
+    "Yandex Search"
+   ],
+   "judge": "race",
+   "why": "Major regional web search engine"
+  },
+  {
+   "name": "Accoona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early web search engine, defunct"
+  },
+  {
+   "name": "Science.gov",
+   "aliases": [],
+   "judge": "race",
+   "why": "US government science vertical search"
+  },
+  {
+   "name": "searchcode",
+   "aliases": [],
+   "judge": "race",
+   "why": "Public source-code search engine"
+  },
+  {
+   "name": "MetaGer",
+   "aliases": [],
+   "judge": "race",
+   "why": "German metasearch front end"
+  },
+  {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "race",
+   "why": "Metasearch company running search front ends"
+  },
+  {
+   "name": "Google Blog Search",
+   "aliases": [],
+   "judge": "race",
+   "why": "Defunct blog vertical search"
+  },
+  {
+   "name": "Chomp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early web search engine"
+  },
+  {
+   "name": "Yebol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early Chinese web search engine"
+  },
+  {
+   "name": "Momondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Travel metasearch; borderline scope"
+  },
+  {
+   "name": "Skyscanner",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Travel metasearch; borderline scope"
+  },
+  {
+   "name": "Trivago",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Travel metasearch; borderline scope"
+  },
+  {
+   "name": "HotelsCombined",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Travel metasearch; borderline scope"
+  },
+  {
+   "name": "Archie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early FTP archive search engine"
+  },
+  {
+   "name": "Veronica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Gopher search engine, pre-web"
+  },
+  {
+   "name": "Yep",
+   "aliases": [],
+   "judge": "race",
+   "why": "Niche general search engine"
+  },
+  {
+   "name": "Google News",
+   "aliases": [],
+   "judge": "leak",
+   "why": "News vertical search, Google product"
+  },
+  {
+   "name": "Bing Images",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Image vertical search, Bing"
+  },
+  {
+   "name": "Mahalo.com",
+   "aliases": [],
+   "judge": "race",
+   "why": "Human-powered web search engine"
+  },
+  {
+   "name": "BASE",
+   "aliases": [
+    "BASE (search engine)"
+   ],
+   "judge": "race",
+   "why": "Academic search engine, Bielefeld"
+  },
+  {
+   "name": "Sourcegraph",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Code search; mostly connected repos"
+  },
+  {
+   "name": "Perplexity AI",
+   "aliases": [
+    "Perplexity"
+   ],
+   "judge": "race",
+   "why": "Web-searching AI answer engine"
+  },
+  {
+   "name": "Petal Search",
+   "aliases": [],
+   "judge": "race",
+   "why": "Huawei web search engine"
+  },
+  {
+   "name": "Zoo.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early metasearch engine"
+  },
+  {
+   "name": "Q-go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early German metasearch engine"
+  },
+  {
+   "name": "Leit.is",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Icelandic web search engine"
+  },
+  {
+   "name": "Wikiwix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wikipedia and web archive search"
+  },
+  {
+   "name": "Podscope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Podcast audio vertical search"
+  },
+  {
+   "name": "Musipedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Melody music search engine"
+  },
+  {
+   "name": "Seeks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Distributed P2P web search engine"
+  },
+  {
+   "name": "Pubget",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Medical literature vertical search"
+  },
+  {
+   "name": "PubSub",
+   "aliases": [
+    "PubSub (website)"
+   ],
+   "judge": "heisenbug",
+   "why": "Early web and blog subscription search"
+  }
+ ]
+}

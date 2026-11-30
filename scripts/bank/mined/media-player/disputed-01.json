@@ -1,0 +1,59 @@
+[
+ {
+  "name": "Zune software",
+  "a": null,
+  "b": {
+   "name": "Zune software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zune software (Wikipedia Category:Media players (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mixxx",
+  "a": null,
+  "b": {
+   "name": "Mixxx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "media-sound/mixxx (Repology liguros_stable category media-sound (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "adplay",
+  "a": null,
+  "b": {
+   "name": "adplay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "adplay (Repology opensuse_multimedia_apps_tumbleweed category Productivity/Multimedia/Sound/Players (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GNOME Music",
+  "a": null,
+  "b": {
+   "name": "GNOME Music",
+   "aliases": [
+    "gnome-music"
+   ],
+   "judge": "race",
+   "evidence": "media-sound/gnome-music (Repology liguros_stable category media-sound (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "goodvibes",
+  "a": null,
+  "b": {
+   "name": "goodvibes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "goodvibes (Repology opensuse_multimedia_apps_tumbleweed category Productivity/Multimedia/Sound/Players (package names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,13 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py assistive-technology /Users/axvon/nullion/scripts/bank/mined/assistive-technology/final.json /Users/axvon/nullion/scripts/bank/mined/assistive-technology/agreed /Users/axvon/nullion/scripts/bank/mined/assistive-technology/resolved  [0s, exit 0]
+assistive-technology: 75 new candidates -> /Users/axvon/nullion/scripts/bank/mined/assistive-technology/final.json; 0 aliases added to bank/everyday-computing/assistive-technology.md
+
+--- haiku call, 3s, exit 0, prompt 538 chars, stdout 36 chars
+{"0": "different", "1": "different"}
+stderr: usage: 1510 in, 210 out
+--- haiku call, 10s, exit 0, prompt 6779 chars, stdout 1340 chars
+{"bitflip": {"name": "Gnopernicus", "why": "A real GNOME-era Linux screen reader from the early 2000s that almost no one would name, and it is easy to verify in GNOME accessibility history."}, "womm": [{"name": "Emacspeak", "why": "Raman's Emacs speech layer is a famous cult oddity that hackers retell, since a full desktop is driven by audio inside a text editor."}], "contenders": {"bitflip": [{"name": "Optophone", "why": "A 1913 device that turns printed letters into tones for blind readers, real and historic but better known than Gnopernicus."}, {"name": "Optacon", "why": "A 1970s tactile reader that vibrates pin arrays under the finger, obscure but well documented and no longer widely used."}, {"name": "Lightwriter", "why": "An early speech-output communication device for people who cannot speak, real but rarely typed by anyone outside AAC history."}], "womm": [{"name": "Dasher", "why": "A zoom-based predictive text interface that players find delightful to show off, though it lacks the in-joke status of Emacspeak."}, {"name": "BRLTTY", "why": "A console braille daemon that many Linux users know, but it reads as solid infrastructure rather than a show-off pick."}, {"name": "Speakup", "why": "The Linux kernel's console screen reader, a cult favourite among specialists but too niche for most players to reach for."}]}}
+stderr: usage: 4255 in, 1740 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/assistive-technology/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+assistive-technology: filled 75 answers
+then: npm run bank:index && npm test
+

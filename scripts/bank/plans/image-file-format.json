@@ -1,0 +1,41 @@
+{
+ "listings": [
+  {
+   "repo": "ImageMagick/ImageMagick",
+   "path": "coders",
+   "type": "file",
+   "exclude": "^Makefile"
+  }
+ ],
+ "heads": [
+  "image format",
+  "bitmap format"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Computer file formats",
+  "Category:GIS vector file formats"
+ ],
+ "context": [
+  "image"
+ ],
+ "covers": {
+  "raster bitmap formats": [
+   "ImageMagick/ImageMagick/coders",
+   "Category:Computer file formats"
+  ],
+  "vector formats": [
+   "ImageMagick/ImageMagick/coders",
+   "Category:GIS vector file formats",
+   "Category:Computer file formats"
+  ],
+  "pixel-map and interchange families": [
+   "ImageMagick/ImageMagick/coders",
+   "Category:Computer file formats"
+  ]
+ }
+}

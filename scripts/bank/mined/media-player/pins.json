@@ -1,0 +1,42 @@
+{
+ "bitflip": {
+  "name": "ocp",
+  "why": "Open Cubic Player is a DOS-era tracker player that almost no one has used, yet it is real and verifiable."
+ },
+ "womm": [
+  {
+   "name": "cmus",
+   "why": "The cult terminal player with vim-style keys is the one a show-off names to sound like a dedicated command-line purist."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "sidplayfp",
+    "why": "It plays Commodore 64 SID chiptunes from the command line, which is exotic but real and checkable."
+   },
+   {
+    "name": "adplay",
+    "why": "It plays AdLib-format music files, a niche retro format that few people would ever type."
+   },
+   {
+    "name": "Timidity++",
+    "why": "It is a software MIDI synthesizer and player that is obscure outside audio-tinkering circles."
+   }
+  ],
+  "womm": [
+   {
+    "name": "XMMS",
+    "why": "It is the X11 Winamp-style player whose origin story and clone lineage make it a good trivia reference, though it is less of a show-off pick."
+   },
+   {
+    "name": "moc",
+    "why": "Music On Console is a terminal player with a cult following, but its name is less recognisable as a show-off choice than cmus."
+   },
+   {
+    "name": "mpg123",
+    "why": "It is a long-running command-line MP3 player that many Unix users know, but it is more a utility than a story people retell."
+   }
+  ]
+ }
+}

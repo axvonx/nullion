@@ -1,0 +1,57 @@
+[
+ {
+  "name": "Longhorn",
+  "a": null,
+  "b": {
+   "name": "Longhorn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cairo",
+  "a": null,
+  "b": {
+   "name": "Cairo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chicago",
+  "a": null,
+  "b": {
+   "name": "Chicago",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Neptune",
+  "a": null,
+  "b": {
+   "name": "Neptune",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blackcomb",
+  "a": null,
+  "b": {
+   "name": "Blackcomb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

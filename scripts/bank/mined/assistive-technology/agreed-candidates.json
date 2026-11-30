@@ -1,0 +1,201 @@
+{
+ "assistive-technology": [
+  {
+   "name": "JAWS",
+   "aliases": [
+    "JAWS (screen reader)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NVDA",
+   "aliases": [
+    "NonVisual Desktop Access"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Orca",
+   "aliases": [
+    "Orca (assistive technology)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "VoiceOver",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TalkBack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Narrator",
+   "aliases": [
+    "Narrator (Windows)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Window-Eyes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Emacspeak",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gnopernicus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OutSpoken",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebAnywhere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BrowseAloud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Screen reader",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Screen magnifier",
+   "aliases": [
+    "Video magnifier"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dragon NaturallySpeaking",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sticky Keys",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Filter Keys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Slow Keys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bounce Keys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toggle Keys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mouse Keys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Switch Access",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AssistiveTouch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "K-NFB Reader",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OrCam device",
+   "aliases": [
+    "OrCam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BRLTTY",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Refreshable braille display",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BrailleNote",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Perkins Brailler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mountbatten Brailler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Optacon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Optophone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lightwriter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EyeWriter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sitecues",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Caribou",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Speech-generating device",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+[
+ {
+  "name": "AltaVista",
+  "a": {
+   "name": "AltaVista",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Infoseek",
+  "a": {
+   "name": "Infoseek",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cuil",
+  "a": {
+   "name": "Cuil",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kayak",
+  "a": {
+   "name": "Kayak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kayak (company) (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yandex",
+  "a": {
+   "name": "Yandex",
+   "aliases": [
+    "Yandex Search"
+   ],
+   "judge": "race",
+   "evidence": "Yandex (Wikipedia Category:Search engine software (article titles))"
+  },
+  "b": {
+   "name": "Yandex",
+   "aliases": [
+    "Yandex Search"
+   ],
+   "judge": "npe",
+   "evidence": "Yandex (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Accoona",
+  "a": {
+   "name": "Accoona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Accoona (Wikipedia Category:Search engine software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Science.gov",
+  "a": {
+   "name": "Science.gov",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Science.gov (Wikipedia Category:Search engine software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "searchcode",
+  "a": {
+   "name": "searchcode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "searchcode_code (searx/searx/searx/engines (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MetaGer",
+  "a": {
+   "name": "MetaGer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MetaGer (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "InfoSpace",
+  "a": {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InfoSpace (Wikipedia Category:Search engine software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Blog Search",
+  "a": {
+   "name": "Google Blog Search",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Blog Search (Wikipedia Category:Blog search engines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chomp",
+  "a": {
+   "name": "Chomp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chomp (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yebol",
+  "a": {
+   "name": "Yebol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yebol (Wikipedia Category:Search engine software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Momondo",
+  "a": {
+   "name": "Momondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Momondo (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Skyscanner",
+  "a": {
+   "name": "Skyscanner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Skyscanner (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Trivago",
+  "a": {
+   "name": "Trivago",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trivago (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HotelsCombined",
+  "a": {
+   "name": "HotelsCombined",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HotelsCombined (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Archie",
+  "a": {
+   "name": "Archie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Archie (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Veronica",
+  "a": {
+   "name": "Veronica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Veronica (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yep",
+  "a": {
+   "name": "Yep",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yep (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google News",
+  "a": null,
+  "b": {
+   "name": "Google News",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "google_news (searx/searx/searx/engines (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bing Images",
+  "a": null,
+  "b": {
+   "name": "Bing Images",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bing_images (searx/searx/searx/engines (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mahalo.com",
+  "a": null,
+  "b": {
+   "name": "Mahalo.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mahalo.com (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BASE",
+  "a": null,
+  "b": {
+   "name": "BASE",
+   "aliases": [
+    "BASE (search engine)"
+   ],
+   "judge": "race",
+   "evidence": "base (searx/searx/searx/engines (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sourcegraph",
+  "a": null,
+  "b": {
+   "name": "Sourcegraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sourcegraph (Wikipedia Category:Code search engines (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Perplexity AI",
+  "a": null,
+  "b": {
+   "name": "Perplexity AI",
+   "aliases": [
+    "Perplexity"
+   ],
+   "judge": "race",
+   "evidence": "Perplexity AI (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Petal Search",
+  "a": null,
+  "b": {
+   "name": "Petal Search",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Petal Search (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zoo.com",
+  "a": null,
+  "b": {
+   "name": "Zoo.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoo.com (Wikipedia Category:Metasearch engines (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Q-go",
+  "a": null,
+  "b": {
+   "name": "Q-go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Q-go (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Leit.is",
+  "a": null,
+  "b": {
+   "name": "Leit.is",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leit.is (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wikiwix",
+  "a": null,
+  "b": {
+   "name": "Wikiwix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikiwix (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Podscope",
+  "a": null,
+  "b": {
+   "name": "Podscope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Podscope (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Musipedia",
+  "a": null,
+  "b": {
+   "name": "Musipedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Musipedia (Wikipedia Category:Music search engines (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Grub",
+  "a": null,
+  "b": {
+   "name": "Grub",
+   "aliases": [
+    "Grub (search engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Grub (search engine) (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Seeks",
+  "a": null,
+  "b": {
+   "name": "Seeks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seeks (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pubget",
+  "a": null,
+  "b": {
+   "name": "Pubget",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pubget (Wikipedia Category:Search engine software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PubSub",
+  "a": null,
+  "b": {
+   "name": "PubSub",
+   "aliases": [
+    "PubSub (website)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PubSub (website) (Wikipedia Category:Blog search engines (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,89 @@
+drafted scripts/bank/scopes/timekeeping-bug.md (LLM draft: the owner vetoes)
+
+== pipeline timekeeping-bug: scripts/bank/pipeline.py timekeeping-bug
+[timekeeping-bug] plan: running...
+[timekeeping-bug] plan: done in 11s
+[timekeeping-bug] harvest: running...
+[timekeeping-bug] harvest: done in 22s
+[timekeeping-bug] filter: running...
+  timekeeping-bug: batch-00.b: 1 kept
+  timekeeping-bug: batch-00.a: 2 kept
+[timekeeping-bug] filter: done in 17s
+[timekeeping-bug] compare: running...
+[timekeeping-bug] compare: done in 0s
+[timekeeping-bug] escalate: running...
+[timekeeping-bug] escalate: done in 4s
+[timekeeping-bug] merge: running...
+
+PIPELINE FAILED: timekeeping-bug: only 1 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+!! timekeeping-bug: its plan's sources failed at merge (timekeeping-bug: only 1 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with -); redrafting the plan once
+
+== pipeline timekeeping-bug (new plan): scripts/bank/pipeline.py timekeeping-bug --from plan --force
+[timekeeping-bug] plan: running...
+[timekeeping-bug] plan: done in 9s
+[timekeeping-bug] harvest: running...
+[timekeeping-bug] harvest: done in 13s
+[timekeeping-bug] filter: running...
+  timekeeping-bug: batch-00.b: 10 kept
+  timekeeping-bug: batch-00.a: 9 kept
+[timekeeping-bug] filter: done in 20s
+[timekeeping-bug] compare: running...
+[timekeeping-bug] compare: done in 0s
+[timekeeping-bug] escalate: running...
+[timekeeping-bug] escalate: done in 9s
+[timekeeping-bug] merge: running...
+[timekeeping-bug] merge: done in 12s
+[timekeeping-bug] aliases: running...
+[timekeeping-bug] aliases: done in 9s
+[timekeeping-bug] recall: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: ValueError: need a JSON list of about 60 objects (at least 30)
+!! timekeeping-bug: recall failed (haiku failed after 2 attempts: ValueError: need a JSON list of about 60 objects (at least 30)); rerunning once as is
+
+== pipeline timekeeping-bug (retry): scripts/bank/pipeline.py timekeeping-bug
+[timekeeping-bug] plan: done (skipped)
+[timekeeping-bug] harvest: done (skipped)
+[timekeeping-bug] filter: done (skipped)
+[timekeeping-bug] compare: done (skipped)
+[timekeeping-bug] escalate: done (skipped)
+[timekeeping-bug] merge: done (skipped)
+[timekeeping-bug] aliases: done (skipped)
+[timekeeping-bug] recall: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: ValueError: need a JSON list of about 60 objects (at least 30)
+
+== pipeline timekeeping-bug: scripts/bank/pipeline.py timekeeping-bug
+[timekeeping-bug] plan: done (skipped)
+[timekeeping-bug] harvest: done (skipped)
+[timekeeping-bug] filter: done (skipped)
+[timekeeping-bug] compare: done (skipped)
+[timekeeping-bug] escalate: done (skipped)
+[timekeeping-bug] merge: done (skipped)
+[timekeeping-bug] aliases: done (skipped)
+[timekeeping-bug] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 7/13 common and mid probe answers playable (54%); all depths 9/16 (56%); 0 Inbox-only, 7 added to the Inbox; misses: Year 10000 problem, NTP era rollover, Boeing 787 248-day bug, 1999 GPS week rollover, 2019 GPS week rollover, 2015 leap second, Excel 1900 leap year bug (design/recall/timekeeping-bug-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! timekeeping-bug: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox timekeeping-bug: scripts/bank/promote-inbox.py timekeeping-bug
+timekeeping-bug: 0 promoted
+  stays (no source names it): - Year 10,000 problem (suggested: leak)
+  stays (no source names it): - NTP era rollover (suggested: race)
+  stays (no source names it): - Boeing 787 248-day bug (suggested: leak)
+  stays (no source names it): - 1999 GPS week rollover (suggested: race)
+  stays (no source names it): - 2019 GPS week rollover (suggested: race)
+  stays (no source names it): - 2015 leap second (suggested: race)
+  stays (no source names it): - Excel 1900 leap year bug (suggested: npe)
+0 lines promoted
+
+== pipeline timekeeping-bug (from recall): scripts/bank/pipeline.py timekeeping-bug --from recall
+[timekeeping-bug] plan: done (skipped)
+[timekeeping-bug] harvest: done (skipped)
+[timekeeping-bug] filter: done (skipped)
+[timekeeping-bug] compare: done (skipped)
+[timekeeping-bug] escalate: done (skipped)
+[timekeeping-bug] merge: done (skipped)
+[timekeeping-bug] aliases: done (skipped)
+[timekeeping-bug] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: head 7/13 common and mid probe answers playable (54%); all depths 9/17 (53%); 7 Inbox-only, 1 added to the Inbox; misses: Year 10000 problem, NTP era rollover, Boeing 787 248-day bug, 1999 GPS week rollover, 2019 GPS week rollover, 2015 leap second, Excel 1900 leap year bug, 2106 problem (design/recall/timekeeping-bug-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

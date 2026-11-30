@@ -1,0 +1,60 @@
+{
+ "black-computing-pioneer": [
+  {
+   "name": "Katherine Johnson",
+   "aliases": [
+    "Katherine G. Johnson"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Mark Dean",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Dorothy Vaughan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Gerald Lawson",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Marian Croak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Ayanna Howard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Mary Jackson",
+   "aliases": [
+    "Mary W. Jackson"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Mary Jackson",
+  "Dorothy Vaughan",
+  "Mark Dean"
+ ],
+ "bitflip_candidates": [
+  "Marian Croak",
+  "Ayanna Howard",
+  "Gerald Lawson"
+ ]
+}

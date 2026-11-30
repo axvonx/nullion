@@ -1,0 +1,24 @@
+[
+ {
+  "name": "openMSX",
+  "a": null,
+  "b": {
+   "name": "openMSX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/openmsx (Repology pkgsrc_current category emulators (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mac286",
+  "a": null,
+  "b": {
+   "name": "Mac286",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mac286 (Wikipedia Category:X86 emulators (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

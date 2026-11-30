@@ -1,0 +1,39 @@
+{
+ "repology": [
+  {
+   "repo": "rosa_13",
+   "category": "Networking/Instant messaging"
+  },
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "Productivity/Networking/Instant Messenger"
+  },
+  {
+   "repo": "fdroid",
+   "category": "Messaging"
+  }
+ ],
+ "wiki": [
+  "Category:XMPP clients",
+  "Category:IRC clients",
+  "Category:IMS services",
+  "Category:VoIP protocols"
+ ],
+ "covers": {
+  "service": [
+   "Category:IMS services",
+   "repology:rosa_13/Networking/Instant messaging"
+  ],
+  "client": [
+   "Category:XMPP clients",
+   "Category:IRC clients",
+   "repology:rosa_13/Networking/Instant messaging",
+   "repology:opensuse_leap_15_6/Productivity/Networking/Instant Messenger",
+   "repology:fdroid/Messaging"
+  ],
+  "protocol": [
+   "Category:XMPP clients",
+   "Category:VoIP protocols"
+  ]
+ }
+}

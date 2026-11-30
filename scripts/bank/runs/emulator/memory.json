@@ -1,0 +1,548 @@
+{
+ "subkinds": [
+  {
+   "name": "arcade and multi-system emulators",
+   "answers": [
+    {
+     "name": "MAME",
+     "aliases": [
+      "M.A.M.E.",
+      "Multiple Arcade Machine Emulator",
+      "mame"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FinalBurn Neo",
+     "aliases": [
+      "FBNeo",
+      "FBA",
+      "Final Burn Neo",
+      "Final Burn Alpha"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mednafen",
+     "aliases": [
+      "Mednafen Emulator"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game emulators",
+     "why": "broad emulator category covering arcade and multi-system projects"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame",
+     "why": "MAME core driver tree"
+    }
+   ]
+  },
+  {
+   "name": "home-computer emulators",
+   "answers": [
+    {
+     "name": "DOSBox",
+     "aliases": [
+      "DOSBox Emulator",
+      "DosBox",
+      "dosbox"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "UAE",
+     "aliases": [
+      "Unix Amiga Emulator",
+      "UAE Amiga emulator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Basilisk II",
+     "aliases": [
+      "Basilisk 2",
+      "Basilisk ii",
+      "Basilisk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VICE",
+     "aliases": [
+      "Versatile Commodore Emulator",
+      "WinVICE"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hatari",
+     "aliases": [
+      "Hatari Atari ST",
+      "Atari ST emulator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fuse",
+     "aliases": [
+      "Free Unix Spectrum Emulator",
+      "Fuse ZX Spectrum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WinUAE",
+     "aliases": [
+      "Windows UAE",
+      "WinUAE Amiga"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SheepShaver",
+     "aliases": [
+      "Sheep Shaver",
+      "SheepShaver Mac"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PCem",
+     "aliases": [
+      "PCEM",
+      "pcem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "86Box",
+     "aliases": [
+      "86box",
+      "86 Box"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atari++",
+     "aliases": [
+      "Atari plus plus",
+      "Atari++ emulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Previous",
+     "aliases": [
+      "Previous NeXT emulator",
+      "Previous NeXT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ARAnyM",
+     "aliases": [
+      "ARAnyM Atari"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mini vMac",
+     "aliases": [
+      "mini vMac",
+      "Mini vMac Macintosh"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RPCEmu",
+     "aliases": [
+      "RPC Emu",
+      "RPCEmu Acorn"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frodo",
+     "aliases": [
+      "Frodo C64",
+      "Frodo Commodore 64"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS emulators",
+     "why": "DOS and PC-compatible emulators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amiga emulators",
+     "why": "Amiga home-computer emulators"
+    }
+   ]
+  },
+  {
+   "name": "console emulators",
+   "answers": [
+    {
+     "name": "Dolphin",
+     "aliases": [
+      "Dolphin GameCube emulator",
+      "Dolphin Wii emulator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "bsnes",
+     "aliases": [
+      "bsnes SNES",
+      "bsnes emulator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PCSX2",
+     "aliases": [
+      "PlayStation 2 emulator",
+      "PS2 emulator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mupen64Plus",
+     "aliases": [
+      "Mupen 64 Plus",
+      "Mupen64+"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Snes9x",
+     "aliases": [
+      "SNES9x",
+      "Snes 9x"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PPSSPP",
+     "aliases": [
+      "PlayStation Portable emulator",
+      "PSP emulator PPSSPP"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ZSNES",
+     "aliases": [
+      "ZSnes",
+      "ZSNES SNES"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Project64",
+     "aliases": [
+      "Project 64",
+      "Project64 N64"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ePSXe",
+     "aliases": [
+      "epsxe",
+      "ePSXe PlayStation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Visual Boy Advance",
+     "aliases": [
+      "VisualBoyAdvance",
+      "VBA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Stella",
+     "aliases": [
+      "Atari 2600 emulator",
+      "Stella Atari"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cemu",
+     "aliases": [
+      "Cemu Wii U",
+      "Wii U emulator Cemu"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RPCS3",
+     "aliases": [
+      "PS3 emulator RPCS3",
+      "PlayStation 3 emulator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Citra",
+     "aliases": [
+      "Citra 3DS",
+      "3DS emulator Citra"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Yuzu",
+     "aliases": [
+      "Yuzu Switch emulator",
+      "Yuzu Nintendo Switch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ryujinx",
+     "aliases": [
+      "Ryujinx Switch emulator",
+      "Ryujinx Nintendo Switch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ares",
+     "aliases": [
+      "Ares emulator",
+      "higan"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nestopia",
+     "aliases": [
+      "Nestopia NES"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xenia",
+     "aliases": [
+      "Xenia Xbox 360"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xemu",
+     "aliases": [
+      "Xemu Xbox"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gens",
+     "aliases": [
+      "Gens Mega Drive",
+      "Gens Genesis"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kega Fusion",
+     "aliases": [
+      "Kega",
+      "Kega Fusion Genesis"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "melonDS",
+     "aliases": [
+      "melonds",
+      "melon DS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DeSmuME",
+     "aliases": [
+      "Desmume",
+      "DeSmume DS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FCEUX",
+     "aliases": [
+      "FCE Ultra",
+      "FCEUX NES"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mesen",
+     "aliases": [
+      "Mesen NES"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cxbx-Reloaded",
+     "aliases": [
+      "Cxbx",
+      "Cxbx Reloaded"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vita3K",
+     "aliases": [
+      "Vita 3K",
+      "PS Vita emulator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yabause",
+     "aliases": [
+      "Yabause Saturn",
+      "Sega Saturn emulator Yabause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PCSX",
+     "aliases": [
+      "PCSX emulator",
+      "PCSX PlayStation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gambatte",
+     "aliases": [
+      "Gambatte Game Boy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mupen64",
+     "aliases": [
+      "Mupen 64",
+      "Mupen64 emulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UltraHLE",
+     "aliases": [
+      "Ultra HLE",
+      "UltraHLE N64"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nesticle",
+     "aliases": [
+      "NESticle",
+      "Nesticle NES"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free video game console emulators",
+     "why": "free and open-source console emulators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Proprietary video game console emulators",
+     "why": "commercial and closed-source console emulators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:PlayStation (console) emulators",
+     "why": "PlayStation family emulators"
+    }
+   ]
+  },
+  {
+   "name": "full-system and mainframe emulators",
+   "answers": [
+    {
+     "name": "QEMU",
+     "aliases": [
+      "Quick Emulator",
+      "qemu"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Hercules",
+     "aliases": [
+      "Hercules mainframe emulator",
+      "Hercules S/390"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SIMH",
+     "aliases": [
+      "Simh",
+      "SIMH PDP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PearPC",
+     "aliases": [
+      "Pear PC",
+      "PearPC PowerPC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bochs",
+     "aliases": [
+      "Bochs x86",
+      "Bochs IA-32"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dynamips",
+     "aliases": [
+      "Dynamips Cisco",
+      "Cisco router emulator Dynamips"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:X86 emulators",
+     "why": "x86 full-system emulators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix emulators",
+     "why": "Unix-hosted system and mainframe emulators"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "instant-messenger": [
+  {
+   "name": "Gadu-Gadu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish IM service; real, scope example"
+  },
+  {
+   "name": "Message Session Relay Protocol",
+   "aliases": [
+    "MSRP"
+   ],
+   "judge": "race",
+   "why": "Session-based IM transport protocol (RFC 4975)"
+  },
+  {
+   "name": "OMA Instant Messaging and Presence Service",
+   "aliases": [
+    "IMPS"
+   ],
+   "judge": "race",
+   "why": "Mobile IM and presence standard"
+  },
+  {
+   "name": "CenterIM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Console multi-network IM client; unverified"
+  },
+  {
+   "name": "ICQ",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Scope example; classic IM network"
+  }
+ ]
+}

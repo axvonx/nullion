@@ -1,0 +1,102 @@
+{
+ "DAYS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Excel built-in date function; the POI source line 'Days' confirms it. Specialist 'race' is too deep for a date function many users know; 'npe' fits better."
+ },
+ "IFERROR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in Excel, Calc and Sheets function; certain it exists though no batch line names it. Commonly used, so npe fits."
+ },
+ "MAP": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in Excel dynamic-array/LAMBDA helper function (2022+); the batch line 'Harmonic map' does not name it, so the membership rests on knowledge. Heisenbug is too deep; leak fits better."
+ },
+ "POISSON": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in statistical function in Excel and Calc; POI source line 'Poisson' supports it. POISSON.DIST is the same function's newer name, which the scope accepts. Domain-specialist tier is plausible."
+ },
+ "TODAY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in function in all three apps; POI source line 'Today' confirms it. Very common, so off-by-one fits."
+ },
+ "DVARP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in Excel and Calc database function; POI source line 'DVarp' confirms it. Database functions sit at heisenbug per the examples."
+ },
+ "UNIQUE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in Sheets and Excel dynamic-array function, certain to exist though no batch line names it. Scope groups it with FILTER and SEQUENCE, which are leak examples, so leak fits better than npe."
+ },
+ "INTERCEPT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in regression function in Excel and Calc; POI source line 'Intercept' confirms it. Domain-specialist tier is plausible."
+ },
+ "DMAX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in database function; POI source line 'DMax' confirms it. Heisenbug matches the database examples."
+ },
+ "CONCATENATE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in text function in Excel, Calc and Sheets; certain it exists though no batch line names it. Very common, so off-by-one fits."
+ },
+ "DCOUNT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in database function; POI source line 'DCount' confirms it. Heisenbug matches the database examples."
+ },
+ "REGEXREPLACE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in Google Sheets function, certain it exists though no batch line names it. Regex users are specialists, so race is plausible."
+ },
+ "IF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in logical function; POI source line 'IfFunc' supports it. Very common, so off-by-one fits."
+ },
+ "DMIN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in database function; POI source line 'DMin' confirms it. Heisenbug matches the database examples."
+ },
+ "IMPORTRANGE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in Google Sheets function, listed as a leak example in the scope; certain it exists though no batch line names it. Memory leak fits."
+ },
+ "ROWS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in reference function; POI source line 'Rows' confirms it. It is simple and widely known, closer to off-by-one (like COUNTA) than leak."
+ },
+ "PMT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in financial function in Excel and Calc; certain it exists though no batch line names it. Widely known finance function, so npe fits."
+ },
+ "FLOOR.MATH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in Excel and Calc math function; POI source line 'FloorMath' confirms it. FLOORMATH is a punctuation variant listed as an alias. Obscure enough for heisenbug."
+ },
+ "REPT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in text function in all three apps; POI source line 'Rept' confirms it. Moderately known, so npe fits."
+ },
+ "STDEV.S": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in Excel and Sheets statistics function, certain it exists though no batch line names it. The name is widely used by spreadsheet users, so npe fits better than race."
+ }
+}

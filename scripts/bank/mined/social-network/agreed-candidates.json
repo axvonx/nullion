@@ -1,0 +1,574 @@
+{
+ "social-network": [
+  {
+   "name": "Facebook",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Badoo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BeReal",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Odnoklassniki",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "VK",
+   "aliases": [
+    "VKontakte",
+    "VK (service)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Viadeo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XING",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Plaxo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ryze",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dodgeball",
+   "aliases": [
+    "Dodgeball (service)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Brightkite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Loopt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gowalla",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ResearchGate",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Academia.edu",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Yubo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Threads",
+   "aliases": [
+    "Threads (social network)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Clubhouse",
+   "aliases": [
+    "Clubhouse (app)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hornet",
+   "aliases": [
+    "Hornet (app)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Spaces",
+   "aliases": [
+    "Spaces (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eva",
+   "aliases": [
+    "Eva (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hive Social",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dopplr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Doximity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mobli",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Myartspace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NSosyal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Naymz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lego Life",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Koo",
+   "aliases": [
+    "Koo (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Roposo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ShareChat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xiaohongshu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shapr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Twine",
+   "aliases": [
+    "Twine (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WhosHere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whrrl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wall.fm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zorpia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vero",
+   "aliases": [
+    "Vero (app)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Misskey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lapse",
+   "aliases": [
+    "Lapse (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plazes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GyPSii",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GuySpy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bondee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jiepang",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Front Porch Forum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Facebook",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "X",
+   "aliases": [
+    "Twitter"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LinkedIn",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Weibo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bebo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hi5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google+",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mastodon",
+   "aliases": [
+    "Mastodon (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bluesky",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Viadeo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Plaxo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ryze",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flickr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vine",
+   "aliases": [
+    "Vine (service)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Last.fm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LunarStorm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SixDegrees",
+   "aliases": [
+    "SixDegrees.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hyves",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ameba",
+   "aliases": [
+    "Ameba (website)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloob",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diaspora",
+   "aliases": [
+    "Diaspora (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Friendica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ello",
+   "aliases": [
+    "Ello (social network)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gab",
+   "aliases": [
+    "Gab (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Truth Social",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Parler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Threads",
+   "aliases": [
+    "Threads (social network)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xiaohongshu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Imeem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jaiku",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pownce",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multiply",
+   "aliases": [
+    "Multiply (website)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xanga",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Netlog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Nettby",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonico.com",
+   "aliases": [
+    "Sonico"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zorpia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gaia Online",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clubhouse",
+   "aliases": [
+    "Clubhouse (app)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mobli",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pheed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eons.com",
+   "aliases": [
+    "Eons"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sevenload",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goodreads",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Academia.edu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ResearchGate",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hive Social",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Koo",
+   "aliases": [
+    "Koo (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Badoo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Peach",
+   "aliases": [
+    "Peach (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wretch",
+   "aliases": [
+    "Wretch (website)"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

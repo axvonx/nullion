@@ -1,0 +1,125 @@
+[
+ {
+  "name": "Hike Messenger",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Skype",
+  "aliases": [
+   "Skype Messenger"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Gajim",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OMA Instant Messaging and Presence Service",
+  "aliases": [
+   "IMPS"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Session",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Conversations",
+  "aliases": [
+   "Conversations (software)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Tango",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AIM",
+  "aliases": [
+   "AOL Instant Messenger",
+   "AOL IM"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "IRC",
+  "aliases": [
+   "Internet Relay Chat"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SILC",
+  "aliases": [
+   "Secure Internet Live Conferencing"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zephyr",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kadu",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SIMPLE",
+  "aliases": [
+   "SIP for Instant Messaging and Presence Leveraging Extensions"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Viber",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Kik",
+  "aliases": [
+   "Kik Messenger"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "BlackBerry Messenger",
+  "aliases": [
+   "BBM"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IBM Sametime",
+  "aliases": [
+   "Sametime"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Miranda NG",
+  "aliases": [
+   "Miranda IM"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Gadu-Gadu",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Xabber",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

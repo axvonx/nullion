@@ -1,0 +1,38 @@
+{
+ "bitflip": {
+  "name": "Erwise",
+  "why": "A 1992 Helsinki University of Technology hypertext browser that few people have heard of, yet it is a verifiable early graphical Web browser."
+ },
+ "womm": [
+  {
+   "name": "Lynx",
+   "why": "The text-mode browser that show-offs cite as proof they live in the terminal, a long-running cult classic of the early Web."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "ViolaWWW",
+    "why": "An early X Window hypertext browser from 1992 with a small but documented following, more known than Erwise."
+   },
+   {
+    "name": "MidasWWW",
+    "why": "A 1992 SLAC browser built on the Midas toolkit, real and documented but almost never named."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Eww",
+    "why": "Emacs Web Wowser, an in-joke name that Emacs users reach for to sound clever, though it is less famous than Lynx."
+   },
+   {
+    "name": "w3m",
+    "why": "A respected terminal browser, but it lacks the cult status and retold-story appeal of Lynx."
+   },
+   {
+    "name": "Dillo",
+    "why": "A tiny independent-engine browser that is admired by minimalists but rarely a clever-sounding reach."
+   }
+  ]
+ }
+}

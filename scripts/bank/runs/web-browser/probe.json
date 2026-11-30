@@ -1,0 +1,433 @@
+[
+ {
+  "name": "Chrome",
+  "aliases": [
+   "Google Chrome"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Firefox",
+  "aliases": [
+   "Mozilla Firefox"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Safari",
+  "aliases": [
+   "Apple Safari"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Edge",
+  "aliases": [
+   "Microsoft Edge",
+   "MS Edge"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Internet Explorer",
+  "aliases": [
+   "MSIE",
+   "Microsoft Internet Explorer"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Netscape Navigator",
+  "aliases": [
+   "Netscape",
+   "Netscape Communicator"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Mosaic",
+  "aliases": [
+   "NCSA Mosaic",
+   "Mosaic browser"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Opera",
+  "aliases": [
+   "Opera Browser"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Chromium",
+  "aliases": [
+   "Chromium Browser"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Vivaldi",
+  "aliases": [
+   "Vivaldi Browser"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Yandex Browser",
+  "aliases": [
+   "Yandex"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "common"
+ },
+ {
+  "name": "GNOME Web",
+  "aliases": [
+   "Epiphany"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Camino",
+  "aliases": [
+   "Camino Browser"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Galeon",
+  "aliases": [
+   "Galeon Browser"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Flock",
+  "aliases": [
+   "Flock Browser"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "WorldWideWeb",
+  "aliases": [
+   "WWW browser",
+   "Nexus"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Cyberdog",
+  "aliases": [
+   "Cyberdog browser"
+  ],
+  "sub_kind": "graphical desktop browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Lynx",
+  "aliases": [
+   "Lynx browser"
+  ],
+  "sub_kind": "text-mode browsers",
+  "depth": "common"
+ },
+ {
+  "name": "w3m",
+  "aliases": [
+   "w3m browser",
+   "W3M"
+  ],
+  "sub_kind": "text-mode browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "ELinks",
+  "aliases": [
+   "Elinks"
+  ],
+  "sub_kind": "text-mode browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Links",
+  "aliases": [
+   "Links browser"
+  ],
+  "sub_kind": "text-mode browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Edbrowse",
+  "aliases": [
+   "ed browser"
+  ],
+  "sub_kind": "text-mode browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Netrik",
+  "aliases": [
+   "netrik browser"
+  ],
+  "sub_kind": "text-mode browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Opera Mini",
+  "aliases": [
+   "Opera Mini browser"
+  ],
+  "sub_kind": "mobile browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Samsung Internet",
+  "aliases": [
+   "Samsung Browser"
+  ],
+  "sub_kind": "mobile browsers",
+  "depth": "common"
+ },
+ {
+  "name": "UC Browser",
+  "aliases": [
+   "UCWeb"
+  ],
+  "sub_kind": "mobile browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Dolphin",
+  "aliases": [
+   "Dolphin Browser"
+  ],
+  "sub_kind": "mobile browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Silk",
+  "aliases": [
+   "Amazon Silk"
+  ],
+  "sub_kind": "mobile browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Puffin",
+  "aliases": [
+   "Puffin Browser"
+  ],
+  "sub_kind": "mobile browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Skyfire",
+  "aliases": [
+   "Skyfire Browser"
+  ],
+  "sub_kind": "mobile browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Tor Browser",
+  "aliases": [
+   "Tor Browser Bundle"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Brave",
+  "aliases": [
+   "Brave Browser"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "common"
+ },
+ {
+  "name": "LibreWolf",
+  "aliases": [
+   "Librewolf browser"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Waterfox",
+  "aliases": [
+   "Waterfox Browser"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Pale Moon",
+  "aliases": [
+   "Palemoon"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Mullvad Browser",
+  "aliases": [
+   "Mullvad"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "DuckDuckGo Browser",
+  "aliases": [
+   "DuckDuckGo"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "SeaMonkey",
+  "aliases": [
+   "Sea Monkey"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Iceweasel",
+  "aliases": [
+   "Debian Iceweasel"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "IceCat",
+  "aliases": [
+   "GNU IceCat"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Ungoogled Chromium",
+  "aliases": [
+   "Ungoogled-Chromium"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Iridium",
+  "aliases": [
+   "Iridium Browser"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Epic Privacy Browser",
+  "aliases": [
+   "Epic Browser"
+  ],
+  "sub_kind": "privacy and forked browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Konqueror",
+  "aliases": [
+   "KDE Konqueror"
+  ],
+  "sub_kind": "independent-engine browsers",
+  "depth": "common"
+ },
+ {
+  "name": "Ladybird",
+  "aliases": [
+   "Ladybird Browser"
+  ],
+  "sub_kind": "independent-engine browsers",
+  "depth": "mid"
+ },
+ {
+  "name": "Dillo",
+  "aliases": [
+   "Dillo Browser"
+  ],
+  "sub_kind": "independent-engine browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "NetSurf",
+  "aliases": [
+   "Net Surf"
+  ],
+  "sub_kind": "independent-engine browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Amaya",
+  "aliases": [
+   "W3C Amaya"
+  ],
+  "sub_kind": "independent-engine browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "ViolaWWW",
+  "aliases": [
+   "Viola",
+   "Viola browser"
+  ],
+  "sub_kind": "early hypertext browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Cello",
+  "aliases": [
+   "Cello browser"
+  ],
+  "sub_kind": "early hypertext browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Erwise",
+  "aliases": [
+   "Erwise browser"
+  ],
+  "sub_kind": "early hypertext browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "MidasWWW",
+  "aliases": [
+   "Midas WWW"
+  ],
+  "sub_kind": "early hypertext browsers",
+  "depth": "deep"
+ },
+ {
+  "name": "Arena",
+  "aliases": [
+   "W3C Arena"
+  ],
+  "sub_kind": "early hypertext browsers",
+  "depth": "deep"
+ }
+]

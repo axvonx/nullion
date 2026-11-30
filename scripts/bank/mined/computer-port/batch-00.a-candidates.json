@@ -1,0 +1,522 @@
+{
+ "computer-port": [
+  {
+   "name": "HDMI",
+   "aliases": [
+    "hdmi connector"
+   ],
+   "judge": "off-by-one",
+   "evidence": "HDMI (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "VGA",
+   "aliases": [
+    "VGA connector",
+    "Video Graphics Array"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mini-VGA (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "USB",
+   "aliases": [
+    "usb port",
+    "usb connector"
+   ],
+   "judge": "off-by-one",
+   "evidence": "USB (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "USB Type-C",
+   "aliases": [
+    "usb type-c connector",
+    "type-c connector"
+   ],
+   "judge": "npe",
+   "evidence": "3  usb type-c connector (kernel (head nouns: port, connector, jack))"
+  },
+  {
+   "name": "PS/2",
+   "aliases": [
+    "PS/2 port"
+   ],
+   "judge": "off-by-one",
+   "evidence": "PS/2 port (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "DisplayPort",
+   "aliases": [
+    "display port"
+   ],
+   "judge": "npe",
+   "evidence": "DisplayPort (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Mini DisplayPort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mini DisplayPort (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "DVI",
+   "aliases": [
+    "Digital Visual Interface",
+    "dvi connector"
+   ],
+   "judge": "leak",
+   "evidence": "Digital Visual Interface (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Mini-DVI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mini-DVI (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Mini-VGA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mini-VGA (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "S-Video",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "S-Video (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "SCART",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SCART (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "RCA",
+   "aliases": [
+    "RCA connector"
+   ],
+   "judge": "npe",
+   "evidence": "RCA connector (Wikipedia Category:Audiovisual connectors (article titles))"
+  },
+  {
+   "name": "Phone connector (audio)",
+   "aliases": [
+    "headphone jack",
+    "audio jack"
+   ],
+   "judge": "race",
+   "evidence": "Phone connector (audio) (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "TOSLINK",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TOSLINK (Wikipedia Category:Audiovisual connectors (article titles))"
+  },
+  {
+   "name": "XLR",
+   "aliases": [
+    "XLR connector"
+   ],
+   "judge": "race",
+   "evidence": "XLR connector (Wikipedia Category:Audiovisual connectors (article titles))"
+  },
+  {
+   "name": "D-subminiature",
+   "aliases": [
+    "D-subminiature military",
+    "D-subminiature (professional audio)"
+   ],
+   "judge": "npe",
+   "evidence": "D-subminiature (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "DB13W3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DB13W3 (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "serial port",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Serial port (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "parallel port",
+   "aliases": [
+    "printer port",
+    "pc parallel port"
+   ],
+   "judge": "leak",
+   "evidence": "Parallel port (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "game port",
+   "aliases": [
+    "joystick port",
+    "Atari joystick port"
+   ],
+   "judge": "leak",
+   "evidence": "Atari joystick port (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Mini-DIN connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mini-DIN connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "DIN connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DIN connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "DIN 41612",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIN 41612 (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "MIDI",
+   "aliases": [
+    "midi port"
+   ],
+   "judge": "race",
+   "evidence": "9  midi port (kernel (head nouns: port, connector, jack))"
+  },
+  {
+   "name": "Molex connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Molex connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "SATA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SATA (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "SATA Express",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SATA Express (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "U.2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "U.2 (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "SCSI connector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SCSI connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Very-high-density cable interconnect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Very-high-density cable interconnect (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Attachment Unit Interface",
+   "aliases": [
+    "Apple Attachment Unit Interface"
+   ],
+   "judge": "npe",
+   "evidence": "Apple Attachment Unit Interface (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "BNC connector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BNC connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "F connector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "F connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "N connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "N connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "SMA connector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SMA connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "TNC connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TNC connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "MCX connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MCX connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "MMCX connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MMCX connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "SMB connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SMB connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "SHV connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHV connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "MHV connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MHV connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "LEMO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LEMO (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "Hirose U.FL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hirose U.FL (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "EAD socket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EAD socket (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Belling-Lee connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Belling-Lee connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "FireWire",
+   "aliases": [
+    "firewire port"
+   ],
+   "judge": "leak",
+   "evidence": "FireWire (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Edge connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Edge connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Registered jack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Registered jack (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Modular connector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Modular connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Speakon connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Speakon connector (Wikipedia Category:Audiovisual connectors (article titles))"
+  },
+  {
+   "name": "Banana connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Banana connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "Euroblock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Euroblock (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "EtherCON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EtherCON (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Berg connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Berg connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Amiga video connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amiga video connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Apple Display Connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Display Connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "D-Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "D-Terminal (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "XJACK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XJACK (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Micro ribbon connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micro ribbon connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "HDI-45 connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HDI-45 connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "MICTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MICTOR (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "DMS-59",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DMS-59 (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Nokia Pop-Port",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia Pop-Port (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "UEXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UEXT (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "Pmod Interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pmod Interface (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "CXP (connector)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CXP (connector) (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "Concentric twinax connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Concentric twinax connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "Data link connector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Data link connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "Multimedia extension connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Multimedia extension connector (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "JST connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JST connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "HDCI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HDCI (Wikipedia Category:Computer connectors (article titles))"
+  },
+  {
+   "name": "Coaxial power connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Coaxial power connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "Planar Crown connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Planar Crown connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "EEG DIN connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EEG DIN connector (Wikipedia Category:Electrical connectors (article titles))"
+  },
+  {
+   "name": "UHF connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Miniature UHF connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "Microdot connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microdot connector (Wikipedia Category:RF connectors (article titles))"
+  },
+  {
+   "name": "C connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C connector (Wikipedia Category:RF connectors (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Registered jack",
+  "Attachment Unit Interface",
+  "Very-high-density cable interconnect"
+ ],
+ "bitflip_candidates": [
+  "Concentric twinax connector",
+  "Micro ribbon connector",
+  "Nokia Pop-Port"
+ ]
+}

@@ -1,0 +1,455 @@
+[
+ {
+  "name": "XBMC",
+  "a": {
+   "name": "XBMC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GNOME Videos",
+  "a": {
+   "name": "GNOME Videos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GNOME Videos (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Audion",
+  "a": {
+   "name": "Audion",
+   "aliases": [
+    "Audion (software)"
+   ],
+   "judge": "race",
+   "evidence": "Audion (software) (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ecoute",
+  "a": {
+   "name": "Ecoute",
+   "aliases": [
+    "Ecoute (application)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ecoute (application) (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RealJukebox",
+  "a": {
+   "name": "RealJukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RealJukebox (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SoundJam MP",
+  "a": {
+   "name": "SoundJam MP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoundJam MP (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stremio",
+  "a": {
+   "name": "Stremio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "media-video/stremio (Repology liguros_develop category media-video (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Viewpoint Media Player",
+  "a": {
+   "name": "Viewpoint Media Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Viewpoint Media Player (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WinPlay3",
+  "a": {
+   "name": "WinPlay3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WinPlay3 (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XMMS",
+  "a": {
+   "name": "XMMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XMMS (Wikipedia Category:Media players (article titles))"
+  },
+  "b": {
+   "name": "XMMS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "XMMS (Wikipedia Category:Media players (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yahoo Music Jukebox",
+  "a": {
+   "name": "Yahoo Music Jukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yahoo Music Jukebox (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Core Pocket Media Player",
+  "a": {
+   "name": "The Core Pocket Media Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Core Pocket Media Player (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xbox Media Player",
+  "a": {
+   "name": "Xbox Media Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xbox Media Player (Wikipedia Category:Media players (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amberol",
+  "a": {
+   "name": "Amberol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/amberol (Repology liguros_stable category media-sound (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aqualung",
+  "a": {
+   "name": "Aqualung",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/aqualung (Repology liguros_stable category media-sound (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "g4music",
+  "a": {
+   "name": "g4music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "g4music (Repology mageia_cauldron category Sound/Players (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "goobox",
+  "a": {
+   "name": "goobox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "goobox (Repology mageia_cauldron category Sound/Players (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gogglesmm",
+  "a": {
+   "name": "gogglesmm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/gogglesmm (Repology liguros_stable category media-sound (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lxmusic",
+  "a": {
+   "name": "lxmusic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/lxmusic (Repology liguros_stable category media-sound (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nuclear",
+  "a": {
+   "name": "Nuclear",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/nuclear-bin (Repology liguros_stable category media-sound (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "xmms2",
+  "a": {
+   "name": "xmms2",
+   "aliases": [
+    "XMMS2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "media-sound/xmms2 (Repology liguros_stable category media-sound (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Timidity++",
+  "a": {
+   "name": "Timidity++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/timidity++ (Repology liguros_stable category media-sound (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mp3blaster",
+  "a": {
+   "name": "mp3blaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-sound/mp3blaster (Repology liguros_stable category media-sound (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Auxio",
+  "a": {
+   "name": "Auxio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Auxio (Repology fdroid category Local Media Player (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vanilla Music",
+  "a": {
+   "name": "Vanilla Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vanilla Music (Repology fdroid category Local Media Player (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phonograph Plus",
+  "a": {
+   "name": "Phonograph Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phonograph Plus (Repology fdroid category Local Media Player (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Retro Music",
+  "a": {
+   "name": "Retro Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Retro Music (Repology fdroid category Local Media Player (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phiola",
+  "a": {
+   "name": "Phiola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phiola (Repology fdroid category Local Media Player (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gramophone",
+  "a": {
+   "name": "Gramophone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gramophone (Repology fdroid category Local Media Player (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Void Player",
+  "a": {
+   "name": "Void Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Void Player (Repology fdroid category Local Media Player (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Symphony",
+  "a": {
+   "name": "Symphony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symphony (Repology fdroid category Local Media Player (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Odyssey Music Player",
+  "a": {
+   "name": "Odyssey Music Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odyssey Music Player (Repology fdroid category Local Media Player (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Clapper",
+  "a": {
+   "name": "Clapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-video/clapper (Repology liguros_develop category media-video (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MPC-Qt",
+  "a": {
+   "name": "MPC-Qt",
+   "aliases": [
+    "mpc-qt"
+   ],
+   "judge": "race",
+   "evidence": "media-video/mpc-qt (Repology liguros_develop category media-video (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bino",
+  "a": {
+   "name": "Bino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "media-video/bino (Repology liguros_develop category media-video (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kawaii-player",
+  "a": {
+   "name": "kawaii-player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kawaii-player (Repology opensuse_leap_15_5 category Productivity/Multimedia/Video/Players (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "deepin-movie",
+  "a": {
+   "name": "deepin-movie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "deepin-movie (Repology opensuse_leap_15_5 category Productivity/Multimedia/Video/Players (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "epymc",
+  "a": {
+   "name": "epymc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "epymc (Repology opensuse_leap_15_5 category Productivity/Multimedia/Video/Players (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "xplayer",
+  "a": {
+   "name": "xplayer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xplayer (Repology opensuse_leap_15_5 category Productivity/Multimedia/Video/Players (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XBMC4Xbox",
+  "a": null,
+  "b": {
+   "name": "XBMC4Xbox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "XBMC4Xbox (Wikipedia Category:Media players (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

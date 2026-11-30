@@ -1,0 +1,277 @@
+{
+ "removable-storage": [
+  {
+   "name": "Compact disc",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CD-ROM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CD-R",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CD-RW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CD-i",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CD Video",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Video CD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Super Audio CD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mini CD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Photo CD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Picture CD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super Video CD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Video Single Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CD+G",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Enhanced CD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Double-density compact disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Extended Resolution Compact Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ultra Density Optical",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Holographic Versatile Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Forward Versatile Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phase-change Dual",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "China Blue High-definition Disc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stacked Volumetric Optical Disc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DVD",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DVD-RAM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DVD-Audio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DVD-R DL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DVD+R DL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HD DVD",
+   "aliases": [
+    "High-Definition Versatile Disc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ultra HD Blu-ray",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Blu-ray",
+   "aliases": [
+    "Blu-ray Disc"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LaserDisc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DiscoVision",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GD-ROM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "M-DISC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MD Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hi-MD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Universal Media Disc",
+   "aliases": [
+    "UMD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DualDisc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EcoDisc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flexplay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DataPlay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Archival Disc",
+   "aliases": [
+    "Optical Disc Archive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Professional Disc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VideoNow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Floppy disk",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Floptical",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SuperDisk",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bernoulli Box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sony HiFD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PocketZip",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple FileWare",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Video Floppy",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

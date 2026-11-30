@@ -1,0 +1,106 @@
+[
+ {
+  "name": "DAYS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IFERROR",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MAP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "POISSON",
+  "aliases": [
+   "POISSON.DIST"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "TODAY",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "DVARP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "UNIQUE",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "INTERCEPT",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DMAX",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CONCATENATE",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "DCOUNT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "REGEXREPLACE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IF",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "DMIN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IMPORTRANGE",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ROWS",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PMT",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "FLOOR.MATH",
+  "aliases": [
+   "FLOORMATH"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "REPT",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "STDEV.S",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

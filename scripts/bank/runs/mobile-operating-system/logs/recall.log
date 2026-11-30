@@ -1,0 +1,30 @@
+--- haiku call, 70s, exit 0, prompt 8320 chars, stdout 6227 chars
+x-based"}]}, {"name": "Web-runtime systems", "answers": [{"name": "Firefox OS", "aliases": ["FirefoxOS", "Boot to Gecko"], "depth": "npe"}, {"name": "KaiOS", "aliases": ["Kai OS"], "depth": "npe"}, {"name": "webOS", "aliases": ["WebOS", "HP webOS"], "depth": "npe"}, {"name": "LuneOS", "aliases": ["Lune OS", "LuneOS Linux"], "depth": "deep"}, {"name": "Open webOS", "aliases": ["OpenWebOS", "Open webOS Project"], "depth": "deep"}], "sources": [{"kind": "local", "ref": "refs/wikipedia-lists/List_of_operating_systems.json", "why": "Enumerates named operating systems including web-runtime phone systems"}, {"kind": "wiki", "ref": "Category:Mobile operating systems", "why": "General mobile OS members"}]}, {"name": "Other vendor systems", "answers": [{"name": "HarmonyOS", "aliases": ["Huawei HarmonyOS", "Harmony OS"], "depth": "npe"}, {"name": "Bada", "aliases": ["Samsung Bada", "Bada OS"], "depth": "mid"}, {"name": "Fire OS", "aliases": ["FireOS", "Amazon Fire OS"], "depth": "mid"}, {"name": "Fuchsia", "aliases": ["Google Fuchsia", "Fuchsia OS"], "depth": "deep"}, {"name": "BREW", "aliases": ["Qualcomm BREW", "Binary Runtime for Wireless"], "depth": "deep"}, {"name": "YunOS", "aliases": ["Yun OS", "AliOS"], "depth": "deep"}], "sources": [{"kind": "wiki", "ref": "Category:Mobile operating systems", "why": "Vendor-specific mobile OS members"}, {"kind": "local", "ref": "refs/wikipedia-lists/List_of_operating_systems.json", "why": "Enumerates named operating systems across vendors"}]}]}
+stderr: usage: 4985 in, 17335 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py mobile-operating-system  [0s, exit 0]
+mobile-operating-system: 14 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 10s, exit 0, prompt 3160 chars, stdout 2011 chars
+ame": "OpenZaurus", "tier": "heisenbug", "why": "A Linux distribution for Sharp Zaurus PDAs."},
+{"guess": "Windows Embedded Handheld", "member": true, "name": "Windows Embedded Handheld", "tier": "heisenbug", "why": "Microsoft's Windows CE-based OS for handheld devices, a Windows Mobile relative."},
+{"guess": "Plasma Mobile", "member": true, "name": "Plasma Mobile", "tier": "race", "why": "KDE's Linux-based mobile phone operating environment."},
+{"guess": "postmarketOS", "member": true, "name": "postmarketOS", "tier": "heisenbug", "why": "A Linux distribution that runs on many smartphones."},
+{"guess": "Droidian", "member": true, "name": "Droidian", "tier": "heisenbug", "why": "A Debian-based Linux OS for Android phones."},
+{"guess": "Nemo Mobile", "member": true, "name": "Nemo Mobile", "tier": "heisenbug", "why": "A Mer-based mobile OS community successor to Jolla's phone OS."},
+{"guess": "LiMo", "member": true, "name": "LiMo", "tier": "heisenbug", "why": "The LiMo Foundation's Linux-based mobile phone platform."},
+{"guess": "Open webOS", "member": true, "name": "Open webOS", "tier": "race", "why": "The community-maintained successor to HP/LG's webOS phone OS."},
+{"guess": "Fuchsia", "member": false, "name": "Fuchsia", "tier": "", "why": "Google's general-purpose OS, not a phone, PDA or tablet OS in its usual use."},
+{"guess": "BREW", "member": false, "name": "BREW", "tier": "", "why": "Qualcomm's application platform and runtime, which is out of scope as an app platform."}]
+stderr: usage: 2739 in, 2084 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py mobile-operating-system  [0s, exit 0]
+mobile-operating-system: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 5s, exit 0, prompt 3002 chars, stdout 427 chars
+[{"guess": "Fuchsia", "member": true, "name": "Fuchsia", "tier": "leak", "why": "Google's open-source OS, which has been developed with phones in mind and first shipped on smart displays."}, {"guess": "BREW", "member": false, "name": "BREW", "tier": "", "why": "Qualcomm's BREW is an application platform and runtime layered on feature phones, not a standalone operating system, so it falls under the app-platform exclusion."}]
+stderr: usage: 2645 in, 773 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py mobile-operating-system  [0s, exit 0]
+mobile-operating-system: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 4s, exit 0, prompt 2992 chars, stdout 208 chars
+[{"guess": "BREW", "member": true, "name": "BREW", "tier": "race", "why": "Qualcomm's Binary Runtime Environment for Wireless, a dead feature-phone operating platform, though few players would think of it."}]
+stderr: usage: 2637 in, 373 out

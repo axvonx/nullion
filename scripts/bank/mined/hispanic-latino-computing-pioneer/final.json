@@ -1,0 +1,41 @@
+{
+ "hispanic-latino-computing-pioneer": [
+  {
+   "name": "Luis von Ahn",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Manuel Blum",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ellen Ochoa",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gonzalo Navarro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ricardo Baeza-Yates",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Héctor García-Molina",
+   "aliases": [
+    "Hector Garcia-Molina"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": []
+ }
+}

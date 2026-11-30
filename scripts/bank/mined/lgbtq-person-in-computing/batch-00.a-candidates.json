@@ -1,0 +1,38 @@
+{
+ "lgbtq-person-in-computing": [
+  {
+   "name": "Alan Turing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Lynn Conway",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sophie Wilson",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Tim Cook",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Alan Turing",
+  "Tim Cook",
+  "Lynn Conway"
+ ],
+ "bitflip_candidates": [
+  "Sophie Wilson",
+  "Lynn Conway",
+  "Alan Turing"
+ ]
+}

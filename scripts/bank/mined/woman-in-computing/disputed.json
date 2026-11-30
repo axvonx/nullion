@@ -1,0 +1,75 @@
+[
+ {
+  "name": "Mary Shaw",
+  "a": {
+   "name": "Mary Shaw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mary Shaw (computer scientist) (Wikipedia Category:Software engineers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sue Black (computer scientist)",
+  "a": {
+   "name": "Sue Black (computer scientist)",
+   "aliases": [
+    "Sue Black"
+   ],
+   "judge": "leak",
+   "evidence": "Sue Black (computer scientist) (Wikipedia Category:Software engineers (article titles))"
+  },
+  "b": {
+   "name": "Sue Black (computer scientist)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sue Black (computer scientist) (Wikipedia Category:Software engineers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tsong Yueh Chen",
+  "a": {
+   "name": "Tsong Yueh Chen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tsong Yueh Chen (Wikipedia Category:Software engineers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mary Shaw (computer scientist)",
+  "a": null,
+  "b": {
+   "name": "Mary Shaw (computer scientist)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mary Shaw (computer scientist) (Wikipedia Category:Software engineers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Barbara Kitchenham",
+  "a": null,
+  "b": {
+   "name": "Barbara Kitchenham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Barbara Kitchenham (Wikipedia Category:Software engineers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mona Demaidi",
+  "a": null,
+  "b": {
+   "name": "Mona Demaidi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mona Demaidi (Wikipedia Category:Software engineers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

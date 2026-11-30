@@ -1,0 +1,787 @@
+{
+ "subkinds": [
+  {
+   "name": "math and statistics",
+   "answers": [
+    {
+     "name": "SUM",
+     "aliases": [
+      "sum"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AVERAGE",
+     "aliases": [
+      "average"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ROUND",
+     "aliases": [
+      "round"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MAX",
+     "aliases": [
+      "max"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SUMPRODUCT",
+     "aliases": [
+      "sumproduct"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "COUNTIF",
+     "aliases": [
+      "countif"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "STDEV.S",
+     "aliases": [
+      "STDEV",
+      "stdev.s"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MEDIAN",
+     "aliases": [
+      "median"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PERCENTILE.INC",
+     "aliases": [
+      "PERCENTILE",
+      "percentile.inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CEILING.MATH",
+     "aliases": [
+      "ceiling.math"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LINEST",
+     "aliases": [
+      "linest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MDETERM",
+     "aliases": [
+      "mdeterm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FORECAST",
+     "aliases": [
+      "forecast"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/functions",
+     "why": "POI implements Excel built-in worksheet functions, one class each"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "why": "Microsoft's alphabetical list of Excel functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "why": "Google's list of Sheets functions"
+    }
+   ]
+  },
+  {
+   "name": "lookup and reference",
+   "answers": [
+    {
+     "name": "VLOOKUP",
+     "aliases": [
+      "vlookup"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HLOOKUP",
+     "aliases": [
+      "hlookup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "INDEX",
+     "aliases": [
+      "index"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MATCH",
+     "aliases": [
+      "match"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "XLOOKUP",
+     "aliases": [
+      "xlookup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "OFFSET",
+     "aliases": [
+      "offset"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "INDIRECT",
+     "aliases": [
+      "indirect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XMATCH",
+     "aliases": [
+      "xmatch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LOOKUP",
+     "aliases": [
+      "lookup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AREAS",
+     "aliases": [
+      "areas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CHOOSECOLS",
+     "aliases": [
+      "choosecols"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/functions",
+     "why": "POI implements Excel built-in worksheet functions, one class each"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "why": "Microsoft's alphabetical list of Excel functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "why": "Google's list of Sheets functions"
+    }
+   ]
+  },
+  {
+   "name": "text",
+   "answers": [
+    {
+     "name": "LEFT",
+     "aliases": [
+      "left"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CONCATENATE",
+     "aliases": [
+      "concatenate"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CONCAT",
+     "aliases": [
+      "concat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TEXTJOIN",
+     "aliases": [
+      "textjoin"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TRIM",
+     "aliases": [
+      "trim"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SUBSTITUTE",
+     "aliases": [
+      "substitute"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "REGEXEXTRACT",
+     "aliases": [
+      "regexextract"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PROPER",
+     "aliases": [
+      "proper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EXACT",
+     "aliases": [
+      "exact"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "REGEXREPLACE",
+     "aliases": [
+      "regexreplace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UNICHAR",
+     "aliases": [
+      "unichar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ENCODEURL",
+     "aliases": [
+      "encodeurl"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/functions",
+     "why": "POI implements Excel built-in worksheet functions, one class each"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "why": "Microsoft's alphabetical list of Excel functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "why": "Google's list of Sheets functions"
+    }
+   ]
+  },
+  {
+   "name": "date and time",
+   "answers": [
+    {
+     "name": "TODAY",
+     "aliases": [
+      "today"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DATE",
+     "aliases": [
+      "date"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DATEDIF",
+     "aliases": [
+      "datedif"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EDATE",
+     "aliases": [
+      "edate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NETWORKDAYS",
+     "aliases": [
+      "networkdays"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISOWEEKNUM",
+     "aliases": [
+      "isoweeknum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WORKDAY.INTL",
+     "aliases": [
+      "workday.intl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "YEARFRAC",
+     "aliases": [
+      "yearfrac"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DAYS360",
+     "aliases": [
+      "days360"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/functions",
+     "why": "POI implements Excel built-in worksheet functions, one class each"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "why": "Microsoft's alphabetical list of Excel functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "why": "Google's list of Sheets functions"
+    }
+   ]
+  },
+  {
+   "name": "logical and information",
+   "answers": [
+    {
+     "name": "IF",
+     "aliases": [
+      "if"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IFERROR",
+     "aliases": [
+      "iferror"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AND",
+     "aliases": [
+      "and"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "OR",
+     "aliases": [
+      "or"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ISBLANK",
+     "aliases": [
+      "isblank"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ISNUMBER",
+     "aliases": [
+      "isnumber"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IFNA",
+     "aliases": [
+      "ifna"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISREF",
+     "aliases": [
+      "isref"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISFORMULA",
+     "aliases": [
+      "isformula"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/functions",
+     "why": "POI implements Excel built-in worksheet functions, one class each"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "why": "Microsoft's alphabetical list of Excel functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "why": "Google's list of Sheets functions"
+    }
+   ]
+  },
+  {
+   "name": "financial",
+   "answers": [
+    {
+     "name": "PMT",
+     "aliases": [
+      "pmt"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NPV",
+     "aliases": [
+      "npv"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RATE",
+     "aliases": [
+      "rate"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XIRR",
+     "aliases": [
+      "xirr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XNPV",
+     "aliases": [
+      "xnpv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MIRR",
+     "aliases": [
+      "mirr"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/functions",
+     "why": "POI implements Excel built-in worksheet functions, one class each"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "why": "Microsoft's alphabetical list of Excel functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "why": "Google's list of Sheets functions"
+    }
+   ]
+  },
+  {
+   "name": "engineering",
+   "answers": [
+    {
+     "name": "DEC2HEX",
+     "aliases": [
+      "dec2hex"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HEX2DEC",
+     "aliases": [
+      "hex2dec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BESSELJ",
+     "aliases": [
+      "besselj"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IMPRODUCT",
+     "aliases": [
+      "improduct"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "COMPLEX",
+     "aliases": [
+      "complex"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/functions",
+     "why": "POI implements Excel built-in worksheet functions, one class each"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "why": "Microsoft's alphabetical list of Excel functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "why": "Google's list of Sheets functions"
+    }
+   ]
+  },
+  {
+   "name": "database",
+   "answers": [
+    {
+     "name": "DSUM",
+     "aliases": [
+      "dsum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DCOUNT",
+     "aliases": [
+      "dcount"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DGET",
+     "aliases": [
+      "dget"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DPRODUCT",
+     "aliases": [
+      "dproduct"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/functions",
+     "why": "POI implements Excel built-in worksheet functions, one class each"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "why": "Microsoft's alphabetical list of Excel functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "why": "Google's list of Sheets functions"
+    }
+   ]
+  },
+  {
+   "name": "dynamic arrays, lambdas and web data",
+   "answers": [
+    {
+     "name": "FILTER",
+     "aliases": [
+      "filter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UNIQUE",
+     "aliases": [
+      "unique"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SORT",
+     "aliases": [
+      "sort"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SEQUENCE",
+     "aliases": [
+      "sequence"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LET",
+     "aliases": [
+      "let"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RANDARRAY",
+     "aliases": [
+      "randarray"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IMPORTRANGE",
+     "aliases": [
+      "importrange"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SCAN",
+     "aliases": [
+      "scan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "REDUCE",
+     "aliases": [
+      "reduce"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MAP",
+     "aliases": [
+      "map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GROUPBY",
+     "aliases": [
+      "groupby"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LAMBDA",
+     "aliases": [
+      "lambda"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GOOGLEFINANCE",
+     "aliases": [
+      "googlefinance"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apache/poi",
+     "path": "poi/src/main/java/org/apache/poi/ss/formula/functions",
+     "why": "POI implements Excel built-in worksheet functions, one class each"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+     "why": "Microsoft's alphabetical list of Excel functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://support.google.com/docs/table/25273",
+     "why": "Google's list of Sheets functions"
+    }
+   ]
+  }
+ ]
+}

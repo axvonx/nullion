@@ -1,0 +1,194 @@
+[
+ {
+  "name": "foobar2000",
+  "aliases": [
+   "foobar",
+   "foo2k"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Winamp",
+  "aliases": [
+   "WinAmp",
+   "Nullsoft Winamp"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "iTunes",
+  "aliases": [
+   "Apple iTunes",
+   "itunes app"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "macOS Music",
+  "aliases": [
+   "Music app",
+   "Apple Music app"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rhythmbox",
+  "aliases": [
+   "rhythmbox player",
+   "Rhythm Box"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Audacious",
+  "aliases": [
+   "audacious player",
+   "Audacious media player"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Amarok",
+  "aliases": [
+   "amarok player",
+   "Amarok 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Banshee",
+  "aliases": [
+   "Banshee media player",
+   "banshee player"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Clementine",
+  "aliases": [
+   "clementine player",
+   "Clementine music player"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XMMS",
+  "aliases": [
+   "X Multimedia System",
+   "xmms player"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VLC",
+  "aliases": [
+   "VLC media player",
+   "VideoLAN Client"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "QuickTime Player",
+  "aliases": [
+   "QuickTime",
+   "Apple QuickTime Player"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows Media Player",
+  "aliases": [
+   "WMP",
+   "Media Player Windows"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MPlayer",
+  "aliases": [
+   "mplayer",
+   "MPlayer movie player"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mpv",
+  "aliases": [
+   "mpv player",
+   "mpv media player"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Totem",
+  "aliases": [
+   "totem player",
+   "GNOME Totem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GNOME Videos",
+  "aliases": [
+   "Videos app",
+   "GNOME Video Player"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MPC-HC",
+  "aliases": [
+   "Media Player Classic Home Cinema",
+   "mpc-hc player"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SMPlayer",
+  "aliases": [
+   "SMPlayer media player",
+   "smplayer frontend"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RealPlayer",
+  "aliases": [
+   "Real Player",
+   "RealNetworks RealPlayer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Celluloid",
+  "aliases": [
+   "celluloid player",
+   "GNOME Celluloid"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cmus",
+  "aliases": [
+   "C* Music Player",
+   "cmus player"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Kodi",
+  "aliases": [
+   "KODI",
+   "Kodi media center"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "XBMC",
+  "aliases": [
+   "XBMC media center",
+   "Xbox Media Center"
+  ],
+  "tier": "npe"
+ }
+]

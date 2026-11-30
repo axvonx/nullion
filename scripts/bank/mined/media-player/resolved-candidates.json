@@ -1,0 +1,278 @@
+{
+ "media-player": [
+  {
+   "name": "XBMC",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Media-center suite; evidence unverified"
+  },
+  {
+   "name": "GNOME Videos",
+   "aliases": [],
+   "judge": "race",
+   "why": "Totem successor; GNOME video player"
+  },
+  {
+   "name": "Audion",
+   "aliases": [
+    "Audion (software)"
+   ],
+   "judge": "race",
+   "why": "Historical Mac audio player"
+  },
+  {
+   "name": "Ecoute",
+   "aliases": [
+    "Ecoute (application)"
+   ],
+   "judge": "heisenbug",
+   "why": "Audio player per Wikipedia category"
+  },
+  {
+   "name": "RealJukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RealNetworks music jukebox player"
+  },
+  {
+   "name": "SoundJam MP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple's pre-iTunes audio player"
+  },
+  {
+   "name": "Stremio",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Media-center streaming client; borderline"
+  },
+  {
+   "name": "Viewpoint Media Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical Windows video player"
+  },
+  {
+   "name": "WinPlay3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical Windows media player"
+  },
+  {
+   "name": "XMMS",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Classic X11 audio player"
+  },
+  {
+   "name": "Yahoo Music Jukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Yahoo's jukebox audio player"
+  },
+  {
+   "name": "The Core Pocket Media Player",
+   "aliases": [
+    "Core Pocket Media Player"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows Mobile media player"
+  },
+  {
+   "name": "Xbox Media Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Xbox console media playback app"
+  },
+  {
+   "name": "Amberol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GNOME audio player"
+  },
+  {
+   "name": "Aqualung",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux audio player"
+  },
+  {
+   "name": "g4music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GNOME audio player"
+  },
+  {
+   "name": "goobox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GNOME CD audio player"
+  },
+  {
+   "name": "gogglesmm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux audio player"
+  },
+  {
+   "name": "lxmusic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "LXDE music player"
+  },
+  {
+   "name": "Nuclear",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Electron music player application"
+  },
+  {
+   "name": "xmms2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XMMS successor audio player"
+  },
+  {
+   "name": "Timidity++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MIDI player and softsynth"
+  },
+  {
+   "name": "mp3blaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Terminal MP3 player"
+  },
+  {
+   "name": "Auxio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android local music player"
+  },
+  {
+   "name": "Vanilla Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android local music player"
+  },
+  {
+   "name": "Phonograph Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android local music player"
+  },
+  {
+   "name": "Retro Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android local music player"
+  },
+  {
+   "name": "Phiola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Local media player application"
+  },
+  {
+   "name": "Gramophone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android local music player"
+  },
+  {
+   "name": "Void Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android local media player"
+  },
+  {
+   "name": "Symphony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android local music player"
+  },
+  {
+   "name": "Odyssey Music Player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android local music player"
+  },
+  {
+   "name": "Clapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GNOME GTK video player"
+  },
+  {
+   "name": "MPC-Qt",
+   "aliases": [],
+   "judge": "race",
+   "why": "Qt port of MPC-HC"
+  },
+  {
+   "name": "Bino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "3D video player"
+  },
+  {
+   "name": "kawaii-player",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Qt video player application"
+  },
+  {
+   "name": "deepin-movie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Deepin desktop video player"
+  },
+  {
+   "name": "epymc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Python media center suite"
+  },
+  {
+   "name": "xplayer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Xfce video player"
+  },
+  {
+   "name": "XBMC4Xbox",
+   "aliases": [],
+   "judge": "race",
+   "why": "XBMC port for original Xbox"
+  },
+  {
+   "name": "Zune software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Microsoft's Zune desktop media player software"
+  },
+  {
+   "name": "adplay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AdLib music file command-line player"
+  },
+  {
+   "name": "GNOME Music",
+   "aliases": [
+    "gnome-music"
+   ],
+   "judge": "race",
+   "why": "GNOME desktop audio player"
+  },
+  {
+   "name": "goodvibes",
+   "aliases": [],
+   "judge": "race",
+   "why": "Linux GTK music player"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 90 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest",
+ "plan": {
+  "wiki": [
+   "Category:Hispanic and Latino",
+   "Category:Computer graphics pioneers"
+  ],
+  "covers": {
+   "Theorists and algorithm designers": [
+    "Category:Hispanic and Latino"
+   ],
+   "Information retrieval and web search": [
+    "Category:Hispanic and Latino"
+   ],
+   "Databases and distributed systems": [
+    "Category:Hispanic and Latino"
+   ],
+   "Human computation and security": [
+    "Category:Hispanic and Latino"
+   ],
+   "Engineers and computing in space": [
+    "Category:Hispanic and Latino",
+    "Category:Computer graphics pioneers"
+   ]
+  }
+ }
+}

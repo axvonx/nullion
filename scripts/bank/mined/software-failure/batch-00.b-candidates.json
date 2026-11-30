@@ -1,0 +1,110 @@
+{
+ "software-failure": [
+  {
+   "name": "Therac-25",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Therac-25 (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Heartbleed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Heartbleed (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Cloudbleed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cloudbleed (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Shellshock",
+   "aliases": [
+    "Shellshock (software bug)"
+   ],
+   "judge": "npe",
+   "evidence": "Shellshock (software bug) (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Log4Shell",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Log4Shell (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Dirty COW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dirty COW (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Zerologon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zerologon (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "PrintNightmare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PrintNightmare (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Stagefright",
+   "aliases": [
+    "Stagefright (bug)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stagefright (bug) (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "POODLE (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "KRACK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KRACK (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Hertzbleed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hertzbleed (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "Ripple20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ripple20 (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "BlueKeep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlueKeep (Wikipedia Category:Engineering failures (article titles))"
+  },
+  {
+   "name": "DROWN attack",
+   "aliases": [
+    "DROWN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DROWN attack (Wikipedia Category:Engineering failures (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Therac-25",
+  "Dirty COW",
+  "Zerologon"
+ ],
+ "bitflip_candidates": [
+  "Cloudbleed",
+  "Hertzbleed",
+  "Ripple20"
+ ]
+}

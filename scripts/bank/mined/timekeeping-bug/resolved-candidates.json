@@ -1,0 +1,18 @@
+{
+ "timekeeping-bug": [
+  {
+   "name": "Patriot missile failure at Dhahran",
+   "aliases": [
+    "Patriot missile Dhahran failure"
+   ],
+   "judge": "leak",
+   "why": "Named clock-drift incident, Dhahran 1991"
+  },
+  {
+   "name": "NTP era rollover 2036",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named NTP 2036 counter rollover"
+  }
+ ]
+}

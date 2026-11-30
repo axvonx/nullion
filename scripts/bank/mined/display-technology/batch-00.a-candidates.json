@@ -1,0 +1,332 @@
+{
+ "display-technology": [
+  {
+   "name": "Liquid-crystal display",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Active-matrix liquid-crystal display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "OLED",
+   "aliases": [
+    "AMOLED"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AMOLED (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Cathode ray tube",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Cathode ray tube (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Plasma display",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Plasma display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "E Ink",
+   "aliases": [
+    "Electronic paper"
+   ],
+   "judge": "off-by-one",
+   "evidence": "E Ink (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "3LCD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3LCD (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Digital light processing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Digital light processing (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Liquid crystal on silicon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Liquid crystal on silicon (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Nixie tube (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Vacuum fluorescent display",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Vacuum fluorescent display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "MicroLED",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MicroLED (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Flip-disc display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flip-disc display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Electroluminescent display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Electroluminescent display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Field-emission display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Field-emission display (Wikipedia Category:Vacuum tube displays (article titles))"
+  },
+  {
+   "name": "Gyricon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gyricon (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Electrowetting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Electrowetting (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Storage tube",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Storage tube (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Direct-view bistable storage tube",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Direct-view bistable storage tube (Wikipedia Category:Vacuum tube displays (article titles))"
+  },
+  {
+   "name": "Split-flap display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Split-flap display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Surface-conduction electron-emitter display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface-conduction electron-emitter display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Transflective liquid-crystal display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Transflective liquid-crystal display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Twisted nematic field effect",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Twisted nematic field effect (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "In-plane switching",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "In-plane switching (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "STN display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "STN display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Ferroelectric liquid crystal display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ferroelectric liquid crystal display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Blue phase mode LCD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blue phase mode LCD (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Guest-host display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guest-host display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Dynamic scattering mode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dynamic scattering mode (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Segmented liquid-crystal display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Segmented liquid-crystal display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "TFT LCD",
+   "aliases": [
+    "Active-matrix liquid-crystal display"
+   ],
+   "judge": "npe",
+   "evidence": "Active-matrix liquid-crystal display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Quantum dot display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Quantum dot display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "LED display",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LED display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Eidophor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eidophor (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Heliodisplay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Heliodisplay (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Grating light valve",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Grating light valve (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Interferometric modulator display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Interferometric modulator display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Holographic display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Holographic display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Volumetric display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Volumetric display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Virtual retinal display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Virtual retinal display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Liquid vapor display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liquid vapor display (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Scotophor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scotophor (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Skiatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Skiatron (Wikipedia Category:Vacuum tube displays (article titles))"
+  },
+  {
+   "name": "Charactron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Charactron (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Chromatron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chromatron (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Penetron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Penetron (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Beam-index tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beam-index tube (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Aiken tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aiken tube (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Dekatron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dekatron (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Nimo tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nimo tube (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Magic eye tube",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Magic eye tube (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Trinitron",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FD Trinitron/WEGA (Wikipedia Category:Display technology (article titles))"
+  },
+  {
+   "name": "Phosphorescent organic light-emitting diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phosphorescent organic light-emitting diode (Wikipedia Category:Display technology (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Nixie tube",
+  "E Ink",
+  "Split-flap display"
+ ],
+ "bitflip_candidates": [
+  "Scotophor",
+  "Skiatron",
+  "Charactron"
+ ]
+}

@@ -1,0 +1,53 @@
+[
+ {
+  "name": "Windows 95",
+  "aliases": [
+   "Win95",
+   "Win 95",
+   "Windows '95"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows 98",
+  "aliases": [
+   "Win98",
+   "Win 98",
+   "Windows '98"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows 10",
+  "aliases": [
+   "Win10",
+   "Win 10"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows 11",
+  "aliases": [
+   "Win11",
+   "Win 11"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows 3.1",
+  "aliases": [
+   "Win3.1",
+   "Win 3.1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows XP",
+  "aliases": [
+   "WinXP",
+   "Win XP",
+   "Windows Experience"
+  ],
+  "tier": "off-by-one"
+ }
+]

@@ -1,0 +1,259 @@
+{
+ "social-network": [
+  {
+   "name": "TikTok",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Social video network with follows"
+  },
+  {
+   "name": "Bluesky",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named in scope examples"
+  },
+  {
+   "name": "Mastodon",
+   "aliases": [
+    "Mastodon (social network)"
+   ],
+   "judge": "race",
+   "why": "Named in scope examples"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "npe",
+   "why": "General-purpose platform with follows"
+  },
+  {
+   "name": "Flickr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named in scope examples"
+  },
+  {
+   "name": "Lasso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Defunct short-video app, follows; name ambiguous"
+  },
+  {
+   "name": "Fling",
+   "aliases": [
+    "Fling (social network)"
+   ],
+   "judge": "heisenbug",
+   "why": "Defunct social and dating network"
+  },
+  {
+   "name": "Gaydar",
+   "aliases": [
+    "Gaydar (website)"
+   ],
+   "judge": "race",
+   "why": "Profile network, regional and defunct"
+  },
+  {
+   "name": "Nattr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure social network; membership uncertain"
+  },
+  {
+   "name": "Scruff",
+   "aliases": [],
+   "judge": "race",
+   "why": "Social network for gay men"
+  },
+  {
+   "name": "RallyPoint",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Military professional network"
+  },
+  {
+   "name": "ReverbNation",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Musician social network, defunct"
+  },
+  {
+   "name": "Viva Engage",
+   "aliases": [],
+   "judge": "race",
+   "why": "Enterprise social network, ex-Yammer"
+  },
+  {
+   "name": "WhoSay",
+   "aliases": [],
+   "judge": "race",
+   "why": "Celebrity social network, defunct"
+  },
+  {
+   "name": "Wanelo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shopping social network, defunct"
+  },
+  {
+   "name": "Movim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Federated XMPP social network"
+  },
+  {
+   "name": "BeBee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Professional social network"
+  },
+  {
+   "name": "Amino",
+   "aliases": [
+    "Amino (app)"
+   ],
+   "judge": "heisenbug",
+   "why": "Community social network app"
+  },
+  {
+   "name": "Hoplr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Neighbourhood social network"
+  },
+  {
+   "name": "Sober Grid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sobriety support social network"
+  },
+  {
+   "name": "Gbanga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Gaming social network, defunct"
+  },
+  {
+   "name": "Ellevate Network",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Professional women's network"
+  },
+  {
+   "name": "AfterCollege",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Alumni and career network"
+  },
+  {
+   "name": "Swarm",
+   "aliases": [
+    "Swarm (app)"
+   ],
+   "judge": "heisenbug",
+   "why": "Check-in social app with friends"
+  },
+  {
+   "name": "Blendr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Social and dating network app"
+  },
+  {
+   "name": "Moment.me",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Social network with profiles"
+  },
+  {
+   "name": "Pump.io",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Federated social network software"
+  },
+  {
+   "name": "Moltbook",
+   "aliases": [],
+   "judge": "race",
+   "why": "Social network for AI agents"
+  },
+  {
+   "name": "Slowly",
+   "aliases": [
+    "Slowly (app)"
+   ],
+   "judge": "heisenbug",
+   "why": "Letter-writing social app with friends"
+  },
+  {
+   "name": "Spoonr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Social app; membership uncertain"
+  },
+  {
+   "name": "Sumazi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct South African social network"
+  },
+  {
+   "name": "Untappd",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Beer check-in social network"
+  },
+  {
+   "name": "Vostu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct French social network"
+  },
+  {
+   "name": "Diaryland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Diary community; membership uncertain"
+  },
+  {
+   "name": "Odnoklassniki",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Major Russian classmates network"
+  },
+  {
+   "name": "Friends Reunited",
+   "aliases": [],
+   "judge": "leak",
+   "why": "UK school and friends network"
+  },
+  {
+   "name": "Gree",
+   "aliases": [
+    "Gree (social network)"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese social gaming network"
+  },
+  {
+   "name": "Path",
+   "aliases": [
+    "Path (social network)"
+   ],
+   "judge": "heisenbug",
+   "why": "Defunct private social network"
+  },
+  {
+   "name": "Tencent Weibo",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Chinese microblogging social network"
+  }
+ ]
+}

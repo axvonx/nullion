@@ -1,0 +1,459 @@
+[
+ {
+  "name": "Windows 95",
+  "aliases": [
+   "Win95",
+   "Win 95",
+   "Windows '95"
+  ],
+  "sub_kind": "consumer Windows",
+  "depth": "common"
+ },
+ {
+  "name": "Windows 98",
+  "aliases": [
+   "Win98",
+   "Win 98",
+   "Windows '98"
+  ],
+  "sub_kind": "consumer Windows",
+  "depth": "common"
+ },
+ {
+  "name": "Windows 10",
+  "aliases": [
+   "Win10",
+   "Win 10"
+  ],
+  "sub_kind": "consumer Windows",
+  "depth": "common"
+ },
+ {
+  "name": "Windows 11",
+  "aliases": [
+   "Win11",
+   "Win 11"
+  ],
+  "sub_kind": "consumer Windows",
+  "depth": "common"
+ },
+ {
+  "name": "Windows 3.1",
+  "aliases": [
+   "Win3.1",
+   "Win 3.1"
+  ],
+  "sub_kind": "consumer Windows",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Me",
+  "aliases": [
+   "WinME",
+   "Windows Millennium",
+   "Millennium Edition"
+  ],
+  "sub_kind": "consumer Windows",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows 1.0",
+  "aliases": [
+   "Win1.0",
+   "Win 1.0",
+   "Windows 1"
+  ],
+  "sub_kind": "consumer Windows",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows 2.0",
+  "aliases": [
+   "Win2.0",
+   "Win 2.0"
+  ],
+  "sub_kind": "consumer Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows 3.0",
+  "aliases": [
+   "Win3.0",
+   "Win 3.0"
+  ],
+  "sub_kind": "consumer Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows XP",
+  "aliases": [
+   "WinXP",
+   "Win XP",
+   "Windows Experience"
+  ],
+  "sub_kind": "NT line",
+  "depth": "common"
+ },
+ {
+  "name": "Windows NT 4.0",
+  "aliases": [
+   "NT 4.0",
+   "NT4",
+   "WinNT4",
+   "Windows NT 4"
+  ],
+  "sub_kind": "NT line",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows 2000",
+  "aliases": [
+   "Win2000",
+   "Win2K",
+   "Windows 2K",
+   "W2K"
+  ],
+  "sub_kind": "NT line",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Vista",
+  "aliases": [
+   "Vista",
+   "Win Vista"
+  ],
+  "sub_kind": "NT line",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows 7",
+  "aliases": [
+   "Win7",
+   "Win 7",
+   "Seven"
+  ],
+  "sub_kind": "NT line",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows 8",
+  "aliases": [
+   "Win8",
+   "Win 8"
+  ],
+  "sub_kind": "NT line",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows 8.1",
+  "aliases": [
+   "Win8.1",
+   "Win 8.1"
+  ],
+  "sub_kind": "NT line",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows NT 3.1",
+  "aliases": [
+   "NT 3.1",
+   "NT3.1",
+   "WinNT 3.1"
+  ],
+  "sub_kind": "NT line",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows NT 3.5",
+  "aliases": [
+   "NT 3.5",
+   "NT3.5"
+  ],
+  "sub_kind": "NT line",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows NT 3.51",
+  "aliases": [
+   "NT 3.51",
+   "NT3.51"
+  ],
+  "sub_kind": "NT line",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Server 2003",
+  "aliases": [
+   "Server 2003",
+   "WS2003",
+   "Win Server 2003"
+  ],
+  "sub_kind": "Server",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Server 2008",
+  "aliases": [
+   "Server 2008",
+   "WS2008"
+  ],
+  "sub_kind": "Server",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Server 2008 R2",
+  "aliases": [
+   "Server 2008 R2",
+   "WS2008 R2",
+   "2008 R2"
+  ],
+  "sub_kind": "Server",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Server 2012",
+  "aliases": [
+   "Server 2012",
+   "WS2012"
+  ],
+  "sub_kind": "Server",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Server 2012 R2",
+  "aliases": [
+   "Server 2012 R2",
+   "WS2012 R2"
+  ],
+  "sub_kind": "Server",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Server 2016",
+  "aliases": [
+   "Server 2016",
+   "WS2016"
+  ],
+  "sub_kind": "Server",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Server 2019",
+  "aliases": [
+   "Server 2019",
+   "WS2019"
+  ],
+  "sub_kind": "Server",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Server 2022",
+  "aliases": [
+   "Server 2022",
+   "WS2022"
+  ],
+  "sub_kind": "Server",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Server 2025",
+  "aliases": [
+   "Server 2025",
+   "WS2025"
+  ],
+  "sub_kind": "Server",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Small Business Server",
+  "aliases": [
+   "SBS",
+   "Small Business Server"
+  ],
+  "sub_kind": "Server",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Home Server",
+  "aliases": [
+   "WHS",
+   "Home Server"
+  ],
+  "sub_kind": "Server",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows CE",
+  "aliases": [
+   "WinCE",
+   "Win CE",
+   "WCE"
+  ],
+  "sub_kind": "CE and embedded",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Embedded Compact",
+  "aliases": [
+   "WEC7",
+   "Embedded Compact"
+  ],
+  "sub_kind": "CE and embedded",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows XP Embedded",
+  "aliases": [
+   "XPe",
+   "WinXPe"
+  ],
+  "sub_kind": "CE and embedded",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Embedded Standard",
+  "aliases": [
+   "WES",
+   "WES7",
+   "Embedded Standard"
+  ],
+  "sub_kind": "CE and embedded",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Embedded POSReady",
+  "aliases": [
+   "POSReady",
+   "WEPOSReady"
+  ],
+  "sub_kind": "CE and embedded",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Embedded for Point of Service",
+  "aliases": [
+   "WEPOS",
+   "POS Ready"
+  ],
+  "sub_kind": "CE and embedded",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Embedded Handheld",
+  "aliases": [
+   "Embedded Handheld",
+   "WEH"
+  ],
+  "sub_kind": "CE and embedded",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Mobile",
+  "aliases": [
+   "WinMobile",
+   "Win Mobile"
+  ],
+  "sub_kind": "Mobile and phone",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Phone 7",
+  "aliases": [
+   "WP7",
+   "Win Phone 7",
+   "WinPhone 7"
+  ],
+  "sub_kind": "Mobile and phone",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Phone 8",
+  "aliases": [
+   "WP8",
+   "Win Phone 8"
+  ],
+  "sub_kind": "Mobile and phone",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows 10 Mobile",
+  "aliases": [
+   "Win10 Mobile",
+   "W10M"
+  ],
+  "sub_kind": "Mobile and phone",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Phone 7.5",
+  "aliases": [
+   "WP7.5",
+   "Mango"
+  ],
+  "sub_kind": "Mobile and phone",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Phone 8.1",
+  "aliases": [
+   "WP8.1",
+   "WP 8.1"
+  ],
+  "sub_kind": "Mobile and phone",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Smartphone",
+  "aliases": [
+   "Smartphone",
+   "WinSmartphone"
+  ],
+  "sub_kind": "Mobile and phone",
+  "depth": "deep"
+ },
+ {
+  "name": "Longhorn",
+  "aliases": [
+   "Windows Longhorn",
+   "Project Longhorn"
+  ],
+  "sub_kind": "cancelled projects",
+  "depth": "mid"
+ },
+ {
+  "name": "Cairo",
+  "aliases": [
+   "Windows Cairo",
+   "Project Cairo"
+  ],
+  "sub_kind": "cancelled projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Chicago",
+  "aliases": [
+   "Windows Chicago",
+   "Project Chicago"
+  ],
+  "sub_kind": "cancelled projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Neptune",
+  "aliases": [
+   "Windows Neptune",
+   "Project Neptune"
+  ],
+  "sub_kind": "cancelled projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Blackcomb",
+  "aliases": [
+   "Windows Blackcomb",
+   "Project Blackcomb"
+  ],
+  "sub_kind": "cancelled projects",
+  "depth": "deep"
+ }
+]

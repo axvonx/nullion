@@ -1,0 +1,102 @@
+{
+ "Whyville": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Social networking services lists it; a kids' virtual world with profiles and friend links, so it fits the scope."
+ },
+ "Baidu Space": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Social networking services; a Baidu blog and social space service with profiles and friend links. Obscure, so heisenbug fits."
+ },
+ "Qzone": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tencent's social network with profiles and friend links; its Wikipedia article exists. Regional and widely used in China, so race is plausible."
+ },
+ "Doximity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both Social networks and Professional networks categories; a medical-professional network with connections. Specialist-known, so memory leak is plausible."
+ },
+ "GyPSii": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both Social networks and Social networking services categories; a mobile social network. Obscure, so heisenbug fits."
+ },
+ "Viadeo": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in both categories and a professional network with profiles and contacts. The scope's examples place Viadeo in the leak tier, not memory leak."
+ },
+ "Faves.com": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Social networking services; a bookmark and social profile service. Obscure, so heisenbug fits."
+ },
+ "Goodreads": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Social networking services; a book-focused social network with friend and follow links. Well known enough for memory leak."
+ },
+ "Blendr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both social network categories; a location-based social and dating network with profiles. Obscure, so heisenbug fits."
+ },
+ "Open Diary": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Social networking services; an early online diary community with friend links. Early web-era, so heisenbug fits."
+ },
+ "Spaces": {
+  "member": true,
+  "tier_ok": false,
+  "why": "The bare name is a disambiguation page. The social-network senses are Windows Live Spaces and Google Spaces, both listed in the source categories. Obscure rather than race-tier, so heisenbug fits better."
+ },
+ "Ibibo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Social networking services; an Indian social network with profiles and friend links. Regional, so heisenbug fits."
+ },
+ "Hyves": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Social networking services; the Dutch social network, matching the scope's heisenbug example."
+ },
+ "Dopplr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both social network categories; a travel-focused social network with connections. Specialist-known, so memory leak fits."
+ },
+ "Gbanga": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both social network categories; a location-based social game network with profiles. Obscure, so heisenbug fits."
+ },
+ "Cloob": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Social networking services; a Persian-language social network. Regional and obscure, so heisenbug fits."
+ },
+ "ReverbNation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both social network categories; a musician social network with fan and profile links. Specialist-known, so memory leak fits."
+ },
+ "NSosyal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Social networks; a Turkish social network. Obscure, so heisenbug fits."
+ },
+ "Whrrl": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both social network categories; a location-based social network with profiles and connections. Obscure, so heisenbug fits."
+ },
+ "Loopt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both social network categories; a location-sharing social network with friend links. Known to specialists, so memory leak fits."
+ }
+}

@@ -1,0 +1,12 @@
+--- haiku call, 6s, exit 0, prompt 17861 chars, stdout 80 chars
+{"black-computing-pioneer": [], "womm_candidates": [], "bitflip_candidates": []}
+stderr: usage: 9957 in, 559 out
+--- gemini via claude:claude-haiku-5-5 call, 11s, exit 0, prompt 6141 chars, stdout 711 chars
+{"files": {"scripts/bank/mined/black-computing-pioneer/batch-00.a-candidates.json": {"black-computing-pioneer": [{"name": "Katherine Johnson", "aliases": [], "judge": "off-by-one", "src": false}, {"name": "Mark Dean", "aliases": [], "judge": "npe", "src": false}, {"name": "Dorothy Vaughan", "aliases": [], "judge": "leak", "src": false}, {"name": "Gerald Lawson", "aliases": [], "judge": "race", "src": false}, {"name": "Marian Croak", "aliases": [], "judge": "heisenbug", "src": false}, {"name": "Ayanna Howard", "aliases": [], "judge": "npe", "src": false}], "womm_candidates": ["Katherine Johnson", "Dorothy Vaughan", "Mark Dean"], "bitflip_candidates": ["Marian Croak", "Gerald Lawson", "Ayanna Howard"]}}}
+stderr: usage: 9979 in, 1703 out
+--- haiku call, 17s, exit 0, prompt 27183 chars, stdout 732 chars
+{"black-computing-pioneer": [{"name": "Katherine Johnson", "aliases": ["Katherine G. Johnson"], "judge": "off-by-one", "src": false}, {"name": "Mark Dean", "aliases": [], "judge": "npe", "src": false}, {"name": "Dorothy Vaughan", "aliases": [], "judge": "leak", "src": false}, {"name": "Gerald Lawson", "aliases": [], "judge": "race", "src": false}, {"name": "Marian Croak", "aliases": [], "judge": "heisenbug", "src": false}, {"name": "Ayanna Howard", "aliases": [], "judge": "race", "src": false}, {"name": "Mary Jackson", "aliases": ["Mary W. Jackson"], "judge": "leak", "src": false}], "womm_candidates": ["Mary Jackson", "Dorothy Vaughan", "Mark Dean"], "bitflip_candidates": ["Marian Croak", "Ayanna Howard", "Gerald Lawson"]}
+stderr: usage: 15431 in, 3546 out
+--- gemini via claude:claude-haiku-5-5 call, 18s, exit 0, prompt 6141 chars, stdout 496 chars
+{"files": {"scripts/bank/mined/black-computing-pioneer/batch-00.a-candidates.json": {"black-computing-pioneer": [{"name": "Philip Emeagwali", "aliases": [], "judge": "leak", "src": false}, {"name": "Christine Darden", "aliases": [], "judge": "race", "src": false}, {"name": "Mary Jackson", "aliases": [], "judge": "race", "src": false}], "womm_candidates": ["Philip Emeagwali", "Christine Darden", "Mary Jackson"], "bitflip_candidates": ["Philip Emeagwali", "Christine Darden", "Mary Jackson"]}}}
+stderr: usage: 15453 in, 3527 out

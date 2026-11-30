@@ -1,0 +1,51 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py neural-network-architecture  [0s, exit 0]
+neural-network-architecture: 111 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py neural-network-architecture  [0s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 557, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 541, in main
+    obj, ranked, total = build(p, cid)
+                         ~~~~~^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 500, in build
+    counts, total = attribute(p, cid)
+                    ~~~~~~~~~^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 481, in attribute
+    found.update(sources_of_heading(h))
+                 ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 309, in sources_of_heading
+    raise SourceError(f"unknown GitHub source {m.group(1)!r} (heading {h!r}): add it to REPOS in source-names.py")
+SourceError: unknown GitHub source 'pytorch/vision' (heading 'pytorch/vision/torchvision/models (file names)'): add it to REPOS in source-names.py
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py neural-network-architecture  [0s, exit 0]
+neural-network-architecture: 111 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py neural-network-architecture  [0s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 557, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 541, in main
+    obj, ranked, total = build(p, cid)
+                         ~~~~~^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 500, in build
+    counts, total = attribute(p, cid)
+                    ~~~~~~~~~^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 481, in attribute
+    found.update(sources_of_heading(h))
+                 ~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 309, in sources_of_heading
+    raise SourceError(f"unknown GitHub source {m.group(1)!r} (heading {h!r}): add it to REPOS in source-names.py")
+SourceError: unknown GitHub source 'pytorch/vision' (heading 'pytorch/vision/torchvision/models (file names)'): add it to REPOS in source-names.py
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py neural-network-architecture  [0s, exit 0]
+neural-network-architecture: 111 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py neural-network-architecture  [0s, exit 0]
+neural-network-architecture: Wikipedia 75/111, pytorch/vision 19/111, Keras 12/111
+

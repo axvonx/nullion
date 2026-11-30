@@ -1,0 +1,176 @@
+{
+ "id": "social-network",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:06:56+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:04+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:04+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:04+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:04+00:00",
+   "seconds": 44,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:48+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:07:48+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:48+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:07:48+00:00",
+   "seconds": 68,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:56+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:08:56+00:00",
+   "seconds": 13,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:09:09+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:17:56+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "90d7556+dirty",
+   "finished": "2026-11-30T22:18:15+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:19:25+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:26+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:19:26+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:26+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:19:26+00:00",
+   "seconds": 30,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:56+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:19:56+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:56+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:19:56+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94",
+   "finished": "2026-11-30T22:19:56+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 150, pass B kept 194 of 2070 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "29/29 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 48/49 common and mid probe answers playable (98%); all depths 73/74 (99%); 1 Inbox-only, 0 added to the Inbox; misses: Photobucket (design/recall/social-network-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "89/203 answers have an article (0 found now) (44%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/social-network.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Plazes; Diaspora): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 2,
+  "lines": 2070,
+  "summary": "social-network: 2065 mined lines from 5 sources -> 2 batches in scripts/bank/mined/social-network"
+ },
+ "filter": [
+  "batch-00.a: 70 kept",
+  "batch-00.b: 73 kept",
+  "batch-01.a: 80 kept",
+  "batch-01.b: 121 kept"
+ ],
+ "compare": "social-network: 103 agreed, 115 disputed (53%) across 2 batches",
+ "escalate": "115 disputes in 3 calls -> 111 kept (19 low-confidence -> Inbox), 4 dropped",
+ "samename": "94 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Plazes",
+  "womm": [
+   "Diaspora"
+  ]
+ },
+ "merge": "159 tiered answers, 14 in the Inbox",
+ "aliases": "1 categories: 3 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "social-network: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "1 listed answers the bank lacks; 6 proposed sources exist (design/source-audit/social-network.md)",
+ "recall": {
+  "head_share": 0.98,
+  "playable": 73,
+  "real": 74,
+  "inbox_only": 1,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/social-network-probe.md"
+ },
+ "links": "89/203 answers have an article (0 found now)",
+ "search": "social-network: 203 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/social-network.md"
+}

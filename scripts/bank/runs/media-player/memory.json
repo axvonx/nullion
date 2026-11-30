@@ -1,0 +1,618 @@
+{
+ "subkinds": [
+  {
+   "name": "desktop audio players",
+   "answers": [
+    {
+     "name": "foobar2000",
+     "aliases": [
+      "foobar",
+      "foo2k"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Winamp",
+     "aliases": [
+      "WinAmp",
+      "Nullsoft Winamp"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "iTunes",
+     "aliases": [
+      "Apple iTunes",
+      "itunes app"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "macOS Music",
+     "aliases": [
+      "Music app",
+      "Apple Music app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rhythmbox",
+     "aliases": [
+      "rhythmbox player",
+      "Rhythm Box"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Audacious",
+     "aliases": [
+      "audacious player",
+      "Audacious media player"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Amarok",
+     "aliases": [
+      "amarok player",
+      "Amarok 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Banshee",
+     "aliases": [
+      "Banshee media player",
+      "banshee player"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Clementine",
+     "aliases": [
+      "clementine player",
+      "Clementine music player"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "XMMS",
+     "aliases": [
+      "X Multimedia System",
+      "xmms player"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Quod Libet",
+     "aliases": [
+      "quodlibet",
+      "Quod Libet player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DeaDBeeF",
+     "aliases": [
+      "deadbeef",
+      "DeadBeef player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Strawberry",
+     "aliases": [
+      "strawberry player",
+      "Strawberry Music Player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lollypop",
+     "aliases": [
+      "lollypop player",
+      "Lollypop music player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Exaile",
+     "aliases": [
+      "exaile player",
+      "Exaile music player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MusicBee",
+     "aliases": [
+      "Music Bee",
+      "musicbee player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AIMP",
+     "aliases": [
+      "AIMP player",
+      "AIMP audio player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MediaMonkey",
+     "aliases": [
+      "Media Monkey",
+      "mediamonkey player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Juk",
+     "aliases": [
+      "JuK",
+      "KDE Juk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Songbird",
+     "aliases": [
+      "songbird player",
+      "Songbird media player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "aTunes",
+     "aliases": [
+      "atunes player",
+      "aTunes music player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Beep Media Player",
+     "aliases": [
+      "Beep",
+      "beep-media-player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Qmmp",
+     "aliases": [
+      "QMMP",
+      "Qt Multimedia Music Player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JRiver Media Center",
+     "aliases": [
+      "JRiver",
+      "J River Media Center"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Guayadeque",
+     "aliases": [
+      "guayadeque player",
+      "Guayadeque music player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Noatun",
+     "aliases": [
+      "noatun player",
+      "KDE Noatun"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sonique",
+     "aliases": [
+      "Sonique Player",
+      "sonique media player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FreeAmp",
+     "aliases": [
+      "Free Amp",
+      "freeamp player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zinf",
+     "aliases": [
+      "Zinf Media Player",
+      "zinf player"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free media players",
+     "why": "enumerates free audio and video players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux media players",
+     "why": "enumerates Linux audio players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows media players",
+     "why": "enumerates Windows audio players"
+    }
+   ]
+  },
+  {
+   "name": "desktop video players",
+   "answers": [
+    {
+     "name": "VLC",
+     "aliases": [
+      "VLC media player",
+      "VideoLAN Client"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "QuickTime Player",
+     "aliases": [
+      "QuickTime",
+      "Apple QuickTime Player"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows Media Player",
+     "aliases": [
+      "WMP",
+      "Media Player Windows"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MPlayer",
+     "aliases": [
+      "mplayer",
+      "MPlayer movie player"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mpv",
+     "aliases": [
+      "mpv player",
+      "mpv media player"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Totem",
+     "aliases": [
+      "totem player",
+      "GNOME Totem"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GNOME Videos",
+     "aliases": [
+      "Videos app",
+      "GNOME Video Player"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MPC-HC",
+     "aliases": [
+      "Media Player Classic Home Cinema",
+      "mpc-hc player"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SMPlayer",
+     "aliases": [
+      "SMPlayer media player",
+      "smplayer frontend"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RealPlayer",
+     "aliases": [
+      "Real Player",
+      "RealNetworks RealPlayer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Celluloid",
+     "aliases": [
+      "celluloid player",
+      "GNOME Celluloid"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Parole",
+     "aliases": [
+      "parole player",
+      "Xfce Parole"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IINA",
+     "aliases": [
+      "iina player",
+      "IINA media player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xine",
+     "aliases": [
+      "xine player",
+      "xine-ui"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dragon Player",
+     "aliases": [
+      "dragon player",
+      "KDE Dragon Player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kaffeine",
+     "aliases": [
+      "kaffeine player",
+      "KDE Kaffeine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Haruna",
+     "aliases": [
+      "haruna player",
+      "Haruna video player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bomi",
+     "aliases": [
+      "bomi player",
+      "bomi media player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GOM Player",
+     "aliases": [
+      "GOM player",
+      "Gretech GOM Player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KMPlayer",
+     "aliases": [
+      "KM Player",
+      "kmplayer media player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zoom Player",
+     "aliases": [
+      "zoom player",
+      "Inmatrix Zoom Player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BS.Player",
+     "aliases": [
+      "BSPlayer",
+      "BS Player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Movist",
+     "aliases": [
+      "movist player",
+      "Movist media player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PowerDVD",
+     "aliases": [
+      "CyberLink PowerDVD",
+      "PowerDVD player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Helix Player",
+     "aliases": [
+      "Helix",
+      "RealNetworks Helix Player"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Media players",
+     "why": "enumerates media player applications"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS media players",
+     "why": "enumerates macOS video players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free media players",
+     "why": "enumerates free video players"
+    }
+   ]
+  },
+  {
+   "name": "terminal players",
+   "answers": [
+    {
+     "name": "cmus",
+     "aliases": [
+      "C* Music Player",
+      "cmus player"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "moc",
+     "aliases": [
+      "Music on Console",
+      "moc player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mpg123",
+     "aliases": [
+      "mpg123 player",
+      "mpg123 mp3 player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ogg123",
+     "aliases": [
+      "ogg123 player",
+      "vorbis ogg123"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "musikcube",
+     "aliases": [
+      "musikcube player",
+      "musikcube terminal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gmu",
+     "aliases": [
+      "gmu player",
+      "gmu music player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open Cubic Player",
+     "aliases": [
+      "OCP",
+      "ocp player"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux media players",
+     "why": "enumerates Linux command-line players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free media players",
+     "why": "enumerates free terminal players"
+    }
+   ]
+  },
+  {
+   "name": "media-center suites",
+   "answers": [
+    {
+     "name": "Kodi",
+     "aliases": [
+      "KODI",
+      "Kodi media center"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "XBMC",
+     "aliases": [
+      "XBMC media center",
+      "Xbox Media Center"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Miro",
+     "aliases": [
+      "Miro TV",
+      "Miro video player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boxee",
+     "aliases": [
+      "Boxee media center",
+      "Boxee Box"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MythTV",
+     "aliases": [
+      "Myth TV",
+      "mythfrontend"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Freevo",
+     "aliases": [
+      "freevo media center",
+      "Freevo home theatre"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Media players",
+     "why": "enumerates media center software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free media players",
+     "why": "enumerates free media center suites"
+    }
+   ]
+  }
+ ]
+}

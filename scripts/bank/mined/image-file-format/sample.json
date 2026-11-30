@@ -1,0 +1,136 @@
+[
+ {
+  "name": "JPEG 2000",
+  "aliases": [
+   "JP2"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ultra HDR",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FLIF",
+  "aliases": [
+   "Free Lossless Image Format"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JPEG",
+  "aliases": [
+   "JPEG File Interchange Format",
+   "JPG",
+   "Joint Photographic Experts Group"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "GIF",
+  "aliases": [
+   "Graphics Interchange Format"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "OpenEXR",
+  "aliases": [
+   "EXR"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ICNS",
+  "aliases": [
+   "Apple Icon Image format",
+   "Apple Icon Image"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "VIFF",
+  "aliases": [
+   "Visualization Image File Format"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BPG",
+  "aliases": [
+   "Better Portable Graphics"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "JPEG XT",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sixel",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "TGA",
+  "aliases": [
+   "Targa",
+   "Truevision TGA"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "EMF",
+  "aliases": [
+   "Enhanced Metafile"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AVS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "JBIG",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JPEG XR",
+  "aliases": [
+   "JXR",
+   "HD Photo",
+   "Windows Media Photo"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PBM",
+  "aliases": [
+   "Portable Bitmap"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "IVUE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SVG",
+  "aliases": [
+   "Scalable Vector Graphics"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "WMF",
+  "aliases": [
+   "Windows Metafile"
+  ],
+  "tier": "Memory leak"
+ }
+]

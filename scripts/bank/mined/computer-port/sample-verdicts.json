@@ -1,0 +1,102 @@
+{
+ "Mini SAS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real storage connector (SFF-8087/SFF-8088) and in scope as a named connector. No source line in the batch, so kept from memory."
+ },
+ "D-subminiature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named connector family covering DE-9, DB-25 and similar shells, which the scope explicitly allows. Source lines in Computer connectors and Audiovisual connectors categories."
+ },
+ "USB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named connector family (USB-A and related plugs). Source line in Computer connectors category. Universally known, so off-by-one fits."
+ },
+ "Micro HDMI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distinct HDMI Type D physical connector with its own name, not merely a spelling variant. Covered in the HDMI article; no direct source line, so kept from memory."
+ },
+ "USB Type-C": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named connector. Source lines in the kernel head-noun list and a Wikipedia article (USB-C). Very widely named first."
+ },
+ "ATX 24-pin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named motherboard power connector, which is a physical connector in scope. No source line, so kept from memory."
+ },
+ "DVI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named video connector standard with DVI-D and DVI-I variants. Source lines in the Computer connectors category and a Wikipedia article."
+ },
+ "RJ-12": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 6P6C telephone/telecom modular connector used by experts as its own designation. Covered by the Registered jack article; no direct source line."
+ },
+ "SATA Express": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named storage connector. Source line in the Computer connectors category and a Wikipedia article."
+ },
+ "MICTOR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named high-density connector used in logic analyzers and test gear. Source line in the Computer connectors category and a Wikipedia article."
+ },
+ "TOSLINK": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named optical audio connector, listed as an example in the scope. Source line in the Audiovisual connectors category and a Wikipedia article."
+ },
+ "DIN-5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DIN 41524 connector used for MIDI, listed as an example in the scope."
+ },
+ "DD-50": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 50-position D-subminiature shell used by SCSI-era and parallel devices. Covered by the D-subminiature article; no direct source line."
+ },
+ "RCA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named phono/composite connector, listed in the scope. Source lines in the Audiovisual and Electrical connectors categories."
+ },
+ "Amphenol connector": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Vendor-named connector family, which the scope allows. Source line in the Electrical connectors category and a Wikipedia article."
+ },
+ "UEXT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 10-pin expansion connector standard. Source line in the Electrical connectors category and a Wikipedia article."
+ },
+ "IEC C13": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named IEC 60320 C13 power inlet, in scope under the power sub-kind. No direct source line; the IEC 60320 article covers it."
+ },
+ "Edison plug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named NEMA 1-15 mains plug, listed in the scope as an example. No direct source line; the NEMA connector article covers it."
+ },
+ "SCSI connector": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named connector family for SCSI interfaces. Source line in the Computer connectors category and a Wikipedia article."
+ },
+ "Attachment Unit Interface": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Full name of the AUI Ethernet transceiver connector, which is in scope. Source lines in the Computer connectors category and a Wikipedia article."
+ }
+}

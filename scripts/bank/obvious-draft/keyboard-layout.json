@@ -1,0 +1,91 @@
+[
+ {
+  "name": "QWERTY",
+  "aliases": [
+   "qwerty",
+   "QWERTY layout",
+   "US QWERTY"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AZERTY",
+  "aliases": [
+   "azerty",
+   "French AZERTY",
+   "AZERTY layout"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "QWERTZ",
+  "aliases": [
+   "qwertz",
+   "German QWERTZ",
+   "QWERTZ layout"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ЙЦУКЕН",
+  "aliases": [
+   "JCUKEN",
+   "YCUKEN",
+   "Russian layout",
+   "ЙЦУКЕН layout"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dvorak",
+  "aliases": [
+   "Dvorak layout",
+   "Dvorak Simplified Keyboard",
+   "DSK"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Colemak",
+  "aliases": [
+   "Colemak layout",
+   "colemak"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Colemak-DH",
+  "aliases": [
+   "Colemak DH",
+   "ColemakDH",
+   "Colemak-DHm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BÉPO",
+  "aliases": [
+   "Bepo",
+   "BEPO",
+   "BÉPO layout"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Neo",
+  "aliases": [
+   "Neo layout",
+   "KOY Neo",
+   "Neo 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Workman",
+  "aliases": [
+   "Workman layout",
+   "Workman keyboard"
+  ],
+  "tier": "npe"
+ }
+]

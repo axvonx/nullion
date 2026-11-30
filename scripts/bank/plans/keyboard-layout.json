@@ -1,0 +1,39 @@
+{
+ "wiki": [
+  "Category:Keyboard layouts",
+  "Category:Latin-script keyboard layouts"
+ ],
+ "heads": [
+  "layout"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd"
+ ],
+ "context": [
+  "keyboard"
+ ],
+ "covers": {
+  "National standard layouts": [
+   "Category:Keyboard layouts",
+   "Category:Latin-script keyboard layouts",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Alternative and ergonomic layouts": [
+   "Category:Keyboard layouts",
+   "Category:Latin-script keyboard layouts",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Script and input layouts": [
+   "Category:Keyboard layouts",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+[file-sharing] plan: done (skipped)
+[file-sharing] harvest: done (skipped)
+[file-sharing] filter: done (skipped)
+[file-sharing] compare: done (skipped)
+[file-sharing] escalate: done (skipped)
+[file-sharing] merge: done (skipped)
+[file-sharing] aliases: done (skipped)
+[file-sharing] recall: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1860, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1853, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1744, in run_category
+    run_stages(run, STAGES, dry, force)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1717, in run_stages
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1698, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1696, in <lambda>
+    "aliases": lambda: stage_aliases(run), "recall": lambda: stage_recall(run), "links": lambda: stage_links(run), "search": lambda: stage_search(run),
+                                                             ~~~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1302, in stage_recall
+    check_obvious(json.loads(obv.read_text()), n_answers)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1067, in check_obvious
+    raise ValueError(f"expected a JSON list of {lo} to {hi} answer groups")
+ValueError: expected a JSON list of 15 to 35 answer groups

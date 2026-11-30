@@ -1,0 +1,653 @@
+[
+ {
+  "name": "HDMI",
+  "aliases": [
+   "High-Definition Multimedia Interface",
+   "HDMI port"
+  ],
+  "sub_kind": "video and display",
+  "depth": "common"
+ },
+ {
+  "name": "DisplayPort",
+  "aliases": [
+   "DP",
+   "Display Port"
+  ],
+  "sub_kind": "video and display",
+  "depth": "common"
+ },
+ {
+  "name": "VGA",
+  "aliases": [
+   "DE-15",
+   "D-Sub 15",
+   "Video Graphics Array"
+  ],
+  "sub_kind": "video and display",
+  "depth": "common"
+ },
+ {
+  "name": "DVI",
+  "aliases": [
+   "Digital Visual Interface",
+   "DVI-D",
+   "DVI-I"
+  ],
+  "sub_kind": "video and display",
+  "depth": "common"
+ },
+ {
+  "name": "SCART",
+  "aliases": [
+   "Peritel",
+   "EUROCONNECTOR",
+   "SCART plug"
+  ],
+  "sub_kind": "video and display",
+  "depth": "common"
+ },
+ {
+  "name": "S-Video",
+  "aliases": [
+   "Super-Video",
+   "S Video",
+   "mini-DIN 4"
+  ],
+  "sub_kind": "video and display",
+  "depth": "mid"
+ },
+ {
+  "name": "Mini DisplayPort",
+  "aliases": [
+   "mDP",
+   "Mini DP",
+   "Mini Display Port"
+  ],
+  "sub_kind": "video and display",
+  "depth": "mid"
+ },
+ {
+  "name": "Micro HDMI",
+  "aliases": [
+   "HDMI Type D",
+   "Type-D HDMI",
+   "micro-HDMI"
+  ],
+  "sub_kind": "video and display",
+  "depth": "mid"
+ },
+ {
+  "name": "Mini HDMI",
+  "aliases": [
+   "HDMI Type C",
+   "Type-C HDMI",
+   "mini-HDMI"
+  ],
+  "sub_kind": "video and display",
+  "depth": "mid"
+ },
+ {
+  "name": "DE-9",
+  "aliases": [
+   "DB-9",
+   "DB9",
+   "D-Sub 9",
+   "RS-232 port"
+  ],
+  "sub_kind": "serial and parallel",
+  "depth": "common"
+ },
+ {
+  "name": "DB-25",
+  "aliases": [
+   "DB25",
+   "D-Sub 25",
+   "DB-25 parallel",
+   "LPT port"
+  ],
+  "sub_kind": "serial and parallel",
+  "depth": "mid"
+ },
+ {
+  "name": "Centronics",
+  "aliases": [
+   "Centronics connector",
+   "Amphenol 36",
+   "parallel printer port"
+  ],
+  "sub_kind": "serial and parallel",
+  "depth": "mid"
+ },
+ {
+  "name": "DE-37",
+  "aliases": [
+   "DB-37",
+   "D-Sub 37",
+   "37-pin D-sub"
+  ],
+  "sub_kind": "serial and parallel",
+  "depth": "deep"
+ },
+ {
+  "name": "GPIB connector",
+  "aliases": [
+   "IEEE-488 connector",
+   "HP-IB connector",
+   "GPIB port"
+  ],
+  "sub_kind": "serial and parallel",
+  "depth": "deep"
+ },
+ {
+  "name": "Commodore serial port",
+  "aliases": [
+   "Commodore IEC port",
+   "Commodore serial bus",
+   "IEC serial port"
+  ],
+  "sub_kind": "serial and parallel",
+  "depth": "deep"
+ },
+ {
+  "name": "PS/2",
+  "aliases": [
+   "PS2",
+   "PS/2 port",
+   "mini-DIN 6"
+  ],
+  "sub_kind": "legacy input",
+  "depth": "common"
+ },
+ {
+  "name": "ADB",
+  "aliases": [
+   "Apple Desktop Bus",
+   "Apple ADB port",
+   "ADB port"
+  ],
+  "sub_kind": "legacy input",
+  "depth": "mid"
+ },
+ {
+  "name": "DIN-5",
+  "aliases": [
+   "DIN 5",
+   "5-pin DIN",
+   "MIDI DIN"
+  ],
+  "sub_kind": "legacy input",
+  "depth": "mid"
+ },
+ {
+  "name": "mini-DIN",
+  "aliases": [
+   "Mini DIN",
+   "miniDIN",
+   "mini-DIN connector"
+  ],
+  "sub_kind": "legacy input",
+  "depth": "mid"
+ },
+ {
+  "name": "Game port",
+  "aliases": [
+   "DA-15",
+   "Gameport",
+   "joystick port"
+  ],
+  "sub_kind": "legacy input",
+  "depth": "mid"
+ },
+ {
+  "name": "Atari joystick port",
+  "aliases": [
+   "Atari DE-9",
+   "Atari 9-pin joystick",
+   "Atari joystick connector"
+  ],
+  "sub_kind": "legacy input",
+  "depth": "deep"
+ },
+ {
+  "name": "3.5 mm jack",
+  "aliases": [
+   "3.5mm jack",
+   "headphone jack",
+   "TRS jack",
+   "audio jack"
+  ],
+  "sub_kind": "audio and optical",
+  "depth": "common"
+ },
+ {
+  "name": "RCA",
+  "aliases": [
+   "phono connector",
+   "cinch connector",
+   "RCA jack"
+  ],
+  "sub_kind": "audio and optical",
+  "depth": "common"
+ },
+ {
+  "name": "TOSLINK",
+  "aliases": [
+   "optical audio",
+   "S/PDIF optical",
+   "Toshiba Link"
+  ],
+  "sub_kind": "audio and optical",
+  "depth": "common"
+ },
+ {
+  "name": "XLR",
+  "aliases": [
+   "XLR3",
+   "Cannon connector",
+   "XLR plug"
+  ],
+  "sub_kind": "audio and optical",
+  "depth": "common"
+ },
+ {
+  "name": "Mini-TOSLINK",
+  "aliases": [
+   "mini optical",
+   "Minijack optical",
+   "TOSLINK mini"
+  ],
+  "sub_kind": "audio and optical",
+  "depth": "deep"
+ },
+ {
+  "name": "2.5 mm TRS",
+  "aliases": [
+   "2.5mm jack",
+   "subminiature TRS",
+   "2.5 mm jack"
+  ],
+  "sub_kind": "audio and optical",
+  "depth": "deep"
+ },
+ {
+  "name": "RJ-45",
+  "aliases": [
+   "RJ45",
+   "8P8C",
+   "8P8C modular"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "common"
+ },
+ {
+  "name": "RJ-11",
+  "aliases": [
+   "RJ11",
+   "6P4C",
+   "telephone jack"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "mid"
+ },
+ {
+  "name": "AUI",
+  "aliases": [
+   "Attachment Unit Interface",
+   "DIX connector",
+   "15-pin AUI"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "mid"
+ },
+ {
+  "name": "BNC",
+  "aliases": [
+   "Bayonet Neill-Concelman",
+   "British Naval Connector",
+   "BNC connector"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "common"
+ },
+ {
+  "name": "F-type",
+  "aliases": [
+   "F connector",
+   "F-type coaxial",
+   "F-connector"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "mid"
+ },
+ {
+  "name": "RJ-12",
+  "aliases": [
+   "RJ12",
+   "6P6C",
+   "RJ-12 modular"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "deep"
+ },
+ {
+  "name": "RJ-48",
+  "aliases": [
+   "RJ48",
+   "8P8C T1 jack",
+   "RJ-48C"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "deep"
+ },
+ {
+  "name": "LC connector",
+  "aliases": [
+   "Lucent connector",
+   "LC fiber",
+   "LC fibre"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "deep"
+ },
+ {
+  "name": "SC connector",
+  "aliases": [
+   "Subscriber Connector",
+   "SC fiber",
+   "SC fibre"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "deep"
+ },
+ {
+  "name": "ST connector",
+  "aliases": [
+   "Straight Tip",
+   "ST fiber",
+   "ST fibre"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "deep"
+ },
+ {
+  "name": "N-type connector",
+  "aliases": [
+   "N connector",
+   "Type N",
+   "N-type coaxial"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "deep"
+ },
+ {
+  "name": "PL-259",
+  "aliases": [
+   "UHF connector",
+   "PL259",
+   "SO-239"
+  ],
+  "sub_kind": "network and telecom",
+  "depth": "deep"
+ },
+ {
+  "name": "SATA",
+  "aliases": [
+   "Serial ATA",
+   "SATA port",
+   "SATA connector"
+  ],
+  "sub_kind": "storage",
+  "depth": "common"
+ },
+ {
+  "name": "eSATA",
+  "aliases": [
+   "External SATA",
+   "eSATA port",
+   "ext SATA"
+  ],
+  "sub_kind": "storage",
+  "depth": "common"
+ },
+ {
+  "name": "40-pin IDE",
+  "aliases": [
+   "IDE ribbon",
+   "ATA 40-pin",
+   "PATA connector"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "SCSI 50-pin",
+  "aliases": [
+   "SCSI-2 50-pin",
+   "Centronics 50",
+   "SCSI connector"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Mini SAS",
+  "aliases": [
+   "SFF-8087",
+   "Mini-SAS",
+   "miniSAS"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "HD-68",
+  "aliases": [
+   "HD68",
+   "SCSI-3 wide",
+   "68-pin HD"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "DD-50",
+  "aliases": [
+   "DD50",
+   "50-pin SCSI DD",
+   "SCSI DD-50"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "IEC C13",
+  "aliases": [
+   "IEC 60320 C13",
+   "C13 socket",
+   "kettle lead socket"
+  ],
+  "sub_kind": "power",
+  "depth": "common"
+ },
+ {
+  "name": "IEC C14",
+  "aliases": [
+   "IEC 60320 C14",
+   "C14 inlet",
+   "C14 plug"
+  ],
+  "sub_kind": "power",
+  "depth": "mid"
+ },
+ {
+  "name": "Barrel jack",
+  "aliases": [
+   "DC barrel jack",
+   "power jack",
+   "barrel connector"
+  ],
+  "sub_kind": "power",
+  "depth": "common"
+ },
+ {
+  "name": "Molex",
+  "aliases": [
+   "Molex connector",
+   "Molex 4-pin",
+   "Molex power"
+  ],
+  "sub_kind": "power",
+  "depth": "common"
+ },
+ {
+  "name": "Edison plug",
+  "aliases": [
+   "NEMA 1-15",
+   "Edison mains plug",
+   "two-pin mains plug"
+  ],
+  "sub_kind": "power",
+  "depth": "mid"
+ },
+ {
+  "name": "NEMA 5-15",
+  "aliases": [
+   "NEMA 5-15 plug",
+   "NEMA 5-15R",
+   "US mains plug"
+  ],
+  "sub_kind": "power",
+  "depth": "deep"
+ },
+ {
+  "name": "Schuko",
+  "aliases": [
+   "CEE 7/4",
+   "Schuko plug",
+   "Type F plug"
+  ],
+  "sub_kind": "power",
+  "depth": "deep"
+ },
+ {
+  "name": "ATX 24-pin",
+  "aliases": [
+   "ATX power connector",
+   "24-pin ATX",
+   "ATX motherboard power"
+  ],
+  "sub_kind": "power",
+  "depth": "deep"
+ },
+ {
+  "name": "MagSafe",
+  "aliases": [
+   "MagSafe 1",
+   "Apple MagSafe",
+   "MagSafe connector"
+  ],
+  "sub_kind": "power",
+  "depth": "deep"
+ },
+ {
+  "name": "USB-A",
+  "aliases": [
+   "USB Type-A",
+   "USB A",
+   "USB"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "common"
+ },
+ {
+  "name": "USB-C",
+  "aliases": [
+   "USB Type-C",
+   "USB C",
+   "USB-C port"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "common"
+ },
+ {
+  "name": "Lightning",
+  "aliases": [
+   "Apple Lightning",
+   "Lightning connector",
+   "Lightning port"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "common"
+ },
+ {
+  "name": "Thunderbolt",
+  "aliases": [
+   "Thunderbolt 3",
+   "Thunderbolt port",
+   "TB3"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "common"
+ },
+ {
+  "name": "FireWire",
+  "aliases": [
+   "IEEE 1394",
+   "FireWire 400",
+   "i.LINK"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "common"
+ },
+ {
+  "name": "Micro-USB",
+  "aliases": [
+   "micro USB",
+   "USB Micro-B",
+   "Micro USB"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "mid"
+ },
+ {
+  "name": "Mini-USB",
+  "aliases": [
+   "mini USB",
+   "USB Mini-B",
+   "Mini USB"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "mid"
+ },
+ {
+  "name": "USB Type-B",
+  "aliases": [
+   "USB-B",
+   "USB B",
+   "Type-B USB"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "deep"
+ },
+ {
+  "name": "USB Micro-A",
+  "aliases": [
+   "micro-A",
+   "USB Micro A",
+   "Micro-A USB"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "deep"
+ },
+ {
+  "name": "Dock connector",
+  "aliases": [
+   "Apple 30-pin dock",
+   "30-pin dock",
+   "iPod dock connector"
+  ],
+  "sub_kind": "universal and proprietary",
+  "depth": "deep"
+ }
+]

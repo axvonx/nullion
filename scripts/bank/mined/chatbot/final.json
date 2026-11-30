@@ -1,0 +1,241 @@
+{
+ "chatbot": [
+  {
+   "name": "ChatGPT",
+   "aliases": [
+    "GPT-4",
+    "GPT-4.5",
+    "GPT-4o",
+    "GPT-5",
+    "GPT-5.1",
+    "GPT-5.2",
+    "GPT-5.4",
+    "GPT-5.5"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Claude",
+   "aliases": [
+    "Claude (AI)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ELIZA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cleverbot",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SmarterChild",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Jabberwacky",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PARRY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Racter",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Replika",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xiaoice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tay",
+   "aliases": [
+    "Tay (chatbot)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zo",
+   "aliases": [
+    "Zo (chatbot)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MegaHAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dr. Sbaitso",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Copilot",
+   "aliases": [
+    "Sydney (Microsoft)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Gemini",
+   "aliases": [
+    "Gemini (language model)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Meta AI",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Grok",
+   "aliases": [
+    "Grok (chatbot)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DeepSeek",
+   "aliases": [
+    "DeepSeek (AI)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Perplexity AI",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Character.ai",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Chai AI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kuki AI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SimSimi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ernie Bot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Doubao",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kimi",
+   "aliases": [
+    "Kimi (AI)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GigaChat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [
+    "Sparrow (chatbot)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genial Understander System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Artificial Linguistic Internet Computer Entity",
+   "aliases": [
+    "A.L.I.C.E."
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neuro-sama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Robot Monk Xian'er",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Ultra Hal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Q",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Brave Leo",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Zo",
+    "b": "Grok",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "chatbot": [
+   "chatbot",
+   "conversational agent",
+   "assistant"
+  ]
+ }
+}

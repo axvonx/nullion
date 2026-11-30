@@ -1,0 +1,670 @@
+{
+ "spreadsheet-function": [
+  {
+   "name": "BESSELJ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BesselJ (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "BIN2DEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bin2Dec (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DEC2BIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dec2Bin (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DEC2HEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dec2Hex (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "HEX2DEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hex2Dec (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "OCT2DEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oct2Dec (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "COMPLEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Complex (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "IMAGINARY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imaginary (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "IMREAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImReal (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DELTA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delta (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "GCD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gcd (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "LCM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lcm (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "QUOTIENT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Quotient (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SQRTPI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sqrtpi (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "FACTDOUBLE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FactDouble (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "ROMAN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Roman (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DOLLARDE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DollarDe (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DOLLARFR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DollarFr (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "MIRR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mirr (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "IRR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Irr (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "IPMT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IPMT (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "PPMT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PPMT (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "NPV",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Npv (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "RATE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rate (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "RANK",
+   "aliases": [
+    "RANK.EQ"
+   ],
+   "judge": "leak",
+   "evidence": "PercentRank (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "PERCENTRANK",
+   "aliases": [
+    "PERCENTRANK.INC"
+   ],
+   "judge": "leak",
+   "evidence": "PercentRank (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "POISSON",
+   "aliases": [
+    "POISSON.DIST"
+   ],
+   "judge": "leak",
+   "evidence": "Poisson (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "NORMDIST",
+   "aliases": [
+    "NORM.DIST"
+   ],
+   "judge": "leak",
+   "evidence": "NormDist (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "NORMINV",
+   "aliases": [
+    "NORM.INV"
+   ],
+   "judge": "leak",
+   "evidence": "NormInv (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "NORMSDIST",
+   "aliases": [
+    "NORM.S.DIST"
+   ],
+   "judge": "leak",
+   "evidence": "NormSDist (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "NORMSINV",
+   "aliases": [
+    "NORM.S.INV"
+   ],
+   "judge": "leak",
+   "evidence": "NormSInv (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "TDIST",
+   "aliases": [
+    "T.DIST"
+   ],
+   "judge": "leak",
+   "evidence": "TDist (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "FORECAST",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Forecast (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "INTERCEPT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Intercept (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SLOPE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Slope (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "CORREL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Correl (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "COVAR",
+   "aliases": [
+    "COVARIANCE.P"
+   ],
+   "judge": "leak",
+   "evidence": "Covar (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "TREND",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Trend (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "STANDARDIZE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Standardize (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "FREQUENCY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Frequency (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "MODE",
+   "aliases": [
+    "MODE.SNGL"
+   ],
+   "judge": "leak",
+   "evidence": "ArrayMode (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SUBTOTAL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Subtotal (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "AVERAGEIF",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AverageIf (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "AVERAGEIFS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Averageifs (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "COUNTIF",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Countif (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "COUNTIFS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Countifs (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "COUNT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Count (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "COUNTA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Counta (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "COUNTBLANK",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Countblank (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "MAXIFS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Maxifs (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "MINIFS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Minifs (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SUMIF",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Sumif (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SUMIFS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sumifs (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SUMPRODUCT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sumproduct (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SUMX2MY2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sumx2my2 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SUMX2PY2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sumx2py2 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SUMXMY2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sumxmy2 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "LOOKUP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Lookup (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "VLOOKUP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Vlookup (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "HLOOKUP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hlookup (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "MATCH",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Match (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "INDEX",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Index (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "INDIRECT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Indirect (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "OFFSET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Offset (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "COLUMN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Column (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "COLUMNS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Columns (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "ROWS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rows (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "ADDRESS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Address (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "CHOOSE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Choose (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "HYPERLINK",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hyperlink (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "NA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Na (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "ERROR.TYPE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "CODE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Code (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "REPLACE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Replace (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "REPT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rept (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SUBSTITUTE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Substitute (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "VALUE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DateValue (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "TIMEVALUE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TimeValue (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DATEVALUE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DateValue (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "NUMBERVALUE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "T (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DAYS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Days (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DAYS360",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Days360 (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "EDATE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "EDate (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "EOMONTH",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "EOMonth (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "NOW",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Now (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "TODAY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Today (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "WEEKNUM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WeekNum (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "WEEKDAY",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WeekdayFunc (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DATE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DateFunc (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "TIME",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TimeFunc (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "SHEET",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sheet (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "LOG",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Log (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "IF",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AverageIf (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DSTDEV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DStdev (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DSTDEVP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DStdevp (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DVAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DVar (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DVARP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DVarp (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DAVERAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DAverage (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DCOUNT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DCount (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DCOUNTA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DCountA (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DGET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DGet (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DMAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DMax (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DMIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DMin (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DPRODUCT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DProduct (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  },
+  {
+   "name": "DSUM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DSum (apache/poi/poi/src/main/java/org/apache/poi/ss/formula/functions (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "INDIRECT",
+  "OFFSET",
+  "SUMPRODUCT"
+ ],
+ "bitflip_candidates": [
+  "BESSELJ",
+  "DOLLARFR",
+  "SQRTPI"
+ ]
+}

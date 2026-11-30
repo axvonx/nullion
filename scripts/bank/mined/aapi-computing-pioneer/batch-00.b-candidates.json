@@ -1,0 +1,62 @@
+{
+ "aapi-computing-pioneer": [
+  {
+   "name": "Jensen Huang",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Jensen Huang (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Jerry Yang",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "An Wang",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Vinod Khosla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Raj Reddy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Fei-Fei Li",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Pradeep Sindhu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Kai-Fu Lee",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Jerry Yang",
+  "An Wang",
+  "Jensen Huang"
+ ],
+ "bitflip_candidates": [
+  "Pradeep Sindhu",
+  "Raj Reddy",
+  "Vinod Khosla"
+ ]
+}

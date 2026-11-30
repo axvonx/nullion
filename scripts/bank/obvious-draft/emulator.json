@@ -1,0 +1,189 @@
+[
+ {
+  "name": "MAME",
+  "aliases": [
+   "M.A.M.E.",
+   "Multiple Arcade Machine Emulator",
+   "mame"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DOSBox",
+  "aliases": [
+   "DOSBox Emulator",
+   "DosBox",
+   "dosbox"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "UAE",
+  "aliases": [
+   "Unix Amiga Emulator",
+   "UAE Amiga emulator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Basilisk II",
+  "aliases": [
+   "Basilisk 2",
+   "Basilisk ii",
+   "Basilisk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VICE",
+  "aliases": [
+   "Versatile Commodore Emulator",
+   "WinVICE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dolphin",
+  "aliases": [
+   "Dolphin GameCube emulator",
+   "Dolphin Wii emulator"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "bsnes",
+  "aliases": [
+   "bsnes SNES",
+   "bsnes emulator"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PCSX2",
+  "aliases": [
+   "PlayStation 2 emulator",
+   "PS2 emulator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mupen64Plus",
+  "aliases": [
+   "Mupen 64 Plus",
+   "Mupen64+"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Snes9x",
+  "aliases": [
+   "SNES9x",
+   "Snes 9x"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PPSSPP",
+  "aliases": [
+   "PlayStation Portable emulator",
+   "PSP emulator PPSSPP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ZSNES",
+  "aliases": [
+   "ZSnes",
+   "ZSNES SNES"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Project64",
+  "aliases": [
+   "Project 64",
+   "Project64 N64"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ePSXe",
+  "aliases": [
+   "epsxe",
+   "ePSXe PlayStation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Visual Boy Advance",
+  "aliases": [
+   "VisualBoyAdvance",
+   "VBA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Stella",
+  "aliases": [
+   "Atari 2600 emulator",
+   "Stella Atari"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cemu",
+  "aliases": [
+   "Cemu Wii U",
+   "Wii U emulator Cemu"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RPCS3",
+  "aliases": [
+   "PS3 emulator RPCS3",
+   "PlayStation 3 emulator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Citra",
+  "aliases": [
+   "Citra 3DS",
+   "3DS emulator Citra"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Yuzu",
+  "aliases": [
+   "Yuzu Switch emulator",
+   "Yuzu Nintendo Switch"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ryujinx",
+  "aliases": [
+   "Ryujinx Switch emulator",
+   "Ryujinx Nintendo Switch"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "QEMU",
+  "aliases": [
+   "Quick Emulator",
+   "qemu"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Hercules",
+  "aliases": [
+   "Hercules mainframe emulator",
+   "Hercules S/390"
+  ],
+  "tier": "npe"
+ }
+]

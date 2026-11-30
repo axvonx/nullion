@@ -1,0 +1,56 @@
+{
+ "hispanic-latino-computing-pioneer": [
+  {
+   "name": "Luis von Ahn",
+   "aliases": [
+    "Luis Von Ahn"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Manuel Blum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Ellen Ochoa",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Gonzalo Navarro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Ricardo Baeza-Yates",
+   "aliases": [
+    "Ricardo Baeza Yates"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Héctor García-Molina",
+   "aliases": [
+    "Hector Garcia-Molina"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Luis von Ahn",
+  "Manuel Blum",
+  "Ellen Ochoa"
+ ],
+ "bitflip_candidates": [
+  "Gonzalo Navarro",
+  "Héctor García-Molina",
+  "Ricardo Baeza-Yates"
+ ]
+}

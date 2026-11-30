@@ -1,0 +1,478 @@
+{
+ "assistive-technology": [
+  {
+   "name": "JAWS",
+   "aliases": [
+    "JAWS (screen reader)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "JAWS (screen reader) (Wikipedia Category:Screen readers (article titles))"
+  },
+  {
+   "name": "NVDA",
+   "aliases": [
+    "NonVisual Desktop Access"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Orca",
+   "aliases": [
+    "Orca (assistive technology)"
+   ],
+   "judge": "npe",
+   "evidence": "orca (Repology altsisyphus category Accessibility (package names))"
+  },
+  {
+   "name": "VoiceOver",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Voice over IP (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "TalkBack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TalkBack (Wikipedia Category:Screen readers (article titles))"
+  },
+  {
+   "name": "Narrator",
+   "aliases": [
+    "Narrator (Windows)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Narrator (Windows) (Wikipedia Category:Screen readers (article titles))"
+  },
+  {
+   "name": "Window-Eyes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Window-Eyes (Wikipedia Category:Screen readers (article titles))"
+  },
+  {
+   "name": "Emacspeak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "emacspeak (Repology altsisyphus category Accessibility (package names))"
+  },
+  {
+   "name": "Gnopernicus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gnopernicus (Wikipedia Category:Screen readers (article titles))"
+  },
+  {
+   "name": "OutSpoken",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OutSpoken (Wikipedia Category:Screen readers (article titles))"
+  },
+  {
+   "name": "WebAnywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebAnywhere (Wikipedia Category:Screen readers (article titles))"
+  },
+  {
+   "name": "BrowseAloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BrowseAloud (Wikipedia Category:Screen readers (article titles))"
+  },
+  {
+   "name": "Screen reader",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Screen reader (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Screen magnifier",
+   "aliases": [
+    "Video magnifier"
+   ],
+   "judge": "npe",
+   "evidence": "Screen magnifier (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "ZoomText",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows Magnifier",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Dragon NaturallySpeaking",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dragon NaturallySpeaking (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Windows Speech Recognition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Voice Access",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Voice Control",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sticky Keys",
+   "aliases": [
+    "Sticky keys"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Sticky keys (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Filter Keys",
+   "aliases": [
+    "FilterKeys"
+   ],
+   "judge": "leak",
+   "evidence": "FilterKeys (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Slow Keys",
+   "aliases": [
+    "Slow keys"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Slow keys (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Bounce Keys",
+   "aliases": [
+    "Bounce keys"
+   ],
+   "judge": "race",
+   "evidence": "Bounce keys (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Toggle Keys",
+   "aliases": [
+    "ToggleKeys"
+   ],
+   "judge": "race",
+   "evidence": "ToggleKeys (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Mouse Keys",
+   "aliases": [
+    "Mouse keys"
+   ],
+   "judge": "leak",
+   "evidence": "Mouse keys (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Dwell Click",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Switch Control",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Switch Access",
+   "aliases": [
+    "Switch access"
+   ],
+   "judge": "race",
+   "evidence": "Switch access (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "AssistiveTouch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AssistiveTouch (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Kurzweil 1000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "K-NFB Reader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "K-NFB Reader (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Intel Reader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Intel Reader (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "OrCam device",
+   "aliases": [
+    "OrCam"
+   ],
+   "judge": "race",
+   "evidence": "OrCam device (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Live Caption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Tobii Dynavox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Dolphin SuperNova",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows Eye Control",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "BRLTTY",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "brltty (nvaccess/nvda/source/brailleDisplayDrivers (file names))"
+  },
+  {
+   "name": "Refreshable braille display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Refreshable braille display (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Braille Sense",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "BrailleNote",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "brailleNote (nvaccess/nvda/source/brailleDisplayDrivers (file names))"
+  },
+  {
+   "name": "Perkins Brailler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Perkins Brailler (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Mountbatten Brailler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mountbatten Brailler (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Braille embosser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Braille embosser (Wikipedia Category:Braille (article titles))"
+  },
+  {
+   "name": "Braigo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Braigo (Wikipedia Category:Braille (article titles))"
+  },
+  {
+   "name": "DotPad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DotPad (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  {
+   "name": "Canute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Canute (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  {
+   "name": "CombiBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CombiBraille (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  {
+   "name": "Optacon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Optacon (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Optophone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Optophone (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Brainport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brainport (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Remote infrared audible signage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Remote infrared audible signage (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Talking tactile tablet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Talking tactile tablet (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Lightwriter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lightwriter (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "DECtalk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DECtalk (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "EyeWriter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EyeWriter (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Sip-and-puff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sip-and-puff (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Sitecues",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sitecues (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Caribou",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "app-accessibility/caribou (Repology liguros_develop category app-accessibility (package names))"
+  },
+  {
+   "name": "Woomer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "woomer (Repology altsisyphus category Accessibility (package names))"
+  },
+  {
+   "name": "Yasr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "yasr (Repology altsisyphus category Accessibility (package names))"
+  },
+  {
+   "name": "tdsr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tdsr (Repology altsisyphus category Accessibility (package names))"
+  },
+  {
+   "name": "Speakup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "speakup-tools (Repology altsisyphus category Accessibility (package names))"
+  },
+  {
+   "name": "Liblouis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "liblouis (Repology altsisyphus category Accessibility (package names))"
+  },
+  {
+   "name": "edbrowse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-accessibility/edbrowse (Repology liguros_develop category app-accessibility (package names))"
+  },
+  {
+   "name": "Vinux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vinux (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Speech-generating device",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Speech-generating device (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "Footmouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Footmouse (Wikipedia Category:Assistive technology (article titles))"
+  },
+  {
+   "name": "BrailleLite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BrailleLite (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  {
+   "name": "TechniBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TechniBraille (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  {
+   "name": "VisioBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VisioBraille (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  {
+   "name": "Albatross",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Albatross (brltty/brltty/Drivers/Braille (dir names))"
+  }
+ ],
+ "womm_candidates": [
+  "Screen reader",
+  "Refreshable braille display",
+  "Sip-and-puff"
+ ],
+ "bitflip_candidates": [
+  "Optophone",
+  "Optacon",
+  "Remote infrared audible signage"
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "file-sharing",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-30T22:06:56+00:00",
+   "seconds": 13,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:09+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T22:07:09+00:00",
+   "seconds": 20,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:07:29+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T22:07:29+00:00",
+   "seconds": 48,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:18+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T22:08:18+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:18+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T22:08:18+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:37+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T22:08:37+00:00",
+   "seconds": 11,
+   "pipeline": 1,
+   "commit": "58937a0",
+   "finished": "2026-11-30T22:08:48+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T22:17:59+00:00",
+   "seconds": 14,
+   "pipeline": 1,
+   "commit": "90d7556+dirty",
+   "finished": "2026-11-30T22:18:13+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-30T22:23:02+00:00",
+   "seconds": 3,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:05+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T22:23:05+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:05+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-30T22:23:05+00:00",
+   "seconds": 18,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:24+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T22:23:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:24+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-30T22:23:24+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "fe05a94+dirty",
+   "finished": "2026-11-30T22:23:24+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 49, pass B kept 47 of 525 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "14/14 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "head 31/31 common and mid probe answers playable (100%); all depths 44/47 (94%); 3 Inbox-only, 0 added to the Inbox; misses: Swarmcast, Mainline DHT, Mojo Nation (design/recall/file-sharing-probe.md)"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "43/71 answers have an article (0 found now) (61%); score.py looks up the rest itself"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 16/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/file-sharing.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine are PRELIMINARY (Turtle F2F; Freenet): the owner confirms or swaps them (reasons and contenders in the report)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 525,
+  "summary": "file-sharing: 517 mined lines from 11 sources -> 1 batches in scripts/bank/mined/file-sharing"
+ },
+ "filter": [
+  "batch-00.a: 49 kept",
+  "batch-00.b: 47 kept"
+ ],
+ "compare": "file-sharing: 38 agreed, 17 disputed (31%) across 1 batches",
+ "escalate": "17 disputes in 1 calls -> 17 kept (5 low-confidence -> Inbox), 0 dropped",
+ "samename": "3 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "pins": {
+  "bitflip": "Turtle F2F",
+  "womm": [
+   "Freenet"
+  ]
+ },
+ "merge": "50 tiered answers, 5 in the Inbox",
+ "aliases": "1 categories: 1 entries got aliases, 0 proposals",
+ "obvious_origin": "existing",
+ "obvious": "file-sharing: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "sources": "4 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/file-sharing.md)",
+ "recall": {
+  "head_share": 1.0,
+  "playable": 44,
+  "real": 47,
+  "inbox_only": 3,
+  "added": 0,
+  "not_members": 1,
+  "report": "design/recall/file-sharing-probe.md"
+ },
+ "links": "43/71 answers have an article (0 found now)",
+ "search": "file-sharing: 71 answers, 0 asked, 0 stale dropped",
+ "report": "bank/reports/file-sharing.md"
+}

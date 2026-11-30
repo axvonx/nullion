@@ -1,0 +1,120 @@
+[
+ {
+  "name": "Compact disc",
+  "aliases": [
+   "CD",
+   "Compact Disk"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Super Density Disc",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Blu-ray",
+  "aliases": [
+   "Blu-ray Disc",
+   "BD"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "DVD-RAM",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "BD-R LTH",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Archival Disc",
+  "aliases": [
+   "Optical Disc Archive"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Super Video CD",
+  "aliases": [
+   "SVCD"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DVD+R DL",
+  "aliases": [
+   "DVD+R Dual Layer"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DVD+RW",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Floppy disk",
+  "aliases": [
+   "Diskette",
+   "Floppy",
+   "Floppy disc"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DiscoVision",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DualDisc",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CD-WO",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BD-RE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DVD-ROM",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Ultra Density Optical",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Total Hi Def",
+  "aliases": [
+   "THD"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BD-XL",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Phase-change Dual",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Hi-MD",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

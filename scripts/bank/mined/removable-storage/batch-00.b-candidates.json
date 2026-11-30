@@ -1,0 +1,364 @@
+{
+ "removable-storage": [
+  {
+   "name": "CD",
+   "aliases": [
+    "Compact disc"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AppleCD (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "CD-ROM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Beethoven's Ninth Symphony CD-ROM (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "CD-R",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CD-R (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "CD-RW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CD-RW (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "DVD",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AnyDVD (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "DVD-RAM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DVD-RAM (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "DVD-Video",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DVD-Video (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "DVD-Audio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DVD-Audio (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "DVD+R DL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DVD+R DL (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "DVD-R DL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DVD+R DL (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Blu-ray",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Blu-ray (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Ultra HD Blu-ray",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ultra HD Blu-ray (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "HD DVD",
+   "aliases": [
+    "High-Definition Versatile Disc"
+   ],
+   "judge": "leak",
+   "evidence": "HD DVD (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Enhanced Versatile Disc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enhanced Versatile Disc (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Holographic Versatile Disc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Holographic Versatile Disc (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "Forward Versatile Disc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forward Versatile Disc (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "China Blue High-definition Disc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "China Blue High-definition Disc (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "LaserDisc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LaserDisc (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "DiscoVision",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DiscoVision (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Video CD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Video CD (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Super Video CD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Super Video CD (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "CD Video",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CD Video (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Photo CD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Photo CD (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Picture CD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Picture CD (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Super Audio CD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Audio CD (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "CD-i",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CD-i (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "CD+G",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CD+G (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Enhanced CD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Enhanced CD (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "Mini CD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mini CD (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Double-density compact disc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Double-density compact disc (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "Extended Resolution Compact Disc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Extended Resolution Compact Disc (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "DualDisc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DualDisc (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "VideoNow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "VideoNow (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Video Single Disc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Video Single Disc (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "DataPlay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DataPlay (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Flexplay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flexplay (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "EcoDisc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EcoDisc (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "M-DISC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "M-DISC (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Archival Disc",
+   "aliases": [
+    "Optical Disc Archive"
+   ],
+   "judge": "race",
+   "evidence": "Archival Disc (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "Professional Disc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Professional Disc (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "GD-ROM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GD-ROM (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "Phase-change Dual",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phase-change Dual (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "Stacked Volumetric Optical Disc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stacked Volumetric Optical Disc (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Ultra Density Optical",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ultra Density Optical (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Hi-MD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hi-MD (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "MD Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MD Data (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Universal Media Disc",
+   "aliases": [
+    "UMD"
+   ],
+   "judge": "leak",
+   "evidence": "Universal Media Disc (Wikipedia Category:Optical computer storage media (article titles))"
+  },
+  {
+   "name": "Floppy disk",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Floppy disk (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  {
+   "name": "Floptical",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Floptical (Wikipedia Category:Optical discs (article titles))"
+  },
+  {
+   "name": "Bernoulli Box",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bernoulli Box (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  {
+   "name": "SuperDisk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SuperDisk (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  {
+   "name": "PocketZip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PocketZip (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  {
+   "name": "Sony HiFD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sony HiFD (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  {
+   "name": "Video Floppy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Video Floppy (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  {
+   "name": "Distribution Media Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Distribution Media Format (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  {
+   "name": "IBM Extended Density Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM Extended Density Format (Wikipedia Category:Floppy disk computer storage (article titles))"
+  },
+  {
+   "name": "Apple FileWare",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apple FileWare (Wikipedia Category:Floppy disk computer storage (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Floptical",
+  "Bernoulli Box",
+  "Universal Media Disc"
+ ],
+ "bitflip_candidates": [
+  "Distribution Media Format",
+  "Video Floppy",
+  "Stacked Volumetric Optical Disc"
+ ]
+}

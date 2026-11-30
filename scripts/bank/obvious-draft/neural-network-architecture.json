@@ -1,0 +1,208 @@
+[
+ {
+  "name": "Perceptron",
+  "aliases": [
+   "perceptrons",
+   "single-layer perceptron",
+   "Rosenblatt perceptron"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Multilayer perceptron",
+  "aliases": [
+   "MLP",
+   "multi-layer perceptron"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Feedforward neural network",
+  "aliases": [
+   "feedforward network",
+   "feed-forward neural network",
+   "FNN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Siamese network",
+  "aliases": [
+   "siamese neural network",
+   "Siamese neural network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CNN",
+  "aliases": [
+   "convolutional neural network",
+   "ConvNet",
+   "convnet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LeNet",
+  "aliases": [
+   "LeNet-5",
+   "lenet"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AlexNet",
+  "aliases": [
+   "Alex net",
+   "alexnet"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VGG",
+  "aliases": [
+   "VGGNet",
+   "VGG-16"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GoogLeNet",
+  "aliases": [
+   "Inception",
+   "Inception v1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ResNet",
+  "aliases": [
+   "residual network",
+   "Residual network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "U-Net",
+  "aliases": [
+   "UNet",
+   "U Net"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Capsule network",
+  "aliases": [
+   "CapsNet",
+   "capsule net"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RNN",
+  "aliases": [
+   "recurrent neural network",
+   "Recurrent neural network",
+   "vanilla RNN"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LSTM",
+  "aliases": [
+   "long short-term memory",
+   "Long short-term memory",
+   "long short term memory"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GRU",
+  "aliases": [
+   "gated recurrent unit",
+   "Gated recurrent unit"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Transformer",
+  "aliases": [
+   "transformer network",
+   "transformer model"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BERT",
+  "aliases": [
+   "Bidirectional Encoder Representations from Transformers",
+   "bert"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Vision Transformer",
+  "aliases": [
+   "ViT",
+   "vision transformer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mamba",
+  "aliases": [
+   "Mamba SSM",
+   "mamba model"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GCN",
+  "aliases": [
+   "graph convolutional network",
+   "Graph convolutional network",
+   "graph convolution network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GAT",
+  "aliases": [
+   "graph attention network",
+   "Graph attention network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GAN",
+  "aliases": [
+   "generative adversarial network",
+   "Generative adversarial network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Autoencoder",
+  "aliases": [
+   "auto-encoder",
+   "autoencoder network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Variational autoencoder",
+  "aliases": [
+   "VAE",
+   "variational auto-encoder"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hopfield network",
+  "aliases": [
+   "Hopfield net",
+   "modern Hopfield network"
+  ],
+  "tier": "npe"
+ }
+]

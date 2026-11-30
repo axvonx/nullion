@@ -1,0 +1,61 @@
+drafted scripts/bank/scopes/neural-network-architecture.md (LLM draft: the owner vetoes)
+
+== pipeline neural-network-architecture: scripts/bank/pipeline.py neural-network-architecture
+[neural-network-architecture] plan: running...
+[neural-network-architecture] plan: done in 12s
+[neural-network-architecture] harvest: running...
+[neural-network-architecture] harvest: done in 2s
+[neural-network-architecture] filter: running...
+  neural-network-architecture: batch-00.b: 62 kept
+  neural-network-architecture: batch-00.a: 78 kept
+[neural-network-architecture] filter: done in 34s
+[neural-network-architecture] compare: running...
+[neural-network-architecture] compare: done in 0s
+[neural-network-architecture] escalate: running...
+[neural-network-architecture] escalate: done in 27s
+[neural-network-architecture] merge: running...
+[neural-network-architecture] merge: done in 15s
+[neural-network-architecture] aliases: running...
+[neural-network-architecture] aliases: done in 23s
+[neural-network-architecture] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 44/68 real probe answers playable (65%); 0 Inbox-only, 24 added to the Inbox; misses: Neural ODE, Cascade-correlation network, Hypernetwork, Mixture density network, Counter-propagation network, PixelCNN, Spatial transformer network, Elman network, Perceiver, Longformer, Transformer-XL, Reformer ... (design/recall/neural-network-architecture-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! neural-network-architecture: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox neural-network-architecture: scripts/bank/promote-inbox.py neural-network-architecture
+neural-network-architecture: 6 promoted
+  stays (no source names it): - Neural ODE (suggested: leak)
+  stays (no source names it): - Cascade-correlation network (suggested: race)
+  stays (no source names it): - Hypernetwork (suggested: race)
+  stays (no source names it): - Mixture density network (suggested: race)
+  stays (no source names it): - Counter-propagation network (suggested: heisenbug)
+  stays (no source names it): - PixelCNN (suggested: race)
+  stays (no source names it): - Spatial transformer network (suggested: race)
+  stays (no source names it): - Perceiver (suggested: leak)
+  stays (no source names it): - Longformer (suggested: race)
+  stays (no source names it): - Transformer-XL (suggested: leak)
+  stays (no source names it): - Reformer (suggested: race)
+  stays (no source names it): - Pointer network (suggested: race)
+  stays (no source names it): - S4 (suggested: race)
+  stays (no source names it): - RWKV (suggested: race)
+  stays (no source names it): - H3 (suggested: heisenbug)
+  stays (no source names it): - Hyena (suggested: heisenbug)
+  stays (no source names it): - GraphSAGE (suggested: race)
+  stays (no source names it): - Message passing neural network (suggested: race)
+  stays (no source names it): - Graph isomorphism network (suggested: race)
+  stays (no source names it): - Stacked autoencoder (suggested: race)
+  stays (no source names it): - Memory network (suggested: race)
+  new answers need the names stages (links, search): Deep Boltzmann machine, Denoising autoencoder, Early-exit network, Elman network, Modular neural network, Receptron
+6 lines promoted
+
+== pipeline neural-network-architecture (from recall): scripts/bank/pipeline.py neural-network-architecture --from recall
+[neural-network-architecture] plan: done (skipped)
+[neural-network-architecture] harvest: done (skipped)
+[neural-network-architecture] filter: done (skipped)
+[neural-network-architecture] compare: done (skipped)
+[neural-network-architecture] escalate: done (skipped)
+[neural-network-architecture] merge: done (skipped)
+[neural-network-architecture] aliases: done (skipped)
+[neural-network-architecture] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 47/69 real probe answers playable (68%); 21 Inbox-only, 1 added to the Inbox; misses: Neural ODE, Cascade-correlation network, Hypernetwork, Mixture density network, Counter-propagation network, PixelCNN, Spatial transformer network, Perceiver, Longformer, Transformer-XL, Reformer, Pointer network ... (design/recall/neural-network-architecture-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

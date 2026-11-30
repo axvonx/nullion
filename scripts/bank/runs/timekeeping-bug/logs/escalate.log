@@ -1,0 +1,6 @@
+--- gemini via claude:claude-haiku-5-5 call, 4s, exit 0, prompt 3535 chars, stdout 169 chars
+{"files": {"scripts/bank/mined/timekeeping-bug/resolved-00-candidates.json": {"timekeeping-bug": []}, "scripts/bank/mined/timekeeping-bug/resolved-00-aliases.json": {}}}
+stderr: usage: 4346 in, 422 out
+--- gemini via claude:claude-haiku-5-5 call, 9s, exit 0, prompt 3535 chars, stdout 440 chars
+{"files": {"scripts/bank/mined/timekeeping-bug/resolved-00-candidates.json": {"timekeeping-bug": [{"name": "Patriot missile failure at Dhahran", "aliases": ["Patriot missile Dhahran failure"], "judge": "leak", "why": "Named clock-drift incident, Dhahran 1991"}, {"name": "NTP era rollover 2036", "aliases": [], "judge": "race", "why": "Named NTP 2036 counter rollover"}]}, "scripts/bank/mined/timekeeping-bug/resolved-00-aliases.json": {}}}
+stderr: usage: 4563 in, 1700 out

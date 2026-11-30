@@ -1,0 +1,30 @@
+drafted scripts/bank/scopes/hispanic-latino-computing-pioneer.md (LLM draft: the owner vetoes)
+
+== pipeline hispanic-latino-computing-pioneer: scripts/bank/pipeline.py hispanic-latino-computing-pioneer
+[hispanic-latino-computing-pioneer] plan: running...
+[hispanic-latino-computing-pioneer] plan: done in 6s
+[hispanic-latino-computing-pioneer] harvest: running...
+[hispanic-latino-computing-pioneer] harvest: done in 0s
+[hispanic-latino-computing-pioneer] filter: running...
+  hispanic-latino-computing-pioneer: batch-00.a: 0 kept
+  hispanic-latino-computing-pioneer: batch-00.b: 0 kept
+
+PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 90 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest
+!! hispanic-latino-computing-pioneer: its plan's sources failed at filter (GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 90 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a li); redrafting the plan once
+
+== pipeline hispanic-latino-computing-pioneer (new plan): scripts/bank/pipeline.py hispanic-latino-computing-pioneer --from plan --force
+[hispanic-latino-computing-pioneer] plan: running...
+[hispanic-latino-computing-pioneer] plan: done in 8s
+[hispanic-latino-computing-pioneer] harvest: running...
+[hispanic-latino-computing-pioneer] harvest: done in 0s
+[hispanic-latino-computing-pioneer] filter: running...
+  hispanic-latino-computing-pioneer: batch-00.b: 0 kept
+  hispanic-latino-computing-pioneer: batch-00.a: 6 kept
+[hispanic-latino-computing-pioneer] filter: done in 12s
+[hispanic-latino-computing-pioneer] compare: running...
+[hispanic-latino-computing-pioneer] compare: done in 0s
+[hispanic-latino-computing-pioneer] escalate: running...
+[hispanic-latino-computing-pioneer] escalate: done in 9s
+[hispanic-latino-computing-pioneer] merge: running...
+
+PIPELINE FAILED: hispanic-latino-computing-pioneer: only 6 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest

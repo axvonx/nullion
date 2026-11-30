@@ -1,0 +1,102 @@
+{
+ "Deluge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BitTorrent client in the scope's BitTorrent family; Repology package lines name it. Leak tier is plausible for a Linux-known client."
+ },
+ "IPFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope explicitly includes IPFS as a file-sharing layer, and the Wikipedia file-sharing category names it. Heisenbug matches the scope example."
+ },
+ "aMule": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distinct eMule fork with its own name (not an inflection of eMule), listed in Repology package names. Leak tier is plausible."
+ },
+ "GiFT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named decentralized file-sharing network in the Wikipedia file-sharing category. Leak tier is plausible for an obscure early network."
+ },
+ "Phex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Gnutella client with its own Wikipedia article. Heisenbug is plausible for an obscure client."
+ },
+ "StealthNet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named file-sharing network in the Wikipedia file-sharing and anonymous file-sharing categories. Heisenbug is plausible."
+ },
+ "ZeroNet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named P2P file-sharing network in both Wikipedia file-sharing categories. Heisenbug is plausible."
+ },
+ "Scour": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named early P2P media-sharing service (Scour Exchange), listed in the Wikipedia file-sharing category. Race fits a specialist-known name."
+ },
+ "Foxy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Gnutella-based P2P client (Foxy (P2P)) in the Wikipedia file-sharing category. Heisenbug is plausible."
+ },
+ "Popcorn Time": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named BitTorrent-based streaming/sharing client in the Wikipedia file-sharing category. NPE is plausible for a widely known app."
+ },
+ "Winny": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Japanese P2P file-sharing network in both Wikipedia file-sharing categories. Leak is plausible."
+ },
+ "eMule": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named eDonkey client with a Wikipedia article. The scope spec's example places eMule in the leak tier, not npe."
+ },
+ "WASTE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named darknet P2P sharing program in both Wikipedia file-sharing categories. Heisenbug is plausible."
+ },
+ "BitTorrent": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Protocol named by its own spec, listed in the Wikipedia file-sharing category. The scope spec's example places BitTorrent in the off-by-one tier, so npe is too deep."
+ },
+ "BearShare": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Gnutella client with a Wikipedia article. Leak is plausible for a 2000s client."
+ },
+ "Transmission": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named BitTorrent client listed in the scope spec's BitTorrent family, and in Repology package names. Heisenbug matches the scope example."
+ },
+ "EiskaltDC++": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Direct Connect client (DC++ fork), listed in Repology package names. Heisenbug is plausible for an obscure client."
+ },
+ "ktorrent": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named KDE BitTorrent client, listed in Repology package names and with a Wikipedia article. Race is plausible for a specialist-known client."
+ },
+ "Morpheus": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named file-sharing program in the scope spec. The scope spec's example places Morpheus in the leak tier, not npe."
+ },
+ "Gnutella": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named decentralized P2P network in the Wikipedia file-sharing category. The scope spec's example places Gnutella in the off-by-one tier, so npe is too deep."
+ }
+}

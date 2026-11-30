@@ -1,0 +1,102 @@
+{
+ "Nestopia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NES emulator packaged in pkgsrc emulators/nestopia and libretro-nestopia; Wikipedia article exists. NPE tier fits a moderately known emulator."
+ },
+ "Citra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "3DS console emulator with Wikipedia article 'Citra (emulator)' in Free video game console emulators category. Memory leak is comparable to Cemu and RPCS3."
+ },
+ "quasi88": {
+  "member": true,
+  "tier_ok": true,
+  "why": "PC-8800 home-computer emulator packaged in pkgsrc emulators/quasi88 and openSUSE. Obscure, so heisenbug fits."
+ },
+ "gnuboy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game Boy emulator packaged in pkgsrc emulators/gnuboy and gnuboy-sdl. Obscure, so heisenbug fits."
+ },
+ "Frodo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C64 emulator packaged in openSUSE Emulators/Other and os4depot emulation/computer (frodo.lha). The Wikipedia hit is a namesake, but the package lines establish it. Obscure, so heisenbug fits."
+ },
+ "DGen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sega Genesis emulator packaged in pkgsrc emulators/dgen and liguros games-emulation/dgen-sdl. DGen/SDL is only a variant of the same entry. Obscure, so heisenbug fits."
+ },
+ "FinalBurn Neo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's In list and leak examples; packaged as emulators/fbneo in pkgsrc. Memory leak matches the spec."
+ },
+ "Yuzu": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Switch emulator named in the scope spec as a historical example and heisenbug example; Wikipedia article 'Yuzu (emulator)' exists."
+ },
+ "DeSmuME": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DS emulator packaged as openSUSE 'desmume' (standalone project) plus pkgsrc libretro-desmume. Memory leak is a plausible mid tier."
+ },
+ "SoftPC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Insignia SoftPC, a PC/DOS emulator with a Wikipedia article 'SoftPC' and an x86 emulators category source line. Historical and obscure, so heisenbug fits."
+ },
+ "ares": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's console emulators list and race examples; packaged in openSUSE and has a Wikipedia article. higan is an alias, not a separate entry."
+ },
+ "RPCS3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's console emulators list and leak examples; packaged in liguros and t2 and has a Wikipedia article."
+ },
+ "MAME": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as an arcade emulator and off-by-one example; packaged in pkgsrc and openSUSE."
+ },
+ "PCSX2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's console emulators list and npe examples; packaged in liguros games-emulation and has a Wikipedia article."
+ },
+ "Hercules": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mainframe emulator named in the scope spec's full-system examples and npe examples; packaged in pkgsrc emulators/hercules and has a Wikipedia article."
+ },
+ "Mupen64": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Short form of Mupen64Plus, which is already a kept entry. The only evidence names Mupen64Plus, so this is an abbreviation and duplicate. Its tier also conflicts with Mupen64Plus at NPE."
+ },
+ "Project64": {
+  "member": true,
+  "tier_ok": true,
+  "why": "N64 emulator listed in the Wikipedia Free video game console emulators category and has its own article. NPE tier is plausible for a known Windows emulator."
+ },
+ "SIMH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Multi-system historical computer simulator/emulator packaged in pkgsrc (simh, open-simh) and has a Wikipedia article. Memory leak tier is plausible."
+ },
+ "Mupen64Plus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "N64 console emulator listed in the scope spec's console emulators sub-kind; packaged in liguros and has a Wikipedia article. NPE matches the spec's examples."
+ },
+ "Caprice32": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amstrad CPC emulator packaged in pkgsrc emulators/caprice32 and openSUSE. Obscure, so heisenbug fits."
+ }
+}

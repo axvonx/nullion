@@ -1,0 +1,64 @@
+{
+ "windows-version": [
+  {
+   "name": "Windows 10 Mobile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows 10X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Mobile 2003",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Mobile 5.0",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Mobile 6.0",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Mobile 6.1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Mobile 6.5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Phone 7",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Phone 8",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Embedded Automotive",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

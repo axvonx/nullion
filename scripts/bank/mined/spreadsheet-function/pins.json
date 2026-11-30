@@ -1,0 +1,38 @@
+{
+ "bitflip": {
+  "name": "DOLLARFR",
+  "why": "It converts a decimal price into fractional dollar notation (for example, 1.125 to 1-1/8), a legacy financial function almost nobody types, but it is real and documented in Excel and LibreOffice Calc."
+ },
+ "womm": [
+  {
+   "name": "INDIRECT",
+   "why": "It builds a cell reference from a text string at calculation time, and its volatility and dynamic-reference tricks are a classic show-off oddity that spreadsheet people love to retell."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "SQRTPI",
+    "why": "It returns the square root of number times pi, an exotic engineering-style function that is real and verifiable but rarely typed."
+   },
+   {
+    "name": "FACTDOUBLE",
+    "why": "It computes the double factorial, a mathematical curiosity that is real and documented but almost never used in practice."
+   },
+   {
+    "name": "BESSELJ",
+    "why": "It evaluates the Bessel function of the first kind, a deep engineering function that is exotic and verifiable but niche."
+   }
+  ],
+  "womm": [
+   {
+    "name": "SUMPRODUCT",
+    "why": "It is the array-math workhorse that show-offs reach for to replace helper columns, but it is more a power tool than a famous oddity."
+   },
+   {
+    "name": "OFFSET",
+    "why": "It returns a shifted reference that can resize ranges dynamically, a clever trick, though it is less of a retold story than INDIRECT."
+   }
+  ]
+ }
+}

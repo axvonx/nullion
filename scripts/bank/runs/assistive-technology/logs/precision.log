@@ -1,0 +1,15 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py assistive-technology sample  [0s, exit 0]
+assistive-technology: sampled 20 of 95 unconfirmed answers -> scripts/bank/mined/assistive-technology/sample.json
+
+--- haiku call, 22s, exit 0, prompt 11031 chars, stdout 4146 chars
+true, "tier_ok": true, "why": "Listed in the Screen readers category with a Wikipedia article; historical Mac screen reader, in scope. Obscure, so Heisenbug fits."}, "Liblouis": {"member": true, "tier_ok": true, "why": "Listed in the Repology accessibility category; open-source braille translation software used by screen readers, a named assistive product. Specialist-known, so Race condition fits."}, "BrailleNote": {"member": true, "tier_ok": true, "why": "Named in the NVDA brailleDisplayDrivers and brltty Drivers/Braille listings and has a Wikipedia article; a braille note-taker, in scope. Specialist-known, so Race condition fits."}, "tdsr": {"member": true, "tier_ok": true, "why": "Listed in the Repology accessibility package names; a console screen reader for Linux, in scope. Obscure, so Heisenbug fits."}, "OrCam device": {"member": true, "tier_ok": true, "why": "Listed in the Assistive technology category and has a Wikipedia article; a wearable reading aid for the visually impaired, in scope. Alias OrCam is the same entry."}, "Narrator": {"member": true, "tier_ok": false, "why": "Listed in the Screen readers category; Windows built-in screen reader, in scope. The scope places it in off-by-one, so Null pointer exception is too deep."}, "Ease of Access": {"member": true, "tier_ok": false, "why": "Name of the Windows built-in accessibility feature set (source-less, from memory); in scope as an OS built-in feature. Widely known to Windows users, so Memory leak is too deep."}}
+stderr: usage: 5529 in, 4722 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py assistive-technology score  [0s, exit 0]
+assistive-technology: precision 100% (20/20), tier ok 15/20
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py assistive-technology sample  [0s, exit 0]
+assistive-technology: sampled 20 of 95 unconfirmed answers -> scripts/bank/mined/assistive-technology/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py assistive-technology score  [0s, exit 0]
+assistive-technology: precision 100% (20/20), tier ok 15/20
+

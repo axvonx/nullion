@@ -1,0 +1,203 @@
+{
+ "neural-network-architecture": [
+  {
+   "name": "Bidirectional recurrent neural network",
+   "aliases": [
+    "Bidirectional recurrent neural networks"
+   ],
+   "judge": "leak",
+   "why": "Named RNN variant; textbook design"
+  },
+  {
+   "name": "Early-exit network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Technique more than named architecture"
+  },
+  {
+   "name": "Feedforward neural network",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Generic family named in spec"
+  },
+  {
+   "name": "General regression neural network",
+   "aliases": [
+    "GRNN"
+   ],
+   "judge": "race",
+   "why": "Named Specht design"
+  },
+  {
+   "name": "Modular neural network",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Family name; may be generic"
+  },
+  {
+   "name": "Siamese neural network",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named twin-branch architecture"
+  },
+  {
+   "name": "Wasserstein GAN",
+   "aliases": [
+    "WGAN"
+   ],
+   "judge": "race",
+   "why": "Named GAN variant, own design"
+  },
+  {
+   "name": "Neural gas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named vector-quantization network"
+  },
+  {
+   "name": "Adaptive resonance theory",
+   "aliases": [
+    "ART"
+   ],
+   "judge": "race",
+   "why": "Named ART network family"
+  },
+  {
+   "name": "Grossberg network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named competitive network model"
+  },
+  {
+   "name": "Random neural network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Gelenbe model"
+  },
+  {
+   "name": "Tensor product network",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named Smolensky architecture"
+  },
+  {
+   "name": "Relation network",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named relational reasoning architecture"
+  },
+  {
+   "name": "Interactive activation and competition networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named McClelland-Rumelhart model"
+  },
+  {
+   "name": "Compositional pattern-producing network",
+   "aliases": [
+    "CPPN"
+   ],
+   "judge": "heisenbug",
+   "why": "Named generative network design"
+  },
+  {
+   "name": "Convolutional deep belief network",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named convolutional DBN variant"
+  },
+  {
+   "name": "Hyper basis function network",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named RBF variant"
+  },
+  {
+   "name": "Cerebellar model articulation controller",
+   "aliases": [
+    "CMAC"
+   ],
+   "judge": "race",
+   "why": "Named neural associative architecture"
+  },
+  {
+   "name": "Receptron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Historic name; may alias perceptron"
+  },
+  {
+   "name": "ADALINE",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named early adaptive linear network"
+  },
+  {
+   "name": "Efficiently updatable neural network",
+   "aliases": [
+    "NNUE"
+   ],
+   "judge": "race",
+   "why": "Named Stockfish evaluation architecture"
+  },
+  {
+   "name": "Adaptive neuro fuzzy inference system",
+   "aliases": [
+    "ANFIS"
+   ],
+   "judge": "race",
+   "why": "Named neuro-fuzzy network"
+  },
+  {
+   "name": "Inception-ResNet-v2",
+   "aliases": [
+    "inception_resnet_v2"
+   ],
+   "judge": "race",
+   "why": "Named Inception variant in Keras"
+  },
+  {
+   "name": "MobileNetV2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named CNN architecture, torchvision"
+  },
+  {
+   "name": "MobileNetV3",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named CNN architecture, torchvision"
+  },
+  {
+   "name": "ShuffleNetV2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named CNN architecture, torchvision"
+  },
+  {
+   "name": "WaveNet",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named dilated-convolution architecture"
+  },
+  {
+   "name": "Region-based convolutional neural network",
+   "aliases": [
+    "R-CNN"
+   ],
+   "judge": "leak",
+   "why": "Named detection architecture"
+  },
+  {
+   "name": "Group method of data handling",
+   "aliases": [
+    "GMDH"
+   ],
+   "judge": "heisenbug",
+   "why": "Named polynomial network family"
+  }
+ ]
+}

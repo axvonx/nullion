@@ -305,9 +305,9 @@ def sources_of_heading(h: str) -> list[tuple[str, str]]:
         return [REPOLOGY]
     m = GH_RE.match(h) or REPO_ONLY_RE.match(h)
     if m:
-        if m.group(1) not in REPOS:
-            raise SourceError(f"unknown GitHub source {m.group(1)!r} (heading {h!r}): add it to REPOS in source-names.py")
-        return [REPOS[m.group(1)]]
+        # A repo REPOS does not name is still attributed exactly: to itself on GitHub. REPOS only gives the
+        # well-known ones a nicer name (LLM plans pick new repos every batch: searx, nvda, pytorch/vision, apache/poi).
+        return [REPOS.get(m.group(1)) or S(m.group(1), f"https://github.com/{m.group(1)}")]
     m = REG_RE.match(h)
     if m:
         path = m.group(1)

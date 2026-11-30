@@ -1,0 +1,102 @@
+{
+ "Hike Messenger": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Wikipedia article 'Hike Messenger' covers a real, in-scope messaging service. Heisenbug is too deep for an app with a mass user base in India."
+ },
+ "Skype": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named as an off-by-one example in the scope spec. 'Skype Messenger' is an alias. Repology and Wikipedia evidence also present."
+ },
+ "Gajim": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XMPP client named in the scope spec's race examples. Repology and Wikipedia XMPP clients category evidence."
+ },
+ "OMA Instant Messaging and Presence Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real OMA IMPS protocol standard, in scope. Wikipedia article and IMS services category evidence. 'IMPS' is an abbreviation alias."
+ },
+ "Session": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Bare generic word. The only evidence is a disambiguation page and unrelated protocols (Session Description Protocol, Message Session Relay Protocol). Not a named messenger."
+ },
+ "Conversations": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Android XMPP client named in the scope spec's race examples. 'Conversations (software)' is an alias. Wikipedia XMPP clients category evidence."
+ },
+ "Tango": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real mobile messaging and calling app, in scope. Evidence is only a disambiguation page, and it is too well known for heisenbug."
+ },
+ "AIM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named as an off-by-one example in the scope spec. 'AOL Instant Messenger' and 'AOL IM' are aliases."
+ },
+ "IRC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Internet Relay Chat is a text chat protocol that messengers and clients spoke. Evidence: irc-otr in the Instant Messenger category and the IRC clients category. Widely known, so NPE fits."
+ },
+ "SILC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real secure chat protocol and client (Secure Internet Live Conferencing). Expansion is an alias. Obscure, so heisenbug fits."
+ },
+ "Zephyr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MIT's Zephyr real-time messaging and notification system, a real named instant-messaging system. Disambiguation page evidence. Obscure, so heisenbug fits."
+ },
+ "Kadu": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Polish instant messaging client for the Gadu-Gadu network, a real named client. Disambiguation page evidence. Niche, so heisenbug fits."
+ },
+ "SIMPLE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IETF SIP extension for instant messaging and presence (SIP for Instant Messaging and Presence Leveraging Extensions). Real protocol, in scope. Specialist tier fits."
+ },
+ "Viber": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real messaging service and client with Repology and Wikipedia evidence. Widely known, so NPE fits."
+ },
+ "Kik": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real messaging service (Kik Messenger). 'Kik Messenger' is an alias. Known to many but not universally, so leak fits."
+ },
+ "BlackBerry Messenger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named as a race example in the scope spec. 'BBM' is an alias."
+ },
+ "IBM Sametime": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Enterprise messenger named as a heisenbug example in the scope spec. 'Sametime' is an alias."
+ },
+ "Miranda NG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Miranda IM's successor, named in the scope spec's leak examples. Wikipedia XMPP and IRC clients evidence. 'Miranda IM' is an alias."
+ },
+ "Gadu-Gadu": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named as a heisenbug example in the scope spec. Real Polish messaging service."
+ },
+ "Xabber": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XMPP client with Wikipedia XMPP clients category evidence. Niche, so heisenbug fits."
+ }
+}

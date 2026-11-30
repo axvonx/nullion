@@ -1,0 +1,117 @@
+[
+ {
+  "name": "Napster",
+  "aliases": [
+   "Napster Inc",
+   "Napster 1.0"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Hotline",
+  "aliases": [
+   "Hotline Connect",
+   "Hotline Server"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gnutella",
+  "aliases": [
+   "Gnutella network",
+   "Gnutella protocol"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "eDonkey",
+  "aliases": [
+   "eDonkey2000",
+   "eDonkey network",
+   "ed2k"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FastTrack",
+  "aliases": [
+   "Fasttrack",
+   "FastTrack network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Freenet",
+  "aliases": [
+   "Hyphanet",
+   "Freenet project"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BitTorrent",
+  "aliases": [
+   "Bittorrent",
+   "BT protocol",
+   "Bram Cohen BitTorrent"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "µTorrent",
+  "aliases": [
+   "uTorrent",
+   "utorrent",
+   "Micro Torrent"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "qBittorrent",
+  "aliases": [
+   "QBittorrent",
+   "qbittorrent client"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Soulseek",
+  "aliases": [
+   "SoulSeek",
+   "Soulseek client"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Kazaa",
+  "aliases": [
+   "KaZaA",
+   "Kazaa Media Desktop"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LimeWire",
+  "aliases": [
+   "Limewire",
+   "LimeWire client"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "eMule",
+  "aliases": [
+   "eMule client",
+   "Emule"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Morpheus",
+  "aliases": [
+   "Morpheus client",
+   "Morpheus P2P"
+  ],
+  "tier": "npe"
+ }
+]

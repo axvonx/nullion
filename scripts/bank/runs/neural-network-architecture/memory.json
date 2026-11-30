@@ -1,0 +1,686 @@
+{
+ "subkinds": [
+  {
+   "name": "feedforward networks",
+   "answers": [
+    {
+     "name": "Perceptron",
+     "aliases": [
+      "perceptrons",
+      "single-layer perceptron",
+      "Rosenblatt perceptron"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Multilayer perceptron",
+     "aliases": [
+      "MLP",
+      "multi-layer perceptron"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Feedforward neural network",
+     "aliases": [
+      "feedforward network",
+      "feed-forward neural network",
+      "FNN"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Siamese network",
+     "aliases": [
+      "siamese neural network",
+      "Siamese neural network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Radial basis function network",
+     "aliases": [
+      "RBF network",
+      "RBFN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Highway network",
+     "aliases": [
+      "highway neural network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Spiking neural network",
+     "aliases": [
+      "SNN",
+      "spiking network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Neural ODE",
+     "aliases": [
+      "neural ordinary differential equation",
+      "neural differential equations"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kohonen self-organizing map",
+     "aliases": [
+      "self-organizing map",
+      "SOM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Extreme learning machine",
+     "aliases": [
+      "ELM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cascade-correlation network",
+     "aliases": [
+      "cascade correlation",
+      "cascade-correlation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hypernetwork",
+     "aliases": [
+      "hypernetworks",
+      "hyper network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mixture density network",
+     "aliases": [
+      "MDN",
+      "mixture density"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Learning vector quantization",
+     "aliases": [
+      "LVQ"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Adaptive resonance theory",
+     "aliases": [
+      "ART network",
+      "adaptive resonance"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Neural gas",
+     "aliases": [
+      "neural gas network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Counter-propagation network",
+     "aliases": [
+      "counterpropagation network",
+      "CPN"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial neural networks",
+     "why": "general ANN category listing feedforward and competitive-learning designs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Neural network architectures",
+     "why": "architecture category that names many feedforward designs"
+    },
+    {
+     "kind": "github",
+     "ref": "keras-team/keras",
+     "path": "keras/src/layers/core",
+     "why": "core dense and feedforward layer code, cross-checks the feedforward family"
+    }
+   ]
+  },
+  {
+   "name": "convolutional networks",
+   "answers": [
+    {
+     "name": "CNN",
+     "aliases": [
+      "convolutional neural network",
+      "ConvNet",
+      "convnet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LeNet",
+     "aliases": [
+      "LeNet-5",
+      "lenet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AlexNet",
+     "aliases": [
+      "Alex net",
+      "alexnet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VGG",
+     "aliases": [
+      "VGGNet",
+      "VGG-16"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GoogLeNet",
+     "aliases": [
+      "Inception",
+      "Inception v1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ResNet",
+     "aliases": [
+      "residual network",
+      "Residual network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "U-Net",
+     "aliases": [
+      "UNet",
+      "U Net"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Capsule network",
+     "aliases": [
+      "CapsNet",
+      "capsule net"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WaveNet",
+     "aliases": [
+      "wavenet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PixelCNN",
+     "aliases": [
+      "Pixel CNN",
+      "PixelCNN++"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spatial transformer network",
+     "aliases": [
+      "STN",
+      "spatial transformer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Neocognitron",
+     "aliases": [
+      "neo-cognitron"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pytorch/vision",
+     "path": "torchvision/models",
+     "why": "canonical implementations of LeNet-era, AlexNet, VGG, GoogLeNet and ResNet families"
+    },
+    {
+     "kind": "github",
+     "ref": "keras-team/keras",
+     "path": "keras/src/applications",
+     "why": "named CNN application models, overlaps with the existing listing"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Neural network architectures",
+     "why": "names convolutional designs such as U-Net and capsule networks"
+    }
+   ]
+  },
+  {
+   "name": "recurrent networks",
+   "answers": [
+    {
+     "name": "RNN",
+     "aliases": [
+      "recurrent neural network",
+      "Recurrent neural network",
+      "vanilla RNN"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LSTM",
+     "aliases": [
+      "long short-term memory",
+      "Long short-term memory",
+      "long short term memory"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GRU",
+     "aliases": [
+      "gated recurrent unit",
+      "Gated recurrent unit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Elman network",
+     "aliases": [
+      "Elman RNN",
+      "simple recurrent network",
+      "SRN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bidirectional RNN",
+     "aliases": [
+      "BRNN",
+      "bidirectional recurrent neural network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Time delay neural network",
+     "aliases": [
+      "TDNN"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Echo state network",
+     "aliases": [
+      "ESN",
+      "echo state"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "keras-team/keras",
+     "path": "keras/src/layers/rnn",
+     "why": "LSTM, GRU and simple RNN layer implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Recurrent neural networks",
+     "why": "recurrent network category listing"
+    }
+   ]
+  },
+  {
+   "name": "attention and transformer networks",
+   "answers": [
+    {
+     "name": "Transformer",
+     "aliases": [
+      "transformer network",
+      "transformer model"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BERT",
+     "aliases": [
+      "Bidirectional Encoder Representations from Transformers",
+      "bert"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Vision Transformer",
+     "aliases": [
+      "ViT",
+      "vision transformer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Swin Transformer",
+     "aliases": [
+      "Swin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Perceiver",
+     "aliases": [
+      "Perceiver IO"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Longformer",
+     "aliases": [
+      "long-document Transformer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Transformer-XL",
+     "aliases": [
+      "TransformerXL",
+      "Transformer XL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reformer",
+     "aliases": [
+      "Reformer network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pointer network",
+     "aliases": [
+      "Ptr-Net",
+      "pointer networks"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "huggingface/transformers",
+     "path": "src/transformers/models",
+     "why": "one directory per transformer architecture family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Neural network architectures",
+     "why": "lists transformer-era architectures"
+    }
+   ]
+  },
+  {
+   "name": "state-space sequence models",
+   "answers": [
+    {
+     "name": "Mamba",
+     "aliases": [
+      "Mamba SSM",
+      "mamba model"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "S4",
+     "aliases": [
+      "structured state space sequence model",
+      "structured state space"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RWKV",
+     "aliases": [
+      "Receptance Weighted Key Value"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "H3",
+     "aliases": [
+      "Hungry Hungry Hippos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hyena",
+     "aliases": [
+      "Hyena hierarchy",
+      "HyenaDNA"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "state-spaces/mamba",
+     "path": "mamba_ssm/modules",
+     "why": "Mamba block and SSM module implementations"
+    }
+   ]
+  },
+  {
+   "name": "graph neural networks",
+   "answers": [
+    {
+     "name": "GCN",
+     "aliases": [
+      "graph convolutional network",
+      "Graph convolutional network",
+      "graph convolution network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GAT",
+     "aliases": [
+      "graph attention network",
+      "Graph attention network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Graph neural network",
+     "aliases": [
+      "GNN",
+      "graph neural networks"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GraphSAGE",
+     "aliases": [
+      "graph sample and aggregate",
+      "SAGE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Message passing neural network",
+     "aliases": [
+      "MPNN",
+      "message passing network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Graph isomorphism network",
+     "aliases": [
+      "GIN"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pyg-team/pytorch_geometric",
+     "path": "torch_geometric/nn/conv",
+     "why": "GCN, GAT, GraphSAGE and GIN convolution layers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial neural networks",
+     "why": "general listing that includes graph network entries"
+    }
+   ]
+  },
+  {
+   "name": "generative and energy-based models",
+   "answers": [
+    {
+     "name": "GAN",
+     "aliases": [
+      "generative adversarial network",
+      "Generative adversarial network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Autoencoder",
+     "aliases": [
+      "auto-encoder",
+      "autoencoder network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Variational autoencoder",
+     "aliases": [
+      "VAE",
+      "variational auto-encoder"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hopfield network",
+     "aliases": [
+      "Hopfield net",
+      "modern Hopfield network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Boltzmann machine",
+     "aliases": [
+      "Boltzmann machines"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Restricted Boltzmann machine",
+     "aliases": [
+      "RBM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Deep belief network",
+     "aliases": [
+      "DBN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stacked autoencoder",
+     "aliases": [
+      "stacked auto-encoder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Denoising autoencoder",
+     "aliases": [
+      "denoising auto-encoder",
+      "DAE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Deep Boltzmann machine",
+     "aliases": [
+      "DBM"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "pytorch/examples",
+     "path": "vae",
+     "why": "reference variational autoencoder implementation"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Neural network architectures",
+     "why": "lists GAN, autoencoder and Boltzmann-family designs"
+    }
+   ]
+  },
+  {
+   "name": "memory-augmented networks",
+   "answers": [
+    {
+     "name": "Memory network",
+     "aliases": [
+      "MemNN",
+      "end-to-end memory network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Neural Turing machine",
+     "aliases": [
+      "NTM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Differentiable neural computer",
+     "aliases": [
+      "DNC"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Artificial neural networks",
+     "why": "general category that includes memory-augmented designs"
+    }
+   ]
+  }
+ ]
+}

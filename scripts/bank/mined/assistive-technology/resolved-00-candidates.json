@@ -1,0 +1,238 @@
+{
+ "assistive-technology": [
+  {
+   "name": "ZoomText",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Named magnification product, spec example"
+  },
+  {
+   "name": "Windows Magnifier",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Built-in OS magnification feature"
+  },
+  {
+   "name": "Windows Speech Recognition",
+   "aliases": [],
+   "judge": "race",
+   "why": "Built-in speech control feature"
+  },
+  {
+   "name": "Voice Access",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Android speech control feature"
+  },
+  {
+   "name": "Voice Control",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple speech control feature"
+  },
+  {
+   "name": "Dwell Click",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named pointer accommodation feature"
+  },
+  {
+   "name": "Switch Control",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Built-in switch access feature"
+  },
+  {
+   "name": "Kurzweil 1000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Reading aid for blind users"
+  },
+  {
+   "name": "Intel Reader",
+   "aliases": [],
+   "judge": "race",
+   "why": "Reading aid for visually impaired"
+  },
+  {
+   "name": "Live Caption",
+   "aliases": [],
+   "judge": "race",
+   "why": "Captioning aid, in scope"
+  },
+  {
+   "name": "Tobii Dynavox",
+   "aliases": [],
+   "judge": "race",
+   "why": "Eye-gaze assistive hardware and software"
+  },
+  {
+   "name": "Dolphin SuperNova",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Magnification and screen reader product"
+  },
+  {
+   "name": "Windows Eye Control",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in eye-gaze control feature"
+  },
+  {
+   "name": "Braille Sense",
+   "aliases": [],
+   "judge": "race",
+   "why": "Braille note-taker device"
+  },
+  {
+   "name": "Braille embosser",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Generic braille hardware class",
+   "confidence": "low"
+  },
+  {
+   "name": "Braigo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Braille note-taker device"
+  },
+  {
+   "name": "DotPad",
+   "aliases": [],
+   "judge": "race",
+   "why": "Tactile display for blind users"
+  },
+  {
+   "name": "Canute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Braille display, brltty driver"
+  },
+  {
+   "name": "CombiBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Braille display, brltty driver"
+  },
+  {
+   "name": "Brainport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tongue-based vision substitution aid"
+  },
+  {
+   "name": "Remote infrared audible signage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Blind wayfinding assistive system",
+   "confidence": "low"
+  },
+  {
+   "name": "Talking tactile tablet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tactile map aid for blind"
+  },
+  {
+   "name": "DECtalk",
+   "aliases": [],
+   "judge": "race",
+   "why": "Speech synthesizer used by AT"
+  },
+  {
+   "name": "Sip-and-puff",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named alternative input aid"
+  },
+  {
+   "name": "Woomer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux screen magnifier"
+  },
+  {
+   "name": "Yasr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux terminal screen reader"
+  },
+  {
+   "name": "tdsr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux terminal screen reader"
+  },
+  {
+   "name": "Speakup",
+   "aliases": [],
+   "judge": "race",
+   "why": "Linux kernel screen reader"
+  },
+  {
+   "name": "Liblouis",
+   "aliases": [],
+   "judge": "race",
+   "why": "Braille translation software, borderline",
+   "confidence": "low"
+  },
+  {
+   "name": "edbrowse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Accessible text-mode browser for blind"
+  },
+  {
+   "name": "Vinux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux distribution for blind users",
+   "confidence": "low"
+  },
+  {
+   "name": "Footmouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Foot-operated pointing aid"
+  },
+  {
+   "name": "BrailleLite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Braille display, brltty driver"
+  },
+  {
+   "name": "TechniBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Braille display, brltty driver"
+  },
+  {
+   "name": "VisioBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Braille display, brltty driver"
+  },
+  {
+   "name": "Albatross",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Braille display, brltty driver"
+  },
+  {
+   "name": "RoboBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Text-to-speech service for impaired readers"
+  },
+  {
+   "name": "Dasher",
+   "aliases": [
+    "Dasher (software)"
+   ],
+   "judge": "heisenbug",
+   "why": "Text-entry aid for AAC users"
+  }
+ ]
+}

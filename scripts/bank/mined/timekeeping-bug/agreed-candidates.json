@@ -1,0 +1,53 @@
+{
+ "timekeeping-bug": [
+  {
+   "name": "GPS week number rollover",
+   "aliases": [
+    "GPS week rollover"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Year 2000 problem",
+   "aliases": [
+    "Y2K",
+    "Millennium bug"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Year 2038 problem",
+   "aliases": [
+    "Y2038",
+    "Y2038 problem",
+    "2038 problem"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Y2K22 bug",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "2012 leap second",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zune leap-year freeze",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Windows NT 49.7-day rollover",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cloudflare 2017 leap second",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

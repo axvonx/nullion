@@ -1,0 +1,13 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py computer-port /Users/axvon/nullion/scripts/bank/mined/computer-port/final.json /Users/axvon/nullion/scripts/bank/mined/computer-port/agreed /Users/axvon/nullion/scripts/bank/mined/computer-port/resolved  [0s, exit 0]
+computer-port: 77 new candidates -> /Users/axvon/nullion/scripts/bank/mined/computer-port/final.json; 0 aliases added to bank/everyday-computing/computer-port.md
+
+--- haiku call, 3s, exit 0, prompt 1075 chars, stdout 237 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different"}
+stderr: usage: 1793 in, 423 out
+--- haiku call, 10s, exit 0, prompt 5906 chars, stdout 1332 chars
+{"bitflip": {"name": "Concentric twinax connector", "why": "A real but rarely seen coaxial-style connector with a concentric pin-and-shell layout that almost nobody would name unprompted."}, "womm": [], "womm_none": "No candidate is a famous oddity, in-joke, or cult story; the strongest names are just obscure or historically notable, which the rule says does not qualify.", "contenders": {"bitflip": [{"name": "Micro ribbon connector", "why": "A real, obscure D-style ribbon connector family that is almost never named outside specialist or legacy contexts."}, {"name": "XJACK", "why": "A little-known proprietary panel jack that few players would recognise, making it a plausible deep-cut pick."}, {"name": "Nokia Pop-Port", "why": "A proprietary Nokia phone connector that is real and verifiable but uncommon outside mobile-history trivia."}], "womm": [{"name": "Banana connector", "why": "Its fruit-shaped name is whimsical, but it is a plain, common plug rather than a known oddity or story."}, {"name": "Registered jack", "why": "The RJ-family name is widely known and sometimes misused, but it is ordinary networking knowledge rather than a clever reach."}, {"name": "Belling-Lee connector", "why": "Its name comes from a British company and is a neat trivia tidbit, though it is not a famous in-joke or cult reference."}]}}
+stderr: usage: 3957 in, 1705 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/computer-port/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+computer-port: filled 77 answers
+then: npm run bank:index && npm test
+

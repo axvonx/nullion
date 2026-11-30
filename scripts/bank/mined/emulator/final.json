@@ -1,0 +1,529 @@
+{
+ "emulator": [
+  {
+   "name": "MAME",
+   "aliases": [
+    "Multiple Arcade Machine Emulator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "FinalBurn Neo",
+   "aliases": [
+    "fbneo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mednafen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UAE",
+   "aliases": [
+    "UAE (emulator)",
+    "Unix Amiga Emulator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DOSBox",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Basilisk II",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hatari",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fuse",
+   "aliases": [
+    "fuse-emulator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "86Box",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VICE",
+   "aliases": [
+    "Versatile Commodore Emulator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [
+    "dolphin-emu",
+    "Dolphin (emulator)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bsnes",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ares",
+   "aliases": [
+    "higan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Snes9x",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PCSX2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RPCS3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mupen64Plus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cemu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ryujinx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yuzu",
+   "aliases": [
+    "Yuzu (emulator)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [
+    "Quick Emulator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bochs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hercules",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Nestopia",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Stella",
+   "aliases": [
+    "Stella (emulator)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Citra",
+   "aliases": [
+    "Citra (emulator)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ZSNES",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PPSSPP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Project64",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PearPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Multi Emulator Super System",
+   "aliases": [
+    "MESS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SoftPC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari800",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Caprice32",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCEUX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mGBA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VisualBoyAdvance",
+   "aliases": [
+    "vbam",
+    "visualboyadvance-m"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Flycast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DeSmuME",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "melonDS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xemu",
+   "aliases": [
+    "Xemu (emulator)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ShadPS4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virtual Jaguar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Yabause",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIMH",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mini vMac",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DOSEMU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virtual PC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "RealPC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JPC",
+   "aliases": [
+    "JPC (emulator)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bleem!",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EPSXe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Connectix Virtual Game Station",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NESticle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "UltraHLE",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Project Unreality",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PCSX-Reloaded",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wzonka-Lad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Fellow",
+   "aliases": [
+    "Fellow (emulator)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frodo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimCoupe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Free42",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xtrs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "x48",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "quasi88",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XRoar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gnuboy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SameBoy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tuxnes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gens",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DGen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMS Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "openMSX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mac286",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "UAE",
+    "b": "Fuse",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UAE",
+    "b": "Yuzu",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UAE",
+    "b": "QEMU",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UAE",
+    "b": "Citra",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UAE",
+    "b": "Xemu",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fuse",
+    "b": "Yuzu",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fuse",
+    "b": "Stella",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fuse",
+    "b": "Xemu",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fuse",
+    "b": "Fellow",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yuzu",
+    "b": "Xemu",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QEMU",
+    "b": "Xemu",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QEMU",
+    "b": "JPC",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stella",
+    "b": "Fellow",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Citra",
+    "b": "JPC",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "emulator": [
+   "emulator"
+  ]
+ }
+}

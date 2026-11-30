@@ -1,0 +1,137 @@
+{
+ "display-technology": [
+  {
+   "name": "Gyricon",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Scope-listed bistable reflective display"
+  },
+  {
+   "name": "Twisted nematic field effect",
+   "aliases": [
+    "Twisted nematic"
+   ],
+   "judge": "npe",
+   "why": "Transmissive LCD sub-kind; TN panels common"
+  },
+  {
+   "name": "Guest-host display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dye-doped LCD technology; specialist field"
+  },
+  {
+   "name": "Phosphorescent organic light-emitting diode",
+   "aliases": [
+    "PHOLED"
+   ],
+   "judge": "race",
+   "why": "Emissive OLED variant; specialist knowledge"
+  },
+  {
+   "name": "Segment display",
+   "aliases": [
+    "Seven-segment display"
+   ],
+   "judge": "npe",
+   "why": "Character display; seven-segment widely known"
+  },
+  {
+   "name": "Dot-matrix display",
+   "aliases": [
+    "Dot matrix"
+   ],
+   "judge": "leak",
+   "why": "Character and pixel display; systems people know"
+  },
+  {
+   "name": "Crystal LED",
+   "aliases": [],
+   "judge": "race",
+   "why": "Specialist emissive LED display technology"
+  },
+  {
+   "name": "Flying-spot store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vacuum-tube storage display; deep internals"
+  },
+  {
+   "name": "Quintrix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unsure display technology; verify"
+  },
+  {
+   "name": "Lightguide display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unsure if image-making display"
+  },
+  {
+   "name": "Fog display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Projection onto fog; membership unsure"
+  },
+  {
+   "name": "Fiber-optic display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Fibre-faceplate display; membership unsure"
+  },
+  {
+   "name": "e-ink",
+   "aliases": [
+    "E Ink",
+    "electronic paper"
+   ],
+   "judge": "off-by-one",
+   "why": "Bistable e-paper; memory, no batch line"
+  },
+  {
+   "name": "DLP",
+   "aliases": [
+    "Digital Light Processing"
+   ],
+   "judge": "npe",
+   "why": "Projection tech; memory, no batch line"
+  },
+  {
+   "name": "split-flap display",
+   "aliases": [
+    "Solari board"
+   ],
+   "judge": "race",
+   "why": "Electromechanical flap display; memory only"
+  },
+  {
+   "name": "VFD",
+   "aliases": [
+    "vacuum fluorescent display"
+   ],
+   "judge": "npe",
+   "why": "Vacuum fluorescent character display; memory only"
+  },
+  {
+   "name": "SED",
+   "aliases": [
+    "surface-conduction electron-emitter display"
+   ],
+   "judge": "heisenbug",
+   "why": "Canon/Toshiba emitter display; memory only"
+  },
+  {
+   "name": "Tektronix storage tube",
+   "aliases": [
+    "storage tube"
+   ],
+   "judge": "heisenbug",
+   "why": "Storage CRT display; memory only"
+  }
+ ]
+}

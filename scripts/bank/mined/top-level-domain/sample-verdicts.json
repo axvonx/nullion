@@ -1,0 +1,102 @@
+{
+ "ac": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ascension Island ccTLD, listed in the Top-level domains and Country codes source categories. Obscure enough for the leak tier."
+ },
+ "pe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Peru ccTLD, listed in both source categories. Specialist knowledge fits Race condition."
+ },
+ "swiss": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2015 gTLD .swiss, listed in the Top-level domains and Generic TLD source categories. Niche enough for Memory leak."
+ },
+ "qa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Qatar ccTLD, listed in both source categories. Race condition is plausible."
+ },
+ "cyou": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2012-expansion gTLD .cyou, listed in the Top-level domains and Generic TLD source categories. Niche enough for Memory leak."
+ },
+ "do": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dominican Republic ccTLD, listed in both source categories. Specialist knowledge fits Memory leak."
+ },
+ "museum": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sponsored gTLD in the scope spec's In list and named as a leak example. Source lines list it as a TLD. Memory leak matches the leak tier."
+ },
+ "tt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Trinidad and Tobago ccTLD, listed in both source categories. Race condition is plausible."
+ },
+ "dz": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Algeria ccTLD, listed in both source categories. Race condition is plausible."
+ },
+ "gp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Guadeloupe ccTLD, listed in both source categories. Race condition is plausible."
+ },
+ "ao": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Angola ccTLD, listed in both source categories. Race condition is plausible."
+ },
+ "bw": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Botswana ccTLD, listed in both source categories. Race condition is plausible."
+ },
+ "mh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Marshall Islands ccTLD, listed in both source categories. Race condition is plausible."
+ },
+ "dj": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Djibouti ccTLD, listed in both source categories. The Disc jockey article is a namesake and does not affect membership. Race condition is plausible."
+ },
+ "mg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Madagascar ccTLD, listed in both source categories. Race condition is plausible."
+ },
+ "gr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Greece ccTLD, listed in both source categories. Race condition is plausible."
+ },
+ "tl": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Timor-Leste ccTLD, listed in both source categories. Memory leak fits its obscurity."
+ },
+ "ca": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canada ccTLD, listed in both source categories. The alias 'canada' is a country name, not a DNS spelling variant, so it does not change membership. Null pointer exception fits, since it is widely known."
+ },
+ "tw": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Taiwan ccTLD, listed in both source categories. Null pointer exception is plausible."
+ },
+ "nr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nauru ccTLD, listed in both source categories. Race condition is plausible."
+ }
+}

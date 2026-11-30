@@ -1,0 +1,422 @@
+[
+ {
+  "name": "ZoomText",
+  "a": {
+   "name": "ZoomText",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Magnifier",
+  "a": {
+   "name": "Windows Magnifier",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Speech Recognition",
+  "a": {
+   "name": "Windows Speech Recognition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Voice Access",
+  "a": {
+   "name": "Voice Access",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Voice Control",
+  "a": {
+   "name": "Voice Control",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dwell Click",
+  "a": {
+   "name": "Dwell Click",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Switch Control",
+  "a": {
+   "name": "Switch Control",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kurzweil 1000",
+  "a": {
+   "name": "Kurzweil 1000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Intel Reader",
+  "a": {
+   "name": "Intel Reader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Intel Reader (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Live Caption",
+  "a": {
+   "name": "Live Caption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tobii Dynavox",
+  "a": {
+   "name": "Tobii Dynavox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dolphin SuperNova",
+  "a": {
+   "name": "Dolphin SuperNova",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Eye Control",
+  "a": {
+   "name": "Windows Eye Control",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Braille Sense",
+  "a": {
+   "name": "Braille Sense",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Braille embosser",
+  "a": {
+   "name": "Braille embosser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Braille embosser (Wikipedia Category:Braille (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Braigo",
+  "a": {
+   "name": "Braigo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Braigo (Wikipedia Category:Braille (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DotPad",
+  "a": {
+   "name": "DotPad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DotPad (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Canute",
+  "a": {
+   "name": "Canute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Canute (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CombiBraille",
+  "a": {
+   "name": "CombiBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CombiBraille (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Brainport",
+  "a": {
+   "name": "Brainport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brainport (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Remote infrared audible signage",
+  "a": {
+   "name": "Remote infrared audible signage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Remote infrared audible signage (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Talking tactile tablet",
+  "a": {
+   "name": "Talking tactile tablet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Talking tactile tablet (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DECtalk",
+  "a": {
+   "name": "DECtalk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DECtalk (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sip-and-puff",
+  "a": {
+   "name": "Sip-and-puff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sip-and-puff (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Woomer",
+  "a": {
+   "name": "Woomer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "woomer (Repology altsisyphus category Accessibility (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yasr",
+  "a": {
+   "name": "Yasr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "yasr (Repology altsisyphus category Accessibility (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tdsr",
+  "a": {
+   "name": "tdsr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tdsr (Repology altsisyphus category Accessibility (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Speakup",
+  "a": {
+   "name": "Speakup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "speakup-tools (Repology altsisyphus category Accessibility (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Liblouis",
+  "a": {
+   "name": "Liblouis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "liblouis (Repology altsisyphus category Accessibility (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "edbrowse",
+  "a": {
+   "name": "edbrowse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-accessibility/edbrowse (Repology liguros_develop category app-accessibility (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vinux",
+  "a": {
+   "name": "Vinux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vinux (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Footmouse",
+  "a": {
+   "name": "Footmouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Footmouse (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BrailleLite",
+  "a": {
+   "name": "BrailleLite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BrailleLite (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TechniBraille",
+  "a": {
+   "name": "TechniBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TechniBraille (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VisioBraille",
+  "a": {
+   "name": "VisioBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VisioBraille (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Albatross",
+  "a": {
+   "name": "Albatross",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Albatross (brltty/brltty/Drivers/Braille (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RoboBraille",
+  "a": null,
+  "b": {
+   "name": "RoboBraille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RoboBraille (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dasher",
+  "a": null,
+  "b": {
+   "name": "Dasher",
+   "aliases": [
+    "Dasher (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dasher (software) (Wikipedia Category:Assistive technology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "name": "Series 30",
+  "a": {
+   "name": "Series 30",
+   "aliases": [
+    "Nokia Series 30",
+    "Series 30+"
+   ],
+   "judge": "leak",
+   "evidence": "Nokia Series 30 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": {
+   "name": "Series 30+",
+   "aliases": [
+    "Series 30"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia Series 30 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "S60",
+  "a": {
+   "name": "S60",
+   "aliases": [
+    "S60 (software platform)"
+   ],
+   "judge": "leak",
+   "evidence": "S60 (software platform) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Series 80",
+  "a": {
+   "name": "Series 80",
+   "aliases": [
+    "Series 80 (software platform)"
+   ],
+   "judge": "leak",
+   "evidence": "Series 80 (software platform) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Series 90",
+  "a": {
+   "name": "Series 90",
+   "aliases": [
+    "Series 90 (software platform)"
+   ],
+   "judge": "leak",
+   "evidence": "Series 90 (software platform) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia Asha platform",
+  "a": {
+   "name": "Nokia Asha platform",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nokia Asha platform (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenHarmony",
+  "a": {
+   "name": "OpenHarmony",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenHarmony (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Moblin",
+  "a": {
+   "name": "Moblin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moblin (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia X platform",
+  "a": {
+   "name": "Nokia X platform",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nokia X platform (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AliOS",
+  "a": {
+   "name": "AliOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AliOS (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OPhone",
+  "a": {
+   "name": "OPhone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OPhone (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Openmoko Linux",
+  "a": {
+   "name": "Openmoko Linux",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Openmoko Linux (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MotoMagx",
+  "a": {
+   "name": "MotoMagx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MotoMagx (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SHR",
+  "a": {
+   "name": "SHR",
+   "aliases": [
+    "SHR (operating system)"
+   ],
+   "judge": "race",
+   "evidence": "SHR (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nura",
+  "a": {
+   "name": "Nura",
+   "aliases": [
+    "Nura (operating system)"
+   ],
+   "judge": "race",
+   "evidence": "Nura (operating system) (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CyanogenMod",
+  "a": null,
+  "b": {
+   "name": "CyanogenMod",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CyanogenMod (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone OS",
+  "a": null,
+  "b": {
+   "name": "iPhone OS",
+   "aliases": [
+    "IPhone OS"
+   ],
+   "judge": "leak",
+   "evidence": "IPhone OS 1 (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AOKP",
+  "a": null,
+  "b": {
+   "name": "AOKP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AOKP (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SlimRoms",
+  "a": null,
+  "b": {
+   "name": "SlimRoms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SlimRoms (Wikipedia Category:Mobile operating systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,49 @@
+{
+ "aapi-computing-pioneer": [
+  {
+   "name": "Jensen Huang",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Jerry Yang",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "An Wang",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Vinod Khosla",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Raj Reddy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pradeep Sindhu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kai-Fu Lee",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fei-Fei Li",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": []
+ }
+}

@@ -1,0 +1,13 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py removable-storage /Users/axvon/nullion/scripts/bank/mined/removable-storage/final.json /Users/axvon/nullion/scripts/bank/mined/removable-storage/agreed /Users/axvon/nullion/scripts/bank/mined/removable-storage/resolved  [0s, exit 0]
+removable-storage: 65 new candidates -> /Users/axvon/nullion/scripts/bank/mined/removable-storage/final.json; 0 aliases added to bank/everyday-computing/removable-storage.md
+
+--- haiku call, 6s, exit 0, prompt 1005 chars, stdout 284 chars
+{"0": "same", "1": "different", "2": "different", "3": "different", "4": "same", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different"}
+stderr: usage: 1838 in, 1029 out
+--- haiku call, 11s, exit 0, prompt 5459 chars, stdout 1224 chars
+{"bitflip": {"name": "Stacked Volumetric Optical Disc", "why": "A real multilayer 3D optical disc research format that almost nobody would name, and it is verifiable in its published literature."}, "womm": [{"name": "Bernoulli Box", "why": "Its name comes from the Bernoulli effect, which holds the cartridge's disk on an air cushion, and that physics pun is a story players like to retell."}], "contenders": {"bitflip": [{"name": "Video Floppy", "why": "A real but obscure floppy-based video format that is exotic enough to be a strong rare pick."}, {"name": "HD NVD", "why": "A real but little-known Chinese-backed high-definition optical disc format that almost no one would type."}, {"name": "Distribution Media Format", "why": "A real professional optical distribution format that is obscure and verifiable, though less exotic than the top pick."}], "womm": [{"name": "Floptical", "why": "A floppy that uses optical servo tracking, a funny hybrid name that makes a good show-off trivia pick but is less of a story than Bernoulli Box."}, {"name": "Flexplay", "why": "A disc that self-destructs about 48 hours after opening, a famous gimmick that people retell, though it is more a product oddity than a clever name."}]}}
+stderr: usage: 3813 in, 2030 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/removable-storage/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+removable-storage: filled 63 answers
+then: npm run bank:index && npm test
+

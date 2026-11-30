@@ -1,0 +1,492 @@
+{
+ "subkinds": [
+  {
+   "name": "programmers and language designers",
+   "answers": [
+    {
+     "name": "Ada Lovelace",
+     "aliases": [
+      "Ada Byron",
+      "Augusta Ada King",
+      "Lovelace",
+      "Countess of Lovelace"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Grace Hopper",
+     "aliases": [
+      "Grace Murray Hopper",
+      "Admiral Hopper",
+      "Amazing Grace"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Jean Sammet",
+     "aliases": [
+      "Jean E. Sammet",
+      "Sammet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Barbara Liskov",
+     "aliases": [
+      "Barbara Hunt Liskov",
+      "Liskov"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kathleen Booth",
+     "aliases": [
+      "Andrew Booth wife",
+      "Kathleen Britten Booth"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ida Rhodes",
+     "aliases": [
+      "Ida Rhodes Mazur"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jean Bartik",
+     "aliases": [
+      "Jean Jennings Bartik",
+      "Jean Jennings"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kathleen McNulty",
+     "aliases": [
+      "Kay McNulty",
+      "Kathleen Mauchly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ruth Teitelbaum",
+     "aliases": [
+      "Ruth Lichterman Teitelbaum"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frances Holberton",
+     "aliases": [
+      "Betty Holberton",
+      "Betty Snyder Holberton"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Women programmers",
+     "why": "lists women working as programmers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women computer scientists",
+     "why": "covers language designers classified as computer scientists"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women in computing",
+     "why": "broad women-in-computing category"
+    }
+   ]
+  },
+  {
+   "name": "mathematicians and theorists",
+   "answers": [
+    {
+     "name": "Shafi Goldwasser",
+     "aliases": [
+      "Shafrira Goldwasser",
+      "Shafi Goldwasser Turing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cynthia Dwork",
+     "aliases": [
+      "Cindy Dwork"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lenore Blum",
+     "aliases": [
+      "Lenore Carol Blum"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Anna Karlin",
+     "aliases": [
+      "Anna R. Karlin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dana Angluin",
+     "aliases": [
+      "Dana Dohrn Angluin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Joan Feigenbaum",
+     "aliases": [
+      "Joan Ann Feigenbaum"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nancy Lynch",
+     "aliases": [
+      "Nancy Ann Lynch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Women mathematicians",
+     "why": "mathematicians, some working in theoretical computing"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women computer scientists",
+     "why": "theorists classified as computer scientists"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women in computing",
+     "why": "broad women-in-computing category"
+    }
+   ]
+  },
+  {
+   "name": "hardware and systems engineers",
+   "answers": [
+    {
+     "name": "Radia Perlman",
+     "aliases": [
+      "Radia Joy Perlman",
+      "Radia Perlmann"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sophie Wilson",
+     "aliases": [
+      "Roger and Sophie Wilson",
+      "Sophie Wilson ARM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lynn Conway",
+     "aliases": [
+      "Lynn Ann Conway"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mary Lou Jepsen",
+     "aliases": [
+      "Mary Jepsen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Evelyn Berezin",
+     "aliases": [
+      "Evelyn Berezin Hertz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mary Allen Wilkes",
+     "aliases": [
+      "Mary Wilkes",
+      "Mary Allen Wilkes Dorsey"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Erna Schneider Hoover",
+     "aliases": [
+      "Erna Hoover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jennifer Rexford",
+     "aliases": [
+      "Jennifer Lynn Rexford"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mary Jane Irwin",
+     "aliases": [
+      "Mary Irwin"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Women engineers",
+     "why": "engineers, including hardware and systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women computer scientists",
+     "why": "computer scientists who built hardware or systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women in computing",
+     "why": "broad women-in-computing category"
+    }
+   ]
+  },
+  {
+   "name": "software engineers",
+   "answers": [
+    {
+     "name": "Margaret Hamilton",
+     "aliases": [
+      "Margaret Heafield Hamilton",
+      "Margaret Hamilton Apollo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Adele Goldberg",
+     "aliases": [
+      "Adele Goldberg Smalltalk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Anita Borg",
+     "aliases": [
+      "Anita Borg Systers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mary Shaw",
+     "aliases": [
+      "Mary Shaw Carnegie Mellon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Irene Greif",
+     "aliases": [
+      "Irene Greif Lotus Notes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lucy Suchman",
+     "aliases": [
+      "Lucille Suchman"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Valerie Taylor",
+     "aliases": [
+      "Valerie Eileen Taylor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Women in computing",
+     "why": "broad women-in-computing category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American women computer scientists",
+     "why": "US software engineers classified as computer scientists"
+    }
+   ]
+  },
+  {
+   "name": "researchers",
+   "answers": [
+    {
+     "name": "Karen Spärck Jones",
+     "aliases": [
+      "Karen Sparck Jones",
+      "Sparck Jones"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Frances Allen",
+     "aliases": [
+      "Fran Allen",
+      "Frances Elizabeth Allen"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fei-Fei Li",
+     "aliases": [
+      "Fei Fei Li",
+      "Feifei Li"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Timnit Gebru",
+     "aliases": [
+      "Timnit Gebru AI ethics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Joy Buolamwini",
+     "aliases": [
+      "Joy Adowaa Buolamwini"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Daphne Koller",
+     "aliases": [
+      "Daphne Koller Stanford"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wendy Hall",
+     "aliases": [
+      "Dame Wendy Hall"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dorothy Denning",
+     "aliases": [
+      "Dorothy Elizabeth Denning"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Barbara Grosz",
+     "aliases": [
+      "Barbara J. Grosz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Susan Dumais",
+     "aliases": [
+      "Sue Dumais"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mary Lou Soffa",
+     "aliases": [
+      "Mary Soffa"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ruzena Bajcsy",
+     "aliases": [
+      "Ruzena Bajcsy Berkeley"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Margaret Martonosi",
+     "aliases": [
+      "Margaret Rose Martonosi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cynthia Breazeal",
+     "aliases": [
+      "Cynthia L. Breazeal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Julia Hirschberg",
+     "aliases": [
+      "Julia Bell Hirschberg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Eva Tardos",
+     "aliases": [
+      "Éva Tardos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Maria Klawe",
+     "aliases": [
+      "Maria M. Klawe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ayanna Howard",
+     "aliases": [
+      "Ayanna Marie Howard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jeannette Wing",
+     "aliases": [
+      "Jeannette M. Wing"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:British women computer scientists",
+     "why": "UK-based women computer scientists and researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American women computer scientists",
+     "why": "US-based women computer scientists and researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Women computer scientists",
+     "why": "all women computer scientists"
+    }
+   ]
+  }
+ ]
+}

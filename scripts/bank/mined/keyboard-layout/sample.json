@@ -1,0 +1,136 @@
+[
+ {
+  "name": "Hangul 3-set",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MessagEase",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CSA keyboard",
+  "aliases": [
+   "CSA Z243.200",
+   "Canadian Standards Association keyboard"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Workman",
+  "aliases": [
+   "Workman layout",
+   "Workman keyboard"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "FITALY",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Arabic",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "QWERTY",
+  "aliases": [
+   "QWERTY layout",
+   "US QWERTY",
+   "UK QWERTY",
+   "Spanish QWERTY",
+   "Italian QWERTY"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Jawi",
+  "aliases": [
+   "Jawi keyboard"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Colemak",
+  "aliases": [
+   "Colemak layout"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Tamil 99",
+  "aliases": [
+   "TamilNet99"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "KALQ",
+  "aliases": [
+   "KALQ keyboard"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "InScript",
+  "aliases": [
+   "InScript keyboard"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Latin International",
+  "aliases": [
+   "Latin International keyboard layout"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Albanian keyboard layout",
+  "aliases": [
+   "Tastiera shqip"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Romanian",
+  "aliases": [
+   "Romanian keyboard layout"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Dzongkha",
+  "aliases": [
+   "Dzongkha keyboard layout"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SKY",
+  "aliases": [
+   "SKY (keyboard layout)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Intellark",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ISIRI 2901",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TIS-820",
+  "aliases": [
+   "TIS 820-2538"
+  ],
+  "tier": "Heisenbug"
+ }
+]

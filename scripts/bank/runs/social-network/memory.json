@@ -1,0 +1,637 @@
+{
+ "subkinds": [
+  {
+   "name": "general-purpose platforms",
+   "answers": [
+    {
+     "name": "Facebook",
+     "aliases": [
+      "The Facebook",
+      "facebook.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Myspace",
+     "aliases": [
+      "MySpace",
+      "My Space"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Twitter",
+     "aliases": [
+      "Twitter/X",
+      "twitter.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Friendster",
+     "aliases": [
+      "Friendster.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Orkut",
+     "aliases": [
+      "Orkut.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bebo",
+     "aliases": [
+      "Bebo.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hi5",
+     "aliases": [
+      "Hi-5",
+      "Hi 5"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google+",
+     "aliases": [
+      "Google Plus",
+      "GooglePlus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tumblr",
+     "aliases": [
+      "Tumbler",
+      "tumblr.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Threads",
+     "aliases": [
+      "Threads.net",
+      "Threads app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Foursquare",
+     "aliases": [
+      "Four Square",
+      "foursquare.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nextdoor",
+     "aliases": [
+      "Next Door",
+      "nextdoor.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mastodon",
+     "aliases": [
+      "Mastodon social",
+      "mastodon.social"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bluesky",
+     "aliases": [
+      "Bluesky Social",
+      "BlueSky"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Diaspora",
+     "aliases": [
+      "Diaspora*",
+      "diaspora social"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gab",
+     "aliases": [
+      "Gab.com",
+      "Gab social"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Truth Social",
+     "aliases": [
+      "TruthSocial",
+      "Truth.Social"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Plurk",
+     "aliases": [
+      "Plurk.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pownce",
+     "aliases": [
+      "Pownce.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jaiku",
+     "aliases": [
+      "Jaiku.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Identi.ca",
+     "aliases": [
+      "Identica",
+      "Identi.ca social"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ello",
+     "aliases": [
+      "Ello.co"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Social networking services",
+     "why": "Core category of social networking services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_social_networking_websites",
+     "why": "Enumerated list of social networking websites"
+    }
+   ]
+  },
+  {
+   "name": "professional networks",
+   "answers": [
+    {
+     "name": "LinkedIn",
+     "aliases": [
+      "Linked In",
+      "linkedin.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Xing",
+     "aliases": [
+      "XING",
+      "Xing.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AngelList",
+     "aliases": [
+      "Angel List",
+      "Wellfound"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Academia.edu",
+     "aliases": [
+      "Academia",
+      "academia.edu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ResearchGate",
+     "aliases": [
+      "Research Gate",
+      "researchgate.net"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Viadeo",
+     "aliases": [
+      "Viadeo.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Plaxo",
+     "aliases": [
+      "Plaxo.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ryze",
+     "aliases": [
+      "Ryze.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Naymz",
+     "aliases": [
+      "Naymz.com"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Professional networks",
+     "why": "Professional networking services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Employment social networks",
+     "why": "Employment-focused social networks"
+    }
+   ]
+  },
+  {
+   "name": "media-sharing networks",
+   "answers": [
+    {
+     "name": "Instagram",
+     "aliases": [
+      "Insta",
+      "instagram.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TikTok",
+     "aliases": [
+      "Tik Tok",
+      "Douyin"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Flickr",
+     "aliases": [
+      "Flickr.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pinterest",
+     "aliases": [
+      "Pinterest.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Vine",
+     "aliases": [
+      "Vine.co"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Last.fm",
+     "aliases": [
+      "Lastfm",
+      "Last FM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dribbble",
+     "aliases": [
+      "Dribbble.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Behance",
+     "aliases": [
+      "Behance.net"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DeviantArt",
+     "aliases": [
+      "Deviantart"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Photobucket",
+     "aliases": [
+      "Photo Bucket"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Goodreads",
+     "aliases": [
+      "Good Reads"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fotolog",
+     "aliases": [
+      "Fotolog.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Musical.ly",
+     "aliases": [
+      "Musically",
+      "Musical ly"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Photo-sharing websites",
+     "why": "Photo-sharing social services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video-sharing websites",
+     "why": "Video-sharing social services"
+    }
+   ]
+  },
+  {
+   "name": "regional and national networks",
+   "answers": [
+    {
+     "name": "VKontakte",
+     "aliases": [
+      "Vkontakte",
+      "VKontakte.ru"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Renren",
+     "aliases": [
+      "Ren Ren",
+      "Renren.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mixi",
+     "aliases": [
+      "Mixi.jp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cyworld",
+     "aliases": [
+      "Cy World"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tagged",
+     "aliases": [
+      "Tagged.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sina Weibo",
+     "aliases": [
+      "Weibo",
+      "Weibo.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Odnoklassniki",
+     "aliases": [
+      "OK.ru",
+      "Odnoklassniki.ru"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Qzone",
+     "aliases": [
+      "QZone",
+      "Qzone.qq.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Douban",
+     "aliases": [
+      "Douban.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Friends Reunited",
+     "aliases": [
+      "FriendsReunited",
+      "Friends Reunited UK"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hyves",
+     "aliases": [
+      "Hyves.nl"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xiaonei",
+     "aliases": [
+      "Xiao Nei"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tuenti",
+     "aliases": [
+      "Tuenti.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Skyrock",
+     "aliases": [
+      "Skyrock.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nasza-klasa",
+     "aliases": [
+      "Nasza Klasa",
+      "Nasza klasa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iWiW",
+     "aliases": [
+      "IWIW",
+      "iwiw.hu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kaixin001",
+     "aliases": [
+      "Kaixin",
+      "Kaixin 001"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lunarstorm",
+     "aliases": [
+      "Lunarstorm.se"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Social networking websites",
+     "why": "General social networking websites, filtered for regional services"
+    }
+   ]
+  },
+  {
+   "name": "early online communities",
+   "answers": [
+    {
+     "name": "Geocities",
+     "aliases": [
+      "GeoCities",
+      "Geo Cities"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Classmates.com",
+     "aliases": [
+      "Classmates",
+      "classmates.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xanga",
+     "aliases": [
+      "Xanga.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LiveJournal",
+     "aliases": [
+      "Live Journal",
+      "LiveJournal.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "The WELL",
+     "aliases": [
+      "WELL",
+      "Whole Earth Lectronic Link"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SixDegrees",
+     "aliases": [
+      "Six Degrees",
+      "SixDegrees.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "theglobe.com",
+     "aliases": [
+      "TheGlobe",
+      "The Globe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open Diary",
+     "aliases": [
+      "OpenDiary"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yahoo! 360",
+     "aliases": [
+      "Yahoo 360",
+      "Yahoo360"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AsianAvenue",
+     "aliases": [
+      "Asian Avenue"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BlackPlanet",
+     "aliases": [
+      "Black Planet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MiGente",
+     "aliases": [
+      "Mi Gente"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct social networking services",
+     "why": "Defunct social networking services"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,293 @@
+[
+ {
+  "name": "ac",
+  "a": {
+   "name": "ac",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".ac (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "ac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ac (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "be",
+  "a": {
+   "name": "be",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".be (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "be",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".be (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bv",
+  "a": {
+   "name": "bv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bv (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eh",
+  "a": {
+   "name": "eh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eh (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "es",
+  "a": {
+   "name": "es",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".es (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "es",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".es (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hk",
+  "a": {
+   "name": "hk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".hk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "hk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".hk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ie",
+  "a": {
+   "name": "ie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ie (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "ie",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".ie (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kr",
+  "a": {
+   "name": "kr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".kr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "kr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".kr (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mx",
+  "a": {
+   "name": "mx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".mx (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "mx",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".mx (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "no",
+  "a": {
+   "name": "no",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".no (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "no",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".no (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "se",
+  "a": {
+   "name": "se",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".se (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "se",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".se (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sg",
+  "a": {
+   "name": "sg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".sg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "sg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".sg (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tw",
+  "a": {
+   "name": "tw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".tw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "tw",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".tw (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "za",
+  "a": {
+   "name": "za",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".za (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": {
+   "name": "za",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".za (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "zr",
+  "a": {
+   "name": "zr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "aero",
+  "a": {
+   "name": "aero",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".aero (Wikipedia Category:Generic top-level domains (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "shabaka",
+  "a": {
+   "name": "shabaka",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".shabaka (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "xk",
+  "a": {
+   "name": "xk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".xk (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "frl",
+  "a": null,
+  "b": {
+   "name": "frl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".frl (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "google",
+  "a": null,
+  "b": {
+   "name": "google",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".google (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "irish",
+  "a": null,
+  "b": {
+   "name": "irish",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".irish (Wikipedia Category:Top-level domains (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

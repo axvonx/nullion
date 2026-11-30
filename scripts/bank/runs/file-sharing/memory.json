@@ -1,0 +1,485 @@
+{
+ "subkinds": [
+  {
+   "name": "centralized P2P networks",
+   "answers": [
+    {
+     "name": "Napster",
+     "aliases": [
+      "Napster Inc",
+      "Napster 1.0"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Hotline",
+     "aliases": [
+      "Hotline Connect",
+      "Hotline Server"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Direct Connect",
+     "aliases": [
+      "DC++",
+      "DirectConnect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Audiogalaxy",
+     "aliases": [
+      "Audio Galaxy",
+      "Audiogalaxy Satellite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenNap",
+     "aliases": [
+      "Open Napster",
+      "OpenNAP server"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Filetopia",
+     "aliases": [
+      "Filetopia network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scour",
+     "aliases": [
+      "Scour Exchange",
+      "Scour.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blubster",
+     "aliases": [
+      "Blubster network",
+      "Piolet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:File sharing networks",
+     "why": "core list of named file-sharing networks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:File sharing communities",
+     "why": "community-style sharing networks, mostly centralized"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.json",
+     "why": "network protocol lists to cross-check named P2P protocols"
+    }
+   ]
+  },
+  {
+   "name": "decentralized P2P networks",
+   "answers": [
+    {
+     "name": "Gnutella",
+     "aliases": [
+      "Gnutella network",
+      "Gnutella protocol"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "eDonkey",
+     "aliases": [
+      "eDonkey2000",
+      "eDonkey network",
+      "ed2k"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FastTrack",
+     "aliases": [
+      "Fasttrack",
+      "FastTrack network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Freenet",
+     "aliases": [
+      "Hyphanet",
+      "Freenet project"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GNUnet",
+     "aliases": [
+      "GNU Net",
+      "GNUnet network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gnutella2",
+     "aliases": [
+      "G2",
+      "Gnutella 2 network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kad",
+     "aliases": [
+      "Kad network",
+      "Kademlia network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Overnet",
+     "aliases": [
+      "Overnet network",
+      "Overnet protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WASTE",
+     "aliases": [
+      "WASTE network",
+      "Nullsoft WASTE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frost",
+     "aliases": [
+      "Frost Freenet client",
+      "Frost darknet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Anonymous file sharing networks",
+     "why": "Freenet, GNUnet and similar decentralized networks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:File sharing networks",
+     "why": "decentralized networks such as Gnutella and eDonkey"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.json",
+     "why": "decentralized protocol names such as Kademlia-based networks"
+    }
+   ]
+  },
+  {
+   "name": "BitTorrent family",
+   "answers": [
+    {
+     "name": "BitTorrent",
+     "aliases": [
+      "Bittorrent",
+      "BT protocol",
+      "Bram Cohen BitTorrent"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "µTorrent",
+     "aliases": [
+      "uTorrent",
+      "utorrent",
+      "Micro Torrent"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "qBittorrent",
+     "aliases": [
+      "QBittorrent",
+      "qbittorrent client"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Transmission",
+     "aliases": [
+      "Transmission BitTorrent",
+      "transmission-daemon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vuze",
+     "aliases": [
+      "Azureus",
+      "Vuze Bittorrent Client"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Deluge",
+     "aliases": [
+      "Deluge BitTorrent",
+      "Deluge torrent client"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BitComet",
+     "aliases": [
+      "Bitcomet",
+      "BitComet client"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tribler",
+     "aliases": [
+      "Tribler client",
+      "Tribler BitTorrent"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BitTyrant",
+     "aliases": [
+      "Bit Tyrant",
+      "BitTyrant client"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Swarmcast",
+     "aliases": [
+      "Swarmcast distribution",
+      "Swarmcast client"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:BitTorrent",
+     "why": "BitTorrent protocol and related articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:BitTorrent clients",
+     "why": "named BitTorrent client programs"
+    }
+   ]
+  },
+  {
+   "name": "swarm and DHT-based sharing systems",
+   "answers": [
+    {
+     "name": "IPFS",
+     "aliases": [
+      "InterPlanetary File System",
+      "IPFS network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RetroShare",
+     "aliases": [
+      "Retroshare",
+      "RetroShare network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "I2PSnark",
+     "aliases": [
+      "I2P Snark",
+      "I2P BitTorrent"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mainline DHT",
+     "aliases": [
+      "Mainline DHT network",
+      "BitTorrent DHT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mojo Nation",
+     "aliases": [
+      "MojoNation",
+      "Mojo Nation network"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Anonymous file sharing networks",
+     "why": "anonymous and darknet swarm sharing systems"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.json",
+     "why": "DHT and swarm protocol names"
+    }
+   ]
+  },
+  {
+   "name": "file-transfer and sharing programs",
+   "answers": [
+    {
+     "name": "Soulseek",
+     "aliases": [
+      "SoulSeek",
+      "Soulseek client"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Kazaa",
+     "aliases": [
+      "KaZaA",
+      "Kazaa Media Desktop"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LimeWire",
+     "aliases": [
+      "Limewire",
+      "LimeWire client"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "eMule",
+     "aliases": [
+      "eMule client",
+      "Emule"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Morpheus",
+     "aliases": [
+      "Morpheus client",
+      "Morpheus P2P"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shareaza",
+     "aliases": [
+      "Shareaza client",
+      "Shareaza P2P"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WinMX",
+     "aliases": [
+      "WinMX client",
+      "Winmx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ares Galaxy",
+     "aliases": [
+      "Ares",
+      "Ares P2P"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iMesh",
+     "aliases": [
+      "iMesh client",
+      "iMesh P2P"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BearShare",
+     "aliases": [
+      "Bearshare",
+      "BearShare client"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Grokster",
+     "aliases": [
+      "Grokster client",
+      "Grokster P2P"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aimster",
+     "aliases": [
+      "Aimster client",
+      "Aimster P2P"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gnucleus",
+     "aliases": [
+      "Gnucleus client",
+      "Gnucleus Gnutella"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phex",
+     "aliases": [
+      "Phex client",
+      "Phex Gnutella"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EarthStation 5",
+     "aliases": [
+      "EarthStation5",
+      "ES5"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:File sharing networks",
+     "why": "named sharing programs and clients"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:File sharing communities",
+     "why": "community sharing clients and programs"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3927 @@
+{
+ "web-browser": [
+  {
+   "name": "Google Chrome",
+   "aliases": [
+    "Chrome"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Firefox",
+   "aliases": [
+    "MozillaFirefox"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Safari",
+   "aliases": [
+    "Safari (web browser)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Edge",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Netscape Navigator",
+   "aliases": [
+    "Netscape",
+    "Netscape (web browser)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Netscape Communicator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NCSA Mosaic",
+   "aliases": [
+    "Mosaic"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Opera",
+   "aliases": [
+    "Opera (web browser)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Opera Mini",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Opera Mobile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lynx",
+   "aliases": [
+    "Lynx (web browser)"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "w3m",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ELinks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Links",
+   "aliases": [
+    "Links (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Brave",
+   "aliases": [
+    "Brave (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tor Browser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dillo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NetSurf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amaya",
+   "aliases": [
+    "Amaya (web editor)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [
+    "Dolphin Browser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ladybird",
+   "aliases": [
+    "Ladybird (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Konqueror",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WorldWideWeb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ViolaWWW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cello",
+   "aliases": [
+    "Cello (web browser)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erwise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "MidasWWW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GNOME Web",
+   "aliases": [
+    "Epiphany"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "qutebrowser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Falkon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Otter Browser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vivaldi",
+   "aliases": [
+    "Vivaldi (web browser)",
+    "vivaldi-stable"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pale Moon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SeaMonkey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Waterfox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LibreWolf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Chromium",
+   "aliases": [
+    "Chromium (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ungoogled Chromium",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Midori",
+   "aliases": [
+    "Midori (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Galeon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Epic",
+   "aliases": [
+    "Epic (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Arora",
+   "aliases": [
+    "Arora (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Camino",
+   "aliases": [
+    "Camino (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Flock",
+   "aliases": [
+    "Flock (web browser)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Maxthon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lunascape",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sleipnir",
+   "aliases": [
+    "Sleipnir (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yandex Browser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UC Browser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "QQ Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Naver Whale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung Browser",
+   "aliases": [
+    "Samsung Internet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kazehakase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Uzbl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Surf",
+   "aliases": [
+    "Surf (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xombrero",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Basilisk",
+   "aliases": [
+    "Basilisk (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Beaker",
+   "aliases": [
+    "Beaker (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Arachne",
+   "aliases": [
+    "Arachne (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Arena",
+   "aliases": [
+    "Arena (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Grail",
+   "aliases": [
+    "Grail (web browser)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TkWWW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Line Mode Browser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Classilla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AWeb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Abaco",
+   "aliases": [
+    "Abaco (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Minimo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dooble",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ghostzilla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fresco",
+   "aliases": [
+    "Fresco (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shiira",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blazer",
+   "aliases": [
+    "Blazer (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bolt",
+   "aliases": [
+    "Bolt (web browser)",
+    "Fulguris",
+    "Fulguris Web Browser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mercury Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Iris Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ICab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OmniWeb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cliqz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Puffin Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Browsh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zen Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Floorp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eolie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nyxt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBrowse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NetFront",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Oregano",
+   "aliases": [
+    "Oregano (web browser)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kylo",
+   "aliases": [
+    "Kylo (web browser)",
+    "Origyn Web Browser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Citrio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Opera Coast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yahoo Axis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dolphin Anty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Silk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet Explorer Mobile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vision Mobile Browser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WinWAP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ceno Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EinkBro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vimb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Timberwolf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AmiFire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QtWeb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia Browser for Symbian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ThunderHawk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Firefox Focus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cake Browser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "K-Meleon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eww",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GNU IceCat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GreenBrowser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM WebExplorer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beonex Communicator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Comet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mozilla Application Suite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LibreLynx Lite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Conkeror",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Avast Secure Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cốc Cốc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CM Browser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SRWare Iron",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Bolt ← Fulguris",
+   "Kylo ← Origyn Web Browser"
+  ],
+  "decisions": [
+   {
+    "a": "Firefox",
+    "b": "Firefox Focus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Netscape Navigator",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Opera",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Lynx",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Links",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Brave",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Ladybird",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Cello",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Vivaldi",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Chromium",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Midori",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Epic",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Arora",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Camino",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Flock",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Sleipnir",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Surf",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Basilisk",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Beaker",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Arachne",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Arena",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Grail",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Abaco",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Fresco",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Blazer",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Bolt",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Fulguris",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Oregano",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Kylo",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Safari",
+    "b": "Origyn Web Browser",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Internet Explorer",
+    "b": "Internet Explorer Mobile",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Netscape Communicator",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Opera",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Lynx",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Links",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Brave",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Ladybird",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Cello",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Vivaldi",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Chromium",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Midori",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Epic",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Arora",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Camino",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Flock",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Sleipnir",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Surf",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Basilisk",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Beaker",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Arachne",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Arena",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Grail",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Abaco",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Fresco",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Blazer",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Bolt",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Fulguris",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Oregano",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Kylo",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Netscape Navigator",
+    "b": "Origyn Web Browser",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Opera Mini",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Opera Mobile",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Lynx",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Links",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Brave",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Ladybird",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Cello",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Vivaldi",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Chromium",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Midori",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Epic",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Arora",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Camino",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Flock",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Sleipnir",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Surf",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Basilisk",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Beaker",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Arachne",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Arena",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Grail",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Abaco",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Fresco",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Blazer",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Bolt",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Fulguris",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Oregano",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Kylo",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Opera Coast",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Opera",
+    "b": "Origyn Web Browser",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Links",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Brave",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Ladybird",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Cello",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Vivaldi",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Chromium",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Midori",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Epic",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Arora",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Camino",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Flock",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Sleipnir",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Surf",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Basilisk",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Beaker",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Arachne",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Arena",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Grail",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Abaco",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Fresco",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Blazer",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Bolt",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Fulguris",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Oregano",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Kylo",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lynx",
+    "b": "Origyn Web Browser",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Brave",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Ladybird",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Cello",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Vivaldi",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Chromium",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Midori",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Epic",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Arora",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Camino",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Flock",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Sleipnir",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Surf",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Basilisk",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Beaker",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Arachne",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Arena",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Grail",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Abaco",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Fresco",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Blazer",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Bolt",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Fulguris",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Oregano",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Kylo",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Links",
+    "b": "Origyn Web Browser",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Ladybird",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Cello",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Vivaldi",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Chromium",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Midori",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Epic",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Arora",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Camino",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Flock",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Sleipnir",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Surf",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Basilisk",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Beaker",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Arachne",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Arena",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Grail",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Abaco",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Fresco",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Blazer",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Bolt",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Fulguris",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Oregano",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Kylo",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brave",
+    "b": "Origyn Web Browser",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tor Browser",
+    "b": "Otter Browser",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tor Browser",
+    "b": "Iris Browser",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tor Browser",
+    "b": "Ceno Browser",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dolphin",
+    "b": "Dolphin Anty",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Cello",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Vivaldi",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Chromium",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Midori",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Epic",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Arora",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Camino",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Flock",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Sleipnir",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Surf",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Basilisk",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Beaker",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Arachne",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Arena",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Grail",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Abaco",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Fresco",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Blazer",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Bolt",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Fulguris",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Oregano",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Kylo",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ladybird",
+    "b": "Origyn Web Browser",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Vivaldi",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Chromium",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Midori",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Epic",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Arora",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Camino",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Flock",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Sleipnir",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Surf",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Basilisk",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Beaker",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Arachne",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Arena",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Grail",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Abaco",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Fresco",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Blazer",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Bolt",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Fulguris",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Oregano",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Kylo",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Ceno Browser",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cello",
+    "b": "Origyn Web Browser",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Otter Browser",
+    "b": "Bolt",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Chromium",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Midori",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Epic",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Arora",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Camino",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Flock",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Sleipnir",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Surf",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Basilisk",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Beaker",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Arachne",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Arena",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Grail",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Abaco",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Fresco",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Blazer",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Bolt",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Fulguris",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Oregano",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Kylo",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vivaldi",
+    "b": "Origyn Web Browser",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Ungoogled Chromium",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Midori",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Epic",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Arora",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Camino",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Flock",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Sleipnir",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Surf",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Basilisk",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Beaker",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Arachne",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Arena",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Grail",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Abaco",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Fresco",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Blazer",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Bolt",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Fulguris",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Oregano",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Kylo",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chromium",
+    "b": "Origyn Web Browser",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Epic",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Arora",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Camino",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Flock",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Sleipnir",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Surf",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Basilisk",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Beaker",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Arachne",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Arena",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Grail",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Abaco",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Fresco",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Blazer",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Bolt",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Fulguris",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Oregano",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Kylo",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Midori",
+    "b": "Origyn Web Browser",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Arora",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Camino",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Flock",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Sleipnir",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Surf",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Basilisk",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Beaker",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Arachne",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Arena",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Grail",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Abaco",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Fresco",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Blazer",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Bolt",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Fulguris",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Oregano",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Kylo",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epic",
+    "b": "Origyn Web Browser",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Camino",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Flock",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Sleipnir",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Surf",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Basilisk",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Beaker",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Arachne",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Arena",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Grail",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Abaco",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Fresco",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Blazer",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Bolt",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Fulguris",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Oregano",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Kylo",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arora",
+    "b": "Origyn Web Browser",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Flock",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Sleipnir",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Surf",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Basilisk",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Beaker",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Arachne",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Arena",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Grail",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Abaco",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Fresco",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Blazer",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Bolt",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Fulguris",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Oregano",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Kylo",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camino",
+    "b": "Origyn Web Browser",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Sleipnir",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Surf",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Basilisk",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Beaker",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Arachne",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Arena",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Grail",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Abaco",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Fresco",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Blazer",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Bolt",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Fulguris",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Oregano",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Kylo",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Cake Browser",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flock",
+    "b": "Origyn Web Browser",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Surf",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Basilisk",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Beaker",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Arachne",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Arena",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Grail",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Abaco",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Fresco",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Blazer",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Bolt",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Fulguris",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Oregano",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Kylo",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sleipnir",
+    "b": "Origyn Web Browser",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yandex Browser",
+    "b": "Cake Browser",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UC Browser",
+    "b": "QQ Browser",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UC Browser",
+    "b": "Ceno Browser",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UC Browser",
+    "b": "Cake Browser",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UC Browser",
+    "b": "CM Browser",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QQ Browser",
+    "b": "CM Browser",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Basilisk",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Beaker",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Arachne",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Arena",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Grail",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Abaco",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Fresco",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Blazer",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Bolt",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Fulguris",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Oregano",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Kylo",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Surf",
+    "b": "Origyn Web Browser",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Beaker",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Arachne",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Arena",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Grail",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Abaco",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Fresco",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Blazer",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Bolt",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Fulguris",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Oregano",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Kylo",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basilisk",
+    "b": "Origyn Web Browser",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Arachne",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Arena",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Grail",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Abaco",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Fresco",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Blazer",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Bolt",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Fulguris",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Oregano",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Kylo",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beaker",
+    "b": "Origyn Web Browser",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Arena",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Grail",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Abaco",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Fresco",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Blazer",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Bolt",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Fulguris",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Oregano",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Kylo",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arachne",
+    "b": "Origyn Web Browser",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arena",
+    "b": "Grail",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arena",
+    "b": "Abaco",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arena",
+    "b": "Fresco",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arena",
+    "b": "Blazer",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arena",
+    "b": "Bolt",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arena",
+    "b": "Fulguris",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arena",
+    "b": "Oregano",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arena",
+    "b": "Kylo",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arena",
+    "b": "Origyn Web Browser",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grail",
+    "b": "Abaco",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grail",
+    "b": "Fresco",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grail",
+    "b": "Blazer",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grail",
+    "b": "Bolt",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grail",
+    "b": "Fulguris",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grail",
+    "b": "Oregano",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grail",
+    "b": "Kylo",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grail",
+    "b": "Origyn Web Browser",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Abaco",
+    "b": "Fresco",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Abaco",
+    "b": "Blazer",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Abaco",
+    "b": "Bolt",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Abaco",
+    "b": "Fulguris",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Abaco",
+    "b": "Oregano",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Abaco",
+    "b": "Kylo",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Abaco",
+    "b": "Origyn Web Browser",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fresco",
+    "b": "Blazer",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fresco",
+    "b": "Bolt",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fresco",
+    "b": "Fulguris",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fresco",
+    "b": "Oregano",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fresco",
+    "b": "Kylo",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fresco",
+    "b": "Origyn Web Browser",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Blazer",
+    "b": "Bolt",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Blazer",
+    "b": "Fulguris",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Blazer",
+    "b": "Oregano",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Blazer",
+    "b": "Kylo",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Blazer",
+    "b": "Origyn Web Browser",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bolt",
+    "b": "Fulguris",
+    "score": 1.13,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Bolt",
+    "b": "Oregano",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bolt",
+    "b": "Kylo",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bolt",
+    "b": "Origyn Web Browser",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zen Browser",
+    "b": "Ceno Browser",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zen Browser",
+    "b": "Cake Browser",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fulguris",
+    "b": "Oregano",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fulguris",
+    "b": "Kylo",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fulguris",
+    "b": "Origyn Web Browser",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oregano",
+    "b": "Kylo",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oregano",
+    "b": "Origyn Web Browser",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylo",
+    "b": "Origyn Web Browser",
+    "score": 1.02,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Ceno Browser",
+    "b": "Cake Browser",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ceno Browser",
+    "b": "CM Browser",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Cake Browser",
+    "b": "CM Browser",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "web-browser": [
+   "web browser"
+  ]
+ }
+}

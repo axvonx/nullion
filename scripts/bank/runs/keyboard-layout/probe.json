@@ -1,0 +1,439 @@
+[
+ {
+  "name": "QWERTY",
+  "aliases": [
+   "qwerty",
+   "QWERTY layout",
+   "US QWERTY"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "common"
+ },
+ {
+  "name": "AZERTY",
+  "aliases": [
+   "azerty",
+   "French AZERTY",
+   "AZERTY layout"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "common"
+ },
+ {
+  "name": "QWERTZ",
+  "aliases": [
+   "qwertz",
+   "German QWERTZ",
+   "QWERTZ layout"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "common"
+ },
+ {
+  "name": "ЙЦУКЕН",
+  "aliases": [
+   "JCUKEN",
+   "YCUKEN",
+   "Russian layout",
+   "ЙЦУКЕН layout"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "common"
+ },
+ {
+  "name": "Canadian French",
+  "aliases": [
+   "CSA",
+   "Canadian French layout",
+   "CA-FR"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "UK QWERTY",
+  "aliases": [
+   "British layout",
+   "UK layout",
+   "British QWERTY"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Spanish QWERTY",
+  "aliases": [
+   "Spanish layout",
+   "Spanish keyboard"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Italian QWERTY",
+  "aliases": [
+   "Italian layout",
+   "Italian keyboard"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Swiss German",
+  "aliases": [
+   "Swiss German layout",
+   "Swiss QWERTZ",
+   "Swiss layout"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Greek",
+  "aliases": [
+   "Greek layout",
+   "Greek keyboard"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Arabic",
+  "aliases": [
+   "Arabic layout",
+   "Arabic keyboard"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Hebrew",
+  "aliases": [
+   "Hebrew layout",
+   "Hebrew keyboard"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Turkish Q",
+  "aliases": [
+   "Turkish Q layout",
+   "Turkish QWERTY"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Ukrainian",
+  "aliases": [
+   "Ukrainian layout",
+   "Ukrainian keyboard"
+  ],
+  "sub_kind": "National standard layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Dvorak",
+  "aliases": [
+   "Dvorak layout",
+   "Dvorak Simplified Keyboard",
+   "DSK"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "common"
+ },
+ {
+  "name": "Colemak",
+  "aliases": [
+   "Colemak layout",
+   "colemak"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "common"
+ },
+ {
+  "name": "Colemak-DH",
+  "aliases": [
+   "Colemak DH",
+   "ColemakDH",
+   "Colemak-DHm"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "common"
+ },
+ {
+  "name": "BÉPO",
+  "aliases": [
+   "Bepo",
+   "BEPO",
+   "BÉPO layout"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "common"
+ },
+ {
+  "name": "Neo",
+  "aliases": [
+   "Neo layout",
+   "KOY Neo",
+   "Neo 2"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "common"
+ },
+ {
+  "name": "Workman",
+  "aliases": [
+   "Workman layout",
+   "Workman keyboard"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "common"
+ },
+ {
+  "name": "Programmer Dvorak",
+  "aliases": [
+   "Programmer's Dvorak",
+   "Prog Dvorak"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Dvorak-Dealey",
+  "aliases": [
+   "Dealey",
+   "Dvorak Dealey"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Dvorak left-handed",
+  "aliases": [
+   "Left-handed Dvorak",
+   "Dvorak one-handed"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Capewell",
+  "aliases": [
+   "Capewell-Dvorak",
+   "Capewell layout"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Carpalx",
+  "aliases": [
+   "Carpalx layout",
+   "carpalx"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Halmak",
+  "aliases": [
+   "Halmak layout",
+   "Halmak 2"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Engram",
+  "aliases": [
+   "Engram layout",
+   "Engram 2.0"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Minimak",
+  "aliases": [
+   "Minimak layout",
+   "Minimak 4"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Norman",
+  "aliases": [
+   "Norman layout",
+   "Norman keyboard"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Asset",
+  "aliases": [
+   "Asset layout",
+   "ASSET keyboard"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Ergo-L",
+  "aliases": [
+   "Ergo L",
+   "Ergo-L layout"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Blickensderfer",
+  "aliases": [
+   "Blickensderfer layout",
+   "Blickensderfer typewriter"
+  ],
+  "sub_kind": "Alternative and ergonomic layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Hangul 2-set",
+  "aliases": [
+   "Dubeolsik",
+   "2-set",
+   "Dubeol"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Hangul 3-set",
+  "aliases": [
+   "Sebeol",
+   "3-set",
+   "Hangul 3 set"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Hangul 390",
+  "aliases": [
+   "390 layout",
+   "Hangul 390 layout"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Sebeolsik",
+  "aliases": [
+   "Sebeolsik layout",
+   "Sebeol"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "InScript",
+  "aliases": [
+   "Inscript",
+   "ISCII layout"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Japanese kana layout",
+  "aliases": [
+   "kana layout",
+   "JIS kana"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Nicola",
+  "aliases": [
+   "NICOLA",
+   "Nicola layout"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Kedmanee",
+  "aliases": [
+   "Thai Kedmanee",
+   "Kedmanee layout"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "Pattachote",
+  "aliases": [
+   "Thai Pattachote",
+   "Pattachote layout"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "mid"
+ },
+ {
+  "name": "TIS-820",
+  "aliases": [
+   "TIS 820",
+   "TIS-820-2538"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Tamil99",
+  "aliases": [
+   "Tamil 99",
+   "Tamil99 layout"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Bangla Phonetic",
+  "aliases": [
+   "Bangla phonetic layout",
+   "Bengali Phonetic"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "ISIRI 2901",
+  "aliases": [
+   "ISIRI-2901",
+   "Persian ISIRI"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "SI-1452",
+  "aliases": [
+   "SI 1452",
+   "Hebrew SI-1452"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "deep"
+ },
+ {
+  "name": "Bulgarian phonetic",
+  "aliases": [
+   "Bulgarian phonetic layout",
+   "BDS layout"
+  ],
+  "sub_kind": "Script and input layouts",
+  "depth": "deep"
+ }
+]

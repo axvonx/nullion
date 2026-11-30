@@ -1,0 +1,92 @@
+{
+ "timekeeping-bug": [
+  {
+   "name": "GPS week number rollover",
+   "aliases": [
+    "GPS week rollover"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Year 2000 problem",
+   "aliases": [
+    "Y2K",
+    "Millennium bug"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Year 2038 problem",
+   "aliases": [
+    "Y2038",
+    "Y2038 problem",
+    "2038 problem"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Y2K22 bug",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "2012 leap second",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zune leap-year freeze",
+   "aliases": [],
+   "judge": "off-by-one",
+   "pin": "womm"
+  },
+  {
+   "name": "Windows NT 49.7-day rollover",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Cloudflare 2017 leap second",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Patriot missile failure at Dhahran",
+   "aliases": [
+    "Patriot missile Dhahran failure"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NTP era rollover 2036",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Year 2000 problem",
+    "b": "Y2K22 bug",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2012 leap second",
+    "b": "Cloudflare 2017 leap second",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "timekeeping-bug": [
+   "bug"
+  ]
+ }
+}

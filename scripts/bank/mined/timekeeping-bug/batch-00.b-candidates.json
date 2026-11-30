@@ -1,0 +1,82 @@
+{
+ "timekeeping-bug": [
+  {
+   "name": "GPS week number rollover",
+   "aliases": [
+    "GPS week rollover"
+   ],
+   "judge": "leak",
+   "evidence": "GPS week number rollover (Wikipedia Category:Timekeeping (article titles))"
+  },
+  {
+   "name": "Y2K",
+   "aliases": [
+    "Year 2000 problem",
+    "Millennium bug"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Y2K22 bug",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Y2038 problem",
+   "aliases": [
+    "Year 2038 problem",
+    "2038 problem"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "2012 leap second",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Zune leap-year freeze",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows NT 49.7-day rollover",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Patriot missile failure at Dhahran",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Cloudflare 2017 leap second",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "NTP era rollover 2036",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Zune leap-year freeze",
+  "Windows NT 49.7-day rollover",
+  "GPS week number rollover"
+ ],
+ "bitflip_candidates": [
+  "Cloudflare 2017 leap second",
+  "Patriot missile failure at Dhahran",
+  "NTP era rollover 2036"
+ ]
+}
