@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-"""nullion's two lines for the Claude Code status line (~/.claude/bin/statusline.py runs it from the repo root, with
-STATUSLINE_COLS = the columns it may use). Reads scripts/bank/runs/<id>/state.json (204 files in ~40 ms).
+"""nullion's lines for the Claude Code status line (~/.claude/bin/statusline.py runs it from the repo root, with
+STATUSLINE_COLS = the columns it may use). Reads scripts/bank/runs/<id>/state.json and bank/index.md (~40 ms).
 
-Line 1  the builds, running first, then the rest of the last hour, "+N" when they do not fit. Each is its short name
-        drawn as a progress bar (its letters turn bold green and underlined from the left; the rest stays grey),
-        then the current stage in 4 letters coloured by its state, a status icon and that stage's elapsed time.
-        Progress is EXPECTED TIME, not stage count: each stage weighs its median duration over every finished
-        build (aliases ~160 s, compare ~0 s), so the fill moves steadily instead of stalling and jumping.
-Line 2  totals for the last 12 hours (running, gate, failed, stale, built) and how long ago anything changed.
-A "running" stage whose state has not changed for 30 minutes belongs to a dead process: stale, not running.
+IN PROGRESS is a state, not a time window (owner, 2026-11-30), and a fact about this checkout, not a session: a draft
+whose pipeline is running, paused (a running stage whose process died: no change for 30 min, or interrupted) or
+failed, plus any category with a running stage. Approved categories' old failed stages (from runs that later
+succeeded) and stages a re-source or Inbox step reset are not in progress. A failure stays until it is fixed.
+
+Line 1  names, in the order they need you: failed first (newest first, at most FAIL_CAP so running ones keep room),
+        each with its stage and a short reason (a gate's value, "thin" for too few candidates, else the error's
+        type); then running (the short name as a progress bar: bold green underlined letters fill it from the
+        left by expected time; stage, spinner, elapsed); then paused; then built in the last hour; "+N" for the rest.
+Line 2  counts only, never names: in progress, of which running / paused / failed, and how long since any change.
+Nothing in progress and nothing built in the last hour: no lines at all.
 """
 import json
 import os
@@ -45,16 +49,15 @@ SHORT = {"neural-network-architecture": "nn-arch", "hispanic-latino-computing-pi
          "graph-algorithm": "graph-algo", "sorting-algorithm": "sorting", "cpu-side-channel-attack": "side-channel",
          "historical-cipher": "hist-cipher", "dns-record-type": "dns-record", "http-status-code": "http-status",
          "riscv-extension": "riscv-ext", "3d-model-file-format": "3d-model", "shading-technique": "shading",
-         "serialization-format": "serial-fmt", "spreadsheet-function": "spreadsheet"}
+         "serialization-format": "serial-fmt", "spreadsheet-function": "spreadsheet",
+         "interconnect-topology": "interconnect", "texture-compression-format": "tex-compress"}
 DROP = {"algorithm", "function", "type", "computing", "format", "scheme", "kind", "file", "of", "in", "a", "the"}
-MAXLEN = 12
-RECENT, SHOWN, STALE = 12 * 3600, 3600, 30 * 60
-I_BANK, I_RUN, I_GATE, I_FAIL, I_OK, I_STALE, I_AGE = "\U000f01bc", "", "", "", "", "", ""
+MAXLEN, FAIL_CAP = 12, 4
+SHOWN, STALE = 3600, 30 * 60
+I_BANK, I_RUN, I_FAIL, I_OK, I_PAUSE, I_AGE = "\U000f01bc", "", "", "", "", ""
 RST = "\033[0m"
-FILL = "\033[1;4;32m"   # the done part of the name: bold green, underlined (no backgrounds: they render oddly)
-EMPTY = "\033[38;5;245m"  # the part still to go: plain grey
-STATE = {"running": ("1;33", I_RUN), "gate": ("33", I_GATE), "failed": ("31", I_FAIL), "stale": ("90", I_STALE),
-         "built": ("32", I_OK), "partial": ("90", I_STALE)}
+FILL = "\033[1;4;32m"   # the done part of a running name: bold green, underlined
+EMPTY = "\033[38;5;245m"  # the part still to go, and every secondary bit: grey
 ANSI = re.compile(r"\033\[[0-9;]*m")
 
 
@@ -62,12 +65,16 @@ def c(code, s):
     return f"\033[{code}m{s}{RST}"
 
 
+def grey(s):
+    return f"{EMPTY}{s}{RST}"
+
+
 def width(s):
     return sum(2 if unicodedata.east_asian_width(ch) in ("W", "F") else 1 for ch in ANSI.sub("", s))
 
 
 def ago(sec):
-    return f"{int(sec)}s" if sec < 60 else f"{int(sec // 60)}m" if sec < 3600 else f"{int(sec // 3600)}h"
+    return f"{int(sec)}s" if sec < 60 else f"{int(sec // 60)}m" if sec < 3600 else f"{int(sec // 3600)}h" if sec < 172800 else f"{int(sec // 86400)}d"
 
 
 def clock(sec):
@@ -92,17 +99,31 @@ def started(v):
         return None
 
 
-def name_bar(name, frac):
-    n = max(0, min(len(name), round(frac * len(name))))
-    return f"{FILL}{name[:n]}{RST}{EMPTY}{name[n:]}{RST}"
+def reason(st, stage):
+    """A few words on why a stage failed: the gate and its value, "thin", or the error's type."""
+    fails = [(k, g) for k, g in st.get("gates", {}).items() if g.get("level") == "fail"]
+    if fails:
+        k, g = fails[-1]
+        m = re.search(r"\((\d+%)\)", g.get("detail", ""))
+        return m.group(1) if m else k.split()[-1][:10]  # the stage is already shown: "rcll 78%"
+    err = (st.get("stages", {}).get(stage) or {}).get("error", "")
+    if "too thin" in err or "candidates survived" in err:
+        return "thin"
+    m = re.match(r"\s*(?:PIPELINE FAILED: )?([A-Za-z]+Error)", err)
+    return m.group(1).removesuffix("Error").lower() + " err" if m else "error"
 
 
 now = time.time()
 cols = int(os.environ.get("STATUSLINE_COLS") or 0) or 160
+status = {}
+for l in pathlib.Path("bank/index.md").read_text().split("\n"):
+    m = re.match(r"^\| ([a-z0-9-]+) \| .*? \| [a-z-]+ \| (draft|approved|retired) \|", l)
+    if m:
+        status[m.group(1)] = m.group(2)
+
 states = []
 for p in pathlib.Path("scripts/bank/runs").glob("*/state.json"):
-    st = json.loads(p.read_text())
-    states.append((p.parent.name, now - p.stat().st_mtime, st))
+    states.append((p.parent.name, now - p.stat().st_mtime, json.loads(p.read_text())))
 
 # Expected seconds per stage: the median over every finished build (at least 1 s, so no stage weighs nothing).
 durs = {s: [] for s in STAGES}
@@ -115,54 +136,62 @@ total_w = sum(weight.values())
 
 cats = []
 for cid, age, st in states:
-    if age > RECENT:
-        continue
     stages = st.get("stages", {})
-    run_s = next((s for s in STAGES if (stages.get(s) or {}).get("status") == "running"), None)
-    bad_s = next((s for s in STAGES if (stages.get(s) or {}).get("status") in ("failed", "interrupted")), None)
+    sts = {s: (stages.get(s) or {}).get("status") for s in STAGES}
+    run_s = next((s for s in STAGES if sts[s] == "running"), None)
+    fail_s = next((s for s in STAGES if sts[s] == "failed"), None)
+    int_s = next((s for s in STAGES if sts[s] == "interrupted"), None)
     if run_s:
-        kind = "running" if age < STALE else "stale"
-    elif bad_s:
-        kind = "gate" if any(g.get("level") == "fail" for g in st.get("gates", {}).values()) else "failed"
-    elif (stages.get("report") or {}).get("status") == "done":
-        kind = "built"
+        kind, cur = ("running" if age < STALE else "paused"), run_s
+    elif status.get(cid) == "draft" and fail_s:
+        kind, cur = "failed", fail_s
+    elif status.get(cid) == "draft" and int_s:
+        kind, cur = "paused", int_s
+    elif sts["report"] == "done" and age < SHOWN and not (fail_s or int_s):
+        kind, cur = "built", None
     else:
-        kind = "partial"
-    cur = run_s or bad_s
-    done_w = sum(weight[s] for s in STAGES if (stages.get(s) or {}).get("status") == "done")
+        continue  # finished, or an approved category's old/reset stage states: not in progress
+    done_w = sum(weight[s] for s in STAGES if sts[s] == "done")
     t0 = started(stages.get(cur) or {}) if cur else None
     if kind == "running" and t0:  # the running stage counts up to its expected length, never past it
         done_w += min(weight[cur], now - t0) * 0.95
-    frac = 1.0 if kind == "built" else done_w / total_w
-    cats.append({"cid": cid, "kind": kind, "age": age, "cur": cur, "frac": frac,
+    cats.append({"cid": cid, "kind": kind, "age": age, "cur": cur, "st": st,
+                 "frac": 1.0 if kind == "built" else done_w / total_w,
                  "elapsed": (now - t0) if (kind == "running" and t0) else None})
 
-if cats:
-    shown = sorted((x for x in cats if x["kind"] == "running" or x["age"] < SHOWN),
-                   key=lambda x: (x["kind"] != "running", x["age"]))
-    items, used = [], 0
-    for x in shown:
-        code, icon = STATE[x["kind"]]
-        item = name_bar(short(x["cid"]), x["frac"])
-        if x["kind"] == "built":
-            item = c(code, icon) + " " + item
-        else:
-            item += " " + c(code, (ABBR.get(x["cur"]) or "----") + " " + icon)
-            if x["elapsed"] is not None:
-                item += " " + c("90", clock(x["elapsed"]))
-        if used + width(item) + 3 > cols - 6:
-            items.append(c("90", f"+{len(shown) - len(items)}"))
-            break
-        items.append(item)
-        used += width(item) + 3
-    line1 = "   ".join(items) if items else c("90", "no builds in the last hour")
 
-    bits = [c("1;36", f"{I_BANK} bank")]
-    for k in ("running", "gate", "failed", "stale", "built"):
-        n = sum(1 for x in cats if x["kind"] == k)
-        if n:
-            code, icon = STATE[k]
-            bits.append(c(code, f"{icon} {n} {k}"))
-    bits.append(c("90", f"{I_AGE} {ago(min(x['age'] for x in cats))}"))
-    print(line1)
-    print("  ".join(bits))
+def bar(name, frac):
+    n = max(0, min(len(name), round(frac * len(name))))
+    return f"{FILL}{name[:n]}{RST}{EMPTY}{name[n:]}{RST}"
+
+
+def item(x):
+    name, cur = short(x["cid"]), ABBR.get(x["cur"] or "", "")
+    if x["kind"] == "failed":
+        return c("31", f"{I_FAIL} {name}") + " " + grey(cur) + " " + c("31", reason(x["st"], x["cur"]))
+    if x["kind"] == "running":
+        return bar(name, x["frac"]) + " " + c("1;33", f"{cur} {I_RUN}") + (" " + grey(clock(x["elapsed"])) if x["elapsed"] is not None else "")
+    if x["kind"] == "paused":
+        return grey(f"{I_PAUSE} {name} {cur} {ago(x['age'])}")
+    return c("32", I_OK) + " " + grey(name)
+
+
+busy = [x for x in cats if x["kind"] != "built"]
+if cats:
+    by = lambda k: sorted((x for x in cats if x["kind"] == k), key=lambda x: x["age"])  # noqa: E731
+    failed = by("failed")
+    order = failed[:FAIL_CAP] + by("running") + failed[FAIL_CAP:] + by("paused") + by("built")
+    items, used = [], 0
+    for i, x in enumerate(order):
+        it = item(x)
+        if used + width(it) + 3 > cols - 6:
+            items.append(grey(f"+{len(order) - i}"))
+            break
+        items.append(it)
+        used += width(it) + 3
+    print("   ".join(items))
+    if busy:
+        n = {k: sum(1 for x in busy if x["kind"] == k) for k in ("running", "paused", "failed")}
+        parts = [f"{I_BANK} {len(busy)} in progress"] + [f"{n[k]} {k}" for k in ("running", "paused", "failed") if n[k]]
+        line = grey(parts[0] + ": " + " · ".join(parts[1:])) if len(parts) > 1 else grey(parts[0])
+        print(line + "   " + grey(f"{I_AGE} {ago(min(x['age'] for x in busy))}"))
