@@ -1,0 +1,52 @@
+{
+ "Bend": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bend (programming language) appears in the List of programming languages registry lines; it is a parallel functional language, so specialist tier fits."
+ },
+ "B": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The B language (Thompson, 1969, C's predecessor) is supported by Little b (programming language) in the Object-oriented category lines; widely known to systems programmers, so null-pointer tier is plausible."
+ },
+ "S-Lang": {
+  "member": true,
+  "tier_ok": true,
+  "why": "S-Lang appears in both the List of programming languages and Comparison of programming languages registry lines; it is an obscure embeddable language, so specialist tier fits."
+ },
+ "D": {
+  "member": true,
+  "tier_ok": false,
+  "why": "D (programming language) is listed under Systems programming languages; it is well known but far less universal than C, Python or Java, so off-by-one overstates it. npe is a better fit."
+ },
+ "Ezhil": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ezhil (programming language) appears in the List of programming languages registry lines; a Tamil-language niche language, so specialist tier fits."
+ },
+ "LabVIEW": {
+  "member": true,
+  "tier_ok": false,
+  "why": "LabVIEW appears in both the List of programming languages and Comparison of programming languages registry lines; it is a visual language known mainly to engineers and test/measurement domain people, so leak tier fits better than npe."
+ },
+ "PowerBuilder": {
+  "member": true,
+  "tier_ok": true,
+  "why": "PowerBuilder appears in the List of programming languages registry lines; a 4GL used mainly by enterprise/business developers, so memory-leak tier (domain people) fits."
+ },
+ "J": {
+  "member": true,
+  "tier_ok": false,
+  "why": "J is an APL-family array language listed as an array-and-stack example in the scope spec; the batch lines given are only JRuby and JScript, so existence rests on the scope spec and the J article. Being an APL descendant, heisenbug fits better than memory leak."
+ },
+ "A-0 System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A-0 System appears in the 1950s programming-languages category and the List of programming languages registry lines; very obscure historical language, so heisenbug tier fits."
+ },
+ "COMPASS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "COMPASS appears in the List of programming languages registry lines as a 1960s CDC assembler-style language; it is very obscure, so heisenbug fits better than race."
+ }
+}

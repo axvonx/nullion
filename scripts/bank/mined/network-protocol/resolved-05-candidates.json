@@ -1,287 +1,61 @@
 {
  "network-protocol": [
   {
-   "name": "Telnet",
-   "aliases": [],
-   "judge": "npe",
-   "why": "Standard remote login protocol, RFC 854"
-  },
-  {
-   "name": "Gopher",
-   "aliases": [],
-   "judge": "npe",
-   "why": "Historic document-retrieval application protocol"
-  },
-  {
-   "name": "IPv4",
+   "name": "Remote Job Entry",
    "aliases": [
-    "Internet Protocol version 4"
+    "RJE"
    ],
-   "judge": "off-by-one",
-   "why": "Internet protocol, RFC 791"
-  },
-  {
-   "name": "IPv6",
-   "aliases": [
-    "Internet Protocol version 6"
-   ],
-   "judge": "npe",
-   "why": "Internet protocol, RFC 8200"
-  },
-  {
-   "name": "L2TPv3",
-   "aliases": [
-    "L2TP version 3"
-   ],
-   "judge": "heisenbug",
-   "why": "Layer 2 tunnelling protocol, RFC 3931"
-  },
-  {
-   "name": "6in4",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "IPv6-over-IPv4 tunnelling protocol"
-  },
-  {
-   "name": "4in6",
-   "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "IPv4-over-IPv6 tunnelling protocol"
+   "why": "Historic batch protocol; membership uncertain"
   },
   {
-   "name": "IPOP",
+   "name": "WAMP",
+   "aliases": [
+    "Web Application Messaging Protocol"
+   ],
+   "judge": "race",
+   "why": "Documented WebSocket subprotocol; named spec"
+  },
+  {
+   "name": "X11",
    "aliases": [],
-   "judge": "heisenbug",
+   "judge": "leak",
    "confidence": "low",
-   "why": "IP-over-P2P overlay; software-defined, unclear"
+   "why": "Protocol shares name with windowing system"
   },
   {
-   "name": "SPNEGO",
+   "name": "Teredo",
    "aliases": [
-    "Simple and Protected GSSAPI Negotiation Mechanism"
+    "Teredo tunneling"
+   ],
+   "judge": "race",
+   "why": "IPv6-over-UDP tunnelling protocol, RFC 4380"
+  },
+  {
+   "name": "VLACP",
+   "aliases": [
+    "Virtual Link Aggregation Control Protocol"
    ],
    "judge": "heisenbug",
-   "why": "GSSAPI negotiation mechanism, RFC 4178"
-  },
-  {
-   "name": "DHCP",
-   "aliases": [
-    "Dynamic Host Configuration Protocol"
-   ],
-   "judge": "npe",
-   "why": "Dynamic host configuration protocol, RFC 2131"
-  },
-  {
-   "name": "LAN Manager",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Microsoft LAN authentication protocol, historic"
-  },
-  {
-   "name": "Tymnet",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Historic packet-switched network protocol"
+   "why": "Vendor link-aggregation protocol; documented"
   },
   {
    "name": "VPLS",
    "aliases": [
     "Virtual Private LAN Service"
    ],
-   "judge": "heisenbug",
-   "why": "Ethernet L2VPN service, RFC 4761"
-  },
-  {
-   "name": "LLDP",
-   "aliases": [
-    "Link Layer Discovery Protocol"
-   ],
-   "judge": "leak",
-   "why": "IEEE 802.1AB link discovery protocol"
-  },
-  {
-   "name": "Ravenna",
-   "aliases": [],
-   "judge": "heisenbug",
+   "judge": "race",
    "confidence": "low",
-   "why": "Vendor audio-over-IP networking protocol"
+   "why": "RFC-named L2VPN service; borderline"
   },
   {
-   "name": "Audio Video Bridging",
+   "name": "IPCP",
    "aliases": [
-    "AVB"
+    "Internet Protocol Control Protocol"
    ],
    "judge": "heisenbug",
-   "why": "IEEE 802.1 audio video bridging standards"
-  },
-  {
-   "name": "IEC 60870-5",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "IEC telecontrol protocol standard family"
-  },
-  {
-   "name": "SIP",
-   "aliases": [
-    "Session Initiation Protocol"
-   ],
-   "judge": "leak",
-   "why": "Session initiation protocol, RFC 3261"
-  },
-  {
-   "name": "TSIG",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "DNS transaction-signing mechanism, borderline"
-  },
-  {
-   "name": "TLS",
-   "aliases": [
-    "Transport Layer Security"
-   ],
-   "judge": "npe",
-   "why": "Transport layer security, RFC 8446"
-  },
-  {
-   "name": "SCTP",
-   "aliases": [
-    "Stream Control Transmission Protocol"
-   ],
-   "judge": "leak",
-   "why": "Stream control transmission protocol, RFC 4960"
-  },
-  {
-   "name": "BGP",
-   "aliases": [
-    "Border Gateway Protocol"
-   ],
-   "judge": "npe",
-   "why": "Border gateway routing protocol, RFC 4271"
-  },
-  {
-   "name": "OSPF",
-   "aliases": [
-    "Open Shortest Path First"
-   ],
-   "judge": "npe",
-   "why": "Open shortest path first routing protocol"
-  },
-  {
-   "name": "MPLS-TP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "MPLS transport profile, RFC 5654"
-  },
-  {
-   "name": "T-MPLS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "ITU-T transport MPLS standard"
-  },
-  {
-   "name": "IGD",
-   "aliases": [
-    "Internet Gateway Device Protocol"
-   ],
-   "judge": "heisenbug",
-   "why": "UPnP Internet gateway device protocol"
-  },
-  {
-   "name": "JetDirect",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "HP print networking protocol, vendor"
-  },
-  {
-   "name": "AirPrint",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Apple IPP-based printing; borderline protocol"
-  },
-  {
-   "name": "OAI-PMH",
-   "aliases": [
-    "Open Archives Initiative Protocol for Metadata Harvesting"
-   ],
-   "judge": "heisenbug",
-   "why": "Metadata harvesting protocol, OAI specification"
-  },
-  {
-   "name": "TZSP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Tazmen sniffer encapsulation protocol"
-  },
-  {
-   "name": "Pfsync",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "OpenBSD firewall state-sync protocol"
-  },
-  {
-   "name": "File eXchange Protocol",
-   "aliases": [
-    "FXP"
-   ],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "FTP server-to-server transfer protocol"
-  },
-  {
-   "name": "ID-MM7",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "3GPP MMS value-added services interface"
-  },
-  {
-   "name": "BSSGP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "3GPP GPRS base station protocol, TS 48.018"
-  },
-  {
-   "name": "Syslog",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Syslog protocol, RFC 5424"
-  },
-  {
-   "name": "Tor",
-   "aliases": [
-    "The Onion Router"
-   ],
-   "judge": "leak",
-   "confidence": "low",
-   "why": "Onion-routing overlay; borderline protocol"
-  },
-  {
-   "name": "TransferJet",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "ISO/IEC 17186 short-range link protocol"
-  },
-  {
-   "name": "USB/IP",
-   "aliases": [
-    "usbip"
-   ],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "USB-over-IP protocol; borderline, kernel evidence"
-  },
-  {
-   "name": "KIP",
-   "aliases": [
-    "Kinetics Internet Protocol"
-   ],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Kinetics Internet Protocol, vendor; obscure"
+   "why": "PPP network control protocol, RFC 1332"
   }
  ]
 }

@@ -4,7 +4,8 @@ Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}; tail by evidence: strong (
 
 | category | answers | routed | off-by-one | npe | leak | race | heisenbug | same as today | moved (auto) | confirmed disagree |
 |---|---|---|---|---|---|---|---|---|---|---|
-| operating-system | 2236 | 83 | 9 | 118 | 209 | 120 | 1780 | 99% | 6 | 7 |
+| programming-language | 1887 | 70 | 10 | 108 | 268 | 128 | 1373 | 94% | 114 | 8 |
+| network-protocol | 520 | 11 | 11 | 51 | 55 | 30 | 373 | 78% | 112 | 0 |
 
-All: off-by-one 9 (0%), npe 118 (5%), leak 209 (9%), race 120 (5%), heisenbug 1780 (80%)
+All: off-by-one 21 (1%), npe 159 (7%), leak 323 (13%), race 158 (7%), heisenbug 1746 (73%)
 

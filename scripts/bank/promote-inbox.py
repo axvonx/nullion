@@ -80,6 +80,10 @@ def promote(path: pathlib.Path, dry: bool, any_source: bool = False, kept_only: 
             notes.append(f"stays (already in the bank as {sorted(clash)}: merge by hand): {line}")
             continue
         names = [x.strip() for x in body.split("|") if x.strip()]
+        if TITLED.match(names[0]):  # merge-mined sent it here: its bare name is taken, so the owner names it
+            kept.append(line)
+            notes.append(f"stays (a disambiguated title whose bare name is taken: name it by hand): {line}")
+            continue
         if kept_only and not keys & kept_names:
             kept.append(line)
             notes.append(f"stays (the filter did not keep it): {line}")
@@ -114,6 +118,7 @@ def promote(path: pathlib.Path, dry: bool, any_source: bool = False, kept_only: 
 
 
 AUTO = re.compile(r"^- (.*?)\s+\(auto\)$")
+TITLED = re.compile(r"^(.+?) \(([^()]+)\)$")  # "Name (disambiguator)": merge-mined's PAREN
 TIER_KEY = {v: k for k, v in HEADINGS.items()}
 
 

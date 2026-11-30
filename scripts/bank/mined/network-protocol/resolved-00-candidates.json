@@ -1,86 +1,228 @@
 {
  "network-protocol": [
   {
-   "name": "HTTP/3",
+   "name": "HTTP/2",
    "aliases": [
-    "HTTP3"
+    "HTTP2"
    ],
    "judge": "npe",
-   "why": "IETF RFC 9114 application protocol"
+   "why": "RFC 7540 application protocol; widely known"
   },
   {
-   "name": "GLBP",
+   "name": "IGMP",
    "aliases": [
-    "Gateway Load Balancing Protocol"
+    "Internet Group Management Protocol"
    ],
-   "judge": "heisenbug",
-   "why": "Cisco first-hop redundancy protocol, wireshark dissector"
+   "judge": "race",
+   "why": "RFC 1112 multicast protocol"
   },
   {
-   "name": "CARP",
+   "name": "AFS",
    "aliases": [
-    "Common Address Redundancy Protocol"
+    "Andrew File System"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "File system; protocol name ambiguous"
+  },
+  {
+   "name": "AMT",
+   "aliases": [
+    "Automatic Multicast Tunneling"
    ],
    "judge": "heisenbug",
-   "why": "Redundancy protocol, wireshark dissector"
+   "why": "RFC 7450 tunnelling protocol"
+  },
+  {
+   "name": "ANCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RFC 6320 access-node control protocol"
+  },
+  {
+   "name": "AoE",
+   "aliases": [
+    "ATA over Ethernet"
+   ],
+   "judge": "race",
+   "why": "Vendor-published Coraid protocol spec"
+  },
+  {
+   "name": "APRS",
+   "aliases": [],
+   "judge": "race",
+   "why": "Documented amateur radio protocol"
+  },
+  {
+   "name": "AppleMIDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vendor MIDI-over-network protocol"
+  },
+  {
+   "name": "ATM",
+   "aliases": [
+    "Asynchronous Transfer Mode"
+   ],
+   "judge": "leak",
+   "why": "ITU standard link-layer protocol"
   },
   {
    "name": "Auto-RP",
-   "aliases": [
-    "AutoRP"
-   ],
-   "judge": "heisenbug",
-   "why": "Cisco multicast routing protocol, wireshark dissector"
-  },
-  {
-   "name": "GMRP",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "IEEE 802.1D multicast registration protocol"
+   "why": "Cisco multicast RP protocol"
   },
   {
-   "name": "TACACS",
+   "name": "AWDL",
    "aliases": [
-    "Terminal Access Controller Access-Control System"
+    "Apple Wireless Direct Link"
+   ],
+   "judge": "race",
+   "why": "Apple wireless link protocol"
+  },
+  {
+   "name": "BitTorrent",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Documented P2P protocol; not a standard"
+  },
+  {
+   "name": "Bundle Protocol",
+   "aliases": [
+    "BPv6",
+    "BPv7"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 9171 delay-tolerant protocol"
+  },
+  {
+   "name": "CFDP",
+   "aliases": [
+    "CCSDS File Delivery Protocol"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CCSDS space file-transfer protocol"
+  },
+  {
+   "name": "Chargen",
+   "aliases": [
+    "Character Generator Protocol"
    ],
    "judge": "leak",
-   "why": "RFC 1492 documented historic protocol"
+   "why": "RFC 864 character generator protocol"
   },
   {
-   "name": "Gopher",
+   "name": "CIGI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Documented image-generator interface protocol"
+  },
+  {
+   "name": "CITP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ESTA lighting control protocol"
+  },
+  {
+   "name": "CMP",
+   "aliases": [
+    "Certificate Management Protocol"
+   ],
+   "judge": "race",
+   "why": "RFC 4210 certificate management protocol"
+  },
+  {
+   "name": "CMPP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Chinese SMS gateway protocol; obscure"
+  },
+  {
+   "name": "CredSSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Microsoft documented authentication protocol"
+  },
+  {
+   "name": "DAAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple documented music-sharing protocol"
+  },
+  {
+   "name": "Daytime",
    "aliases": [],
    "judge": "leak",
-   "why": "RFC 1436 application protocol, wireshark dissector"
+   "why": "RFC 867 daytime protocol"
   },
   {
-   "name": "Finger",
+   "name": "Discard",
    "aliases": [],
    "judge": "leak",
-   "why": "RFC 1288 protocol, wireshark dissector"
+   "why": "RFC 863 discard protocol"
   },
   {
-   "name": "DSI",
+   "name": "DRDA",
    "aliases": [
-    "Data Stream Interface"
+    "Distributed Relational Database Architecture"
    ],
    "judge": "heisenbug",
-   "why": "AppleTalk protocol, wireshark dissector"
+   "why": "Open Group distributed database protocol"
   },
   {
-   "name": "XNS",
+   "name": "EAP",
    "aliases": [
-    "Xerox Network Systems"
+    "Extensible Authentication Protocol"
    ],
-   "judge": "heisenbug",
-   "why": "Historic Xerox protocol suite, wireshark dissector"
+   "judge": "race",
+   "why": "RFC 3748 authentication framework"
   },
   {
-   "name": "FCIP",
+   "name": "Echo",
+   "aliases": [],
+   "judge": "leak",
+   "why": "RFC 862 echo protocol"
+  },
+  {
+   "name": "EIGRP",
    "aliases": [
-    "Fibre Channel over IP"
+    "Enhanced Interior Gateway Routing Protocol"
    ],
+   "judge": "race",
+   "why": "Cisco routing protocol, RFC 7868"
+  },
+  {
+   "name": "Ethernet POWERLINK",
+   "aliases": [],
    "judge": "heisenbug",
-   "why": "RFC 3821 storage tunnelling protocol, wireshark dissector"
+   "confidence": "low",
+   "why": "IEC industrial Ethernet protocol; unverified"
+  },
+  {
+   "name": "ES-IS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ISO 9542 OSI protocol; unverified"
+  },
+  {
+   "name": "Fibre Channel",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "ANSI storage networking protocol; unverified"
+  },
+  {
+   "name": "FDDI",
+   "aliases": [],
+   "judge": "leak",
+   "why": "ANSI token-ring link protocol"
   },
   {
    "name": "FIP",
@@ -88,73 +230,20 @@
     "FCoE Initialization Protocol"
    ],
    "judge": "heisenbug",
-   "why": "FC-BB-5 standard protocol, wireshark dissector"
+   "why": "T11 FCoE initialization protocol"
   },
   {
-   "name": "ARCNET",
+   "name": "FLIP",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Historic ANSI link-layer protocol, wireshark dissector"
+   "why": "Amoeba historic network protocol"
   },
   {
-   "name": "Cisco HDLC",
-   "aliases": [
-    "CHDLC"
-   ],
-   "judge": "heisenbug",
-   "why": "Cisco vendor link protocol, wireshark dissector"
-  },
-  {
-   "name": "6LoWPAN",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "RFC 4944 IPv6 over low-power links"
-  },
-  {
-   "name": "eDonkey",
+   "name": "Frame Relay",
    "aliases": [],
    "judge": "leak",
-   "why": "Documented P2P application protocol, wireshark dissector"
-  },
-  {
-   "name": "Diameter",
-   "aliases": [],
-   "judge": "leak",
-   "why": "RFC 6733 AAA protocol, wireshark dissector"
-  },
-  {
-   "name": "H.248",
-   "aliases": [
-    "Megaco"
-   ],
-   "judge": "race",
-   "why": "ITU-T H.248 gateway control protocol, wireshark dissector"
-  },
-  {
-   "name": "ICP",
-   "aliases": [
-    "Internet Cache Protocol"
-   ],
-   "judge": "heisenbug",
-   "why": "RFC 2186 cache protocol, wireshark dissector"
-  },
-  {
-   "name": "Gadu-Gadu",
-   "aliases": [
-    "Gadu Gadu"
-   ],
-   "judge": "heisenbug",
-   "why": "Polish IM protocol, wireshark dissector",
-   "confidence": "low"
-  },
-  {
-   "name": "AWDL",
-   "aliases": [
-    "Apple Wireless Direct Link"
-   ],
-   "judge": "heisenbug",
-   "why": "Apple proprietary link protocol, reverse-engineered",
-   "confidence": "low"
+   "confidence": "low",
+   "why": "ITU Q.922 link protocol; unverified"
   }
  ]
 }

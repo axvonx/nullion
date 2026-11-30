@@ -1,57 +1,137 @@
 [
  {
-  "name": "HTTP/3",
+  "name": "HTTP/2",
   "a": {
-   "name": "HTTP/3",
+   "name": "HTTP/2",
    "aliases": [
-    "HTTP3"
+    "HTTP2"
    ],
    "judge": "npe",
-   "evidence": "packet-http3 (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-http2 (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": {
-   "name": "HTTP/3",
+   "name": "HTTP/2",
    "aliases": [
-    "http3"
+    "HTTP2"
    ],
    "judge": "race",
-   "evidence": "packet-http3 (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-http2 (wireshark/wireshark/epan/dissectors (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "GLBP",
+  "name": "IGMP",
   "a": {
-   "name": "GLBP",
+   "name": "IGMP",
    "aliases": [
-    "Gateway Load Balancing Protocol"
+    "Internet Group Management Protocol"
    ],
-   "judge": "heisenbug",
-   "evidence": "packet-glbp (wireshark/wireshark/epan/dissectors (file names))"
+   "judge": "npe",
+   "evidence": "packet-igmp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "IGMP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-igmp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AFS",
+  "a": {
+   "name": "AFS",
+   "aliases": [
+    "Andrew File System"
+   ],
+   "judge": "race",
+   "evidence": "packet-afs (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "CARP",
+  "name": "AMT",
   "a": {
-   "name": "CARP",
+   "name": "AMT",
    "aliases": [
-    "Common Address Redundancy Protocol"
+    "Automatic Multicast Tunneling"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-carp (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-amt (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ANCP",
+  "a": {
+   "name": "ANCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-ancp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AoE",
+  "a": {
+   "name": "AoE",
+   "aliases": [
+    "ATA over Ethernet"
+   ],
+   "judge": "race",
+   "evidence": "packet-aoe (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "APRS",
+  "a": {
+   "name": "APRS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-aprs (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AppleMIDI",
+  "a": {
+   "name": "AppleMIDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-applemidi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ATM",
+  "a": {
+   "name": "ATM",
+   "aliases": [
+    "Asynchronous Transfer Mode"
+   ],
+   "judge": "leak",
+   "evidence": "packet-atm (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "ATM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-atm (wireshark/wireshark/epan/dissectors (file names))"
+  },
   "batch": "batch-00.txt"
  },
  {
   "name": "Auto-RP",
   "a": {
    "name": "Auto-RP",
-   "aliases": [
-    "AutoRP"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "packet-auto_rp (wireshark/wireshark/epan/dissectors (file names))"
   },
@@ -59,131 +139,331 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "GMRP",
+  "name": "AWDL",
   "a": {
-   "name": "GMRP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-gmrp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "TACACS",
-  "a": {
-   "name": "TACACS",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "TACACS (Wikipedia Category:Routing protocols (article titles))"
-  },
-  "b": {
-   "name": "TACACS",
+   "name": "AWDL",
    "aliases": [
-    "Terminal Access Controller Access-Control System"
-   ],
-   "judge": "heisenbug",
-   "evidence": "TACACS (Wikipedia Category:Routing protocols (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Gopher",
-  "a": {
-   "name": "Gopher",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "packet-gopher (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": {
-   "name": "Gopher",
-   "aliases": [
-    "gopher"
+    "Apple Wireless Direct Link"
    ],
    "judge": "race",
-   "evidence": "packet-gopher (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-awdl (wireshark/wireshark/epan/dissectors (file names))"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Finger",
+  "name": "BATMAN Advanced",
   "a": {
-   "name": "Finger",
+   "name": "BATMAN Advanced",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-finger (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": {
-   "name": "Finger",
-   "aliases": [
-    "finger"
-   ],
    "judge": "heisenbug",
-   "evidence": "packet-finger (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Gadu-Gadu",
-  "a": {
-   "name": "Gadu-Gadu",
-   "aliases": [
-    "Gadu Gadu"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-gadu-gadu (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "DSI",
-  "a": {
-   "name": "DSI",
-   "aliases": [
-    "Data Stream Interface"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dsi (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "XNS",
-  "a": {
-   "name": "XNS",
-   "aliases": [
-    "Xerox Network Systems"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-3com-xns (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "DECnet",
-  "a": {
-   "name": "DECnet",
-   "aliases": [],
-   "judge": "leak",
    "evidence": "unverified: the filter says batch, no line names it"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "FCIP",
+  "name": "BitTorrent",
   "a": {
-   "name": "FCIP",
+   "name": "BitTorrent",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "packet-bittorrent (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "BitTorrent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-bittorrent (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bitcoin",
+  "a": {
+   "name": "Bitcoin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "packet-bitcoin (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "Bitcoin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-bitcoin (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bundle Protocol",
+  "a": {
+   "name": "Bundle Protocol",
    "aliases": [
-    "Fibre Channel over IP"
+    "BPv6",
+    "BPv7"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-fcip (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-bpv6 (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CFDP",
+  "a": {
+   "name": "CFDP",
+   "aliases": [
+    "CCSDS File Delivery Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-cfdp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chargen",
+  "a": {
+   "name": "Chargen",
+   "aliases": [
+    "Character Generator Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "packet-chargen (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "CHARGEN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-chargen (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CIGI",
+  "a": {
+   "name": "CIGI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-cigi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CITP",
+  "a": {
+   "name": "CITP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-citp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CMP",
+  "a": {
+   "name": "CMP",
+   "aliases": [
+    "Certificate Management Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-asam-cmp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CMPP",
+  "a": {
+   "name": "CMPP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-cmpp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CredSSP",
+  "a": {
+   "name": "CredSSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-credssp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DAAP",
+  "a": {
+   "name": "DAAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-daap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Daytime",
+  "a": {
+   "name": "Daytime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-daytime (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DCC",
+  "a": {
+   "name": "DCC",
+   "aliases": [
+    "Direct Client-to-Client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dcc (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DICOM",
+  "a": {
+   "name": "DICOM",
+   "aliases": [
+    "DCM"
+   ],
+   "judge": "leak",
+   "evidence": "packet-dcm (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Discard",
+  "a": {
+   "name": "Discard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-discard (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DRDA",
+  "a": {
+   "name": "DRDA",
+   "aliases": [
+    "Distributed Relational Database Architecture"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-drda (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EAP",
+  "a": {
+   "name": "EAP",
+   "aliases": [
+    "Extensible Authentication Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "packet-coap-eap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "EAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-coap-eap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Echo",
+  "a": {
+   "name": "Echo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-echo (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EIGRP",
+  "a": {
+   "name": "EIGRP",
+   "aliases": [
+    "Enhanced Interior Gateway Routing Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-eigrp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "EIGRP",
+   "aliases": [
+    "Enhanced Interior Gateway Routing Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "packet-eigrp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ethernet POWERLINK",
+  "a": {
+   "name": "Ethernet POWERLINK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ES-IS",
+  "a": {
+   "name": "ES-IS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fibre Channel",
+  "a": {
+   "name": "Fibre Channel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FDDI",
+  "a": {
+   "name": "FDDI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-fddi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  "b": {
+   "name": "FDDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-fddi (wireshark/wireshark/epan/dissectors (file names))"
+  },
   "batch": "batch-00.txt"
  },
  {
@@ -200,317 +480,45 @@
   "batch": "batch-00.txt"
  },
  {
-  "name": "ARCNET",
+  "name": "FLIP",
   "a": {
-   "name": "ARCNET",
+   "name": "FLIP",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "packet-arcnet (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-flip (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "L2CAP",
+  "name": "Frame Relay",
   "a": {
-   "name": "L2CAP",
-   "aliases": [
-    "Logical Link Control and Adaptation Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "RFCOMM",
-  "a": {
-   "name": "RFCOMM",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SDP",
-  "a": {
-   "name": "SDP",
-   "aliases": [
-    "Service Discovery Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ATT",
-  "a": {
-   "name": "ATT",
-   "aliases": [
-    "Attribute Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SMP",
-  "a": {
-   "name": "SMP",
-   "aliases": [
-    "Security Manager Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "BNEP",
-  "a": {
-   "name": "BNEP",
-   "aliases": [
-    "Bluetooth Network Encapsulation Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "AVDTP",
-  "a": {
-   "name": "AVDTP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "AVCTP",
-  "a": {
-   "name": "AVCTP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "AVRCP",
-  "a": {
-   "name": "AVRCP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "LMP",
-  "a": {
-   "name": "LMP",
-   "aliases": [
-    "Link Manager Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "MCAP",
-  "a": {
-   "name": "MCAP",
-   "aliases": [
-    "Multi-Channel Adaptation Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Bluetooth Mesh",
-  "a": {
-   "name": "Bluetooth Mesh",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "AWDL",
-  "a": {
-   "name": "AWDL",
-   "aliases": [
-    "Apple Wireless Direct Link"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-awdl (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Cisco HDLC",
-  "a": {
-   "name": "Cisco HDLC",
-   "aliases": [
-    "CHDLC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-chdlc (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "6LoWPAN",
-  "a": {
-   "name": "6LoWPAN",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-6lowpan (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "eDonkey",
-  "a": {
-   "name": "eDonkey",
+   "name": "Frame Relay",
    "aliases": [],
    "judge": "leak",
-   "evidence": "packet-edonkey (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Diameter",
-  "a": {
-   "name": "Diameter",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-diameter (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "H.248",
-  "a": {
-   "name": "H.248",
-   "aliases": [
-    "Megaco"
-   ],
-   "judge": "leak",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": {
-   "name": "H.248",
-   "aliases": [
-    "h248",
-    "Megaco"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-h248 (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "H.223",
-  "a": {
-   "name": "H.223",
-   "aliases": [],
-   "judge": "heisenbug",
    "evidence": "unverified: the filter says batch, no line names it"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "H.224",
+  "name": "GELF",
   "a": {
-   "name": "H.224",
+   "name": "GELF",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "packet-gelf (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "H.235",
+  "name": "GIFT",
   "a": {
-   "name": "H.235",
+   "name": "GIFT",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "H.450",
-  "a": {
-   "name": "H.450",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "H.460",
-  "a": {
-   "name": "H.460",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "H.501",
-  "a": {
-   "name": "H.501",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ICP",
-  "a": {
-   "name": "ICP",
-   "aliases": [
-    "Internet Cache Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-icp (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-gift (wireshark/wireshark/epan/dissectors (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"

@@ -1,28 +1,8 @@
 [
  {
-  "name": "Janus (time-reversible computing programming language)",
+  "name": "Bend",
   "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Flora-2",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Q",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Eiffel",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Transcript",
-  "aliases": [],
-  "tier": "Heisenbug"
+  "tier": "Race condition"
  },
  {
   "name": "B",
@@ -30,23 +10,43 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "GraphTalk",
+  "name": "S-Lang",
   "aliases": [],
-  "tier": "Heisenbug"
+  "tier": "Race condition"
  },
  {
-  "name": "Fish",
+  "name": "D",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Ezhil",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LabVIEW",
   "aliases": [],
   "tier": "Null pointer exception"
  },
  {
-  "name": "Prolog++",
+  "name": "PowerBuilder",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "J",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "A-0 System",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "C*",
+  "name": "COMPASS",
   "aliases": [],
-  "tier": "Heisenbug"
+  "tier": "Race condition"
  }
 ]

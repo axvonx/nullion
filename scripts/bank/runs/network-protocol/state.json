@@ -21,67 +21,67 @@
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-30T15:59:28+00:00",
+   "started": "2026-11-30T17:49:11+00:00",
    "seconds": 9,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T15:59:37+00:00"
+   "commit": "954dd0f+dirty",
+   "finished": "2026-11-30T17:49:20+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-30T15:59:37+00:00",
-   "seconds": 227,
+   "started": "2026-11-30T17:49:20+00:00",
+   "seconds": 165,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T16:03:24+00:00"
+   "commit": "954dd0f+dirty",
+   "finished": "2026-11-30T17:52:05+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-30T16:03:24+00:00",
+   "started": "2026-11-30T17:52:05+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T16:03:24+00:00"
+   "commit": "954dd0f+dirty",
+   "finished": "2026-11-30T17:52:05+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-30T16:03:24+00:00",
-   "seconds": 279,
+   "started": "2026-11-30T17:52:05+00:00",
+   "seconds": 210,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T16:08:04+00:00"
+   "commit": "954dd0f+dirty",
+   "finished": "2026-11-30T17:55:34+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-11-30T16:08:04+00:00",
-   "seconds": 20,
+   "started": "2026-11-30T17:55:34+00:00",
+   "seconds": 15,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T16:08:24+00:00"
+   "commit": "954dd0f+dirty",
+   "finished": "2026-11-30T17:55:49+00:00"
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T16:39:01+00:00",
-   "seconds": 99,
+   "started": "2026-11-30T17:55:51+00:00",
+   "seconds": 125,
    "pipeline": 1,
-   "commit": "e78b6c1+dirty",
-   "finished": "2026-11-30T16:40:40+00:00"
+   "commit": "954dd0f+dirty",
+   "finished": "2026-11-30T17:57:56+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T16:40:40+00:00",
+   "started": "2026-11-30T17:57:56+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "e78b6c1+dirty",
-   "finished": "2026-11-30T16:40:40+00:00"
+   "commit": "954dd0f+dirty",
+   "finished": "2026-11-30T17:57:56+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T16:40:40+00:00",
+   "started": "2026-11-30T17:57:56+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "e78b6c1+dirty",
-   "finished": "2026-11-30T16:40:40+00:00"
+   "commit": "954dd0f+dirty",
+   "finished": "2026-11-30T17:57:56+00:00"
   }
  },
  "gates": {
@@ -98,17 +98,17 @@
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 564, pass B kept 505 of 2209 harvested lines"
+   "detail": "pass A kept 529, pass B kept 476 of 2252 harvested lines"
   },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "161/184 answers have an article (27 found now) (88%); score.py looks up the rest itself"
+   "detail": "448/524 answers have an article (287 found now) (85%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
    "level": "pass",
-   "detail": "33/56 -> 42/56 probe answers playable; misses: SPX, NNTP, TFTP, Kerberos, RADIUS, WebSocket, PPPoE, SLIP, HDLC, Frame Relay, RIP, SNA"
+   "detail": "35/61 -> 46/61 probe answers playable; misses: MPTCP, UDP-Lite, NETBLT, VMTP, TP4, NNTP, HDLC, SLIP, Token Ring, RIP, OSPFv3, HELLO"
   },
   "precision (added answers)": {
    "stage": "precision",
@@ -129,17 +129,17 @@
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 2,
-  "lines": 2209,
-  "summary": "network-protocol: 2204 mined lines from 6 sources -> 2 batches in scripts/bank/mined/network-protocol"
+  "lines": 2252,
+  "summary": "network-protocol: 2246 mined lines from 7 sources -> 2 batches in scripts/bank/mined/network-protocol"
  },
  "filter": [
-  "batch-00.a: 238 kept (6 batch lines already in the bank)",
-  "batch-00.b: 173 kept (6 batch lines already in the bank)",
-  "batch-01.a: 326 kept (49 batch lines already in the bank)",
-  "batch-01.b: 332 kept (49 batch lines already in the bank)"
+  "batch-00.a: 198 kept (7 batch lines already in the bank)",
+  "batch-00.b: 183 kept (7 batch lines already in the bank)",
+  "batch-01.a: 331 kept (68 batch lines already in the bank)",
+  "batch-01.b: 293 kept (68 batch lines already in the bank)"
  ],
- "compare": "network-protocol: 395 agreed, 249 disputed (39%) across 2 batches",
- "escalate": "249 disputes in 7 calls -> 201 kept (31 low-confidence -> Inbox), 48 dropped",
+ "compare": "network-protocol: 384 agreed, 207 disputed (35%) across 2 batches",
+ "escalate": "207 disputes in 6 calls -> 174 kept (32 low-confidence -> Inbox), 33 dropped",
  "pins": {
   "bitflip": "EtherIP",
   "womm": [
@@ -148,15 +148,15 @@
    "SCTP"
   ]
  },
- "merge": "156 tiered answers, 451 in the Inbox",
+ "merge": "184 tiered answers, 407 in the Inbox",
  "obvious_origin": "llm-drafted",
  "obvious": "network-protocol: 19 aliases, 17 new answers, 0 promoted from the Inbox",
  "dupes": [
   "network-protocol: 'HTTPS' duplicates 'HTTP'"
  ],
- "links": "161/184 answers have an article (27 found now)",
+ "links": "448/524 answers have an article (287 found now)",
  "report": "bank/reports/network-protocol.md",
- "samename": "312 look-alike pairs asked; 1 lines took new aliases, 1 candidates joined",
- "aliases": "1 categories: 0 entries got aliases, 51 proposals",
- "search": "network-protocol: 184 answers, 0 asked, 0 stale dropped"
+ "samename": "288 look-alike pairs asked; 4 lines took new aliases, 2 candidates joined",
+ "aliases": "1 categories: 0 entries got aliases, 81 proposals",
+ "search": "network-protocol: 524 answers, 0 asked, 0 stale dropped"
 }

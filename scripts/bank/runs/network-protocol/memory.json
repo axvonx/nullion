@@ -18,23 +18,16 @@
      "depth": "off-by-one"
     },
     {
-     "name": "SCTP",
-     "aliases": [
-      "Stream Control Transmission Protocol"
-     ],
-     "depth": "mid"
-    },
-    {
      "name": "QUIC",
      "aliases": [
       "Quick UDP Internet Connections"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
-     "name": "RTP",
+     "name": "SCTP",
      "aliases": [
-      "Real-time Transport Protocol"
+      "Stream Control Transmission Protocol"
      ],
      "depth": "mid"
     },
@@ -43,12 +36,57 @@
      "aliases": [
       "Datagram Congestion Control Protocol"
      ],
+     "depth": "mid"
+    },
+    {
+     "name": "MPTCP",
+     "aliases": [
+      "Multipath TCP",
+      "Multipath Transmission Control Protocol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UDP-Lite",
+     "aliases": [
+      "UDPLite",
+      "UDP Lite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RDP",
+     "aliases": [
+      "Reliable Data Protocol"
+     ],
      "depth": "deep"
     },
     {
-     "name": "SPX",
+     "name": "NETBLT",
      "aliases": [
-      "Sequenced Packet Exchange"
+      "Network Block Transfer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VMTP",
+     "aliases": [
+      "Versatile Message Transaction Protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TP4",
+     "aliases": [
+      "ISO Transport Protocol Class 4",
+      "OSI TP4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XTP",
+     "aliases": [
+      "Xpress Transfer Protocol"
      ],
      "depth": "deep"
     }
@@ -62,7 +100,7 @@
     {
      "kind": "local",
      "ref": "refs/iana-protocol-numbers.csv",
-     "why": "IANA registry of IP protocol numbers, including SCTP and DCCP"
+     "why": "IANA list of IP protocol numbers, including the transport protocols"
     }
    ]
   },
@@ -72,7 +110,7 @@
     {
      "name": "HTTP",
      "aliases": [
-      "HyperText Transfer Protocol"
+      "Hypertext Transfer Protocol"
      ],
      "depth": "off-by-one"
     },
@@ -84,18 +122,11 @@
      "depth": "off-by-one"
     },
     {
-     "name": "DNS",
-     "aliases": [
-      "Domain Name System"
-     ],
-     "depth": "off-by-one"
-    },
-    {
      "name": "SMTP",
      "aliases": [
       "Simple Mail Transfer Protocol"
      ],
-     "depth": "npe"
+     "depth": "off-by-one"
     },
     {
      "name": "NNTP",
@@ -105,117 +136,68 @@
      "depth": "npe"
     },
     {
-     "name": "Telnet",
+     "name": "DNS",
      "aliases": [
-      "Telecommunication Network Protocol"
+      "Domain Name System"
      ],
-     "depth": "npe"
-    },
-    {
-     "name": "SSH",
-     "aliases": [
-      "Secure Shell"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "IMAP",
-     "aliases": [
-      "Internet Message Access Protocol"
-     ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "IRC",
      "aliases": [
       "Internet Relay Chat"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
-     "name": "NTP",
+     "name": "POP3",
      "aliases": [
-      "Network Time Protocol"
+      "Post Office Protocol version 3",
+      "POP"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "TFTP",
      "aliases": [
       "Trivial File Transfer Protocol"
      ],
-     "depth": "npe"
-    },
-    {
-     "name": "POP3",
-     "aliases": [
-      "Post Office Protocol",
-      "Post Office Protocol version 3"
-     ],
      "depth": "mid"
-    },
-    {
-     "name": "SNMP",
-     "aliases": [
-      "Simple Network Management Protocol"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "LDAP",
-     "aliases": [
-      "Lightweight Directory Access Protocol"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Kerberos",
-     "aliases": [
-      "Kerberos protocol"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "RADIUS",
-     "aliases": [
-      "Remote Authentication Dial-In User Service"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "WebSocket",
-     "aliases": [
-      "WebSockets"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "XMPP",
-     "aliases": [
-      "Extensible Messaging and Presence Protocol",
-      "Jabber"
-     ],
-     "depth": "deep"
     },
     {
      "name": "Gopher",
      "aliases": [
-      "Internet Gopher Protocol"
+      "Gopher protocol"
      ],
      "depth": "deep"
     },
     {
-     "name": "MQTT",
+     "name": "Finger",
      "aliases": [
-      "Message Queuing Telemetry Transport"
+      "Finger protocol"
      ],
      "depth": "deep"
     },
     {
-     "name": "BitTorrent",
+     "name": "Whois",
      "aliases": [
-      "BitTorrent protocol",
-      "BT"
+      "WHOIS protocol",
+      "Whois protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Daytime",
+     "aliases": [
+      "Daytime Protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QOTD",
+     "aliases": [
+      "Quote of the Day",
+      "Quote of the Day Protocol"
      ],
      "depth": "deep"
     }
@@ -228,8 +210,8 @@
     },
     {
      "kind": "local",
-     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.json",
-     "why": "curated list of network protocols by layer"
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.links.txt",
+     "why": "curated network protocol list by layer"
     }
    ]
   },
@@ -239,21 +221,24 @@
     {
      "name": "Ethernet",
      "aliases": [
-      "IEEE 802.3"
+      "IEEE 802.3",
+      "Ethernet IEEE 802.3"
      ],
-     "depth": "npe"
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Wi-Fi",
+     "aliases": [
+      "IEEE 802.11",
+      "WiFi",
+      "802.11"
+     ],
+     "depth": "off-by-one"
     },
     {
      "name": "PPP",
      "aliases": [
       "Point-to-Point Protocol"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "ARP",
-     "aliases": [
-      "Address Resolution Protocol"
      ],
      "depth": "npe"
     },
@@ -272,31 +257,17 @@
      "depth": "mid"
     },
     {
+     "name": "VXLAN",
+     "aliases": [
+      "Virtual eXtensible Local Area Network"
+     ],
+     "depth": "mid"
+    },
+    {
      "name": "PPPoE",
      "aliases": [
-      "PPP over Ethernet"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "IEEE 802.11",
-     "aliases": [
-      "802.11",
-      "Wi-Fi"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "ATM",
-     "aliases": [
-      "Asynchronous Transfer Mode"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "SLIP",
-     "aliases": [
-      "Serial Line Internet Protocol"
+      "PPP over Ethernet",
+      "Point-to-Point Protocol over Ethernet"
      ],
      "depth": "mid"
     },
@@ -317,14 +288,22 @@
     {
      "name": "Frame Relay",
      "aliases": [
-      "frame relay protocol"
+      "FR",
+      "Frame Relay protocol"
      ],
      "depth": "deep"
     },
     {
-     "name": "X.25",
+     "name": "SLIP",
      "aliases": [
-      "ITU-T X.25"
+      "Serial Line Internet Protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Token Ring",
+     "aliases": [
+      "IEEE 802.5"
      ],
      "depth": "deep"
     }
@@ -337,8 +316,14 @@
     },
     {
      "kind": "local",
-     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.json",
-     "why": "curated list of link-layer protocols"
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.links.txt",
+     "why": "curated network protocol list including link-layer entries"
+    },
+    {
+     "kind": "github",
+     "ref": "wireshark/wireshark",
+     "path": "epan/dissectors",
+     "why": "dissectors for many link and tunnelling protocols"
     }
    ]
   },
@@ -350,19 +335,26 @@
      "aliases": [
       "Border Gateway Protocol"
      ],
-     "depth": "npe"
+     "depth": "off-by-one"
+    },
+    {
+     "name": "OSPF",
+     "aliases": [
+      "Open Shortest Path First"
+     ],
+     "depth": "off-by-one"
     },
     {
      "name": "RIP",
      "aliases": [
       "Routing Information Protocol"
      ],
-     "depth": "npe"
+     "depth": "off-by-one"
     },
     {
-     "name": "OSPF",
+     "name": "IS-IS",
      "aliases": [
-      "Open Shortest Path First"
+      "Intermediate System to Intermediate System"
      ],
      "depth": "mid"
     },
@@ -374,16 +366,53 @@
      "depth": "mid"
     },
     {
-     "name": "IS-IS",
+     "name": "LDP",
      "aliases": [
-      "Intermediate System to Intermediate System"
+      "Label Distribution Protocol"
      ],
-     "depth": "deep"
+     "depth": "mid"
+    },
+    {
+     "name": "OSPFv3",
+     "aliases": [
+      "OSPF version 3",
+      "OSPF for IPv6"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Babel",
      "aliases": [
       "Babel routing protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HELLO",
+     "aliases": [
+      "HELLO routing protocol",
+      "DCN HELLO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IGRP",
+     "aliases": [
+      "Interior Gateway Routing Protocol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RPL",
+     "aliases": [
+      "IPv6 Routing Protocol for Low-Power and Lossy Networks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DVMRP",
+     "aliases": [
+      "Distance Vector Multicast Routing Protocol"
      ],
      "depth": "deep"
     }
@@ -396,8 +425,8 @@
     },
     {
      "kind": "local",
-     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.json",
-     "why": "curated list including routing protocols"
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.links.txt",
+     "why": "curated network protocol list including routing entries"
     }
    ]
   },
@@ -405,16 +434,34 @@
    "name": "historic and vendor protocols",
    "answers": [
     {
-     "name": "AppleTalk",
+     "name": "IPX",
      "aliases": [
-      "Apple Talk"
+      "IPX/SPX",
+      "Internetwork Packet Exchange",
+      "Novell IPX"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "SNA",
      "aliases": [
       "Systems Network Architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "X.25",
+     "aliases": [
+      "X25",
+      "ITU-T X.25"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AppleTalk",
+     "aliases": [
+      "Apple Talk",
+      "EtherTalk"
      ],
      "depth": "mid"
     },
@@ -427,19 +474,18 @@
      "depth": "mid"
     },
     {
-     "name": "IPX",
-     "aliases": [
-      "Internetwork Packet Exchange",
-      "IPX/SPX"
-     ],
-     "depth": "deep"
-    },
-    {
      "name": "XNS",
      "aliases": [
       "Xerox Network Systems"
      ],
-     "depth": "deep"
+     "depth": "mid"
+    },
+    {
+     "name": "NetBEUI",
+     "aliases": [
+      "NetBIOS Extended User Interface"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Chaosnet",
@@ -450,38 +496,47 @@
      "depth": "deep"
     },
     {
-     "name": "NetBEUI",
+     "name": "Banyan VINES",
      "aliases": [
-      "NetBIOS Extended User Interface"
+      "VINES",
+      "Banyan VINES protocol"
      ],
      "depth": "deep"
     },
     {
-     "name": "VINES",
+     "name": "Econet",
      "aliases": [
-      "Banyan VINES",
-      "Virtual Networking System"
+      "Acorn Econet"
      ],
      "depth": "deep"
     },
     {
-     "name": "NCP",
+     "name": "LAT",
      "aliases": [
-      "NetWare Core Protocol"
+      "Local Area Transport",
+      "DEC LAT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MOP",
+     "aliases": [
+      "Maintenance Operations Protocol",
+      "DEC MOP"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "local",
-     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.json",
-     "why": "curated list including historic and vendor protocols"
-    },
-    {
      "kind": "wiki",
      "ref": "Category:Network protocols",
-     "why": "broad category of network protocol articles, for historic and vendor members"
+     "why": "broad category including historic and vendor protocol articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lists_of_network_protocols.links.txt",
+     "why": "curated list that includes historic network protocols"
     }
    ]
   }

@@ -8,18 +8,21 @@
   "pipeline",
   "promote",
   "names",
-  "recall"
+  "recall",
+  "precision",
+  "report"
  ],
  "times": {
   "baseline": 0.03453207015991211,
   "scope": 11.193624019622803,
   "memory": 36.275840044021606,
   "sources": 1.7689239978790283,
-  "pipeline": 204.5349292755127,
-  "promote": 0.8031699657440186,
-  "names": 437.836394071579,
-  "recall": 0.008124828338623047,
-  "precision": 223.57196378707886
+  "pipeline": 204.53493523597717,
+  "promote": 1.7393929958343506,
+  "names": 673.4320669174194,
+  "recall": 0.016554832458496094,
+  "precision": 237.85528373718262,
+  "report": 0.008261919021606445
  },
  "before": [
   "Python",
@@ -1956,7 +1959,6 @@
   "Scheme",
   "V",
   "Zsh",
-  "Fish",
   "T",
   "F",
   "E",
@@ -1972,37 +1974,13 @@
   "Mortran",
   "Promela",
   "S-Lang",
-  "ProbLog",
-  "Mentat",
   "A-0 System",
   "C*",
   "Euler",
   "CMS EXEC",
   "FFP",
   "Ratfiv",
-  "Visual DataFlex",
-  "Prolog++",
-  "F-logic",
-  "Flora-2",
-  "Vadalog",
-  "Vector Pascal",
-  "ACC",
-  "Easytrieve",
-  "GLBasic",
-  "GraphTalk",
-  "IBM 1401 Symbolic Programming System",
-  "Janus (concurrent constraint programming language)",
-  "Janus (time-reversible computing programming language)",
-  "Legoscript",
-  "Transcript",
-  "Scsh",
-  "Operational Control Language",
-  "BLIS/COBOL",
-  "HiLog",
-  "Z-level",
-  "SOPHAEROS",
-  "Swift (parallel scripting language)",
-  "Macsyma"
+  "Visual DataFlex"
  ],
  "recall_after": {
   "hit": 59,
@@ -2010,20 +1988,18 @@
   "misses": []
  },
  "precision": {
-  "members": 8,
+  "members": 10,
   "of": 10,
-  "flagged": [
-   "Fish (Fish is the name of a Unix shell program, which is an interpreter/tool, not a language name. Out of scope under the interpreter and tooling rule.)",
-   "C* (C* is a parallel dialect of C, and the scope says dialects answer as their base language. It is therefore a variant of the C entry, and the cited source lines are for ANSI C, not C*.)"
-  ],
+  "first": "10/10",
+  "inboxed": [],
+  "flagged": [],
   "tier_off": [
-   "Eiffel",
-   "B"
+   "D",
+   "LabVIEW",
+   "J",
+   "COMPASS"
   ]
  },
- "restored": true,
- "failed": {
-  "step": "precision",
-  "error": "GATE FAILED: precision (added answers): 8/10 sampled additions are members; below 90%: the bank file was restored from the snapshot. Not members: Fish (Fish is the name of a Unix shell program, which is an interpreter/tool, not a language name. Out of scope under the interpreter and tooling rule.); C* (C* is a parallel dialect of C, and the scope says dialects answer as their base language. It is therefore a variant of the C entry, and the cited source lines are for ANSI C, not C*.)"
- }
+ "summary": "1857 -> 1889 answers; recall 54->59/59; precision 10/10; 40 calls, 183k in / 269k out; 1167s",
+ "finished": "2026-11-30T17:52:42+00:00"
 }

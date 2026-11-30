@@ -1,479 +1,84 @@
 [
  {
-  "name": "Telnet",
+  "name": "Remote Job Entry",
   "a": null,
   "b": {
-   "name": "Telnet",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Reverse telnet (Wikipedia Category:Network protocols (article titles))"
+   "name": "Remote Job Entry",
+   "aliases": [
+    "Remote job entry"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Remote job entry (Wikipedia Category:Network protocols (article titles))"
   },
   "batch": "batch-01.txt"
  },
  {
-  "name": "Gopher",
+  "name": "WAMP",
   "a": null,
   "b": {
-   "name": "Gopher",
+   "name": "WAMP",
+   "aliases": [
+    "Web Application Messaging Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Web Application Messaging Protocol (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "X11",
+  "a": null,
+  "b": {
+   "name": "X11",
+   "aliases": [
+    "X Window System protocols and architecture"
+   ],
+   "judge": "leak",
+   "evidence": "X Window System protocols and architecture (Wikipedia Category:Network protocols (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Teredo tunneling",
+  "a": null,
+  "b": {
+   "name": "Teredo tunneling",
    "aliases": [],
-   "judge": "npe",
+   "judge": "heisenbug",
    "evidence": "memory (no source)"
   },
   "batch": "batch-01.txt"
  },
  {
-  "name": "IPv4",
+  "name": "Virtual Link Aggregation Control Protocol",
   "a": null,
   "b": {
-   "name": "IPv4",
-   "aliases": [
-    "Internet Protocol version 4"
-   ],
-   "judge": "off-by-one",
-   "evidence": "4  ipv4 protocol (kernel (head nouns: protocol))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "IPv6",
-  "a": null,
-  "b": {
-   "name": "IPv6",
-   "aliases": [
-    "Internet Protocol version 6"
-   ],
-   "judge": "npe",
-   "evidence": "IPv6 Routing Protocol for Low-Power and Lossy Networks (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "L2TPv3",
-  "a": null,
-  "b": {
-   "name": "L2TPv3",
-   "aliases": [
-    "L2TP version 3"
-   ],
-   "judge": "heisenbug",
-   "evidence": "L2TPv3 (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "6in4",
-  "a": null,
-  "b": {
-   "name": "6in4",
+   "name": "Virtual Link Aggregation Control Protocol",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "6in4 (Wikipedia Category:Network protocols (article titles))"
+   "evidence": "Virtual Link Aggregation Control Protocol (Wikipedia Category:Network protocols (article titles))"
   },
   "batch": "batch-01.txt"
  },
  {
-  "name": "4in6",
+  "name": "Virtual Private LAN Service",
   "a": null,
   "b": {
-   "name": "4in6",
+   "name": "Virtual Private LAN Service",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "4in6 (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "IPOP",
-  "a": null,
-  "b": {
-   "name": "IPOP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "IPOP (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "SPNEGO",
-  "a": null,
-  "b": {
-   "name": "SPNEGO",
-   "aliases": [
-    "Simple and Protected GSSAPI Negotiation Mechanism"
-   ],
-   "judge": "heisenbug",
-   "evidence": "SPNEGO (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "DHCP",
-  "a": null,
-  "b": {
-   "name": "DHCP",
-   "aliases": [
-    "Dynamic Host Configuration Protocol"
-   ],
-   "judge": "npe",
    "evidence": "memory (no source)"
   },
   "batch": "batch-01.txt"
  },
  {
-  "name": "LAN Manager",
+  "name": "Internet Protocol Control Protocol",
   "a": null,
   "b": {
-   "name": "LAN Manager",
+   "name": "Internet Protocol Control Protocol",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "LAN Manager (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Tymnet",
-  "a": null,
-  "b": {
-   "name": "Tymnet",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Tymnet (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "VPLS",
-  "a": null,
-  "b": {
-   "name": "VPLS",
-   "aliases": [
-    "Virtual Private LAN Service"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Virtual Private LAN Service (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "LLDP",
-  "a": null,
-  "b": {
-   "name": "LLDP",
-   "aliases": [
-    "Link Layer Discovery Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "2  discovery protocol (kernel (head nouns: protocol))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Ravenna",
-  "a": null,
-  "b": {
-   "name": "Ravenna",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Ravenna (networking) (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Audio Video Bridging",
-  "a": null,
-  "b": {
-   "name": "Audio Video Bridging",
-   "aliases": [
-    "AVB"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Audio Video Bridging (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "IEC 60870-5",
-  "a": null,
-  "b": {
-   "name": "IEC 60870-5",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "IEC 60870-5 (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "SIP",
-  "a": null,
-  "b": {
-   "name": "SIP",
-   "aliases": [
-    "Session Initiation Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "SIP URI scheme (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "TSIG",
-  "a": null,
-  "b": {
-   "name": "TSIG",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TSIG (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "TLS",
-  "a": null,
-  "b": {
-   "name": "TLS",
-   "aliases": [
-    "Transport Layer Security"
-   ],
-   "judge": "npe",
-   "evidence": "DNS over TLS (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "tinc",
-  "a": null,
-  "b": {
-   "name": "tinc",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Tinc (protocol) (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "SCTP",
-  "a": null,
-  "b": {
-   "name": "SCTP",
-   "aliases": [
-    "Stream Control Transmission Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "SCTP packet structure (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "BGP",
-  "a": null,
-  "b": {
-   "name": "BGP",
-   "aliases": [
-    "Border Gateway Protocol"
-   ],
-   "judge": "npe",
    "evidence": "memory (no source)"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "OSPF",
-  "a": null,
-  "b": {
-   "name": "OSPF",
-   "aliases": [
-    "Open Shortest Path First"
-   ],
-   "judge": "npe",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "MPLS-TP",
-  "a": null,
-  "b": {
-   "name": "MPLS-TP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "MPLS-TP (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "T-MPLS",
-  "a": null,
-  "b": {
-   "name": "T-MPLS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "T-MPLS (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "IGD",
-  "a": null,
-  "b": {
-   "name": "IGD",
-   "aliases": [
-    "Internet Gateway Device Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Internet Gateway Device Protocol (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "JetDirect",
-  "a": null,
-  "b": {
-   "name": "JetDirect",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "JetDirect (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "AirPrint",
-  "a": null,
-  "b": {
-   "name": "AirPrint",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AirPrint (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "OAI-PMH",
-  "a": null,
-  "b": {
-   "name": "OAI-PMH",
-   "aliases": [
-    "Open Archives Initiative Protocol for Metadata Harvesting"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Open Archives Initiative Protocol for Metadata Harvesting (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "TZSP",
-  "a": null,
-  "b": {
-   "name": "TZSP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TZSP (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Pfsync",
-  "a": null,
-  "b": {
-   "name": "Pfsync",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Pfsync (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "File eXchange Protocol",
-  "a": null,
-  "b": {
-   "name": "File eXchange Protocol",
-   "aliases": [
-    "FXP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "File eXchange Protocol (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "ID-MM7",
-  "a": null,
-  "b": {
-   "name": "ID-MM7",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ID-MM7 (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "BSSGP",
-  "a": null,
-  "b": {
-   "name": "BSSGP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "BSSGP (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Syslog",
-  "a": null,
-  "b": {
-   "name": "Syslog",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Syslog (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Tor",
-  "a": null,
-  "b": {
-   "name": "Tor",
-   "aliases": [
-    "The Onion Router"
-   ],
-   "judge": "leak",
-   "evidence": "Tor (network) (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "TransferJet",
-  "a": null,
-  "b": {
-   "name": "TransferJet",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TransferJet (Wikipedia Category:Network protocols (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "USB/IP",
-  "a": null,
-  "b": {
-   "name": "USB/IP",
-   "aliases": [
-    "usbip"
-   ],
-   "judge": "heisenbug",
-   "evidence": "2  usbip_protocol (kernel (head nouns: protocol))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "KIP",
-  "a": null,
-  "b": {
-   "name": "KIP",
-   "aliases": [
-    "Kinetics Internet Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Kinetics Internet Protocol (Wikipedia Category:Network protocols (article titles))"
   },
   "batch": "batch-01.txt"
  }

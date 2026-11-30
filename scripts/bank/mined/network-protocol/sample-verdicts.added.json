@@ -1,0 +1,52 @@
+{
+ "CITP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Controller Interface Transport Protocol, an industry lighting-control protocol; the Wireshark packet-citp dissector and the Wikipedia disambiguation entry show it exists. Niche enough for heisenbug."
+ },
+ "Datakit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historic Bell Labs network protocol and system. Source line in Wikipedia Category:Network protocols and its own article. Specialist tier fits."
+ },
+ "Static Context Header Compression": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IETF protocol specified in RFC 8724. Source line and article are present. SCHC alias is a plain acronym of the same name. Specialist tier fits."
+ },
+ "G.hn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ITU-T home-networking standard (G.9960). Source line and article are present. Specialist tier fits."
+ },
+ "AES50": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Audio-over-Ethernet protocol standardised by the AES. Source line and article are present. Specialist tier fits."
+ },
+ "Content Vectoring Protocol": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cisco's content-vectoring protocol for network-attached content services. Source line and article are present. CVP alias is a three-letter acronym, not a common word. Specialist tier fits."
+ },
+ "WebDAV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "HTTP extension specified in RFC 4918. Source line and article are present. Web and systems people know it, so leak tier fits."
+ },
+ "Verse protocol": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real-time collaboration protocol used by the Verse system. Source line and Wikipedia article are present. Deep-internals tier fits."
+ },
+ "UDP-based Data Transfer Protocol": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Application-level reliable transfer protocol (UDT) over UDP. Source line and article are present. UDT alias is an abbreviation of the same name. Specialist tier fits."
+ },
+ "Bootstrap Protocol": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BOOTP, specified in RFC 951 and documented in the Wikipedia article and source line. BOOTP alias is its abbreviation. Systems and networking people know it, so leak tier fits."
+ }
+}

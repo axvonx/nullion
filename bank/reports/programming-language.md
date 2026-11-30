@@ -140,3 +140,21 @@ Bit Flip:
 | precision | pending |  |
 | search | failed | 0 |
 | report | pending |  |
+
+## Re-source report
+
+2026-11-30 17:52 UTC, scripts/bank/resource.py (pipeline v1, f4707cb). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 1857 -> 1889 (32 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 59): 54 -> 59 playable. Still missed (no source names them; add by hand if they belong): none.
+- Precision on added answers: 10/10 members; tier questionable: D, LabVIEW, J, COMPASS.
+- Sources added to the plan: Category:Array programming languages, Category:Esoteric programming languages, Category:Logic programming languages, Category:Object-oriented programming languages, Category:Programming languages created in the 1950s, Category:Scripting languages, Category:Systems programming languages, refs/wikipedia-lists/Comparison_of_programming_languages.links.txt, refs/wikipedia-lists/List_of_programming_languages.links.txt; scope Main sources written: Object-oriented programming languages, Comparison of programming languages, Scripting languages, Systems programming languages, List of programming languages.
+- Cost: 40 calls, 183,134 tokens in, 269,592 out; 1167 s wall (scope 11s, memory 36s, sources 2s, pipeline 205s, promote 2s, names 673s, precision 238s).
+
+### Added, by tier
+
+- **Off-by-one** (2): Bash, D
+- **Null pointer exception** (8): B, dBase, Eiffel, LabVIEW, PostScript, Scheme, V, Zsh
+- **Memory leak** (9): T, F, E, S, J, K, NXT-G, PowerBuilder, Q
+- **Race condition** (6): Bend, COMPASS, Ezhil, Mortran, Promela, S-Lang
+- **Heisenbug** (7): A-0 System, C*, Euler, CMS EXEC, FFP, Ratfiv, Visual DataFlex

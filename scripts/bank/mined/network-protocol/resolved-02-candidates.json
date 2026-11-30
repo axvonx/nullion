@@ -1,240 +1,217 @@
 {
  "network-protocol": [
   {
-   "name": "MOR",
+   "name": "ISOBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ISO 11783 agricultural bus protocol"
+  },
+  {
+   "name": "6in4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IPv6-over-IPv4 tunnelling protocol"
+  },
+  {
+   "name": "AAL5",
    "aliases": [
-    "Multipath On-demand Routing"
+    "ATM Adaptation Layer 5"
+   ],
+   "judge": "leak",
+   "why": "ATM adaptation layer, ITU standard"
+  },
+  {
+   "name": "Alternating bit protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Historic reliable transfer protocol; concept-like"
+  },
+  {
+   "name": "ACSE",
+   "aliases": [
+    "Association Control Service Element"
+   ],
+   "judge": "heisenbug",
+   "why": "OSI application-layer service, ITU X.217"
+  },
+  {
+   "name": "ALC",
+   "aliases": [
+    "Asynchronous Layered Coding"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 5775 multicast coding protocol"
+  },
+  {
+   "name": "AVB",
+   "aliases": [
+    "Audio Video Bridging"
+   ],
+   "judge": "leak",
+   "why": "IEEE 802.1 AVB standards"
+  },
+  {
+   "name": "Babel",
+   "aliases": [
+    "Babel (protocol)"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 6126 distance-vector routing protocol"
+  },
+  {
+   "name": "Backhaul Adaptation Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Standards-based Wi-Fi backhaul protocol"
+  },
+  {
+   "name": "Banyan VINES",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic vendor network operating protocol"
+  },
+  {
+   "name": "Binkp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "FidoNet mailer transfer protocol"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [
+    "C-Bus (protocol)"
+   ],
+   "judge": "heisenbug",
+   "why": "Building automation control protocol"
+  },
+  {
+   "name": "Cisco Inter-Switch Link",
+   "aliases": [
+    "ISL"
+   ],
+   "judge": "heisenbug",
+   "why": "Cisco VLAN trunking encapsulation protocol"
+  },
+  {
+   "name": "Clearinghouse for Networked Information Discovery and Retrieval",
+   "aliases": [
+    "CNIDR"
    ],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "MANET routing protocol, category-listed"
+   "why": "Information discovery protocol; standing uncertain"
   },
   {
-   "name": "VRR",
+   "name": "Common Open Policy Service",
    "aliases": [
-    "Vehicular Reactive Routing protocol"
+    "COPS"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 2748 policy protocol"
+  },
+  {
+   "name": "Content Vectoring Protocol",
+   "aliases": [
+    "CVP"
+   ],
+   "judge": "heisenbug",
+   "why": "Vendor content-inspection protocol"
+  },
+  {
+   "name": "D54",
+   "aliases": [
+    "D54 (protocol)"
    ],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Vehicular MANET routing protocol, category-listed"
+   "why": "Obscure protocol; standing unverified"
   },
   {
-   "name": "BIER",
-   "aliases": [
-    "Bit Index Explicit Replication"
-   ],
-   "judge": "heisenbug",
-   "why": "RFC 8279 multicast forwarding protocol"
-  },
-  {
-   "name": "GFP",
-   "aliases": [
-    "Generic Framing Procedure"
-   ],
-   "judge": "heisenbug",
-   "why": "ITU-T G.7041 framing protocol"
-  },
-  {
-   "name": "APRS",
-   "aliases": [
-    "Automatic Packet Reporting System"
-   ],
-   "judge": "heisenbug",
-   "why": "Amateur radio packet protocol, documented spec"
-  },
-  {
-   "name": "ACN",
-   "aliases": [
-    "Architecture for Control Networks"
-   ],
-   "judge": "heisenbug",
-   "why": "ANSI E1.17 control networking protocol"
-  },
-  {
-   "name": "EGD",
-   "aliases": [
-    "Ethernet Global Data"
-   ],
-   "judge": "heisenbug",
-   "why": "Vendor industrial Ethernet protocol"
-  },
-  {
-   "name": "ELMI",
-   "aliases": [
-    "Ethernet Local Management Interface"
-   ],
-   "judge": "heisenbug",
-   "why": "MEF Ethernet management protocol"
-  },
-  {
-   "name": "FTAM",
-   "aliases": [
-    "File Transfer, Access and Management"
-   ],
-   "judge": "heisenbug",
-   "why": "ISO 8571 OSI file access protocol"
-  },
-  {
-   "name": "COSEM",
+   "name": "DICT",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "IEC 62056 metering application protocol"
+   "why": "RFC 2229 dictionary query protocol"
   },
   {
-   "name": "EDHOC",
+   "name": "DIXIE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic DNS-replacement protocol, RFC 1249"
+  },
+  {
+   "name": "DREAM",
    "aliases": [
-    "Ephemeral Diffie-Hellman Over COSE"
+    "DREAM (protocol)"
    ],
    "judge": "heisenbug",
-   "why": "RFC 9528 key-exchange protocol"
+   "why": "Mobile ad hoc routing protocol"
   },
   {
-   "name": "DECT",
+   "name": "Diameter",
    "aliases": [
-    "Digital Enhanced Cordless Telecommunications"
+    "Diameter (protocol)"
+   ],
+   "judge": "leak",
+   "why": "RFC 6733 AAA protocol"
+  },
+  {
+   "name": "Distributed Overlay Virtual Ethernet",
+   "aliases": [
+    "DOVE"
    ],
    "judge": "heisenbug",
-   "why": "ETSI cordless telephony air protocol"
+   "why": "Network virtualisation overlay protocol"
   },
   {
-   "name": "Bundle Protocol",
+   "name": "Distributed Universal Number Discovery",
    "aliases": [
-    "BPv6",
-    "BPv7"
+    "DUNDi"
+   ],
+   "judge": "heisenbug",
+   "why": "Asterisk peer-discovery protocol"
+  },
+  {
+   "name": "DASH",
+   "aliases": [
+    "Dynamic Adaptive Streaming over HTTP"
+   ],
+   "judge": "leak",
+   "why": "ISO/IEC 23009 HTTP streaming standard"
+  },
+  {
+   "name": "EMI",
+   "aliases": [
+    "EMI (protocol)"
    ],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "DTN protocol, RFC 9171; no line"
+   "why": "Messaging protocol; standing unclear"
   },
   {
-   "name": "TCP",
-   "aliases": [],
-   "judge": "race",
-   "why": "RFC 793 transport protocol; no line"
-  },
-  {
-   "name": "BACnet",
-   "aliases": [],
-   "judge": "race",
-   "why": "ASHRAE/ISO building automation protocol"
-  },
-  {
-   "name": "Interlaken",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Chip interconnect protocol specification"
-  },
-  {
-   "name": "Cisco Discovery Protocol",
+   "name": "Endpoint Handlespace Redundancy Protocol",
    "aliases": [
-    "CDP"
-   ],
-   "judge": "race",
-   "why": "Cisco vendor link-discovery protocol"
-  },
-  {
-   "name": "BFCP",
-   "aliases": [
-    "Binary Floor Control Protocol"
+    "EHRP"
    ],
    "judge": "heisenbug",
-   "why": "RFC 8855 floor control protocol"
+   "why": "Cisco gateway redundancy protocol"
   },
   {
-   "name": "BJNP",
+   "name": "Etch",
    "aliases": [
-    "Bubble Jet Network Protocol"
+    "Etch (protocol)"
    ],
    "judge": "heisenbug",
-   "why": "Canon network printing protocol"
+   "confidence": "low",
+   "why": "Unclear network protocol; possibly framework"
   },
   {
-   "name": "AOE",
+   "name": "EGP",
    "aliases": [
-    "ATA over Ethernet"
+    "Exterior Gateway Protocol"
    ],
-   "judge": "heisenbug",
-   "why": "Coraid ATA-over-Ethernet protocol spec"
-  },
-  {
-   "name": "AgentX",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "RFC 2741 SNMP subagent protocol"
-  },
-  {
-   "name": "AMT",
-   "aliases": [
-    "Automatic Multicast Tunneling"
-   ],
-   "judge": "heisenbug",
-   "why": "RFC 7450 multicast tunneling protocol"
-  },
-  {
-   "name": "ANCP",
-   "aliases": [
-    "Access Node Control Protocol"
-   ],
-   "judge": "heisenbug",
-   "why": "RFC 6320 access node control"
-  },
-  {
-   "name": "ASAP",
-   "aliases": [
-    "Aggregate Server Access Protocol"
-   ],
-   "judge": "heisenbug",
-   "why": "RFC 5352 server access protocol"
-  },
-  {
-   "name": "ENRP",
-   "aliases": [
-    "Endpoint Name Resolution Protocol"
-   ],
-   "judge": "heisenbug",
-   "why": "RFC 5353 name resolution protocol"
-  },
-  {
-   "name": "DPNSS",
-   "aliases": [
-    "Digital Private Network Signalling System"
-   ],
-   "judge": "heisenbug",
-   "why": "ETSI private telephony signalling protocol"
-  },
-  {
-   "name": "FLIP",
-   "aliases": [
-    "Fast Local Internet Protocol"
-   ],
-   "judge": "heisenbug",
-   "why": "Amoeba historic network protocol"
-  },
-  {
-   "name": "GUE",
-   "aliases": [
-    "Generic UDP Encapsulation"
-   ],
-   "judge": "heisenbug",
-   "why": "IETF Generic UDP Encapsulation protocol"
-  },
-  {
-   "name": "GVCP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "AIA GigE Vision control protocol"
-  },
-  {
-   "name": "GVSP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "AIA GigE Vision stream protocol"
-  },
-  {
-   "name": "hpfeeds",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Honeynet feed distribution protocol"
+   "judge": "leak",
+   "why": "RFC 904 historic routing protocol"
   }
  ]
 }

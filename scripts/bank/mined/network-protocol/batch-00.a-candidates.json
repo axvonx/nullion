@@ -1,6 +1,54 @@
 {
  "network-protocol": [
   {
+   "name": "Ethernet",
+   "aliases": [
+    "IEEE 802.3"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Long Reach Ethernet (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "ARP",
+   "aliases": [
+    "Address Resolution Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "packet-arp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "BGP",
+   "aliases": [
+    "Border Gateway Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "packet-bgp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DHCP",
+   "aliases": [
+    "Dynamic Host Configuration Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "packet-dhcp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DNS",
+   "aliases": [
+    "Domain Name System"
+   ],
+   "judge": "off-by-one",
+   "evidence": "packet-dns (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "FTP",
+   "aliases": [
+    "File Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "packet-ftp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
    "name": "HTTP",
    "aliases": [],
    "judge": "off-by-one",
@@ -19,38 +67,8 @@
    "aliases": [
     "HTTP3"
    ],
-   "judge": "npe",
+   "judge": "race",
    "evidence": "packet-http3 (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "FTP",
-   "aliases": [
-    "File Transfer Protocol"
-   ],
-   "judge": "off-by-one",
-   "evidence": "packet-ftp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DNS",
-   "aliases": [
-    "Domain Name System"
-   ],
-   "judge": "off-by-one",
-   "evidence": "packet-dns (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DHCP",
-   "aliases": [
-    "Dynamic Host Configuration Protocol"
-   ],
-   "judge": "off-by-one",
-   "evidence": "packet-dhcp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DHCPv6",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-dhcpv6 (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "ICMP",
@@ -61,44 +79,12 @@
    "evidence": "packet-icmp (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "ICMPv6",
-   "aliases": [
-    "ICMP6"
-   ],
-   "judge": "leak",
-   "evidence": "packet-icmpv6 (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "ARP",
-   "aliases": [
-    "Address Resolution Protocol"
-   ],
-   "judge": "off-by-one",
-   "evidence": "packet-arp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Ethernet",
-   "aliases": [
-    "IEEE 802.3"
-   ],
-   "judge": "off-by-one",
-   "evidence": "Long Reach Ethernet (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
    "name": "IGMP",
    "aliases": [
     "Internet Group Management Protocol"
    ],
    "judge": "npe",
    "evidence": "packet-igmp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "BGP",
-   "aliases": [
-    "Border Gateway Protocol"
-   ],
-   "judge": "npe",
-   "evidence": "packet-bgp (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "RIP",
@@ -109,266 +95,10 @@
    "evidence": "Routing Information Protocol (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "IS-IS",
-   "aliases": [
-    "ISIS"
-   ],
-   "judge": "leak",
-   "evidence": "IS-IS (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "EIGRP",
-   "aliases": [
-    "Enhanced Interior Gateway Routing Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "packet-eigrp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "IGRP",
-   "aliases": [
-    "Interior Gateway Routing Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Enhanced Interior Gateway Routing Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "HSRP",
-   "aliases": [
-    "Hot Standby Router Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "packet-hsrp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "VRRP",
-   "aliases": [
-    "Virtual Router Redundancy Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "Virtual Router Redundancy Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "VTP",
-   "aliases": [
-    "VLAN Trunking Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "VLAN Trunking Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "DTP",
-   "aliases": [
-    "Dynamic Trunking Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dtp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "PIM",
-   "aliases": [
-    "Protocol-Independent Multicast"
-   ],
-   "judge": "leak",
-   "evidence": "Protocol-Independent Multicast (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "DVMRP",
-   "aliases": [
-    "Distance Vector Multicast Routing Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dvmrp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "MSDP",
-   "aliases": [
-    "Multicast Source Discovery Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Multicast Source Discovery Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "CGMP",
-   "aliases": [
-    "Cisco Group Management Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-cgmp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CDP",
-   "aliases": [
-    "Cisco Discovery Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-cdp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "GLBP",
-   "aliases": [
-    "Gateway Load Balancing Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-glbp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CARP",
-   "aliases": [
-    "Common Address Redundancy Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-carp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Auto-RP",
-   "aliases": [
-    "AutoRP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-auto_rp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "PAgP",
-   "aliases": [
-    "Port Aggregation Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Port Aggregation Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "Cisco Inter-Switch Link",
-   "aliases": [
-    "ISL"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Cisco Inter-Switch Link (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "GVRP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-gvrp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "GMRP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-gmrp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "GRE",
-   "aliases": [
-    "Generic Routing Encapsulation"
-   ],
-   "judge": "leak",
-   "evidence": "packet-gre (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "EtherIP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-etherip (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "L2F",
-   "aliases": [
-    "Layer 2 Forwarding Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Layer 2 Forwarding Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "LEAP",
-   "aliases": [
-    "Lightweight Extensible Authentication Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Lightweight Extensible Authentication Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "EAP",
-   "aliases": [
-    "Extensible Authentication Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "packet-coap-eap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "EAPOL",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-eapol (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "TACACS",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "TACACS (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "NetFlow",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "NetFlow (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
    "name": "Gopher",
    "aliases": [],
    "judge": "npe",
    "evidence": "packet-gopher (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Finger",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-finger (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CHARGEN",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-chargen (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Discard",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-discard (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Echo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-echo (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Daytime",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-daytime (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "ICQ",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-icq (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Gadu-Gadu",
-   "aliases": [
-    "Gadu Gadu"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-gadu-gadu (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "AIM",
-   "aliases": [
-    "AOL Instant Messenger"
-   ],
-   "judge": "leak",
-   "evidence": "packet-aim (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "AppleTalk",
@@ -385,42 +115,521 @@
    "evidence": "packet-aarp (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "DSI",
-   "aliases": [
-    "Data Stream Interface"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dsi (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
    "name": "AFP",
    "aliases": [
     "Apple Filing Protocol"
    ],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "packet-afp (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "XNS",
+   "name": "AFS",
    "aliases": [
-    "Xerox Network Systems"
+    "Andrew File System"
    ],
-   "judge": "heisenbug",
-   "evidence": "packet-3com-xns (wireshark/wireshark/epan/dissectors (file names))"
+   "judge": "race",
+   "evidence": "packet-afs (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "DECnet",
+   "name": "AgentX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-agentx (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "AIM",
    "aliases": [],
    "judge": "leak",
+   "evidence": "packet-aim (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "AJP",
+   "aliases": [
+    "Apache JServ Protocol"
+   ],
+   "judge": "race",
    "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AMQP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-amqp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "AMT",
+   "aliases": [
+    "Automatic Multicast Tunneling"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-amt (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "ANCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-ancp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "AODV",
+   "aliases": [
+    "Ad hoc On-Demand Distance Vector Routing"
+   ],
+   "judge": "race",
+   "evidence": "packet-aodv (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "AoE",
+   "aliases": [
+    "ATA over Ethernet"
+   ],
+   "judge": "race",
+   "evidence": "packet-aoe (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "APRS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-aprs (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Art-Net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AppleMIDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-applemidi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "ATM",
+   "aliases": [
+    "Asynchronous Transfer Mode"
+   ],
+   "judge": "leak",
+   "evidence": "packet-atm (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Auto-RP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-auto_rp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "AWDL",
+   "aliases": [
+    "Apple Wireless Direct Link"
+   ],
+   "judge": "race",
+   "evidence": "packet-awdl (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "AX.25",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Babel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-babel (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "BACnet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "data-bacnet (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "BATMAN Advanced",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "BEEP",
+   "aliases": [
+    "Blocks Extensible Exchange Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-beep (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "BFD",
+   "aliases": [
+    "Bidirectional Forwarding Detection"
+   ],
+   "judge": "race",
+   "evidence": "packet-bfd (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "BitTorrent",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "packet-bittorrent (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Bitcoin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "packet-bitcoin (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "BJNP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-bjnp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "BMP",
+   "aliases": [
+    "BGP Monitoring Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bmp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Bundle Protocol",
+   "aliases": [
+    "BPv6",
+    "BPv7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-bpv6 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CAPWAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-capwap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CARP",
+   "aliases": [
+    "Common Address Redundancy Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-carp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CDP",
+   "aliases": [
+    "Cisco Discovery Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "packet-cdp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CFDP",
+   "aliases": [
+    "CCSDS File Delivery Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-cfdp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Chargen",
+   "aliases": [
+    "Character Generator Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "packet-chargen (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Cisco HDLC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "CIGI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-cigi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CIP",
+   "aliases": [
+    "Common Industrial Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-cip (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CITP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-citp (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "CLNP",
    "aliases": [
     "Connectionless Network Protocol"
    ],
-   "judge": "heisenbug",
+   "judge": "race",
    "evidence": "packet-clnp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CMIP",
+   "aliases": [
+    "Common Management Information Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-cmip (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CMP",
+   "aliases": [
+    "Certificate Management Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-asam-cmp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CMPP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-cmpp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "COPS",
+   "aliases": [
+    "Common Open Policy Service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-cops (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CoAP",
+   "aliases": [
+    "Constrained Application Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-coap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "CredSSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-credssp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DAAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-daap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Daytime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-daytime (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DCCP",
+   "aliases": [
+    "Datagram Congestion Control Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-dccp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DCE/RPC",
+   "aliases": [
+    "DCERPC"
+   ],
+   "judge": "race",
+   "evidence": "packet-dcerpc (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DCOM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-dcom (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DCC",
+   "aliases": [
+    "Direct Client-to-Client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dcc (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DICOM",
+   "aliases": [
+    "DCM"
+   ],
+   "judge": "leak",
+   "evidence": "packet-dcm (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Diameter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-diameter (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Discard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-discard (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DLEP",
+   "aliases": [
+    "Dynamic Link Exchange Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dlep (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DLSw",
+   "aliases": [
+    "Data Link Switching"
+   ],
+   "judge": "race",
+   "evidence": "packet-dlsw (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DNP3",
+   "aliases": [
+    "DNP"
+   ],
+   "judge": "race",
+   "evidence": "packet-dnp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DOCSIS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-docsis (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DoIP",
+   "aliases": [
+    "Diagnostics over IP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-doip (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DRDA",
+   "aliases": [
+    "Distributed Relational Database Architecture"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-drda (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DSDV",
+   "aliases": [
+    "Destination-Sequenced Distance Vector routing"
+   ],
+   "judge": "race",
+   "evidence": "Destination-Sequenced Distance Vector routing (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "DSR",
+   "aliases": [
+    "Dynamic Source Routing"
+   ],
+   "judge": "race",
+   "evidence": "packet-dsr (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DTLS",
+   "aliases": [
+    "Datagram Transport Layer Security"
+   ],
+   "judge": "race",
+   "evidence": "packet-dtls (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DTP",
+   "aliases": [
+    "Dynamic Trunking Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-dtp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DVMRP",
+   "aliases": [
+    "Distance Vector Multicast Routing Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-dvmrp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "DYMO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DYMO (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "EAP",
+   "aliases": [
+    "Extensible Authentication Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "packet-coap-eap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "EAPOL",
+   "aliases": [
+    "EAP over LAN"
+   ],
+   "judge": "race",
+   "evidence": "packet-eapol (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Echo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-echo (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "eCPRI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-ecpri (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "eDonkey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-edonkey (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "EIGRP",
+   "aliases": [
+    "Enhanced Interior Gateway Routing Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-eigrp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "ELMI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-elmi (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "EtherNet/IP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Ethernet POWERLINK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
   },
   {
    "name": "ES-IS",
@@ -429,40 +638,48 @@
    "evidence": "unverified: the filter says batch, no line names it"
   },
   {
-   "name": "IDRP",
-   "aliases": [
-    "Inter-Domain Routing Protocol"
-   ],
+   "name": "EtherIP",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "packet-idrp (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-etherip (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Etch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-etch (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "packet-finger (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "Fibre Channel",
    "aliases": [],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "unverified: the filter says batch, no line names it"
   },
   {
-   "name": "FCoE",
+   "name": "Fibre Channel over Ethernet",
    "aliases": [
-    "Fibre Channel over Ethernet"
+    "FCoE"
    ],
-   "judge": "leak",
+   "judge": "race",
    "evidence": "packet-fcoe (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "FCIP",
-   "aliases": [
-    "Fibre Channel over IP"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "packet-fcip (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "iFCP",
+   "name": "FDDI",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-ifcp (wireshark/wireshark/epan/dissectors (file names))"
+   "judge": "leak",
+   "evidence": "packet-fddi (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "FIP",
@@ -473,16 +690,16 @@
    "evidence": "packet-fip (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "FDDI",
+   "name": "FlexRay",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-fddi (wireshark/wireshark/epan/dissectors (file names))"
+   "judge": "race",
+   "evidence": "packet-flexray (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "ARCNET",
+   "name": "FLIP",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "packet-arcnet (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-flip (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "Frame Relay",
@@ -491,188 +708,74 @@
    "evidence": "unverified: the filter says batch, no line names it"
   },
   {
-   "name": "ATM",
+   "name": "FTAM",
    "aliases": [
-    "Asynchronous Transfer Mode"
-   ],
-   "judge": "npe",
-   "evidence": "packet-atm (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "AX.25",
-   "aliases": [
-    "AX25"
+    "File Transfer, Access and Management"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-ax25 (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-ftam (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "L2CAP",
-   "aliases": [
-    "Logical Link Control and Adaptation Protocol"
-   ],
-   "judge": "heisenbug",
+   "name": "FastCGI",
+   "aliases": [],
+   "judge": "race",
    "evidence": "unverified: the filter says batch, no line names it"
   },
   {
-   "name": "RFCOMM",
+   "name": "Gadu-Gadu",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "packet-gadu-gadu (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "SDP",
-   "aliases": [
-    "Service Discovery Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "ATT",
-   "aliases": [
-    "Attribute Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "SMP",
-   "aliases": [
-    "Security Manager Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "BNEP",
-   "aliases": [
-    "Bluetooth Network Encapsulation Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "AVDTP",
+   "name": "GELF",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "packet-gelf (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "AVCTP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "AVRCP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "LMP",
+   "name": "GENEVE",
    "aliases": [
-    "Link Manager Protocol"
+    "Generic Network Virtualization Encapsulation"
+   ],
+   "judge": "race",
+   "evidence": "packet-geneve (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Gearman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-gearman (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "GIFT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-gift (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "GIOP",
+   "aliases": [
+    "General Inter-ORB Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-giop (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "GLBP",
+   "aliases": [
+    "Gateway Load Balancing Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-glbp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "GMRP",
+   "aliases": [
+    "GARP Multicast Registration Protocol"
    ],
    "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "MCAP",
-   "aliases": [
-    "Multi-Channel Adaptation Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "Bluetooth Mesh",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "IEEE 802.15.4",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "IEEE 802.11",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "IEEE 1722",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "IEEE 1905.1",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "AWDL",
-   "aliases": [
-    "Apple Wireless Direct Link"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-awdl (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Cisco HDLC",
-   "aliases": [
-    "CHDLC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-chdlc (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "6LoWPAN",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-6lowpan (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "RPL",
-   "aliases": [
-    "IPv6 Routing Protocol for Low-Power and Lossy Networks"
-   ],
-   "judge": "heisenbug",
-   "evidence": "IPv6 Routing Protocol for Low-Power and Lossy Networks (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "DCCP",
-   "aliases": [
-    "Datagram Congestion Control Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "packet-dccp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "uTP",
-   "aliases": [
-    "Micro Transport Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-bt-utp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "BitTorrent",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "packet-bittorrent (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "eDonkey",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-edonkey (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-gmrp (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "Gnutella",
@@ -681,87 +784,129 @@
    "evidence": "packet-gnutella (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "Diameter",
+   "name": "GOOSE",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-diameter (wireshark/wireshark/epan/dissectors (file names))"
+   "judge": "race",
+   "evidence": "packet-goose (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "H.323",
+   "name": "GQUIC",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "judge": "heisenbug",
+   "evidence": "packet-gquic (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "GRE",
+   "aliases": [
+    "Generic Routing Encapsulation"
+   ],
+   "judge": "npe",
+   "evidence": "packet-gre (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "gRPC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-grpc (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "GTP",
+   "aliases": [
+    "GPRS Tunnelling Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-gtp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "GVRP",
+   "aliases": [
+    "GARP VLAN Registration Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-gvrp (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "H.225",
    "aliases": [],
-   "judge": "heisenbug",
+   "judge": "race",
    "evidence": "unverified: the filter says batch, no line names it"
   },
   {
    "name": "H.245",
    "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "H.323",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "HART-IP",
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "unverified: the filter says batch, no line names it"
   },
   {
-   "name": "H.248",
+   "name": "HiQnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-hiqnet (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "HICP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-hicp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "HIP",
    "aliases": [
-    "Megaco"
+    "Host Identity Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-hip (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "HiSLIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-hislip (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "HL7",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "packet-hl7 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "hpfeeds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-hpfeeds (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "HSMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-hsms (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "HSRP",
+   "aliases": [
+    "Hot Standby Router Protocol"
    ],
    "judge": "leak",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "H.223",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "H.224",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "H.235",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "H.450",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "H.460",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "H.501",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "IAX2",
-   "aliases": [
-    "Inter-Asterisk eXchange"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-iax2 (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-hsrp (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
    "name": "ICAP",
    "aliases": [
     "Internet Content Adaptation Protocol"
    ],
-   "judge": "heisenbug",
+   "judge": "race",
    "evidence": "packet-icap (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
@@ -773,6 +918,302 @@
    "evidence": "packet-icp (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
+   "name": "ICQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packet-icq (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "IDP",
+   "aliases": [
+    "Internet Datagram Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-idp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "IDRP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-idrp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "IEC 60870-5-104",
+   "aliases": [
+    "IEC 104"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "IEEE 802.11",
+   "aliases": [
+    "802.11"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "IEEE 802.15.4",
+   "aliases": [
+    "802.15.4"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "IEEE 1722",
+   "aliases": [
+    "AVTP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "IEEE 1905.1",
+   "aliases": [
+    "IEEE 1905"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "IAPP",
+   "aliases": [
+    "Inter-Access Point Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "packet-iapp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "IAX2",
+   "aliases": [
+    "Inter-Asterisk eXchange"
+   ],
+   "judge": "race",
+   "evidence": "packet-iax2 (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "IGAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-igap (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "IGRP",
+   "aliases": [
+    "Interior Gateway Routing Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced Interior Gateway Routing Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "iFCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "packet-ifcp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "Cisco Inter-Switch Link",
+   "aliases": [
+    "ISL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cisco Inter-Switch Link (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "L2F",
+   "aliases": [
+    "Layer 2 Forwarding Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Layer 2 Forwarding Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "LEAP",
+   "aliases": [
+    "Lightweight Extensible Authentication Protocol"
+   ],
+   "judge": "race",
+   "evidence": "Lightweight Extensible Authentication Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "MSDP",
+   "aliases": [
+    "Multicast Source Discovery Protocol"
+   ],
+   "judge": "race",
+   "evidence": "Multicast Source Discovery Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "Narada",
+   "aliases": [
+    "Narada multicast protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Narada multicast protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "NetFlow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NetFlow (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "NHRP",
+   "aliases": [
+    "Next Hop Resolution Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Next Hop Resolution Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "ODMRP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ODMRP (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "OLSR",
+   "aliases": [
+    "Optimized Link State Routing Protocol"
+   ],
+   "judge": "race",
+   "evidence": "Optimized Link State Routing Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "ONP",
+   "aliases": [
+    "Order One Network Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Order One Network Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "PAgP",
+   "aliases": [
+    "Port Aggregation Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Port Aggregation Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "PNNI",
+   "aliases": [
+    "Private Network-to-Network Interface"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Private Network-to-Network Interface (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "PIM",
+   "aliases": [
+    "Protocol-Independent Multicast"
+   ],
+   "judge": "race",
+   "evidence": "Protocol-Independent Multicast (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "SCCP",
+   "aliases": [
+    "Skinny Client Control Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skinny Client Control Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "SRP",
+   "aliases": [
+    "Spatial Reuse Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spatial Reuse Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "SSR",
+   "aliases": [
+    "Scalable Source Routing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scalable Source Routing (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "TACACS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TACACS (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "TBRPF",
+   "aliases": [
+    "Topology dissemination based on reverse-path forwarding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Topology dissemination based on reverse-path forwarding (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "TORA",
+   "aliases": [
+    "Temporally ordered routing algorithm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Temporally ordered routing algorithm (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "tinc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tinc (protocol) (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "UDLD",
+   "aliases": [
+    "Unidirectional Link Detection"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unidirectional Link Detection (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "uTP",
+   "aliases": [
+    "Micro Transport Protocol"
+   ],
+   "judge": "race",
+   "evidence": "packet-bt-utp (wireshark/wireshark/epan/dissectors (file names))"
+  },
+  {
+   "name": "VMPS",
+   "aliases": [
+    "VLAN Management Policy Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VLAN Management Policy Server (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "VTP",
+   "aliases": [
+    "VLAN Trunking Protocol"
+   ],
+   "judge": "race",
+   "evidence": "VLAN Trunking Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "VRRP",
+   "aliases": [
+    "Virtual Router Redundancy Protocol"
+   ],
+   "judge": "leak",
+   "evidence": "Virtual Router Redundancy Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "VSRP",
+   "aliases": [
+    "Virtual Switch Redundancy Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Virtual Switch Redundancy Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
    "name": "WCCP",
    "aliases": [
     "Web Cache Communication Protocol"
@@ -781,469 +1222,82 @@
    "evidence": "Web Cache Communication Protocol (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "GTP",
+   "name": "WRP",
    "aliases": [
-    "GPRS Tunnelling Protocol"
+    "Wireless Routing Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wireless Routing Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "ZHLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZHLS-GF (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "ZRP",
+   "aliases": [
+    "Zone Routing Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zone Routing Protocol (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "XNS",
+   "aliases": [
+    "Xerox Network Systems"
    ],
    "judge": "leak",
-   "evidence": "packet-gtp (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "packet-3com-xns (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "CAMEL",
+   "name": "ABR",
    "aliases": [
-    "Customised Applications for Mobile network Enhanced Logic"
+    "Associativity-based routing"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-camel (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "Associativity-based routing (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "MAP",
+   "name": "ATR",
    "aliases": [
-    "Mobile Application Part"
+    "Augmented tree-based routing"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-ansi_map (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "Augmented tree-based routing (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "BSSAP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-bssap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "BSSGP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-bssgp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "HNBAP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-hnbap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "E1AP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-e1ap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "F1AP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-f1ap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "E2AP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-e2ap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "ALCAP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-alcap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "BICC",
+   "name": "BAP",
    "aliases": [
-    "Bearer Independent Call Control"
+    "Backhaul Adaptation Protocol"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-bicc_mst (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "Backhaul Adaptation Protocol (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "TCAP",
+   "name": "BGMP",
    "aliases": [
-    "Transaction Capabilities Application Part"
+    "Border Gateway Multicast Protocol"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-ansi_tcap (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "Border Gateway Multicast Protocol (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "CoAP",
+   "name": "CBRP",
    "aliases": [
-    "Constrained Application Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "packet-coap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "gRPC",
-   "aliases": [
-    "GRPC"
-   ],
-   "judge": "leak",
-   "evidence": "packet-grpc (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "GIOP",
-   "aliases": [
-    "General Inter-ORB Protocol"
+    "Cluster Based Routing Protocol"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-giop (wireshark/wireshark/epan/dissectors (file names))"
+   "evidence": "CBRP (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "DCE/RPC",
+   "name": "CTP",
    "aliases": [
-    "DCERPC"
+    "Collection Tree Protocol"
    ],
    "judge": "heisenbug",
-   "evidence": "packet-dcerpc (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DCOM",
-   "aliases": [
-    "Distributed Component Object Model"
-   ],
-   "judge": "leak",
-   "evidence": "packet-dcom (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DAP",
-   "aliases": [
-    "Directory Access Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "ACAP",
-   "aliases": [
-    "Application Configuration Access Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-acap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CMIP",
-   "aliases": [
-    "Common Management Information Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-cmip (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CMP",
-   "aliases": [
-    "Certificate Management Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-asam-cmp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "COPS",
-   "aliases": [
-    "Common Open Policy Service"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-cops (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "ForCES",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-forces (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "HSMS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-hsms (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "HiSLIP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-hislip (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "FIX",
-   "aliases": [
-    "Financial Information eXchange"
-   ],
-   "judge": "leak",
-   "evidence": "packet-fix (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DIS",
-   "aliases": [
-    "Distributed Interactive Simulation"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dis (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CIP",
-   "aliases": [
-    "Common Industrial Protocol"
-   ],
-   "judge": "leak",
-   "evidence": "packet-cip (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "EtherNet/IP",
-   "aliases": [
-    "EtherNet IP",
-    "ENIP"
-   ],
-   "judge": "leak",
-   "evidence": "packet-enip (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DNP3",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "DeviceNet",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-devicenet (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "GOOSE",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-goose (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CANopen",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-canopen (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "FlexRay",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-flexray (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DoIP",
-   "aliases": [
-    "Diagnostics over Internet Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-doip (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DMX512",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "Art-Net",
-   "aliases": [
-    "ArtNet"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-artnet (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CIGI",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-cigi (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CITP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-citp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CFDP",
-   "aliases": [
-    "CCSDS File Delivery Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-cfdp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CCSDS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-ccsds-sp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "9P",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-9p (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "AFS",
-   "aliases": [
-    "Andrew File System"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-afs (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Ceph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-ceph (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Gearman",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-gearman (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Etch",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-etch (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Tinc",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Tinc (protocol) (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "FastCGI",
-   "aliases": [
-    "FCGI"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-fcgi (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "AJP",
-   "aliases": [
-    "Apache JServ Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "HL7",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "packet-hl7 (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Banana",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-banana (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "BEEP",
-   "aliases": [
-    "Blocks Extensible Exchange Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-beep (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DRDA",
-   "aliases": [
-    "Distributed Relational Database Architecture"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-drda (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "D-Bus",
-   "aliases": [
-    "DBus"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dbus (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Totem",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "AMQP",
-   "aliases": [
-    "Advanced Message Queuing Protocol"
-   ],
-   "judge": "npe",
-   "evidence": "packet-amqp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "SCION",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SCION (Internet architecture) (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "DLEP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-dlep (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DLSw",
-   "aliases": [
-    "Data Link Switching"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dlsw (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DXL",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-dxl (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DAAP",
-   "aliases": [
-    "Digital Audio Access Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-daap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Dynamic Source Routing",
-   "aliases": [
-    "DSR"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dsr (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Babel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-babel (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "AODV",
-   "aliases": [
-    "Ad hoc On-Demand Distance Vector Routing"
-   ],
-   "judge": "leak",
-   "evidence": "packet-aodv (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DSDV",
-   "aliases": [
-    "Destination-Sequenced Distance Vector routing"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Destination-Sequenced Distance Vector routing (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "DYMO",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "DYMO (Wikipedia Category:Routing protocols (article titles))"
+   "evidence": "Collection Tree Protocol (Wikipedia Category:Routing protocols (article titles))"
   },
   {
    "name": "DREAM",
@@ -1252,10 +1306,12 @@
    "evidence": "DREAM (protocol) (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "DSRFLOW",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "DSRFLOW (Wikipedia Category:Routing protocols (article titles))"
+   "name": "EGP",
+   "aliases": [
+    "Exterior Gateway Protocol"
+   ],
+   "judge": "race",
+   "evidence": "Exterior Gateway Protocol (Wikipedia Category:Routing protocols (article titles))"
   },
   {
    "name": "ExOR",
@@ -1264,10 +1320,20 @@
    "evidence": "ExOR (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "EraMobile",
-   "aliases": [],
+   "name": "FSR",
+   "aliases": [
+    "Fisheye State Routing"
+   ],
    "judge": "heisenbug",
-   "evidence": "EraMobile (Wikipedia Category:Routing protocols (article titles))"
+   "evidence": "Fisheye State Routing (Wikipedia Category:Routing protocols (article titles))"
+  },
+  {
+   "name": "GPSR",
+   "aliases": [
+    "Greedy Perimeter Stateless Routing in Wireless Networks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Greedy Perimeter Stateless Routing in Wireless Networks (Wikipedia Category:Routing protocols (article titles))"
   },
   {
    "name": "HSLS",
@@ -1286,84 +1352,12 @@
    "evidence": "Home Network Administration Protocol (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "OLSR",
+   "name": "RPL",
    "aliases": [
-    "Optimized Link State Routing Protocol"
+    "IPv6 Routing Protocol for Low-Power and Lossy Networks"
    ],
-   "judge": "heisenbug",
-   "evidence": "Optimized Link State Routing Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "ODMRP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ODMRP (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "ONP",
-   "aliases": [
-    "Order One Network Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Order One Network Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "Narada",
-   "aliases": [
-    "Narada multicast protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Narada multicast protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "CBRP",
-   "aliases": [
-    "Cluster Based Routing Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "CBRP (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "Abiding Geocast",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Abiding Geocast / Stored Geocast (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "Backhaul Adaptation Protocol",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Backhaul Adaptation Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "BGMP",
-   "aliases": [
-    "Border Gateway Multicast Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Border Gateway Multicast Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "Collection Tree Protocol",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Collection Tree Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "FSR",
-   "aliases": [
-    "Fisheye State Routing"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Fisheye State Routing (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "GPSR",
-   "aliases": [
-    "Greedy Perimeter Stateless Routing"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Greedy Perimeter Stateless Routing in Wireless Networks (Wikipedia Category:Routing protocols (article titles))"
+   "judge": "race",
+   "evidence": "IPv6 Routing Protocol for Low-Power and Lossy Networks (Wikipedia Category:Routing protocols (article titles))"
   },
   {
    "name": "MOR",
@@ -1374,76 +1368,10 @@
    "evidence": "Multipath On-demand Routing (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "NHRP",
-   "aliases": [
-    "Next Hop Resolution Protocol"
-   ],
+   "name": "DSRFLOW",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Next Hop Resolution Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "ODR",
-   "aliases": [
-    "On Demand Routing"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Multipath On-demand Routing (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "PNNI",
-   "aliases": [
-    "Private Network-to-Network Interface"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Private Network-to-Network Interface (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "SRP",
-   "aliases": [
-    "Spatial Reuse Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Spatial Reuse Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "SCCP",
-   "aliases": [
-    "Skinny Client Control Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Skinny Client Control Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "TORA",
-   "aliases": [
-    "Temporally ordered routing algorithm"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Temporally ordered routing algorithm (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "TBRPF",
-   "aliases": [
-    "Topology dissemination based on reverse-path forwarding"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Topology dissemination based on reverse-path forwarding (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "UDLD",
-   "aliases": [
-    "Unidirectional Link Detection"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Unidirectional Link Detection (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "VMPS",
-   "aliases": [
-    "VLAN Management Policy Server"
-   ],
-   "judge": "heisenbug",
-   "evidence": "VLAN Management Policy Server (Wikipedia Category:Routing protocols (article titles))"
+   "evidence": "DSRFLOW (Wikipedia Category:Routing protocols (article titles))"
   },
   {
    "name": "VRR",
@@ -1454,260 +1382,44 @@
    "evidence": "Vehicular Reactive Routing protocol (Wikipedia Category:Routing protocols (article titles))"
   },
   {
-   "name": "Wireless Routing Protocol",
-   "aliases": [
-    "WRP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Wireless Routing Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "ZHLS-GF",
+   "name": "F1AP",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "ZHLS-GF (Wikipedia Category:Routing protocols (article titles))"
+   "evidence": "packet-f1ap (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "ZRP",
-   "aliases": [
-    "Zone Routing Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Zone Routing Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "Scalable Source Routing",
+   "name": "E1AP",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Scalable Source Routing (Wikipedia Category:Routing protocols (article titles))"
+   "evidence": "packet-e1ap (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "Associativity-based routing",
+   "name": "E2AP",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Associativity-based routing (Wikipedia Category:Routing protocols (article titles))"
+   "evidence": "packet-e2ap (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "Augmented tree-based routing",
+   "name": "HNBAP",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Augmented tree-based routing (Wikipedia Category:Routing protocols (article titles))"
+   "evidence": "packet-hnbap (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "EGP",
+   "name": "ASAP",
    "aliases": [
-    "Exterior Gateway Protocol"
+    "Aggregate Server Access Protocol"
    ],
    "judge": "heisenbug",
-   "evidence": "Exterior Gateway Protocol (Wikipedia Category:Routing protocols (article titles))"
+   "evidence": "packet-asap (wireshark/wireshark/epan/dissectors (file names))"
   },
   {
-   "name": "VSRP",
+   "name": "AFS",
    "aliases": [
-    "Virtual Switch Redundancy Protocol"
+    "Andrew File System"
    ],
-   "judge": "heisenbug",
-   "evidence": "Virtual Switch Redundancy Protocol (Wikipedia Category:Routing protocols (article titles))"
-  },
-  {
-   "name": "BFD",
-   "aliases": [
-    "Bidirectional Forwarding Detection"
-   ],
-   "judge": "leak",
-   "evidence": "packet-bfd (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "BMP",
-   "aliases": [
-    "BGP Monitoring Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-bmp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "BIER",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-bier (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "HIP",
-   "aliases": [
-    "Host Identity Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-hip (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "HSR",
-   "aliases": [
-    "High-availability Seamless Redundancy"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-hsr (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "POWERLINK",
-   "aliases": [
-    "Ethernet POWERLINK"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "GFP",
-   "aliases": [
-    "Generic Framing Procedure"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-gfp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "gQUIC",
-   "aliases": [
-    "Google QUIC"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-gquic (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DTLS",
-   "aliases": [
-    "Datagram Transport Layer Security"
-   ],
-   "judge": "leak",
-   "evidence": "packet-dtls (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "APRS",
-   "aliases": [
-    "Automatic Packet Reporting System"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-aprs (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "ACN",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-acn (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CMPP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-cmpp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CIMD",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-cimd (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "IAPP",
-   "aliases": [
-    "Inter-Access Point Protocol"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-iapp (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "CAPWAP",
-   "aliases": [
-    "Control And Provisioning of Wireless Access Points"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-capwap (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "EGD",
-   "aliases": [
-    "Ethernet Global Data"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-egd (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "ELMI",
-   "aliases": [
-    "Ethernet Local Management Interface"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-elmi (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "FTAM",
-   "aliases": [
-    "File Transfer, Access and Management"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-ftam (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "COSEM",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-cosem (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "ANSI C12.22",
-   "aliases": [
-    "C12.22"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "IEC 60870-5-104",
-   "aliases": [
-    "IEC 104"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "eCPRI",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-ecpri (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "EDHOC",
-   "aliases": [
-    "Ephemeral Diffie-Hellman Over COSE"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-edhoc (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "DECT",
-   "aliases": [
-    "Digital Enhanced Cordless Telecommunications"
-   ],
-   "judge": "heisenbug",
-   "evidence": "packet-dect (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "HART-IP",
-   "aliases": [
-    "HART IP"
-   ],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  {
-   "name": "DTCP-IP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "packet-dtcp-ip (wireshark/wireshark/epan/dissectors (file names))"
-  },
-  {
-   "name": "Bundle Protocol",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "judge": "race",
+   "evidence": "packet-afs (wireshark/wireshark/epan/dissectors (file names))"
   }
  ]
 }

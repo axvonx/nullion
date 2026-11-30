@@ -1,227 +1,234 @@
 {
  "network-protocol": [
   {
-   "name": "NDP",
+   "name": "Simple Loop Prevention Protocol",
    "aliases": [
-    "Neighbor Discovery Protocol"
-   ],
-   "judge": "leak",
-   "why": "IPv6 neighbour discovery, RFC 4861"
-  },
-  {
-   "name": "Network Control Protocol",
-   "aliases": [],
-   "judge": "race",
-   "why": "ARPANET host protocol, historic"
-  },
-  {
-   "name": "Non-access stratum",
-   "aliases": [
-    "NAS"
-   ],
-   "judge": "race",
-   "why": "3GPP core signalling protocol layer"
-  },
-  {
-   "name": "OAuth",
-   "aliases": [],
-   "judge": "npe",
-   "confidence": "low",
-   "why": "Authorization framework over HTTP; borderline"
-  },
-  {
-   "name": "OCSP",
-   "aliases": [
-    "Online Certificate Status Protocol"
-   ],
-   "judge": "leak",
-   "why": "Certificate revocation status, RFC 6960"
-  },
-  {
-   "name": "OpenID",
-   "aliases": [],
-   "judge": "race",
-   "confidence": "low",
-   "why": "Web authentication spec; borderline"
-  },
-  {
-   "name": "OLSR",
-   "aliases": [
-    "Optimized Link State Routing Protocol"
-   ],
-   "judge": "race",
-   "why": "Mobile ad hoc routing, RFC 3626"
-  },
-  {
-   "name": "PLIP",
-   "aliases": [
-    "Parallel Line Internet Protocol"
-   ],
-   "judge": "race",
-   "why": "Historic parallel-port link protocol"
-  },
-  {
-   "name": "Picture Transfer Protocol",
-   "aliases": [
-    "PTP"
-   ],
-   "judge": "race",
-   "why": "ISO 15740 camera image transfer"
-  },
-  {
-   "name": "RadSec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "RADIUS over TLS, RFC 6614"
-  },
-  {
-   "name": "RSIP",
-   "aliases": [
-    "Realm-Specific IP"
+    "SLPP"
    ],
    "judge": "heisenbug",
-   "why": "NAT realm-specific IP, RFC 3103"
+   "why": "Vendor L2 loop-prevention protocol"
   },
   {
-   "name": "RDA",
+   "name": "Simple Sensor Interface protocol",
    "aliases": [
-    "Remote Database Access"
+    "SSI"
    ],
    "judge": "heisenbug",
-   "why": "ISO 9579 remote database access"
+   "why": "Documented sensor-link protocol"
   },
   {
-   "name": "SILC",
+   "name": "Static Context Header Compression",
    "aliases": [
-    "Secure Internet Live Conferencing"
+    "SCHC"
    ],
    "judge": "heisenbug",
-   "why": "Secure chat conferencing protocol, IETF draft"
+   "why": "IETF IoT header compression protocol"
   },
   {
-   "name": "SLIP",
-   "aliases": [
-    "Serial Line Internet Protocol"
-   ],
-   "judge": "leak",
-   "why": "Serial line IP, RFC 1055, historic"
-  },
-  {
-   "name": "SMPP",
-   "aliases": [
-    "Short Message Peer-to-Peer"
-   ],
-   "judge": "race",
-   "why": "SMS gateway protocol, industry spec"
-  },
-  {
-   "name": "STOMP",
-   "aliases": [
-    "Streaming Text Oriented Messaging Protocol"
-   ],
-   "judge": "race",
-   "why": "Text messaging protocol, community spec"
+   "name": "T.38",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ITU fax-over-IP protocol"
   },
   {
    "name": "TACACS",
    "aliases": [],
-   "judge": "race",
-   "why": "Historic AAA protocol, RFC 1492"
+   "judge": "leak",
+   "why": "Historic network access control protocol"
   },
   {
-   "name": "TURN",
+   "name": "TZSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tazmen sniffer packet-forwarding protocol"
+  },
+  {
+   "name": "UNIStim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Nortel IP telephony protocol"
+  },
+  {
+   "name": "Verse protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open real-time data-sharing protocol"
+  },
+  {
+   "name": "Web Services for Devices",
    "aliases": [
-    "Traversal Using Relays around NAT"
+    "WSD"
    ],
-   "judge": "race",
-   "why": "NAT traversal relay protocol, RFC 8656"
+   "judge": "heisenbug",
+   "why": "Microsoft/OASIS device discovery protocol"
   },
   {
-   "name": "VNC",
+   "name": "WebNFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sun NFS over HTTP"
+  },
+  {
+   "name": "WAIS",
    "aliases": [
-    "RFB",
-    "Remote Framebuffer"
+    "Wide Area Information Server"
    ],
    "judge": "leak",
-   "why": "Remote desktop protocol; RFB underneath"
+   "why": "Z39.50-based search protocol"
   },
   {
-   "name": "VXLAN",
-   "aliases": [
-    "Virtual eXtensible Local Area Network"
-   ],
-   "judge": "race",
-   "why": "Overlay tunnelling protocol, RFC 7348"
+   "name": "X.PC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ITU X.25 over TCP"
   },
   {
-   "name": "VRRP",
-   "aliases": [
-    "Virtual Router Redundancy Protocol"
-   ],
-   "judge": "race",
-   "why": "Router redundancy protocol, RFC 5798"
+   "name": "UDP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Core transport protocol"
   },
   {
-   "name": "WireGuard",
+   "name": "IPsec",
    "aliases": [],
    "judge": "leak",
-   "why": "VPN protocol with published specification"
+   "why": "IETF IP security suite"
   },
   {
-   "name": "XNS",
-   "aliases": [
-    "Xerox Network Systems"
-   ],
-   "judge": "race",
-   "why": "Xerox network protocol suite, historic"
+   "name": "Phonet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Nokia phone-link protocol family"
   },
   {
-   "name": "FTP",
-   "aliases": [
-    "File Transfer Protocol"
-   ],
-   "judge": "off-by-one",
-   "why": "File transfer protocol, RFC 959"
+   "name": "CAIF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ericsson modem IPC protocol family"
   },
   {
-   "name": "HTTP",
-   "aliases": [
-    "Hypertext Transfer Protocol"
-   ],
-   "judge": "off-by-one",
-   "why": "Web transfer protocol, RFC 9110"
+   "name": "Netlink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux kernel IPC protocol family"
   },
   {
-   "name": "SMTP",
+   "name": "IP",
    "aliases": [
-    "Simple Mail Transfer Protocol"
+    "Internet Protocol",
+    "IPv4"
    ],
    "judge": "off-by-one",
-   "why": "Mail transfer protocol, RFC 5321"
+   "confidence": "low",
+   "why": "Evidence line doesn't name IP"
   },
   {
-   "name": "DNS",
-   "aliases": [
-    "Domain Name System"
-   ],
-   "judge": "off-by-one",
-   "why": "Name resolution protocol, RFC 1035"
-  },
-  {
-   "name": "NNTP",
-   "aliases": [
-    "Network News Transfer Protocol"
-   ],
+   "name": "IPv6",
+   "aliases": [],
    "judge": "npe",
-   "why": "Usenet news transfer protocol, RFC 3977"
+   "why": "Successor IP protocol"
   },
   {
-   "name": "IRC",
+   "name": "Babel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IETF distance-vector routing protocol"
+  },
+  {
+   "name": "IP-HTTPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Microsoft HTTPS tunnelling protocol"
+  },
+  {
+   "name": "VPLS",
    "aliases": [
-    "Internet Relay Chat"
+    "Virtual Private LAN Service"
    ],
-   "judge": "npe",
-   "why": "Chat protocol, RFC 1459"
+   "judge": "heisenbug",
+   "why": "L2 VPN service protocol"
+  },
+  {
+   "name": "SASL",
+   "aliases": [
+    "Simple Authentication and Security Layer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Authentication framework; protocol status unclear"
+  },
+  {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "leak",
+   "why": "RFC 1288 user-information protocol"
+  },
+  {
+   "name": "Syslog",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Logging message protocol, RFC 5424"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [
+    "CBus"
+   ],
+   "judge": "heisenbug",
+   "why": "Clipsal building-automation protocol"
+  },
+  {
+   "name": "LCAS",
+   "aliases": [
+    "Link Capacity Adjustment Scheme"
+   ],
+   "judge": "heisenbug",
+   "why": "ITU SDH capacity adjustment protocol"
+  },
+  {
+   "name": "Associativity-based routing",
+   "aliases": [
+    "ABR"
+   ],
+   "judge": "heisenbug",
+   "why": "Ad hoc wireless routing protocol"
+  },
+  {
+   "name": "KIP",
+   "aliases": [
+    "Kinetics Internet Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "Historic Kinetics network protocol"
+  },
+  {
+   "name": "GDB remote serial protocol",
+   "aliases": [
+    "gdb remote protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "Debugger remote link protocol"
+  },
+  {
+   "name": "USB/IP",
+   "aliases": [
+    "usbip"
+   ],
+   "judge": "heisenbug",
+   "why": "USB over IP tunnel protocol"
+  },
+  {
+   "name": "ARCNET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Attached resource computer network"
+  },
+  {
+   "name": "SSH File Transfer",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Evidence from memory, not batch"
   }
  ]
 }

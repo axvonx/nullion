@@ -1,244 +1,252 @@
 {
  "network-protocol": [
   {
-   "name": "CAMEL",
+   "name": "GMRP",
    "aliases": [
-    "Customised Applications for Mobile network Enhanced Logic"
+    "GARP Multicast Registration Protocol"
    ],
-   "judge": "heisenbug",
-   "why": "3GPP intelligent network telecom protocol"
+   "judge": "race",
+   "why": "IEEE 802.1 link-layer registration protocol"
   },
   {
-   "name": "MAP",
+   "name": "GQUIC",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google's historic QUIC, vendor-documented protocol"
+  },
+  {
+   "name": "gRPC",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "RPC protocol over HTTP/2, documented"
+  },
+  {
+   "name": "GVRP",
    "aliases": [
-    "Mobile Application Part"
+    "GARP VLAN Registration Protocol"
+   ],
+   "judge": "race",
+   "why": "IEEE 802.1Q VLAN registration protocol"
+  },
+  {
+   "name": "HiQnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Harman vendor audio networking protocol"
+  },
+  {
+   "name": "HICP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hitachi IP configuration protocol"
+  },
+  {
+   "name": "ICQ",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Instant messaging protocol, OSCAR-based"
+  },
+  {
+   "name": "IDP",
+   "aliases": [
+    "Internet Datagram Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "XNS-derived historic datagram protocol"
+  },
+  {
+   "name": "IEEE 802.11",
+   "aliases": [
+    "802.11"
+   ],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "IEEE Wi-Fi link-layer standard"
+  },
+  {
+   "name": "SSR",
+   "aliases": [
+    "Scalable Source Routing"
+   ],
+   "judge": "heisenbug",
+   "why": "Wireless routing protocol, Wikipedia-listed"
+  },
+  {
+   "name": "ZHLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zone-based hierarchical link-state routing protocol"
+  },
+  {
+   "name": "XNS",
+   "aliases": [
+    "Xerox Network Systems"
    ],
    "judge": "leak",
-   "why": "SS7 mobile application protocol, 3GPP"
+   "why": "Historic Xerox network protocol suite"
   },
   {
-   "name": "BSSAP",
-   "aliases": [],
+   "name": "ABR",
+   "aliases": [
+    "Associativity-based routing"
+   ],
    "judge": "heisenbug",
-   "why": "SS7 base station application protocol"
+   "why": "Ad hoc routing protocol"
   },
   {
-   "name": "BSSGP",
-   "aliases": [],
+   "name": "ATR",
+   "aliases": [
+    "Augmented tree-based routing"
+   ],
    "judge": "heisenbug",
-   "why": "GPRS base station protocol, 3GPP"
+   "why": "Ad hoc routing protocol"
+  },
+  {
+   "name": "MOR",
+   "aliases": [
+    "Multipath On-demand Routing"
+   ],
+   "judge": "heisenbug",
+   "why": "MANET on-demand routing protocol"
+  },
+  {
+   "name": "VRR",
+   "aliases": [
+    "Vehicular Reactive Routing protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "Vehicular ad hoc routing protocol"
   },
   {
    "name": "HNBAP",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "3GPP home NodeB application protocol"
+   "why": "3GPP Home NodeB application protocol"
   },
   {
-   "name": "E1AP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "3GPP 5G CU-UP interface protocol"
-  },
-  {
-   "name": "F1AP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "3GPP 5G F1 interface protocol"
-  },
-  {
-   "name": "E2AP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "O-RAN E2 application protocol"
-  },
-  {
-   "name": "ALCAP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "ITU-T Q.2630 transport signalling protocol"
-  },
-  {
-   "name": "BICC",
+   "name": "ASAP",
    "aliases": [
-    "Bearer Independent Call Control"
+    "Aggregate Server Access Protocol"
    ],
    "judge": "heisenbug",
-   "why": "ITU-T Q.1902 call control protocol"
+   "why": "RSerPool server-access protocol, RFC 5352"
   },
   {
-   "name": "TCAP",
-   "aliases": [
-    "Transaction Capabilities Application Part"
-   ],
-   "judge": "heisenbug",
-   "why": "SS7 transaction capabilities protocol"
+   "name": "DHCPv6",
+   "aliases": [],
+   "judge": "npe",
+   "why": "IPv6 host configuration protocol, RFC 8415"
   },
   {
-   "name": "DCE/RPC",
-   "aliases": [
-    "DCERPC"
-   ],
+   "name": "ICMPv6",
+   "aliases": [],
    "judge": "race",
-   "why": "OSF distributed RPC protocol specification"
+   "why": "IPv6 control message protocol"
   },
   {
-   "name": "DCOM",
-   "aliases": [
-    "Distributed Component Object Model"
-   ],
-   "judge": "leak",
-   "why": "Microsoft MS-DCOM protocol specification"
+   "name": "Echo Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "RFC 862 echo service protocol"
   },
   {
-   "name": "DAP",
+   "name": "Daytime Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "RFC 867 daytime protocol"
+  },
+  {
+   "name": "Discard Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "RFC 863 discard protocol"
+  },
+  {
+   "name": "FCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fibre Channel Protocol, storage networking"
+  },
+  {
+   "name": "FIX",
+   "aliases": [],
+   "judge": "race",
+   "why": "Financial Information eXchange messaging protocol"
+  },
+  {
+   "name": "H.248",
    "aliases": [
-    "Directory Access Protocol"
+    "H248"
    ],
    "judge": "heisenbug",
-   "why": "ITU-T X.519 directory access protocol"
+   "why": "ITU-T Megaco media gateway control"
+  },
+  {
+   "name": "HSFZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BMW vehicle diagnostic transport protocol"
   },
   {
    "name": "ACAP",
-   "aliases": [
-    "Application Configuration Access Protocol"
-   ],
-   "judge": "heisenbug",
-   "why": "RFC 2244 configuration access protocol"
-  },
-  {
-   "name": "CMP",
-   "aliases": [
-    "Certificate Management Protocol"
-   ],
-   "judge": "heisenbug",
-   "why": "RFC 4210 certificate management protocol"
-  },
-  {
-   "name": "ForCES",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "RFC 5810 forwarding control separation protocol"
+   "why": "Application Configuration Access Protocol, RFC 2244"
   },
   {
-   "name": "HSMS",
+   "name": "ARCNET",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "SEMI E37 equipment messaging protocol"
+   "why": "Historic token-passing LAN protocol"
   },
   {
-   "name": "DeviceNet",
-   "aliases": [],
-   "judge": "leak",
-   "why": "ODVA fieldbus protocol over CAN"
-  },
-  {
-   "name": "CANopen",
+   "name": "CGMP",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "CiA 301 fieldbus protocol"
+   "why": "Cisco Group Management Protocol"
   },
   {
-   "name": "FlexRay",
+   "name": "DTCP-IP",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "ISO 17458 automotive network protocol"
+   "why": "Content protection protocol over IP"
   },
   {
-   "name": "DMX512",
+   "name": "EDHOC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lightweight authenticated key exchange, RFC 9528"
+  },
+  {
+   "name": "EGD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ethernet Global Data industrial protocol"
+  },
+  {
+   "name": "BIER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bit Index Explicit Replication, RFC 8279"
+  },
+  {
+   "name": "L2CAP",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Bluetooth logical link control protocol"
+  },
+  {
+   "name": "RFCOMM",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "ANSI E1.11 lighting protocol; unverified"
-  },
-  {
-   "name": "Art-Net",
-   "aliases": [
-    "ArtNet"
-   ],
-   "judge": "heisenbug",
-   "why": "Ethernet lighting control protocol"
-  },
-  {
-   "name": "CIGI",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "SISO image generator interface protocol"
-  },
-  {
-   "name": "CITP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "lighting and media server control protocol"
-  },
-  {
-   "name": "CCSDS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "space packet protocol; name is org"
-  },
-  {
-   "name": "9P",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Plan 9 network filesystem protocol"
-  },
-  {
-   "name": "FastCGI",
-   "aliases": [
-    "FCGI"
-   ],
-   "judge": "heisenbug",
-   "why": "Open Market FastCGI protocol specification"
-  },
-  {
-   "name": "DRDA",
-   "aliases": [
-    "Distributed Relational Database Architecture"
-   ],
-   "judge": "heisenbug",
-   "why": "IBM distributed database application protocol"
-  },
-  {
-   "name": "SCION",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "future internet architecture and routing"
-  },
-  {
-   "name": "DLEP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "RFC 8175 router link exchange protocol"
-  },
-  {
-   "name": "DLSw",
-   "aliases": [
-    "Data Link Switching"
-   ],
-   "judge": "heisenbug",
-   "why": "RFC 2166 SNA-over-IP switching protocol"
-  },
-  {
-   "name": "DXL",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Trellix vendor messaging protocol"
-  },
-  {
-   "name": "DAAP",
-   "aliases": [
-    "Digital Audio Access Protocol"
-   ],
-   "judge": "heisenbug",
-   "why": "Apple media sharing protocol, documented"
-  },
-  {
-   "name": "Abiding Geocast",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "geocast routing protocol, literature-documented"
+   "why": "Bluetooth serial emulation protocol"
   }
  ]
 }

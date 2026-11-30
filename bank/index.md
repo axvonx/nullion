@@ -139,7 +139,7 @@
 | package-manager | Name a package manager | languages-tools | draft | 68 | 66 | 1 |
 | parser-generator | Name a parser generator | languages-tools | draft | 62 | 60 | 5 |
 | profiler | Name a profiler | languages-tools | draft | 78 | 77 | 0 |
-| programming-language | Name a programming language | languages-tools | approved | 1857 | 1836 | 73 |
+| programming-language | Name a programming language | languages-tools | approved | 1889 | 1868 | 41 |
 | programming-paradigm | Name a programming paradigm | languages-tools | draft | 83 | 81 | 0 |
 | python-stdlib-module | Name a Python standard library module | languages-tools | approved | 271 | 269 | 57 |
 | refactoring | Name a refactoring | languages-tools | draft | 71 | 69 | 8 |
@@ -187,7 +187,7 @@
 | memory-allocator | Name a memory allocator | os-systems | approved | 54 | 52 | 0 |
 | memory-consistency-model | Name a memory consistency model | os-systems | draft | 61 | 60 | 0 |
 | monitoring-system | Name a monitoring system | os-systems | draft | 67 | 66 | 0 |
-| network-protocol | Name a network protocol | os-systems | approved | 184 | 180 | 67 |
+| network-protocol | Name a network protocol | os-systems | approved | 524 | 520 | 67 |
 | nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 2239 | 2218 | 31 |
 | routing-protocol | Name a routing protocol | os-systems | draft | 76 | 74 | 1 |

@@ -718,5 +718,1365 @@
  "IL": {
   "score": 0.29,
   "confidence": 0.88
+ },
+ "PPTP": {
+  "score": 1.87,
+  "confidence": 0.54
+ },
+ "AIM": {
+  "score": 1.23,
+  "confidence": 0.55
+ },
+ "PIM": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Kerberos": {
+  "score": 2.48,
+  "confidence": 0.6
+ },
+ "OpenFlow": {
+  "score": 1.61,
+  "confidence": 0.61
+ },
+ "RADIUS": {
+  "score": 2.48,
+  "confidence": 0.66
+ },
+ "ICQ": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "DHCPv6": {
+  "score": 2.2,
+  "confidence": 0.61
+ },
+ "DASH": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "SMPP": {
+  "score": 0.83,
+  "confidence": 0.75
+ },
+ "PPPoE": {
+  "score": 2.02,
+  "confidence": 0.46
+ },
+ "RTCP": {
+  "score": 1.19,
+  "confidence": 0.76
+ },
+ "DCOM": {
+  "score": 1.57,
+  "confidence": 0.61
+ },
+ "DSDV": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "NetFlow": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "TACACS": {
+  "score": 1.8,
+  "confidence": 0.51
+ },
+ "EGP": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "Automatic Certificate Management Environment": {
+  "score": 1.48,
+  "confidence": 0.6
+ },
+ "Bootstrap Protocol": {
+  "score": 1.57,
+  "confidence": 0.62
+ },
+ "DNS over TLS": {
+  "score": 2.44,
+  "confidence": 0.56
+ },
+ "Echo (communications protocol)": {
+  "score": 1.57,
+  "confidence": 0.52
+ },
+ "Frame Relay": {
+  "score": 1.42,
+  "confidence": 0.69
+ },
+ "HTTP Live Streaming": {
+  "score": 2.14,
+  "confidence": 0.6
+ },
+ "Highway Addressable Remote Transducer Protocol": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ICMPv6": {
+  "score": 2.05,
+  "confidence": 0.62
+ },
+ "Internet Printing Protocol": {
+  "score": 1.49,
+  "confidence": 0.7
+ },
+ "Line Printer Daemon protocol": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "Modbus": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ "NTLM": {
+  "score": 2.07,
+  "confidence": 0.5
+ },
+ "OAuth": {
+  "score": 3.22,
+  "confidence": 0.29
+ },
+ "OpenID": {
+  "score": 1.83,
+  "confidence": 0.56
+ },
+ "Real-Time Messaging Protocol": {
+  "score": 1.49,
+  "confidence": 0.69
+ },
+ "Resource Reservation Protocol": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "Reverse Address Resolution Protocol": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "Signalling System No. 7": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "Streaming Text Oriented Messaging Protocol": {
+  "score": 0.84,
+  "confidence": 0.77
+ },
+ "Trivial File Transfer Protocol": {
+  "score": 2.5,
+  "confidence": 0.62
+ },
+ "UUCP": {
+  "score": 1.02,
+  "confidence": 0.73
+ },
+ "WebDAV": {
+  "score": 1.82,
+  "confidence": 0.55
+ },
+ "XML-RPC": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "Z-Wave": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "APRS": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Fibre Channel": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "AAL5": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "AVB": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Banyan VINES": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "IEEE 802.1X": {
+  "score": 1.82,
+  "confidence": 0.53
+ },
+ "Ident protocol": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "InterPlanetary File System": {
+  "score": 1.75,
+  "confidence": 0.6
+ },
+ "SPDY": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "WAIS": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "AARP": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "DCE/RPC": {
+  "score": 1.63,
+  "confidence": 0.59
+ },
+ "DLSw": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "DSR": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "FastCGI": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "H.225": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "H.245": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "IGRP": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "Cisco Inter-Switch Link": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "LEAP": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "MSDP": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "ODMRP": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "OLSR": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "PNNI": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "TORA": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "uTP": {
+  "score": 1.07,
+  "confidence": 0.75
+ },
+ "WCCP": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "WRP": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "BAP": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "ExOR": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "RPL": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "ControlNet": {
+  "score": 1.38,
+  "confidence": 0.34
+ },
+ "DNS over HTTPS": {
+  "score": 2.83,
+  "confidence": 0.54
+ },
+ "Dante": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "JXTA": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Label Distribution Protocol": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "Multicast Listener Discovery": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Online Certificate Status Protocol": {
+  "score": 1.15,
+  "confidence": 0.74
+ },
+ "Open Archives Initiative Protocol for Metadata Harvesting": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Secure Neighbor Discovery": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Systems Network Architecture": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Teredo tunneling": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "Universal Plug and Play": {
+  "score": 2.19,
+  "confidence": 0.64
+ },
+ "WHOIS": {
+  "score": 2.35,
+  "confidence": 0.55
+ },
+ "WHOIS++": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Wireless Application Protocol": {
+  "score": 1.44,
+  "confidence": 0.71
+ },
+ "AFS": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "AWDL": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "EDHOC": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Alternating bit protocol": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "ALC": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "IBM Advanced Peer-to-Peer Networking": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "IBM Advanced Program-to-Program Communication": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Link-Local Multicast Name Resolution": {
+  "score": 1.25,
+  "confidence": 0.67
+ },
+ "VPLS": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "Syslog": {
+  "score": 2.61,
+  "confidence": 0.68
+ },
+ "WAMP": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "PLIP": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "DLEP": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "DYMO": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "ELMI": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Etch": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Gadu-Gadu": {
+  "score": 0.79,
+  "confidence": 0.68
+ },
+ "Gearman": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "IEEE 1722": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "IGAP": {
+  "score": 1.01,
+  "confidence": 0.48
+ },
+ "Narada": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "NHRP": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ONP": {
+  "score": 0.23,
+  "confidence": 0.92
+ },
+ "SRP": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "TBRPF": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "tinc": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "UDLD": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "VMPS": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "VSRP": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ZRP": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "BGMP": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CBRP": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "CTP": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "DREAM": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "FSR": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "GPSR": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "HSLS": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "HNAP": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "DSRFLOW": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "F1AP": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "E1AP": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "E2AP": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "AES50": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "AES67": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "ATM Adaptation Layer 2": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "AMX192": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "BSSGP": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "BatiBUS": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Bearer-Independent Call Control": {
+  "score": 0.18,
+  "confidence": 0.91
+ },
+ "Bolt": {
+  "score": 1.29,
+  "confidence": 0.57
+ },
+ "CIMD": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "CcTalk": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Central Authentication Service": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "Certificate Management Protocol": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Certificate Management over CMS": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "CobraNet": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Coloured Book protocols": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Constraint-based Routing Label Distribution Protocol": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Cyphal": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "DMX512": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "DNSCrypt": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "Datakit": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Devices Profile for Web Services": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Digital Audio Access Protocol": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "Digital Data Communications Message Protocol": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Digital Private Network Signalling System": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Directory Access Protocol": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "Discovery and Launch": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Dynamic Packet Transport": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Dynamic synchronous transfer mode": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "EtherSound": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Ethernet VPN": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "European Home Systems Protocol": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "Factory Interface Network Service": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Fast and Secure Protocol": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Gemini": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "Generalized Multi-Protocol Label Switching": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Handle System": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "Host Monitoring Protocol": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Hybrid Wireless Mesh Protocol": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "IBM LU6.2": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "ICMP Router Discovery Protocol": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "IP Flow Information Export": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "IPOP": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "IWARP": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Independent Computing Architecture": {
+  "score": 0.96,
+  "confidence": 0.69
+ },
+ "IndieAuth": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Internet Gateway Device Protocol": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Internet Imaging Protocol": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Internet Open Trading Protocol": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Internet Protocol Control Protocol": {
+  "score": 0.74,
+  "confidence": 0.69
+ },
+ "Internet Protocol Device Control": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "Internet Stream Protocol": {
+  "score": 1.61,
+  "confidence": 0.44
+ },
+ "L2TPv3": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "LAPB": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Lightweight Access Point Protocol": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "Local Area Transport": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "LonTalk": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "M3UA": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "MPLS-TP": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "MS-CHAP": {
+  "score": 1.3,
+  "confidence": 0.68
+ },
+ "MacIP": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Media Resource Control Protocol": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Microcom Networking Protocol": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Microsoft RPC": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "Motorola FLEX": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Multiple Spanning Tree Protocol": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "NDMP": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "NISO Circulation Interchange Protocol": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Needham–Schroeder protocol": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "NetWare Link Services Protocol": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Network Voice Protocol": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Network Virtualization using Generic Routing Encapsulation": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Next Steps in Signaling": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Nortel Discovery Protocol": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "OFTP": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "OpenWire": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "Otway–Rees protocol": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "PFCP": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Packet Layer Protocol": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Peer Name Resolution Protocol": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Photuris": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Point-to-Point Protocol over ATM": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Port Control Protocol": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "Portmap": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "Protected Extensible Authentication Protocol": {
+  "score": 1.36,
+  "confidence": 0.69
+ },
+ "Proximity-1 Space Link Protocol": {
+  "score": 0.1,
+  "confidence": 0.98
+ },
+ "QOTD": {
+  "score": 1.54,
+  "confidence": 0.26
+ },
+ "RANAP": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "RDM": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "RNSAP": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "RadSec": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "Realm-Specific IP": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "Registration Data Access Protocol": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "Reliable Datagram Sockets": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Reliable Event Logging Protocol": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Reliable Internet Stream Transport": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Reliable User Datagram Protocol": {
+  "score": 0.83,
+  "confidence": 0.71
+ },
+ "Remote Audio Output Protocol": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Remote Database Access": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "Resilient Ethernet Protocol": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "SCVP": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "SILC": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "SNDCP": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "SPNEGO": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "Secure Socket Tunneling Protocol": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "Service Location Protocol": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "Simple Certificate Enrollment Protocol": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Simple Gateway Monitoring Protocol": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Simple Network Paging Protocol": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Sockets Direct Protocol": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Space Communications Protocol Specifications": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Structured Stream Transport": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "Systat": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "T-MPLS": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "TCP Port Service Multiplexer": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Telehash": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Telocator Alphanumeric Protocol": {
+  "score": 0.72,
+  "confidence": 0.68
+ },
+ "Tsunami UDP Protocol": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Tunnel Setup Protocol": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Tymnet": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "UDP-based Data Transfer Protocol": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "UniPro": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Universal 2nd Factor": {
+  "score": 1.05,
+  "confidence": 0.7
+ },
+ "Virtual Interface Adapter": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "WebFinger": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "Wide Mouth Frog protocol": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Wireless Session Protocol": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "X.32": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "X.400": {
+  "score": 0.85,
+  "confidence": 0.71
+ },
+ "X.75": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "XOT": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Xcast": {
+  "score": 1.44,
+  "confidence": 0.5
+ },
+ "Yahalom": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "NLM": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "SAE J1939": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "AMT": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "ANCP": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "AppleMIDI": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Auto-RP": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "CIGI": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CITP": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "CMPP": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "CredSSP": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "DRDA": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "FIP": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "HiQnet": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "HICP": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "IDP": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "SSR": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "ZHLS": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "ABR": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "ATR": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "MOR": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "VRR": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "HNBAP": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "ASAP": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "H.248": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "HSFZ": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "ACAP": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "CGMP": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "DTCP-IP": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "EGD": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "6in4": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "ACSE": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Binkp": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "C-Bus": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Clearinghouse for Networked Information Discovery and Retrieval": {
+  "score": 0.25,
+  "confidence": 0.86
+ },
+ "Content Vectoring Protocol": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "D54": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "DICT": {
+  "score": 1.08,
+  "confidence": 0.64
+ },
+ "DIXIE": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Distributed Overlay Virtual Ethernet": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Distributed Universal Number Discovery": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "EMI": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Endpoint Handlespace Redundancy Protocol": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "FUDI": {
+  "score": 0.93,
+  "confidence": 0.51
+ },
+ "G.hn": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "High Efficiency Streaming Protocol": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "IEC 60870-5": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "IEC 61883": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "IF-MAP": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Identifier-Locator Network Protocol": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "JetDirect": {
+  "score": 1.01,
+  "confidence": 0.62
+ },
+ "Mapping of Airline Traffic over Internet Protocol": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "Message Send Protocol": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "NAT Port Mapping Protocol": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "NetBIOS over TCP/IP": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "Overlay transport virtualization": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "PARC Universal Packet": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Peer Distributed Transfer Protocol": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Provider Backbone Bridge Traffic Engineering": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "Proxy Mobile IPv6": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Sensor Media Access Control": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Simple Loop Prevention Protocol": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "Simple Sensor Interface protocol": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Static Context Header Compression": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "T.38": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "TZSP": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "UNIStim": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Verse protocol": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "Web Services for Devices": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "WebNFS": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "X.PC": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "Phonet": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "CAIF": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "IP-HTTPS": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "SASL": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "LCAS": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "KIP": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "GDB remote serial protocol": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Remote Job Entry": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "VLACP": {
+  "score": 0.42,
+  "confidence": 0.8
  }
 }

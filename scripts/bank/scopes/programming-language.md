@@ -23,6 +23,7 @@ A notation, with a defined syntax and meaning, in which people write programs th
 - Any programming language, current or historical, including languages that never had a major implementation or user base.
 - Named languages from a family or lineage (ALGOL 60, Common Lisp, Standard ML) when people name the family by its usual name.
 - Esoteric and joke languages whose documentation or paper defines their syntax and semantics.
+- Shell command languages (Bash, Zsh, fish, PowerShell): the shell's language counts, even when Wikipedia titles the article after the program.
 
 ## Out
 - Compilers, interpreters, runtimes, assemblers, linkers, parser generators and build systems (gcc, CPython, yacc, make).

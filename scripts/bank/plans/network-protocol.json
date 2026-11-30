@@ -25,8 +25,21 @@
   }
  ],
  "wiki": [
-  "Category:Routing protocols"
+  "Category:Routing protocols",
+  "Category:Network protocols",
+  "Category:Tunneling protocols"
  ],
+ "main": {
+  "Network protocols": [
+   "Category:Network protocols"
+  ],
+  "Routing protocols": [
+   "Category:Routing protocols"
+  ],
+  "Lists of network protocols": [
+   "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
+  ]
+ },
  "covers": {
   "transport protocols": [
    "kernel",
@@ -37,13 +50,16 @@
    "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
   ],
   "link and tunnelling protocols": [
-   "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
+   "Category:Tunneling protocols",
+   "refs/wikipedia-lists/Lists_of_network_protocols.links.txt",
+   "wireshark/wireshark/epan/dissectors"
   ],
   "routing protocols": [
    "Category:Routing protocols",
    "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
   ],
   "historic and vendor protocols": [
+   "Category:Network protocols",
    "refs/wikipedia-lists/Lists_of_network_protocols.links.txt"
   ]
  }

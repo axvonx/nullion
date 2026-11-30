@@ -21,6 +21,7 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 LADDER = ["off-by-one", "npe", "leak", "race", "heisenbug"]
 SUGGESTED = re.compile(r"\s+\(suggested: [a-z-]+\)$")
 AUTO = re.compile(r"\s+\(auto\)$")
+PAREN = re.compile(r"^(.+?) \(([^()]+)\)$")  # "Name (disambiguator)", a Wikipedia title
 
 
 def key(s: str) -> str:
@@ -57,11 +58,40 @@ def main() -> None:
         alias_adds.setdefault(i, []).append(a)
         line_of[key(a)] = i
 
+    # Wikipedia titles carry a disambiguator nobody types ("Janus (concurrent constraint programming language)"):
+    # the answer is the bare name, the title stays as an alias. When the bare name is already an answer, or two
+    # candidates share it (two Janus languages), the full title is kept and the candidate goes to the Inbox
+    # (confidence low, sticky) for the owner to name.
+    batches = {}
     for p in prefixes:
         cands = json.loads(pathlib.Path(f"{p}-candidates.json").read_text()).get(tag)
         if cands is None:
             raise RuntimeError(f"{p}-candidates.json has no {tag!r} key")
+        batches[p] = cands
+    titles: dict[str, set[str]] = {}
+    for cands in batches.values():
         for c in cands:
+            # One thing per candidate: its titled form (its name, or for "Echo" | "Echo (communications protocol)"
+            # an alias) under the bare key; a plain candidate with no titled form counts as itself ("Swift" vs
+            # "Swift (parallel scripting language)" are two things).
+            def bare_of(n: str) -> str:
+                mt = PAREN.match(n)
+                return key(mt.group(1) if mt else n)
+            bare = bare_of(c["name"])
+            titled = next((n for n in [c["name"], *c.get("aliases", [])] if PAREN.match(n) and bare_of(n) == bare), None)
+            titles.setdefault(bare, set()).add(key(titled or c["name"]))
+    to_inbox: set[str] = set()
+
+    for p in prefixes:
+        cands = batches[p]
+        for c in cands:
+            if (mt := PAREN.match(c["name"])):
+                bare = mt.group(1).strip()
+                if key(bare) in line_of or len(titles[key(bare)]) > 1:
+                    to_inbox.add(key(c["name"]))
+                    print(f"note: {c['name']!r}: its bare name {bare!r} is taken; kept whole and sent to the Inbox")
+                else:
+                    c = {**c, "name": bare, "aliases": [c["name"], *c.get("aliases", [])]}
             if c.get("judge") not in LADDER:
                 raise RuntimeError(f"{p}: {c.get('name')!r} has judge {c.get('judge')!r}")
             names = [c["name"], *c.get("aliases", [])]
@@ -93,6 +123,10 @@ def main() -> None:
                 continue
             for a in als:
                 add_alias(i, a)
+
+    for k in to_inbox:
+        if k in merged:  # not when it matched an existing line (then it only added an alias)
+            merged[k]["confidence"] = "low"
 
     for i, als in alias_adds.items():
         # Tiered lines may end in "(auto)"; aliases go before that suffix.

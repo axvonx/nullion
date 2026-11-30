@@ -17,7 +17,8 @@ Steps (resumable: runs/<id>/resource.json records each one; a rerun continues wh
   names      pipeline stages aliases (aliases + search queries in one call), links, search (only lines still lacking)
   recall     the memory call's probe against the tiers, before vs after, by script. Gate: recall did not drop.
              (The absolute 85% gate is for new categories: a re-source's long tail is often in no source.)
-  precision  a Haiku review of up to 10 of the ADDED answers. Gate: >= 90% members; a fail restores the bank file
+  precision  a Haiku review of up to 10 of the ADDED answers. Gate: >= 90% members. Below: the flagged names go
+             to the Inbox and a second sample of the other additions decides; a second fail restores the bank file
              from the snapshot (nothing promoted stays) and stops
   report     "## Re-source report" in bank/reports/<id>.md: what was added (flagged first), recall, sources, cost
 
@@ -291,30 +292,92 @@ class Resource:
             detail += "; the bank file was restored from the snapshot"
         self.run.gate("recall", "head recall (re-source: no drop)", "pass" if hit >= b["hit"] else "fail", detail)
 
+    def sample_review(self, names: list[str], tag: str) -> tuple[list[dict], dict]:
+        """One seeded sample of up to PRECISION_SAMPLE of `names` and the Haiku reviewer's verdicts on it."""
+        names_f = self.run.dir / f"resource-{tag}.json"
+        P.write_json(names_f, names)
+        P.py(self.run, "precision", "sample-precision.py", self.cid, "sample", str(PRECISION_SAMPLE), "--names", str(names_f))
+        sample = json.loads((self.run.mined / "sample.json").read_text())
+        verdicts = P.review_answers(self.run, sample)
+        P.write_json(self.run.mined / f"sample-verdicts.{tag}.json", verdicts)
+        P.write_json(self.run.mined / "sample-verdicts.json", verdicts)
+        return sample, verdicts
+
+    def to_inbox(self, names: list[str]) -> list[str]:
+        """Move these added (auto) tier lines to the Inbox (suggested: their tier) for the owner, and drop their keys
+        from the links and search files (keyed to the tiered answers). Returns the names it moved."""
+        pi = P.load_module("promote_inbox", HERE / "promote-inbox.py")
+        want, moved, out, back, section = set(names), [], [], [], None
+        with P.global_lock("bank"):
+            for line in self.run.bank.read_text().split("\n"):
+                if line.startswith("## "):
+                    section = line[3:]
+                m = pi.AUTO.match(line)
+                if m and section in pi.TIER_KEY and m.group(1).split(" | ")[0].strip() in want:
+                    back.append(f"- {m.group(1)} (suggested: {pi.TIER_KEY[section]})")
+                    moved.append(m.group(1).split(" | ")[0].strip())
+                    continue
+                out.append(line)
+            if set(moved) != want:  # a reviewed name that is not an added (auto) line: the sample and the bank disagree
+                raise ResourceError(f"{self.cid}: flagged names not found as added tier lines: {sorted(want - set(moved))}")
+            text = "\n".join(out).rstrip("\n") + "\n"
+            text = text + ("" if "\n## Inbox\n" in "\n" + text else "\n## Inbox\n") + "\n".join(back) + "\n"
+            self.run.bank.write_text(text)
+            for live, _ in self.keyed():
+                if live.exists():
+                    j = json.loads(live.read_text())
+                    d = j["answers"] if isinstance(j.get("answers"), dict) else j
+                    for n in moved:
+                        d.pop(n, None)
+                    P.write_json(live, j)
+            bank_index()
+        return moved
+
     def precision(self) -> None:
+        """Two-stage gate. A first sample at >= MIN_PRECISION passes. Below it, the flagged names go to the Inbox (the
+        owner decides) and a second sample of the other additions decides: a pass keeps the rest, a fail restores
+        the bank from the snapshot. One sample of 10 fails a truly 90%-precise batch about 1 run in 4."""
         added = self.st.get("added", [])
         if not added:
             self.st["precision"] = "nothing added" + (f": {self.unchanged()}" if self.unchanged() else "")
             return
-        names_f = self.run.dir / "resource-added.json"
-        P.write_json(names_f, added)
         report = REPO / "bank" / "reports" / f"{self.cid}.md"
         if report.exists():
             report.write_text(re.sub(r"\n## Precision sample\n.*?(?=\n## |\Z)", "", report.read_text(), flags=re.S))
-        P.py(self.run, "precision", "sample-precision.py", self.cid, "sample", str(PRECISION_SAMPLE), "--names", str(names_f))
-        sample = json.loads((self.run.mined / "sample.json").read_text())
-        verdicts = P.review_answers(self.run, sample)
-        P.write_json(self.run.mined / "sample-verdicts.json", verdicts)
-        flagged = [f"{n} ({v['why']})" for n, v in verdicts.items() if not v["member"]]
+        sample, verdicts = self.sample_review(added, "added")
+        flagged = [n for n, v in verdicts.items() if not v["member"]]
+        why = {n: v["why"] for n, v in verdicts.items() if not v["member"]}
         tier_off = [n for n, v in verdicts.items() if v["member"] and not v["tier_ok"]]
-        members = sum(v["member"] for v in verdicts.values())
-        self.st["precision"] = {"members": members, "of": len(sample), "flagged": flagged, "tier_off": tier_off}
-        ok = members / len(sample) >= P.MIN_PRECISION
+        members, of = sum(v["member"] for v in verdicts.values()), len(sample)
+        first = f"{members}/{of}"
+        ok = members / of >= P.MIN_PRECISION
+        inboxed: list[str] = []
+        detail = f"{members}/{of} sampled additions are members"
+        if not ok:
+            inboxed = self.to_inbox(flagged)
+            seen = {x["name"] for x in sample}
+            rest = [n for n in added if n not in seen]
+            if rest:
+                sample2, verdicts2 = self.sample_review(rest, "second")
+                m2, of2 = sum(v["member"] for v in verdicts2.values()), len(sample2)
+                flagged += [n for n, v in verdicts2.items() if not v["member"]]
+                why |= {n: v["why"] for n, v in verdicts2.items() if not v["member"]}
+                tier_off += [n for n, v in verdicts2.items() if v["member"] and not v["tier_ok"]]
+                ok = m2 / of2 >= P.MIN_PRECISION
+                members, of = m2, of2
+                detail += f"; below {P.MIN_PRECISION:.0%}: {len(inboxed)} flagged moved to the Inbox; a second sample: {m2}/{of2}"
+                if ok and m2 < of2:  # the second sample's flagged names go to the Inbox too
+                    inboxed += self.to_inbox([n for n, v in verdicts2.items() if not v["member"]])
+            else:
+                ok = False
+                detail += "; no other additions to sample a second time"
+        self.st["added"] = [n for n in added if n not in set(inboxed)]
+        self.st["precision"] = {"members": members, "of": of, "first": first, "inboxed": inboxed,
+                                "flagged": [f"{n} ({why[n]})" for n in flagged], "tier_off": tier_off}
         if not ok:
             self.restore()
-        self.run.gate("precision", "precision (added answers)", "pass" if ok else "fail",
-                      f"{members}/{len(sample)} sampled additions are members" + ("" if ok else
-                      f"; below {P.MIN_PRECISION:.0%}: the bank file was restored from the snapshot. Not members: {'; '.join(flagged)}"))
+            detail += f": the bank file was restored from the snapshot. Not members: {'; '.join(f'{n} ({why[n]})' for n in flagged)}"
+        self.run.gate("precision", "precision (added answers)", "pass" if ok else "fail", detail)
 
     def report(self) -> None:
         st, b = self.st, P.parse_bank(self.run.bank)
@@ -334,8 +397,12 @@ class Resource:
                  f"- Answers: {len(st['before'])} -> {len(st['before']) + len(added)} ({len(added)} added). Scope: {st.get('scope')}.",
                  f"- Head recall (probe of {ra['of']}): {rb['hit']} -> {ra['hit']} playable. Still missed (no source names them; "
                  f"add by hand if they belong): {', '.join(ra['misses']) or 'none'}.",
-                 f"- Precision on added answers: " + (f"{pr['members']}/{pr['of']} members" + (f"; tier questionable: {', '.join(pr['tier_off'])}" if pr["tier_off"] else "")
+                 f"- Precision on added answers: " + (f"{pr['members']}/{pr['of']} members"
+                                                      + (f" (first sample {pr['first']}: its flagged names went to the Inbox, a second sample decided)" if pr.get("inboxed") or pr.get("first", "") != f"{pr['members']}/{pr['of']}" else "")
+                                                      + (f"; tier questionable: {', '.join(pr['tier_off'])}" if pr["tier_off"] else "")
                                                       if isinstance(pr, dict) else pr) + ".",
+                 *([f"- **Moved to the Inbox by the precision reviewer** (accept or drop): {', '.join(pr['inboxed'])}."]
+                   if isinstance(pr, dict) and pr.get("inboxed") else []),
                  f"- Sources added to the plan: {', '.join(st['sources']['added']) or 'none'}"
                  + (f"; scope Main sources written: {', '.join(st['main_written'])}" if st.get("main_written") else "") + "."
                  + "".join(f" Note: {n}." for n in st["sources"].get("notes", [])),
@@ -355,7 +422,8 @@ class Resource:
         text = rp.read_text() if rp.exists() else f"# Scoring report\n\nNo scoring report was written for {self.cid}.\n"
         text = re.sub(r"\n## Re-source report\n.*?(?=\n## (?!#)|\Z)", "", text, flags=re.S).rstrip("\n")
         rp.write_text(text + "\n\n" + "\n".join(lines))
-        prec = f"{pr['members']}/{pr['of']}" if isinstance(pr, dict) else pr
+        prec = (f"{pr['members']}/{pr['of']}" + (f" (first {pr['first']}; {len(pr['inboxed'])} to the Inbox)" if pr.get("inboxed") else "")
+                if isinstance(pr, dict) else pr)
         st["summary"] = (f"{len(st['before'])} -> {len(st['before']) + len(added)} answers; recall {rb['hit']}->{ra['hit']}/{ra['of']}; "
                          f"precision {prec}; {calls} calls, {tin // 1000}k in / {tout // 1000}k out; {wall:.0f}s"
                          + (f"; NO SOURCE for sub-kinds: {', '.join(st['sources']['subkind_gaps'])}" if st["sources"].get("subkind_gaps") else ""))
