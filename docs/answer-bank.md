@@ -63,6 +63,19 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 - **Wikipedia is local:** `scripts/fetch-corpora.py wikipedia` downloads the category-graph dumps and `scripts/wiki-index.py` builds `~/nullion-corpora/wikipedia/enwiki-categories.sqlite` (15 GB); `scripts/bank/wikilocal.py` serves category members, article counts, category search, title and redirect lookups and disambiguation checks to the plan, harvest, recall and link checks. The live API throttles this machine to about one request per 10 s; nothing in the pipeline calls it.
 - **LLM calls run lean** (`scripts/bank/llm.py`): every `claude -p` has `--setting-sources ""`, a short `--system-prompt` and no tools; pass A's input files are pasted into the prompt and its outputs come back as JSON. Each call logs its token usage. The defaults cost ~40x the tokens (CLAUDE.md and Claude Code's prompt in every call).
 
+## Re-sourcing an existing category (guardrails, 2026-11-29)
+
+The compiler pilot (re-sourcing an approved category through the whole pipeline) added parser generators,
+assemblers and a language. Four rules came out of it; a `resource` command (not built yet) must keep all four:
+- **Anchored scope draft:** `build.draft_scope` shows an existing category its Accepts line and confirmed answers and
+  forbids neighbouring kinds; no sub-kind quota. The owner skims the drafted sub-kinds before anything is harvested.
+- **Relevance is overlap with the tiers:** a proposed source counts only when it shares at least 3 tier answers and
+  5% of its listing with the bank (`source-audit.py` `RELEVANT_MIN`/`RELEVANT_SHARE`, `overlap` ranks sources); the
+  model's own "missing" names never vouch for a source.
+- **Promote what the filter kept:** `promote-inbox.py --kept-only` moves only Inbox lines the latest filter run kept
+  (`final.json`), never a line merely because a source names it.
+- **A failed gate stops the re-source:** nothing is promoted after it (the pilot's script promoted anyway).
+
 ## Pipeline versions
 
 `PIPELINE_VERSION` in `scripts/bank/pipeline.py` is bumped by hand whenever a change alters what the pipeline produces

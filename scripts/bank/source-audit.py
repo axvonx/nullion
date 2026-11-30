@@ -103,7 +103,10 @@ def text_hits(text: str, missing: list[str]) -> list[str]:
     return [m for m in missing if any(k in w for k in pipeline._norm(m) for w in words)]
 
 
-def check_source(s: dict, keys: set[str], missing: list[str]) -> dict:
+RELEVANT_MIN, RELEVANT_SHARE = 3, 0.05  # tier answers a listing must share with the bank, in count and as a share
+
+
+def check_source(s: dict, keys: set[str], missing: list[str], tier: set[str] | None = None) -> dict:
     """{exists, size, yield, new (examples), hits (claimed-missing members it lists), note}."""
     kind, ref = s.get("kind"), (s.get("ref") or "").strip()
     names: list[str] | None = None
@@ -156,11 +159,15 @@ def check_source(s: dict, keys: set[str], missing: list[str]) -> dict:
     pre = shared_prefix(names)
     in_src = {misses.norm(x) for n in names for x in (n, strip_name(n), strip_name(n, pre))}
     hits = [m for m in missing if misses.norm(m) in in_src]
-    # A source that shares (almost) nothing with the bank is probably not a list of this category: its "new" names
-    # are noise, so its yield doesn't count.
-    relevant = known >= 3 or len(hits) >= 2
-    return {"exists": True, "size": len(names), "known": known, "yield": len(fresh) if relevant else 0,
-            "raw_new": len(fresh), "relevant": relevant, "new": fresh[:12], "hits": hits}
+    # Relevance is overlap with the bank's TIER answers only: a listing that shares (almost) none of them is not a list
+    # of this category, so its "new" names are noise and its yield doesn't count. Never the model's own "missing"
+    # names (hits): those come from the same call that proposed the source, so they vouched for it (Category:Parser
+    # generators for compilers, 2026-11-29). `overlap` (share of the listing already in the tiers) ranks sources.
+    shared = len({misses.norm(x) for n in names for x in (n, strip_name(n), strip_name(n, pre))} & (tier if tier is not None else keys))
+    overlap = shared / len(names) if names else 0.0
+    relevant = shared >= RELEVANT_MIN and overlap >= RELEVANT_SHARE
+    return {"exists": True, "size": len(names), "known": known, "shared": shared, "overlap": round(overlap, 3),
+            "yield": len(fresh) if relevant else 0, "raw_new": len(fresh), "relevant": relevant, "new": fresh[:12], "hits": hits}
 
 
 def audit_from(cid: str, subkinds: list[dict]) -> dict:
@@ -175,7 +182,7 @@ def audit_from(cid: str, subkinds: list[dict]) -> dict:
         listed = s.get("answers", [])
         have = [a for a in listed if any(misses.norm(n) in tier for n in [a["name"], *a.get("aliases", [])])]
         missing = [a["name"] for a in listed if a not in have]
-        srcs = [dict(src, check=check_source(src, keys, missing)) for src in s.get("sources", []) if isinstance(src, dict)]
+        srcs = [dict(src, check=check_source(src, keys, missing, tier)) for src in s.get("sources", []) if isinstance(src, dict)]
         rows.append({"name": s["name"], "in_bank": len(have), "missing": missing, "claimed_missing": len(missing), "sources": srcs})
     score = (sum(len(r["missing"]) for r in rows)
              + sum(min(30, x["check"].get("yield", 0)) for r in rows for x in r["sources"]) / 3
@@ -208,7 +215,7 @@ def write_report(rec: dict, prompt: str) -> None:
                 md.append(f"- ✗ {s.get('kind')} `{ref}`: {c.get('note')}")
             elif "yield" in c:
                 md.append(f"- {'✓' if c['relevant'] else '~'} {s.get('kind')} `{ref}`: {c['size']} entries, {c['known']} already in the bank, "
-                          f"{c['raw_new']} new" + ("" if c["relevant"] else " (shares almost nothing with the bank: probably not a list of this category)")
+                          f"{c['raw_new']} new, {c.get('overlap', 0):.0%} of it already in the tiers" + ("" if c["relevant"] else " (shares almost nothing with the bank's tiers: probably not a list of this category)")
                           + (f"; lists {len(c['hits'])} of the missing ({', '.join(c['hits'][:6])})" if c["hits"] else "")
                           + (f". New: {', '.join(c['new'][:10])}" if c["new"] else ""))
             else:

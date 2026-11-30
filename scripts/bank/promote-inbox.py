@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Promote a category's Inbox lines into their suggested tiers, as unconfirmed `(auto)` answers.
 
-Usage: python3 -I scripts/bank/promote-inbox.py <category id>... | --approved [--dry-run]
+Usage: python3 -I scripts/bank/promote-inbox.py <category id>... | --approved [--dry-run] [--kept-only]
 
 Each `- name | alias (suggested: <tier>)` line in `## Inbox` moves to the end of its tier's section as
 `- name | alias (auto)` (an `(auto)` answer plays its full tier; deleting the marker confirms it). A line stays in the
@@ -12,6 +12,9 @@ Inbox, and the run says why, when:
   - no source names it (pipeline.sourced: a harvested line of the category, or a Wikipedia article in the plan's
     categories). Recall-probe answers are written from memory, and promoting unsourced ones failed the evidence-based
     precision check (code-smell 70%, 2026-11-29); they stay for the owner. --any-source skips this rule.
+  - with --kept-only (re-sourcing an existing category): the latest filter run did not keep it (mined/<id>/final.json).
+    "A source names it" alone is not membership: broad sources list neighbours (NASM and the GNU Assembler came in
+    through compiler's re-source pilot, 2026-11-29).
 Prints what moved and what stayed, then regenerates bank/index.md. Never deletes a line.
 
   --demote <id>...   the reverse, for categories promoted before the source rule: an (auto) tier line that the
@@ -37,8 +40,18 @@ ORDER = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory 
 SUGGESTED = re.compile(r"^- (.*?)\s+\(suggested: ([a-z-]+)\)$")
 
 
-def promote(path: pathlib.Path, dry: bool, any_source: bool = False) -> tuple[int, list[str]]:
+def filter_kept(cid: str) -> set[str]:
+    """Normalized names the latest filter run kept (mined/<id>/final.json): candidates a judge passed under the scope,
+    not just names some source lists."""
+    final = REPO / "scripts" / "bank" / "mined" / cid / "final.json"
+    if not final.exists():
+        raise SystemExit(f"{cid}: no {final.relative_to(REPO)}: --kept-only needs a filter run")
+    return {misses.norm(n) for e in json.loads(final.read_text()).get(cid, []) for n in [e["name"], *e.get("aliases", [])]}
+
+
+def promote(path: pathlib.Path, dry: bool, any_source: bool = False, kept_only: bool = False) -> tuple[int, list[str]]:
     lines = path.read_text().split("\n")
+    kept_names = filter_kept(path.stem) if kept_only else set()
     inbox_at = lines.index("## Inbox") if "## Inbox" in lines else None
     if inbox_at is None:
         return 0, []
@@ -67,6 +80,10 @@ def promote(path: pathlib.Path, dry: bool, any_source: bool = False) -> tuple[in
             notes.append(f"stays (already in the bank as {sorted(clash)}: merge by hand): {line}")
             continue
         names = [x.strip() for x in body.split("|") if x.strip()]
+        if kept_only and not keys & kept_names:
+            kept.append(line)
+            notes.append(f"stays (the filter did not keep it): {line}")
+            continue
         if not any_source and not pipeline.sourced(path.stem, names):
             kept.append(line)
             notes.append(f"stays (no source names it): {line}")
@@ -128,7 +145,8 @@ def demote(path: pathlib.Path, dry: bool) -> tuple[int, list[str]]:
 
 
 def main() -> None:
-    args = [a for a in sys.argv[1:] if a not in ("--dry-run", "--any-source", "--demote")]
+    args = [a for a in sys.argv[1:] if a not in ("--dry-run", "--any-source", "--demote", "--kept-only")]
+    kept_only = "--kept-only" in sys.argv
     dry = "--dry-run" in sys.argv
     any_source, do_demote = "--any-source" in sys.argv, "--demote" in sys.argv
     if args == ["--approved"]:
@@ -141,7 +159,7 @@ def main() -> None:
     total = 0
     for cid in ids:
         f = misses.bank_file(cid)
-        n, notes = demote(f, dry) if do_demote else promote(f, dry, any_source)
+        n, notes = demote(f, dry) if do_demote else promote(f, dry, any_source, kept_only)
         if n and not dry:  # the bank changed outside the pipeline: its checks from recall on must rerun
             run = pipeline.Run(cid)
             run.reset_from("recall")

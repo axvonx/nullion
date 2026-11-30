@@ -117,15 +117,35 @@ def draft_scope(prompt: str, cid: str) -> str | None:
     if scope.exists():
         return None
     example = (REPO / "scripts" / "bank" / "scopes" / "unix-daemon.md").read_text()
+    # An existing category is anchored to what it already is: its Accepts line and its confirmed answers. Unanchored,
+    # with only the prompt and a sub-kind quota, the compiler draft (2026-11-29) padded the edges with a neighbouring
+    # kind (parser generators, "compiler-compilers"), and every later stage obeyed it.
+    bank = next((p for p in (REPO / "bank").glob(f"*/{cid}.md") if p.parent.name != "reports"), None)
+    anchor, kinds = "", "5-10 lines"
+    if bank:
+        b = pipeline.parse_bank(bank)
+        confirmed = [a["name"] for h, lst in b["tiers"].items() for a in lst if not a["auto"]]
+        tiered = [a["name"] for lst in b["tiers"].values() for a in lst]
+        sample = (confirmed or tiered)[:80]
+        if b["accepts"] or sample:
+            anchor = f"""
+THIS CATEGORY ALREADY EXISTS. Its scope must describe what it already is, never widen it:
+- its players' rule (Accepts line): {b['accepts'] or '(none)'}
+- answers it already has{' (owner-confirmed)' if confirmed else ''}: {'; '.join(sample)}
+Every sub-kind must be one these answers already belong to, or one the Accepts line names outright. Never add a
+neighbouring kind of tool that makes, runs, analyses or edits the thing (for a compiler: no parser generators, linkers,
+assemblers, interpreters or build systems unless the Accepts line names them); put such neighbours under ## Out.
+"""
+            kinds = "as many lines as the category really has, often 3-8; never pad to a number"
     ask = f"""You write scope specs for nullion, a computing-trivia game: a prompt like "{prompt}" accepts every named
 instance or kind that experts name in a real codebase, its docs or a paper (designs, systems, named primitives;
 never API calls, config symbols or one-off instances). A scope spec fixes what the prompt means BEFORE answers are
 harvested, so sources are chosen to cover all of it and every judge rules the same way. Here is one (another prompt):
 
 {example}
-
+{anchor}
 Write the scope spec for "{prompt}" in exactly that format: the `# Scope:` line; `id: {cid} · by: claude (draft: the
-owner may veto any line)`; one paragraph; `## Sub-kinds` (5-10 lines `- <name>: <what, with real examples>`); `## In`;
+owner may veto any line)`; one paragraph; `## Sub-kinds` ({kinds}, `- <name>: <what, with real examples>`); `## In`;
 `## Out` (the near misses a judge would otherwise argue about); `## Examples` with lines for off-by-one, npe, leak,
 race, heisenbug (real names, shallowest first). Then, on a last line starting `ACCEPTS: `, one plain sentence for
 players saying what counts. Reply with only the spec and that line."""
