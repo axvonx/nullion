@@ -38,7 +38,8 @@ beforeAll(() => {
       set: () => true,
     },
   );
-  HTMLCanvasElement.prototype.getContext = (() => ctx) as never;
+  // happy-dom has no WebGL either: say so, so the finale takes its no-WebGL path like a real browser without it.
+  HTMLCanvasElement.prototype.getContext = ((kind: string) => (kind === '2d' ? ctx : null)) as never;
   HTMLCanvasElement.prototype.toDataURL = () => 'data:,';
 });
 

@@ -17,6 +17,11 @@
   image-rendering: pixelated;
 }
 
+/* The HUD sits at z-index 1; lift it over the opaque pull canvas so its fall into the hole is visible. */
+#app.in-singularity :is(.bar, .layer-stack, .console, .reveal, .notice, .te-nav) {
+  z-index: 44;
+}
+
 /* During Act 4 (victory card up), keep the card narrow so the replay wall & bouncing props frame it,
    popping in with underdamped spring physics (stiffness ≈ 460, damping ≈ 14, ζ ≈ 0.32) + squash-and-stretch wobble. */
 #app.in-singularity .console.has-result {

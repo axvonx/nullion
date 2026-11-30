@@ -9,6 +9,7 @@ import type { Band } from './art-common';
 import { drawEntity, setPaint } from './v4/kit';
 import { V4_LIBRARIES } from './v4/libraries';
 import { drawSetpiece } from './v4/setpieces';
+import { LANDAUER_DROP, LENS_PHASES, LensWarpGL, lensFrame, type LensGeom, type StackTexture } from './singularity-lens';
 import './singularity.css';
 
 /**
@@ -16,6 +17,16 @@ import './singularity.css';
  * (`landauer.ts`: `base + 56` = `bandTop + 386` ≈ `worldY(2500, 'endless') + 374`, at 6 px/frame).
  */
 export const ENDLESS_SINGULARITY_DEPTH = ENDLESS_MAX_DEPTH + 62;
+
+/** The lens look's state for one run: the scene-px geometry, where the scene sits on screen, and its renderers. */
+interface LensRun {
+  geom: LensGeom;
+  /** The scene canvas's CSS rect, to map scene px to CSS px. */
+  rect: { left: number; top: number; width: number; height: number };
+  gl: LensWarpGL | null;
+  /** Copy of the live screen for the no-WebGL fallback. */
+  snap: HTMLCanvasElement;
+}
 
 /** One answered (or timed-out) round to replay in the tilted background columns. */
 export interface SingularityClip {
@@ -172,6 +183,67 @@ function renderLayerBackdrop(ctx: CanvasRenderingContext2D, id: LayerId, top: nu
   ctx.restore();
 }
 
+/** One stack band: the layer's background + setpiece, its first anchor, and a few of its near props. */
+function drawStackBand(
+  ctx: CanvasRenderingContext2D,
+  id: LayerId,
+  i: number,
+  top: number,
+  bandH: number,
+  w: number,
+  totalH: number,
+  rng: () => number,
+) {
+  renderLayerBackdrop(ctx, id, top, bandH, w, totalH);
+  const lib = V4_LIBRARIES[id];
+  const palMode = look('palette') === 'per-layer' ? LAYER_ART[id].palette : 'full';
+  setPaint(palMode, undefined);
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(0, top, w, bandH);
+  ctx.clip();
+  if (lib?.anchors?.length) {
+    const anc = lib.anchors[0]!;
+    const [aw, ah] = anc.sizes[0]!;
+    const ax = Math.round(w * (i % 2 === 0 ? 0.14 : 0.72) - aw * 0.5);
+    const ay = Math.round(top + Math.max(2, (bandH - ah) * 0.5));
+    drawEntity(ctx, anc, 0, 1, ax, ay, false, 0);
+  }
+  if (lib?.near?.length) {
+    for (let k = 0; k < 3; k++) {
+      const def = lib.near[Math.floor(rng() * lib.near.length)]!;
+      const v = k % def.sizes.length;
+      const [pw, ph] = def.sizes[v]!;
+      const px = Math.round(10 + rng() * Math.max(8, w - pw - 20));
+      const py = Math.round(top + 4 + rng() * Math.max(4, bandH - ph - 8));
+      drawEntity(ctx, def, v, 1, px, py, rng() < 0.5, 0);
+    }
+  }
+  ctx.restore();
+}
+
+/**
+ * The lens look's stack texture: every layer above Landauer as one band, top-down, in a 512-wide power-of-two canvas
+ * so WebGL can mipmap it (the zoomed-out view shrinks each band ~20×; without mips it shimmers into rainbow noise).
+ */
+function bakeStackTexture(): StackTexture {
+  const upper = ENDLESS_LAYERS.slice(0, -1);
+  const w = 512;
+  const texH = 4096;
+  const bandTex = Math.min(128, Math.floor(texH / upper.length));
+  const c = document.createElement('canvas');
+  c.width = w;
+  c.height = texH;
+  const ctx = c.getContext('2d');
+  if (!ctx) throw new Error('singularity: no 2D context for the stack texture');
+  ctx.imageSmoothingEnabled = false;
+  ctx.fillStyle = '#000000';
+  ctx.fillRect(0, 0, w, texH);
+  const rng = mulberry32(0x57a0c41 ^ upper.length);
+  for (let i = 0; i < upper.length; i++) drawStackBand(ctx, upper[i]!.id, i, i * bandTex, bandTex, w, texH, rng);
+  return { canvas: c, bands: upper.length, bandTex };
+}
+
 /**
  * Build a lower-fidelity tall strip of the entire traversed Endless stack (`internet` → `landauer`)
  * stitched above a snapshot of the live screen (`canvas.scene`) so Act 1 can spaghettify & pull the
@@ -200,34 +272,7 @@ function bakeTraversedStackStrip(sceneCanvas: HTMLCanvasElement | null, vw: numb
   // Render every traversed layer's background + setpiece + a light scatter of its props/anchors top-down.
   const rng = mulberry32(0x57a0c41 ^ upperLayers.length);
   for (let i = 0; i < upperLayers.length; i++) {
-    const id = upperLayers[i]!.id;
-    const top = i * bandH;
-    renderLayerBackdrop(ctx, id, top, bandH, stripW, totalH);
-    const lib = V4_LIBRARIES[id];
-    const palMode = look('palette') === 'per-layer' ? LAYER_ART[id].palette : 'full';
-    setPaint(palMode, undefined);
-    ctx.save();
-    ctx.beginPath();
-    ctx.rect(0, top, stripW, bandH);
-    ctx.clip();
-    if (lib?.anchors?.length) {
-      const anc = lib.anchors[0]!;
-      const [aw, ah] = anc.sizes[0]!;
-      const ax = Math.round(stripW * (i % 2 === 0 ? 0.14 : 0.72) - aw * 0.5);
-      const ay = Math.round(top + Math.max(2, (bandH - ah) * 0.5));
-      drawEntity(ctx, anc, 0, 1, ax, ay, false, 0);
-    }
-    if (lib?.near?.length) {
-      for (let k = 0; k < 3; k++) {
-        const def = lib.near[Math.floor(rng() * lib.near.length)]!;
-        const v = k % def.sizes.length;
-        const [pw, ph] = def.sizes[v]!;
-        const px = Math.round(10 + rng() * Math.max(8, stripW - pw - 20));
-        const py = Math.round(top + 4 + rng() * Math.max(4, bandH - ph - 8));
-        drawEntity(ctx, def, v, 1, px, py, rng() < 0.5, 0);
-      }
-    }
-    ctx.restore();
+    drawStackBand(ctx, upperLayers[i]!.id, i, i * bandH, bandH, stripW, totalH, rng);
   }
 
   // Stitch the live screen snapshot at the bottom (Landauer Limit live view).
@@ -516,6 +561,7 @@ export class SingularityFinale {
   private fgCtx: CanvasRenderingContext2D | null = null;
   private stackStrip: HTMLCanvasElement | null = null;
   private warpGL: SingularityWarpGL | null = null;
+  private lens: LensRun | null = null;
   private layerThumbs = new Map<LayerId, HTMLCanvasElement>();
   private raf = 0;
   private active = false;
@@ -577,7 +623,11 @@ export class SingularityFinale {
 
     // Snapshot the live scene + bake lower-fidelity traversed stack strip BEFORE hiding canvas.scene.
     const sceneCanvas = this.root.querySelector<HTMLCanvasElement>('canvas.scene');
-    this.stackStrip = this.reduced ? null : bakeTraversedStackStrip(sceneCanvas, this.vw, this.vh);
+    if (!this.reduced && sceneCanvas && sceneCanvas.width > 0 && look('singularity') === 'lens') {
+      this.lens = this.startLens(sceneCanvas);
+    } else {
+      this.stackStrip = this.reduced ? null : bakeTraversedStackStrip(sceneCanvas, this.vw, this.vh);
+    }
     if (this.stackStrip) {
       const aspect = Math.max(0.45, Math.min(1.9, this.vh / Math.max(1, this.vw)));
       const screenSrcH = Math.max(180, Math.min(720, Math.round(this.stackStrip.width * aspect)));
@@ -854,7 +904,34 @@ export class SingularityFinale {
     this.stepAndRenderProps(fg, dt, emergeP);
   }
 
+  /** Lens look: snapshot the scene at its own pixel grid, locate the hole on it, bake the stack, build the renderer. */
+  private startLens(sceneCanvas: HTMLCanvasElement): LensRun {
+    const sw = sceneCanvas.width;
+    const sh = sceneCanvas.height;
+    const r = sceneCanvas.getBoundingClientRect();
+    const rect = { left: toCss(r.left), top: toCss(r.top), width: toCss(r.width), height: toCss(r.height) };
+    const snap = document.createElement('canvas');
+    snap.width = sw;
+    snap.height = sh;
+    const sctx = snap.getContext('2d');
+    if (!sctx) throw new Error('singularity: no 2D context for the scene snapshot');
+    sctx.drawImage(sceneCanvas, 0, 0);
+    const o = this.opts?.origin?.() ?? { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
+    const geomBase = {
+      sw,
+      sh,
+      hx: rect.width > 0 ? ((o.x - rect.left) / rect.width) * sw : sw / 2,
+      hy: rect.height > 0 ? ((o.y - rect.top) / rect.height) * sh : sh / 2,
+      bandW: LANDAUER_DROP,
+    };
+    const stack = bakeStackTexture();
+    const geom: LensGeom = { ...geomBase, bands: stack.bands };
+    return { geom, rect, gl: LensWarpGL.create(snap, stack, geom), snap };
+  }
+
   private releaseAct1Resources() {
+    this.lens?.gl?.dispose();
+    this.lens = null;
     this.warpGL?.dispose();
     this.warpGL = null;
     if (this.stackStrip) {
@@ -878,6 +955,10 @@ export class SingularityFinale {
    * - Smoothly fades outer screen edges into pure black until the whole screen collapses into `#000000`.
    */
   private renderPull(ctx: CanvasRenderingContext2D, p: number) {
+    if (this.lens) {
+      this.renderLensPull(ctx, p, this.lens);
+      return;
+    }
     const { x: cx, y: cy } = this.originPoint();
     // Stage A (0..0.34): widen & pull full stack into view.
     // Stage B1 (0.34..0.93, ~3.07s): drastically exaggerated anchored-edge stretching.
@@ -947,6 +1028,68 @@ export class SingularityFinale {
       const tail = (p - 0.93) / 0.07;
       ctx.fillStyle = `rgba(0, 0, 0, ${clamp(tail, 0, 1).toFixed(3)})`;
       ctx.fillRect(0, 0, this.vw, this.vh);
+    }
+  }
+
+  /**
+   * Act 1, lens look: zoom out to the whole stack, then the point gains mass and swallows it (see `singularity-lens.ts`).
+   * HUD panels fall in one by one, nearest first, accelerating, stretched along the line to the hole, and redden as they go.
+   */
+  private renderLensPull(ctx: CanvasRenderingContext2D, p: number, lens: LensRun) {
+    const f = lensFrame(p, lens.geom);
+    const { geom, rect } = lens;
+    const px = rect.width / geom.sw;
+    ctx.fillStyle = '#000000';
+    ctx.fillRect(0, 0, this.vw, this.vh);
+    ctx.save();
+    ctx.imageSmoothingEnabled = false;
+    if (lens.gl) {
+      lens.gl.render(f);
+      ctx.drawImage(lens.gl.canvas, rect.left, rect.top, rect.width, rect.height);
+    } else {
+      // No WebGL: the snapshot shrinks toward the hole and the shadow grows over it.
+      const k = 1 / f.scale;
+      const x = rect.left + (f.holeX - geom.hx * k) * px;
+      const y = rect.top + (f.holeY - geom.hy * k) * px;
+      ctx.drawImage(lens.snap, x, y, rect.width * k, rect.height * k);
+      if (f.shadowR > 0) {
+        ctx.fillStyle = '#000000';
+        ctx.beginPath();
+        ctx.arc(rect.left + f.holeX * px, rect.top + f.holeY * px, f.shadowR * px, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+    ctx.restore();
+
+    // HUD infall. Each panel starts falling during the mass phase (nearest first) and crosses the horizon by p = 1.
+    const hx = rect.left + f.holeX * px;
+    const hy = rect.top + f.holeY * px;
+    const { zoomEnd } = LENS_PHASES;
+    const far = Math.hypot(this.vw, this.vh);
+    for (const s of this.savedStyles) {
+      if (s.el.tagName === 'CANVAS') continue;
+      const dx = hx - s.cx;
+      const dy = hy - s.cy;
+      const dist = Math.hypot(dx, dy);
+      const start = zoomEnd + 0.12 + 0.3 * clamp(dist / far, 0, 1);
+      const u = clamp((p - start) / (0.97 - start), 0, 1);
+      const fallen = u * u * u;
+      // Frame dragging: the path curls around the hole as it closes in.
+      const curl = 0.9 * fallen;
+      const ox = -dx * (1 - fallen);
+      const oy = -dy * (1 - fallen);
+      const rx = Math.cos(curl) * ox - Math.sin(curl) * oy;
+      const ry = Math.sin(curl) * ox + Math.cos(curl) * oy;
+      const tx = hx + rx - s.cx;
+      const ty = hy + ry - s.cy;
+      const deg = (Math.atan2(ry, rx) * 180) / Math.PI;
+      const stretch = 1 + 2.2 * u * u;
+      const shrink = 1 - fallen;
+      const warp = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) rotate(${deg.toFixed(1)}deg) scale(${(stretch * shrink).toFixed(3)}, ${(shrink / stretch).toFixed(3)}) rotate(${(-deg).toFixed(1)}deg)`;
+      s.el.style.transform = s.baseTransform ? `${warp} ${s.baseTransform}` : warp;
+      s.el.style.opacity = String(clamp(1 - Math.pow(u, 4), 0, 1));
+      // Redshift on the way down: dimmer and warmer, like the light at the shadow's edge.
+      s.el.style.filter = u > 0 ? `brightness(${(1 - 0.55 * u).toFixed(2)}) sepia(${(0.8 * u).toFixed(2)}) saturate(${(1 + 2 * u).toFixed(2)})` : '';
     }
   }
 
