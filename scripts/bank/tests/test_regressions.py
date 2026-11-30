@@ -1,0 +1,270 @@
+"""Regression tests for pipeline fixes (2026-11-30). Each test names the bug it pins; a fix that stops working fails here.
+
+Hermetic: no network, no LLM, no corpora. Modules are loaded from their files; tests that touch the bank or run
+state point the module's path globals at a temporary directory. Run: python3 -I -m unittest discover -s scripts/bank/tests
+(npm test runs it through src/pipeline-scripts.test.ts).
+"""
+import importlib.util
+import json
+import pathlib
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+ROOT = pathlib.Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "scripts" / "bank"))
+import pipeline as P  # noqa: E402  # pyright: ignore[reportMissingImports]
+
+
+def load(name: str, rel: str):
+    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
+    mod = importlib.util.module_from_spec(spec)  # pyright: ignore[reportArgumentType]
+    spec.loader.exec_module(mod)  # pyright: ignore[reportOptionalMemberAccess]
+    return mod
+
+
+MM = load("merge_mined", "scripts/merge-mined.py")
+HV = load("harvest", "scripts/harvest.py")
+PI = load("promote_inbox", "scripts/bank/promote-inbox.py")
+TR = load("inbox_triage", "scripts/bank/inbox-triage.py")
+RS = load("resource", "scripts/bank/resource.py")
+
+BANK = """# Name a test thing
+id: {cid} · domain: test · status: approved
+> Anything.
+
+## Off-by-one
+- Alpha | alpha-alias
+- Swift (auto)
+
+## Heisenbug
+- Echo-ish (auto)
+  note: a note line stays with its entry
+
+## Inbox
+- Zeta (suggested: race)
+"""
+
+
+class Sandbox:
+    """A temporary repo: bank/test/<cid>.md, bank/links, bank/search, and run/plan/mined dirs the modules point at."""
+
+    def __init__(self, cid: str = "thing"):
+        self.cid = cid
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = pathlib.Path(self.tmp.name)
+        (self.root / "bank" / "test").mkdir(parents=True)
+        (self.root / "bank" / "links").mkdir()
+        (self.root / "bank" / "search").mkdir()
+        self.bank = self.root / "bank" / "test" / f"{cid}.md"
+        self.bank.write_text(BANK.format(cid=cid))
+        for d in ("runs", "plans", "mined", "scopes"):
+            (self.root / d).mkdir()
+        (self.root / "scripts").symlink_to(ROOT / "scripts")  # check_plan loads harvest.py from REPO/scripts
+        self.patches = [mock.patch.object(P, "REPO", self.root), mock.patch.object(P, "RUNS", self.root / "runs"),
+                        mock.patch.object(P, "PLANS", self.root / "plans"), mock.patch.object(P, "MINED", self.root / "mined"),
+                        mock.patch.object(P, "SCOPES", self.root / "scopes"), mock.patch.object(RS, "REPO", self.root),
+                        mock.patch.object(RS, "bank_index", lambda: None), mock.patch.object(P, "git_commit", lambda: "test")]
+
+    def __enter__(self):
+        for p in self.patches:
+            p.start()
+        return self
+
+    def __exit__(self, *exc):
+        for p in self.patches:
+            p.stop()
+        self.tmp.cleanup()
+
+
+def candidates(*cands: dict) -> dict:
+    return {"x": [{"aliases": [], "judge": "heisenbug", **c} for c in cands]}
+
+
+class MergeTitles(unittest.TestCase):
+    """Wikipedia titles: bare name + title alias; clashes to the Inbox; dates/acronyms/real brackets untouched."""
+
+    def merge(self, cands: list[dict], bank_text: str = BANK.format(cid="x")) -> list[dict]:
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            (root / "bank" / "test").mkdir(parents=True)
+            (root / "bank" / "test" / "x.md").write_text(bank_text)
+            (root / "b-candidates.json").write_text(json.dumps({"x": [{"aliases": [], "judge": "heisenbug", **c} for c in cands]}))
+            (root / "b-aliases.json").write_text("{}")
+            out = root / "out.json"
+            with mock.patch.object(MM, "REPO", root), mock.patch.object(sys, "argv", ["merge-mined", "x", str(out), str(root / "b")]), \
+                    mock.patch("builtins.print"):
+                MM.main()
+            return json.loads(out.read_text())["x"]
+
+    def test_paren_shapes(self):
+        yes = ["Janus (concurrent constraint programming language)", "Fish (Unix shell)", "LETA (AI assistant)"]
+        no = ["Cloudflare outage (2019)", "Mac Pro (Late 2013)", "Xerox Network Systems (XNS)", "CLP(R)", "AC^0[m]",
+              "Foo (1990s)", "Bar (C++)", "E (1970s text editor)"]
+        for n in yes:
+            self.assertTrue(MM.PAREN.match(n), n)
+        for n in no:
+            self.assertFalse(MM.PAREN.match(n), n)
+
+    def test_expansion_alias(self):
+        self.assertEqual(MM.expansion(MM.PAREN.match("CTF2 (Common Trace Format Two)")), [])
+        self.assertEqual(MM.expansion(MM.PAREN.match("CTF (Common Trace Format)")), ["Common Trace Format"])
+        m = MM.PAREN.match("Hrf (heterogeneous-race-free)")
+        self.assertEqual(MM.expansion(m), ["heterogeneous-race-free"])
+
+    def test_bare_name_with_title_alias(self):
+        got = self.merge([{"name": "Zzyzx (test language)"}])
+        self.assertEqual(got[0]["name"], "Zzyzx")
+        self.assertIn("Zzyzx (test language)", got[0]["aliases"])
+        self.assertNotIn("confidence", got[0])
+
+    def test_bare_name_taken_by_existing_answer(self):  # Swift is tiered: "Swift (parallel …)" is another thing
+        got = self.merge([{"name": "Swift (parallel scripting language)"}])
+        self.assertEqual(got[0]["name"], "Swift (parallel scripting language)")
+        self.assertEqual(got[0]["confidence"], "low")
+
+    def test_two_titles_share_a_bare_name(self):  # the two Janus languages
+        got = self.merge([{"name": "Qwop (one)"}, {"name": "Qwop (two)"}])
+        self.assertEqual(sorted(c["name"] for c in got), ["Qwop (one)", "Qwop (two)"])
+        self.assertTrue(all(c.get("confidence") == "low" for c in got))
+
+    def test_title_and_its_own_bare_form_are_one_thing(self):  # Echo: one batch named it bare, one by title
+        got = self.merge([{"name": "Ecco (communications protocol)"}, {"name": "Ecco", "aliases": ["Ecco (communications protocol)"]}])
+        self.assertEqual(len(got), 1)
+        self.assertEqual(got[0]["name"], "Ecco")
+        self.assertNotIn("confidence", got[0])
+
+    def test_dated_title_holds_its_bare_name(self):  # E (1970s text editor) vs E (PC DOS)
+        bank = BANK.format(cid="x").replace("- Alpha | alpha-alias", "- Alpha | alpha-alias\n- E (1970s text editor)")
+        got = self.merge([{"name": "E (PC DOS)"}], bank)
+        self.assertEqual(got[0]["name"], "E (PC DOS)")
+        self.assertEqual(got[0]["confidence"], "low")
+
+
+class PromoteSkipsTitles(unittest.TestCase):
+    def test_titled_inbox_line_is_not_promoted(self):  # the Inbox step had moved "Echo (…)" back into the tiers
+        self.assertTrue(PI.TITLED.match("Echo (communications protocol)"))
+        self.assertFalse(PI.TITLED.match("Cloudflare outage (2019)"))
+
+
+class HarvestCleaning(unittest.TestCase):
+    def test_footnote_markers(self):
+        for raw, clean in [("MAXQ [ 110 ]", "MAXQ"), ("Otterkit [ 69 ] [ 70 ]", "Otterkit"),
+                           ("SSL Secure Socket Tunneling [ citation needed ]", "SSL Secure Socket Tunneling"),
+                           ("AC^0[m]", "AC^0[m]"), ("C [ note 3 ]", "C"), ("Array[5]", "Array[5]"),
+                           ("ACC^0[6]", "ACC^0[6]"), ("X [12]", "X")]:
+            self.assertEqual(HV.CITATION.sub("", raw), clean, raw)
+
+    def test_listing_exclude(self):
+        files = "argdist.py\nargdist_example.txt\nbiolatency.py\nbiolatency_example.txt\n"
+        with mock.patch.object(HV, "run", return_value=files):
+            names = HV.listing({"repo": "iovisor/bcc", "path": "tools", "type": "file", "exclude": "_example$"})
+        self.assertEqual(names, ["argdist", "biolatency"])
+
+    def test_listing_exclude_that_matches_nothing_fails(self):  # a stale pattern must not pass silently
+        with mock.patch.object(HV, "run", return_value="a.py\nb.py\n"), self.assertRaises(RuntimeError):
+            HV.listing({"repo": "r/r", "path": "p", "type": "file", "exclude": "_example$"})
+
+
+class MemoryShape(unittest.TestCase):
+    def test_top_level_sources_rejected(self):  # were silently dropped: "no source verified" with nothing listed
+        d = {"subkinds": [{"name": "a", "answers": [{"name": "x", "depth": P.DEPTHS[0]}]}], "sources": [{"kind": "wiki"}]}
+        with self.assertRaisesRegex(ValueError, "belongs inside each sub-kind"):
+            P.check_memory(d, None, False)
+
+    def test_no_sub_kind_source_rejected(self):
+        d = {"subkinds": [{"name": "a", "answers": [{"name": "x", "depth": P.DEPTHS[0]}], "sources": []}]}
+        with self.assertRaisesRegex(ValueError, "no sub-kind names a source"):
+            P.check_memory(d, None, False)
+
+
+class PlanGaps(unittest.TestCase):
+    SCOPE = "# Scope: x\n\n## Sub-kinds\n- covered: a, b\n- uncovered: c, d\n\n## In\n- x\n"
+
+    def plan(self, root: pathlib.Path) -> dict:
+        (root / "corp" / "refs").mkdir(parents=True)
+        (root / "corp" / "refs" / "list.txt").write_text("a\n")
+        return {"extract": [{"tree": "refs", "file": "list.txt", "regex": "^(.+)$"}], "covers": {"covered": ["refs/list.txt"]}}
+
+    def test_resource_reports_gaps_full_pipeline_fails(self):
+        with Sandbox("x") as sb, mock.patch.object(P, "scope_text", lambda cid: self.SCOPE), \
+                mock.patch.object(P, "CORPORA", sb.root / "corp"):
+            plan, run = self.plan(sb.root), P.Run("x")
+            with self.assertRaisesRegex(ValueError, "covers names no source"):
+                P.check_plan(plan, run)
+            gaps: list[str] = []
+            P.check_plan(plan, run, gaps=gaps)
+            self.assertEqual(gaps, ["uncovered"])
+
+    def test_listing_exclude_must_be_a_regex(self):
+        with Sandbox("x") as sb, mock.patch.object(P, "scope_text", lambda cid: None):
+            bad = {"listings": [{"repo": "r/r", "path": "p", "type": "file", "exclude": "("}]}
+            with self.assertRaisesRegex(ValueError, "not a regex"):
+                P.check_plan(bad, P.Run("x"))
+            del sb
+
+
+class ResourceRestore(unittest.TestCase):
+    def test_restore_puts_back_links_and_search(self):  # a failed gate left them keyed to rejected answers
+        with Sandbox() as sb:
+            links, search = sb.root / "bank/links/thing.json", sb.root / "bank/search/thing.json"
+            links.write_text(json.dumps({"prompt": "u", "answers": {"Alpha": "https://a"}}))
+            search.write_text(json.dumps({"Alpha": "alpha q"}))
+            r = RS.Resource("thing")
+            r.baseline()
+            sb.bank.write_text(sb.bank.read_text().replace("- Swift (auto)", "- Swift (auto)\n- Junk (auto)"))
+            links.write_text(json.dumps({"prompt": "u", "answers": {"Alpha": "https://a", "Junk": "https://j"}}))
+            search.write_text(json.dumps({"Alpha": "alpha q", "Junk": "junk q"}))
+            r.restore()
+            self.assertNotIn("Junk", sb.bank.read_text())
+            self.assertEqual(json.loads(links.read_text())["answers"], {"Alpha": "https://a"})
+            self.assertEqual(json.loads(search.read_text()), {"Alpha": "alpha q"})
+
+    def test_restore_without_snapshot_fails(self):
+        with Sandbox() as sb:
+            (sb.root / "bank/search/thing.json").write_text("{}")
+            r = RS.Resource("thing")
+            (sb.root / "runs" / "thing").mkdir(parents=True)
+            (sb.root / "runs" / "thing" / "resource-before.md").write_text(sb.bank.read_text())
+            with self.assertRaises(RS.ResourceError):
+                r.restore()
+
+
+class ResourceUnharvested(unittest.TestCase):
+    def test_hand_added_plan_source_counts_as_new(self):  # hand-added sources were never harvested
+        with Sandbox() as sb:
+            (sb.root / "plans" / "thing.json").write_text(json.dumps(
+                {"wiki": ["Category:Old", "Category:New"], "listings": [{"repo": "o/r", "path": "p", "type": "file"}]}))
+            (sb.root / "mined" / "thing").mkdir()
+            (sb.root / "mined" / "thing" / "batch-00.txt").write_text(
+                "## source: Wikipedia Category:Old (article titles)\nx\n## source: o/r/p (file names)\ny\n")
+            self.assertEqual(RS.Resource("thing").unharvested(), ["Category:New"])
+
+    def test_never_harvested_category_defers_to_memory(self):
+        with Sandbox() as sb:
+            (sb.root / "plans" / "thing.json").write_text(json.dumps({"wiki": ["Category:New"]}))
+            self.assertEqual(RS.Resource("thing").unharvested(), [])
+
+
+class TriageTiers(unittest.TestCase):
+    def test_into_existing_tier_after_notes(self):
+        out = BANK.format(cid="x").split("\n")
+        TR.into_tier(out, "Heisenbug", ["- New (auto)"])
+        text = "\n".join(out)
+        self.assertIn("  note: a note line stays with its entry\n- New (auto)\n\n## Inbox", text)
+
+    def test_missing_tier_section_is_created_in_order(self):  # stopped the whole run before
+        out = BANK.format(cid="x").split("\n")
+        TR.into_tier(out, "Race condition", ["- New (auto)"])
+        heads = [l for l in out if l.startswith("## ")]
+        self.assertEqual(heads, ["## Off-by-one", "## Race condition", "## Heisenbug", "## Inbox"])
+        self.assertEqual(out[out.index("## Race condition") + 1], "- New (auto)")
+
+    def test_category_failure_is_not_system_exit(self):  # SystemExit ended every category's run silently
+        self.assertTrue(issubclass(TR.TriageError, Exception))
+        self.assertFalse(issubclass(TR.TriageError, SystemExit))
+
+
+if __name__ == "__main__":
+    unittest.main()

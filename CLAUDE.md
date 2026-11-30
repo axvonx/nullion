@@ -15,7 +15,7 @@ The owner's open review queue (content approvals, naming, writing, feel checks) 
 ## Commands
 
 - `npm run dev`: dev server with the 🐞 debug inspector (`src/debug/`, see `docs/debug.md`): ` opens it, / searches every control; tabs Now (changes from defaults, pins) · Run · World · Looks · Events (the demos) · Quips · Data. Every control is declared once in `entries.ts`.
-- `npm test`: vitest. Covers core rules, matching, data integrity, obvious-answer checks, the game loop, Field Manual registry/store (`src/game/manual.test.ts`), v4 placement (`V4_SWEEP=1` for a 200-seed sweep), reaction timelines (`src/render/reaction-fx.test.ts`), reveal layout overlaps (`src/ui/reveal-layout.test.ts`), RHS layer stack (`src/ui/layer-stack.test.ts`), and the HUD flow in happy-dom (`src/ui/hud.test.ts`).
+- `npm test`: vitest. Covers core rules, matching, data integrity, obvious-answer checks, the game loop, Field Manual registry/store (`src/game/manual.test.ts`), v4 placement (`V4_SWEEP=1` for a 200-seed sweep), reaction timelines (`src/render/reaction-fx.test.ts`), reveal layout overlaps (`src/ui/reveal-layout.test.ts`), RHS layer stack (`src/ui/layer-stack.test.ts`), the HUD flow in happy-dom (`src/ui/hud.test.ts`), and the content pipeline's regression tests (`scripts/bank/tests`, stdlib unittest, run by `src/pipeline-scripts.test.ts`: a pipeline fix gets a test there).
 - `npm run typecheck`
 - `npm run build`: production build into `dist/`. The debug menu is stripped out.
 - `npm run build:debug`: same, with the debug menu, into `dist-debug/`.

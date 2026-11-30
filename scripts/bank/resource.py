@@ -132,6 +132,7 @@ class Resource:
         b = P.parse_bank(self.run.bank)
         if b["status"] == "retired":
             raise ResourceError(f"{self.cid} is retired")
+        self.run.dir.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(self.run.bank, self.run.dir / "resource-before.md")
         for live, snap in self.keyed():
             if live.exists():

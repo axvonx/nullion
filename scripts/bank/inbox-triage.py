@@ -54,6 +54,19 @@ def inbox(path: pathlib.Path) -> list[dict]:
     return out
 
 
+def into_tier(out: list[str], head: str, new: list[str]) -> None:
+    """Insert lines after the last line of the `## head` tier section (its notes included). An empty tier has no
+    section yet: it is added before the next tier in TIER_HEADINGS order (or the Inbox, or the end)."""
+    if f"## {head}" not in out:
+        later = P.TIER_HEADINGS[P.TIER_HEADINGS.index(head) + 1:] + ["Inbox"]
+        nxt_h = next((out.index(f"## {h}") for h in later if f"## {h}" in out), len(out))
+        out[nxt_h:nxt_h] = [f"## {head}", ""]
+    at = out.index(f"## {head}")
+    nxt = next((j for j in range(at + 1, len(out)) if out[j].startswith("## ")), len(out))
+    last = max([j for j in range(at, nxt) if out[j].strip()], default=at)
+    out[last + 1:last + 1] = new
+
+
 def judge(run: P.Run, b: dict, rows: list[dict]) -> dict[int, dict]:
     ev = P.precision_evidence(run, [{"name": r["names"][0], "aliases": r["names"][1:], "tier": r["tier"]} for r in rows])
     listing = "\n".join(f"{k}. {r['names'][0]}" + (f" (aliases: {', '.join(r['names'][1:])})" if r["names"][1:] else "")
@@ -191,17 +204,9 @@ def triage(cid: str, dry: bool) -> str:
             aliased.append(f"{r['names'][0]} -> {verdicts[r['i']]['of']}")
             drop.add(r["i"])
         out = [l for i, l in enumerate(lines) if i not in drop]
-        for head, new in moved.items():  # after the last line of the tier section (its notes included)
-            if not new:
-                continue
-            if f"## {head}" not in out:  # an empty tier has no section yet: add it before the next tier in order
-                later = P.TIER_HEADINGS[P.TIER_HEADINGS.index(head) + 1:] + ["Inbox"]
-                nxt_h = next((out.index(f"## {h}") for h in later if f"## {h}" in out), len(out))
-                out[nxt_h:nxt_h] = [f"## {head}", ""]
-            at = out.index(f"## {head}")
-            nxt = next((j for j in range(at + 1, len(out)) if out[j].startswith("## ")), len(out))
-            last = max([j for j in range(at, nxt) if out[j].strip()], default=at)
-            out[last + 1:last + 1] = new
+        for head, new in moved.items():
+            if new:
+                into_tier(out, head, new)
         text = "\n".join(out)
         run.bank.write_text(text.rstrip("\n") + "\n")
         if by["reject"]:

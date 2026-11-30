@@ -184,7 +184,9 @@ def listing(spec: dict) -> list[str]:
 
 REGISTRY_SUFFIXES = {".txt", ".dat", ".tsv", ".csv", ".list"}
 COMMENT = re.compile(r"^\s*(#|;|//|%|--)")
-CITATION = re.compile(r"(\s*\[\s*(\d+|note \d+|citation needed)\s*\])+$")  # a Wikipedia footnote marker: "MAXQ [ 110 ]"
+# A Wikipedia footnote marker as the list extracts render it, spaced: "MAXQ [ 110 ]", "X [12]". An unspaced bracket is
+# part of the name ("Array[5]", "ACC^0[6]") and stays.
+CITATION = re.compile(r"(\s+\[\s*(\d+|note \d+|citation needed)\s*\]|\[\s+(\d+|note \d+|citation needed)\s+\])+$")
 MIN_REGISTRY_MATCH = 0.95
 
 
