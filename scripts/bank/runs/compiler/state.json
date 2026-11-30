@@ -7,36 +7,6 @@
    "seconds": 9,
    "finished": "2026-11-27T18:44:13+00:00"
   },
-  "harvest": {
-   "status": "done",
-   "started": "2026-11-27T18:44:13+00:00",
-   "seconds": 4,
-   "finished": "2026-11-27T18:44:17+00:00"
-  },
-  "filter": {
-   "status": "done",
-   "started": "2026-11-27T18:45:54+00:00",
-   "seconds": 45,
-   "finished": "2026-11-27T18:46:39+00:00"
-  },
-  "compare": {
-   "status": "done",
-   "started": "2026-11-27T18:46:39+00:00",
-   "seconds": 0,
-   "finished": "2026-11-27T18:46:39+00:00"
-  },
-  "escalate": {
-   "status": "done",
-   "started": "2026-11-27T18:46:39+00:00",
-   "seconds": 28,
-   "finished": "2026-11-27T18:47:06+00:00"
-  },
-  "merge": {
-   "status": "done",
-   "started": "2026-11-27T18:47:52+00:00",
-   "seconds": 7,
-   "finished": "2026-11-27T18:48:00+00:00"
-  },
   "obvious": {
    "status": "done",
    "started": "2026-11-27T18:52:00+00:00",
@@ -49,69 +19,106 @@
    "seconds": 0,
    "finished": "2026-11-27T18:52:00+00:00"
   },
-  "links": {
+  "harvest": {
    "status": "done",
-   "started": "2026-11-27T18:52:00+00:00",
-   "seconds": 28,
-   "finished": "2026-11-27T18:52:27+00:00"
+   "started": "2026-11-30T05:39:24+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "724a876+dirty",
+   "finished": "2026-11-30T05:39:33+00:00"
   },
-  "precision": {
+  "filter": {
    "status": "done",
-   "started": "2026-11-27T18:52:27+00:00",
-   "seconds": 0,
-   "finished": "2026-11-27T18:52:28+00:00"
+   "started": "2026-11-30T05:39:33+00:00",
+   "seconds": 89,
+   "pipeline": 1,
+   "commit": "724a876+dirty",
+   "finished": "2026-11-30T05:41:02+00:00"
   },
-  "report": {
+  "compare": {
    "status": "done",
-   "started": "2026-11-27T18:52:28+00:00",
+   "started": "2026-11-30T05:41:02+00:00",
    "seconds": 0,
-   "finished": "2026-11-27T18:52:28+00:00"
+   "pipeline": 1,
+   "commit": "724a876+dirty",
+   "finished": "2026-11-30T05:41:02+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T05:41:02+00:00",
+   "seconds": 23,
+   "pipeline": 1,
+   "commit": "724a876+dirty",
+   "finished": "2026-11-30T05:41:25+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T05:41:25+00:00",
+   "seconds": 6,
+   "pipeline": 1,
+   "commit": "724a876+dirty",
+   "finished": "2026-11-30T05:41:31+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T05:41:31+00:00",
+   "seconds": 11,
+   "pipeline": 1,
+   "commit": "724a876+dirty",
+   "finished": "2026-11-30T05:41:42+00:00"
+  },
+  "recall": {
+   "status": "failed",
+   "started": "2026-11-30T05:42:23+00:00",
+   "seconds": 7,
+   "error": "GATE FAILED: head recall: 44/56 real probe answers playable (79%); 11 Inbox-only, 1 added to the Inbox; misses: Mercury, Gwydion Dylan, erlc, ecj, fsc, Koka, Plan 9's 8c, Zortech C++, MesCC, Digital Mars DMC, Pascal P-compiler, Clean (design/recall/compiler-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
  "gates": {
-  "obvious coverage": {
-   "stage": "obvious",
-   "level": "pass",
-   "detail": "32/32 obvious answers accepted"
-  },
   "duplicates": {
    "stage": "dupes",
    "level": "pass",
    "detail": "0 likely duplicate pairs"
   },
-  "link coverage": {
-   "stage": "links",
+  "filter kept": {
+   "stage": "filter",
    "level": "pass",
-   "detail": "59/66 answers have a verified link (89%); prompt link yes"
+   "detail": "pass A kept 84, pass B kept 88 of 1039 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "32/32 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "fail",
+   "detail": "44/56 real probe answers playable (79%); 11 Inbox-only, 1 added to the Inbox; misses: Mercury, Gwydion Dylan, erlc, ecj, fsc, Koka, Plan 9's 8c, Zortech C++, MesCC, Digital Mars DMC, Pascal P-compiler, Clean (design/recall/compiler-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   },
   "precision": {
    "stage": "precision",
    "level": "pass",
-   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+   "detail": "19/20 sampled answers are members (95%), 17/20 with acceptable tier"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/compiler.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
-  },
-  {
-   "stage": "merge",
-   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (mrustc; SBCL, GHC, CHICKEN): the owner vets them"
   }
  ],
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 178,
-  "summary": "compiler: 174 mined lines from 4 sources -> 1 batches in scripts/bank/mined/compiler"
+  "lines": 1039,
+  "summary": "compiler: 1033 mined lines from 6 sources -> 1 batches in scripts/bank/mined/compiler"
  },
  "filter": [
-  "batch-00.a: reused",
-  "batch-00.b: 30 kept"
+  "batch-00.a: 84 kept (101 batch lines already in the bank)",
+  "batch-00.b: 88 kept (101 batch lines already in the bank)"
  ],
- "compare": "compiler: 26 agreed, 29 disputed (53%) across 1 batches",
- "escalate": "29 disputes -> 29 kept (0 low-confidence -> Inbox), 0 dropped",
+ "compare": "compiler: 67 agreed, 29 disputed (30%) across 1 batches",
+ "escalate": "29 disputes in 1 calls -> 28 kept (0 low-confidence -> Inbox), 1 dropped",
  "pins": {
   "bitflip": "mrustc",
   "womm": [
@@ -120,14 +127,25 @@
    "CHICKEN"
   ]
  },
- "merge": "55 tiered answers, 4 in the Inbox",
+ "merge": "70 tiered answers, 175 in the Inbox",
  "obvious_origin": "existing",
- "obvious": "compiler: 3 aliases, 0 new answers, 0 promoted from the Inbox",
+ "obvious": "compiler: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "dupes": [],
  "links": [
   "59/66 answers linked across 1 categories",
   "dropped as broken: {'wikipedia missing': 1}",
   "1 links on other hosts left out → design/links/review.txt"
  ],
- "report": "bank/reports/compiler.md"
+ "report": "bank/reports/compiler.md",
+ "samename": "86 look-alike pairs asked; 1 lines took new aliases, 0 candidates joined",
+ "aliases": "1 categories: 0 entries got aliases, 8 proposals",
+ "sources": "12 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/compiler.md)",
+ "recall": {
+  "playable": 44,
+  "real": 56,
+  "inbox_only": 11,
+  "added": 1,
+  "not_members": 0,
+  "report": "design/recall/compiler-probe.md"
+ }
 }

@@ -33,3 +33,12 @@ compiler: sampled 20 of 62 unconfirmed answers -> scripts/bank/mined/compiler/sa
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/.claude/worktrees/agent-abd9584769e26ba9b/scripts/sample-precision.py compiler score  [0s, exit 0]
 compiler: precision 100% (20/20), tier ok 19/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py compiler sample  [0s, exit 0]
+compiler: sampled 20 of 152 unconfirmed answers -> scripts/bank/mined/compiler/sample.json
+
+--- haiku call, 24s, exit 0, prompt 11537 chars, stdout 3772 chars
+ed for a non-member."}, "GnuCOBOL": {"member": true, "tier_ok": true, "why": "COBOL compiler (formerly OpenCOBOL) listed in the Compilers category and the List of compilers. Memory-leak tier fits domain users."}, "Gerbil": {"member": true, "tier_ok": true, "why": "Gerbil Scheme compiler (gxc) named in nixpkgs dir names; the Wikipedia hit is a namesake only. Obscure Scheme dialect, so heisenbug is plausible."}, "Bigloo": {"member": true, "tier_ok": false, "why": "Real Scheme-to-C compiler in the List of compilers registry. Scope examples place Bigloo at leak tier, so race is too deep a placement."}, "Corman Common Lisp": {"member": true, "tier_ok": true, "why": "Real Windows Common Lisp compiler in the List of compilers registry. Obscure, so heisenbug fits."}, "MILEPOST GCC": {"member": true, "tier_ok": true, "why": "Research variant of GCC with a distinct project name in the List of compilers registry. Deep-internals tier is plausible."}, "ABCL": {"member": true, "tier_ok": true, "why": "Armed Bear Common Lisp, which compiles Lisp to JVM bytecode; in nixpkgs dir names and the List of compilers. Specialist race tier fits."}, "MTASC": {"member": true, "tier_ok": true, "why": "Motion-Twin ActionScript 2 Compiler, a real historical compiler in the Wikipedia Compilers category. Obscure, so heisenbug fits."}, "chibicc": {"member": true, "tier_ok": true, "why": "Small teaching C compiler by Rui Ueyama. No batch line, but it is known to exist; memory-leak tier fits systems people."}}
+stderr: usage: 5835 in, 5559 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py compiler score  [0s, exit 0]
+compiler: precision 95% (19/20), tier ok 17/20
+

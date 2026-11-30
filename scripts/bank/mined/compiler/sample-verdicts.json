@@ -1,102 +1,102 @@
 {
- "ICC": {
+ "G95": {
   "member": true,
   "tier_ok": true,
-  "why": "Intel's C++ compiler is a named, real product; a specialist name, so a deep tier fits."
- },
- "ECL": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Embeddable Common Lisp is a real named Lisp implementation with its own compiler; obscure, so Race condition fits."
- },
- "Clang": {
-  "member": true,
-  "tier_ok": true,
-  "why": "A named compiler (LLVM Clang) that many developers know; Null pointer exception is plausible."
- },
- "CCL": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Clozure Common Lisp, a real named Lisp implementation; a specialist name."
- },
- "DJGPP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "A real named DOS port of GCC; known mainly to retro and DOS developers, so a deep tier fits."
- },
- "Go": {
-  "member": true,
-  "tier_ok": true,
-  "why": "The Go toolchain's compiler is a real named compiler. The bare name is also the language name, so the answer is ambiguous, but it names a compiler in the normal sense."
- },
- "ocamlc": {
-  "member": true,
-  "tier_ok": false,
-  "why": "ocamlc is the real named OCaml bytecode compiler. It is a program name that only OCaml users know, so Null pointer exception is too shallow; Race condition or deeper fits better."
- },
- "MicroHs": {
-  "member": true,
-  "tier_ok": true,
-  "why": "MicroHs is a real, small Haskell implementation with its own compiler; deep, so Heisenbug fits."
- },
- "p4c": {
-  "member": true,
-  "tier_ok": true,
-  "why": "p4c is the real reference compiler for the P4 language; a specialist name, so Heisenbug fits."
- },
- "Scala": {
-  "member": true,
-  "tier_ok": true,
-  "why": "The Scala compiler (scalac) is real. The bare name is also the language name, but it names a compiler in the normal sense. Memory leak is plausible for JVM and language people."
- },
- "Crystal": {
-  "member": true,
-  "tier_ok": true,
-  "why": "The Crystal compiler is real and named. The bare name is also the language name. Memory leak is plausible."
+  "why": "Real Fortran compiler; listed in the Wikipedia compiler category and the List of compilers registry. Specialist-level tier fits."
  },
  "Dart": {
   "member": true,
   "tier_ok": true,
-  "why": "The Dart compiler (including dart2js) is real and named. The bare name is also the language name. Null pointer exception is plausible for web and mobile developers."
+  "why": "Dart compilers (dart2js, dart compile) are real; the name appears in the Compilers category and nixpkgs dart. Many developers know Dart, so memory-leak tier is plausible."
  },
- "GCL": {
+ "QuickBASIC": {
   "member": true,
   "tier_ok": true,
-  "why": "GNU Common Lisp is a real named Lisp implementation with its own compiler; a specialist name, so Race condition fits."
+  "why": "Historical Microsoft BASIC compiler listed in the List of compilers registry. Heisenbug is generous but consistent with Turbo Pascal's example tier."
  },
- "FPC": {
+ "gfortran": {
   "member": true,
   "tier_ok": true,
-  "why": "Free Pascal (FPC) is a real, widely used named compiler. Memory leak is plausible for Pascal and systems people."
+  "why": "GNU Fortran compiler; in the Compilers category and the List of compilers. Fortran and systems users know it, which fits memory-leak tier."
  },
- "Turbo Pascal": {
+ "MLton": {
   "member": true,
   "tier_ok": true,
-  "why": "Borland Turbo Pascal is a real, historically famous named compiler; Null pointer exception is plausible."
+  "why": "Whole-program Standard ML compiler in nixpkgs dir names and on Wikipedia. Specialist tier fits."
  },
- "javac": {
+ "Nim": {
   "member": true,
   "tier_ok": true,
-  "why": "javac is the real, named Java compiler that most Java developers know. Off-by-one is the right tier, and Null pointer exception is at least plausible."
+  "why": "Nim compiler (Nim to C) listed in the Compilers category. Memory-leak tier is plausible for a niche but known language."
  },
- "MSVC": {
+ "mypyc": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real compiler from mypy's project, compiling annotated Python to C extensions; no batch line, but known to exist. Heisenbug is too deep for a name Python typing users are likely to recognise; leak or race fits better."
+ },
+ "ECL": {
   "member": true,
   "tier_ok": true,
-  "why": "The Microsoft Visual C++ compiler (MSVC, cl.exe) is a real, well-known named compiler; Null pointer exception fits."
+  "why": "Embeddable Common Lisp, which compiles Lisp to C; in nixpkgs dir names and the Compilers category. Obscure Lisp implementation, so heisenbug is plausible."
  },
- "MKCL": {
+ "DJGPP": {
   "member": true,
   "tier_ok": true,
-  "why": "MKCL (ManKai Common Lisp) is a real Common Lisp implementation with its own compiler; a deep specialist name, so Heisenbug fits."
+  "why": "GCC-based C/C++ compiler for DOS; in nixpkgs dir names and the Compilers category. Memory-leak tier fits."
  },
- "CoffeeScript": {
+ "IBM XL C++": {
   "member": true,
   "tier_ok": true,
-  "why": "The CoffeeScript compiler is real and named; well known to web developers of its era, so Null pointer exception is plausible."
+  "why": "IBM's C++ compiler product; named in the List of compilers registry. Specialist race tier fits."
  },
- "PureScript": {
+ "CCL": {
   "member": true,
   "tier_ok": true,
-  "why": "The PureScript compiler (purs) is real and named. The bare name is also the language name. Memory leak is plausible for functional-programming people."
+  "why": "Clozure Common Lisp; in nixpkgs dir names and the Compilers category. Specialist race tier fits."
+ },
+ "GraalVM": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Named as a runtime distribution; its compiler role is native-image (AOT) and the Graal JIT is out of scope as a runtime tier. Tier not evaluated for a non-member."
+ },
+ "GnuCOBOL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "COBOL compiler (formerly OpenCOBOL) listed in the Compilers category and the List of compilers. Memory-leak tier fits domain users."
+ },
+ "Gerbil": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gerbil Scheme compiler (gxc) named in nixpkgs dir names; the Wikipedia hit is a namesake only. Obscure Scheme dialect, so heisenbug is plausible."
+ },
+ "Bigloo": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Scheme-to-C compiler in the List of compilers registry. Scope examples place Bigloo at leak tier, so race is too deep a placement."
+ },
+ "Corman Common Lisp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows Common Lisp compiler in the List of compilers registry. Obscure, so heisenbug fits."
+ },
+ "MILEPOST GCC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Research variant of GCC with a distinct project name in the List of compilers registry. Deep-internals tier is plausible."
+ },
+ "ABCL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Armed Bear Common Lisp, which compiles Lisp to JVM bytecode; in nixpkgs dir names and the List of compilers. Specialist race tier fits."
+ },
+ "MTASC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Motion-Twin ActionScript 2 Compiler, a real historical compiler in the Wikipedia Compilers category. Obscure, so heisenbug fits."
+ },
+ "chibicc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Small teaching C compiler by Rui Ueyama. No batch line, but it is known to exist; memory-leak tier fits systems people."
  }
 }

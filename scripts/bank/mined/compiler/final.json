@@ -1,325 +1,1077 @@
 {
  "compiler": [
   {
-   "name": "GCC",
-   "aliases": [
-    "GNU Compiler Collection",
-    "gnu compiler"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Clang",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "LLVM",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "GHC",
-   "aliases": [
-    "Glasgow Haskell Compiler"
-   ],
-   "judge": "npe",
-   "pin": "womm"
-  },
-  {
-   "name": "SBCL",
-   "aliases": [
-    "Steel Bank Common Lisp"
-   ],
-   "judge": "leak",
-   "pin": "womm"
-  },
-  {
-   "name": "FPC",
-   "aliases": [
-    "Free Pascal",
-    "Free Pascal Compiler"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "ABCL",
-   "aliases": [
-    "Armed Bear Common Lisp"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "CCL",
-   "aliases": [
-    "Clozure CL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "CMUCL",
-   "aliases": [
-    "CMU Common Lisp"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "ECL",
-   "aliases": [
-    "Embeddable Common Lisp"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "GCL",
-   "aliases": [
-    "GNU Common Lisp"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Gambit",
-   "aliases": [
-    "Gambit Scheme"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "GNAT",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Open Watcom",
-   "aliases": [
-    "Watcom"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "MLton",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "mrustc",
-   "aliases": [],
-   "judge": "race",
-   "pin": "bitflip"
-  },
-  {
-   "name": "Codon",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "DirectXShaderCompiler",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "XL C",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "arocc",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Clasp",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Gerbil",
-   "aliases": [
-    "Gerbil Scheme"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MicroHs",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MKCL",
-   "aliases": [
-    "ManKai Common Lisp"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "p4c",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PAKCS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Rust",
-   "aliases": [
-    "rustc"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Go",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Swift",
-   "aliases": [
-    "swiftc"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "OpenJDK",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Zig",
+   "name": "Nuitka",
    "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "OCaml",
+   "name": "Shed Skin",
    "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "Scala",
-   "aliases": [
-    "scalac"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Dart",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Julia",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Emscripten",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "GraalVM",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Mono",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "FASM",
-   "aliases": [
-    "Flat Assembler"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Crystal",
+   "name": "Bigloo",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Elm",
+   "name": "CompCert",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "PureScript",
+   "name": "Jikes",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Haxe",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Vala",
+   "name": "Roslyn",
    "aliases": [
-    "valac"
+    "Roslyn (compiler)",
+    ".NET Compiler Platform"
    ],
    "judge": "leak"
   },
   {
-   "name": "Reason",
+   "name": "FreeBASIC",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Binaryen",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "CHICKEN",
+   "name": "Stalin",
    "aliases": [
-    "CHICKEN Scheme"
+    "Stalin (Scheme implementation)"
    ],
-   "judge": "race",
-   "pin": "womm"
+   "judge": "leak"
   },
   {
-   "name": "DJGPP",
+   "name": "Ikarus",
+   "aliases": [
+    "Ikarus (Scheme implementation)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chez Scheme",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Amsterdam Compiler Kit",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Factor",
+   "name": "AMD Optimizing C/C++ Compiler",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Idris 2",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Vyper",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Yosys",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Mezzo",
+   "name": "Arden2ByteCode",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "RML",
+   "name": "Ark Compiler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BDS C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cc65",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CrossBridge",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "MSVC",
+   "name": "G95",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GnuCOBOL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM COBOL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IL2CPU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KRoC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LFortran",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LibertyEiffel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MTASC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Portable C Compiler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pic Micro Pascal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PeachPie",
+   "aliases": [
+    "PeachPie Compiler"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Phalanger",
+   "aliases": [
+    "Phalanger (compiler)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SmartEiffel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Small Device C Compiler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Standard ML of New Jersey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TenDRA Compiler",
+   "aliases": [
+    "TenDRA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nvidia CUDA Compiler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VBCC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Whitesmiths",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Small-C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "THINK C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QuickC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lattice C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Pascal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GNU Pascal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GNU Compiler for Java",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Comeau C/C++",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Research C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Intel Fortran Compiler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Flang",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Silverfrost FTN95",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WATBOL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yhc",
+   "aliases": [
+    "York Haskell Compiler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Watcom C/C++",
+   "aliases": [
+    "Watcom C compiler"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PowerBASIC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PureBasic",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VSI Pascal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turbo Pascal for Windows",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Portable.NET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP aC++",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPITBOL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ALGOL 68C",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ALGOL 68RS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bartok",
+   "aliases": [
+    "Bartok (compiler)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cfront",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Turbo C",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turbo C++",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QuickBASIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Numba",
    "aliases": [],
    "judge": "npe"
+  },
+  {
+   "name": "HipHop for PHP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pyrex",
+   "aliases": [
+    "Pyrex (programming language)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Dylan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F2c",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "QB64",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aztec C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM XL C++",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM XL Fortran",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DarkBASIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MILEPOST GCC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Absoft Fortran Compilers",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BlitzMax",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Corman Common Lisp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kawa",
+   "aliases": [
+    "Kawa (Scheme implementation)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh Common Lisp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Allegro Common Lisp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vector Pascal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virtual Pascal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Acorn C/C++",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ALGOL 68S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ALGOL 68-R",
+   "aliases": [],
+   "judge": "heisenbug"
   }
  ],
+ "_samename": {
+  "folded": {
+   "XL C": [
+    "IBM XL C",
+    "IBM XL C/C++"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "GCC",
+    "b": "AMD Optimizing C/C++ Compiler",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GCC",
+    "b": "Portable C Compiler",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GCC",
+    "b": "GNU Compiler for Java",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GCC",
+    "b": "Watcom C/C++",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GCC",
+    "b": "MILEPOST GCC",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "javac",
+    "b": "Ark Compiler",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "javac",
+    "b": "GNU Compiler for Java",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GHC",
+    "b": "Yhc",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CHICKEN",
+    "b": "Stalin",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CHICKEN",
+    "b": "Ikarus",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CHICKEN",
+    "b": "Chez Scheme",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CHICKEN",
+    "b": "Kawa",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clang",
+    "b": "Ark Compiler",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clang",
+    "b": "Phalanger",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Go",
+    "b": "Roslyn",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Go",
+    "b": "Ark Compiler",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Go",
+    "b": "Bartok",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MSVC",
+    "b": "Microsoft Pascal",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Turbo Pascal",
+    "b": "Ark Compiler",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Turbo Pascal",
+    "b": "TenDRA Compiler",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Turbo Pascal",
+    "b": "Turbo Pascal for Windows",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Turbo Pascal",
+    "b": "Bartok",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rust",
+    "b": "Roslyn",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rust",
+    "b": "Ark Compiler",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rust",
+    "b": "Bartok",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Scala",
+    "b": "Ark Compiler",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Haxe",
+    "b": "Ark Compiler",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Haxe",
+    "b": "Phalanger",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vala",
+    "b": "Pyrex",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GraalVM",
+    "b": "Ark Compiler",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "kotlinc",
+    "b": "Roslyn",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dart",
+    "b": "Ark Compiler",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dart",
+    "b": "TenDRA Compiler",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dart",
+    "b": "Bartok",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ICC",
+    "b": "Portable C Compiler",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ICC",
+    "b": "Intel Fortran Compiler",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ICC",
+    "b": "Watcom C/C++",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Open Watcom",
+    "b": "Watcom C/C++",
+    "score": 1.66,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GCL",
+    "b": "Corman Common Lisp",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GCL",
+    "b": "Macintosh Common Lisp",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GCL",
+    "b": "Allegro Common Lisp",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mcs",
+    "b": "Roslyn",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TCC",
+    "b": "Portable C Compiler",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TCC",
+    "b": "Watcom C/C++",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CCL",
+    "b": "Corman Common Lisp",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MKCL",
+    "b": "Corman Common Lisp",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MKCL",
+    "b": "Macintosh Common Lisp",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MKCL",
+    "b": "Allegro Common Lisp",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "lcc",
+    "b": "Watcom C/C++",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CMUCL",
+    "b": "Corman Common Lisp",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CMUCL",
+    "b": "Macintosh Common Lisp",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CMUCL",
+    "b": "Allegro Common Lisp",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Crystal",
+    "b": "Portable C Compiler",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ocamlc",
+    "b": "Ark Compiler",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNAT",
+    "b": "TenDRA Compiler",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gambit",
+    "b": "Stalin",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gambit",
+    "b": "Ikarus",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gambit",
+    "b": "Kawa",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECL",
+    "b": "Corman Common Lisp",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECL",
+    "b": "Macintosh Common Lisp",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECL",
+    "b": "Allegro Common Lisp",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XL C",
+    "b": "IBM XL C",
+    "score": 1.96,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "XL C",
+    "b": "IBM XL C++",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Stalin",
+    "b": "Ikarus",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stalin",
+    "b": "Kawa",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ikarus",
+    "b": "Kawa",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ark Compiler",
+    "b": "Bartok",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Portable C Compiler",
+    "b": "Watcom C/C++",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pic Micro Pascal",
+    "b": "Microsoft Pascal",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Small Device C Compiler",
+    "b": "Small-C",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "QuickC",
+    "b": "QuickBASIC",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intel Fortran Compiler",
+    "b": "Absoft Fortran Compilers",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Watcom C/C++",
+    "b": "Bartok",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ALGOL 68C",
+    "b": "ALGOL 68RS",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ALGOL 68C",
+    "b": "ALGOL 68S",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ALGOL 68C",
+    "b": "ALGOL 68-R",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ALGOL 68RS",
+    "b": "ALGOL 68S",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ALGOL 68RS",
+    "b": "ALGOL 68-R",
+    "score": 1.48,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Turbo C",
+    "b": "Turbo C++",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IBM XL C",
+    "b": "IBM XL C++",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IBM XL C",
+    "b": "IBM XL Fortran",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM XL C++",
+    "b": "IBM XL Fortran",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Corman Common Lisp",
+    "b": "Macintosh Common Lisp",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Corman Common Lisp",
+    "b": "Allegro Common Lisp",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Macintosh Common Lisp",
+    "b": "Allegro Common Lisp",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ALGOL 68S",
+    "b": "ALGOL 68-R",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "compiler": [
    "compiler"

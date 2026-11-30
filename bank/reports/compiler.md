@@ -6,92 +6,111 @@ Counts only rows that also mention: compiler.
 
 ## compiler
 
-55 candidates; 17 with no evidence.
+87 candidates; 62 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| LLVM | 31 | 67 | 352 | 1.00 | off-by-one | counts | off-by-one | — |
-| Reason ⚠ counts said off-by-one | 17 | 58 | 1003 | 0.98 | leak | judge (override) | leak | — |
-| Rust | 18 | 32 | 214 | 0.95 | off-by-one | counts | off-by-one | — |
-| GCC | 63 | 27 | 113 | 0.90 | off-by-one | counts | off-by-one | — |
-| Go | 16 | 11 | 150 | 0.80 | npe | counts | off-by-one | — |
-| Factor ⚠ counts said npe | 1 | 15 | 372 | 0.76 | race | judge (override) | race | — |
-| Clang | 25 | 2 | 98 | 0.64 | npe | counts | off-by-one | — |
-| Julia | 0 | 8 | 79 | 0.55 | leak | counts | npe | — |
-| Scala | 0 | 8 | 39 | 0.50 | leak | counts | npe | — |
-| GHC | 0 | 10 | 23 | 0.49 | womm | pin | npe | — |
-| OCaml | 0 | 4 | 49 | 0.45 | leak | counts | npe | — |
-| Swift ⚠ counts said leak | 0 | 6 | 20 | 0.43 | off-by-one | judge (override) | off-by-one | — |
-| GNAT | 0 | 6 | 2 | 0.30 | race | judge | race | — |
-| GraalVM ⚠ counts said race | 0 | 1 | 14 | 0.26 | npe | judge (override) | npe | — |
-| MLton | 0 | 2 | 4 | 0.24 | race | judge | race | — |
-| Codon | 0 | 2 | 2 | 0.20 | race | judge | race | — |
-| Mono | 3 | 0 | 4 | 0.19 | npe | judge | npe | — |
-| Emscripten | 0 | 1 | 4 | 0.19 | npe | judge | npe | — |
-| Yosys | 0 | 0 | 8 | 0.15 | race | judge | race | — |
-| CCL | 0 | 1 | 1 | 0.13 | race | judge | race | — |
-| MicroHs | 0 | 1 | 1 | 0.13 | heisenbug | judge | heisenbug | — |
-| Zig | 0 | 0 | 5 | 0.12 | npe | judge | npe | — |
-| Dart | 0 | 0 | 4 | 0.11 | npe | judge | npe | — |
-| Crystal | 0 | 0 | 4 | 0.11 | leak | judge | leak | — |
-| OpenJDK | 0 | 0 | 3 | 0.09 | off-by-one | judge | off-by-one | — |
-| MSVC | 0 | 0 | 3 | 0.09 | npe | judge | npe | — |
-| CMUCL | 0 | 1 | 0 | 0.08 | race | judge | race | — |
-| ECL | 0 | 1 | 0 | 0.08 | race | judge | race | — |
-| Clasp | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
-| p4c | 0 | 0 | 2 | 0.07 | heisenbug | judge | heisenbug | — |
-| Elm | 0 | 0 | 2 | 0.07 | leak | judge | leak | — |
-| RML | 0 | 0 | 2 | 0.07 | heisenbug | judge | heisenbug | — |
-| FPC | 0 | 0 | 1 | 0.05 | leak | judge | leak | — |
-| GCL | 0 | 0 | 1 | 0.05 | race | judge | race | — |
-| Gambit | 0 | 0 | 1 | 0.05 | race | judge | race | — |
-| mrustc | 0 | 0 | 1 | 0.05 | bitflip | pin | race | — |
-| PureScript | 0 | 0 | 1 | 0.05 | leak | judge | leak | — |
-| Binaryen | 0 | 0 | 1 | 0.05 | race | judge | race | — |
-| Idris 2 | 0 | 0 | 1 | 0.05 | race | judge | race | — |
-| Vyper | 0 | 0 | 1 | 0.05 | race | judge | race | — |
-| SBCL | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
-| ABCL ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Open Watcom ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| DirectXShaderCompiler ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| XL C ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| arocc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Gerbil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| MKCL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| PAKCS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FASM ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Haxe ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Vala ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| CHICKEN | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
-| DJGPP ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Mezzo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CompCert | 0 | 8 | 29 | 0.80 | npe | counts | leak | — |
+| Numba | 0 | 6 | 19 | 0.80 | npe | counts | npe | — |
+| Flang | 0 | 4 | 5 | 0.73 | race | judge | race | — |
+| ALGOL 68S | 0 | 9 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| Roslyn | 0 | 1 | 2 | 0.39 | leak | judge | leak | — |
+| Small-C | 0 | 0 | 3 | 0.31 | race | judge | race | — |
+| Jikes | 0 | 1 | 1 | 0.30 | leak | judge | leak | — |
+| Intel Fortran Compiler | 0 | 1 | 1 | 0.30 | leak | judge | leak | — |
+| SPITBOL | 0 | 1 | 1 | 0.30 | heisenbug | judge | heisenbug | — |
+| MILEPOST GCC | 0 | 1 | 1 | 0.30 | heisenbug | judge | heisenbug | — |
+| Vector Pascal | 0 | 3 | 0 | 0.28 | heisenbug | judge | heisenbug | — |
+| FreeBASIC | 0 | 0 | 2 | 0.25 | leak | judge | leak | — |
+| Small Device C Compiler | 0 | 0 | 2 | 0.25 | race | judge | race | — |
+| Nvidia CUDA Compiler | 0 | 0 | 2 | 0.25 | leak | judge | leak | — |
+| Bigloo | 0 | 2 | 0 | 0.23 | leak | judge | leak | — |
+| Portable C Compiler | 0 | 2 | 0 | 0.23 | race | judge | race | — |
+| Nuitka | 0 | 0 | 1 | 0.15 | npe | judge | npe | — |
+| Standard ML of New Jersey | 0 | 0 | 1 | 0.15 | leak | judge | leak | — |
+| Amsterdam Compiler Kit | 0 | 1 | 0 | 0.14 | race | judge | race | — |
+| Arden2ByteCode | 0 | 1 | 0 | 0.14 | heisenbug | judge | heisenbug | — |
+| PeachPie | 0 | 1 | 0 | 0.14 | leak | judge | leak | — |
+| SmartEiffel | 0 | 1 | 0 | 0.14 | race | judge | race | — |
+| Aztec C | 0 | 1 | 0 | 0.14 | race | judge | race | — |
+| IBM XL Fortran | 0 | 1 | 0 | 0.14 | race | judge | race | — |
+| Kawa | 0 | 1 | 0 | 0.14 | heisenbug | judge | heisenbug | — |
+| Shed Skin ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Stalin ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Ikarus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chez Scheme ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| AMD Optimizing C/C++ Compiler ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ark Compiler ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| BDS C ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cc65 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| CrossBridge ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| G95 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| GnuCOBOL ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| IBM COBOL ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| IL2CPU ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| KRoC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| LFortran ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| LibertyEiffel ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MTASC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pic Micro Pascal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Phalanger ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| TenDRA Compiler ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| VBCC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Whitesmiths ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| THINK C ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| QuickC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Lattice C ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Microsoft Pascal ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| GNU Pascal ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| GNU Compiler for Java ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Comeau C/C++ ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Digital Research C ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Silverfrost FTN95 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| WATBOL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yhc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Watcom C/C++ ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PowerBASIC ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| PureBasic ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| VSI Pascal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Turbo Pascal for Windows ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Portable.NET ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HP aC++ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ALGOL 68C ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ALGOL 68RS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bartok ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cfront ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Turbo C ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Turbo C++ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| QuickBASIC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HipHop for PHP ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Pyrex ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Apple Dylan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| F2c ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| QB64 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IBM XL C++ ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DarkBASIC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Absoft Fortran Compilers ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| BlitzMax ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Corman Common Lisp ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Macintosh Common Lisp ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Allegro Common Lisp ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Virtual Pascal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Acorn C/C++ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ALGOL 68-R ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Swift (counts said leak, now off-by-one), GraalVM (counts said race, now npe), Reason (counts said off-by-one, now leak), Factor (counts said npe, now race)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
-
+In the bank file but not scored: abcl, arocc, babel, binaryen, ccl, chibicc, chicken, clang, clasp, cmucl, codon, coffeescript, cproc, crystal, cython, dart, directxshadercompiler, djgpp, ecl, elm, emscripten, factor, fasm, fpc, gambit, gcc, gcl, gerbil, gfortran, ghc, gnat, go, graalvm, haxe, icc, idris 2, javac, julia, kotlinc, lcc, llvm, mcs, mezzo, microhs, mkcl, mlton, mrustc, msvc, mypyc, nim, ocaml, ocamlc, open watcom, open64, p4c, pakcs, purescript, rml, rust, sbcl, scala, swift, tcc, tsc, turbo pascal, vala, vyper, xl c, yosys, zig
 
 ## compiler
 _Name a compiler_
 
 Works on my machine:
-- [ ] SBCL
-- [ ] FASM
-- [ ] GHC
-- [ ] CHICKEN
-- [ ] MicroHs
-- [ ] mrustc
 - [ ] other: 
 
 Bit Flip:
-- [ ] arocc
-- [ ] mrustc
-- [ ] MicroHs
-- [ ] Open Watcom
-- [ ] PAKCS
-- [ ] Gerbil
 - [ ] other: 
 
 ```
@@ -101,92 +120,53 @@ Bit Flip:
 | stage | status | seconds |
 |---|---|---|
 | plan | done | 9 |
-| harvest | done | 4 |
-| filter | done | 45 |
+| harvest | done | 9 |
+| filter | done | 89 |
 | compare | done | 0 |
-| escalate | done | 28 |
-| merge | done | 7 |
-| obvious | done | 30 |
-| dupes | done | 0 |
-| links | done | 30 |
-| precision | failed | 35 |
+| escalate | done | 23 |
+| merge | done | 6 |
+| aliases | done | 11 |
+| recall | failed | 11 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
 | report | pending |  |
-
-## compiler
-_Name a compiler_
-
-Works on my machine:
-- [ ] SBCL
-- [ ] FASM
-- [ ] GHC
-- [ ] CHICKEN
-- [ ] MicroHs
-- [ ] mrustc
-- [ ] other: 
-
-Bit Flip:
-- [ ] arocc
-- [ ] mrustc
-- [ ] MicroHs
-- [ ] Open Watcom
-- [ ] PAKCS
-- [ ] Gerbil
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 9 |
-| harvest | done | 4 |
-| filter | done | 45 |
-| compare | done | 0 |
-| escalate | done | 28 |
-| merge | done | 7 |
-| obvious | done | 30 |
-| dupes | done | 0 |
-| links | done | 30 |
-| precision | done | 20 |
-| report | running |  |
-
-## Precision sample
-
-20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-27 18:52 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-30 05:42 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: 44/56 real probe answers playable (79%); 11 Inbox-only, 1 added to the Inbox; misses: Mercury, Gwydion Dylan, erlc, ecj, fsc, Koka, Plan 9's 8c, Zortech C++, MesCC, Digital Mars DMC, Pascal P-compiler, Clean (design/recall/compiler-probe.md): below 85%; promote the Inbox li**
 
 Needs a human look:
 - scripts/bank/plans/compiler.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (mrustc; SBCL, GHC, CHICKEN): the owner vets them
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
-| obvious coverage | PASS | 32/32 obvious answers accepted |
 | duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | PASS | 59/66 answers have a verified link (89%); prompt link yes |
-| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
-| answer count | PASS | 66 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+| filter kept | PASS | pass A kept 84, pass B kept 88 of 1039 harvested lines |
+| obvious coverage | PASS | 32/32 obvious answers accepted |
+| head recall | FAIL | 44/56 real probe answers playable (79%); 11 Inbox-only, 1 added to the Inbox; misses: Mercury, Gwydion Dylan, erlc, ecj, fsc, Koka, Plan 9's 8c, Zortech C++, MesCC, Digital Mars DMC, Pascal P-compiler, Clean (design/recall/compiler-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| answer count | PASS | 157 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | WARN | 1 Bit Flip, 4 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 6 | 6 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 19 | 19 |
-| Memory leak | 10 | 10 |
-| Race condition | 18 | 18 |
-| Heisenbug | 9 | 9 |
+| Off-by-one | 2 | 2 |
+| Works on my machine | 4 | 0 |
+| Null pointer exception | 23 | 23 |
+| Memory leak | 43 | 43 |
+| Race condition | 35 | 35 |
+| Heisenbug | 49 | 49 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 4.
+Inbox (never accepted in play): 99.
+
+Source gaps (report only, adopting a source is the owner's call): 12 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/compiler.md).
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -197,21 +177,9 @@ Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose
 _Name a compiler_
 
 Works on my machine:
-- [ ] SBCL
-- [ ] FASM
-- [ ] GHC
-- [ ] CHICKEN
-- [ ] MicroHs
-- [ ] mrustc
 - [ ] other: 
 
 Bit Flip:
-- [ ] arocc
-- [ ] mrustc
-- [ ] MicroHs
-- [ ] Open Watcom
-- [ ] PAKCS
-- [ ] Gerbil
 - [ ] other: 
 
 ```
@@ -221,13 +189,18 @@ Bit Flip:
 | stage | status | seconds |
 |---|---|---|
 | plan | done | 9 |
-| harvest | done | 4 |
-| filter | done | 45 |
+| harvest | done | 9 |
+| filter | done | 89 |
 | compare | done | 0 |
-| escalate | done | 28 |
-| merge | done | 7 |
-| obvious | done | 0 |
-| dupes | done | 0 |
-| links | done | 28 |
-| precision | done | 0 |
-| report | running |  |
+| escalate | done | 23 |
+| merge | done | 6 |
+| aliases | done | 11 |
+| recall | failed | 7 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: GraalVM (Named as a runtime distribution; its compiler role is native-image (AOT) and the Graal JIT is out of scope as a runtime tier. Tier not evaluated for a non-member.).

@@ -1,3 +1,10 @@
 --- haiku call, 21s, exit 0, prompt 4162 chars, stdout 304 chars
 {"aliases": {"PureScript": ["purs"], "Yosys": ["Yosys Open SYnthesis Suite"], "DJGPP": ["DJ's GNU Programming Platform"], "DirectXShaderCompiler": ["DXC"], "PAKCS": ["Portland Aachen Kiel Curry System"], "lcc": ["Little C Compiler"], "GNAT": ["GNU Ada Translator"], "p4c": ["P4 compiler"]}, "merges": []}
 stderr: usage: 3274 in, 4860 out
+--- haiku call, 11s, exit 0, prompt 4079 chars, stdout 270 chars
+{"aliases": {"OCaml": ["Objective Caml"], "PureScript": ["purs"], "Yosys": ["Yosys Open SYnthesis Suite"], "DJGPP": ["DJ's GNU Programming Platform"], "Codon": ["Exaloop Codon"], "DirectXShaderCompiler": ["DXC"], "MicroHs": ["mhs"], "RML": ["Relational Meta Language"]}}
+stderr: usage: 2888 in, 2181 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py compiler --bare-only --with-search  [11s, exit 0]
+compiler: {'cid': 'compiler', 'applied': 0, 'proposed': 8, 'dropped': 0}
+1 categories: 0 entries got aliases, 8 proposals
+

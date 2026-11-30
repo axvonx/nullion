@@ -1,26 +1,64 @@
 [
  {
-  "name": "ICC",
+  "name": "G95",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Dart",
   "aliases": [
-   "Intel C++ Compiler",
-   "icpc"
+   "Dart compiler",
+   "dart2js"
   ],
-  "tier": "Null pointer exception"
+  "tier": "Memory leak"
+ },
+ {
+  "name": "QuickBASIC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "gfortran",
+  "aliases": [
+   "GNU Fortran"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MLton",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nim",
+  "aliases": [
+   "nim compiler"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "mypyc",
+  "aliases": [
+   "mypy compiler"
+  ],
+  "tier": "Heisenbug"
  },
  {
   "name": "ECL",
   "aliases": [
    "Embeddable Common Lisp"
   ],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  },
  {
-  "name": "Clang",
-  "aliases": [
-   "LLVM Clang",
-   "clang compiler"
-  ],
-  "tier": "Null pointer exception"
+  "name": "DJGPP",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "IBM XL C++",
+  "aliases": [],
+  "tier": "Race condition"
  },
  {
   "name": "CCL",
@@ -30,119 +68,54 @@
   "tier": "Race condition"
  },
  {
-  "name": "DJGPP",
+  "name": "GraalVM",
+  "aliases": [
+   "Graal compiler",
+   "GraalVM native-image"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "GnuCOBOL",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Gerbil",
+  "aliases": [
+   "Gerbil Scheme"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bigloo",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "Go",
-  "aliases": [
-   "Go compiler",
-   "golang"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "ocamlc",
-  "aliases": [
-   "OCaml compiler",
-   "ocamlopt"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "MicroHs",
+  "name": "Corman Common Lisp",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "p4c",
+  "name": "MILEPOST GCC",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Scala",
+  "name": "ABCL",
   "aliases": [
-   "scalac",
-   "Scala compiler",
-   "Scala 3 compiler"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Crystal",
-  "aliases": [
-   "crystal compiler"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Dart",
-  "aliases": [
-   "Dart compiler",
-   "dart2js"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "GCL",
-  "aliases": [
-   "GNU Common Lisp"
+   "Armed Bear Common Lisp"
   ],
   "tier": "Race condition"
  },
  {
-  "name": "FPC",
-  "aliases": [
-   "Free Pascal",
-   "Free Pascal Compiler"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Turbo Pascal",
-  "aliases": [
-   "Borland Turbo Pascal",
-   "TP compiler"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "javac",
-  "aliases": [
-   "Java compiler",
-   "OpenJDK javac",
-   "OpenJDK",
-   "OpenJDK compiler"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "MSVC",
-  "aliases": [
-   "Microsoft Visual C++",
-   "Visual C++",
-   "cl.exe"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "MKCL",
-  "aliases": [
-   "ManKai Common Lisp"
-  ],
+  "name": "MTASC",
+  "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "CoffeeScript",
-  "aliases": [
-   "coffee compiler",
-   "CoffeeScript compiler"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "PureScript",
+  "name": "chibicc",
   "aliases": [],
   "tier": "Memory leak"
  }

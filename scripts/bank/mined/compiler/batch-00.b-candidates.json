@@ -1,224 +1,568 @@
 {
  "compiler": [
   {
-   "name": "GCC",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "gcc (nixpkgs compilers dir); 'gcc compiler' in kernel",
-   "why": "famous GNU C compiler"
+   "name": "GNAT",
+   "aliases": [
+    "gnat-bootstrap"
+   ],
+   "judge": "leak",
+   "evidence": "gnat-bootstrap (NixOS/nixpkgs/pkgs/development/compilers (dir names))"
   },
   {
-   "name": "Clang",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "clang compiler (src/llvm)",
-   "why": "LLVM's C-family front end"
-  },
-  {
-   "name": "LLVM",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "llvm (nixpkgs compilers dir)",
-   "why": "widely known compiler infrastructure"
-  },
-  {
-   "name": "MSVC",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "memory (no source)",
-   "why": "Microsoft's closed-source C/C++ compiler"
-  },
-  {
-   "name": "GHC",
+   "name": "Absoft Fortran Compilers",
    "aliases": [],
    "judge": "leak",
-   "evidence": "ghc (nixpkgs compilers dir)",
-   "why": "Glasgow Haskell Compiler"
+   "evidence": "Absoft Fortran Compilers (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
   },
   {
-   "name": "FPC",
+   "name": "Amsterdam Compiler Kit",
    "aliases": [],
    "judge": "race",
-   "evidence": "fpc (nixpkgs compilers dir)",
-   "why": "Free Pascal Compiler"
+   "evidence": "Amsterdam Compiler Kit (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "GNAT",
+   "name": "AMD Optimizing C/C++ Compiler",
    "aliases": [],
    "judge": "race",
-   "evidence": "gnat-bootstrap (nixpkgs compilers dir)",
-   "why": "Ada compiler, GCC-based"
+   "evidence": "AMD Optimizing C/C++ Compiler (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "SBCL",
+   "name": "Apple Dylan",
    "aliases": [],
-   "judge": "race",
-   "evidence": "sbcl (nixpkgs compilers dir)",
-   "why": "Common Lisp native compiler"
+   "judge": "leak",
+   "evidence": "Apple Dylan (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "Emscripten",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "emscripten (nixpkgs compilers dir)",
-   "why": "C/C++ to WebAssembly compiler"
-  },
-  {
-   "name": "Open Watcom",
+   "name": "Arden2ByteCode",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "open-watcom (nixpkgs compilers dir)",
-   "why": "open-source C/C++ compiler suite"
+   "evidence": "Arden2ByteCode (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "XL C",
+   "name": "Ark Compiler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ark Compiler (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "BDS C",
    "aliases": [],
    "judge": "race",
-   "evidence": "xlc compiler (src/llvm)",
-   "why": "IBM's C compiler"
+   "evidence": "BDS C (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "DirectXShaderCompiler",
+   "name": "Babel",
+   "aliases": [
+    "Babel (transcompiler)"
+   ],
+   "judge": "npe",
+   "evidence": "Babel (transcompiler) (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Bartok",
+   "aliases": [
+    "Bartok (compiler)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bartok (compiler) (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Bigloo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bigloo (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "BlitzMax",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BlitzMax (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Cc65",
    "aliases": [],
    "judge": "race",
-   "evidence": "DirectXShaderCompiler (src/llvm)",
-   "why": "Microsoft HLSL shader compiler"
-  },
-  {
-   "name": "Binaryen",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "binaryen (nixpkgs compilers dir)",
-   "why": "WebAssembly compiler toolchain"
-  },
-  {
-   "name": "arocc",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "arocc (nixpkgs compilers dir)",
-   "why": "C compiler written in Rust"
-  },
-  {
-   "name": "Codon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "codon (nixpkgs compilers dir)",
-   "why": "Python-to-native compiler"
+   "evidence": "Cc65 (Wikipedia Category:Compilers (article titles))"
   },
   {
    "name": "CHICKEN",
+   "aliases": [
+    "Chicken (Scheme implementation)"
+   ],
+   "judge": "npe",
+   "evidence": "Chicken (Scheme implementation) (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "CompCert",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CompCert (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Comeau C/C++",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Comeau C/C++ (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Cfront",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cfront (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "CrossBridge",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "chicken (nixpkgs compilers dir)",
-   "why": "Scheme compiler via C"
+   "evidence": "CrossBridge (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Chez Scheme",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chez Scheme (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Corman Common Lisp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Corman Common Lisp (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Digital Research C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Research C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Portable.NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Portable.NET (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Flang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flang (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "F2c",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F2c (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "FreeBASIC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FreeBASIC (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "G95",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "G95 (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "GNU Compiler for Java",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GNU Compiler for Java (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "GNU Pascal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GNU Pascal (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "GnuCOBOL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GnuCOBOL (Wikipedia Category:Compilers (article titles))"
   },
   {
    "name": "Gambit",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "gambit (nixpkgs compilers dir)",
-   "why": "Scheme implementation and compiler"
+   "aliases": [
+    "Gambit (Scheme implementation)"
+   ],
+   "judge": "leak",
+   "evidence": "Gambit (Scheme implementation) (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "Gerbil",
+   "name": "HipHop for PHP",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "gerbil (nixpkgs compilers dir)",
-   "why": "Scheme dialect compiler on Gambit"
+   "judge": "npe",
+   "evidence": "HipHop for PHP (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "GCL",
+   "name": "HP aC++",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "gcl (nixpkgs compilers dir)",
-   "why": "GNU Common Lisp compiler"
+   "evidence": "HP aC++ (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
   },
   {
-   "name": "CMUCL",
+   "name": "IBM COBOL",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "cmucl (nixpkgs compilers dir)",
-   "why": "CMU Common Lisp native compiler"
+   "judge": "leak",
+   "evidence": "IBM COBOL (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "CCL",
+   "name": "IL2CPU",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "ccl (nixpkgs compilers dir)",
-   "why": "Clozure Common Lisp compiler"
+   "evidence": "IL2CPU (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "ECL",
-   "aliases": [],
+   "name": "Ikarus",
+   "aliases": [
+    "Ikarus (Scheme implementation)"
+   ],
    "judge": "heisenbug",
-   "evidence": "ecl (nixpkgs compilers dir)",
-   "why": "Embeddable Common Lisp compiler"
+   "evidence": "Ikarus (Scheme implementation) (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "ABCL",
+   "name": "Intel Fortran Compiler",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "abcl (nixpkgs compilers dir)",
-   "why": "Common Lisp compiler to JVM"
+   "judge": "leak",
+   "evidence": "Intel Fortran Compiler (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
   },
   {
-   "name": "MKCL",
+   "name": "Jikes",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "mkcl (nixpkgs compilers dir)",
-   "why": "ManKai Common Lisp compiler"
+   "judge": "leak",
+   "evidence": "Jikes (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "Clasp",
+   "name": "KRoC",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "clasp (nixpkgs compilers dir)",
-   "why": "Common Lisp compiler on LLVM"
+   "evidence": "KRoC (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "MicroHs",
-   "aliases": [],
+   "name": "Kawa",
+   "aliases": [
+    "Kawa (Scheme implementation)"
+   ],
    "judge": "heisenbug",
-   "evidence": "microhs (nixpkgs compilers dir)",
-   "why": "small Haskell compiler"
+   "evidence": "Kawa (Scheme implementation) (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
   },
   {
-   "name": "MLton",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "mlton (nixpkgs compilers dir)",
-   "why": "whole-program Standard ML compiler"
+   "name": "LCC",
+   "aliases": [
+    "LCC (compiler)"
+   ],
+   "judge": "race",
+   "evidence": "LCC (compiler) (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
   },
   {
-   "name": "PAKCS",
+   "name": "LFortran",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "pakcs (nixpkgs compilers dir)",
-   "why": "Curry language compiler"
+   "judge": "race",
+   "evidence": "LFortran (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "mrustc",
+   "name": "LibertyEiffel",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "mrustc (nixpkgs compilers dir)",
-   "why": "Rust compiler written in C++"
+   "evidence": "LibertyEiffel (Wikipedia Category:Compilers (article titles))"
   },
   {
-   "name": "p4c",
+   "name": "Lattice C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lattice C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Macintosh Common Lisp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Macintosh Common Lisp (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Allegro Common Lisp",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "p4c (nixpkgs compilers dir)",
-   "why": "P4 language compiler"
+   "evidence": "Allegro Common Lisp (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Microsoft Pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Pascal (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "MTASC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MTASC (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Nuitka",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Nuitka (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Nvidia CUDA Compiler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nvidia CUDA Compiler (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "PeachPie",
+   "aliases": [
+    "PeachPie Compiler"
+   ],
+   "judge": "leak",
+   "evidence": "PeachPie (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Phalanger",
+   "aliases": [
+    "Phalanger (compiler)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Phalanger (compiler) (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Pic Micro Pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pic Micro Pascal (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Portable C Compiler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Portable C Compiler (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Pugs",
+   "aliases": [
+    "Pugs (compiler)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pugs (compiler) (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "PowerBASIC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PowerBASIC (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "PureBasic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PureBasic (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Pyrex",
+   "aliases": [
+    "Pyrex (programming language)"
+   ],
+   "judge": "leak",
+   "evidence": "Pyrex (programming language) (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "QB64",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "QB64 (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "QuickBASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QuickBASIC (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "QuickC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QuickC (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Roslyn",
+   "aliases": [
+    "Roslyn (compiler)"
+   ],
+   "judge": "leak",
+   "evidence": "Roslyn (compiler) (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Shed Skin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Shed Skin (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Small Device C Compiler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Small Device C Compiler (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Small-C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Small-C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "SmartEiffel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SmartEiffel (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "SPITBOL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPITBOL (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Stalin",
+   "aliases": [
+    "Stalin (Scheme implementation)"
+   ],
+   "judge": "leak",
+   "evidence": "Stalin (Scheme implementation) (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Standard ML of New Jersey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Standard ML of New Jersey (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "TenDRA Compiler",
+   "aliases": [
+    "TenDRA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TenDRA Compiler (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "THINK C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "THINK C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Turbo C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turbo C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Turbo C++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turbo C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Turbo Pascal for Windows",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turbo Pascal for Windows (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "VBCC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VBCC (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Vector Pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vector Pascal (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Virtual Pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virtual Pascal (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "VSI Pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSI Pascal (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Watcom C/C++",
+   "aliases": [
+    "Watcom C compiler"
+   ],
+   "judge": "race",
+   "evidence": "Watcom C compiler (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Whitesmiths",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Whitesmiths (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "WATBOL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WATBOL (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Yhc",
+   "aliases": [
+    "York Haskell Compiler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yhc (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Vala",
+   "aliases": [
+    "Vala (programming language)"
+   ],
+   "judge": "npe",
+   "evidence": "Vala (programming language) (Wikipedia Category:Compilers (article titles))"
+  },
+  {
+   "name": "Acorn C/C++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acorn C/C++ (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "ALGOL 68C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALGOL 68C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "ALGOL 68RS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALGOL 68RS (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "ALGOL 68S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALGOL 68S (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "ALGOL 68-R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALGOL 68-R (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  {
+   "name": "Silverfrost FTN95",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silverfrost FTN95 (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
   }
- ],
- "womm_candidates": [
-  "CHICKEN",
-  "MicroHs",
-  "mrustc"
- ],
- "bitflip_candidates": [
-  "Open Watcom",
-  "PAKCS",
-  "Gerbil"
  ]
 }

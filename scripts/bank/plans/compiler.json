@@ -16,5 +16,57 @@
  ],
  "context": [
   "compiler"
- ]
+ ],
+ "wiki": [
+  "Category:Compilers"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_compilers.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "List of compilers": [
+   "refs/wikipedia-lists/List_of_compilers.links.txt"
+  ],
+  "Compilers": [
+   "Category:Compilers"
+  ],
+  "NixOS/nixpkgs/pkgs/development/compilers": [
+   "NixOS/nixpkgs/pkgs/development/compilers"
+  ]
+ },
+ "covers": {
+  "native-code compilers": [
+   "Category:Compilers",
+   "refs/wikipedia-lists/List_of_compilers.links.txt",
+   "NixOS/nixpkgs/pkgs/development/compilers"
+  ],
+  "bytecode and VM-target compilers": [
+   "Category:Compilers",
+   "refs/wikipedia-lists/List_of_compilers.links.txt",
+   "NixOS/nixpkgs/pkgs/development/compilers"
+  ],
+  "source-to-source translators": [
+   "Category:Compilers",
+   "refs/wikipedia-lists/List_of_compilers.links.txt",
+   "NixOS/nixpkgs/pkgs/development/compilers"
+  ],
+  "Lisp and Scheme native compilers": [
+   "Category:Compilers",
+   "refs/wikipedia-lists/List_of_compilers.links.txt",
+   "NixOS/nixpkgs/pkgs/development/compilers"
+  ],
+  "bootstrap and historical compilers": [
+   "Category:Compilers",
+   "refs/wikipedia-lists/List_of_compilers.links.txt",
+   "NixOS/nixpkgs/pkgs/development/compilers"
+  ],
+  "assembler-compilers the owner has confirmed": [
+   "Category:Compilers",
+   "refs/wikipedia-lists/List_of_compilers.links.txt"
+  ]
+ }
 }

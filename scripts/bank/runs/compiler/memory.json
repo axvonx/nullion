@@ -1,0 +1,584 @@
+{
+ "subkinds": [
+  {
+   "name": "native-code compilers",
+   "answers": [
+    {
+     "name": "gcc",
+     "aliases": [
+      "GCC",
+      "GNU Compiler Collection"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "clang",
+     "aliases": [
+      "LLVM clang",
+      "clang compiler"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "rustc",
+     "aliases": [
+      "Rust compiler",
+      "rust compiler"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MSVC",
+     "aliases": [
+      "Microsoft C compiler",
+      "Visual C++"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GHC",
+     "aliases": [
+      "Glasgow Haskell Compiler",
+      "Glasgow Haskell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Go gc",
+     "aliases": [
+      "Go compiler",
+      "gc compiler"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "swiftc",
+     "aliases": [
+      "Swift compiler",
+      "Swift"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ocamlopt",
+     "aliases": [
+      "OCaml native compiler",
+      "OCaml optimizing compiler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intel ICC",
+     "aliases": [
+      "Intel C++ Compiler",
+      "icc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Free Pascal",
+     "aliases": [
+      "fpc",
+      "Free Pascal Compiler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zig",
+     "aliases": [
+      "Zig compiler",
+      "zig cc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Crystal",
+     "aliases": [
+      "Crystal compiler",
+      "crystal lang"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Idris 2",
+     "aliases": [
+      "Idris2",
+      "Idris compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Clean",
+     "aliases": [
+      "Clean compiler",
+      "Clean language"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "mmc",
+      "Mercury compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gwydion Dylan",
+     "aliases": [
+      "Gwydion",
+      "Dylan compiler"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Compilers",
+     "why": "Wikipedia category listing compiler articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_compilers.json",
+     "why": "Wikipedia list of compilers, local copy"
+    },
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/development/compilers",
+     "why": "packaged compilers in nixpkgs"
+    }
+   ]
+  },
+  {
+   "name": "bytecode and VM-target compilers",
+   "answers": [
+    {
+     "name": "javac",
+     "aliases": [
+      "Java compiler",
+      "OpenJDK javac"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "kotlinc",
+     "aliases": [
+      "Kotlin compiler",
+      "Kotlin"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Roslyn csc",
+     "aliases": [
+      "Roslyn",
+      "C# compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "erlc",
+     "aliases": [
+      "Erlang compiler",
+      "Erlang"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ecj",
+     "aliases": [
+      "Eclipse compiler for Java",
+      "Eclipse Java compiler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "scalac",
+     "aliases": [
+      "Scala compiler",
+      "Scala"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fsc",
+     "aliases": [
+      "F# compiler",
+      "F sharp compiler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ocamlc",
+     "aliases": [
+      "OCaml bytecode compiler",
+      "OCaml bytecode"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Compilers",
+     "why": "Wikipedia category listing compiler articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_compilers.json",
+     "why": "Wikipedia list of compilers, local copy"
+    },
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/development/compilers",
+     "why": "packaged compilers in nixpkgs"
+    }
+   ]
+  },
+  {
+   "name": "source-to-source translators",
+   "answers": [
+    {
+     "name": "tsc",
+     "aliases": [
+      "TypeScript compiler",
+      "TypeScript"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cython",
+     "aliases": [
+      "Cython compiler",
+      "Python to C"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Haxe",
+     "aliases": [
+      "Haxe compiler",
+      "haxe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "emcc",
+     "aliases": [
+      "Emscripten",
+      "emscripten compiler"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nuitka",
+     "aliases": [
+      "Nuitka compiler",
+      "Python compiler"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "valac",
+     "aliases": [
+      "Vala compiler",
+      "Vala"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CHICKEN",
+     "aliases": [
+      "CHICKEN Scheme",
+      "Chicken Scheme"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nim",
+     "aliases": [
+      "Nim compiler",
+      "nim"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CoffeeScript",
+     "aliases": [
+      "coffee compiler",
+      "CoffeeScript compiler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Elm",
+     "aliases": [
+      "Elm compiler",
+      "Elm language"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PureScript",
+     "aliases": [
+      "purs",
+      "PureScript compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Koka",
+     "aliases": [
+      "Koka compiler",
+      "Koka language"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Compilers",
+     "why": "Wikipedia category listing compiler articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_compilers.json",
+     "why": "Wikipedia list of compilers, local copy"
+    },
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/development/compilers",
+     "why": "packaged compilers in nixpkgs"
+    }
+   ]
+  },
+  {
+   "name": "Lisp and Scheme native compilers",
+   "answers": [
+    {
+     "name": "SBCL",
+     "aliases": [
+      "Steel Bank Common Lisp",
+      "Steel Bank"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chez Scheme",
+     "aliases": [
+      "Chez",
+      "Chez compiler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gambit",
+     "aliases": [
+      "Gambit Scheme",
+      "Gambit compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bigloo",
+     "aliases": [
+      "Bigloo Scheme",
+      "Bigloo compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stalin",
+     "aliases": [
+      "Stalin Scheme",
+      "Stalin compiler"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Compilers",
+     "why": "Wikipedia category listing compiler articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_compilers.json",
+     "why": "Wikipedia list of compilers, local copy"
+    },
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/development/compilers",
+     "why": "packaged compilers in nixpkgs"
+    }
+   ]
+  },
+  {
+   "name": "bootstrap and historical compilers",
+   "answers": [
+    {
+     "name": "mrustc",
+     "aliases": [
+      "mrustc compiler",
+      "Rust bootstrap compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pcc",
+     "aliases": [
+      "Portable C Compiler",
+      "pcc compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lcc",
+     "aliases": [
+      "Little C Compiler",
+      "lcc compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Turbo Pascal",
+     "aliases": [
+      "Borland Turbo Pascal",
+      "Turbo Pascal compiler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Plan 9's 8c",
+     "aliases": [
+      "Plan 9 8c",
+      "8c compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zortech C++",
+     "aliases": [
+      "Zortech compiler",
+      "Zortech C plus plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Watcom C",
+     "aliases": [
+      "Watcom C compiler",
+      "Open Watcom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MesCC",
+     "aliases": [
+      "GNU Mes C compiler",
+      "Mes compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amsterdam Compiler Kit",
+     "aliases": [
+      "ACK compiler",
+      "Amsterdam compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digital Mars DMC",
+     "aliases": [
+      "Digital Mars C",
+      "DMC compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lattice C",
+     "aliases": [
+      "Lattice C compiler",
+      "Lattice compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pascal P-compiler",
+     "aliases": [
+      "P-compiler",
+      "Pascal P compiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tcc",
+     "aliases": [
+      "Tiny C Compiler",
+      "TinyCC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Borland Turbo C",
+     "aliases": [
+      "Turbo C",
+      "Borland C"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Compilers",
+     "why": "Wikipedia category listing compiler articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_compilers.json",
+     "why": "Wikipedia list of compilers, local copy"
+    },
+    {
+     "kind": "github",
+     "ref": "NixOS/nixpkgs",
+     "path": "pkgs/development/compilers",
+     "why": "packaged compilers in nixpkgs"
+    }
+   ]
+  },
+  {
+   "name": "assembler-compilers",
+   "answers": [
+    {
+     "name": "FASM",
+     "aliases": [
+      "Flat Assembler",
+      "FASM assembler"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Compilers",
+     "why": "Wikipedia category listing compiler articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_compilers.json",
+     "why": "Wikipedia list of compilers, local copy"
+    }
+   ]
+  }
+ ]
+}

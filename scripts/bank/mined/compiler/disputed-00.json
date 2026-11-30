@@ -1,0 +1,376 @@
+[
+ {
+  "name": "GCC",
+  "a": {
+   "name": "GCC",
+   "aliases": [
+    "gcc compiler"
+   ],
+   "judge": "off-by-one",
+   "evidence": "TDM-GCC (Wikipedia Category:Compilers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cfront",
+  "a": {
+   "name": "Cfront",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cfront (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Cfront",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cfront (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Turbo C",
+  "a": {
+   "name": "Turbo C",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Turbo C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Turbo C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turbo C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Turbo C++",
+  "a": {
+   "name": "Turbo C++",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Turbo C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Turbo C++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turbo C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QuickBASIC",
+  "a": {
+   "name": "QuickBASIC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "QuickBASIC (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "QuickBASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QuickBASIC (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Numba",
+  "a": {
+   "name": "Numba",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Numba (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HipHop for PHP",
+  "a": {
+   "name": "HipHop for PHP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HipHop for PHP (Wikipedia Category:Compilers (article titles))"
+  },
+  "b": {
+   "name": "HipHop for PHP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HipHop for PHP (Wikipedia Category:Compilers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pyrex",
+  "a": {
+   "name": "Pyrex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pyrex (programming language) (Wikipedia Category:Compilers (article titles))"
+  },
+  "b": {
+   "name": "Pyrex",
+   "aliases": [
+    "Pyrex (programming language)"
+   ],
+   "judge": "leak",
+   "evidence": "Pyrex (programming language) (Wikipedia Category:Compilers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apple Dylan",
+  "a": {
+   "name": "Apple Dylan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Dylan (Wikipedia Category:Compilers (article titles))"
+  },
+  "b": {
+   "name": "Apple Dylan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Dylan (Wikipedia Category:Compilers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "F2c",
+  "a": {
+   "name": "F2c",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "F2c (Wikipedia Category:Compilers (article titles))"
+  },
+  "b": {
+   "name": "F2c",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F2c (Wikipedia Category:Compilers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QB64",
+  "a": {
+   "name": "QB64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QB64 (Wikipedia Category:Compilers (article titles))"
+  },
+  "b": {
+   "name": "QB64",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "QB64 (Wikipedia Category:Compilers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aztec C",
+  "a": {
+   "name": "Aztec C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Aztec C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM XL C",
+  "a": {
+   "name": "IBM XL C",
+   "aliases": [
+    "IBM XL C/C++"
+   ],
+   "judge": "race",
+   "evidence": "IBM XL C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM XL C++",
+  "a": {
+   "name": "IBM XL C++",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM XL C (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM XL Fortran",
+  "a": {
+   "name": "IBM XL Fortran",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM XL Fortran (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DarkBASIC",
+  "a": {
+   "name": "DarkBASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DarkBASIC (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MILEPOST GCC",
+  "a": {
+   "name": "MILEPOST GCC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MILEPOST GCC (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Absoft Fortran Compilers",
+  "a": null,
+  "b": {
+   "name": "Absoft Fortran Compilers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Absoft Fortran Compilers (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BlitzMax",
+  "a": null,
+  "b": {
+   "name": "BlitzMax",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BlitzMax (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Corman Common Lisp",
+  "a": null,
+  "b": {
+   "name": "Corman Common Lisp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Corman Common Lisp (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kawa",
+  "a": null,
+  "b": {
+   "name": "Kawa",
+   "aliases": [
+    "Kawa (Scheme implementation)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kawa (Scheme implementation) (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Macintosh Common Lisp",
+  "a": null,
+  "b": {
+   "name": "Macintosh Common Lisp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Macintosh Common Lisp (Wikipedia Category:Compilers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Allegro Common Lisp",
+  "a": null,
+  "b": {
+   "name": "Allegro Common Lisp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Allegro Common Lisp (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pugs",
+  "a": null,
+  "b": {
+   "name": "Pugs",
+   "aliases": [
+    "Pugs (compiler)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pugs (compiler) (Wikipedia Category:Compilers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vector Pascal",
+  "a": null,
+  "b": {
+   "name": "Vector Pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vector Pascal (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Virtual Pascal",
+  "a": null,
+  "b": {
+   "name": "Virtual Pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virtual Pascal (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Acorn C/C++",
+  "a": null,
+  "b": {
+   "name": "Acorn C/C++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acorn C/C++ (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ALGOL 68S",
+  "a": null,
+  "b": {
+   "name": "ALGOL 68S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALGOL 68S (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ALGOL 68-R",
+  "a": null,
+  "b": {
+   "name": "ALGOL 68-R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALGOL 68-R (refs/wikipedia-lists/List_of_compilers.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

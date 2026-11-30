@@ -117,7 +117,7 @@
 | ci-service | Name a continuous integration service | languages-tools | draft | 61 | 60 | 1 |
 | code-formatter | Name a code formatter | languages-tools | draft | 142 | 141 | 10 |
 | code-smell | Name a code smell | languages-tools | draft | 91 | 89 | 20 |
-| compiler | Name a compiler | languages-tools | approved | 70 | 65 | 121 |
+| compiler | Name a compiler | languages-tools | approved | 157 | 152 | 99 |
 | compiler-optimization | Name a compiler optimization | languages-tools | approved | 90 | 88 | 14 |
 | css-framework | Name a CSS framework | languages-tools | draft | 67 | 66 | 3 |
 | debugger | Name a debugger | languages-tools | draft | 84 | 82 | 0 |

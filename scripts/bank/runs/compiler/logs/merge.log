@@ -33,3 +33,28 @@ $ npm run bank:index  [1s, exit 0]
    Duration  311ms (transform 78%, import 13%, tests 9%, worker 1%)
 
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py compiler /Users/axvon/nullion/scripts/bank/mined/compiler/final.json /Users/axvon/nullion/scripts/bank/mined/compiler/agreed /Users/axvon/nullion/scripts/bank/mined/compiler/resolved  [0s, exit 0]
+compiler: 88 new candidates -> /Users/axvon/nullion/scripts/bank/mined/compiler/final.json; 7 aliases added to bank/languages-tools/compiler.md
+
+--- haiku call, 4s, exit 0, prompt 1120 chars, stdout 270 chars
+{"0": "same", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different"}
+stderr: usage: 1823 in, 774 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/compiler/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+compiler: 54 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  23:41:30
+   Duration  255ms (transform 61%, tests 23%, import 15%, worker 1%)
+
+
