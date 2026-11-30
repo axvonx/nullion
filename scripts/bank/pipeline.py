@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""One resumable command per bank category: plan -> harvest -> filter -> compare -> escalate -> merge -> obvious ->
-recall -> links -> precision -> report. Stdlib only.
+"""One resumable command per bank category: plan -> harvest -> filter -> compare -> escalate -> merge -> aliases ->
+recall -> links -> precision -> search -> report. Stdlib only.
 
   python3 -I scripts/bank/pipeline.py <id> [--from <stage>] [--dry-run] [--force]
   python3 -I scripts/bank/pipeline.py --batch N [--from-rank K] [--jobs J] [--dry-run]
@@ -23,13 +23,16 @@ Stages (see STAGES below for the code):
   compare    scripts/compare-passes.py
   escalate   disputes via escalate.md (Gemini); "confidence": "low" goes to the Inbox
   merge      merge-mined.py, samename.py (Jev + a Haiku vet: new look-alikes vs each other and the tiers), score-candidates.py, npm run bank:index
-  obvious    scripts/bank/obvious-draft/<id>.json (Haiku drafts it when missing; approval moves it to obvious/), apply-obvious.py; gate: all covered
-  recall     head-recall probe: Haiku lists answers players would type across the scope's sub-kinds (runs/<id>/probe.json;
-             an owner-curated scripts/bank/probes/<id>.json replaces it);
-             the ones no tier accepts are judged (misses.triage, scope-aware), real ones go to the Inbox;
-             gate: >= MIN_HEAD_RECALL of the real ones are playable (an Inbox-only answer is a miss)
-  links      design/links batch file, design/links/run.sh, scripts/verify-links.py (coverage is advisory)
+  aliases    alias-pass.py --bare-only: other names players type, for entries the filter gave none
+  recall     one Haiku call (runs/<id>/memory.json): per sub-kind, answers players would type with a depth
+             (off-by-one / npe = obvious, mid, deep) and sources that enumerate the sub-kind. From it, by script:
+             the obvious list when there is none (obvious-draft/<id>.json; approval moves it to obvious/), applied by
+             apply-obvious.py (gate: all covered, the Bit Flip not obvious); the head-recall probe (runs/<id>/probe.json;
+             an owner-curated scripts/bank/probes/<id>.json replaces it), whose misses are judged (misses.triage) and
+             real ones go to the Inbox (gate: >= MIN_HEAD_RECALL playable); the source-gap report (design/source-audit/)
+  links      bank/links/<id>.json from the local Wikipedia index (no LLM; coverage is advisory; score.py reads it)
   precision  sample-precision.py, a Haiku reviewer's verdicts, score; gate: >= 90% members
+  search     search-names.py: a web-search query per new tier line (bank/search/<id>.json)
   report     bank/reports/<id>.md gets a "Pipeline report" section: gates, tier counts, pick shortlists
 """
 import argparse
@@ -46,6 +49,7 @@ import signal
 import subprocess
 import sys
 import time
+import urllib.parse
 from datetime import datetime, timezone
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -63,12 +67,12 @@ OBVIOUS_DRAFT = HERE / "obvious-draft"  # drafts' lists: src/data/obvious.test.t
 PROMPTS = HERE / "prompts"
 SCOPES = HERE / "scopes"
 LADDER = ["off-by-one", "npe", "leak", "race", "heisenbug"]
-STAGES = ["plan", "harvest", "filter", "compare", "escalate", "merge", "obvious", "recall", "links", "precision", "report"]
+STAGES = ["plan", "harvest", "filter", "compare", "escalate", "merge", "aliases", "recall", "links", "precision", "search", "report"]
 TIER_HEADINGS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition",
                  "Heisenbug", "Bit Flip"]
 MIN_PRECISION = 0.9
 MIN_ANSWERS = 40  # the roadmap's admission test: at least 40 answers
-MIN_LINK_SHARE = 0.5
+MIN_LINK_SHARE = 0.4  # the local index finds about half of the articles; below this is a warning, not a stop
 MIN_FRESH_CANDIDATES = 10  # a fresh draft needs at least this many accepted candidates before pins are chosen
 FILTER_WORKERS = 4
 MIN_HEAD_RECALL = 0.85  # placeholder until calibrated on approved categories (like recall.py's MIN_RECALL)
@@ -839,35 +843,16 @@ def check_obvious(d, n_answers: int | None = None) -> list[dict]:
     return d
 
 
-def stage_obvious(run: Run) -> None:
-    path = next((d / f"{run.cid}.json" for d in (OBVIOUS, OBVIOUS_DRAFT) if (d / f"{run.cid}.json").exists()),
-                OBVIOUS_DRAFT / f"{run.cid}.json")
-    b = parse_bank(run.bank)
-    n_answers = sum(len(v) for h, v in b["tiers"].items() if h != "Inbox")
-    if path.exists():
-        # The same bounds it was drafted under (a small category's list is short), not the big-category default.
-        check_obvious(json.loads(path.read_text()), n_answers)
-        run.state["obvious_origin"] = "existing"
-    else:
-        _, target, _ = obvious_bounds(n_answers)
-        example = (OBVIOUS / "git-subcommand.json").read_text()[:900]
-        have = ", ".join(a["name"] for t in ("Off-by-one", "Null pointer exception") for a in b["tiers"].get(t, [])[:25])
-        prompt = f"""For nullion, a computing-trivia game, list the OBVIOUS answers for the prompt "{b['prompt']}" (accepts: {b['accepts'] or 'any named kind of it'}).
-These are the answers ordinary programmers type FIRST, within ten seconds, including bare generic names ("list", "tree")
-where the prompt takes them. Give about {target} groups, each {{"name": ..., "aliases": [common spellings, abbreviations, full names;
-each at least 3 characters], "tier": "off-by-one" (nearly everyone names it first) or "npe" (many know it)}}. Only real members under the
-accepts rule; no functions or API calls; no duplicates; never use "|" in a name. Today's bank already tiers these as obvious: {have or '(none yet)'}.
-Cover what is missing from that list, but include the true top answers even if listed.
-Format example (another category):
-{example}{scope_block(run.cid)}
-Reply with ONLY the JSON list."""
-        groups = llm.call("haiku", prompt, lambda d: check_obvious(d, n_answers), log=run.log("obvious"))
-        OBVIOUS_DRAFT.mkdir(parents=True, exist_ok=True)
-        write_json(path, groups)
-        run.state["obvious_origin"] = "llm-drafted"
-        run.warn("obvious", f"{path.relative_to(REPO)} was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)")
+def obvious_path(cid: str) -> pathlib.Path:
+    """The category's obvious list: the approved one, else the draft (which may not exist yet)."""
+    return next((d / f"{cid}.json" for d in (OBVIOUS, OBVIOUS_DRAFT) if (d / f"{cid}.json").exists()),
+                OBVIOUS_DRAFT / f"{cid}.json")
+
+
+def apply_obvious(run: Run, path: pathlib.Path) -> None:
+    """Put every obvious answer in a tier (apply-obvious.py), then gate: all of them playable, and the Bit Flip not one."""
     with global_lock("bank"):
-        out = py(run, "obvious", "apply-obvious.py", run.cid)
+        out = py(run, "recall", "apply-obvious.py", run.cid)
     run.state["obvious"] = out.strip().splitlines()[-1]
     wm = load_module("wm", REPO / "scripts" / "wikidata-merge.py")
     b = parse_bank(run.bank)
@@ -875,7 +860,7 @@ Reply with ONLY the JSON list."""
     groups = json.loads(path.read_text())
     missing = [g["name"] for g in groups if not any(wm.key(n) in owned for n in [g["name"], *g.get("aliases", [])])]
     if missing:
-        run.gate("obvious", "obvious coverage", "fail", f"{len(missing)}/{len(groups)} obvious answers still rejected: {missing[:8]}")
+        run.gate("recall", "obvious coverage", "fail", f"{len(missing)}/{len(groups)} obvious answers still rejected: {missing[:8]}")
     # The Bit Flip is the one deep cut nobody reaches for; an obvious answer there (CSV for serialization formats) is
     # a bad pin, whoever chose it.
     obvious_keys = {wm.key(n) for g in groups for n in [g["name"], *g.get("aliases", [])]}
@@ -887,9 +872,9 @@ Reply with ONLY the JSON list."""
         b = parse_bank(run.bank)
         flips = [a for a in b["tiers"].get("Bit Flip", []) if any(wm.key(n) in obvious_keys for n in [a["name"], *a["aliases"]])]
     if flips:
-        run.gate("obvious", "Bit Flip pin", "fail", f"the Bit Flip '{flips[0]['name']}' is an obvious answer: pick a deep cut "
-                 f"(edit the bank file's ## Bit Flip, then rerun with --from obvious)")
-    run.gate("obvious", "obvious coverage", "pass", f"{len(groups) - len(missing)}/{len(groups)} obvious answers accepted"
+        run.gate("recall", "Bit Flip pin", "fail", f"the Bit Flip '{flips[0]['name']}' is an obvious answer: pick a deep cut "
+                 f"(edit the bank file's ## Bit Flip, then rerun with --from recall)")
+    run.gate("recall", "obvious coverage", "pass", f"{len(groups) - len(missing)}/{len(groups)} obvious answers accepted"
              + (f"; {run.state['obvious'].split('; ', 1)[1]}" if "; skipped" in run.state["obvious"] else ""))
 
 
@@ -915,7 +900,7 @@ Reply with ONLY JSON: {{"pick": <its number>}}"""
     def validate(o):
         if not (isinstance(o, dict) and isinstance(o.get("pick"), int) and 1 <= o["pick"] <= len(pool)):
             raise ValueError(f"need {{pick: <a number from 1 to {len(pool)}>}}")
-    new = pool[llm.call("haiku", prompt, validate, log=run.log("obvious"))["pick"] - 1]
+    new = pool[llm.call("haiku", prompt, validate, log=run.log("recall"))["pick"] - 1]
     lines = run.bank.read_text().split("\n")
 
     def take(name: str) -> list[str]:
@@ -941,7 +926,7 @@ Reply with ONLY JSON: {{"pick": <its number>}}"""
     run.bank.write_text("\n".join(lines))
     run.state["repinned"] = {"from": old, "to": new}
     run.state.setdefault("pins", {})["bitflip"] = new
-    run.warn("obvious", f"Bit Flip '{old}' was obvious: RE-PINNED BY AN LLM to '{new}' (the owner vets it)")
+    run.warn("recall", f"Bit Flip '{old}' was obvious: RE-PINNED BY AN LLM to '{new}' (the owner vets it)")
 
 
 # ---------------------------------------------------------------- stage: recall (head-recall probe)
@@ -979,14 +964,115 @@ def probe_keys(name: str, aliases: list[str], subject: str, norm) -> set[str]:
     return {k for k in out if k}
 
 
+DEPTHS = ("off-by-one", "npe", "mid", "deep")  # the first two are the obvious answers
+
+
+def memory_prompt(run: Run, b: dict, obvious_target: int) -> str:
+    sa = load_module("source_audit", HERE / "source-audit.py")
+    subkinds = scope_subkinds(scope_text(run.cid) or "")
+    kinds = ("Group them by the scope spec's sub-kinds and cover EVERY sub-kind, several answers each." if subkinds else
+             "First divide the category into 5-10 sub-kinds an expert would use (cover the deep corners), then cover each.")
+    return f"""For nullion, a computing-trivia game, list the answers real players would type for the prompt "{b['prompt']}"
+(accepts: {b['accepts'] or 'any named kind of it'}).{scope_block(run.cid)}
+{kinds} Each answer gets a depth:
+- "off-by-one": nearly everyone types it first, within ten seconds (bare generic names too, like "list" or "tree", where
+  the prompt takes them);
+- "npe": many programmers know it;
+- "mid": people with some systems or domain background know it;
+- "deep": specialists, papers, kernel internals.
+Give about {obvious_target} off-by-one and npe answers together (the obvious ones; the true top answers first), about
+20 mid and about 25 deep. Only real, named things you are confident exist and that the In rules accept; none of the Out
+cases; no functions or API calls; no duplicates. Each answer: {{"name": "<usual spelling>", "aliases": [abbreviations,
+full names and other spellings people type, each at least 3 characters], "depth": "..."}}. Never "|" in a name.
+
+For each sub-kind also propose up to 3 sources that ENUMERATE its members, for a harvester: a Wikipedia category
+("kind": "wiki", "ref": "Category:..."), a GitHub directory ("kind": "github", "ref": "owner/repo", "path": "dir/in/repo"),
+a path in the local corpora below ("kind": "local", "ref": "kernel/linux-src/kernel/trace"), or a URL ("kind": "url").
+Only sources you are confident exist at that exact path; they are checked.
+How the category is sourced now: {sa.sourcing(run.cid)}
+Local corpora (paths under ~/nullion-corpora):
+{sa.local_trees()}
+
+Reply with ONLY JSON: {{"subkinds": [{{"name": "...", "answers": [{{"name": "...", "aliases": ["..."], "depth": "..."}}],
+"sources": [{{"kind": "...", "ref": "...", "path": "...", "why": "short"}}]}}]}}"""
+
+
+def memory_obvious(d: dict) -> list[dict]:
+    return [{"name": a["name"], "aliases": a.get("aliases", []), "tier": a["depth"]}
+            for s in d["subkinds"] for a in s["answers"] if a["depth"] in ("off-by-one", "npe")]
+
+
+def memory_probe(d: dict) -> list[dict]:
+    return [{"name": a["name"], "aliases": a.get("aliases", []), "sub_kind": s["name"],
+             "depth": "common" if a["depth"] in ("off-by-one", "npe") else a["depth"]}
+            for s in d["subkinds"] for a in s["answers"]]
+
+
+def check_memory(d, n_answers: int | None, need_obvious: bool) -> dict:
+    if not (isinstance(d, dict) and isinstance(d.get("subkinds"), list) and d["subkinds"]):
+        raise ValueError('need {"subkinds": [...]}')
+    for s in d["subkinds"]:
+        if not (isinstance(s, dict) and isinstance(s.get("name"), str) and isinstance(s.get("answers"), list)
+                and isinstance(s.get("sources", []), list)):
+            raise ValueError(f"bad sub-kind {str(s)[:120]}")
+        s.setdefault("sources", [])
+        for a in s["answers"]:
+            if not (isinstance(a, dict) and isinstance(a.get("name"), str) and a["name"].strip() and "|" not in a["name"]):
+                raise ValueError(f"every answer needs a name string without '|', got {a!r}")
+            if a.get("depth") not in DEPTHS:
+                raise ValueError(f"{a['name']!r}: depth must be one of {DEPTHS}")
+    check_probe(memory_probe(d))  # size, aliases, duplicates
+    if need_obvious:
+        check_obvious(memory_obvious(d), n_answers)
+    return d
+
+
+def source_report(run: Run, b: dict, memory: dict) -> str:
+    """Per sub-kind: the listed answers the bank has no key for, and the proposed sources, checked (they exist, what
+    they would add). Report only (design/source-audit/<id>.md): adopting a source is the owner's call."""
+    sa = load_module("source_audit", HERE / "source-audit.py")
+    rec = sa.audit_from(run.cid, memory["subkinds"])
+    gaps = sum(len(r["missing"]) for r in rec["rows"])
+    ok = sum(1 for r in rec["rows"] for s in r["sources"] if s["check"].get("exists"))
+    return f"{gaps} listed answers the bank lacks; {ok} proposed sources exist (design/source-audit/{run.cid}.md)"
+
+
 def stage_recall(run: Run) -> None:
+    """One Haiku call lists, per sub-kind, the answers players would type with a depth, and sources that enumerate
+    the sub-kind (runs/<id>/memory.json). From it, by script: the obvious list (when there is none), the head-recall
+    probe (unless an owner probe exists), and the source-gap report."""
     scope = scope_text(run.cid)
     if scope is None:
         raise PipelineError(f"{run.cid}: the recall gate needs a scope spec (scripts/bank/scopes/{run.cid}.md)")
     misses = load_module("misses", HERE / "misses.py")
     b = parse_bank(run.bank)
-    probe_path = run.dir / "probe.json"
+    n_answers = sum(len(v) for h, v in b["tiers"].items() if h != "Inbox")
+    obv = obvious_path(run.cid)
+    need_obvious = not obv.exists()
+    if obv.exists():
+        # The same bounds it was drafted under (a small category's list is short), not the big-category default.
+        check_obvious(json.loads(obv.read_text()), n_answers)
     owner_probe = HERE / "probes" / f"{run.cid}.json"
+    memory_path = run.dir / "memory.json"
+    memory = None
+    if valid_file(memory_path, lambda d: check_memory(d, n_answers, need_obvious)):
+        memory = json.loads(memory_path.read_text())
+    elif need_obvious or not owner_probe.exists():
+        _, target, _ = obvious_bounds(n_answers)
+        memory = llm.call("haiku", memory_prompt(run, b, target if need_obvious else 15),
+                          lambda d: check_memory(d, n_answers, need_obvious), log=run.log("recall"))
+        write_json(memory_path, memory)
+    if need_obvious:
+        assert memory is not None
+        OBVIOUS_DRAFT.mkdir(parents=True, exist_ok=True)
+        write_json(obv, memory_obvious(memory))
+        run.state["obvious_origin"] = "llm-drafted"
+        run.warn("recall", f"{obv.relative_to(REPO)} was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)")
+    else:
+        run.state["obvious_origin"] = "existing"
+    apply_obvious(run, obv)
+    b = parse_bank(run.bank)
+    probe_path = run.dir / "probe.json"
     if owner_probe.exists():
         # An owner-curated probe (the generated one overreached: procedural-noise-function's "PCG hash noise"): it wins,
         # is never regenerated, and an invalid one is an error, not a silent redraft.
@@ -995,15 +1081,11 @@ def stage_recall(run: Run) -> None:
         except ValueError as e:
             raise PipelineError(f"{owner_probe.relative_to(REPO)}: {e}") from e
         probe_path = owner_probe
-    elif not valid_file(probe_path, check_probe):
-        prompt = f"""For nullion, a computing-trivia game, list {PROBE_SIZE} answers that real players would type for the prompt
-"{b['prompt']}" (accepts: {b['accepts'] or 'any named kind of it'}).{scope_block(run.cid)}
-Spread them: about 15 "common" (nearly everyone types these first), 20 "mid" (people with some systems background),
-25 "deep" (specialists, papers, kernel internals). Cover EVERY sub-kind in the scope spec, several answers each. Only
-real, named things you are confident exist and that the scope's In rules accept; none of its Out cases. Each item:
-{{"name": "<usual spelling>", "aliases": [abbreviations and other spellings people type], "sub_kind": "<one of the sub-kinds>", "depth": "common" | "mid" | "deep"}}
-Never use "|" in a name. Reply with ONLY the JSON list."""
-        write_json(probe_path, llm.call("haiku", prompt, check_probe, log=run.log("recall")))
+    else:
+        assert memory is not None
+        write_json(probe_path, memory_probe(memory))
+    if memory is not None:
+        run.state["sources"] = source_report(run, b, memory)
     probe = json.loads(probe_path.read_text())
     text = run.bank.read_text()
     playable, known = misses.playable_keys(text), misses.known_keys(text)
@@ -1045,54 +1127,91 @@ Never use "|" in a name. Reply with ONLY the JSON list."""
 
 # ---------------------------------------------------------------- stage: links
 
+def wiki_categories_of(title: str) -> list[str]:
+    t = title.replace(" ", "_")
+    rows = wikilocal.db().execute("SELECT lt.title FROM page p JOIN cl ON cl.page = p.id JOIN lt ON lt.id = cl.cat "
+                                  "WHERE p.ns = 0 AND p.title = ?", (t[:1].upper() + t[1:],)).fetchall()
+    return [r[0].replace("_", " ").lower() for r in rows]
+
+
+def find_articles(cid: str, b: dict) -> tuple[dict[str, str], str | None]:
+    """Answer -> Wikipedia article, from the local index alone (no LLM, no network): "<name> (<subject>)" or
+    "(<head noun>)" when that article exists; else the name, or an alias, when its article (redirects followed) sits
+    in a category naming the subject's head noun or in one of the plan's Wikipedia categories. Disambiguation pages and
+    one-character names never count, and an article two answers reach counts for neither. Checked against the
+    LLM-proposed, verified links of the approved banks (2026-11-29): 47% found the same article, 1% a different one
+    (often the better one: "Amoeba (operating system)" for Amoeba), 51% found none (score.py looks those up itself).
+    Also returns the prompt's own article."""
+    subj = re.sub(r"^name (?:an?|the)\s+(?:(?:type|kind|sort|form) of\s+)?", "", b["prompt"], flags=re.I).rstrip(".?!").lower()
+    last = re.findall(r"[a-z0-9]+", subj)[-1]
+    head = re.sub(r"(es|s)$", "", last) if len(last) > 4 else last
+    quals = list(dict.fromkeys([subj, re.sub(r"s$", "", subj), subj.split()[-1], head]))
+    plan_f = PLANS / f"{cid}.json"
+    wiki = {c.removeprefix("Category:").replace("_", " ").lower()
+            for c in (json.loads(plan_f.read_text()).get("wiki", []) if plan_f.exists() else []) if isinstance(c, str)}
+    out: dict[str, str] = {}
+    taken: set[str] = set()
+    for t_name in TIER_HEADINGS:
+        for a in b["tiers"].get(t_name, []):
+            names = [n for n in [a["name"], *a["aliases"]] if len(n.strip()) >= 2]
+            got = next((t for n in names[:1] for q in quals if (t := wikilocal.resolve(f"{n} ({q})"))
+                        and not wikilocal.is_disambiguation(t)), None)
+            if not got:
+                for n in names:
+                    t = wikilocal.resolve(n)
+                    if t and not wikilocal.is_disambiguation(t):
+                        cs = wiki_categories_of(t)
+                        if any(c in wiki for c in cs) or any(head in c for c in cs):
+                            got = t
+                            break
+            if got and got not in taken:
+                out[a["name"]] = got
+                taken.add(got)
+            elif got:  # shared: a list or parent article, not this answer's own
+                out.pop(next((k for k, v in out.items() if v == got), ""), None)
+    prompt_article = next((t for q in (subj, re.sub(r"s$", "", subj)) if (t := wikilocal.resolve(q))
+                           and not wikilocal.is_disambiguation(t)), None)
+    return out, prompt_article
+
+
 def stage_links(run: Run) -> None:
+    """bank/links/<id>.json, which score.py reads (clickstream evidence and hub articles): every answer the local
+    Wikipedia index finds an article for. Entries already there for current answers are kept (older ones were
+    LLM-proposed and verified); keys that are no longer answers are dropped."""
     b = parse_bank(run.bank)
-    links = REPO / "design" / "links"
-    batch = {"id": run.cid, "prompt": b["prompt"], "accepts": b["accepts"],
-             "answers": [{"name": a["name"], "aliases": a["aliases"], "tier": t}
-                         for t in TIER_HEADINGS for a in b["tiers"].get(t, [])]}
-    (links / "batches").mkdir(exist_ok=True)
-    write_json(links / "batches" / f"{run.cid}.json", batch)
-    proposed = links / "proposed" / f"{run.cid}.json"
-    names = {a["name"] for a in batch["answers"]}
-
-    def ok() -> bool:
-        def check(d):
-            if not (isinstance(d, dict) and isinstance(d.get("answers"), dict)):
-                raise ValueError("no answers object")
-            if set(d["answers"]) - names:
-                raise ValueError(f"unknown answers {sorted(set(d['answers']) - names)[:3]}")
-            if names - set(d["answers"]):
-                raise ValueError(f"missing answers {sorted(names - set(d['answers']))[:3]}")
-        return valid_file(proposed, check)
-
-    if not ok():
-        # Through the pass-A backend (llm.py), not design/links/run.sh's hard-wired agy: with the Gemini quota gone
-        # every links stage failed, and NULLION_A_BACKEND=claude never reached it.
-        proposed.unlink(missing_ok=True)
-        prompt = ((links / "prompt.md").read_text().replace("BATCH", str((links / "batches" / f"{run.cid}.json").relative_to(REPO)))
-                  .replace("OUT", str(proposed.relative_to(REPO))))
-
-        def check(d):
-            if not (isinstance(d, dict) and isinstance(d.get("answers"), dict)):
-                raise ValueError("no answers object")
-            if set(d["answers"]) - names:
-                raise ValueError(f"unknown answers {sorted(set(d['answers']) - names)[:3]}")
-            if names - set(d["answers"]):
-                raise ValueError(f"missing answers {sorted(names - set(d['answers']))[:5]}: one key per answer in the batch")
-        try:
-            llm.call("gemini", prompt, check, out_path=proposed, log=run.log("links"), retries=2)
-        except llm.LLMError as e:
-            raise PipelineError(f"links: {e} (see logs/links.log)") from e
-        if not ok():
-            raise PipelineError(f"{proposed.relative_to(REPO)} is missing or invalid (see logs/links.log)")
+    names = {a["name"] for t in TIER_HEADINGS for a in b["tiers"].get(t, [])}
+    f = REPO / "bank" / "links" / f"{run.cid}.json"
+    old = json.loads(f.read_text()) if f.exists() else {"prompt": None, "answers": {}}
+    found, prompt_article = find_articles(run.cid, b)
+    url = lambda t: "https://en.wikipedia.org/wiki/" + urllib.parse.quote(t.replace(" ", "_"), safe="()_,'-.!*:")  # noqa: E731
+    answers = {n: u for n, u in old["answers"].items() if n in names}
+    added = 0
+    for n, t in found.items():
+        if n not in answers:
+            answers[n] = url(t)
+            added += 1
     with global_lock("links"):
-        out = py(run, "links", "verify-links.py", run.cid)
-    got = json.loads((REPO / "bank" / "links" / f"{run.cid}.json").read_text())
-    share = len(got["answers"]) / max(1, len(names))
-    run.state["links"] = out.strip().splitlines()[-3:]
+        write_json(f, {"prompt": old.get("prompt") or (url(prompt_article) if prompt_article else None),
+                       "answers": dict(sorted(answers.items()))})
+    share = len(answers) / max(1, len(names))
+    run.state["links"] = f"{len(answers)}/{len(names)} answers have an article ({added} found now)"
     run.gate("links", "link coverage", "pass" if share >= MIN_LINK_SHARE else "warn",
-             f"{len(got['answers'])}/{len(names)} answers have a verified link ({share:.0%}); prompt link {'yes' if got.get('prompt') else 'no'}")
+             f"{run.state['links']} ({share:.0%}); score.py looks up the rest itself")
+
+
+# ---------------------------------------------------------------- stages: aliases, search (scripts that ran on the side)
+
+def stage_aliases(run: Run) -> None:
+    """alias-pass.py on this draft: other names players type, for entries that came out of the filter with none."""
+    with global_lock("bank"):
+        out = py(run, "aliases", "bank/alias-pass.py", run.cid, "--bare-only")
+    run.state["aliases"] = out.strip().splitlines()[-1]
+
+
+def stage_search(run: Run) -> None:
+    """search-names.py: the web-search query for every new tier line (bank/search/<id>.json), last, once lines settle."""
+    out = py(run, "search", "bank/search-names.py", run.cid)
+    run.state["search"] = out.strip().splitlines()[-1] if out.strip() else "done"
 
 
 # ---------------------------------------------------------------- stage: precision
@@ -1279,6 +1398,8 @@ def stage_report(run: Run, partial: str | None = None) -> None:
     lines += ["", "### Tiers", "", "| tier | answers | unconfirmed (auto) |", "|---|---|---|"]
     lines += [f"| {t} | {len(b['tiers'].get(t, []))} | {sum(a['auto'] for a in b['tiers'].get(t, []))} |" for t in TIER_HEADINGS]
     lines += ["", f"Inbox (never accepted in play): {len(b['inbox'])}.", ""]
+    if st.get("sources"):
+        lines += [f"Source gaps (report only, adopting a source is the owner's call): {st['sources']}.", ""]
     picks_file = run.mined / "picks.json"
     if picks_file.exists():
         ps = load_module("picks_sheet", REPO / "scripts" / "picks-sheet.py")
@@ -1302,7 +1423,7 @@ def stage_report(run: Run, partial: str | None = None) -> None:
 def execute(run: Run, stage: str, force: bool) -> None:
     fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
           "compare": lambda: stage_compare(run), "escalate": lambda: stage_escalate(run), "merge": lambda: stage_merge(run),
-          "obvious": lambda: stage_obvious(run), "recall": lambda: stage_recall(run), "links": lambda: stage_links(run),
+          "aliases": lambda: stage_aliases(run), "recall": lambda: stage_recall(run), "links": lambda: stage_links(run), "search": lambda: stage_search(run),
           "precision": lambda: stage_precision(run), "report": lambda: stage_report(run)}[stage]
     fn()
 

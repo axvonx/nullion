@@ -4,10 +4,10 @@ bpftrace and perf-tools script directories, so ftrace's own tracers, mmiotrace a
 
 Usage: python3 -I scripts/bank/source-audit.py <id>... | --approved | --drafts [--jobs J]
 
-Per category, one lean Haiku call (llm.py) sees the prompt, the scope spec's sub-kinds (or proposes sub-kinds when
-there is no spec), how the category is sourced (its plan, or its scripts/sources/<id>.py docstring) and every answer
-in the bank. Per sub-kind it estimates how many bank answers belong there, names well-known members it believes are
-missing, and proposes sources that enumerate the sub-kind. Nothing it says is trusted:
+No LLM call of its own (2026-11-29): the pipeline's recall stage asks Haiku once per category for the answers players
+would type per sub-kind and for sources that enumerate each sub-kind (scripts/bank/runs/<id>/memory.json). This
+script checks that list against the bank and the sources against the world; a category without memory.json is
+skipped (run the pipeline's recall stage). Nothing the model said is trusted:
   - a "missing" member counts only if no name or alias in the bank file (Inbox included) normalizes to it;
   - a Wikipedia category must exist in the local index (scripts/bank/wikilocal.py);
   - a GitHub path must answer `gh api repos/<repo>/contents/<path>`;
@@ -30,7 +30,6 @@ import urllib.request
 HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
-import llm  # noqa: E402
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
 import wikilocal  # noqa: E402  # pyright: ignore[reportMissingImports]
@@ -164,57 +163,33 @@ def check_source(s: dict, keys: set[str], missing: list[str]) -> dict:
             "raw_new": len(fresh), "relevant": relevant, "new": fresh[:12], "hits": hits}
 
 
-def audit(cid: str, trees: str) -> dict:
+def audit_from(cid: str, subkinds: list[dict]) -> dict:
+    """subkinds: memory.json's [{name, answers: [{name, aliases, depth}], sources: [...]}]. "in bank" counts the listed
+    answers the bank has a key for; "missing" the rest (the bank file, Inbox included, has no key for any name)."""
     path = misses.bank_file(cid)
     b = pipeline.parse_bank(path)
-    scope = pipeline.scope_text(cid)
-    subkinds = pipeline.scope_subkinds(scope) if scope else []
-    answers = [a["name"] for t in b["tiers"].values() for a in t]
     keys = bank_keys(path)
-    prompt = f"""You audit the answer bank of a computing-trivia game for WHOLE KINDS of answers its sources never name.
-Category prompt: "{b['prompt']}". Accepts: {b['accepts'] or 'any named kind of it'}.
-{('Its scope spec lists these sub-kinds: ' + '; '.join(subkinds)) if subkinds else 'It has no scope spec: first divide the category into 5-10 sub-kinds an expert would use (cover the deep corners, like ftrace tracers for "Linux tracing tool").'}
-How it is sourced now: {sourcing(cid)}
-Every answer in the bank ({len(answers)}): {'; '.join(answers)}
-
-Local corpora the pipeline can read (paths under ~/nullion-corpora):
-{trees}
-
-For EACH sub-kind: estimate how many of the bank's answers belong to it; list up to 10 well-known real members that
-are NOT in the bank (exact common names; none if it is well covered); and propose up to 3 sources that ENUMERATE that
-sub-kind's members, preferring authoritative registries and code: a Wikipedia category ("kind": "wiki", "ref":
-"Category:..."), a GitHub directory ("kind": "github", "ref": "owner/repo", "path": "dir/in/repo"), a path in the local
-corpora ("kind": "local", "ref": "kernel/linux-src/kernel/trace"), or a URL ("kind": "url"). Only sources you are
-confident exist at that exact path; they are verified and wrong ones are discarded.
-Reply with ONLY JSON: {{"subkinds": [{{"name": "...", "in_bank": <int>, "missing": ["..."], "sources": [{{"kind": "...", "ref": "...", "path": "...", "why": "short"}}]}}]}}"""
-
-    def check(d):
-        if not (isinstance(d, dict) and isinstance(d.get("subkinds"), list) and d["subkinds"]):
-            raise ValueError('need {"subkinds": [...]}')
-        for s in d["subkinds"]:
-            if not (isinstance(s, dict) and isinstance(s.get("name"), str) and isinstance(s.get("in_bank"), int)
-                    and isinstance(s.get("missing"), list) and isinstance(s.get("sources"), list)):
-                raise ValueError(f"bad sub-kind {str(s)[:120]}")
-        return d
-
-    log = REPO / "scripts" / "bank" / "runs" / cid / "logs" / "source-audit.log"
-    log.parent.mkdir(parents=True, exist_ok=True)
-    got = llm.call("haiku", prompt, check, log=log)
     rows = []
-    for s in got["subkinds"]:
-        missing = [m for m in s["missing"] if isinstance(m, str) and misses.norm(m) and misses.norm(m) not in keys]
-        srcs = [dict(src, check=check_source(src, keys, missing)) for src in s["sources"] if isinstance(src, dict)]
-        rows.append({"name": s["name"], "in_bank": s["in_bank"], "missing": missing,
-                     "claimed_missing": len(s["missing"]), "sources": srcs})
-    # Verified gaps: members no bank name matches, plus a third of what relevant listings would add (capped), plus
-    # missing members a source file was seen to name (those are the cheapest wins: the source exists and has them).
+    for s in subkinds:
+        listed = s.get("answers", [])
+        have = [a for a in listed if any(misses.norm(n) in keys for n in [a["name"], *a.get("aliases", [])])]
+        missing = [a["name"] for a in listed if a not in have]
+        srcs = [dict(src, check=check_source(src, keys, missing)) for src in s.get("sources", []) if isinstance(src, dict)]
+        rows.append({"name": s["name"], "in_bank": len(have), "missing": missing, "claimed_missing": len(missing), "sources": srcs})
     score = (sum(len(r["missing"]) for r in rows)
              + sum(min(30, x["check"].get("yield", 0)) for r in rows for x in r["sources"]) / 3
              + sum(len(x["check"].get("hits", [])) for r in rows for x in r["sources"]))
-    rec = {"cid": cid, "status": b["status"], "answers": len(answers), "has_scope": bool(scope), "rows": rows,
-           "score": round(score, 1)}
+    rec = {"cid": cid, "status": b["status"], "answers": sum(len(v) for v in b["tiers"].values()),
+           "has_scope": bool(pipeline.scope_text(cid)), "rows": rows, "score": round(score, 1)}
     write_report(rec, b["prompt"])
     return rec
+
+
+def audit(cid: str) -> dict:
+    mem = REPO / "scripts" / "bank" / "runs" / cid / "memory.json"
+    if not mem.exists():
+        raise ValueError(f"{mem.relative_to(REPO)} missing: run the pipeline's recall stage first")
+    return audit_from(cid, json.loads(mem.read_text())["subkinds"])
 
 
 def write_report(rec: dict, prompt: str) -> None:
@@ -252,17 +227,16 @@ def main() -> int:
             ids += [p.stem for p in files if pipeline.parse_bank(p)["status"] == st and pipeline.parse_bank(p)["tiers"]]
     if not ids:
         raise SystemExit(__doc__)
-    trees = local_trees()
     results, failed = [], []
     with concurrent.futures.ThreadPoolExecutor(jobs) as ex:
-        futs = {ex.submit(audit, c, trees): c for c in ids}
+        futs = {ex.submit(audit, c): c for c in ids}
         for f in concurrent.futures.as_completed(futs):
             c = futs[f]
             try:
                 r = f.result()
                 results.append(r)
-                print(f"{c}: score {r['score']}, {sum(len(x['missing']) for x in r['rows'])} verified missing", flush=True)
-            except (llm.LLMError, OSError, ValueError, SystemExit, pipeline.PipelineError) as e:
+                print(f"{c}: score {r['score']}, {sum(len(x['missing']) for x in r['rows'])} listed answers missing", flush=True)
+            except (OSError, ValueError, SystemExit, pipeline.PipelineError) as e:
                 failed.append(f"{c}: {e}")
                 print(f"{c}: FAILED: {e}", file=sys.stderr, flush=True)
     prev = OUT / "summary.json"
