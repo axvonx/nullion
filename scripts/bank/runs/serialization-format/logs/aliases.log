@@ -1,3 +1,10 @@
 --- haiku call, 11s, exit 0, prompt 3135 chars, stdout 140 chars
 {"aliases": {"CSV": ["CSV file"], "TSV": ["TSV file"], "YAML": ["YAML file"], "TOML": ["TOML file"], "Plist": ["plist file"]}, "merges": []}
 stderr: usage: 2514 in, 2280 out
+--- haiku call, 11s, exit 0, prompt 5794 chars, stdout 1673 chars
+Common Data Representation": ["CDR"], "Turtle": ["Terse RDF Triple Language"], "WDDX": ["Web Distributed Data eXchange"], "OGDL": ["Ordered Graph Data Language"], "OpenDDL": ["Open Data Description Language"], "HDT": ["Header Dictionary Triples"], "JsonML": ["JSON Markup Language"], "IDoc": ["Intermediate Document"]}, "queries": {"GeoJSON": "GeoJSON geospatial data format", "Efficient XML Interchange": "Efficient XML Interchange EXI binary XML format", "PHP serialize": "PHP serialize format serialization", "JSON-LD": "JSON-LD JSON for Linked Data", "Netstring": "netstring serialization format", "SGML": "SGML Standard Generalized Markup Language", "Action Message Format": "Action Message Format AMF Adobe Flash", "Delimiter-separated values": "delimiter-separated values DSV file format", "PER": "PER Packed Encoding Rules ASN.1", "Common Data Representation": "Common Data Representation CDR CORBA", "Fast Infoset": "Fast Infoset binary XML ITU-T", "Turtle": "Turtle RDF serialization format", "WDDX": "WDDX Web Distributed Data eXchange", "OGDL": "OGDL Ordered Graph Data Language", "OpenDDL": "OpenDDL Open Data Description Language", "SDXF": "SDXF structured data exchange format", "HDT": "HDT Header Dictionary Triples RDF format", "JsonML": "JsonML JSON Markup Language", "IDoc": "IDoc SAP Intermediate Document format", "Data Interchange Format": "Data Interchange Format DIF spreadsheet", "JData": "JData JSON data annotation format", "Recutils": "GNU recutils text database format"}}
+stderr: usage: 3474 in, 2593 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py serialization-format --bare-only --with-search  [11s, exit 0]
+serialization-format: {'cid': 'serialization-format', 'applied': 0, 'proposed': 10, 'dropped': 2}
+1 categories: 0 entries got aliases, 10 proposals
+

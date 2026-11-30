@@ -63,3 +63,16 @@ In the bank file but not scored: none
 ## Precision sample
 
 20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
+
+## Re-source report
+
+2026-11-30 06:04 UTC, scripts/bank/resource.py (pipeline v1, 0572938+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 44 -> 44 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 58): 31 -> 31 playable. Still missed (no source names them; add by hand if they belong): Lisp 2 mark-compact, Morris sliding compaction, Dijkstra on-the-fly collector, Hughes timestamp collector, GHC garbage collector, Cheney on the MTA, Baker's real-time copying, Bartlett mostly-copying, Lua incremental collector, Go's concurrent tri-color collector, Concurrent Copying collector, Stopless, Sliding views, Generational mark-sweep, Generation scavenging, V8 Scavenger, RGenGC, Erlang per-process GC, Lieberman-Hewitt, Appel simple generational, Region-based collection, Sticky Immix, CPython refcount with cycle collector, Automatic Reference Counting, Collins's reference counting, Recycler, Reference listing.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none. Note: kept plan source openjdk/jdk/src/hotspot/share/gc lists 7 entries now (below the floor of 8 for a new source).
+- Cost: 1 calls, 4,968 tokens in, 19,997 out; 117 s wall (scope 26s, memory 77s, sources 13s, pipeline 1s).
+
+### Added, by tier
+

@@ -7,7 +7,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - SPHINCS (auto)
 
 ## Works on my machine
-- Falcon | FN-DSA
+- Falcon | FN-DSA | Falcon (signature scheme)
   note: Fast-Fourier Lattice-based Compact Signatures — the NTRU pick everyone reaches for after Dilithium.
 
 ## Null pointer exception
@@ -39,7 +39,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - EagleSign (auto)
 - SOFIA (auto)
 - SLH-DSA | SPHINCS+ (auto)
-- UOV | Unbalanced Oil and Vinegar (auto)
+- UOV | Unbalanced Oil and Vinegar | Unbalanced oil and vinegar scheme (auto)
 - MAYO (auto)
 - Rainbow (auto)
 - Picnic (auto)
@@ -51,12 +51,14 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - XMSS-MT (auto)
 - HSS | Hierarchical Signature System (auto)
 - MQDSS (auto)
-- BLISS | Bimodal Lattice Signature Scheme (auto)
+- BLISS | Bimodal Lattice Signature Scheme | BLISS signature scheme (auto)
 - HAWK (auto)
 - MEDS (auto)
 - Wave (auto)
 - LMS | Leighton-Micali Signature (auto)
 - Merkle signature scheme | MSS (auto)
+- GGH | GGH signature scheme (auto)
+- NTRUSign (auto)
 
 ## Bit Flip
 - SQIsign
@@ -76,6 +78,5 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - TUOV | TUOV [ 97 ] (suggested: heisenbug)
 - SPHINCS-α | SPHINCS-alpha (suggested: heisenbug)
 - Xifrat1-Sign.I (suggested: heisenbug)
-- NTRUSign (suggested: race)
 - HFE (suggested: heisenbug)
 - Lamport (suggested: leak)

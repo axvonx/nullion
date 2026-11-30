@@ -1,153 +1,60 @@
 [
  {
-  "name": "Thrift",
-  "aliases": [
-   "Apache Thrift"
-  ],
-  "tier": "Null pointer exception"
+  "name": "Fast Infoset",
+  "aliases": [],
+  "tier": "Race condition"
  },
  {
-  "name": "TOML",
-  "aliases": [
-   "Tom's Obvious Minimal Language"
-  ],
-  "tier": "Null pointer exception"
+  "name": "PER",
+  "aliases": [],
+  "tier": "Race condition"
  },
  {
-  "name": "ASN.1",
+  "name": "PHP serialize",
   "aliases": [
-   "Abstract Syntax Notation One"
+   "PHP serialization format"
   ],
-  "tier": "Null pointer exception"
+  "tier": "Memory leak"
  },
  {
-  "name": "TSV",
+  "name": "Data Interchange Format",
   "aliases": [
-   "tab-separated values"
+   "DIF"
   ],
-  "tier": "Null pointer exception"
+  "tier": "Heisenbug"
  },
  {
-  "name": "Gob",
+  "name": "Action Message Format",
   "aliases": [
-   "Go gob",
-   "encoding/gob"
+   "AMF"
   ],
-  "tier": "Null pointer exception"
+  "tier": "Memory leak"
  },
  {
-  "name": "MessagePack",
-  "aliases": [
-   "msgpack"
-  ],
-  "tier": "Null pointer exception"
+  "name": "OGDL",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "INI",
-  "aliases": [
-   "INI file"
-  ],
-  "tier": "Null pointer exception"
+  "name": "Turtle",
+  "aliases": [],
+  "tier": "Race condition"
  },
  {
-  "name": "Pickle",
+  "name": "Delimiter-separated values",
   "aliases": [
-   "Python pickle",
-   "pickle format"
+   "DSV"
   ],
-  "tier": "Null pointer exception"
+  "tier": "Memory leak"
  },
  {
-  "name": "Plist",
-  "aliases": [
-   "property list",
-   "Apple property list"
-  ],
-  "tier": "Null pointer exception"
+  "name": "JsonML",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "Java serialization",
-  "aliases": [
-   "Java object serialization",
-   "Java serialisation"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Parquet",
-  "aliases": [
-   "Apache Parquet"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "JSON Lines",
-  "aliases": [
-   "JSONL",
-   "NDJSON",
-   "newline-delimited JSON"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "CBOR",
-  "aliases": [
-   "Concise Binary Object Representation"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "XML",
-  "aliases": [
-   "eXtensible Markup Language",
-   "xml file"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "XDR",
-  "aliases": [
-   "External Data Representation"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Avro",
-  "aliases": [
-   "Apache Avro"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "YAML",
-  "aliases": [
-   "YAML Ain't Markup Language",
-   "yml"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "Java properties",
-  "aliases": [
-   "properties file",
-   ".properties"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "BSON",
-  "aliases": [
-   "Binary JSON"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Protocol Buffers",
-  "aliases": [
-   "protobuf",
-   "protocol buffer",
-   "Google Protocol Buffers"
-  ],
-  "tier": "Null pointer exception"
+  "name": "JSON-LD",
+  "aliases": [],
+  "tier": "Memory leak"
  }
 ]

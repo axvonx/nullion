@@ -1,246 +1,53 @@
 {
  "post-quantum-signature-scheme": [
   {
-   "name": "ML-DSA",
+   "name": "NTRUSign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GGH",
    "aliases": [
-    "Dilithium",
-    "CRYSTALS-Dilithium"
+    "GGH signature scheme"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   },
   {
-   "name": "Falcon",
+   "name": "HFE",
    "aliases": [
-    "FN-DSA"
+    "Hidden Field Equations"
    ],
-   "pin": "womm"
-  },
-  {
-   "name": "SLH-DSA",
-   "aliases": [
-    "SPHINCS+"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "UOV",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SQIsign",
-   "aliases": [],
-   "pin": "bitflip"
-  },
-  {
-   "name": "MAYO",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "CROSS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FAEST",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MQOM",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "QR-UOV",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SDitH",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SNOVA",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SPHINCS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Rainbow",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "GeMSS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "LUOV",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Picnic",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "qTESLA",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "XMSS",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "XMSS-MT",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "LMS",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "HSS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "MQDSS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "BLISS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "GLP",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HAWK",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "LESS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "MEDS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "PERK",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RYDE",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Mirath",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Biscuit",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HuFu",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SQUIRRELS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FuLeeca",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Wave",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Raccoon",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DME-Sign",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ALTEQ",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Lamport signature",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Winternitz one-time signature",
-   "aliases": [
-    "W-OTS",
-    "W-OTS+"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Merkle signature scheme",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Gravity-SPHINCS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "pqsigRM",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "EagleSign",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SOFIA",
-   "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race",
+   "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Falcon",
+    "b": "GGH",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BLISS",
+    "b": "GGH",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Merkle signature scheme",
+    "b": "GGH",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "post-quantum-signature-scheme": [
    "signature",

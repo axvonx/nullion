@@ -6,92 +6,58 @@ Counts only rows that also mention: serialization, data format.
 
 ## serialization-format
 
-2 candidates; 0 with no evidence.
+28 candidates; 22 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| JSON | 2 | 11 | 84 | 0.40 | womm | pin | off-by-one | — |
-| CSV | 0 | 0 | 20 | 0.40 | bitflip | pin | off-by-one | — |
+| JSON-LD | 1 | 1 | 3 | 0.40 | npe | judge | npe | — |
+| Packed Encoding Rules | 0 | 0 | 1 | 0.40 | race | judge | race | — |
+| SGML | 0 | 0 | 1 | 0.40 | leak | judge | leak | — |
+| HDT | 0 | 0 | 1 | 0.40 | heisenbug | judge | heisenbug | — |
+| Data Interchange Format | 0 | 0 | 1 | 0.40 | heisenbug | judge | heisenbug | — |
+| Turtle | 0 | 0 | 4 | 0.40 | race | judge | race | — |
+| Netstring ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Fast Infoset ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GeoJSON ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Basic Encoding Rules ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Distinguished Encoding Rules ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| XML Encoding Rules ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Octet encoding rules ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Generic String Encoding Rules ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| JSON encoding rules ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Efficient XML Interchange ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Common Data Representation ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OGDL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Open Data Description Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WDDX ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Action Message Format ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| JsonML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PHP serialization format ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| IDoc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| JData ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Delimiter-separated values ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Recutils ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SDXF ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
 Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: asn.1, avro, bencode, bson, cap'n proto, cbor, csv, edn, flatbuffers, gob, hessian, ini, ion, java properties, java serialization, json, json lines, messagepack, parquet, pickle, plist, protocol buffers, s-expressions, smile, thrift, toml, tsv, ubjson, xdr, xml, yaml
 
+## Re-source report
 
-## Precision sample
+2026-11-30 05:56 UTC, scripts/bank/resource.py (pipeline v1, 8159dfa+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 15/20 also have an acceptable tier. Not members: none.
+- Answers: 31 -> 53 (22 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 57): 25 -> 34 playable. Still missed (no source names them; add by hand if they belong): JSON5, HJSON, JSON Text Sequences, Rison, Sereal, NBT, Bond, BER, DER, ASN.1 CER, ASN.1 OER, ASN.1 XER, Thrift compact protocol, RDF/XML, HTML data islands, WBXML, N-Triples, Notation3, NDR, TNetstrings, Simple Binary Encoding, RLP, SSZ.
+- Precision on added answers: 10/10 members; tier questionable: Fast Infoset.
+- Sources added to the plan: Category:Data serialization formats, refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt.
+- Cost: 7 calls, 36,268 tokens in, 37,455 out; 139 s wall (scope 7s, memory 48s, pipeline 55s, names 11s, precision 17s).
 
-## Pipeline report
+### Added, by tier
 
-Generated 2026-11-27 19:04 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-Needs a human look:
-- scripts/bank/plans/serialization-format.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (CSV; JSON): the owner vets them
-- scripts/bank/obvious-draft/serialization-format.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| obvious coverage | PASS | 30/30 obvious answers accepted |
-| duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | PASS | 29/30 answers have a verified link (97%); prompt link yes |
-| precision | PASS | 20/20 sampled answers are members (100%), 15/20 with acceptable tier |
-| answer count | WARN | 30 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 2 | 2 |
-| Works on my machine | 1 | 0 |
-| Null pointer exception | 26 | 26 |
-| Memory leak | 0 | 0 |
-| Race condition | 0 | 0 |
-| Heisenbug | 0 | 0 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 1.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
-## serialization-format
-_Name a data serialization format_
-
-Works on my machine:
-- [ ] Quoted-Printable
-- [ ] Ascii85
-- [ ] mbox
-- [ ] other: 
-
-Bit Flip:
-- [ ] PAX
-- [ ] Ascii85
-- [ ] Quoted-Printable
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 11 |
-| harvest | done | 2 |
-| filter | done | 34 |
-| compare | done | 0 |
-| escalate | done | 14 |
-| merge | done | 7 |
-| obvious | done | 20 |
-| dupes | done | 0 |
-| links | done | 22 |
-| precision | done | 28 |
-| report | running |  |
+- **Null pointer exception** (1): GeoJSON
+- **Memory leak** (7): Efficient XML Interchange, PHP serialize, JSON-LD, Netstring, SGML, Action Message Format, Delimiter-separated values
+- **Race condition** (5): PER, Common Data Representation, Fast Infoset, Turtle, WDDX
+- **Heisenbug** (9): OGDL, OpenDDL, SDXF, HDT, JsonML, IDoc, Data Interchange Format, JData, Recutils

@@ -1,156 +1,58 @@
 [
  {
-  "name": "One-time pad",
-  "aliases": [
-   "Vernam cipher",
-   "Vernam",
-   "OTP"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "Affine cipher",
-  "aliases": [
-   "affine",
-   "Affine code"
-  ],
+  "name": "Transposition cipher",
+  "aliases": [],
   "tier": "Null pointer exception"
  },
  {
-  "name": "Book cipher",
+  "name": "Grille (cryptography)",
   "aliases": [
-   "book code"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Nihilist cipher",
-  "aliases": [
-   "Nihilist"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Hill cipher",
-  "aliases": [
-   "Hill"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Purple cipher",
-  "aliases": [
-   "Purple machine",
-   "Angooki Taipu B"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Pigpen cipher",
-  "aliases": [
-   "pigpen",
-   "Freemason cipher"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "ADFGX",
-  "aliases": [
-   "ADFGX cipher"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "Hebern machine",
-  "aliases": [
-   "Hebern rotor machine",
-   "Hebern"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Columnar transposition",
-  "aliases": [
-   "columnar transposition cipher",
-   "columnar cipher"
+   "Grille"
   ],
   "tier": "Memory leak"
  },
  {
-  "name": "Bazeries cylinder",
-  "aliases": [
-   "Bazeries"
-  ],
-  "tier": "Null pointer exception"
+  "name": "M-325",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "Cardan grille",
+  "name": "NEMA (machine)",
   "aliases": [
-   "Cardano grille",
-   "grille cipher"
+   "NEMA"
   ],
-  "tier": "Null pointer exception"
+  "tier": "Race condition"
  },
  {
-  "name": "Lorenz cipher",
-  "aliases": [
-   "Lorenz machine",
-   "Lorenz SZ40",
-   "Tunny"
-  ],
-  "tier": "Null pointer exception"
+  "name": "Lacida",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "Baconian cipher",
-  "aliases": [
-   "Bacon's cipher",
-   "Bacon cipher"
-  ],
-  "tier": "Null pointer exception"
+  "name": "Arnold Cipher",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "Jefferson wheel cipher",
+  "name": "Schlüsselgerät 39",
   "aliases": [
-   "Jefferson disk",
-   "Jefferson cipher"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Running key cipher",
-  "aliases": [
-   "running key"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Gronsfeld cipher",
-  "aliases": [
-   "gronsfeld"
+   "SG-39"
   ],
   "tier": "Heisenbug"
  },
  {
-  "name": "Playfair cipher",
-  "aliases": [
-   "playfair",
-   "Wheatstone-Playfair"
-  ],
-  "tier": "Memory leak"
+  "name": "Reservehandverfahren",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "Enigma",
-  "aliases": [
-   "Enigma machine",
-   "Enigma cipher"
-  ],
-  "tier": "Null pointer exception"
+  "name": "Sheshach",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "Four-square cipher",
-  "aliases": [
-   "foursquare"
-  ],
-  "tier": "Race condition"
+  "name": "Rasterschlüssel 44",
+  "aliases": [],
+  "tier": "Heisenbug"
  }
 ]

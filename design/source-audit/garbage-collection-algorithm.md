@@ -1,56 +1,55 @@
 # Source audit: garbage-collection-algorithm (Name a garbage collection algorithm)
 
-Status approved, 48 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 44 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## Concurrent, incremental, real-time and barriers · ~12 in bank · 7 verified missing
+## generational collectors · ~5 in bank · 7 verified missing
 
-Missing: Doligez–Leroy–Gonthier collector, Dijkstra–Lamport on-the-fly collector, Staccato, Stopless, Yuasa deletion barrier, Dijkstra write barrier, Steele write barrier
+Missing: Generational mark-sweep, Generation scavenging, V8 Scavenger, RGenGC, Erlang per-process GC, Lieberman-Hewitt, Appel simple generational
 
-- ~ github `openjdk/jdk src/hotspot/share/gc/z`: 242 entries, 0 already in the bank, 242 new (shares almost nothing with the bank: probably not a list of this category). New: c1, c2, jvmFlagConstraintsZ, jvmFlagConstraintsZ, vmStructs z, vmStructs z, zAbort, zAbort, zAbort.inline, zAdaptiveHeap
-- ~ github `openjdk/jdk src/hotspot/share/gc/shenandoah`: 190 entries, 1 already in the bank, 189 new (shares almost nothing with the bank: probably not a list of this category). New: c1, c2, heuristics, mode, shenandoahAffiliation, shenandoahAgeCensus, shenandoahAgeCensus, shenandoahAgeCensus.inline, shenandoahAllocRate, shenandoahAllocRate.inline
+- ✗ local `src/openjdk/src/hotspot/share/gc/serial`: no such path under ~/nullion-corpora
+- ✗ local `src/openjdk/src/hotspot/share/gc/parallel`: no such path under ~/nullion-corpora
+- ~ github `v8/v8 src/heap`: 194 entries, 2 already in the bank, 192 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: DIR METADATA, OWNERS, WRITE BARRIER, allocation observer, allocation observer, allocation result, allocation stats, array buffer sweeper, array buffer sweeper, base page inl
 
-## Reference counting and cycle collection · ~9 in bank · 4 verified missing
+## reference counting · ~4 in bank · 5 verified missing
 
-Missing: Recycler, Lins's cycle collection, Sticky reference counting, Levanoni–Petrank on-the-fly reference counting
+Missing: CPython refcount with cycle collector, Automatic Reference Counting, Collins's reference counting, Recycler, Reference listing
 
-- ✗ local `src/cpython/Modules gcmodule.c`: no such path under ~/nullion-corpora
+- ✗ local `src/cpython/Modules`: no such path under ~/nullion-corpora
 - ✗ wiki `Category:Garbage_collection_(computer_science)`: no such category in the local index
 
-## Tracing, marking and compaction · ~7 in bank · 4 verified missing
+## tracing collectors · ~5 in bank · 4 verified missing
 
-Missing: Jonkers' algorithm, Haddon–Waite algorithm, Two-finger compaction, Lindstrom's algorithm
-
-- ✗ wiki `Category:Garbage_collection_(computer_science)`: no such category in the local index
-
-## Generational · ~7 in bank · 3 verified missing
-
-Missing: Generation scavenging, Older-first collector, Lieberman–Hewitt collector
-
-- ~ github `openjdk/jdk src/hotspot/share/gc/parallel`: 54 entries, 0 already in the bank, 54 new (shares almost nothing with the bank: probably not a list of this category). New: jvmFlagConstraintsParallel, jvmFlagConstraintsParallel, mutableNUMASpace, mutableNUMASpace, mutableSpace, mutableSpace, objectStartArray, objectStartArray, objectStartArray.inline, parMarkBitMap
-- ~ github `dotnet/runtime src/coreclr/gc`: 70 entries, 0 already in the bank, 70 new (shares almost nothing with the bank: probably not a list of this category). New: CMakeLists, allocation, background, card table, collect, dac gcheap fields, dac generation fields, datadescriptor, diagnostics, dynamic heap count
-
-## Conservative and accurate scanning · ~4 in bank · 2 verified missing
-
-Missing: Bartlett mostly-copying collector, Mostly-copying garbage collection
+Missing: Lisp 2 mark-compact, Morris sliding compaction, Dijkstra on-the-fly collector, Hughes timestamp collector
 
 - ✗ wiki `Category:Garbage_collection_(computer_science)`: no such category in the local index
+- ✓ url `https://www.cs.kent.ac.uk/people/staff/rej/gcbib/`: HTTP 200, 5291 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
+- ✗ local `src/openjdk/src/hotspot/share/gc/shared`: no such path under ~/nullion-corpora
 
-## Region and heap-layout · ~3 in bank · 2 verified missing
+## copying collectors · ~3 in bank · 4 verified missing
 
-Missing: Sticky Immix, Mark-region collector
-
-- ~ github `openjdk/jdk src/hotspot/share/gc/g1`: 259 entries, 0 already in the bank, 259 new (shares almost nothing with the bank: probably not a list of this category). New: c1, c2, g1AllocRegion, g1AllocRegion, g1AllocRegion.inline, g1Allocator, g1Allocator, g1Allocator.inline, g1Analytics, g1Analytics
-
-## Production runtime collectors · ~3 in bank · 2 verified missing
-
-Missing: .NET Workstation GC, .NET Background GC
-
-- ~ github `openjdk/jdk src/hotspot/share/gc/epsilon`: 15 entries, 0 already in the bank, 15 new (shares almost nothing with the bank: probably not a list of this category). New: epsilonArguments, epsilonArguments, epsilonBarrierSet, epsilonBarrierSet, epsilonHeap, epsilonHeap, epsilonInitLogger, epsilonInitLogger, epsilonMemoryPool, epsilonMemoryPool
-- ~ github `dotnet/runtime src/coreclr/gc`: 70 entries, 0 already in the bank, 70 new (shares almost nothing with the bank: probably not a list of this category). New: CMakeLists, allocation, background, card table, collect, dac gcheap fields, dac generation fields, datadescriptor, diagnostics, dynamic heap count
-
-## Copying and evacuation · ~5 in bank · 1 verified missing
-
-Missing: Fenichel–Yochelson collector
+Missing: GHC garbage collector, Cheney on the MTA, Baker's real-time copying, Bartlett mostly-copying
 
 - ✗ wiki `Category:Garbage_collection_(computer_science)`: no such category in the local index
+- ✓ url `https://www.cs.kent.ac.uk/people/staff/rej/gcbib/`: HTTP 200, 5291 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
+
+## concurrent collectors · ~7 in bank · 4 verified missing
+
+Missing: Go's concurrent tri-color collector, Concurrent Copying collector, Stopless, Sliding views
+
+- ~ github `openjdk/jdk src/hotspot/share/gc/z`: 242 entries, 0 already in the bank, 242 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: c1, c2, jvmFlagConstraintsZ, jvmFlagConstraintsZ, vmStructs z, vmStructs z, zAbort, zAbort, zAbort.inline, zAdaptiveHeap
+- ~ github `golang/go src/runtime`: 817 entries, 0 already in the bank, 817 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: HACKING, mkmalloc, abi test, alg, align runtime test, align test, arena, arena test, asan, asan
+- ✗ local `src/openjdk/src/hotspot/share/gc/shenandoah`: no such path under ~/nullion-corpora
+
+## region-based collectors · ~4 in bank · 2 verified missing
+
+Missing: Region-based collection, Sticky Immix
+
+- ✗ local `src/openjdk/src/hotspot/share/gc/g1`: no such path under ~/nullion-corpora
+- ✗ wiki `Category:Garbage_collection_(computer_science)`: no such category in the local index
+
+## incremental collectors · ~3 in bank · 1 verified missing
+
+Missing: Lua incremental collector
+
+- ✓ url `https://www.cs.kent.ac.uk/people/staff/rej/gcbib/`: HTTP 200, 5291 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract

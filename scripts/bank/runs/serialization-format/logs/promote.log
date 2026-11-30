@@ -1,0 +1,15 @@
+serialization-format: 22 promoted
+  stays (no source names it): - OER (suggested: heisenbug)
+  stays (the filter did not keep it): - Apache Arrow (suggested: leak)
+  stays (the filter did not keep it): - D-Bus | D-Bus Message Protocol (suggested: race)
+  stays (the filter did not keep it): - Netstrings (suggested: race)
+  stays (the filter did not keep it): - OPC UA Binary (suggested: race)
+  stays (the filter did not keep it): - XML-RPC (suggested: leak)
+  stays (no source names it): - BER (suggested: leak)
+  stays (no source names it): - DER (suggested: race)
+  stays (no source names it): - XER (suggested: race)
+  stays (no source names it): - JER (suggested: race)
+  stays (no source names it): - GSER (suggested: heisenbug)
+  stays (the filter did not keep it): - HL7 | Health Level 7 (suggested: leak)
+  stays (the filter did not keep it): - FHIR | Fast Healthcare Interoperability Resources (suggested: leak)
+22 lines promoted

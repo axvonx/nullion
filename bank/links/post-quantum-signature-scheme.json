@@ -1,12 +1,18 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
  "answers": {
+  "BLISS": "https://en.wikipedia.org/wiki/BLISS_signature_scheme",
+  "Falcon": "https://en.wikipedia.org/wiki/Falcon_(signature_scheme)",
+  "GGH": "https://en.wikipedia.org/wiki/GGH_signature_scheme",
   "HSS": "https://www.rfc-editor.org/rfc/rfc8554",
   "LMS": "https://www.rfc-editor.org/rfc/rfc8554",
   "Lamport signature": "https://en.wikipedia.org/wiki/Lamport_signature",
+  "ML-DSA": "https://en.wikipedia.org/wiki/Lattice-based_cryptography",
   "Merkle signature scheme": "https://en.wikipedia.org/wiki/Merkle_signature_scheme",
+  "NTRUSign": "https://en.wikipedia.org/wiki/NTRUSign",
   "SLH-DSA": "https://en.wikipedia.org/wiki/SPHINCS",
   "SPHINCS": "https://en.wikipedia.org/wiki/SPHINCS",
+  "SQIsign": "https://en.wikipedia.org/wiki/SQIsign",
   "UOV": "https://en.wikipedia.org/wiki/Unbalanced_oil_and_vinegar_scheme",
   "Winternitz one-time signature": "https://en.wikipedia.org/wiki/Lamport_signature",
   "XMSS": "https://www.rfc-editor.org/rfc/rfc8391",

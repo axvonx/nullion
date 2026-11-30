@@ -1,0 +1,195 @@
+## source: torvalds/linux/net/ipv4 (file names)
+Kconfig
+Makefile
+af_inet
+ah4
+arp
+bpf_tcp_ca
+bpf_tcp_ops
+cipso_ipv4
+datagram
+devinet
+esp4
+esp4_offload
+fib_frontend
+fib_lookup
+fib_notifier
+fib_rules
+fib_semantics
+fib_trie
+fou_bpf
+fou_core
+fou_nl
+gre_demux
+gre_offload
+icmp
+igmp
+igmp_internal
+inet_connection_sock
+inet_diag
+inet_fragment
+inet_hashtables
+inet_timewait_sock
+inetpeer
+ip_forward
+ip_fragment
+ip_gre
+ip_input
+ip_options
+ip_output
+ip_sockglue
+ip_tunnel
+ip_tunnel_core
+ip_vti
+ipcomp
+ipconfig
+ipip
+ipmr
+ipmr_base
+metrics
+netfilter
+netlink
+nexthop
+ping
+proc
+protocol
+raw
+raw_diag
+route
+syncookies
+sysctl_net_ipv4
+tcp
+tcp_ao
+tcp_bpf
+tcp_cong
+tcp_diag
+tcp_fastopen
+tcp_input
+tcp_ipv4
+tcp_metrics
+tcp_minisocks
+tcp_offload
+tcp_output
+tcp_plb
+tcp_recovery
+tcp_roccet
+tcp_timer
+tcp_ulp
+tunnel4
+udp
+udp_bpf
+udp_diag
+udp_offload
+udp_tunnel_core
+udp_tunnel_nic
+udp_tunnel_stub
+xfrm4_input
+xfrm4_output
+xfrm4_policy
+xfrm4_protocol
+xfrm4_state
+xfrm4_tunnel
+## source: freebsd/freebsd-src/sys/netinet/cc (file names)
+cc
+cc_hd
+cc_module
+## source: freebsd/freebsd-src/sys/netinet/tcp_stacks (file names)
+rack
+rack_bbr_common
+rack_pcm
+sack_filter
+tailq_hash
+tcp_rack
+## source: refs/wikipedia-lists/TCP_congestion_control.links.txt (registry lines)
+4.3BSD
+5G
+Acknowledgement (data networks)
+Additive increase/multiplicative decrease
+Advertising network
+Algorithm
+ArXiv (identifier)
+BSD UNIX
+Bandwidth (computing)
+Bandwidth-delay product
+Bibcode (identifier)
+Bufferbloat
+CUBIC TCP
+Cellular network
+CiteSeerX (identifier)
+Cloud computing
+Computer Consoles Inc.
+Congestion control
+Congestive collapse
+Control system
+DD-WRT
+Data link layer
+Doi (identifier)
+End-to-end principle
+Explicit Congestion Notification
+FAST TCP
+Fairness measure
+FreeBSD
+Goodput
+Google
+HTTP persistent connections
+Hdl (identifier)
+ISBN (identifier)
+ISSN (identifier)
+Internet
+Internet Engineering Task Force
+Internet host
+Jim Kurose
+L4S
+LTE (telecommunication)
+Lake Tahoe
+Larry Peterson
+Like button
+Linux
+Linux kernel
+Long fat network
+Max-min fairness
+Maximum segment size
+Michael J. Karels
+Microsoft
+Multi-access edge computing
+NYU
+Nandita Dukkipati
+Network congestion
+Network latency
+Online game
+Operating system
+Packet loss
+Plug-in (computing)
+Proportional control
+Protocol stack
+QUIC
+Quality of service
+RFC (identifier)
+Random Early Detection
+Reno, Nevada
+Round-trip delay
+Round-trip delay time
+S2CID (identifier)
+Sliding window
+Social networking service
+Speed of convergence
+System administrator
+TCP Friendly Rate Control
+TCP SACK
+TCP tuning
+Transmission Control Protocol
+University of Arizona
+Van Jacobson
+Vehicular communication systems
+Video conferencing
+Virtual reality
+Web analytics
+Web browsers
+Web server
+Windows 11, version 24H2
+Windows Server 2008
+Windows Server 2025
+Windows Vista
+Wireless network
+YouTube
+Zeta-TCP

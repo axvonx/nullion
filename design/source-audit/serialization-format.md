@@ -1,64 +1,39 @@
 # Source audit: serialization-format (Name a data serialization format)
 
-Status approved, 31 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 31 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## Configuration file languages · ~5 in bank · 7 verified missing
+## schema-based binary formats · ~5 in bank · 9 verified missing
 
-Missing: HCL, dotenv, Jsonnet, CUE, Hjson, RON, NestedText
-
-- ✗ wiki `Category:Configuration file formats`: no such category in the local index
-
-## Columnar analytics storage formats · ~1 in bank · 7 verified missing
-
-Missing: ORC, Apache Arrow, Feather, HDF5, NetCDF, Zarr, RCFile
-
-- ✓ local `refs/wikipedia-lists/List_of_file_formats.json`: a file (166040 bytes) naming 3 of the missing (ORC, HDF5, NetCDF): needs an extract regex to harvest
-
-## Language-native object serialization · ~3 in bank · 6 verified missing
-
-Missing: Ruby Marshal, PHP serialize, Kryo, Sereal, Fressian, BinaryFormatter
-
-- ✗ wiki `Category:Object serialization`: no such category in the local index
-
-## Delimited text tables · ~2 in bank · 4 verified missing
-
-Missing: Fixed-width text, ASCII delimited text, XLSX, Pipe-separated values
-
-- ✓ local `refs/wikipedia-lists/List_of_file_formats.json`: a file (166040 bytes) naming 1 of the missing (XLSX): needs an extract regex to harvest
-
-## JSON-family text notation · ~3 in bank · 4 verified missing
-
-Missing: JSON5, JSON-LD, GeoJSON, JSON Text Sequences
-
-- ✓ local `refs/wikipedia-lists/Comparison_of_data-serialization_formats.json`: a file (48383 bytes) naming 1 of the missing (JSON-LD): needs an extract regex to harvest
-
-## Schema-driven IDL binary formats · ~6 in bank · 4 verified missing
-
-Missing: Bond, FlexBuffers, Simple Binary Encoding, Zserio
+Missing: Bond, BER, DER, PER, ASN.1 CER, ASN.1 OER, ASN.1 XER, Thrift binary protocol, Thrift compact protocol
 
 - ✗ wiki `Category:Interface description languages`: no such category in the local index
+- ✓ local `refs/wikipedia-lists/Comparison_of_data-serialization_formats.json`: 155 entries, 42 already in the bank, 113 new, 17% of it already in the tiers. New: 2's complement, API, Amazon, Apache Software Foundation, Apple Inc., Array, Array data type, Associative array, Basic Encoding Rules, Binary32
 
-## RPC wire encodings · ~2 in bank · 4 verified missing
+## markup and document-object formats · ~2 in bank · 9 verified missing
 
-Missing: XML-RPC, JSON-RPC, SOAP, CORBA CDR
+Missing: SGML, RDF/XML, HTML data islands, EXI, WBXML, JSON-LD, Turtle, N-Triples, Notation3
 
-- ✓ wiki `Category:Remote procedure call`: 26 entries, 3 already in the bank, 23 new; lists 3 of the missing (XML-RPC, JSON-RPC, SOAP). New: .NET Remoting, ALTS, D Bus, DCE/RPC, Doors, Franca IDL, GRPC, Interface description language, Internet Communications Engine, JSON RPC
+- ~ wiki `Category:Markup languages`: 561 entries, 10 already in the bank, 551 new, 1% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category); lists 1 of the missing (JSON-LD). New: 3DML, 3DMLW, 3DXML, AAP DTD, ADDML, AES31, AIXM, AMS Euler, AMS LaTeX, AMSRefs
+- ~ wiki `Category:XML-based standards`: 352 entries, 5 already in the bank, 347 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category); lists 4 of the missing (RDF/XML, JSON-LD, Turtle, Notation3). New: 3D Manufacturing Format, ABCD Schema, AEX cfiXML, AIXM, AS4, Additive manufacturing file format, Advanced electronic signature, AnIML, Apache Jena, Atom
 
-## Markup-based structured documents · ~1 in bank · 3 verified missing
+## data-interchange and wire encodings · ~2 in bank · 6 verified missing
 
-Missing: SGML, RDF/XML, XBRL
+Missing: netstrings, NDR, TNetstrings, Simple Binary Encoding, RLP, SSZ
 
-- ✓ wiki `Category:XML-based standards`: 352 entries, 0 already in the bank, 352 new; lists 2 of the missing (RDF/XML, XBRL). New: 3D Manufacturing Format, ABCD Schema, AEX cfiXML, AIXM, AS4, Additive manufacturing file format, Advanced electronic signature, AnIML, Apache Jena, Atom
+- ✓ local `refs/wikipedia-lists/Comparison_of_data-serialization_formats.json`: 155 entries, 42 already in the bank, 113 new, 17% of it already in the tiers. New: 2's complement, API, Amazon, Apache Software Foundation, Apple Inc., Array, Array data type, Associative array, Basic Encoding Rules, Binary32
+- ✗ wiki `Category:Serialization formats`: no such category in the local index
 
-## Self-describing binary JSON-like · ~6 in bank · 2 verified missing
+## text formats · ~9 in bank · 5 verified missing
 
-Missing: BJData, Transit
+Missing: JSON5, HJSON, JSON Text Sequences, Rison, Canonical S-expressions
 
-- ✓ local `refs/wikipedia-lists/Comparison_of_data-serialization_formats.json`: a file (48383 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ✓ wiki `Category:Data serialization formats`: 204 entries, 32 already in the bank, 172 new, 12% of it already in the tiers; lists 1 of the missing (Canonical S-expressions). New: .htaccess, .htpasswd, AUTOEXEC, Action Message Format, Analyzed Layout and Text Object, Autorun, Base36, Base62, Base64, BaseX
+- ✓ local `refs/wikipedia-lists/Comparison_of_data-serialization_formats.json`: 155 entries, 42 already in the bank, 113 new, 17% of it already in the tiers. New: 2's complement, API, Amazon, Apache Software Foundation, Apple Inc., Array, Array data type, Associative array, Basic Encoding Rules, Binary32
 
-## Lisp-style and length-prefixed text · ~2 in bank · 2 verified missing
+## binary formats · ~7 in bank · 3 verified missing
 
-Missing: Netstrings, Canonical S-expressions
+Missing: Sereal, Fast Infoset, NBT
 
-- ✓ local `refs/wikipedia-lists/Comparison_of_data-serialization_formats.json`: a file (48383 bytes) naming 1 of the missing (Netstrings): needs an extract regex to harvest
+- ✗ wiki `Category:Binary file formats`: no such category in the local index
+- ✓ local `refs/wikipedia-lists/Comparison_of_data-serialization_formats.json`: 155 entries, 42 already in the bank, 113 new, 17% of it already in the tiers; lists 1 of the missing (Fast Infoset). New: 2's complement, API, Amazon, Apache Software Foundation, Apple Inc., Array, Array data type, Associative array, Basic Encoding Rules, Binary32

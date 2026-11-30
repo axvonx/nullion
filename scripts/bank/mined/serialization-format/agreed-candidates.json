@@ -1,18 +1,155 @@
 {
  "serialization-format": [
   {
-   "name": "JSON",
-   "aliases": [
-    "JavaScript Object Notation"
-   ],
-   "judge": "off-by-one"
+   "name": "Netstring",
+   "aliases": [],
+   "judge": "leak"
   },
   {
-   "name": "CSV",
+   "name": "Fast Infoset",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Smile",
    "aliases": [
-    "Comma-Separated Values"
+    "Smile (data interchange format)"
    ],
-   "judge": "off-by-one"
+   "judge": "leak"
+  },
+  {
+   "name": "JSON-LD",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GeoJSON",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Basic Encoding Rules",
+   "aliases": [
+    "BER"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Distinguished Encoding Rules",
+   "aliases": [
+    "DER"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Packed Encoding Rules",
+   "aliases": [
+    "PER"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XML Encoding Rules",
+   "aliases": [
+    "XER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Octet encoding rules",
+   "aliases": [
+    "OER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Generic String Encoding Rules",
+   "aliases": [
+    "GSER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JSON encoding rules",
+   "aliases": [
+    "JER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Efficient XML Interchange",
+   "aliases": [
+    "EXI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Common Data Representation",
+   "aliases": [
+    "CDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OGDL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Data Description Language",
+   "aliases": [
+    "OpenDDL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SGML",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HDT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WDDX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Action Message Format",
+   "aliases": [
+    "AMF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "JsonML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PHP serialization format",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "S-expressions",
+   "aliases": [
+    "Canonical S-expressions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IDoc",
+   "aliases": [],
+   "judge": "heisenbug"
   }
  ]
 }

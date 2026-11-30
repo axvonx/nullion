@@ -1105,6 +1105,9 @@ html.kb-open .console {
   animation: none;
   translate: none;
 }
+@media (max-width: 480px) {
+  html.kb-open .console { max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) - 84px); }
+}
 /* Low watchdog time matters most while typing: keep the alarm, drop only the bob. */
 html.kb-open .console.low { animation: alarm-ring 900ms ease-in-out infinite; }
 html.kb-open .still .console.low { animation: none; }
@@ -1821,15 +1824,37 @@ html.kb-open .still .console.low { animation: none; }
 }
 
 .ls-depth {
-  margin-top: 5px;
+  position: relative;
+  isolation: isolate;
+  width: fit-content;
+  margin: 7px auto 0;
+  padding: 2px 8px;
   text-align: center;
   font-family: var(--body);
   font-size: 16px;
   line-height: 1.1;
-  color: rgba(235, 230, 214, 0.72);
+  color: rgba(235, 230, 214, 0.78);
   white-space: nowrap;
   text-shadow: 2px 2px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
   pointer-events: none;
+}
+.ls-depth::before,
+.ls-depth::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  image-rendering: pixelated;
+}
+/* Localized pixelated dither shadow: 50% checkerboard outer fringe + denser dithered core right behind the counter. */
+.ls-depth::before {
+  inset: -4px -6px;
+  z-index: -2;
+  background: repeating-conic-gradient(rgba(0, 0, 0, 0.58) 0% 25%, transparent 0% 50%) 0 0 / 4px 4px;
+}
+.ls-depth::after {
+  inset: 0;
+  z-index: -1;
+  background: repeating-conic-gradient(rgba(0, 0, 0, 0.42) 0% 25%, rgba(0, 0, 0, 0.76) 0% 50%) 0 0 / 4px 4px;
 }
 .ls-depth:empty { display: none; }
 
@@ -2184,6 +2209,8 @@ html.kb-open .still .console.low { animation: none; }
     align-items: flex-end;
   }
   .layer-stack .ls-depth {
+    margin-left: auto;
+    margin-right: 0;
     font-size: 13px;
     text-align: right;
   }

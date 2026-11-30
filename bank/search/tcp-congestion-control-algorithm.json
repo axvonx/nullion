@@ -5,6 +5,8 @@
  "BBR": "BBR congestion control algorithm TCP",
  "TCP Tahoe": "TCP Tahoe congestion control algorithm",
  "NewReno": "TCP NewReno congestion control algorithm",
+ "FAST TCP": "FAST TCP congestion control algorithm",
+ "Additive increase/multiplicative decrease": "AIMD additive increase multiplicative decrease TCP congestion control",
  "TCP-NV": "TCP-NV congestion control algorithm",
  "TCP-LP": "TCP-LP low priority congestion control algorithm",
  "Veno": "TCP Veno congestion control algorithm",
@@ -29,5 +31,6 @@
  "Hybla": "TCP Hybla congestion control algorithm",
  "PCC": "PCC performance-oriented congestion control algorithm",
  "Swift": "Swift delay-based datacenter congestion control algorithm",
+ "Zeta-TCP": "Zeta-TCP congestion control algorithm",
  "CDG": "CDG CAIA delay-gradient TCP congestion control algorithm"
 }

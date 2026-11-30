@@ -1,0 +1,461 @@
+{
+ "subkinds": [
+  {
+   "name": "lattice-based",
+   "answers": [
+    {
+     "name": "ML-DSA",
+     "aliases": [
+      "Dilithium",
+      "CRYSTALS-Dilithium",
+      "MLDSA"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Falcon",
+     "aliases": [
+      "FN-DSA",
+      "FNDSA"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HAWK",
+     "aliases": [
+      "HAWK signature"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "qTESLA",
+     "aliases": [
+      "qTESLA signature"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BLISS",
+     "aliases": [
+      "Bimodal Lattice Signature Scheme"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ring-TESLA",
+     "aliases": [
+      "Ring TESLA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GPV",
+     "aliases": [
+      "Gentry-Peikert-Vaikuntanathan",
+      "GPV signature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GLP",
+     "aliases": [
+      "Guneysu-Lyubashevsky-Poppelmann",
+      "GLP signature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pqNTRUSign",
+     "aliases": [
+      "NTRUSign",
+      "pqNTRUsign"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Lattice-based cryptography",
+     "why": "Wikipedia category listing lattice-based cryptosystems"
+    },
+    {
+     "kind": "github",
+     "ref": "open-quantum-safe/liboqs",
+     "path": "src/sig",
+     "why": "liboqs signature implementations, including lattice schemes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "why": "Wikipedia post-quantum list with scheme names"
+    }
+   ]
+  },
+  {
+   "name": "hash-based",
+   "answers": [
+    {
+     "name": "SPHINCS+",
+     "aliases": [
+      "SLH-DSA",
+      "SPHINCS plus",
+      "SPHINCS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "XMSS",
+     "aliases": [
+      "eXtended Merkle Signature Scheme",
+      "XMSS signature"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lamport",
+     "aliases": [
+      "Lamport OTS",
+      "Lamport one-time signature"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Merkle signature scheme",
+     "aliases": [
+      "Merkle tree signature",
+      "Merkle signatures"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Winternitz",
+     "aliases": [
+      "WOTS",
+      "WOTS+",
+      "Winternitz OTS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LMS",
+     "aliases": [
+      "Leighton-Micali",
+      "HSS",
+      "LMS/HSS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XMSS-MT",
+     "aliases": [
+      "XMSS^MT",
+      "XMSSMT"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hash-based cryptography",
+     "why": "Wikipedia category listing hash-based signature schemes"
+    },
+    {
+     "kind": "github",
+     "ref": "open-quantum-safe/liboqs",
+     "path": "src/sig",
+     "why": "liboqs signature implementations, including hash-based schemes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "why": "Wikipedia post-quantum list with scheme names"
+    }
+   ]
+  },
+  {
+   "name": "multivariate",
+   "answers": [
+    {
+     "name": "Rainbow",
+     "aliases": [
+      "Rainbow signature",
+      "Rainbow multivariate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UOV",
+     "aliases": [
+      "Unbalanced Oil and Vinegar",
+      "Oil and Vinegar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MAYO",
+     "aliases": [
+      "MAYO signature"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GeMSS",
+     "aliases": [
+      "GeMSS signature",
+      "Great Multivariate Short Signature"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MQDSS",
+     "aliases": [
+      "MQ-DSS",
+      "Multivariate Quadratic DSS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Quartz",
+     "aliases": [
+      "Quartz signature"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gui",
+     "aliases": [
+      "Gui signature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LUOV",
+     "aliases": [
+      "Lifted UOV",
+      "LUOV signature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QR-UOV",
+     "aliases": [
+      "QRUOV",
+      "Quotient Ring UOV"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Multivariate cryptography",
+     "why": "Wikipedia category listing multivariate cryptosystems"
+    },
+    {
+     "kind": "github",
+     "ref": "open-quantum-safe/liboqs",
+     "path": "src/sig",
+     "why": "liboqs signature implementations, including multivariate schemes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "why": "Wikipedia post-quantum list with scheme names"
+    }
+   ]
+  },
+  {
+   "name": "code-based",
+   "answers": [
+    {
+     "name": "Wave",
+     "aliases": [
+      "Wave signature",
+      "WAVE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LESS",
+     "aliases": [
+      "LESS signature",
+      "Linear Equivalence Signature"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CROSS",
+     "aliases": [
+      "CROSS signature",
+      "Codes and Restricted Objects Signature Scheme"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CFS",
+     "aliases": [
+      "Courtois-Finiasz-Sendrier",
+      "CFS signature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SDitH",
+     "aliases": [
+      "Syndrome Decoding in the Head"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mirath",
+     "aliases": [
+      "Mirath signature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MEDS",
+     "aliases": [
+      "Matrix Equivalence Digital Signature",
+      "MEDS signature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PERK",
+     "aliases": [
+      "PERK signature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pqsigRM",
+     "aliases": [
+      "pqsigRM signature",
+      "Reed-Muller signature"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Code-based cryptography",
+     "why": "Wikipedia category listing code-based cryptosystems"
+    },
+    {
+     "kind": "github",
+     "ref": "open-quantum-safe/liboqs",
+     "path": "src/sig",
+     "why": "liboqs signature implementations, including code-based schemes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "why": "Wikipedia post-quantum list with scheme names"
+    }
+   ]
+  },
+  {
+   "name": "isogeny-based",
+   "answers": [
+    {
+     "name": "SQIsign",
+     "aliases": [
+      "SQI-Sign",
+      "SQISign"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CSI-FiSh",
+     "aliases": [
+      "CSIFiSh",
+      "CSI-FISH"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SeaSign",
+     "aliases": [
+      "SeaSign signature"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SQIsignHD",
+     "aliases": [
+      "SQISignHD",
+      "SQIsign HD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Isogeny-based cryptography",
+     "why": "Wikipedia category listing isogeny-based cryptosystems"
+    },
+    {
+     "kind": "github",
+     "ref": "open-quantum-safe/liboqs",
+     "path": "src/sig",
+     "why": "liboqs signature implementations, including isogeny schemes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "why": "Wikipedia post-quantum list with scheme names"
+    }
+   ]
+  },
+  {
+   "name": "zero-knowledge-based",
+   "answers": [
+    {
+     "name": "Picnic",
+     "aliases": [
+      "Picnic signature",
+      "Picnic2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Banquet",
+     "aliases": [
+      "Banquet signature"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FAEST",
+     "aliases": [
+      "FAEST signature"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "open-quantum-safe/liboqs",
+     "path": "src/sig",
+     "why": "liboqs signature implementations, including zero-knowledge schemes"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Post-quantum_cryptography.json",
+     "why": "Wikipedia post-quantum list with scheme names"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Post-quantum cryptography",
+     "why": "Wikipedia category covering post-quantum signature schemes"
+    }
+   ]
+  }
+ ]
+}

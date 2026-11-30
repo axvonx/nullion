@@ -1,0 +1,158 @@
+{
+ "id": "post-quantum-signature-scheme",
+ "done": [
+  "baseline",
+  "scope",
+  "memory",
+  "sources",
+  "pipeline",
+  "promote",
+  "names",
+  "recall",
+  "precision",
+  "report"
+ ],
+ "times": {
+  "baseline": 0.07837128639221191,
+  "scope": 16.31723189353943,
+  "memory": 46.92044687271118,
+  "sources": 6.105302810668945,
+  "pipeline": 20.80509901046753,
+  "promote": 0.5972819328308105,
+  "names": 8.680933952331543,
+  "recall": 0.002485036849975586,
+  "precision": 6.13455605506897,
+  "report": 0.002296924591064453
+ },
+ "before": [
+  "ML-DSA",
+  "SPHINCS",
+  "Falcon",
+  "Lamport signature",
+  "LESS",
+  "CROSS",
+  "FAEST",
+  "MQOM",
+  "QR-UOV",
+  "SDitH",
+  "SNOVA",
+  "GLP",
+  "PERK",
+  "RYDE",
+  "Mirath",
+  "Biscuit",
+  "HuFu",
+  "SQUIRRELS",
+  "FuLeeca",
+  "Raccoon",
+  "DME-Sign",
+  "ALTEQ",
+  "Gravity-SPHINCS",
+  "pqsigRM",
+  "EagleSign",
+  "SOFIA",
+  "SLH-DSA",
+  "UOV",
+  "MAYO",
+  "Rainbow",
+  "Picnic",
+  "XMSS",
+  "Winternitz one-time signature",
+  "GeMSS",
+  "LUOV",
+  "qTESLA",
+  "XMSS-MT",
+  "HSS",
+  "MQDSS",
+  "BLISS",
+  "HAWK",
+  "MEDS",
+  "Wave",
+  "LMS",
+  "Merkle signature scheme",
+  "SQIsign"
+ ],
+ "mark": {
+  "source-audit.log": 3201,
+  "search-names.log": 1600,
+  "aliases.log": 547,
+  "discover.log": 1353
+ },
+ "started": "2026-11-30T05:57:18+00:00",
+ "pipeline": 1,
+ "commit": "0572938+dirty",
+ "scope": "drafted (anchored; the owner may veto)",
+ "recall_before": {
+  "hit": 31,
+  "of": 41,
+  "misses": [
+   "Ring-TESLA",
+   "GPV",
+   "pqNTRUSign",
+   "Quartz",
+   "Gui",
+   "CFS",
+   "CSI-FiSh",
+   "SeaSign",
+   "SQIsignHD",
+   "Banquet"
+  ],
+  "probe": "memory"
+ },
+ "main_written": [
+  "Post-quantum cryptography",
+  "open-quantum-safe/liboqs/src/sig",
+  "Hash-based cryptography"
+ ],
+ "sources": {
+  "added": [
+   "Category:Post-quantum cryptography"
+  ],
+  "yield": {
+   "open-quantum-safe/liboqs/src/sig": 2,
+   "Category:Post-quantum cryptography": 32
+  },
+  "rejected": [
+   "wiki Category:Lattice-based cryptography (shared 1)",
+   "local refs/wikipedia-lists/Post-quantum_cryptography.json (shared 7)",
+   "wiki Category:Hash-based cryptography (4 names: outside the plan's limits)",
+   "local refs/wikipedia-lists/Post-quantum_cryptography.json (shared 7)",
+   "wiki Category:Multivariate cryptography (shared 0)",
+   "local refs/wikipedia-lists/Post-quantum_cryptography.json (shared 7)",
+   "wiki Category:Code-based cryptography (shared 0)",
+   "local refs/wikipedia-lists/Post-quantum_cryptography.json (shared 7)",
+   "wiki Category:Isogeny-based cryptography (no such category in the local index)",
+   "local refs/wikipedia-lists/Post-quantum_cryptography.json (shared 7)",
+   "local refs/wikipedia-lists/Post-quantum_cryptography.json (shared 7)"
+  ],
+  "gaps": 10
+ },
+ "pipeline_reset": true,
+ "added": [
+  "NTRUSign",
+  "GGH"
+ ],
+ "recall_after": {
+  "hit": 32,
+  "of": 41,
+  "misses": [
+   "Ring-TESLA",
+   "GPV",
+   "Quartz",
+   "Gui",
+   "CFS",
+   "CSI-FiSh",
+   "SeaSign",
+   "SQIsignHD",
+   "Banquet"
+  ]
+ },
+ "precision": {
+  "members": 2,
+  "of": 2,
+  "flagged": [],
+  "tier_off": []
+ },
+ "summary": "46 -> 48 answers; recall 31->32/41; precision 2/2; 6 calls, 24k in / 19k out; 106s",
+ "finished": "2026-11-30T06:02:14+00:00"
+}

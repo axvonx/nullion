@@ -1,87 +1,17 @@
 {
- "YeAH": {
+ "Additive increase/multiplicative decrease": {
   "member": true,
   "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
+  "why": "Listed as a source line in the Wikipedia TCP congestion control list, and its own Wikipedia article exists. It names the window-adjustment rule that Reno-family algorithms use. The 'AIMD' alias is an abbreviation of this entry, so it adds nothing. 'Memory leak' suits a rule that systems and networking people know by name."
  },
- "H-TCP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "TCP-LP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "TCP Westwood": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "CUBIC": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "Scalable TCP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "DCTCP": {
+ "FAST TCP": {
   "member": true,
   "tier_ok": false,
-  "why": "real (RFC 8257), but datacenter-specific: Memory leak, not Null pointer exception"
+  "why": "Listed as a source line in the Wikipedia TCP congestion control list, and its own Wikipedia article exists. It is a delay-based algorithm in the scope spec. The spec's examples place it in the race tier, not null pointer exception, which is for algorithms many people know."
  },
- "CHD": {
-  "member": true,
-  "tier_ok": false,
-  "why": "real FreeBSD cc_chd (CAIA Hamilton Delay); Heisenbug rather than Race condition"
- },
- "TCP-NV": {
+ "Zeta-TCP": {
   "member": true,
   "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "BBR": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "Hybla": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "Reno": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "Illinois": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "Veno": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "TCP BIC": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "HighSpeed TCP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
- },
- "NewReno": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real congestion control algorithm with a Linux or FreeBSD module"
+  "why": "Listed as a source line in the Wikipedia TCP congestion control list, and its own Wikipedia article exists. It is a named, niche TCP congestion control proposal. Heisenbug suits an algorithm that only deep internals specialists would recall."
  }
 }

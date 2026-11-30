@@ -1,3 +1,10 @@
 --- haiku call, 14s, exit 0, prompt 2720 chars, stdout 448 chars
 {"aliases": {"ML-DSA": ["Module-Lattice-Based Digital Signature Algorithm"], "Falcon": ["Fast-Fourier Lattice-based Compact Signatures over NTRU"], "CROSS": ["Codes and Restricted Objects Signature Scheme"], "SLH-DSA": ["Stateless Hash-Based Digital Signature Algorithm"], "GeMSS": ["Great Multivariate Short Signature"], "MQDSS": ["Multivariate Quadratic Digital Signature Scheme"], "LMS": ["Leighton-Micali Hash-Based Signatures"]}, "merges": []}
 stderr: usage: 2520 in, 3087 out
+--- haiku call, 8s, exit 0, prompt 4695 chars, stdout 465 chars
+{"aliases": {"LESS": ["Linear Equivalence Signature Scheme"], "CROSS": ["Codes and Restricted Objects Signature Scheme"], "GeMSS": ["Great Multivariate Short Signature"], "MQDSS": ["Multivariate Quadratic Digital Signature Scheme"], "MEDS": ["Matrix Equivalence Digital Signature"], "SQIsign": ["Short Quaternion and Isogeny Signature"]}, "queries": {"NTRUSign": "NTRUSign NTRU lattice signature scheme", "GGH": "GGH Goldreich Goldwasser Halevi lattice signature"}}
+stderr: usage: 3234 in, 1621 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py post-quantum-signature-scheme --bare-only --with-search  [8s, exit 0]
+post-quantum-signature-scheme: {'cid': 'post-quantum-signature-scheme', 'applied': 0, 'proposed': 6, 'dropped': 0}
+1 categories: 0 entries got aliases, 6 proposals
+

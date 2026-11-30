@@ -1,0 +1,496 @@
+{
+ "subkinds": [
+  {
+   "name": "classical substitution",
+   "answers": [
+    {
+     "name": "Caesar cipher",
+     "aliases": [
+      "Caesar",
+      "Caesar shift",
+      "Caesar code"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Atbash",
+     "aliases": [
+      "Atbash cipher"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Vigenère cipher",
+     "aliases": [
+      "Vigenere",
+      "Vigenere cipher"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Playfair cipher",
+     "aliases": [
+      "Playfair",
+      "Wheatstone-Playfair cipher"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Polybius square",
+     "aliases": [
+      "Polybius",
+      "Polybius square cipher"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Affine cipher",
+     "aliases": [
+      "Affine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Autokey cipher",
+     "aliases": [
+      "Autokey",
+      "Autoclave cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hill cipher",
+     "aliases": [
+      "Hill"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gronsfeld cipher",
+     "aliases": [
+      "Gronsfeld"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Beaufort cipher",
+     "aliases": [
+      "Beaufort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Porta cipher",
+     "aliases": [
+      "Porta"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Quagmire cipher",
+     "aliases": [
+      "Quagmire"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jameslyons/pycipher",
+     "path": "pycipher",
+     "why": "pycipher package of classical cipher implementations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classical ciphers",
+     "why": "enumerates classical cipher articles"
+    }
+   ]
+  },
+  {
+   "name": "classical transposition",
+   "answers": [
+    {
+     "name": "Rail fence cipher",
+     "aliases": [
+      "Rail fence",
+      "Zigzag cipher"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Scytale",
+     "aliases": [
+      "Spartan scytale",
+      "Scytale cipher"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Columnar transposition",
+     "aliases": [
+      "Columnar cipher",
+      "Column transposition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Myszkowski transposition",
+     "aliases": [
+      "Myszkowski"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Double columnar transposition",
+     "aliases": [
+      "Double transposition"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cardan grille",
+     "aliases": [
+      "Cardano grille",
+      "Cardan grille cipher"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Transposition ciphers",
+     "why": "enumerates transposition cipher articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classical ciphers",
+     "why": "enumerates classical cipher articles"
+    }
+   ]
+  },
+  {
+   "name": "fractionating and composite field ciphers",
+   "answers": [
+    {
+     "name": "ADFGVX",
+     "aliases": [
+      "ADFGVX cipher"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bifid cipher",
+     "aliases": [
+      "Bifid",
+      "Delastelle bifid"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Trifid cipher",
+     "aliases": [
+      "Trifid",
+      "Delastelle trifid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nihilist cipher",
+     "aliases": [
+      "Nihilist"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Two-square cipher",
+     "aliases": [
+      "Two square",
+      "Two-square"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Four-square cipher",
+     "aliases": [
+      "Four square",
+      "Four-square"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Straddling checkerboard",
+     "aliases": [
+      "Straddle checkerboard",
+      "Straddling checkerboard cipher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VIC cipher",
+     "aliases": [
+      "VIC",
+      "Vic cipher"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Historical cryptography",
+     "why": "enumerates historical cipher articles"
+    },
+    {
+     "kind": "github",
+     "ref": "jameslyons/pycipher",
+     "path": "pycipher",
+     "why": "pycipher package; covers some field cipher implementations"
+    }
+   ]
+  },
+  {
+   "name": "mechanical rotor and wheel machines",
+   "answers": [
+    {
+     "name": "Enigma",
+     "aliases": [
+      "Enigma machine",
+      "Enigma cipher",
+      "Naval Enigma M4"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lorenz SZ40",
+     "aliases": [
+      "SZ40",
+      "Lorenz SZ 40",
+      "Lorenz cipher"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hagelin M-209",
+     "aliases": [
+      "M-209",
+      "M209",
+      "Hagelin M209"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Typex",
+     "aliases": [
+      "Type X",
+      "Typex machine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sigaba",
+     "aliases": [
+      "SIGABA",
+      "ECM Mark II"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Purple cipher machine",
+     "aliases": [
+      "Purple",
+      "Angooka cipher machine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alberti cipher disk",
+     "aliases": [
+      "Alberti disk",
+      "Alberti cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bazeries cylinder",
+     "aliases": [
+      "Bazeries",
+      "Bazeries cipher cylinder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jefferson disk",
+     "aliases": [
+      "Jefferson wheel cipher",
+      "Jefferson cipher wheel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wheatstone cryptograph",
+     "aliases": [
+      "Wheatstone cipher",
+      "Wheatstone cryptograph machine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hebern rotor machine",
+     "aliases": [
+      "Hebern machine",
+      "Hebern electric code machine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "M-94 cipher device",
+     "aliases": [
+      "M-94",
+      "M94",
+      "US Army M-94"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Red cipher machine",
+     "aliases": [
+      "Red machine",
+      "Japanese Red"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jade cipher machine",
+     "aliases": [
+      "Jade machine",
+      "Japanese Jade"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Schlüsselgerät 41",
+     "aliases": [
+      "SG-41",
+      "Schluesselgeraet 41"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KL-7",
+     "aliases": [
+      "KL7",
+      "Adonis KL-7"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chaocipher",
+     "aliases": [
+      "Chao cipher",
+      "Byrne Chaocipher"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Rotor machines",
+     "why": "enumerates rotor cipher machine articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.json",
+     "why": "dated list of historical cryptographic systems and machines"
+    }
+   ]
+  },
+  {
+   "name": "electromechanical and teleprinter systems",
+   "answers": [
+    {
+     "name": "Hagelin C-38",
+     "aliases": [
+      "C-38",
+      "Hagelin C38"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Siemens T52",
+     "aliases": [
+      "T52",
+      "Geheimschreiber",
+      "Siemens & Halske T52"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lorenz SZ42",
+     "aliases": [
+      "SZ42",
+      "Tunny",
+      "Lorenz SZ 42"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hagelin CX-52",
+     "aliases": [
+      "CX-52",
+      "Hagelin CX52"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fialka M-125",
+     "aliases": [
+      "Fialka",
+      "M-125",
+      "M125"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hagelin CD-57",
+     "aliases": [
+      "CD-57",
+      "Hagelin CD57"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hagelin B-211",
+     "aliases": [
+      "B-211",
+      "Hagelin B211"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kryha machine",
+     "aliases": [
+      "Kryha",
+      "Kryha Liliput"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.json",
+     "why": "dated list of historical cryptographic systems and machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographic hardware",
+     "why": "enumerates cryptographic device articles"
+    }
+   ]
+  }
+ ]
+}

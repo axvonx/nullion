@@ -4,6 +4,7 @@
  "Falcon": "Falcon lattice post-quantum signature scheme",
  "Lamport signature": "Lamport one-time signature hash-based",
  "LESS": "LESS linear equivalence post-quantum signature scheme",
+ "NTRUSign": "NTRUSign NTRU lattice signature scheme",
  "CROSS": "CROSS codes and restricted objects post-quantum signature",
  "FAEST": "FAEST AES post-quantum signature scheme",
  "MQOM": "MQOM multivariate quadratic post-quantum signature",
@@ -44,5 +45,6 @@
  "Wave": "Wave code-based post-quantum signature scheme",
  "LMS": "LMS Leighton-Micali hash-based signature",
  "Merkle signature scheme": "Merkle signature scheme hash-based post-quantum",
+ "GGH": "GGH Goldreich Goldwasser Halevi lattice signature",
  "SQIsign": "SQIsign isogeny-based post-quantum signature"
 }

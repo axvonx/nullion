@@ -1,3 +1,58 @@
 {
- "serialization-format": []
+ "serialization-format": [
+  {
+   "name": "Thrift binary protocol",
+   "aliases": [
+    "Thrift (protocol)",
+    "Thrift"
+   ],
+   "judge": "race",
+   "why": "Schema-based binary wire protocol, Apache Thrift"
+  },
+  {
+   "name": "Data Interchange Format",
+   "aliases": [
+    "DIF"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical spreadsheet table interchange format"
+  },
+  {
+   "name": "JData",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "JSON-based scientific data serialization format"
+  },
+  {
+   "name": "Turtle",
+   "aliases": [
+    "Turtle (syntax)"
+   ],
+   "judge": "race",
+   "why": "RDF text serialization syntax"
+  },
+  {
+   "name": "Delimiter-separated values",
+   "aliases": [
+    "DSV"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Generic delimited-text family, not one format"
+  },
+  {
+   "name": "Recutils",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Text record format, may be database"
+  },
+  {
+   "name": "SDXF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure ASCII exchange format, sole-pass"
+  }
+ ]
 }

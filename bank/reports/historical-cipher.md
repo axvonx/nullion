@@ -6,114 +6,68 @@ Counts only rows that also mention: cipher.
 
 ## historical-cipher
 
-20 candidates; 5 with no evidence.
+38 candidates; 28 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| Caesar cipher | 0 | 24 | 7 | 0.80 | npe | counts | off-by-one | — |
-| Vigenère cipher | 0 | 32 | 13 | 0.80 | npe | counts | off-by-one | — |
-| Simple substitution | 0 | 19 | 6 | 0.77 | npe | counts | npe | — |
-| Enigma | 0 | 15 | 6 | 0.74 | npe | counts | off-by-one | — |
-| Affine cipher | 0 | 11 | 27 | 0.73 | npe | counts | leak | — |
-| Playfair cipher | 0 | 14 | 1 | 0.49 | leak | counts | npe | — |
-| Columnar transposition | 0 | 5 | 2 | 0.45 | leak | judge | leak | — |
-| Autokey cipher | 0 | 4 | 1 | 0.35 | race | judge | race | — |
-| M-209 | 0 | 1 | 1 | 0.23 | bitflip | pin | race | — |
-| Bifid cipher | 0 | 3 | 0 | 0.19 | race | judge | race | — |
-| Beaufort cipher | 0 | 2 | 0 | 0.15 | race | judge | race | — |
-| ADFGVX | 0 | 1 | 0 | 0.09 | womm | pin | race | — |
-| Porta cipher | 0 | 1 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
-| Rail fence cipher | 0 | 1 | 0 | 0.09 | womm | pin | npe | — |
-| ADFGX ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Atbash | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
-| Four-square cipher ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Fractionated Morse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Gronsfeld cipher ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Polybius square ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Transposition cipher | 0 | 18 | 4 | 0.80 | npe | counts | off-by-one | — |
+| Polyalphabetic cipher | 0 | 7 | 3 | 0.80 | leak | judge | leak | — |
+| Grille (cryptography) | 0 | 1 | 2 | 0.60 | leak | judge | leak | — |
+| SIGABA | 0 | 1 | 1 | 0.45 | leak | judge | leak | — |
+| Two-square cipher | 0 | 3 | 0 | 0.40 | race | judge | race | — |
+| Rotor machine | 0 | 0 | 1 | 0.25 | npe | judge | npe | — |
+| Typex | 0 | 0 | 1 | 0.25 | leak | judge | leak | — |
+| Rasterschlüssel 44 | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Fialka | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Lacida | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Arnold Cipher ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chaocipher ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Great Cipher ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| M-94 (cipher machine) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mlecchita vikalpa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Reihenschieber ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Reservehandverfahren ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sheshach ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Straddling checkerboard ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tap code ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Trifid cipher ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| BID/60 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Combined Cipher Machine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| KL-7 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| M-325 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NEMA (machine) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| OMI cryptograph ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PC Bruno ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SIGCUM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Schlüsselgerät 39 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Schlüsselgerät 41 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Type A Cipher Machine ⚠ no evidence | 1 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alphabetum Kaldeorum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| The Alphabet Cipher ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cadix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DRYAD ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shackle code ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Wahlwort ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
 Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: adfgvx, adfgx, affine cipher, alberti cipher, atbash, autokey cipher, baconian cipher, bazeries cylinder, beaufort cipher, bifid cipher, book cipher, caesar cipher, cardan grille, columnar transposition, enigma, four-square cipher, fractionated morse, gronsfeld cipher, hebern machine, hill cipher, jefferson wheel cipher, lorenz cipher, m-209, nihilist cipher, one-time pad, patristocrat, pigpen cipher, playfair cipher, polybius square, porta cipher, purple cipher, rail fence cipher, running key cipher, scytale, simple substitution, vic cipher, vigenère cipher
 
+## Re-source report
 
-## Precision sample
+2026-11-30 05:59 UTC, scripts/bank/resource.py (pipeline v1, 0572938+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 12/20 also have an acceptable tier. Not members: none.
+- Answers: 37 -> 75 (38 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 51): 28 -> 38 playable. Still missed (no source names them; add by hand if they belong): Quagmire cipher, Myszkowski transposition, Double columnar transposition, Purple cipher machine, Wheatstone cryptograph, Red cipher machine, Jade cipher machine, Hagelin C-38, Siemens T52, Hagelin CX-52, Hagelin CD-57, Hagelin B-211, Kryha machine.
+- Precision on added answers: 10/10 members.
+- Sources added to the plan: Category:Classical ciphers, Category:Rotor machines; scope Main sources written: Rotor machines, Classical ciphers, jameslyons/pycipher/pycipher.
+- Cost: 7 calls, 29,260 tokens in, 37,248 out; 145 s wall (scope 7s, memory 62s, sources 1s, pipeline 41s, names 21s, precision 12s).
 
-## Pipeline report
+### Added, by tier
 
-Generated 2026-11-27 18:59 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-Needs a human look:
-- scripts/bank/plans/historical-cipher.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (M-209; Atbash, Rail fence cipher, ADFGVX): the owner vets them
-- scripts/bank/obvious-draft/historical-cipher.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| obvious coverage | PASS | 31/31 obvious answers accepted |
-| duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | PASS | 34/36 answers have a verified link (94%); prompt link yes |
-| precision | PASS | 20/20 sampled answers are members (100%), 12/20 with acceptable tier |
-| answer count | WARN | 36 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 1 | 1 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 20 | 20 |
-| Memory leak | 3 | 3 |
-| Race condition | 5 | 5 |
-| Heisenbug | 3 | 3 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 0.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
-## historical-cipher
-_Name a historical cipher_
-
-Works on my machine:
-- [ ] Playfair cipher
-- [ ] Atbash
-- [ ] ADFGVX
-- [ ] Rail fence cipher
-- [ ] Polybius square
-- [ ] other: 
-
-Bit Flip:
-- [ ] M-209
-- [ ] Gronsfeld cipher
-- [ ] Porta cipher
-- [ ] Fractionated Morse
-- [ ] Porta
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 20 |
-| harvest | done | 0 |
-| filter | done | 35 |
-| compare | done | 0 |
-| escalate | done | 11 |
-| merge | done | 8 |
-| obvious | done | 23 |
-| dupes | done | 0 |
-| links | done | 15 |
-| precision | done | 40 |
-| report | running |  |
+- **Null pointer exception** (2): Transposition cipher, Rotor machine
+- **Memory leak** (5): Tap code, Grille (cryptography), SIGABA, Typex, Polyalphabetic cipher
+- **Race condition** (10): Trifid cipher, Two-square cipher, Chaocipher, Great Cipher, M-94 (cipher machine), Straddling checkerboard, Combined Cipher Machine, KL-7, NEMA (machine), Shackle code
+- **Heisenbug** (21): Rasterschlüssel 44, Reihenschieber, Arnold Cipher, Mlecchita vikalpa, Reservehandverfahren, Sheshach, BID/60, Fialka, Lacida, M-325, OMI cryptograph, PC Bruno, SIGCUM, Schlüsselgerät 39, Schlüsselgerät 41, Type A Cipher Machine, Alphabetum Kaldeorum, The Alphabet Cipher, Cadix, DRYAD, Wahlwort

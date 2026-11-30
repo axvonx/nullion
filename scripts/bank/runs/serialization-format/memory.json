@@ -1,0 +1,548 @@
+{
+ "subkinds": [
+  {
+   "name": "text formats",
+   "answers": [
+    {
+     "name": "CSV",
+     "aliases": [
+      "comma-separated values",
+      "csv"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "JSON",
+     "aliases": [
+      "JavaScript Object Notation",
+      "json"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "YAML",
+     "aliases": [
+      "YAML Ain't Markup Language",
+      "yml"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "INI",
+     "aliases": [
+      "ini file format",
+      "INI file"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TOML",
+     "aliases": [
+      "Tom's Obvious Minimal Language",
+      "toml"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JSON5",
+     "aliases": [
+      "JSON 5",
+      "json5"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JSON Lines",
+     "aliases": [
+      "JSONL",
+      "NDJSON",
+      "newline-delimited JSON"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EDN",
+     "aliases": [
+      "Extensible Data Notation",
+      "edn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "S-expressions",
+     "aliases": [
+      "sexp",
+      "S-expression",
+      "Lisp s-expressions"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HJSON",
+     "aliases": [
+      "Human JSON",
+      "hjson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JSON Text Sequences",
+     "aliases": [
+      "RFC 7464",
+      "JSON text sequence"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TSV",
+     "aliases": [
+      "tab-separated values",
+      "tsv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rison",
+     "aliases": [
+      "rison format",
+      "Rison notation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Canonical S-expressions",
+     "aliases": [
+      "canonical sexp",
+      "CSexp"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Data serialization formats",
+     "why": "top-level list of named serialization formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.json",
+     "why": "curated table of serialization formats with their encodings"
+    }
+   ]
+  },
+  {
+   "name": "binary formats",
+   "answers": [
+    {
+     "name": "MessagePack",
+     "aliases": [
+      "msgpack",
+      "Message Pack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BSON",
+     "aliases": [
+      "Binary JSON",
+      "bson"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CBOR",
+     "aliases": [
+      "Concise Binary Object Representation",
+      "cbor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ion",
+     "aliases": [
+      "Amazon Ion",
+      "ion binary"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Smile",
+     "aliases": [
+      "Smile binary JSON",
+      "smile format"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bencode",
+     "aliases": [
+      "BitTorrent encoding",
+      "bencoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UBJSON",
+     "aliases": [
+      "Universal Binary JSON",
+      "ubjson"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sereal",
+     "aliases": [
+      "Sereal serialization",
+      "sereal format"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fast Infoset",
+     "aliases": [
+      "FI",
+      "ITU-T X.891"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NBT",
+     "aliases": [
+      "Named Binary Tag",
+      "nbt format"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Binary file formats",
+     "why": "binary file formats, many of which are serializations"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.json",
+     "why": "lists binary serialization formats with their properties"
+    }
+   ]
+  },
+  {
+   "name": "schema-based binary formats",
+   "answers": [
+    {
+     "name": "Protocol Buffers",
+     "aliases": [
+      "protobuf",
+      "Protobuf"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apache Avro",
+     "aliases": [
+      "Avro",
+      "avro format"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cap'n Proto",
+     "aliases": [
+      "Capnproto",
+      "capnp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FlatBuffers",
+     "aliases": [
+      "Flatbuffers",
+      "flatbuffer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ASN.1",
+     "aliases": [
+      "Abstract Syntax Notation One",
+      "asn1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bond",
+     "aliases": [
+      "Microsoft Bond",
+      "bond serialization"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BER",
+     "aliases": [
+      "Basic Encoding Rules",
+      "ASN.1 BER"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DER",
+     "aliases": [
+      "Distinguished Encoding Rules",
+      "ASN.1 DER"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PER",
+     "aliases": [
+      "Packed Encoding Rules",
+      "ASN.1 PER"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ASN.1 CER",
+     "aliases": [
+      "Canonical Encoding Rules",
+      "CER encoding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ASN.1 OER",
+     "aliases": [
+      "Octet Encoding Rules",
+      "OER encoding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ASN.1 XER",
+     "aliases": [
+      "XML Encoding Rules",
+      "XER encoding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thrift binary protocol",
+     "aliases": [
+      "Apache Thrift binary",
+      "TBinaryProtocol format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thrift compact protocol",
+     "aliases": [
+      "Apache Thrift compact",
+      "TCompactProtocol format"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Interface description languages",
+     "why": "schema languages whose wire encodings define these formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.json",
+     "why": "lists schema-based binary formats and their encodings"
+    }
+   ]
+  },
+  {
+   "name": "markup and document-object formats",
+   "answers": [
+    {
+     "name": "XML",
+     "aliases": [
+      "Extensible Markup Language",
+      "xml"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Plist",
+     "aliases": [
+      "Apple property list",
+      "property list",
+      "plist"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SGML",
+     "aliases": [
+      "Standard Generalized Markup Language",
+      "sgml"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RDF/XML",
+     "aliases": [
+      "RDF XML",
+      "rdfxml"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HTML data islands",
+     "aliases": [
+      "data islands",
+      "HTML embedded data"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EXI",
+     "aliases": [
+      "Efficient XML Interchange",
+      "W3C EXI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WBXML",
+     "aliases": [
+      "WAP Binary XML",
+      "wbxml"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JSON-LD",
+     "aliases": [
+      "JSON for Linking Data",
+      "jsonld"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Turtle",
+     "aliases": [
+      "Terse RDF Triple Language",
+      "ttl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "N-Triples",
+     "aliases": [
+      "ntriples",
+      "N Triples"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Notation3",
+     "aliases": [
+      "N3",
+      "notation 3"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Markup languages",
+     "why": "markup languages, including XML-based document formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:XML-based standards",
+     "why": "standards built on XML, such as RDF/XML"
+    }
+   ]
+  },
+  {
+   "name": "data-interchange and wire encodings",
+   "answers": [
+    {
+     "name": "netstrings",
+     "aliases": [
+      "netstring",
+      "Bernstein netstrings"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hessian",
+     "aliases": [
+      "Hessian binary",
+      "Caucho Hessian"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XDR",
+     "aliases": [
+      "External Data Representation",
+      "RFC 4506"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NDR",
+     "aliases": [
+      "Network Data Representation",
+      "Network Data Representation encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TNetstrings",
+     "aliases": [
+      "Tagged netstrings",
+      "tnetstring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Simple Binary Encoding",
+     "aliases": [
+      "SBE",
+      "FIX SBE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RLP",
+     "aliases": [
+      "Recursive Length Prefix",
+      "rlp encoding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SSZ",
+     "aliases": [
+      "Simple Serialize",
+      "ssz encoding"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.json",
+     "why": "lists wire-level and interchange encodings"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Serialization formats",
+     "why": "serialization formats grouped by encoding style"
+    }
+   ]
+  }
+ ]
+}

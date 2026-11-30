@@ -1,0 +1,388 @@
+{
+ "subkinds": [
+  {
+   "name": "loss-based",
+   "answers": [
+    {
+     "name": "TCP Reno",
+     "aliases": [
+      "Reno",
+      "Reno TCP"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "NewReno",
+     "aliases": [
+      "TCP NewReno",
+      "New Reno",
+      "TCP New Reno"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CUBIC",
+     "aliases": [
+      "TCP CUBIC",
+      "Cubic",
+      "TCP Cubic"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BIC",
+     "aliases": [
+      "BIC TCP",
+      "TCP BIC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TCP Tahoe",
+     "aliases": [
+      "Tahoe",
+      "Tahoe TCP"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HighSpeed TCP",
+     "aliases": [
+      "HSTCP",
+      "High Speed TCP",
+      "HighSpeed"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Scalable TCP",
+     "aliases": [
+      "STCP",
+      "Scalable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TCP Hybla",
+     "aliases": [
+      "Hybla"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Westwood+",
+     "aliases": [
+      "TCP Westwood+",
+      "TCP Westwood",
+      "Westwood"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "H-TCP",
+     "aliases": [
+      "HTCP",
+      "Hamilton TCP",
+      "TCP Hamilton"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MulTCP",
+     "aliases": [
+      "Multiple TCP",
+      "MulTCP algorithm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TCP-Peach",
+     "aliases": [
+      "TCP Peach",
+      "Peach TCP",
+      "Peach"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/TCP_congestion_control.json",
+     "why": "Wikipedia list of TCP congestion control algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/net/ipv4",
+     "why": "Linux tcp_*.c congestion modules such as tcp_cubic.c and tcp_highspeed.c"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "sys/netinet/cc",
+     "why": "FreeBSD congestion control modules"
+    }
+   ]
+  },
+  {
+   "name": "delay-based",
+   "answers": [
+    {
+     "name": "TCP Vegas",
+     "aliases": [
+      "Vegas"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FAST TCP",
+     "aliases": [
+      "FAST",
+      "TCP FAST"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CDG",
+     "aliases": [
+      "CAIA Delay-Gradient",
+      "CAIA DG",
+      "TCP CDG"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Copa",
+     "aliases": [
+      "TCP Copa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TCP New Vegas",
+     "aliases": [
+      "TCP NV",
+      "TCP-NV",
+      "New Vegas"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/TCP_congestion_control.json",
+     "why": "Wikipedia list of TCP congestion control algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/net/ipv4",
+     "why": "Linux tcp_vegas.c and tcp_nv.c delay-based modules"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/ipv4",
+     "why": "Linux IPv4 TCP congestion modules"
+    }
+   ]
+  },
+  {
+   "name": "model- or rate-based",
+   "answers": [
+    {
+     "name": "BBR",
+     "aliases": [
+      "TCP BBR",
+      "Bottleneck Bandwidth and RTT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BBRv2",
+     "aliases": [
+      "BBR2",
+      "BBR v2",
+      "BBRv2 TCP"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/ipv4",
+     "why": "Linux tcp_bbr.c and related modules"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/net/ipv4",
+     "why": "Linux TCP congestion modules including tcp_bbr.c"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/TCP_congestion_control.json",
+     "why": "Wikipedia list of TCP congestion control algorithms"
+    }
+   ]
+  },
+  {
+   "name": "ECN-based",
+   "answers": [
+    {
+     "name": "DCTCP",
+     "aliases": [
+      "Data Center TCP",
+      "Data Center TCP (DCTCP)"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TCP Prague",
+     "aliases": [
+      "Prague",
+      "TCP-Prague"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "D2TCP",
+     "aliases": [
+      "D2-TCP",
+      "D2 TCP",
+      "Deadline-aware Datacenter TCP"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/ipv4",
+     "why": "Linux tcp_dctcp.c and related ECN-consuming modules"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/net/ipv4",
+     "why": "Linux tcp_dctcp.c module"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "why": "RFC index for ECN-related TCP documents"
+    }
+   ]
+  },
+  {
+   "name": "hybrid",
+   "answers": [
+    {
+     "name": "Compound TCP",
+     "aliases": [
+      "CTCP",
+      "Compound"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TCP Illinois",
+     "aliases": [
+      "Illinois",
+      "TCP-Illinois"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TCP Veno",
+     "aliases": [
+      "Veno"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "YeAH-TCP",
+     "aliases": [
+      "YeAH TCP",
+      "YeAH",
+      "Yet Another Highspeed TCP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TCP Jersey",
+     "aliases": [
+      "Jersey",
+      "TCP-Jersey"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "net/ipv4",
+     "why": "Linux tcp_illinois.c, tcp_veno.c and tcp_yeah.c modules"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/net/ipv4",
+     "why": "Linux hybrid congestion modules"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/TCP_congestion_control.json",
+     "why": "Wikipedia list of TCP congestion control algorithms"
+    }
+   ]
+  },
+  {
+   "name": "low-priority or background",
+   "answers": [
+    {
+     "name": "TCP-LP",
+     "aliases": [
+      "TCP LP",
+      "TCP Low Priority",
+      "Low Priority TCP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TCP Nice",
+     "aliases": [
+      "Nice",
+      "TCP-Nice"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LEDBAT",
+     "aliases": [
+      "Low Extra Delay Background Transport"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "why": "RFC index including LEDBAT (RFC 6817)"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/TCP_congestion_control.json",
+     "why": "Wikipedia list of TCP congestion control algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/net/ipv4",
+     "why": "Linux tcp_lp.c low-priority module"
+    }
+   ]
+  }
+ ]
+}

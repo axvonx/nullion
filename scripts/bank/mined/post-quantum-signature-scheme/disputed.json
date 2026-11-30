@@ -1,1 +1,35 @@
-[]
+[
+ {
+  "name": "BLISS",
+  "a": {
+   "name": "BLISS",
+   "aliases": [
+    "BLISS signature scheme"
+   ],
+   "judge": "race",
+   "evidence": "BLISS signature scheme (Wikipedia Category:Post-quantum cryptography (article titles))"
+  },
+  "b": {
+   "name": "BLISS",
+   "aliases": [
+    "BLISS signature scheme"
+   ],
+   "judge": "npe",
+   "evidence": "BLISS signature scheme (Wikipedia Category:Post-quantum cryptography (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HFE",
+  "a": {
+   "name": "HFE",
+   "aliases": [
+    "Hidden Field Equations"
+   ],
+   "judge": "race",
+   "evidence": "Hidden Field Equations (Wikipedia Category:Post-quantum cryptography (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,102 +1,12 @@
 {
- "MQOM": {
+ "GGH": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Names the GGH signature scheme (Goldreich-Goldwasser-Halevi), a lattice-based post-quantum signature scheme. Wikipedia's Post-quantum cryptography category lists 'GGH signature scheme', and the disambiguation page confirms the name. Specialist-only knowledge, so Heisenbug fits."
  },
- "MEDS": {
+ "NTRUSign": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "FAEST": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "qTESLA": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "MAYO": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "FuLeeca": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "UOV": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "SNOVA": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Winternitz one-time signature": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "HuFu": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Wave": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Gravity-SPHINCS": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "DME-Sign": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "LMS": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "EagleSign": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "XMSS-MT": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "SPHINCS": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "pqsigRM": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "CROSS": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "XMSS": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Names the NTRUSign lattice-based signature scheme. It appears in the Wikipedia Post-quantum cryptography category and has its own article. Known mainly to cryptography specialists, so Race fits."
  }
 }

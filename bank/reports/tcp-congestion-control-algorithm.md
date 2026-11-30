@@ -6,37 +6,32 @@ Counts only rows that also mention: congestion.
 
 ## tcp-congestion-control-algorithm
 
-19 candidates; 2 with no evidence.
+3 candidates; 3 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| CUBIC | 1 | 20 | 53 | 1.00 | off-by-one | counts | off-by-one | — |
-| Reno | 3 | 9 | 19 | 0.93 | off-by-one | counts | off-by-one | — |
-| DCTCP | 3 | 7 | 17 | 0.88 | npe | counts | leak | — |
-| BBR | 0 | 45 | 49 | 0.80 | npe | counts | npe | — |
-| TCP Vegas | 0 | 16 | 2 | 0.55 | womm | pin | — | — |
-| NewReno | 0 | 2 | 7 | 0.43 | leak | judge | leak | — |
-| TCP Westwood | 0 | 4 | 3 | 0.41 | race | judge | race | — |
-| Scalable TCP | 0 | 7 | 1 | 0.39 | race | judge | race | — |
-| Illinois | 0 | 2 | 3 | 0.34 | heisenbug | judge | heisenbug | — |
-| Veno | 0 | 6 | 0 | 0.27 | heisenbug | judge | heisenbug | — |
-| CDG | 1 | 0 | 0 | 0.20 | bitflip | pin | — | — |
-| TCP-LP | 0 | 1 | 1 | 0.19 | heisenbug | judge | heisenbug | — |
-| Hybla | 0 | 0 | 3 | 0.19 | race | judge | race | — |
-| YeAH | 0 | 2 | 0 | 0.16 | heisenbug | judge | heisenbug | — |
-| H-TCP | 0 | 0 | 2 | 0.15 | race | judge | race | — |
-| HighSpeed TCP | 0 | 1 | 0 | 0.10 | race | judge | race | — |
-| TCP BIC | 0 | 0 | 1 | 0.09 | race | judge | race | — |
-| TCP-NV ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| CHD ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| FAST TCP ⚠ no evidence | 0 | 3 | 1 | 0.00 | race | judge | race | — |
+| Zeta-TCP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Additive increase/multiplicative decrease ⚠ counts said heisenbug | 0 | 1 | 10 | 0.00 | leak | judge (override) | leak | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Additive increase/multiplicative decrease (counts said heisenbug, now leak)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: bbr, bbrv2, bbrv3, cdg, chd, compound tcp, copa, cubic, dctcp, h-tcp, highspeed tcp, hybla, illinois, ledbat, newreno, pcc, reno, scalable tcp, sprout, swift, tcp bic, tcp nice, tcp tahoe, tcp vegas, tcp westwood, tcp westwood+, tcp-lp, tcp-nv, timely, veno, yeah
 
+## Re-source report
 
-## Precision sample
+2026-11-30 05:58 UTC, scripts/bank/resource.py (pipeline v1, 0572938+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-17/17 sampled answers are members (100%); 15/17 also have an acceptable tier. Not members: none.
+- Answers: 31 -> 34 (3 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 30): 24 -> 25 playable. Still missed (no source names them; add by hand if they belong): MulTCP, TCP-Peach, TCP Prague, D2TCP, TCP Jersey.
+- Precision on added answers: 3/3 members; tier questionable: FAST TCP.
+- Sources added to the plan: refs/wikipedia-lists/TCP_congestion_control.links.txt; scope Main sources written: torvalds/linux/net/ipv4, TCP congestion control, freebsd/freebsd-src/sys/netinet/cc.
+- Cost: 6 calls, 27,548 tokens in, 18,932 out; 101 s wall (scope 17s, memory 44s, sources 5s, pipeline 22s, promote 1s, names 5s, precision 6s).
+
+### Added, by tier
+
+- **Null pointer exception** (1): FAST TCP
+- **Memory leak** (1): Additive increase/multiplicative decrease
+- **Heisenbug** (1): Zeta-TCP

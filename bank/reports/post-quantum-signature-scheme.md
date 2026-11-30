@@ -6,64 +6,31 @@ Counts only rows that also mention: signature, post-quantum.
 
 ## post-quantum-signature-scheme
 
-46 candidates; 7 with no evidence.
+3 candidates; 0 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| ML-DSA | 2 | 77 | 136 | 1.00 | off-by-one | counts | off-by-one | — |
-| LESS ⚠ counts said off-by-one | 2 | 38 | 313 | 0.95 | race | judge (override) | race | — |
-| CROSS ⚠ counts said off-by-one | 1 | 120 | 548 | 0.93 | heisenbug | judge (override) | heisenbug | — |
-| Falcon | 4 | 63 | 49 | 0.92 | womm | pin | — | — |
-| Wave ⚠ counts said npe | 0 | 52 | 87 | 0.75 | race | judge (override) | race | — |
-| SLH-DSA | 0 | 39 | 46 | 0.67 | npe | counts | off-by-one | — |
-| SPHINCS ⚠ counts said npe | 0 | 32 | 28 | 0.61 | race | judge (override) | race | — |
-| LMS | 0 | 12 | 26 | 0.51 | leak | counts | leak | — |
-| XMSS | 0 | 24 | 8 | 0.49 | leak | counts | leak | — |
-| UOV | 0 | 39 | 4 | 0.49 | leak | counts | leak | — |
-| Rainbow | 0 | 28 | 3 | 0.44 | leak | counts | leak | — |
-| Picnic | 0 | 12 | 7 | 0.42 | leak | counts | race | — |
-| MAYO | 0 | 13 | 6 | 0.41 | leak | counts | race | — |
-| Winternitz one-time signature | 0 | 16 | 4 | 0.40 | leak | counts | race | — |
-| SQIsign | 0 | 11 | 5 | 0.38 | bitflip | pin | — | — |
-| MEDS | 0 | 4 | 8 | 0.33 | race | judge | race | — |
-| BLISS | 0 | 8 | 3 | 0.32 | race | judge | race | — |
-| Merkle signature scheme | 0 | 14 | 1 | 0.32 | race | counts | leak | — |
-| HAWK | 0 | 9 | 2 | 0.31 | race | judge | race | — |
-| SNOVA | 0 | 5 | 4 | 0.30 | heisenbug | judge | heisenbug | — |
-| Raccoon | 0 | 8 | 1 | 0.27 | heisenbug | judge | heisenbug | — |
-| SQUIRRELS | 0 | 4 | 2 | 0.24 | heisenbug | judge | heisenbug | — |
-| HSS | 0 | 6 | 1 | 0.24 | race | judge | race | — |
-| QR-UOV | 0 | 2 | 4 | 0.24 | heisenbug | judge | heisenbug | — |
-| PERK | 0 | 4 | 1 | 0.21 | heisenbug | judge | heisenbug | — |
-| ALTEQ | 0 | 4 | 1 | 0.21 | heisenbug | judge | heisenbug | — |
-| FAEST | 0 | 3 | 1 | 0.19 | heisenbug | judge | heisenbug | — |
-| MQOM | 0 | 3 | 1 | 0.19 | heisenbug | judge | heisenbug | — |
-| qTESLA | 0 | 3 | 1 | 0.19 | race | judge | race | — |
-| LUOV | 0 | 6 | 0 | 0.19 | race | judge | race | — |
-| GLP | 0 | 5 | 0 | 0.17 | heisenbug | judge | heisenbug | — |
-| pqsigRM | 0 | 5 | 0 | 0.17 | heisenbug | judge | heisenbug | — |
-| RYDE | 0 | 2 | 1 | 0.16 | heisenbug | judge | heisenbug | — |
-| Biscuit | 0 | 4 | 0 | 0.15 | heisenbug | judge | heisenbug | — |
-| Mirath | 0 | 1 | 1 | 0.12 | heisenbug | judge | heisenbug | — |
-| Lamport signature | 0 | 1 | 1 | 0.12 | leak | judge | leak | — |
-| SDitH | 0 | 2 | 0 | 0.11 | heisenbug | judge | heisenbug | — |
-| FuLeeca | 0 | 2 | 0 | 0.11 | heisenbug | judge | heisenbug | — |
-| SOFIA | 0 | 2 | 0 | 0.11 | heisenbug | judge | heisenbug | — |
-| XMSS-MT | 0 | 1 | 0 | 0.07 | race | judge | race | — |
-| EagleSign | 0 | 1 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
-| GeMSS | 0 | 0 | 1 | 0.06 | race | judge | race | — |
-| MQDSS | 0 | 0 | 1 | 0.06 | race | judge | race | — |
-| HuFu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| DME-Sign ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Gravity-SPHINCS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NTRUSign | 0 | 3 | 0 | 0.40 | race | judge | race | — |
+| GGH | 0 | 3 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| HFE | 0 | 7 | 0 | 0.40 | race | judge | race | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): CROSS (counts said off-by-one, now heisenbug), SPHINCS (counts said npe, now race), LESS (counts said off-by-one, now race), Wave (counts said npe, now race)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: alteq, biscuit, bliss, cross, dme-sign, eaglesign, faest, falcon, fuleeca, gemss, glp, gravity-sphincs, hawk, hss, hufu, lamport signature, less, lms, luov, mayo, meds, merkle signature scheme, mirath, ml-dsa, mqdss, mqom, perk, picnic, pqsigrm, qr-uov, qtesla, raccoon, rainbow, ryde, sdith, slh-dsa, snova, sofia, sphincs, sqisign, squirrels, uov, wave, winternitz one-time signature, xmss, xmss-mt
 
+## Re-source report
 
-## Precision sample
+2026-11-30 06:02 UTC, scripts/bank/resource.py (pipeline v1, 0572938+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+- Answers: 46 -> 48 (2 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 41): 31 -> 32 playable. Still missed (no source names them; add by hand if they belong): Ring-TESLA, GPV, Quartz, Gui, CFS, CSI-FiSh, SeaSign, SQIsignHD, Banquet.
+- Precision on added answers: 2/2 members.
+- Sources added to the plan: Category:Post-quantum cryptography; scope Main sources written: Post-quantum cryptography, open-quantum-safe/liboqs/src/sig, Hash-based cryptography.
+- Cost: 6 calls, 24,033 tokens in, 19,901 out; 106 s wall (scope 16s, memory 47s, sources 6s, pipeline 21s, names 9s, precision 6s).
+
+### Added, by tier
+
+- **Race condition** (1): NTRUSign
+- **Heisenbug** (1): GGH

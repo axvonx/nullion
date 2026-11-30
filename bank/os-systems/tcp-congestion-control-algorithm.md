@@ -4,7 +4,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 
 ## Off-by-one
 - Reno | TCP Reno (auto)
-- CUBIC | TCP CUBIC | cc_cubic (auto)
+- Additive increase/multiplicative decrease | AIMD (auto)
 
 ## Works on my machine
 - TCP Vegas | cc_vegas | Vegas
@@ -14,6 +14,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - BBR | TCP BBR | Bottleneck Bandwidth and Round-trip propagation time (auto)
 - TCP Tahoe | Tahoe (auto)
 - NewReno | cc_newreno | TCP NewReno (auto)
+- CUBIC | TCP CUBIC | cc_cubic | CUBIC TCP (auto)
 
 ## Heisenbug
 - TCP-NV | New Vegas (auto)
@@ -40,6 +41,8 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - Hybla | TCP Hybla (auto)
 - PCC | Performance-oriented Congestion Control | PCC Vivace (auto)
 - Swift | Swift congestion control (auto)
+- Zeta-TCP (auto)
+- FAST TCP | FAST (auto)
 
 ## Bit Flip
 - CDG | tcp_cdg | cc_cdg | CAIA Delay-Gradient
@@ -53,7 +56,6 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - TCP Jersey (suggested: race)
 - Elastic-TCP (suggested: heisenbug)
 - Agile-TCP (suggested: heisenbug)
-- FAST TCP | FAST (suggested: npe)
 - TFRC (suggested: leak)
 - XCP (suggested: race)
 - VCP (suggested: heisenbug)

@@ -1,0 +1,279 @@
+[
+ {
+  "name": "TCP Reno",
+  "aliases": [
+   "Reno",
+   "Reno TCP"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "common"
+ },
+ {
+  "name": "NewReno",
+  "aliases": [
+   "TCP NewReno",
+   "New Reno",
+   "TCP New Reno"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "common"
+ },
+ {
+  "name": "CUBIC",
+  "aliases": [
+   "TCP CUBIC",
+   "Cubic",
+   "TCP Cubic"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "common"
+ },
+ {
+  "name": "BIC",
+  "aliases": [
+   "BIC TCP",
+   "TCP BIC"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "common"
+ },
+ {
+  "name": "TCP Tahoe",
+  "aliases": [
+   "Tahoe",
+   "Tahoe TCP"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "common"
+ },
+ {
+  "name": "HighSpeed TCP",
+  "aliases": [
+   "HSTCP",
+   "High Speed TCP",
+   "HighSpeed"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "common"
+ },
+ {
+  "name": "Scalable TCP",
+  "aliases": [
+   "STCP",
+   "Scalable"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "mid"
+ },
+ {
+  "name": "TCP Hybla",
+  "aliases": [
+   "Hybla"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Westwood+",
+  "aliases": [
+   "TCP Westwood+",
+   "TCP Westwood",
+   "Westwood"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "mid"
+ },
+ {
+  "name": "H-TCP",
+  "aliases": [
+   "HTCP",
+   "Hamilton TCP",
+   "TCP Hamilton"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "mid"
+ },
+ {
+  "name": "MulTCP",
+  "aliases": [
+   "Multiple TCP",
+   "MulTCP algorithm"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "deep"
+ },
+ {
+  "name": "TCP-Peach",
+  "aliases": [
+   "TCP Peach",
+   "Peach TCP",
+   "Peach"
+  ],
+  "sub_kind": "loss-based",
+  "depth": "deep"
+ },
+ {
+  "name": "TCP Vegas",
+  "aliases": [
+   "Vegas"
+  ],
+  "sub_kind": "delay-based",
+  "depth": "common"
+ },
+ {
+  "name": "FAST TCP",
+  "aliases": [
+   "FAST",
+   "TCP FAST"
+  ],
+  "sub_kind": "delay-based",
+  "depth": "mid"
+ },
+ {
+  "name": "CDG",
+  "aliases": [
+   "CAIA Delay-Gradient",
+   "CAIA DG",
+   "TCP CDG"
+  ],
+  "sub_kind": "delay-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Copa",
+  "aliases": [
+   "TCP Copa"
+  ],
+  "sub_kind": "delay-based",
+  "depth": "deep"
+ },
+ {
+  "name": "TCP New Vegas",
+  "aliases": [
+   "TCP NV",
+   "TCP-NV",
+   "New Vegas"
+  ],
+  "sub_kind": "delay-based",
+  "depth": "deep"
+ },
+ {
+  "name": "BBR",
+  "aliases": [
+   "TCP BBR",
+   "Bottleneck Bandwidth and RTT"
+  ],
+  "sub_kind": "model- or rate-based",
+  "depth": "common"
+ },
+ {
+  "name": "BBRv2",
+  "aliases": [
+   "BBR2",
+   "BBR v2",
+   "BBRv2 TCP"
+  ],
+  "sub_kind": "model- or rate-based",
+  "depth": "mid"
+ },
+ {
+  "name": "DCTCP",
+  "aliases": [
+   "Data Center TCP",
+   "Data Center TCP (DCTCP)"
+  ],
+  "sub_kind": "ECN-based",
+  "depth": "common"
+ },
+ {
+  "name": "TCP Prague",
+  "aliases": [
+   "Prague",
+   "TCP-Prague"
+  ],
+  "sub_kind": "ECN-based",
+  "depth": "mid"
+ },
+ {
+  "name": "D2TCP",
+  "aliases": [
+   "D2-TCP",
+   "D2 TCP",
+   "Deadline-aware Datacenter TCP"
+  ],
+  "sub_kind": "ECN-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Compound TCP",
+  "aliases": [
+   "CTCP",
+   "Compound"
+  ],
+  "sub_kind": "hybrid",
+  "depth": "common"
+ },
+ {
+  "name": "TCP Illinois",
+  "aliases": [
+   "Illinois",
+   "TCP-Illinois"
+  ],
+  "sub_kind": "hybrid",
+  "depth": "mid"
+ },
+ {
+  "name": "TCP Veno",
+  "aliases": [
+   "Veno"
+  ],
+  "sub_kind": "hybrid",
+  "depth": "mid"
+ },
+ {
+  "name": "YeAH-TCP",
+  "aliases": [
+   "YeAH TCP",
+   "YeAH",
+   "Yet Another Highspeed TCP"
+  ],
+  "sub_kind": "hybrid",
+  "depth": "mid"
+ },
+ {
+  "name": "TCP Jersey",
+  "aliases": [
+   "Jersey",
+   "TCP-Jersey"
+  ],
+  "sub_kind": "hybrid",
+  "depth": "deep"
+ },
+ {
+  "name": "TCP-LP",
+  "aliases": [
+   "TCP LP",
+   "TCP Low Priority",
+   "Low Priority TCP"
+  ],
+  "sub_kind": "low-priority or background",
+  "depth": "mid"
+ },
+ {
+  "name": "TCP Nice",
+  "aliases": [
+   "Nice",
+   "TCP-Nice"
+  ],
+  "sub_kind": "low-priority or background",
+  "depth": "mid"
+ },
+ {
+  "name": "LEDBAT",
+  "aliases": [
+   "Low Extra Delay Background Transport"
+  ],
+  "sub_kind": "low-priority or background",
+  "depth": "deep"
+ }
+]

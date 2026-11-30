@@ -1,158 +1,184 @@
 {
  "historical-cipher": [
   {
-   "name": "ADFGVX",
-   "aliases": [
-    "ADFGVX cipher"
-   ],
+   "name": "Arnold Cipher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chaocipher",
+   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "ADFGX",
-   "aliases": [
-    "ADFGX cipher"
-   ],
+   "name": "Great Cipher",
+   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Affine cipher",
+   "name": "Grille (cryptography)",
    "aliases": [
-    "affine",
-    "Affine"
+    "Grille"
    ],
    "judge": "leak"
   },
   {
-   "name": "Atbash",
+   "name": "M-94 (cipher machine)",
    "aliases": [
-    "Atbash cipher"
+    "M-94"
    ],
+   "judge": "race"
+  },
+  {
+   "name": "Mlecchita vikalpa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rasterschlüssel 44",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reihenschieber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reservehandverfahren",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sheshach",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Straddling checkerboard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tap code",
+   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Autokey cipher",
-   "aliases": [
-    "autokey",
-    "Autokey"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Beaufort cipher",
-   "aliases": [
-    "beaufort",
-    "Beaufort"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Bifid cipher",
-   "aliases": [
-    "bifid",
-    "Bifid"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Caesar cipher",
-   "aliases": [
-    "caesar",
-    "Caesar shift",
-    "Caesar",
-    "ROT13"
-   ],
+   "name": "Transposition cipher",
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
-   "name": "Columnar transposition",
+   "name": "Trifid cipher",
    "aliases": [
-    "columnar transposition cipher"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Enigma",
-   "aliases": [
-    "Enigma machine",
-    "Enigma cipher"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Four-square cipher",
-   "aliases": [
-    "foursquare",
-    "Four-square",
-    "Foursquare"
+    "Trifid"
    ],
    "judge": "race"
   },
   {
-   "name": "Fractionated Morse",
+   "name": "Two-square cipher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BID/60",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Combined Cipher Machine",
    "aliases": [
-    "fracmorse",
-    "Fractionated Morse cipher",
-    "Fracmorse"
+    "CCM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fialka",
+   "aliases": [
+    "Fialka M-125"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Gronsfeld cipher",
+   "name": "KL-7",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lacida",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M-325",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mercury (cipher machine)",
    "aliases": [
-    "gronsfeld",
-    "Gronsfeld"
+    "Mercury"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "M-209",
+   "name": "NEMA (machine)",
    "aliases": [
-    "Hagelin M-209"
+    "NEMA"
    ],
    "judge": "race"
   },
   {
-   "name": "Playfair cipher",
-   "aliases": [
-    "playfair",
-    "Playfair"
-   ],
+   "name": "OMI cryptograph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PC Bruno",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rotor machine",
+   "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "Polybius square",
-   "aliases": [
-    "polybius",
-    "Polybius checkerboard",
-    "Polybius"
-   ],
+   "name": "SIGABA",
+   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Porta cipher",
+   "name": "SIGCUM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Schlüsselgerät 39",
    "aliases": [
-    "porta",
-    "Porta"
+    "SG-39"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Simple substitution",
+   "name": "Schlüsselgerät 41",
    "aliases": [
-    "simple substitution cipher",
-    "Monoalphabetic substitution"
+    "SG-41"
    ],
-   "judge": "npe"
+   "judge": "heisenbug"
   },
   {
-   "name": "Vigenère cipher",
+   "name": "Typex",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Type A Cipher Machine",
    "aliases": [
-    "vigenere",
-    "Vigenere cipher",
-    "Vigenère",
-    "Vigenere"
+    "Type A"
    ],
-   "judge": "off-by-one"
+   "judge": "heisenbug"
   }
  ]
 }

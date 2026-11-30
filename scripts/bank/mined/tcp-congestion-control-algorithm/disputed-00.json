@@ -1,0 +1,26 @@
+[
+ {
+  "name": "BBR",
+  "a": null,
+  "b": {
+   "name": "BBR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rack_bbr_common (freebsd/freebsd-src/sys/netinet/tcp_stacks (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Additive increase/multiplicative decrease",
+  "a": null,
+  "b": {
+   "name": "Additive increase/multiplicative decrease",
+   "aliases": [
+    "AIMD"
+   ],
+   "judge": "npe",
+   "evidence": "Additive increase/multiplicative decrease (refs/wikipedia-lists/TCP_congestion_control.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

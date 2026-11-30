@@ -1,0 +1,84 @@
+[
+ {
+  "name": "Alphabetum Kaldeorum",
+  "a": {
+   "name": "Alphabetum Kaldeorum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alphabetum Kaldeorum (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DRYAD",
+  "a": {
+   "name": "DRYAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DRYAD (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Polyalphabetic cipher",
+  "a": {
+   "name": "Polyalphabetic cipher",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Polyalphabetic cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  "b": {
+   "name": "Polyalphabetic cipher",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Polyalphabetic cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shackle code",
+  "a": {
+   "name": "Shackle code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shackle code (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Alphabet Cipher",
+  "a": {
+   "name": "The Alphabet Cipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Alphabet Cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wahlwort",
+  "a": {
+   "name": "Wahlwort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wahlwort (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cadix",
+  "a": {
+   "name": "Cadix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cadix (Wikipedia Category:Rotor machines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

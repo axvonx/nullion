@@ -1,159 +1,361 @@
 {
  "historical-cipher": [
   {
-   "name": "ADFGVX",
-   "aliases": [
-    "ADFGVX cipher"
-   ],
-   "judge": "race",
-   "pin": "womm"
+   "name": "Arnold Cipher",
+   "aliases": [],
+   "judge": "heisenbug"
   },
   {
-   "name": "ADFGX",
-   "aliases": [
-    "ADFGX cipher"
-   ],
+   "name": "Chaocipher",
+   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Affine cipher",
+   "name": "Great Cipher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grille (cryptography)",
    "aliases": [
-    "affine"
+    "Grille"
    ],
    "judge": "leak"
   },
   {
-   "name": "Atbash",
+   "name": "M-94 (cipher machine)",
    "aliases": [
-    "Atbash cipher"
+    "M-94"
    ],
+   "judge": "race"
+  },
+  {
+   "name": "Mlecchita vikalpa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rasterschlüssel 44",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reihenschieber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reservehandverfahren",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sheshach",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Straddling checkerboard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tap code",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Transposition cipher",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Trifid cipher",
+   "aliases": [
+    "Trifid"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Two-square cipher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BID/60",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Combined Cipher Machine",
+   "aliases": [
+    "CCM",
+    "Mercury (cipher machine)",
+    "Mercury"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fialka",
+   "aliases": [
+    "Fialka M-125"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KL-7",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lacida",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M-325",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NEMA (machine)",
+   "aliases": [
+    "NEMA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OMI cryptograph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PC Bruno",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rotor machine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGABA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGCUM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Schlüsselgerät 39",
+   "aliases": [
+    "SG-39"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Schlüsselgerät 41",
+   "aliases": [
+    "SG-41"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Typex",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Type A Cipher Machine",
+   "aliases": [
+    "Type A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alphabetum Kaldeorum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Alphabet Cipher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cadix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRYAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Polyalphabetic cipher",
+   "aliases": [],
    "judge": "leak",
-   "pin": "womm"
+   "confidence": "low"
   },
   {
-   "name": "Autokey cipher",
-   "aliases": [
-    "autokey"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Beaufort cipher",
-   "aliases": [
-    "beaufort"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Bifid cipher",
-   "aliases": [
-    "bifid"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Caesar cipher",
-   "aliases": [
-    "caesar",
-    "Caesar shift",
-    "ROT13"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Columnar transposition",
-   "aliases": [
-    "columnar transposition cipher"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Enigma",
-   "aliases": [
-    "Enigma machine",
-    "Enigma cipher"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Four-square cipher",
-   "aliases": [
-    "foursquare"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Fractionated Morse",
-   "aliases": [
-    "fracmorse",
-    "Fractionated Morse cipher"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Gronsfeld cipher",
-   "aliases": [
-    "gronsfeld"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "M-209",
-   "aliases": [
-    "Hagelin M-209"
-   ],
+   "name": "Shackle code",
+   "aliases": [],
    "judge": "race",
-   "pin": "bitflip"
+   "confidence": "low"
   },
   {
-   "name": "Playfair cipher",
-   "aliases": [
-    "playfair"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Polybius square",
-   "aliases": [
-    "polybius",
-    "Polybius checkerboard"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Porta cipher",
-   "aliases": [
-    "porta"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Simple substitution",
-   "aliases": [
-    "simple substitution cipher",
-    "Monoalphabetic substitution"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Vigenère cipher",
-   "aliases": [
-    "vigenere",
-    "Vigenere cipher",
-    "Vigenère"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Rail fence cipher",
-   "aliases": [
-    "railfence",
-    "zigzag cipher"
-   ],
-   "judge": "npe",
-   "pin": "womm"
+   "name": "Wahlwort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Combined Cipher Machine ← Mercury (cipher machine)"
+  ],
+  "decisions": [
+   {
+    "a": "Enigma",
+    "b": "NEMA (machine)",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Vigenère cipher",
+    "b": "Great Cipher",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Columnar transposition",
+    "b": "Transposition cipher",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hebern machine",
+    "b": "Rotor machine",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Cardan grille",
+    "b": "Great Cipher",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cardan grille",
+    "b": "Grille (cryptography)",
+    "score": 1.86,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Bifid cipher",
+    "b": "Trifid cipher",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Four-square cipher",
+    "b": "Two-square cipher",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-209",
+    "b": "Combined Cipher Machine",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-209",
+    "b": "Mercury (cipher machine)",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-209",
+    "b": "Type A Cipher Machine",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-94 (cipher machine)",
+    "b": "Combined Cipher Machine",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-94 (cipher machine)",
+    "b": "Mercury (cipher machine)",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "M-94 (cipher machine)",
+    "b": "Type A Cipher Machine",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Combined Cipher Machine",
+    "b": "Mercury (cipher machine)",
+    "score": 1.15,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Combined Cipher Machine",
+    "b": "Type A Cipher Machine",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mercury (cipher machine)",
+    "b": "Type A Cipher Machine",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Typex",
+    "b": "Type A Cipher Machine",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Alphabet Cipher",
+    "b": "Polyalphabetic cipher",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "historical-cipher": [
    "cipher"

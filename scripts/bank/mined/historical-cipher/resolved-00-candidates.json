@@ -1,0 +1,50 @@
+{
+ "historical-cipher": [
+  {
+   "name": "Alphabetum Kaldeorum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named tabular classical substitution cipher"
+  },
+  {
+   "name": "The Alphabet Cipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named classical polyalphabetic cipher design"
+  },
+  {
+   "name": "Cadix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French mid-century rotor cipher machine"
+  },
+  {
+   "name": "DRYAD",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "heisenbug",
+   "why": "Wartime cipher; design unclear"
+  },
+  {
+   "name": "Polyalphabetic cipher",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "leak",
+   "why": "Generic class, not a named system"
+  },
+  {
+   "name": "Shackle code",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "race",
+   "why": "Historical cipher; design unverified"
+  },
+  {
+   "name": "Wahlwort",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "heisenbug",
+   "why": "German wartime cipher method; unverified"
+  }
+ ]
+}

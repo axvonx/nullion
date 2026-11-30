@@ -1,76 +1,39 @@
 # Source audit: historical-cipher (Name a historical cipher)
 
-Status approved, 37 tiered answers, scope spec: NO (sub-kinds below are Haiku proposals).
+Status approved, 37 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## Rotor and electromechanical machines · ~5 in bank · 5 verified missing
+## mechanical rotor and wheel machines · ~7 in bank · 10 verified missing
 
-Missing: SIGABA, Typex, Geheimschreiber, Kryha Liliput, Hagelin C-38
+Missing: Typex, Sigaba, Purple cipher machine, Wheatstone cryptograph, M-94 cipher device, Red cipher machine, Jade cipher machine, Schlüsselgerät 41, KL-7, Chaocipher
 
-- ✓ wiki `Category:Rotor machines`: 58 entries, 4 already in the bank, 54 new; lists 2 of the missing (SIGABA, Typex). New: AVA Radio Company, Alan Turing, Alex Stuart Menteth, BID/60, Bletchley Park, Breaking the Code, Breaking the Code, Brinley Newton John, Cadix, Combined Cipher Machine
-- ✗ wiki `Category:Cipher machines`: no such category in the local index
-- ✓ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: a file (22247 bytes) naming 1 of the missing (SIGABA): needs an extract regex to harvest
+- ✓ wiki `Category:Rotor machines`: 58 entries, 4 already in the bank, 54 new, 5% of it already in the tiers; lists 4 of the missing (Typex, Sigaba, Schlüsselgerät 41, KL-7). New: AVA Radio Company, Alan Turing, Alex Stuart Menteth, BID/60, Bletchley Park, Breaking the Code, Breaking the Code, Brinley Newton John, Cadix, Combined Cipher Machine
+- ~ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: 268 entries, 9 already in the bank, 259 new, 3% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category); lists 2 of the missing (Sigaba, KL-7). New: Cryptography, Steganography, Cryptanalysis, Al Kindi, Cipher, Polyalphabetic cipher, Johannes Trithemius, Mary, Queen of Scots, Babington Plot, Charles Wheatstone
 
-## Polyalphabetic substitution (Vigenere family) · ~5 in bank · 4 verified missing
+## electromechanical and teleprinter systems · ~1 in bank · 7 verified missing
 
-Missing: Trithemius cipher, Bellaso cipher, Quagmire cipher, Variant Beaufort cipher
+Missing: Hagelin C-38, Siemens T52, Hagelin CX-52, Fialka M-125, Hagelin CD-57, Hagelin B-211, Kryha machine
 
-- ✓ github `jameslyons/pycipher pycipher`: 25 entries, 21 already in the bank, 4 new. New: init, base, delastelle, util
-- ✓ wiki `Category:Classical ciphers`: 54 entries, 23 already in the bank, 31 new. New: Alphabetum Kaldeorum, Arnold Cipher, Borg cipher, Chaocipher, Classical cipher, Copiale cipher, DRYAD, Great Cipher, Grille, M 94
-- ✓ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: a file (22247 bytes) naming 0 of the missing: needs an extract regex to harvest
+- ~ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: 268 entries, 9 already in the bank, 259 new, 3% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: Cryptography, Steganography, Cryptanalysis, Al Kindi, Cipher, Polyalphabetic cipher, Johannes Trithemius, Mary, Queen of Scots, Babington Plot, Charles Wheatstone
+- ~ wiki `Category:Cryptographic hardware`: 156 entries, 7 already in the bank, 149 new, 4% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: 5 UCO, AN/PYQ 10, ARPANET encryption devices, After School, Answer to reset, Axalto, BID 610, BID 770, BID/60, Bell ID
 
-## Transposition · ~4 in bank · 4 verified missing
+## fractionating and composite field ciphers · ~5 in bank · 3 verified missing
 
-Missing: Route cipher, Myszkowski transposition, Double transposition cipher, Turning grille
+Missing: Trifid cipher, Two-square cipher, Straddling checkerboard
+
+- ✗ wiki `Category:Historical cryptography`: no such category in the local index
+- ✓ github `jameslyons/pycipher pycipher`: 25 entries, 21 already in the bank, 4 new, 84% of it already in the tiers. New: init, base, delastelle, util
+
+## classical transposition · ~4 in bank · 2 verified missing
+
+Missing: Myszkowski transposition, Double columnar transposition
 
 - ✗ wiki `Category:Transposition ciphers`: no such category in the local index
-- ✓ github `jameslyons/pycipher pycipher`: 25 entries, 21 already in the bank, 4 new. New: init, base, delastelle, util
+- ✓ wiki `Category:Classical ciphers`: 54 entries, 31 already in the bank, 23 new, 43% of it already in the tiers. New: Alphabetum Kaldeorum, Arnold Cipher, Borg cipher, Classical cipher, Copiale cipher, DRYAD, Grille, M 94, Mlecchita vikalpa, Pig Latin
 
-## Monoalphabetic substitution · ~5 in bank · 3 verified missing
+## classical substitution · ~11 in bank · 1 verified missing
 
-Missing: Keyword cipher, Shift cipher, Mixed alphabet cipher
+Missing: Quagmire cipher
 
-- ✗ wiki `Category:Substitution ciphers`: no such category in the local index
-- ✓ github `jameslyons/pycipher pycipher`: 25 entries, 21 already in the bank, 4 new. New: init, base, delastelle, util
-- ✓ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: a file (22247 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## Symbol and code-based · ~2 in bank · 3 verified missing
-
-Missing: Templar cipher, Null cipher, Dorabella cipher
-
-- ✓ wiki `Category:Classical ciphers`: 54 entries, 23 already in the bank, 31 new; lists 1 of the missing (Null cipher). New: Alphabetum Kaldeorum, Arnold Cipher, Borg cipher, Chaocipher, Classical cipher, Copiale cipher, DRYAD, Great Cipher, Grille, M 94
-- ✓ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: a file (22247 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## Polygraphic substitution · ~3 in bank · 2 verified missing
-
-Missing: Two-square cipher, Double Playfair cipher
-
-- ✓ github `jameslyons/pycipher pycipher`: 25 entries, 21 already in the bank, 4 new. New: init, base, delastelle, util
-- ✓ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: a file (22247 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## Polybius-square and fractionating · ~6 in bank · 2 verified missing
-
-Missing: Trifid cipher, Tap code
-
-- ✓ github `jameslyons/pycipher pycipher`: 25 entries, 21 already in the bank, 4 new. New: init, base, delastelle, util
-- ✓ wiki `Category:Classical ciphers`: 54 entries, 23 already in the bank, 31 new; lists 2 of the missing (Trifid cipher, Tap code). New: Alphabetum Kaldeorum, Arnold Cipher, Borg cipher, Chaocipher, Classical cipher, Copiale cipher, DRYAD, Great Cipher, Grille, M 94
-
-## Cipher wheels, disks and cylinders · ~3 in bank · 2 verified missing
-
-Missing: Wheatstone cryptograph, Saint-Cyr slide
-
-- ✗ wiki `Category:Cipher machines`: no such category in the local index
-- ✓ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: a file (22247 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## One-time pads and keyed book or running-key ciphers · ~3 in bank · 2 verified missing
-
-Missing: Ottendorf cipher, Nomenclator
-
-- ✓ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: a file (22247 bytes) naming 0 of the missing: needs an extract regex to harvest
-
-## Straddling checkerboard and hand field ciphers · ~1 in bank · 2 verified missing
-
-Missing: Straddling checkerboard, Chaocipher
-
-- ✓ local `refs/wikipedia-lists/Timeline_of_cryptography.json`: a file (22247 bytes) naming 0 of the missing: needs an extract regex to harvest
-- ✓ wiki `Category:Classical ciphers`: 54 entries, 23 already in the bank, 31 new; lists 2 of the missing (Straddling checkerboard, Chaocipher). New: Alphabetum Kaldeorum, Arnold Cipher, Borg cipher, Chaocipher, Classical cipher, Copiale cipher, DRYAD, Great Cipher, Grille, M 94
+- ✓ github `jameslyons/pycipher pycipher`: 25 entries, 21 already in the bank, 4 new, 84% of it already in the tiers. New: init, base, delastelle, util
+- ✓ wiki `Category:Classical ciphers`: 54 entries, 31 already in the bank, 23 new, 43% of it already in the tiers. New: Alphabetum Kaldeorum, Arnold Cipher, Borg cipher, Classical cipher, Copiale cipher, DRYAD, Grille, M 94, Mlecchita vikalpa, Pig Latin

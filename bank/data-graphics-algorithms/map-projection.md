@@ -1,5 +1,5 @@
 # Name a map projection
-id: map-projection · domain: data-graphics-algorithms · status: approved
+id: map-projection · domain: data-graphics-algorithms · status: retired
 > Any named method of projecting the Earth's surface onto a plane, from cartography.
 
 ## Off-by-one

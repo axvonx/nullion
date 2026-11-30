@@ -1,79 +1,202 @@
 {
  "serialization-format": [
   {
-   "name": "JSON",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "src/cpython: json format; src/cpython: json serialization",
-   "why": "universal default text format"
-  },
-  {
-   "name": "CSV",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "src/postgres: csv format",
-   "why": "common tabular text format"
-  },
-  {
-   "name": "Base64",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "src/cpython: base64 encoding",
-   "why": "standard binary-to-text transport encoding"
-  },
-  {
-   "name": "ZIP",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "src/cpython: zip file format",
-   "why": "common archive container format"
-  },
-  {
-   "name": "tar",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "src/postgres: tar format",
-   "why": "common archive format, pg_dump option"
-  },
-  {
-   "name": "PAX",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "src/cpython: pax format",
-   "why": "POSIX tar variant, deep internals"
-  },
-  {
-   "name": "mbox",
+   "name": "Action Message Format",
    "aliases": [
-    "unix mbox"
+    "AMF"
    ],
    "judge": "leak",
-   "evidence": "src/cpython: mbox format; unix mbox format",
-   "why": "mail storage format, systems people know"
+   "evidence": "Action Message Format (Wikipedia Category:Data serialization formats (article titles))"
   },
   {
-   "name": "Ascii85",
+   "name": "Canonical S-expressions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Canonical S-expressions (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Common Data Representation",
+   "aliases": [
+    "CDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Data Representation (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Data Interchange Format",
+   "aliases": [
+    "DIF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data Interchange Format (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Efficient XML Interchange",
+   "aliases": [
+    "EXI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Efficient XML Interchange (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Fast Infoset",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "src/cpython: ascii85 encoding",
-   "why": "obscure binary-to-text encoding"
+   "evidence": "Fast Infoset (Wikipedia Category:Data serialization formats (article titles))"
   },
   {
-   "name": "Quoted-Printable",
+   "name": "GeoJSON",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeoJSON (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "HDT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HDT (data format) (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Ion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ion (serialization format) (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "JSON-LD",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JSON-LD (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "JsonML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JsonML (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Netstring",
    "aliases": [],
    "judge": "leak",
-   "evidence": "src/cpython: quoted-printable encoding",
-   "why": "MIME text transfer encoding"
+   "evidence": "Netstring (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "OGDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OGDL (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Open Data Description Language",
+   "aliases": [
+    "OpenDDL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Open Data Description Language (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "PHP serialization format",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PHP serialization format (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "SGML",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SGML (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Smile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Smile (data interchange format) (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "WDDX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WDDX (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Turtle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turtle (syntax) (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "SDXF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SDXF (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "IDoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IDoc (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Thrift",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thrift (protocol) (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Basic Encoding Rules",
+   "aliases": [
+    "BER"
+   ],
+   "judge": "leak",
+   "evidence": "Basic Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Distinguished Encoding Rules",
+   "aliases": [
+    "DER"
+   ],
+   "judge": "leak",
+   "evidence": "Distinguished Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Packed Encoding Rules",
+   "aliases": [
+    "PER"
+   ],
+   "judge": "race",
+   "evidence": "Packed Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Octet encoding rules",
+   "aliases": [
+    "OER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Octet encoding rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "XML Encoding Rules",
+   "aliases": [
+    "XER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XML Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "JSON encoding rules",
+   "aliases": [
+    "JER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JSON encoding rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Generic String Encoding Rules",
+   "aliases": [
+    "GSER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generic String Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
   }
- ],
- "womm_candidates": [
-  "Quoted-Printable",
-  "Ascii85",
-  "mbox"
- ],
- "bitflip_candidates": [
-  "PAX",
-  "Ascii85",
-  "Quoted-Printable"
  ]
 }

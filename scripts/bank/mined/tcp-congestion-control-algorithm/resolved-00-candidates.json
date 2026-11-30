@@ -1,0 +1,19 @@
+{
+ "tcp-congestion-control-algorithm": [
+  {
+   "name": "BBR",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Model-based algorithm named in scope"
+  },
+  {
+   "name": "Additive increase/multiplicative decrease",
+   "aliases": [
+    "AIMD"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "General rule; Reno's basis, unsure"
+  }
+ ]
+}

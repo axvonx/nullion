@@ -1,102 +1,52 @@
 {
- "Thrift": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Apache Thrift has its own named binary and compact wire protocols; known to backend engineers."
- },
- "TOML": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named config and data format with a spec; widely used in Rust and Python tooling."
- },
- "ASN.1": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named notation with standard encodings (BER, DER, PER); well known through X.509 and telecom."
- },
- "TSV": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named text format (IANA text/tab-separated-values); familiar to most developers, though less than CSV."
- },
- "Gob": {
+ "Fast Infoset": {
   "member": true,
   "tier_ok": false,
-  "why": "Go's own named binary format (encoding/gob). Known mainly to Go developers, so NPE is too shallow; leak fits better."
+  "why": "Named binary XML-infoset format with a Wikipedia article and listed in the category and comparison-list sources. The scope spec's heisenbug examples include Fast Infoset, so Race condition is too shallow."
  },
- "MessagePack": {
+ "PER": {
   "member": true,
   "tier_ok": true,
-  "why": "Named binary serialization format with a public spec; widely known among developers."
+  "why": "Packed Encoding Rules is a named ASN.1 variant with its own spec, and the scope's In list names PER explicitly. The cited postgres line is a false match, but the scope itself settles membership. Specialist tier is plausible."
  },
- "INI": {
+ "PHP serialize": {
   "member": true,
   "tier_ok": true,
-  "why": "Named key-value text format; familiar to most developers."
+  "why": "The answer name is the PHP serialize() function, but the alias 'PHP serialization format' is the format's standalone name. It appears in the Wikipedia category and comparison-list sources. Memory leak is plausible for PHP and systems people."
  },
- "Pickle": {
+ "Data Interchange Format": {
   "member": true,
   "tier_ok": true,
-  "why": "Python's named serialization format (pickle protocol); well known to Python developers."
+  "why": "Named format with its own Wikipedia article and listed in the category source. DIF is an abbreviation alias, which is fine. Obscure enough for heisenbug."
  },
- "Plist": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Apple's named property list format (XML and binary). Known mainly to Apple platform developers, so NPE is too shallow; leak fits better."
- },
- "Java serialization": {
+ "Action Message Format": {
   "member": true,
   "tier_ok": true,
-  "why": "Named Java Object Serialization Stream Protocol; widely known to Java developers. Spelling variants are aliases."
+  "why": "Named Adobe AMF binary format with a Wikipedia article and category source line. AMF is an alias. Memory leak is plausible for domain specialists."
  },
- "Parquet": {
+ "OGDL": {
   "member": true,
   "tier_ok": true,
-  "why": "Named columnar file format (Apache Parquet); known to data engineers and widely used through pandas and Spark."
+  "why": "Ordered Graph Data Language, a named format appearing in the category and comparison-list sources with a Wikipedia article. Deep-internals tier is plausible."
  },
- "JSON Lines": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Named line-delimited format (jsonlines.org). Mainly known to data and log people, so leak fits better than NPE. JSONL and NDJSON are aliases."
- },
- "CBOR": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Named binary format (RFC 8949). Known mainly to IoT and web-auth specialists, so leak fits better than NPE."
- },
- "XML": {
+ "Turtle": {
   "member": true,
   "tier_ok": true,
-  "why": "Named markup format for structured data; one of the first names most people give for this prompt."
+  "why": "Named RDF text serialization syntax (Turtle) with a Wikipedia article and comparison-list source. Race condition suits semantic-web specialists."
  },
- "XDR": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Named External Data Representation (RFC 4506) from Sun RPC. Systems and RPC specialists know it, so leak or race fits better than NPE."
- },
- "Avro": {
+ "Delimiter-separated values": {
   "member": true,
   "tier_ok": true,
-  "why": "Named Apache serialization format with a schema; known to data engineers and Kafka users."
+  "why": "Bare generic name for a kind of delimited text format, which the membership rule accepts. It has a Wikipedia article and a category source line. DSV is an abbreviation alias. Memory leak is plausible for data specialists."
  },
- "YAML": {
+ "JsonML": {
   "member": true,
   "tier_ok": true,
-  "why": "Named data format with a spec; very common in configuration and widely known, so off-by-one is plausible."
+  "why": "Named JSON-based markup serialization with a Wikipedia article and category source line. Heisenbug suits an obscure format."
  },
- "Java properties": {
+ "JSON-LD": {
   "member": true,
   "tier_ok": true,
-  "why": "Named key-value text format (.properties file format); familiar to Java developers. Membership is marginal because it is also a config format."
- },
- "BSON": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named binary JSON format used by MongoDB; widely known to backend developers."
- },
- "Protocol Buffers": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named serialization format with a public spec; widely known across backend engineering."
+  "why": "W3C JSON for Linked Data, a named serialization with a Wikipedia article and both source lines. Memory leak suits web and semantic-data people."
  }
 }

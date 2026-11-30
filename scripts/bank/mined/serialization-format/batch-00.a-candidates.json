@@ -1,24 +1,224 @@
 {
-  "serialization-format": [
-    {
-      "name": "JSON",
-      "aliases": [
-        "JavaScript Object Notation"
-      ],
-      "judge": "off-by-one",
-      "evidence": "3  json format",
-      "why": "text-based structured data interchange format"
-    },
-    {
-      "name": "CSV",
-      "aliases": [
-        "Comma-Separated Values"
-      ],
-      "judge": "off-by-one",
-      "evidence": "2  csv format",
-      "why": "tabular text format for structured data storage and transport"
-    }
-  ],
-  "womm_candidates": [],
-  "bitflip_candidates": []
+ "serialization-format": [
+  {
+   "name": "Netstring",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Netstring (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Fast Infoset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fast Infoset (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Ion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ion (serialization format) (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Smile",
+   "aliases": [
+    "Smile (data interchange format)"
+   ],
+   "judge": "leak",
+   "evidence": "Smile (data interchange format) (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "JSON-LD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JSON-LD (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "GeoJSON",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GeoJSON (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Basic Encoding Rules",
+   "aliases": [
+    "BER"
+   ],
+   "judge": "leak",
+   "evidence": "Basic Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Distinguished Encoding Rules",
+   "aliases": [
+    "DER"
+   ],
+   "judge": "leak",
+   "evidence": "Distinguished Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Packed Encoding Rules",
+   "aliases": [
+    "PER"
+   ],
+   "judge": "race",
+   "evidence": "Packed Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "XML Encoding Rules",
+   "aliases": [
+    "XER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XML Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Octet encoding rules",
+   "aliases": [
+    "OER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Octet encoding rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Generic String Encoding Rules",
+   "aliases": [
+    "GSER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generic String Encoding Rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "JSON encoding rules",
+   "aliases": [
+    "JER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JSON encoding rules (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Efficient XML Interchange",
+   "aliases": [
+    "EXI"
+   ],
+   "judge": "race",
+   "evidence": "Efficient XML Interchange (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Thrift binary protocol",
+   "aliases": [
+    "Thrift (protocol)"
+   ],
+   "judge": "race",
+   "evidence": "Thrift (protocol) (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Common Data Representation",
+   "aliases": [
+    "CDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Data Representation (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Data Interchange Format",
+   "aliases": [
+    "DIF"
+   ],
+   "judge": "leak",
+   "evidence": "Data Interchange Format (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "OGDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OGDL (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Open Data Description Language",
+   "aliases": [
+    "OpenDDL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Open Data Description Language (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "SGML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SGML (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "HDT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HDT (data format) (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "WDDX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WDDX (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Action Message Format",
+   "aliases": [
+    "AMF"
+   ],
+   "judge": "race",
+   "evidence": "Action Message Format (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "JData",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JData (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "JsonML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JsonML (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "PHP serialization format",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PHP serialization format (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "S-expressions",
+   "aliases": [
+    "Canonical S-expressions"
+   ],
+   "judge": "race",
+   "evidence": "Canonical S-expressions (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "IDoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IDoc (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Turtle",
+   "aliases": [
+    "Turtle (syntax)"
+   ],
+   "judge": "leak",
+   "evidence": "Turtle (syntax) (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  {
+   "name": "Delimiter-separated values",
+   "aliases": [
+    "DSV"
+   ],
+   "judge": "leak",
+   "evidence": "Delimiter-separated values (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  {
+   "name": "Recutils",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Recutils (Wikipedia Category:Data serialization formats (article titles))"
+  }
+ ]
 }

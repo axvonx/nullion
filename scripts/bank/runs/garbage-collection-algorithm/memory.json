@@ -1,0 +1,650 @@
+{
+ "subkinds": [
+  {
+   "name": "tracing collectors",
+   "answers": [
+    {
+     "name": "Mark-sweep",
+     "aliases": [
+      "mark and sweep",
+      "mark-and-sweep",
+      "marksweep"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mark-compact",
+     "aliases": [
+      "mark compact",
+      "mark-compact collector"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tri-color marking",
+     "aliases": [
+      "tricolor marking",
+      "tri-colour marking",
+      "tricolour marking"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Boehm GC",
+     "aliases": [
+      "Boehm-Demers-Weiser",
+      "Boehm collector",
+      "BDW GC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lisp 2 mark-compact",
+     "aliases": [
+      "Lisp 2",
+      "Lisp2",
+      "Lisp 2 compaction"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Morris sliding compaction",
+     "aliases": [
+      "Morris compaction",
+      "sliding compaction",
+      "Morris sliding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dijkstra on-the-fly collector",
+     "aliases": [
+      "on-the-fly collector",
+      "Dijkstra on-the-fly GC",
+      "Dijkstra on the fly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hughes timestamp collector",
+     "aliases": [
+      "Hughes timestamp GC",
+      "timestamp propagation",
+      "Hughes collector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Compressor",
+     "aliases": [
+      "Kermany Petrank Compressor",
+      "Compressor collector",
+      "Compressor GC"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Garbage_collection_(computer_science)",
+     "why": "GC algorithm category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cs.kent.ac.uk/people/staff/rej/gcbib/",
+     "why": "Jones's garbage collection bibliography"
+    },
+    {
+     "kind": "local",
+     "ref": "src/openjdk/src/hotspot/share/gc/shared",
+     "why": "HotSpot shared GC code, tracing support"
+    }
+   ]
+  },
+  {
+   "name": "copying collectors",
+   "answers": [
+    {
+     "name": "Copying collector",
+     "aliases": [
+      "copying GC",
+      "copying garbage collection",
+      "copy collector"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cheney's copying",
+     "aliases": [
+      "Cheney's algorithm",
+      "Cheney copying collector",
+      "Cheney's GC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Semispace collector",
+     "aliases": [
+      "semi-space",
+      "semispace GC",
+      "two-space copying"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GHC garbage collector",
+     "aliases": [
+      "GHC GC",
+      "Haskell GC",
+      "Glasgow Haskell GC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cheney on the MTA",
+     "aliases": [
+      "Cheney MTA",
+      "MTA Cheney"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Baker's real-time copying",
+     "aliases": [
+      "Baker's real-time collector",
+      "Baker copying",
+      "Baker GC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bartlett mostly-copying",
+     "aliases": [
+      "mostly-copying",
+      "mostly copying collector",
+      "Bartlett collector"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Garbage_collection_(computer_science)",
+     "why": "GC algorithm category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.cs.kent.ac.uk/people/staff/rej/gcbib/",
+     "why": "Jones's garbage collection bibliography"
+    }
+   ]
+  },
+  {
+   "name": "incremental collectors",
+   "answers": [
+    {
+     "name": "Incremental mark-sweep",
+     "aliases": [
+      "incremental GC",
+      "incremental garbage collection",
+      "incremental mark and sweep"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lua incremental collector",
+     "aliases": [
+      "Lua incremental GC",
+      "incremental Lua GC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Train algorithm",
+     "aliases": [
+      "train collector",
+      "train GC",
+      "Hudson and Moss train"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Baker's treadmill",
+     "aliases": [
+      "treadmill",
+      "Baker treadmill",
+      "treadmill collector"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.cs.kent.ac.uk/people/staff/rej/gcbib/",
+     "why": "Jones's garbage collection bibliography"
+    }
+   ]
+  },
+  {
+   "name": "concurrent collectors",
+   "answers": [
+    {
+     "name": "ZGC",
+     "aliases": [
+      "Z Garbage Collector",
+      "Z GC",
+      "ZGC collector"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shenandoah",
+     "aliases": [
+      "Shenandoah GC",
+      "Shenandoah collector"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CMS",
+     "aliases": [
+      "Concurrent Mark Sweep",
+      "Concurrent Mark-Sweep",
+      "CMS GC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Go's concurrent tri-color collector",
+     "aliases": [
+      "Go GC",
+      "Go garbage collector",
+      "Go concurrent GC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Concurrent Copying collector",
+     "aliases": [
+      "Concurrent Copying",
+      "CC collector",
+      "ART concurrent copying"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "V8 Orinoco",
+     "aliases": [
+      "Orinoco",
+      "Orinoco GC",
+      "V8 GC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "C4",
+     "aliases": [
+      "Continuously Concurrent Compacting Collector",
+      "Azul C4",
+      "C4 collector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pauseless GC",
+     "aliases": [
+      "Pauseless collector",
+      "Azul pauseless",
+      "Azul Pauseless"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Metronome",
+     "aliases": [
+      "IBM Metronome",
+      "Metronome collector",
+      "Metronome GC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stopless",
+     "aliases": [
+      "Stopless GC",
+      "Stopless collector",
+      "Pizlo Stopless"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sliding views",
+     "aliases": [
+      "sliding views collector",
+      "Levanoni Petrank",
+      "sliding views GC"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/hotspot/share/gc/z",
+     "why": "ZGC source directory"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/runtime",
+     "why": "Go runtime with concurrent collector"
+    },
+    {
+     "kind": "local",
+     "ref": "src/openjdk/src/hotspot/share/gc/shenandoah",
+     "why": "Shenandoah collector source"
+    }
+   ]
+  },
+  {
+   "name": "generational collectors",
+   "answers": [
+    {
+     "name": "Generational GC",
+     "aliases": [
+      "generational collection",
+      "generational garbage collection",
+      "generational collector"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Generational mark-sweep",
+     "aliases": [
+      "generational mark sweep",
+      "generational mark-sweep GC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Generation scavenging",
+     "aliases": [
+      "Ungar generation scavenging",
+      "generation scavenger",
+      "scavenging collector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Serial collector",
+     "aliases": [
+      "Serial GC",
+      "SerialGC",
+      "HotSpot Serial"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Parallel collector",
+     "aliases": [
+      "Parallel GC",
+      "ParallelGC",
+      "HotSpot Parallel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "V8 Scavenger",
+     "aliases": [
+      "Scavenger",
+      "V8 scavenger",
+      "Scavenger GC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RGenGC",
+     "aliases": [
+      "Ruby generational GC",
+      "Ruby RGenGC",
+      "RGenGC collector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Erlang per-process GC",
+     "aliases": [
+      "Erlang GC",
+      "per-process GC",
+      "Erlang generational GC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mature object space",
+     "aliases": [
+      "MOS",
+      "Hudson and Moss MOS",
+      "mature object space collector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lieberman-Hewitt",
+     "aliases": [
+      "Lieberman and Hewitt",
+      "Lieberman-Hewitt collector",
+      "Lieberman Hewitt"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Appel simple generational",
+     "aliases": [
+      "Appel generational",
+      "simple generational GC",
+      "Appel's simple generational collector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Parallel Scavenge",
+     "aliases": [
+      "ParallelScavenge",
+      "Parallel Scavenge GC",
+      "Parallel Scavenge collector"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/openjdk/src/hotspot/share/gc/serial",
+     "why": "HotSpot Serial collector source"
+    },
+    {
+     "kind": "local",
+     "ref": "src/openjdk/src/hotspot/share/gc/parallel",
+     "why": "HotSpot Parallel collector source"
+    },
+    {
+     "kind": "github",
+     "ref": "v8/v8",
+     "path": "src/heap",
+     "why": "V8 heap and scavenger source"
+    }
+   ]
+  },
+  {
+   "name": "region-based collectors",
+   "answers": [
+    {
+     "name": "G1",
+     "aliases": [
+      "Garbage First",
+      "G1GC",
+      "Garbage-First"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Immix",
+     "aliases": [
+      "Immix collector",
+      "Immix GC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Region-based collection",
+     "aliases": [
+      "region-based GC",
+      "regional garbage collection",
+      "regional GC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mark-region",
+     "aliases": [
+      "mark-region GC",
+      "mark region",
+      "mark-region collector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sticky Immix",
+     "aliases": [
+      "Sticky-Immix",
+      "sticky Immix",
+      "Sticky Immix GC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Beltway",
+     "aliases": [
+      "Beltway collector",
+      "Beltway GC"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/openjdk/src/hotspot/share/gc/g1",
+     "why": "G1 collector source"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Garbage_collection_(computer_science)",
+     "why": "GC algorithm category"
+    }
+   ]
+  },
+  {
+   "name": "reference counting",
+   "answers": [
+    {
+     "name": "Reference counting",
+     "aliases": [
+      "refcounting",
+      "ref counting",
+      "reference counter"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CPython refcount with cycle collector",
+     "aliases": [
+      "CPython GC",
+      "CPython garbage collector",
+      "cycle collector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Automatic Reference Counting",
+     "aliases": [
+      "ARC",
+      "Swift ARC",
+      "automatic reference counting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Deferred reference counting",
+     "aliases": [
+      "deferred refcounting",
+      "deferred RC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Collins's reference counting",
+     "aliases": [
+      "Collins reference counting",
+      "Collins' algorithm",
+      "Collins refcount"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Weighted reference counting",
+     "aliases": [
+      "weighted refcount",
+      "weighted RC",
+      "weighted reference counts"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trial deletion",
+     "aliases": [
+      "Bacon-Rajan",
+      "trial deletion algorithm",
+      "Bacon and Rajan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Recycler",
+     "aliases": [
+      "Bacon Recycler",
+      "Jikes RVM Recycler",
+      "Recycler collector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reference listing",
+     "aliases": [
+      "reference listing GC",
+      "Plainfossé Shapiro",
+      "distributed reference listing"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython/Modules",
+     "why": "CPython cycle collector in gcmodule"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Garbage_collection_(computer_science)",
+     "why": "GC algorithm category"
+    }
+   ]
+  }
+ ]
+}

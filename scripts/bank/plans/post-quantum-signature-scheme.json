@@ -9,5 +9,29 @@
  "context": [
   "signature",
   "post-quantum"
- ]
+ ],
+ "wiki": [
+  "Category:Post-quantum cryptography"
+ ],
+ "covers": {
+  "lattice-based": [
+   "open-quantum-safe/liboqs/src/sig"
+  ],
+  "hash-based": [
+   "open-quantum-safe/liboqs/src/sig"
+  ],
+  "multivariate": [
+   "open-quantum-safe/liboqs/src/sig"
+  ],
+  "code-based": [
+   "open-quantum-safe/liboqs/src/sig"
+  ],
+  "isogeny-based": [
+   "open-quantum-safe/liboqs/src/sig"
+  ],
+  "zero-knowledge-based": [
+   "Category:Post-quantum cryptography",
+   "open-quantum-safe/liboqs/src/sig"
+  ]
+ }
 }

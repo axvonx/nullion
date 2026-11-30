@@ -1,22 +1,372 @@
 {
  "serialization-format": [
   {
-   "name": "JSON",
-   "aliases": [
-    "JavaScript Object Notation"
-   ],
-   "judge": "off-by-one",
-   "pin": "womm"
+   "name": "Netstring",
+   "aliases": [],
+   "judge": "leak"
   },
   {
-   "name": "CSV",
+   "name": "Fast Infoset",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JSON-LD",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GeoJSON",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Basic Encoding Rules",
    "aliases": [
-    "Comma-Separated Values"
+    "BER"
    ],
-   "judge": "off-by-one",
-   "pin": "bitflip"
+   "judge": "leak"
+  },
+  {
+   "name": "Distinguished Encoding Rules",
+   "aliases": [
+    "DER"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Packed Encoding Rules",
+   "aliases": [
+    "PER"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XML Encoding Rules",
+   "aliases": [
+    "XER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Octet encoding rules",
+   "aliases": [
+    "OER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Generic String Encoding Rules",
+   "aliases": [
+    "GSER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JSON encoding rules",
+   "aliases": [
+    "JER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Efficient XML Interchange",
+   "aliases": [
+    "EXI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Common Data Representation",
+   "aliases": [
+    "CDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OGDL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Data Description Language",
+   "aliases": [
+    "OpenDDL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SGML",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HDT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WDDX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Action Message Format",
+   "aliases": [
+    "AMF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "JsonML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PHP serialization format",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IDoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Interchange Format",
+   "aliases": [
+    "DIF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JData",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turtle",
+   "aliases": [
+    "Turtle (syntax)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Delimiter-separated values",
+   "aliases": [
+    "DSV"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Recutils",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "SDXF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "CSV",
+    "b": "Delimiter-separated values",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JSON",
+    "b": "JSON-LD",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JSON",
+    "b": "JSON encoding rules",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JSON",
+    "b": "JsonML",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XML",
+    "b": "XML Encoding Rules",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XML",
+    "b": "Efficient XML Interchange",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TSV",
+    "b": "Delimiter-separated values",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JSON Lines",
+    "b": "JSON-LD",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JSON Lines",
+    "b": "JsonML",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Smile",
+    "b": "Data Interchange Format",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XDR",
+    "b": "Common Data Representation",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JSON-LD",
+    "b": "JsonML",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basic Encoding Rules",
+    "b": "Distinguished Encoding Rules",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Basic Encoding Rules",
+    "b": "Packed Encoding Rules",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Basic Encoding Rules",
+    "b": "XML Encoding Rules",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Basic Encoding Rules",
+    "b": "Octet encoding rules",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Basic Encoding Rules",
+    "b": "JSON encoding rules",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Distinguished Encoding Rules",
+    "b": "Packed Encoding Rules",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Distinguished Encoding Rules",
+    "b": "XML Encoding Rules",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Distinguished Encoding Rules",
+    "b": "Octet encoding rules",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Distinguished Encoding Rules",
+    "b": "JSON encoding rules",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Packed Encoding Rules",
+    "b": "XML Encoding Rules",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Packed Encoding Rules",
+    "b": "Octet encoding rules",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Packed Encoding Rules",
+    "b": "JSON encoding rules",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XML Encoding Rules",
+    "b": "Octet encoding rules",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XML Encoding Rules",
+    "b": "JSON encoding rules",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Octet encoding rules",
+    "b": "JSON encoding rules",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "serialization-format": [
    "serialization",

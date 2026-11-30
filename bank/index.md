@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-196 categories: 148 draft, 46 approved, 2 retired.
+196 categories: 148 draft, 45 approved, 3 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@
 | image-filter | Name an image filter | data-graphics-algorithms | draft | 65 | 64 | 0 |
 | join-algorithm | Name a join algorithm | data-graphics-algorithms | draft | 53 | 52 | 3 |
 | lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 49 | 47 | 32 |
-| map-projection | Name a map projection | data-graphics-algorithms | approved | 114 | 112 | 62 |
+| map-projection | Name a map projection | data-graphics-algorithms | retired | 114 | 112 | 62 |
 | matrix-factorization | Name a matrix factorization | data-graphics-algorithms | draft | 54 | 53 | 10 |
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 65 | 0 |
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
@@ -49,7 +49,7 @@
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | draft | 76 | 74 | 0 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | draft | 60 | 59 | 1 |
 | query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
-| serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 31 | 27 | 23 |
+| serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 53 | 49 | 13 |
 | shading-technique | Name a shading technique | data-graphics-algorithms | approved | 81 | 61 | 0 |
 | sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 49 | 28 | 19 |
 | storage-engine | Name a storage engine | data-graphics-algorithms | draft | 64 | 62 | 1 |
@@ -83,7 +83,7 @@
 | fuzzer | Name a fuzzer | hardware-security-history | draft | 77 | 76 | 0 |
 | gpu-microarchitecture | Name a GPU microarchitecture | hardware-security-history | draft | 72 | 70 | 0 |
 | hardware-description-language | Name a hardware description language | hardware-security-history | draft | 58 | 57 | 4 |
-| historical-cipher | Name a historical cipher | hardware-security-history | approved | 37 | 33 | 16 |
+| historical-cipher | Name a historical cipher | hardware-security-history | approved | 75 | 71 | 9 |
 | home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | draft | 69 | 67 | 0 |
 | hypervisor | Name a hypervisor | hardware-security-history | draft | 61 | 60 | 0 |
 | instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 61 | 59 | 95 |
@@ -95,7 +95,7 @@
 | memory-technology | Name a computer memory technology | hardware-security-history | draft | 42 | 38 | 5 |
 | microprocessor | Name a microprocessor | hardware-security-history | draft | 92 | 91 | 0 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | draft | 65 | 64 | 0 |
-| post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 46 | 44 | 16 |
+| post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 48 | 46 | 15 |
 | public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | draft | 0 | 0 | 7 |
 | riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 78 | 76 | 0 |
 | simd-extension | Name a SIMD extension | hardware-security-history | draft | 73 | 71 | 0 |
@@ -194,7 +194,7 @@
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 100 | 98 | 33 |
 | socket-address-family | Name a socket address family | os-systems | draft | 61 | 60 | 0 |
 | systemd-directive | Name a systemd unit directive | os-systems | draft | 312 | 311 | 200 |
-| tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 31 | 29 | 15 |
+| tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 34 | 32 | 14 |
 | tls-extension | Name a TLS extension | os-systems | draft | 0 | 0 | 7 |
 | unix-command | Name a Unix command | os-systems | approved | 419 | 417 | 46 |
 | unix-daemon | Name a Unix daemon | os-systems | approved | 1173 | 1169 | 0 |

@@ -1,0 +1,3 @@
+--- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 3405 chars, stdout 498 chars
+{"files": {"scripts/bank/mined/post-quantum-signature-scheme/resolved-00-candidates.json": {"post-quantum-signature-scheme": [{"name": "BLISS", "aliases": ["BLISS signature scheme"], "judge": "race", "why": "Lattice-based signature scheme, named in literature"}, {"name": "HFE", "aliases": ["Hidden Field Equations"], "judge": "race", "confidence": "low", "why": "Multivariate trapdoor; signature variants exist"}]}, "scripts/bank/mined/post-quantum-signature-scheme/resolved-00-aliases.json": {}}}
+stderr: usage: 4612 in, 1260 out

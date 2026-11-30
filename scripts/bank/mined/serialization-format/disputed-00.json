@@ -1,0 +1,110 @@
+[
+ {
+  "name": "Thrift binary protocol",
+  "a": {
+   "name": "Thrift binary protocol",
+   "aliases": [
+    "Thrift (protocol)"
+   ],
+   "judge": "race",
+   "evidence": "Thrift (protocol) (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Data Interchange Format",
+  "a": {
+   "name": "Data Interchange Format",
+   "aliases": [
+    "DIF"
+   ],
+   "judge": "leak",
+   "evidence": "Data Interchange Format (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  "b": {
+   "name": "Data Interchange Format",
+   "aliases": [
+    "DIF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data Interchange Format (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JData",
+  "a": {
+   "name": "JData",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JData (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Turtle",
+  "a": {
+   "name": "Turtle",
+   "aliases": [
+    "Turtle (syntax)"
+   ],
+   "judge": "leak",
+   "evidence": "Turtle (syntax) (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Turtle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turtle (syntax) (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Delimiter-separated values",
+  "a": {
+   "name": "Delimiter-separated values",
+   "aliases": [
+    "DSV"
+   ],
+   "judge": "leak",
+   "evidence": "Delimiter-separated values (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Recutils",
+  "a": {
+   "name": "Recutils",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Recutils (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SDXF",
+  "a": null,
+  "b": {
+   "name": "SDXF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SDXF (Wikipedia Category:Data serialization formats (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Thrift",
+  "a": null,
+  "b": {
+   "name": "Thrift",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thrift (protocol) (refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

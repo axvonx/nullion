@@ -1,184 +1,222 @@
 {
  "historical-cipher": [
   {
-   "name": "Caesar",
-   "aliases": [
-    "ROT13"
-   ],
-   "judge": "off-by-one",
-   "evidence": "\"caesar\" pycipher module; \"rot13\" line",
-   "why": "Shift cipher most people name first"
+   "name": "Arnold Cipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arnold Cipher (Wikipedia Category:Classical ciphers (article titles))"
   },
   {
-   "name": "Vigenère",
+   "name": "Chaocipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chaocipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Grille (cryptography)",
    "aliases": [
-    "Vigenere"
+    "Grille"
    ],
+   "judge": "leak",
+   "evidence": "Grille (cryptography) (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Great Cipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Great Cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "M-94 (cipher machine)",
+   "aliases": [
+    "M-94"
+   ],
+   "judge": "race",
+   "evidence": "M-94 (cipher machine) (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Mlecchita vikalpa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mlecchita vikalpa (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Polyalphabetic cipher",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Polyalphabetic cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Rasterschlüssel 44",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rasterschlüssel 44 (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Reihenschieber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reihenschieber (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Reservehandverfahren",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reservehandverfahren (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Sheshach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sheshach (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Straddling checkerboard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Straddling checkerboard (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Tap code",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tap code (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Transposition cipher",
+   "aliases": [],
    "judge": "npe",
-   "evidence": "\"vigenere\" pycipher module",
-   "why": "Classic polyalphabetic cipher, widely known"
+   "evidence": "Transposition cipher (Wikipedia Category:Classical ciphers (article titles))"
   },
   {
-   "name": "Enigma",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "\"enigma\" pycipher module",
-   "why": "Famous WWII rotor machine"
-  },
-  {
-   "name": "Playfair",
+   "name": "Trifid cipher",
    "aliases": [
-    "Playfair cipher"
-   ],
-   "judge": "leak",
-   "evidence": "\"playfair\" pycipher module",
-   "why": "Digraph cipher, Victorian-era classic"
-  },
-  {
-   "name": "Atbash",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "\"atbash\" pycipher module",
-   "why": "Ancient Hebrew alphabet reversal"
-  },
-  {
-   "name": "Affine",
-   "aliases": [
-    "Affine cipher"
+    "Trifid"
    ],
    "judge": "race",
-   "evidence": "\"affine\" pycipher module",
-   "why": "Linear modular substitution cipher"
+   "evidence": "Trifid cipher (Wikipedia Category:Classical ciphers (article titles))"
   },
   {
-   "name": "Beaufort",
-   "aliases": [
-    "Beaufort cipher"
-   ],
-   "judge": "race",
-   "evidence": "\"beaufort\" pycipher module",
-   "why": "Reciprocal Vigenère-family cipher"
-  },
-  {
-   "name": "Autokey",
-   "aliases": [
-    "Autokey cipher"
-   ],
-   "judge": "race",
-   "evidence": "\"autokey\" pycipher module",
-   "why": "Plaintext-keyed Vigenère variant"
-  },
-  {
-   "name": "Bifid",
-   "aliases": [
-    "Bifid cipher"
-   ],
-   "judge": "race",
-   "evidence": "\"bifid\" pycipher module",
-   "why": "Delastelle fractionating square cipher"
-  },
-  {
-   "name": "Four-square",
-   "aliases": [
-    "Foursquare"
-   ],
-   "judge": "race",
-   "evidence": "\"foursquare\" pycipher module",
-   "why": "Digraph cipher using four 5×5 squares"
-  },
-  {
-   "name": "ADFGVX",
+   "name": "Two-square cipher",
    "aliases": [],
    "judge": "race",
-   "evidence": "\"adfgvx\" pycipher module",
-   "why": "WWI German field cipher"
+   "evidence": "Two-square cipher (Wikipedia Category:Classical ciphers (article titles))"
   },
   {
-   "name": "ADFGX",
+   "name": "BID/60",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "\"adfgx\" pycipher module",
-   "why": "Precursor to ADFGVX"
+   "evidence": "BID/60 (Wikipedia Category:Rotor machines (article titles))"
   },
   {
-   "name": "Fractionated Morse",
+   "name": "Combined Cipher Machine",
    "aliases": [
-    "Fracmorse"
-   ],
-   "judge": "heisenbug",
-   "evidence": "\"fracmorse\" pycipher module",
-   "why": "Morse code fractionated into a cipher"
-  },
-  {
-   "name": "Gronsfeld",
-   "aliases": [
-    "Gronsfeld cipher"
-   ],
-   "judge": "heisenbug",
-   "evidence": "\"gronsfeld\" pycipher module",
-   "why": "Vigenère variant with numeric key"
-  },
-  {
-   "name": "M-209",
-   "aliases": [
-    "M209"
+    "CCM"
    ],
    "judge": "race",
-   "evidence": "\"m209\" pycipher module",
-   "why": "US WWII portable cipher machine"
+   "evidence": "Combined Cipher Machine (Wikipedia Category:Rotor machines (article titles))"
   },
   {
-   "name": "Porta",
+   "name": "Fialka",
    "aliases": [
-    "Porta cipher"
+    "Fialka M-125"
    ],
    "judge": "heisenbug",
-   "evidence": "\"porta\" pycipher module",
-   "why": "Early polyalphabetic digraph cipher"
+   "evidence": "Fialka (Wikipedia Category:Rotor machines (article titles))"
   },
   {
-   "name": "Polybius square",
-   "aliases": [
-    "Polybius"
-   ],
-   "judge": "leak",
-   "evidence": "\"polybius\" pycipher module",
-   "why": "Ancient 5×5 coordinate grid cipher"
-  },
-  {
-   "name": "Rail fence cipher",
-   "aliases": [
-    "Railfence"
-   ],
-   "judge": "race",
-   "evidence": "\"railfence\" pycipher module",
-   "why": "Zigzag transposition cipher"
-  },
-  {
-   "name": "Columnar transposition",
+   "name": "KL-7",
    "aliases": [],
    "judge": "race",
-   "evidence": "\"columnartransposition\" pycipher module",
-   "why": "Classic keyed transposition cipher"
+   "evidence": "KL-7 (Wikipedia Category:Rotor machines (article titles))"
   },
   {
-   "name": "Simple substitution",
+   "name": "Lacida",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lacida (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "M-325",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M-325 (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Mercury (cipher machine)",
    "aliases": [
-    "Monoalphabetic substitution"
+    "Mercury"
    ],
+   "judge": "heisenbug",
+   "evidence": "Mercury (cipher machine) (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "NEMA (machine)",
+   "aliases": [
+    "NEMA"
+   ],
+   "judge": "race",
+   "evidence": "NEMA (machine) (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "OMI cryptograph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OMI cryptograph (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "PC Bruno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PC Bruno (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Rotor machine",
+   "aliases": [],
    "judge": "npe",
-   "evidence": "\"simplesubstitution\" pycipher module",
-   "why": "Generic monoalphabetic substitution kind"
+   "evidence": "Rotor machine (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "SIGABA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SIGABA (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "SIGCUM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGCUM (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Schlüsselgerät 39",
+   "aliases": [
+    "SG-39"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Schlüsselgerät 39 (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Schlüsselgerät 41",
+   "aliases": [
+    "SG-41"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Schlüsselgerät 41 (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Type A Cipher Machine",
+   "aliases": [
+    "Type A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Type A Cipher Machine (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Typex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Typex (Wikipedia Category:Rotor machines (article titles))"
   }
- ],
- "womm_candidates": [
-  "Atbash",
-  "Rail fence cipher",
-  "Polybius square"
- ],
- "bitflip_candidates": [
-  "M-209",
-  "Fractionated Morse",
-  "Porta"
  ]
 }

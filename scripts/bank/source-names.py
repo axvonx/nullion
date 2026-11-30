@@ -269,12 +269,10 @@ EXACT_HEADINGS: dict[str, list[tuple[str, str]]] = {
     "dblp + arXiv titles (phrases before shading/shader/BRDF)": [S("dblp", "https://dblp.org"), S("arXiv", "https://arxiv.org")],
     "en.wikipedia List_of_operating_systems + Timeline_of_operating_systems (name<TAB>link target)": [WIKIPEDIA],
 }
-# Headings of the font harvest (scripts/harvest.py "fonts" sources).
-FONT_HEADINGS = {
-    "Google Fonts (family directories)": GOOGLE_FONTS,
-    "Homebrew font casks (family names)": HOMEBREW,
-    "Debian fonts-* packages (family names)": DEBIAN,
-}
+# Headings of the package-registry harvest (scripts/harvest.py package_heading).
+PACKAGE_HEADINGS = {"Google Fonts (family names)": GOOGLE_FONTS}
+PACKAGE_RE = [(re.compile(r"^Homebrew casks \S+\* \(family names\)$"), HOMEBREW),
+              (re.compile(r"^Debian \S+\* packages \(family names\)$"), DEBIAN)]
 
 # Builder labels of source-first categories (derived/<id>.json "sources"). None = counts for no source (hand-curated).
 DERIVED_LABELS: dict[str, tuple[str, str] | None] = {
@@ -294,8 +292,11 @@ def sources_of_heading(h: str) -> list[tuple[str, str]]:
         return EXACT_HEADINGS[h]
     if h in TREES:  # the hand-run data-structure mining names a bare tree ("abseil", "kernel")
         return [TREES[h]]
-    if h in FONT_HEADINGS:
-        return [FONT_HEADINGS[h]]
+    if h in PACKAGE_HEADINGS:
+        return [PACKAGE_HEADINGS[h]]
+    for rx, s in PACKAGE_RE:
+        if rx.match(h):
+            return [s]
     if h.startswith("Wikipedia Category:"):
         return [WIKIPEDIA]
     if h.startswith("Repology "):

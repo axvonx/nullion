@@ -14,5 +14,37 @@
  "context": [
   "serialization",
   "data format"
- ]
+ ],
+ "wiki": [
+  "Category:Data serialization formats"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Comparison_of_data-serialization_formats.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "covers": {
+  "text formats": [
+   "Category:Data serialization formats",
+   "refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt"
+  ],
+  "binary formats": [
+   "refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt"
+  ],
+  "schema-based binary formats": [
+   "refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt"
+  ],
+  "markup and document-object formats": [
+   "src/abseil",
+   "src/cpython",
+   "src/folly",
+   "src/postgres",
+   "src/rust"
+  ],
+  "data-interchange and wire encodings": [
+   "refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt"
+  ]
+ }
 }

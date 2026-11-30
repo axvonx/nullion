@@ -1,154 +1,238 @@
 {
-  "historical-cipher": [
-    {
-      "name": "ADFGVX",
-      "aliases": ["ADFGVX cipher"],
-      "judge": "race",
-      "evidence": "adfgvx",
-      "why": "WWI German army field cipher"
-    },
-    {
-      "name": "ADFGX",
-      "aliases": ["ADFGX cipher"],
-      "judge": "race",
-      "evidence": "adfgx",
-      "why": "WWI German cipher preceding ADFGVX"
-    },
-    {
-      "name": "Affine cipher",
-      "aliases": ["affine"],
-      "judge": "leak",
-      "evidence": "affine",
-      "why": "classical monoalphabetic substitution cipher"
-    },
-    {
-      "name": "Atbash",
-      "aliases": ["Atbash cipher"],
-      "judge": "leak",
-      "evidence": "atbash",
-      "why": "ancient Hebrew monoalphabetic substitution cipher"
-    },
-    {
-      "name": "Autokey cipher",
-      "aliases": ["autokey"],
-      "judge": "race",
-      "evidence": "autokey",
-      "why": "classical polyalphabetic cipher using plaintext as key"
-    },
-    {
-      "name": "Beaufort cipher",
-      "aliases": ["beaufort"],
-      "judge": "race",
-      "evidence": "beaufort",
-      "why": "classical polyalphabetic substitution cipher"
-    },
-    {
-      "name": "Bifid cipher",
-      "aliases": ["bifid"],
-      "judge": "race",
-      "evidence": "bifid",
-      "why": "Delastelle classical fractionating cipher"
-    },
-    {
-      "name": "Caesar cipher",
-      "aliases": ["caesar", "Caesar shift"],
-      "judge": "off-by-one",
-      "evidence": "caesar",
-      "why": "iconic classical shift cipher"
-    },
-    {
-      "name": "Columnar transposition",
-      "aliases": ["columnartransposition", "columnar transposition cipher"],
-      "judge": "leak",
-      "evidence": "columnartransposition",
-      "why": "classical transposition cipher using a key grid"
-    },
-    {
-      "name": "Enigma",
-      "aliases": ["Enigma machine", "Enigma cipher"],
-      "judge": "off-by-one",
-      "evidence": "enigma",
-      "why": "famous WWII electromechanical rotor cipher"
-    },
-    {
-      "name": "Four-square cipher",
-      "aliases": ["foursquare"],
-      "judge": "race",
-      "evidence": "foursquare",
-      "why": "classical digraphic substitution cipher"
-    },
-    {
-      "name": "Fractionated Morse",
-      "aliases": ["fracmorse", "Fractionated Morse cipher"],
-      "judge": "heisenbug",
-      "evidence": "fracmorse",
-      "why": "classical cipher combining Morse code and trigraphic substitution"
-    },
-    {
-      "name": "Gronsfeld cipher",
-      "aliases": ["gronsfeld"],
-      "judge": "heisenbug",
-      "evidence": "gronsfeld",
-      "why": "numeric-key variant of the Vigenere cipher"
-    },
-    {
-      "name": "M-209",
-      "aliases": ["m209", "Hagelin M-209"],
-      "judge": "heisenbug",
-      "evidence": "m209",
-      "why": "WWII US Army mechanical cipher machine"
-    },
-    {
-      "name": "Playfair cipher",
-      "aliases": ["playfair"],
-      "judge": "npe",
-      "evidence": "playfair",
-      "why": "well-known classical digraphic substitution cipher"
-    },
-    {
-      "name": "Polybius square",
-      "aliases": ["polybius", "Polybius checkerboard"],
-      "judge": "leak",
-      "evidence": "polybius",
-      "why": "ancient Greek fractionating cipher system"
-    },
-    {
-      "name": "Porta cipher",
-      "aliases": ["porta"],
-      "judge": "heisenbug",
-      "evidence": "porta",
-      "why": "Renaissance polyalphabetic substitution cipher"
-    },
-    {
-      "name": "Rail fence cipher",
-      "aliases": ["railfence", "zigzag cipher"],
-      "judge": "npe",
-      "evidence": "railfence",
-      "why": "common classical transposition cipher"
-    },
-    {
-      "name": "Simple substitution",
-      "aliases": ["simplesubstitution", "simple substitution cipher"],
-      "judge": "npe",
-      "evidence": "simplesubstitution",
-      "why": "basic monoalphabetic substitution cipher"
-    },
-    {
-      "name": "Vigenère cipher",
-      "aliases": ["vigenere", "Vigenere cipher"],
-      "judge": "off-by-one",
-      "evidence": "vigenere",
-      "why": "classic polyalphabetic substitution cipher"
-    }
-  ],
-  "womm_candidates": [
-    "Playfair cipher",
-    "Atbash",
-    "ADFGVX"
-  ],
-  "bitflip_candidates": [
-    "M-209",
-    "Gronsfeld cipher",
-    "Porta cipher"
-  ]
+ "historical-cipher": [
+  {
+   "name": "Alphabetum Kaldeorum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alphabetum Kaldeorum (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Arnold Cipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arnold Cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Chaocipher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chaocipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "DRYAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DRYAD (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Great Cipher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Great Cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Grille (cryptography)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Grille (cryptography) (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "M-94 (cipher machine)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M-94 (cipher machine) (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Mlecchita vikalpa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mlecchita vikalpa (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Polyalphabetic cipher",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Polyalphabetic cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Rasterschlüssel 44",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rasterschlüssel 44 (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Reihenschieber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reihenschieber (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Reservehandverfahren",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reservehandverfahren (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Shackle code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shackle code (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Sheshach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sheshach (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Straddling checkerboard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Straddling checkerboard (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Tap code",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tap code (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "The Alphabet Cipher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Alphabet Cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Transposition cipher",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Transposition cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Trifid cipher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trifid cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Two-square cipher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Two-square cipher (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "Wahlwort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wahlwort (Wikipedia Category:Classical ciphers (article titles))"
+  },
+  {
+   "name": "BID/60",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BID/60 (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Combined Cipher Machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Combined Cipher Machine (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Fialka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fialka (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "KL-7",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KL-7 (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Lacida",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lacida (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "M-325",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M-325 (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Mercury (cipher machine)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mercury (cipher machine) (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "NEMA (machine)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NEMA (machine) (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "OMI cryptograph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OMI cryptograph (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "PC Bruno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PC Bruno (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Rotor machine",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rotor machine (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "SIGABA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SIGABA (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "SIGCUM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGCUM (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Schlüsselgerät 39",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schlüsselgerät 39 (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Schlüsselgerät 41",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schlüsselgerät 41 (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Cadix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cadix (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Typex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Typex (Wikipedia Category:Rotor machines (article titles))"
+  },
+  {
+   "name": "Type A Cipher Machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Type A Cipher Machine (Wikipedia Category:Rotor machines (article titles))"
+  }
+ ]
 }

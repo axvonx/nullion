@@ -17,5 +17,35 @@
  "context": [
   "garbage collection",
   "garbage collector"
- ]
+ ],
+ "covers": {
+  "tracing collectors": [
+   "openjdk/jdk/src/hotspot/share/gc",
+   "src/llvm"
+  ],
+  "copying collectors": [
+   "openjdk/jdk/src/hotspot/share/gc",
+   "src/llvm"
+  ],
+  "incremental collectors": [
+   "openjdk/jdk/src/hotspot/share/gc",
+   "src/llvm"
+  ],
+  "concurrent collectors": [
+   "openjdk/jdk/src/hotspot/share/gc",
+   "src/llvm"
+  ],
+  "generational collectors": [
+   "openjdk/jdk/src/hotspot/share/gc",
+   "src/llvm"
+  ],
+  "region-based collectors": [
+   "openjdk/jdk/src/hotspot/share/gc",
+   "src/llvm"
+  ],
+  "reference counting": [
+   "openjdk/jdk/src/hotspot/share/gc",
+   "src/llvm"
+  ]
+ }
 }

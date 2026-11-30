@@ -1,0 +1,6 @@
+--- gemini via claude:claude-haiku-5-5 call, 10s, exit 0, prompt 6116 chars, stdout 353 chars
+{"files": {"scripts/bank/mined/tcp-congestion-control-algorithm/batch-00.a-candidates.json": {"tcp-congestion-control-algorithm": [{"name": "CUBIC", "aliases": ["CUBIC TCP"], "judge": "off-by-one", "src": true}, {"name": "FAST TCP", "aliases": [], "judge": "race", "src": true}, {"name": "Zeta-TCP", "aliases": [], "judge": "heisenbug", "src": true}]}}}
+stderr: usage: 5277 in, 1916 out
+--- haiku call, 13s, exit 0, prompt 9286 chars, stdout 424 chars
+{"tcp-congestion-control-algorithm": [{"name": "CUBIC", "aliases": ["CUBIC TCP"], "judge": "off-by-one", "src": true}, {"name": "FAST TCP", "aliases": [], "judge": "race", "src": true}, {"name": "Zeta-TCP", "aliases": [], "judge": "heisenbug", "src": true}, {"name": "BBR", "aliases": [], "judge": "npe", "src": true}, {"name": "Additive increase/multiplicative decrease", "aliases": ["AIMD"], "judge": "npe", "src": true}]}
+stderr: usage: 5255 in, 2837 out

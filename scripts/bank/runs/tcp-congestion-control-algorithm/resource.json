@@ -1,0 +1,130 @@
+{
+ "id": "tcp-congestion-control-algorithm",
+ "done": [
+  "baseline",
+  "scope",
+  "memory",
+  "sources",
+  "pipeline",
+  "promote",
+  "names",
+  "recall",
+  "precision",
+  "report"
+ ],
+ "times": {
+  "baseline": 0.04555082321166992,
+  "scope": 17.161876916885376,
+  "memory": 43.91870403289795,
+  "sources": 4.822867155075073,
+  "pipeline": 22.204798936843872,
+  "promote": 1.1382038593292236,
+  "names": 5.045982837677002,
+  "recall": 0.0022430419921875,
+  "precision": 6.360090970993042,
+  "report": 0.0034530162811279297
+ },
+ "before": [
+  "Reno",
+  "CUBIC",
+  "TCP Vegas",
+  "BBR",
+  "TCP Tahoe",
+  "NewReno",
+  "TCP-NV",
+  "TCP-LP",
+  "Veno",
+  "YeAH",
+  "Illinois",
+  "CHD",
+  "Compound TCP",
+  "TCP Westwood+",
+  "LEDBAT",
+  "BBRv2",
+  "BBRv3",
+  "Copa",
+  "Sprout",
+  "TIMELY",
+  "TCP Nice",
+  "DCTCP",
+  "TCP BIC",
+  "HighSpeed TCP",
+  "H-TCP",
+  "Scalable TCP",
+  "TCP Westwood",
+  "Hybla",
+  "PCC",
+  "Swift",
+  "CDG"
+ ],
+ "mark": {
+  "source-audit.log": 3200,
+  "search-names.log": 1598,
+  "aliases.log": 127,
+  "discover.log": 1384
+ },
+ "started": "2026-11-30T05:57:18+00:00",
+ "pipeline": 1,
+ "commit": "0572938+dirty",
+ "scope": "drafted (anchored; the owner may veto)",
+ "recall_before": {
+  "hit": 24,
+  "of": 30,
+  "misses": [
+   "MulTCP",
+   "TCP-Peach",
+   "FAST TCP",
+   "TCP Prague",
+   "D2TCP",
+   "TCP Jersey"
+  ],
+  "probe": "memory"
+ },
+ "main_written": [
+  "torvalds/linux/net/ipv4",
+  "TCP congestion control",
+  "freebsd/freebsd-src/sys/netinet/cc"
+ ],
+ "sources": {
+  "added": [
+   "refs/wikipedia-lists/TCP_congestion_control.links.txt"
+  ],
+  "yield": {
+   "refs/wikipedia-lists/TCP_congestion_control.links.txt": 90,
+   "freebsd/freebsd-src/sys/netinet/cc": 4,
+   "torvalds/linux/net/ipv4": 91
+  },
+  "rejected": [
+   "local refs/rfc-index.xml (a file (13769422 bytes) naming 0 of the missing: needs an extract regex to harvest)",
+   "local refs/rfc-index.xml (a file (13769422 bytes) naming 0 of the missing: needs an extract regex to harvest)"
+  ],
+  "gaps": 6
+ },
+ "pipeline_reset": true,
+ "added": [
+  "FAST TCP",
+  "Additive increase/multiplicative decrease",
+  "Zeta-TCP"
+ ],
+ "recall_after": {
+  "hit": 25,
+  "of": 30,
+  "misses": [
+   "MulTCP",
+   "TCP-Peach",
+   "TCP Prague",
+   "D2TCP",
+   "TCP Jersey"
+  ]
+ },
+ "precision": {
+  "members": 3,
+  "of": 3,
+  "flagged": [],
+  "tier_off": [
+   "FAST TCP"
+  ]
+ },
+ "summary": "31 -> 34 answers; recall 24->25/30; precision 3/3; 6 calls, 27k in / 18k out; 101s",
+ "finished": "2026-11-30T05:58:59+00:00"
+}

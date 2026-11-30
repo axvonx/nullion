@@ -8,5 +8,38 @@
  ],
  "context": [
   "cipher"
- ]
+ ],
+ "wiki": [
+  "Category:Classical ciphers",
+  "Category:Rotor machines"
+ ],
+ "main": {
+  "Rotor machines": [
+   "Category:Rotor machines"
+  ],
+  "Classical ciphers": [
+   "Category:Classical ciphers"
+  ],
+  "jameslyons/pycipher/pycipher": [
+   "jameslyons/pycipher/pycipher"
+  ]
+ },
+ "covers": {
+  "classical substitution": [
+   "Category:Classical ciphers",
+   "jameslyons/pycipher/pycipher"
+  ],
+  "classical transposition": [
+   "Category:Classical ciphers"
+  ],
+  "fractionating and composite field ciphers": [
+   "jameslyons/pycipher/pycipher"
+  ],
+  "mechanical rotor and wheel machines": [
+   "Category:Rotor machines"
+  ],
+  "electromechanical and teleprinter systems": [
+   "jameslyons/pycipher/pycipher"
+  ]
+ }
 }

@@ -1,3 +1,10 @@
 --- haiku call, 21s, exit 0, prompt 2905 chars, stdout 29 chars
 {"aliases": {}, "merges": []}
 stderr: usage: 2595 in, 5085 out
+--- haiku call, 5s, exit 0, prompt 5192 chars, stdout 252 chars
+{"aliases": {}, "queries": {"FAST TCP": "FAST TCP congestion control algorithm", "Additive increase/multiplicative decrease": "AIMD additive increase multiplicative decrease TCP congestion control", "Zeta-TCP": "Zeta-TCP congestion control algorithm"}}
+stderr: usage: 3303 in, 765 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py tcp-congestion-control-algorithm --bare-only --with-search  [5s, exit 0]
+tcp-congestion-control-algorithm: {'cid': 'tcp-congestion-control-algorithm', 'applied': 0, 'proposed': 0, 'dropped': 0}
+1 categories: 0 entries got aliases, 0 proposals
+

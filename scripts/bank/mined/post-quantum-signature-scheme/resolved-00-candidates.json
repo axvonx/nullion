@@ -1,0 +1,21 @@
+{
+ "post-quantum-signature-scheme": [
+  {
+   "name": "BLISS",
+   "aliases": [
+    "BLISS signature scheme"
+   ],
+   "judge": "race",
+   "why": "Lattice-based signature scheme, named in literature"
+  },
+  {
+   "name": "HFE",
+   "aliases": [
+    "Hidden Field Equations"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Multivariate trapdoor; signature variants exist"
+  }
+ ]
+}
