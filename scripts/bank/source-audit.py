@@ -136,8 +136,13 @@ def check_source(s: dict, keys: set[str], missing: list[str], tier: set[str] | N
             p = (CORPORA / ref).resolve()
             if not str(p).startswith(str(CORPORA.resolve())) or not p.exists():
                 return {"exists": False, "note": "no such path under ~/nullion-corpora"}
+            links = p.with_name(p.name.removesuffix(".json").removesuffix(".links.txt") + ".links.txt")
             if p.is_dir():
                 names = [x.name for x in p.iterdir() if not x.name.startswith(".")]
+            elif links.exists():
+                # A fetched Wikipedia list page: its article links (one per line) are the names a plan's extract
+                # {"tree": "refs", "file": "wikipedia-lists/<X>.links.txt", "regex": "^(.+)$"} harvests.
+                names = [l.strip() for l in links.read_text().splitlines() if l.strip()]
             else:
                 hits = text_hits(p.read_text(errors="replace"), missing)
                 return {"exists": True, "hits": hits, "note": f"a file ({p.stat().st_size} bytes) naming {len(hits)} of the "
