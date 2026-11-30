@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """One resumable command per bank category: plan -> harvest -> filter -> compare -> escalate -> merge -> obvious ->
-recall -> dupes -> links -> precision -> report. Stdlib only.
+recall -> links -> precision -> report. Stdlib only.
 
   python3 -I scripts/bank/pipeline.py <id> [--from <stage>] [--dry-run] [--force]
   python3 -I scripts/bank/pipeline.py --batch N [--from-rank K] [--jobs J] [--dry-run]
@@ -28,7 +28,6 @@ Stages (see STAGES below for the code):
              an owner-curated scripts/bank/probes/<id>.json replaces it);
              the ones no tier accepts are judged (misses.triage, scope-aware), real ones go to the Inbox;
              gate: >= MIN_HEAD_RECALL of the real ones are playable (an Inbox-only answer is a miss)
-  dupes      bank-dupes.py --include-draft (advisory)
   links      design/links batch file, design/links/run.sh, scripts/verify-links.py (coverage is advisory)
   precision  sample-precision.py, a Haiku reviewer's verdicts, score; gate: >= 90% members
   report     bank/reports/<id>.md gets a "Pipeline report" section: gates, tier counts, pick shortlists
@@ -64,7 +63,7 @@ OBVIOUS_DRAFT = HERE / "obvious-draft"  # drafts' lists: src/data/obvious.test.t
 PROMPTS = HERE / "prompts"
 SCOPES = HERE / "scopes"
 LADDER = ["off-by-one", "npe", "leak", "race", "heisenbug"]
-STAGES = ["plan", "harvest", "filter", "compare", "escalate", "merge", "obvious", "recall", "dupes", "links", "precision", "report"]
+STAGES = ["plan", "harvest", "filter", "compare", "escalate", "merge", "obvious", "recall", "links", "precision", "report"]
 TIER_HEADINGS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition",
                  "Heisenbug", "Bit Flip"]
 MIN_PRECISION = 0.9
@@ -999,16 +998,6 @@ Never use "|" in a name. Reply with ONLY the JSON list."""
                        f"(or fix the plan's sources), then rerun with --from recall"))
 
 
-# ---------------------------------------------------------------- stage: dupes
-
-def stage_dupes(run: Run) -> None:
-    out = py(run, "dupes", "bank-dupes.py", "--include-draft", run.cid)
-    lines = [l for l in out.strip().splitlines() if "duplicates" in l and not l.endswith("likely duplicates")]
-    run.state["dupes"] = lines
-    run.gate("dupes", "duplicates", "warn" if lines else "pass",
-             f"{len(lines)} likely duplicate pairs" + (f": {'; '.join(l.split(': ', 1)[1] for l in lines[:5])}" if lines else ""))
-
-
 # ---------------------------------------------------------------- stage: links
 
 def stage_links(run: Run) -> None:
@@ -1268,7 +1257,7 @@ def stage_report(run: Run, partial: str | None = None) -> None:
 def execute(run: Run, stage: str, force: bool) -> None:
     fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
           "compare": lambda: stage_compare(run), "escalate": lambda: stage_escalate(run), "merge": lambda: stage_merge(run),
-          "obvious": lambda: stage_obvious(run), "recall": lambda: stage_recall(run), "dupes": lambda: stage_dupes(run), "links": lambda: stage_links(run),
+          "obvious": lambda: stage_obvious(run), "recall": lambda: stage_recall(run), "links": lambda: stage_links(run),
           "precision": lambda: stage_precision(run), "report": lambda: stage_report(run)}[stage]
     fn()
 
