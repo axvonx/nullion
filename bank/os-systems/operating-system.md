@@ -4,12 +4,11 @@ id: operating-system · domain: os-systems · status: approved
 
 ## Off-by-one
 - Linux | GNU/Linux
-- Windows
+- Windows | Microsoft Windows | MS Win
 - macOS | os x | mac os | Mac OS X
 - Android
 - iOS
 - Ubuntu | Canonical Ubuntu | Ubuntu GNU/linux | Ubuntu Linux operating system | Ubuntu OS | Ubuntu Project (auto)
-- Microsoft Windows | MS Win (auto)
 - Windows 10 (auto)
 - Windows 11 | Win11 | Microsoft Windows 11 (auto)
 - Windows XP | WinXP | Windows Whistler | Microsoft Windows XP (auto)

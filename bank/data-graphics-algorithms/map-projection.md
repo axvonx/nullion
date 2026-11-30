@@ -6,7 +6,7 @@ id: map-projection · domain: data-graphics-algorithms · status: approved
 - Mercator projection | merc | Mercator (auto)
 
 ## Works on my machine
-- Dymaxion map | airocean
+- Dymaxion map | airocean | Dymaxion | Fuller projection | Fuller
   note: Buckminster Fuller's icosahedral unfold — the classic 'clever map' pick.
 
 ## Null pointer exception
@@ -125,7 +125,6 @@ id: map-projection · domain: data-graphics-algorithms · status: approved
 - S2 projection (auto)
 - HEALPix projection | healpix (auto)
 - Azimuthal equidistant projection | aeqd | Azimuthal equidistant (auto)
-- Dymaxion | Fuller projection | Fuller (auto)
 - Space Oblique Mercator projection | som (auto)
 - Transverse Central Cylindrical projection | tcc (auto)
 

@@ -33,7 +33,7 @@
 | image-filter | Name an image filter | data-graphics-algorithms | draft | 65 | 64 | 0 |
 | join-algorithm | Name a join algorithm | data-graphics-algorithms | draft | 53 | 52 | 3 |
 | lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 49 | 47 | 32 |
-| map-projection | Name a map projection | data-graphics-algorithms | approved | 115 | 113 | 62 |
+| map-projection | Name a map projection | data-graphics-algorithms | approved | 114 | 112 | 62 |
 | matrix-factorization | Name a matrix factorization | data-graphics-algorithms | draft | 54 | 53 | 10 |
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 65 | 0 |
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
@@ -51,7 +51,7 @@
 | query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 31 | 27 | 23 |
 | shading-technique | Name a shading technique | data-graphics-algorithms | approved | 81 | 61 | 0 |
-| sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 51 | 30 | 19 |
+| sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 49 | 28 | 19 |
 | storage-engine | Name a storage engine | data-graphics-algorithms | draft | 64 | 62 | 1 |
 | stream-processing-system | Name a stream processing system | data-graphics-algorithms | draft | 63 | 62 | 0 |
 | string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | draft | 59 | 58 | 1 |
@@ -96,7 +96,7 @@
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | draft | 65 | 64 | 0 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 46 | 44 | 16 |
 | public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | draft | 0 | 0 | 7 |
-| riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 79 | 77 | 0 |
+| riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 78 | 76 | 0 |
 | simd-extension | Name a SIMD extension | hardware-security-history | draft | 73 | 71 | 0 |
 | stream-cipher | Name a stream cipher | hardware-security-history | approved | 56 | 54 | 50 |
 | supercomputer-pre-2000 | Name a supercomputer built before 2000 | hardware-security-history | draft | 87 | 85 | 0 |
@@ -180,7 +180,7 @@
 | linux-perf-event | Name a Linux perf event | os-systems | draft | 62 | 61 | 0 |
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | draft | 80 | 78 | 0 |
 | linux-system-call | Name a Linux system call | os-systems | approved | 440 | 438 | 84 |
-| linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 206 | 194 | 3 |
+| linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 205 | 193 | 3 |
 | lock | Name a type of lock | os-systems | approved | 108 | 1 | 0 |
 | macho-load-command | Name a Mach-O load command | os-systems | draft | 0 | 0 | 7 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 54 | 52 | 0 |
@@ -188,7 +188,7 @@
 | monitoring-system | Name a monitoring system | os-systems | draft | 67 | 66 | 0 |
 | network-protocol | Name a network protocol | os-systems | approved | 156 | 152 | 95 |
 | nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
-| operating-system | Name an operating system | os-systems | approved | 2227 | 2206 | 33 |
+| operating-system | Name an operating system | os-systems | approved | 2226 | 2205 | 33 |
 | routing-protocol | Name a routing protocol | os-systems | draft | 76 | 74 | 1 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 100 | 98 | 33 |
 | socket-address-family | Name a socket address family | os-systems | draft | 61 | 60 | 0 |
@@ -196,7 +196,7 @@
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 31 | 29 | 15 |
 | tls-extension | Name a TLS extension | os-systems | draft | 0 | 0 | 7 |
 | unix-command | Name a Unix command | os-systems | approved | 419 | 417 | 46 |
-| unix-daemon | Name a Unix daemon | os-systems | approved | 1175 | 1171 | 0 |
+| unix-daemon | Name a Unix daemon | os-systems | approved | 1173 | 1169 | 0 |
 | unix-shell | Name a Unix shell | os-systems | draft | 41 | 39 | 12 |
 | unix-signal | Name a Unix signal | os-systems | draft | 56 | 54 | 2 |
 | window-manager | Name a window manager | os-systems | draft | 80 | 78 | 1 |

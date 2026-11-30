@@ -38,7 +38,7 @@ Jev flagged, Haiku vetted, Opus curated: only the listed pairs merged. (auto) li
 ## linux-tracing-tool
 
 - merged reset-trace ← reset-ftrace
-- OWNER: merge? function_graph / funcgraph (1.91, vetted same)
+- OWNER ok, merged: function_graph / funcgraph (1.91)
 
 ## map-projection
 
@@ -53,7 +53,7 @@ Jev flagged, Haiku vetted, Opus curated: only the listed pairs merged. (auto) li
 - merged Polyconic projection ← Polyconic
 - merged Equidistant conic projection ← Simple conic projection
 - merged Azimuthal equidistant projection ← Azimuthal equidistant
-- OWNER: merge? Dymaxion map / Dymaxion (1.94, vetted same)
+- OWNER ok, merged: Dymaxion map / Dymaxion (1.94)
 
 ## operating-system
 
@@ -94,7 +94,7 @@ Jev flagged, Haiku vetted, Opus curated: only the listed pairs merged. (auto) li
 - dropped from Miru directory server: ocean
 - dropped from Android KitKat: Shahriar, 안드로이드 4.0
 - dropped from United Linux: LLC
-- OWNER: merge? Windows / Microsoft Windows (1.93, vetted same)
+- OWNER ok, merged: Windows / Microsoft Windows (1.93)
 
 ## programming-language
 
@@ -133,7 +133,7 @@ Jev flagged, Haiku vetted, Opus curated: only the listed pairs merged. (auto) li
 - merged B ← B extension
 - merged H ← H extension
 - merged Q ← Q extension
-- OWNER: merge? V extension / V (1.99, vetted same)
+- OWNER ok, merged: V extension / V (1.99)
 
 ## software-license
 
@@ -142,8 +142,8 @@ Jev flagged, Haiku vetted, Opus curated: only the listed pairs merged. (auto) li
 
 ## sorting-algorithm
 
-- OWNER: merge? selection sort / straight selection sort (1.98, vetted same)
-- OWNER: merge? bitonic sort / bitonic sorter (1.87, vetted same)
+- OWNER ok, merged: selection sort / straight selection sort (1.98)
+- OWNER ok, merged: bitonic sort / bitonic sorter (1.87)
 
 ## text-editor
 
@@ -184,6 +184,6 @@ Jev flagged, Haiku vetted, Opus curated: only the listed pairs merged. (auto) li
 - merged systemd-oomd ← oomd
 - merged usbguard-daemon ← usbguard
 - dropped from gdomap: gnustep-base-runtime
-- OWNER: merge? fingerd / in.fingerd (1.93, vetted same)
-- OWNER: merge? talkd / in.talkd (1.91, vetted same)
+- OWNER ok, merged: fingerd / in.fingerd (1.93)
+- OWNER ok, merged: talkd / in.talkd (1.91)
 

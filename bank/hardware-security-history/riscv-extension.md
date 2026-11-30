@@ -6,7 +6,7 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - C | Compressed | Compressed Instructions | RVC | C extension (auto)
 
 ## Works on my machine
-- V extension
+- V extension | V | Vector | RVV | Vector Extension
   note: The Vector extension — the headline RISC-V letter almost everyone names first.
 
 ## Null pointer exception
@@ -14,7 +14,6 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - A | Atomic | Atomic Instructions | RV32A | RV64A (auto)
 - F | Single-Precision Floating-Point | RV32F | RV64F | F extension (auto)
 - D | Double-Precision Floating-Point | RV32D | RV64D | D extension (auto)
-- V | Vector | RVV | Vector Extension (auto)
 - B | Bit Manipulation | Bitmanip | B extension (auto)
 - G | General-Purpose | IMAFD (auto)
 

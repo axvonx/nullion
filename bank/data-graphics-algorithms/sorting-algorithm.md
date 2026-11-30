@@ -7,7 +7,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - merge sort | mergesort
 - bubble sort
 - insertion sort
-- selection sort
+- selection sort | straight selection sort
 
 ## Works on my machine
 - bogosort | bogo sort | stupid sort | permutation sort
@@ -35,7 +35,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 ## Heisenbug
 - pdqsort | pattern-defeating quicksort
 - smoothsort
-- bitonic sort
+- bitonic sort | bitonic sorter | Bitonic mergesort
 - library sort | gapped insertion sort
 - slowsort (auto)
 - Batcher odd–even mergesort (auto)
@@ -49,7 +49,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - cubesort (auto)
 - Kirkpatrick–Reisch sort (auto)
 - hybridsort (auto)
-- straight selection sort (auto)
 - swapsort (auto)
 - exchange sort (auto)
 - pairwise sorting network (auto)
@@ -60,7 +59,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - stooge sort (auto)
 - pigeonhole sort (auto)
 - bead sort | gravity sort (auto)
-- bitonic sorter | Bitonic mergesort (auto)
 - tree sort (auto)
 - patience sorting | patience sort (auto)
 - strand sort (auto)

@@ -11,9 +11,9 @@ id: unix-daemon · domain: os-systems · status: approved
 ## Works on my machine
 - inetd | internet daemon
   note: The super-server that listens on many ports and starts the right daemon per connection.
-- fingerd
+- fingerd | in.fingerd
   note: Answers finger queries; the 1988 Morris worm got in through its gets() overflow.
-- talkd
+- talkd | in.talkd
   note: Brokers the split-screen talk chat between logged-in users.
 
 ## Null pointer exception
@@ -335,7 +335,6 @@ id: unix-daemon · domain: os-systems · status: approved
 - ergochat (auto)
 - gobgpd (auto)
 - robustirc-bridge (auto)
-- in.fingerd (auto)
 - dibbler-server (auto)
 - sympa-archived (auto)
 - sympa-bounced (auto)
@@ -381,7 +380,6 @@ id: unix-daemon · domain: os-systems · status: approved
 - in.nnrpd (auto)
 - innd (auto)
 - in.ntalkd | ntalkd (auto)
-- in.talkd (auto)
 - ovn-northd | ovn-central (auto)
 - osmo-stp (auto)
 - rtpengine-recording (auto)

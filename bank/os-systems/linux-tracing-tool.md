@@ -38,7 +38,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - javathreads (auto)
 - wakeup (auto)
 - function
-- function_graph
+- function_graph | funcgraph
 
 ## Race condition
 - javaflow (auto)
@@ -122,7 +122,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - biotop (auto)
 - cachestat (auto)
 - funccount (auto)
-- funcgraph (auto)
 - funclatency (auto)
 - functrace (auto)
 - iosnoop (auto)
