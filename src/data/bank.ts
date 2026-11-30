@@ -4,6 +4,7 @@ import type { Question, Term } from '../core/answers';
 import indexText from '../../bank/index.md?raw';
 import scheduleText from '../../bank/schedule.md?raw';
 import { parseSchedule } from './schedule';
+import hintsJson from '../../bank/hints.json';
 
 /**
  * The answer bank: bank/<domain>/<id>.md, one human-edited Markdown file per category (grammar in
@@ -19,6 +20,41 @@ const FILES = import.meta.glob(['../../bank/*/*.md', '!../../bank/reports/*.md']
  */
 const SEARCH_FILES = import.meta.glob('../../bank/search/*.json', { import: 'default' }) as Record<string, () => Promise<Record<string, string>>>;
 const SEARCH_BY_ID = new Map<string, Record<string, string>>();
+
+/** Where a category's answers come from, most answers first (1-3; scripts/bank/source-names.py). */
+export interface AnswerSource {
+  name: string;
+  url: string;
+}
+
+/**
+ * Answer sources per category (bank/sources/<id>.json): shown beside the prompt (the book, after misses or by
+ * Settings) and in the end card's answer sheet. Informational, never a gate: an answer from elsewhere still scores.
+ * Every approved category has a file (bank.test.ts).
+ */
+const SOURCE_FILES = import.meta.glob('../../bank/sources/*.json', { import: 'default' }) as Record<string, () => Promise<unknown>>;
+const SOURCES_BY_ID = new Map<string, readonly AnswerSource[]>();
+
+/** A sources file's content, checked: a malformed file is a bug in its generator. */
+export function parseSources(id: string, raw: unknown): readonly AnswerSource[] {
+  const list = (raw as { sources?: unknown } | null)?.sources;
+  enforce(Array.isArray(list) && list.length >= 1 && list.length <= 3, `bank/sources/${id}.json: need {"sources": [1 to 3 sources]}`);
+  return list.map((s, i) => {
+    const o = s as { name?: unknown; url?: unknown };
+    enforce(typeof o.name === 'string' && o.name.trim().length > 0, `bank/sources/${id}.json: source ${i} has no name`);
+    enforce(typeof o.url === 'string' && o.url.startsWith('https://'), `bank/sources/${id}.json: source ${i} needs an https url`);
+    return { name: o.name, url: o.url };
+  });
+}
+
+/**
+ * Hint overrides (bank/hints.json, hand-edited): by default the hint after two misses is the category's Accepts line;
+ * an entry replaces it with its own text, or with null hides the hint (map projection's says nothing a player lacks).
+ */
+const HINTS = hintsJson as Record<string, string | null>;
+for (const [id, v] of Object.entries(HINTS)) {
+  enforce(v === null || (typeof v === 'string' && v.trim().length > 0), `bank/hints.json: ${id} must be null or a non-empty string`);
+}
 
 interface FileRef {
   path: string;
@@ -88,6 +124,34 @@ export function bankAcceptsFor(id: string): string | undefined {
 }
 
 /**
+ * The hint after two misses: bank/hints.json's override, else the Accepts line. `null` means no hint for this
+ * category; `undefined` means it has no hint of its own (the caller may use a generic one).
+ */
+export function bankHintFor(id: string, accepts: string | undefined): string | null | undefined {
+  if (Object.hasOwn(HINTS, id)) return HINTS[id]!;
+  return accepts ?? ACCEPTS_BY_ID.get(id);
+}
+
+/** True when bank/hints.json names this id (bank.test.ts checks every key is a real category). */
+export function hintIds(): readonly string[] {
+  return Object.keys(HINTS);
+}
+
+/** A loaded category's answer sources; undefined for a question not loaded from the bank (a synthetic test set). */
+export function bankSourcesFor(id: string): readonly AnswerSource[] | undefined {
+  return SOURCES_BY_ID.get(id);
+}
+
+/** Loads one category's sources file (tests check every approved category through this). */
+export async function loadSources(id: string): Promise<readonly AnswerSource[]> {
+  const load = SOURCE_FILES[`../../bank/sources/${id}.json`];
+  enforce(load, `bank/sources/${id}.json missing (run python3 -I scripts/bank/source-names.py ${id})`);
+  const s = parseSources(id, await load());
+  SOURCES_BY_ID.set(id, s);
+  return s;
+}
+
+/**
  * The search query for a loaded category's answer (canonical name). Only approved categories load (loadBankTerms),
  * and each has a complete search file (bank.test.ts), so a missing file or entry is a bug: new answer without
  * `python3 -I scripts/bank/search-names.py <id>`. There is no fallback.
@@ -117,6 +181,7 @@ export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
       const load = SEARCH_FILES[`../../bank/search/${id}.json`];
       enforce(load, `bank/search/${id}.json missing (run python3 -I scripts/bank/search-names.py ${id})`);
       SEARCH_BY_ID.set(id, await load());
+      await loadSources(id);
     }),
   );
   return cats.flatMap(categoryTerms);

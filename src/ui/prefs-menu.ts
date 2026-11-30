@@ -22,7 +22,7 @@ interface SwitchStop<V> {
   hint: string;
 }
 
-interface SwitchDef<K extends 'sound' | 'autocorrect' | 'motion'> {
+interface SwitchDef<K extends 'sound' | 'autocorrect' | 'motion' | 'sources'> {
   key: K;
   title: string;
   stops: readonly SwitchStop<Prefs[K]>[];
@@ -54,6 +54,15 @@ const MOTION_SWITCH: SwitchDef<'motion'> = {
     { value: 'reduced', label: 'CALM', tone: 'dim', hint: 'Static panels, calm fades, no shakes or flashes.' },
     { value: 'system', label: 'SYS', tone: 'sys', hint: 'Follows your OS reduced-motion setting.' },
     { value: 'full', label: 'FULL', tone: 'amber', hint: 'All glitches, shakes, speedlines, and floating panels.' },
+  ],
+};
+
+const SOURCES_SWITCH: SwitchDef<'sources'> = {
+  key: 'sources',
+  title: 'Answer sources',
+  stops: [
+    { value: 'misses', label: 'MISS', tone: 'sys', hint: 'The book above the answer box opens after two misses, or a tap.' },
+    { value: 'always', label: 'SHOW', tone: 'amber', hint: 'Where answers come from, always shown above the answer box.' },
   ],
 };
 
@@ -90,7 +99,7 @@ function pixelIcon(rows: readonly string[]): SVGSVGElement {
   return svg;
 }
 
-function buildSwitchRow<K extends 'sound' | 'autocorrect' | 'motion'>(def: SwitchDef<K>): HTMLElement {
+function buildSwitchRow<K extends 'sound' | 'autocorrect' | 'motion' | 'sources'>(def: SwitchDef<K>): HTMLElement {
   const row = document.createElement('div');
   row.className = 'settings-row';
 
@@ -326,6 +335,7 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
     buildVolumeRow(),
     buildSwitchRow(AUTOCORRECT_SWITCH),
     buildSwitchRow(MOTION_SWITCH),
+    buildSwitchRow(SOURCES_SWITCH),
     buildSearchRow(),
   );
 

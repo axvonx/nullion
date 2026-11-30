@@ -16,7 +16,8 @@ import { prefs } from '../prefs';
 import { searchUrl } from '../search';
 import { elementsOf, framesLabel, refLink, replay, setLineWithStackFrames, setSqText, sqSep } from './dom';
 import { LAYER_ART } from '../layers';
-import { bankSearchQuery } from '../data/bank';
+import { bankSearchQuery, bankSourcesFor } from '../data/bank';
+import { sourcesLine } from './prompt-info';
 import { missedAnswerUrl, suggestQuestionUrl } from './issues';
 import { manualBookIcon } from './manual-icon';
 import { tierIcon } from './tier-icons';
@@ -660,7 +661,16 @@ export class EndCard {
         head.className = 'sheet-q';
         head.textContent = text('end-card.sheet.others');
         const others = set.entries(qid).filter((e) => e.name !== r.name);
-        panel.replaceChildren(head, ...this.sheetNodes(answerSheet(others, puzzle, qid), qid));
+        // Where this prompt's answers come from: on the end card only here, in the drop-down (bank/sources/<id>.json).
+        const sources = bankSourcesFor(qid);
+        const from: HTMLElement[] = [];
+        if (sources) {
+          const p = document.createElement('p');
+          p.className = 'sheet-sources';
+          p.replaceChildren(...sourcesLine(sources));
+          from.push(p);
+        }
+        panel.replaceChildren(head, ...from, ...this.sheetNodes(answerSheet(others, puzzle, qid), qid));
       }
       toggle.setAttribute('aria-expanded', String(open));
       panel.hidden = !open;

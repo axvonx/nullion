@@ -1,6 +1,6 @@
 # Console
 
-The feedback line under the entry box, and the entry box’s countdown placeholder.
+The feedback line under the entry box, the prompt's book area above it (hint and answer sources), and the entry box’s countdown placeholder.
 
 ## console.rejected
 where: the first words of the feedback line under the entry box
@@ -19,13 +19,30 @@ status: draft
 Missing an answer?
 
 ## console.hint
-where: the feedback line under the entry box, after the link
+where: above the entry box, under the prompt (the book's area)
 when: two or more guesses on this prompt were rejected
 max: 120
 vars: {hint}
 status: draft
 
 Hint: {hint}
+
+## console.sources
+where: above the entry box, under the prompt (the book's area), and atop the end card's answer sheet
+when: the book is open: two or more misses, a tap on the book, or Settings set to always show
+max: 120
+vars: {sources}
+status: draft
+
+Answers drawn from {sources} and more.
+
+## console.sources.button
+where: the screen-reader label of the small book left of the prompt
+when: always, during a prompt
+max: 60
+status: draft
+
+Where this prompt's answers come from
 
 ## console.hint.generic
 where: the hint, when the prompt has no hint of its own

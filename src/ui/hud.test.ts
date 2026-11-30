@@ -328,6 +328,58 @@ describe('HUD flow', () => {
   });
 });
 
+describe("the prompt's book (hint and answer sources above the entry box)", () => {
+  const MISS = 'qqzzxxqqzz';
+  const area = (h: ReturnType<typeof setup>) => h.$('.prompt-info');
+  const book = (h: ReturnType<typeof setup>) => h.$<HTMLButtonElement>('.src-book');
+
+  it('shows a closed book during a prompt; one miss keeps it closed, two open it with the hint, and the feedback keeps only the alert', () => {
+    const h = setup();
+    h.toAnswering();
+    expect(book(h).hidden).toBe(false);
+    expect(area(h).dataset.open).toBe('false');
+    expect(h.$('.pi-sources').textContent).toMatch(/^Answers drawn from .+ and more\.$/);
+    h.submit(MISS);
+    expect(area(h).dataset.open).toBe('false');
+    h.submit(MISS + 'q');
+    expect(area(h).dataset.open).toBe('true');
+    expect(book(h).getAttribute('aria-expanded')).toBe('true');
+    expect(h.$('.pi-hint').hidden).toBe(false);
+    expect(h.$('.pi-hint').textContent).toMatch(/^Hint: /);
+    expect(h.$('.feedback').textContent).not.toMatch(/Hint/);
+  });
+
+  it('a tap opens and closes it; the next prompt starts closed again', () => {
+    const h = setup();
+    h.toAnswering();
+    book(h).click();
+    h.step();
+    expect(area(h).dataset.open).toBe('true');
+    expect(h.$('.pi-hint').hidden).toBe(true);
+    book(h).click();
+    h.step();
+    expect(area(h).dataset.open).toBe('false');
+    book(h).click();
+    h.submit(h.answerFor());
+    expect(h.revealUp()).toBe(true);
+    h.unwind();
+    h.toAnswering();
+    expect(area(h).dataset.open).toBe('false');
+  });
+
+  it('Settings "always" keeps it open from the start, and the book hides off-prompt', () => {
+    prefs.set({ sources: 'always' });
+    const h = setup();
+    h.step(READ_MS / 2);
+    expect(area(h).dataset.open).toBe('true');
+    h.toAnswering();
+    h.submit(h.answerFor());
+    expect(h.revealUp()).toBe(true);
+    expect(book(h).hidden).toBe(true);
+    prefs.set({ sources: 'misses' });
+  });
+});
+
 describe('typo correction', () => {
   /** A typo of an answer to the current question that the matcher corrects (drop one inner letter). */
   function typoFor(h: ReturnType<typeof setup>): { typo: string; name: string } {

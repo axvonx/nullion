@@ -17,9 +17,11 @@ export interface Prefs {
   motion: MotionPref;
   /** Where answer links on the end card search (src/search.ts). An unknown stored value reads as the default. */
   searchEngine: SearchEngineId;
+  /** The prompt's book (hint and answer sources): 'misses' opens it after two misses or a tap; 'always' keeps it open. */
+  sources: 'misses' | 'always';
 }
 
-export const DEFAULT_PREFS: Prefs = { autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: DEFAULT_SEARCH_ENGINE };
+export const DEFAULT_PREFS: Prefs = { autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: DEFAULT_SEARCH_ENGINE, sources: 'misses' };
 
 export const prefs = persisted<Prefs>(storageKey('prefs'), DEFAULT_PREFS);
 
@@ -28,6 +30,7 @@ export const prefs = persisted<Prefs>(storageKey('prefs'), DEFAULT_PREFS);
   const cur = prefs.get();
   const patch: Partial<Prefs> = {};
   if ((cur.sound as string) === 'on') patch.sound = 'full';
+  if (cur.sources !== 'misses' && cur.sources !== 'always') patch.sources = 'misses'; // saved before the setting existed
   const normVol = normalizeVolume(cur.volume);
   if (cur.volume !== normVol) patch.volume = normVol;
   if (Object.keys(patch).length > 0) prefs.set(patch);

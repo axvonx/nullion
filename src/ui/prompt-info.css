@@ -1,0 +1,51 @@
+/* The prompt's book (src/ui/prompt-info.ts): a small open book left of the prompt, and the area it opens between the
+   prompt and the entry box (hint, answer sources). The console is bottom-anchored, so the area grows it upward and
+   the entry box stays put; the open/close is a short height ease (none under reduced motion, .still). */
+
+.prompt-head { display: flex; align-items: flex-start; gap: 8px; }
+.prompt-head .plain { flex: 1 1 auto; min-width: 0; }
+
+.src-book {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-top: 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--form-dim, var(--dim));
+  opacity: 0.7;
+  cursor: pointer;
+  transition: opacity 160ms, color 160ms;
+}
+.src-book:hover, .src-book:focus-visible { opacity: 1; }
+.src-book.is-open { opacity: 1; color: var(--ok); }
+.src-book:focus-visible { outline: 1px dotted currentColor; outline-offset: 2px; }
+.src-book[hidden] { display: none; }
+.src-book-icon rect { fill: currentColor; }
+.src-book-icon rect.page { opacity: 0.35; }
+
+.prompt-info {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 220ms cubic-bezier(.2, .8, .2, 1), opacity 180ms;
+}
+.prompt-info[data-open='true'] { grid-template-rows: 1fr; opacity: 1; }
+.prompt-info > .pi-inner { overflow: hidden; min-height: 0; }
+.pi-inner p { margin: 4px 0 0; color: var(--form-dim, var(--dim)); font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
+.pi-inner p[hidden] { display: none; }
+.pi-hint { color: var(--form-dim, var(--dim)); }
+.src-link { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.src-link:hover { color: var(--signal); }
+.still .prompt-info, .still .src-book { transition: none; }
+
+/* Never on the reveal or the end card (the end card has its own line in the answer sheet). */
+.console.has-result :is(.prompt-head, .prompt-info),
+.console:has(.result:not([hidden])) :is(.prompt-head, .prompt-info) { display: none; }
+
+/* End card answer sheet: the sources line under "Other answers". */
+.sheet-sources { margin: 2px 0 6px; color: var(--dim); font-size: 15px; }

@@ -26,7 +26,9 @@ import { hudBookSvg } from './manual-icon';
 import { FieldManualBinder } from './binder/binder';
 import { manualStore } from '../game/manual';
 import { sound } from '../audio/sound';
-import { bankAcceptsFor } from '../data/bank';
+import { bankHintFor, bankSourcesFor } from '../data/bank';
+import { PromptInfo } from './prompt-info';
+import { prefs } from '../prefs';
 import { missedAnswerUrl } from './issues';
 import { mountVisualViewport } from './viewport';
 import { enforce } from '../core/enforce';
@@ -95,6 +97,7 @@ export class Hud {
   readonly root: HTMLElement;
   private canvas: HTMLCanvasElement;
   private els: Record<string, HTMLElement>;
+  private promptInfo: PromptInfo;
   private input: HTMLInputElement;
   private game: Game | undefined;
   private scene: Scene | undefined;
@@ -177,7 +180,8 @@ export class Hud {
       <section class="console panel float" data-el="console" aria-label="Prompt">
         <div class="titlebar" data-el="titlebar" aria-hidden="true"><span class="close">x</span></div>
         <div class="watchdog" data-el="watchdogWrap"><div class="watchdog-fill" data-el="watchdog"></div></div>
-        <div class="plain" data-el="plain"></div>
+        <div class="prompt-head"><button type="button" class="src-book" data-el="srcBook" aria-expanded="false" aria-controls="prompt-info" hidden></button><div class="plain" data-el="plain"></div></div>
+        <div class="prompt-info" id="prompt-info" data-el="promptInfo" data-open="false"><div class="pi-inner"><p class="pi-hint" data-el="piHint" hidden></p><p class="pi-sources" data-el="piSources" hidden></p></div></div>
         <form class="prompt-line" data-el="form" autocomplete="off">
           <label for="guess" class="caret" data-el="caret">&gt;</label>
           <input id="guess" name="guess" aria-label="Your answer" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" enterkeyhint="send" placeholder="type an answer, press Enter" />
@@ -217,6 +221,7 @@ ${REVEAL_HTML}`;
       <ol class="title-tiers" data-el="titleTiers"></ol>
       <p class="title-how-note" data-el="titleHowNote"></p>`;
     this.els = elementsOf(mount);
+    this.promptInfo = new PromptInfo(this.els.srcBook as HTMLButtonElement, this.els.promptInfo!, this.els.piHint!, this.els.piSources!);
     this.titleLogo = new TitleLogo();
     this.els.titleHead!.append(this.titleLogo.canvas);
     this.layerStack = new LayerStack((id) => sound.stackCrunch(id), LAYER_BLURBS);
@@ -965,6 +970,7 @@ ${REVEAL_HTML}`;
     if (override !== undefined) this.setWatchdog(override, ANSWER_MS);
 
     const g = this.game;
+    this.syncPromptInfo(g);
     if (!g || this.demo || this.scrollMode) {
       if (this.topicKey !== '') {
         this.topicKey = '';
@@ -1068,6 +1074,24 @@ ${REVEAL_HTML}`;
         this.noticeTimer = window.setTimeout(() => (el.hidden = true), reducedMotion() ? 0 : NOTICE_FADE_MS);
       }, NOTICE_INFO_MS);
     }
+  }
+
+  /**
+   * The prompt's book and its area (src/ui/prompt-info.ts): while a prompt is up (reading or answering). The hint shows
+   * after two misses (bank/hints.json may replace or hide it); the area opens then, on a tap, or always (Settings).
+   */
+  private syncPromptInfo(g: Game | undefined) {
+    const p = g?.phase;
+    const cur = g?.current();
+    if (!g || !cur || this.demo || this.scrollMode || (p?.kind !== 'reading' && p?.kind !== 'answering')) {
+      this.promptInfo.hide();
+      return;
+    }
+    const qid = cur.question.id;
+    const misses = cur.rejected.length;
+    const own = bankHintFor(qid, cur.question.accepts);
+    const hint = misses >= 2 && own !== null ? (own ?? text('console.hint.generic')) : undefined;
+    this.promptInfo.sync({ qid: `${g.puzzle}|${p.round}|${qid}`, hint, sources: bankSourcesFor(qid), forced: misses >= 2 || prefs.get().sources === 'always' });
   }
 
   /** Show the question in the current form, typed in over `elapsed` ms (all at once under reduced motion). */
@@ -1238,10 +1262,7 @@ ${REVEAL_HTML}`;
         const url = missedAnswerUrl({ prompt: cur?.question.prompt, guesses: cur?.rejected, puzzle: g.puzzle });
         // Clear first, so a repeat of the same line is announced again by screen readers.
         fb.replaceChildren();
-        const hintText =
-          cur && cur.rejected.length >= 2
-            ? cur.question.accepts ?? bankAcceptsFor(cur.question.id) ?? text('console.hint.generic')
-            : undefined;
+        // The hint is no longer here: it opens above the entry box with the answer sources (syncPromptInfo).
         requestAnimationFrame(() => {
           const link = document.createElement('a');
           link.className = 'issue-link';
@@ -1249,14 +1270,7 @@ ${REVEAL_HTML}`;
           link.target = '_blank';
           link.rel = 'noopener noreferrer';
           link.textContent = text('console.missing-link');
-          if (hintText) {
-            const hint = document.createElement('span');
-            hint.className = 'fb-hint';
-            hint.replaceChildren(sqSep(), text('console.hint', { hint: hintText }));
-            fb.replaceChildren(text('console.rejected'), sqSep(), link, hint);
-          } else {
-            fb.replaceChildren(text('console.rejected'), sqSep(), link);
-          }
+          fb.replaceChildren(text('console.rejected'), sqSep(), link);
         });
         replay(this.els.console!, 'reject');
         scene.rejectNudge();

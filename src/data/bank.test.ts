@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildAnswerSet } from '../core/answers';
-import { BANK_INDEX, BANK_QUESTIONS, loadBankCategory, loadBankTerms } from './bank';
+import { BANK_INDEX, BANK_QUESTIONS, bankHintFor, hintIds, loadBankCategory, loadBankTerms, loadSources, parseSources } from './bank';
 import { formatBankFile, parseBankFile, playTier, type BankCategory } from './bank-format';
 
 // Every category file, read eagerly so the whole bank is validated on every test run.
@@ -146,6 +146,26 @@ describe('bank file grammar', () => {
     expect(() => parse('## Off-by-one\n- a\n## Bit Flip\n- b\n', 'approved')).not.toThrow();
     expect(() => parse('## Works on my machine\n- w\n- v\n## Bit Flip\n- b\n', 'approved')).not.toThrow();
     expect(() => parse('## Works on my machine\n- w\n## Bit Flip\n- b\n- c\n', 'approved')).toThrow(/exactly one Bit Flip/);
+  });
+});
+
+describe('answer sources (bank/sources, scripts/bank/source-names.py) and hint overrides (bank/hints.json)', () => {
+  it('every approved category has a sources file: 1 to 3 named sources with https urls, no repeats', async () => {
+    for (const q of BANK_QUESTIONS) {
+      const s = await loadSources(q.id);
+      expect(new Set(s.map((x) => x.name)).size, `bank/sources/${q.id}.json repeats a source`).toBe(s.length);
+    }
+  });
+  it('a malformed sources file fails loudly', () => {
+    expect(() => parseSources('x', { sources: [] })).toThrow(/1 to 3/);
+    expect(() => parseSources('x', { sources: [{ name: 'A', url: 'http://a' }] })).toThrow(/https/);
+    expect(() => parseSources('x', { sources: [{ name: '', url: 'https://a' }] })).toThrow(/no name/);
+  });
+  it('bank/hints.json names real categories; null hides the hint, otherwise the Accepts line is the hint', () => {
+    const ids = new Set(BANK_INDEX.map((r) => r.id));
+    for (const id of hintIds()) expect(ids.has(id), `bank/hints.json: ${id} is not a category`).toBe(true);
+    expect(bankHintFor('map-projection', 'Any named method')).toBeNull();
+    expect(bankHintFor('lock', 'Any locking primitive')).toBe('Any locking primitive');
   });
 });
 
