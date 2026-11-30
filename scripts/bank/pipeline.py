@@ -269,7 +269,7 @@ def global_lock(name: str):
 def sh(run: Run, stage: str, cmd: list[str], *, timeout: int = 3600) -> str:
     """Run a command, append its output to the stage log, raise PipelineError (with the tail) on a non-zero exit."""
     t0 = time.time()
-    r = llm.run_group(cmd, timeout=timeout)
+    r = llm.run_group(cmd, timeout=timeout, env=BE.child_env())  # a held bank lock passes to the script it runs
     with run.log(stage).open("a") as f:
         f.write(f"$ {' '.join(cmd)}  [{time.time() - t0:.0f}s, exit {r.returncode}]\n{r.stdout}{r.stderr}\n")
     if r.returncode != 0:

@@ -78,7 +78,8 @@ def promote(path: pathlib.Path, dry: bool, any_source: bool = False, kept_only: 
         n += 1
     if n and not dry:
         need = BE.write(path, bank.text, bank.render(), index=False)
-        notes.append(f"new answers need the names stages (links, search): {', '.join(need)}")
+        if need:
+            notes.append(f"new answers need the names stages (links, search): {', '.join(need)}")
     return n, notes
 
 

@@ -116,14 +116,19 @@ class Resource:
 
     def restore(self) -> None:
         """Put the bank file and its per-answer files back as they were at baseline (the plan and scope keep their
-        verified sources). Checked before anything is written, so a restore never stops half done: a live file with
-        neither a snapshot nor an absent marker would stay keyed to answers that are gone, so that fails first."""
-        with P.global_lock("bank"):
-            for live, snap in self.keyed():
-                absent = snap.with_name(snap.name + ".absent")
-                if live.exists() and not snap.exists() and not absent.exists():
-                    raise ResourceError(f"{self.cid}: no baseline snapshot {snap.name}: restore {live} by hand")
-            shutil.copyfile(self.run.dir / "resource-before.md", self.run.bank)
+        verified sources). The bank file goes back through bankedit, so a restore cannot undo an owner edit made
+        during the run (a confirmed line changed since baseline stops it, loudly). Snapshots are checked before
+        anything is written: a live links/search file with neither a snapshot nor an absent marker would stay keyed
+        to answers that are gone, so that fails first."""
+        for live, snap in self.keyed():
+            absent = snap.with_name(snap.name + ".absent")
+            if live.exists() and not snap.exists() and not absent.exists():
+                raise ResourceError(f"{self.cid}: no baseline snapshot {snap.name}: restore {live} by hand")
+        try:
+            BE.write(self.run.bank, self.run.bank.read_text(), (self.run.dir / "resource-before.md").read_text(), index=False)
+        except BE.BankEditError as e:
+            raise ResourceError(f"{self.cid}: cannot restore the baseline: {e}") from e
+        with P.global_lock("bank"):  # the exact baseline links/search (write() already dropped the gone keys)
             for live, snap in self.keyed():
                 if snap.exists():
                     shutil.copyfile(snap, live)

@@ -156,16 +156,11 @@ def main() -> None:
         if k in merged:  # not when it matched an existing line (then it only added an alias)
             merged[k]["confidence"] = "low"
 
-    # New spellings of existing answers, through bankedit (aliases are the one edit allowed on a confirmed line; the
-    # owner's Bit Flip and Works on my machine picks are not added to: those spellings are reported instead).
+    # New spellings of existing answers, through bankedit (appending aliases is the one edit allowed on a confirmed
+    # line, the owner's picks included: a spelling players type does not change the pick).
     bank = BE.Bank(path, "\n".join(lines))
-    owner_lines = {e.name for s, e in bank.tiered() if s in BE.OWNER}
     for i, als in alias_adds.items():
-        name = AUTO.sub("", lines[i][2:].strip()).split(" | ")[0].strip()
-        if name in owner_lines:
-            print(f"note: {', '.join(als)}: spellings of the owner's pick {name!r}; not added (add by hand if right)")
-            continue
-        bank.add_aliases(name, als)
+        bank.add_aliases(AUTO.sub("", lines[i][2:].strip()).split(" | ")[0].strip(), als)
     if bank.render() != bank.text:
         BE.write(path, bank.text, bank.render(), index=False)  # the merge stage rebuilds the index after
     unique = list({id(m): m for m in merged.values()}.values())

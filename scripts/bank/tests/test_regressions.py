@@ -43,6 +43,10 @@ id: {cid} · domain: test · status: approved
 ## Heisenbug
 - Echo-ish (auto)
   note: a note line stays with its entry
+- Plain (auto)
+
+## Bit Flip
+- Flip
 
 ## Inbox
 - Zeta (suggested: race)
@@ -301,12 +305,10 @@ class TriageReview(unittest.TestCase):
         self.assertTrue(all(r["names"][0] not in seen for r in TR.second_pool(acc, seen)))
         self.assertEqual(len(TR.second_pool(acc, seen)), 2)
 
-    def test_alias_never_lands_on_an_owner_pick(self):  # Bit Flip / Works on my machine are the owner's lines
-        text = BANK.format(cid="x").replace("## Heisenbug", "## Bit Flip\n- Picked | picked-alias\n\n## Heisenbug")
-        targets = TR.alias_targets(text)
-        self.assertIn(TR.misses.norm("Alpha"), targets)
-        self.assertNotIn(TR.misses.norm("Picked"), targets)
-        self.assertNotIn(TR.misses.norm("picked-alias"), targets)
+    def test_alias_targets_are_by_name(self):  # by name, not line number; the owner's picks may gain spellings
+        targets = TR.alias_targets(BANK.format(cid="x"))
+        self.assertEqual(targets[TR.misses.norm("alpha-alias")], "Alpha")
+        self.assertEqual(targets[TR.misses.norm("Flip")], "Flip")
 
 
 class TriageFailures(unittest.TestCase):
@@ -332,15 +334,17 @@ class BankEdit(unittest.TestCase):
         b = self.bank()
         b.promote("Zeta")
         out = b.render()
-        self.assertEqual([l for l in out.split("\n") if l.startswith("## ")], ["## Off-by-one", "## Race condition", "## Heisenbug"])
+        self.assertEqual([l for l in out.split("\n") if l.startswith("## ")], ["## Off-by-one", "## Race condition", "## Heisenbug", "## Bit Flip"])
         self.assertIn("## Race condition\n- Zeta (auto)\n", out)
 
-    def test_after_notes_and_emptied_tier_dropped(self):
+    def test_emptied_tier_dropped_and_notes_never_lost(self):
         b = self.bank()
-        b.to_inbox("Echo-ish")
-        out = b.render()
-        self.assertNotIn("## Heisenbug", out)
-        self.assertIn("- Echo-ish (suggested: heisenbug)", out)
+        b.to_inbox("Plain")
+        self.assertIn("- Plain (suggested: heisenbug)", b.render())
+        with self.assertRaisesRegex(BE.BankEditError, "has a note"):  # the Inbox holds no notes: refuse, loudly
+            b.to_inbox("Echo-ish")
+        b.remove("Echo-ish")
+        self.assertNotIn("## Heisenbug", b.render())  # a section the edits emptied is dropped
 
     def test_refuses_confirmed_and_owner_lines(self):
         b = self.bank()
@@ -348,9 +352,38 @@ class BankEdit(unittest.TestCase):
                    lambda: b.merge("Swift", "Alpha")):
             with self.assertRaises(BE.BankEditError):
                 op()
-        owned = self.bank(BANK.format(cid="thing").replace("## Inbox", "## Bit Flip\n- Pick\n\n## Inbox"))
-        with self.assertRaises(BE.BankEditError):
-            owned.add_aliases("Pick", ["p"])
+        for op in (lambda: b.to_inbox("Flip"), lambda: b.remove("Flip"), lambda: b.set_tier("Swift", "Bit Flip")):
+            with self.assertRaises(BE.BankEditError):
+                op()
+
+    def test_owner_picks_gain_aliases_and_nothing_else(self):  # apply-obvious appends obvious spellings to a pick
+        t, p = BANK.format(cid="thing"), pathlib.Path("thing.md")
+        b = self.bank(t)
+        self.assertEqual(b.add_aliases("Flip", ["flip-alias"]), ["flip-alias"])
+        BE.check(t, b.render(), p)
+        moved = t.replace("- Flip\n", "- Swift\n").replace("- Swift (auto)\n", "- Flip (auto)\n")  # a repin
+        with self.assertRaisesRegex(BE.BankEditError, "picks"):  # a new pick needs an owner-asked edit
+            BE.check(t, moved, p)
+        BE.check(t, moved, p, owner=True)
+
+    def test_owner_flag_still_guards_confirmed_lines_elsewhere(self):  # owner=True switched every rule off
+        t, p = BANK.format(cid="thing"), pathlib.Path("thing.md")
+        gone = t.replace("- Alpha | alpha-alias\n", "")
+        with self.assertRaisesRegex(BE.BankEditError, "is gone"):
+            BE.check(t, gone, p, owner=True)
+        retiered = t.replace("- Alpha | alpha-alias\n", "").replace("- Plain (auto)", "- Plain (auto)\n- Alpha | alpha-alias")
+        with self.assertRaisesRegex(BE.BankEditError, "moved"):
+            BE.check(t, retiered, p, owner=True)
+
+    def test_parser_matches_the_loader_grammar(self):
+        t = BANK.format(cid="thing")
+        with_comments = t.replace("## Off-by-one\n", "## Off-by-one\n<!-- lead -->\n").replace("- Swift (auto)\n", "- Swift (auto)\n<!-- after swift -->\n")
+        self.assertEqual(self.bank(with_comments).render(), with_comments)  # the loader skips comments: keep them
+        for bad in (t.replace("- Zeta (suggested: race)", "- Zeta (suggested: race)\n  note: inbox note"),
+                    t.replace("  note: a note line", "  not a note"),
+                    t.replace("  note: a note line stays with its entry", "  note: one\n  note: two")):
+            with self.assertRaises(BE.BankEditError):
+                self.bank(bad)
 
     def test_check_catches_what_ops_would_refuse(self):  # hand-rolled writers go through check() too
         t, p = BANK.format(cid="thing"), pathlib.Path("thing.md")
@@ -383,15 +416,18 @@ class BankEdit(unittest.TestCase):
             child = ("import sys, pathlib; sys.path.insert(0, %r); import bankedit as BE; BE.RUNS = pathlib.Path(%r)\n"
                      "with BE.bank_lock(): print('ran')" % (str(ROOT / "scripts" / "bank"), t))
             with BE.bank_lock():
-                r = subprocess.run([sys.executable, "-I", "-c", child], capture_output=True, text=True, timeout=20)
+                r = subprocess.run([sys.executable, "-I", "-c", child], capture_output=True, text=True, timeout=20,
+                                   env=BE.child_env())
                 self.assertEqual(r.stdout.strip(), "ran", r.stderr)  # the child ran under its parent's lock
+                with self.assertRaises(subprocess.TimeoutExpired):  # one not handed the lock waits for it
+                    subprocess.run([sys.executable, "-I", "-c", child], capture_output=True, text=True, timeout=2)
                 with self.assertRaisesRegex(BE.BankEditError, "already held by this thread"):
                     with BE.bank_lock():
                         pass
-            self.assertIsNone(os.environ.get(BE.HOLDER))  # released: later children take the lock themselves
+            self.assertNotIn(BE.HOLDER, BE.child_env())  # released: later children take the lock themselves
 
-    def test_merge_mined_reports_spellings_of_an_owner_pick(self):  # aliases never land on Bit Flip / WOMM
-        bank = BANK.format(cid="x").replace("## Inbox", "## Bit Flip\n- Pick\n\n## Inbox")
+    def test_merge_mined_adds_spellings_to_existing_lines(self):  # picks included; their place never changes
+        bank = BANK.format(cid="x").replace("- Flip\n", "- Pick\n")
         with tempfile.TemporaryDirectory() as t:
             root = pathlib.Path(t)
             (root / "bank" / "test").mkdir(parents=True)
@@ -404,7 +440,7 @@ class BankEdit(unittest.TestCase):
                     mock.patch.object(sys, "argv", ["merge-mined", "x", str(root / "o.json"), str(root / "b")]), mock.patch("builtins.print"):
                 MM.main()
             text = (root / "bank" / "test" / "x.md").read_text()
-            self.assertIn("- Pick\n", text)  # the owner's line is untouched
+            self.assertIn("## Bit Flip\n- Pick | The Pick\n", text)  # a spelling of the pick, still the pick
             self.assertIn("- Alpha | alpha-alias | Alpha Prime\n", text)  # a confirmed line only gains aliases
 
     def test_write_refuses_a_stale_edit(self):

@@ -61,46 +61,26 @@ Reply with ONLY JSON: {{"womm": [] or ["<name>"] or ["<name>", "<name>"], "why":
 
 
 def apply(path: pathlib.Path, chosen: list[str]) -> list[str]:
-    """Move the chosen lines into ## Works on my machine and the unchosen old picks to NPE as (auto). Returns the old
-    picks that left."""
-    before = path.read_text()
-    lines = before.split("\n")
-    sec, keep, moved_in, moved_out = None, [], {}, []
-    for line in lines:
-        if line.startswith("## "):
-            sec = line[3:].strip()
-        if line.startswith("- ") and sec in pipeline.TIER_HEADINGS and sec != "Bit Flip":
-            body = line[2:].removesuffix(" (auto)")
-            name = body.split(" | ")[0].strip()
-            if name in chosen:
-                moved_in[name] = body
-                continue
-            if sec == WOMM:
-                moved_out.append(body)
-                continue
-        keep.append(line)
-    if set(moved_in) != set(chosen):
-        raise RuntimeError(f"{path.name}: could not find {sorted(set(chosen) - set(moved_in))}")
-
-    def section_end(name: str) -> int:
-        i = keep.index(f"## {name}") + 1
-        while i < len(keep) and not keep[i].startswith("## "):
-            i += 1
-        while keep[i - 1] == "":
-            i -= 1
-        return i
-
-    if f"## {WOMM}" not in keep:
+    """Move the chosen lines into ## Works on my machine and the unchosen old picks to NPE as (auto), each with its
+    note (bankedit carries it). Returns the old picks that left."""
+    bank = BE.Bank(path)
+    if WOMM not in bank.sections:
         raise RuntimeError(f"{path.name}: no ## {WOMM} section")
-    at = section_end(WOMM)
-    keep[at:at] = [f"- {moved_in[n]}" for n in chosen]
-    if moved_out:
-        if "## Null pointer exception" not in keep:
-            j = section_end(WOMM)
-            keep[j:j] = ["", "## Null pointer exception"]
-        at = section_end("Null pointer exception")
-        keep[at:at] = [f"- {b} (auto)" for b in moved_out]
-    BE.write(path, before, "\n".join(keep), owner=True, index=False)  # the owner's re-pick rule: an owner-asked edit
+    moved_in = []
+    for name in chosen:
+        s, e = bank.find(name, "tiers")
+        if s == "Bit Flip":
+            raise RuntimeError(f"{path.name}: {name!r} is the Bit Flip pick")
+        bank.sections[s].remove(e)
+        e.auto = False  # a pick is never auto
+        moved_in.append(e)
+    out = [e for e in bank.sections[WOMM] if e.name not in chosen]
+    bank.sections[WOMM] = moved_in
+    for e in out:
+        e.auto = True
+        bank.sections.setdefault("Null pointer exception", []).append(e)
+    BE.write(path, bank.text, bank.render(), owner=True, index=False)  # the owner's re-pick rule: an owner-asked edit
+    return [e.name for e in out]
     return [b.split(" | ")[0] for b in moved_out]
 
 

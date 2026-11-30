@@ -96,10 +96,12 @@ class LLMError(RuntimeError):
     """An LLM call failed or kept returning output that does not validate."""
 
 
-def run_group(cmd: list[str], *, stdin: str | None = None, cwd: pathlib.Path = REPO, timeout: int = TIMEOUT) -> subprocess.CompletedProcess:
-    """subprocess.run in its own process group, so a timeout, Ctrl-C or SIGTERM kills the whole tree (agy spawns helpers)."""
+def run_group(cmd: list[str], *, stdin: str | None = None, cwd: pathlib.Path = REPO, timeout: int = TIMEOUT,
+              env: dict[str, str] | None = None) -> subprocess.CompletedProcess:
+    """subprocess.run in its own process group, so a timeout, Ctrl-C or SIGTERM kills the whole tree (agy spawns helpers).
+    `env`: the child's environment (pipeline.sh passes bankedit.child_env(), which hands over a held bank lock)."""
     p = subprocess.Popen(cmd, cwd=cwd, stdin=subprocess.PIPE if stdin is not None else subprocess.DEVNULL,
-                         stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)
+                         stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True, env=env)
     try:
         out, err = p.communicate(stdin, timeout=timeout)
     except BaseException as e:  # TimeoutExpired, KeyboardInterrupt, SystemExit from the SIGTERM handler

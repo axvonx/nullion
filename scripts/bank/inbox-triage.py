@@ -36,7 +36,6 @@ CHUNK = 40
 SAMPLE = 10
 REJECTED = REPO / "design" / "inbox-rejected"
 NAME_STAGES = ["aliases", "links", "search"]
-OWNER_TIERS = {"Bit Flip", "Works on my machine"}  # the owner's picks: no script appends to them
 
 
 class TriageError(Exception):
@@ -58,10 +57,11 @@ def inbox(path: pathlib.Path) -> list[dict]:
 
 
 def alias_targets(text: str) -> dict[str, str]:
-    """Normalized name -> the answer (first name) of every tier line an alias may be appended to: never the owner's
-    picks. By name, not line number: an edit between judging and writing cannot redirect it."""
+    """Normalized name -> the answer (first name) of every tier line an alias may be appended to (the owner's picks
+    too: a spelling does not change the pick). By name, not line number: an edit between judging and writing cannot
+    redirect it."""
     bank = BE.Bank(pathlib.Path("bank.md"), text)
-    return {misses.norm(n): e.name for s, e in bank.tiered() if s not in OWNER_TIERS for n in e.names}
+    return {misses.norm(n): e.name for _, e in bank.tiered() for n in e.names}
 
 
 def spread(pool: list[dict]) -> list[dict]:
@@ -183,14 +183,21 @@ def triage(cid: str, dry: bool) -> str:
         head = rf.read_text() if rf.exists() else (f"# Rejected from the {cid} Inbox\n\nLines inbox-triage.py judged not answers "
                                                   f"(Sonnet). Move one back to the bank's Inbox to rescue it.\n")
         stamp = f"{datetime.now(timezone.utc):%Y-%m-%d}"
-        rf.write_text(head.rstrip("\n") + "\n\n" + f"## {stamp}\n\n"
-                      + "\n".join(f"{r['line']} — {verdicts[r['i']]['why']}" for r in by["reject"]) + "\n")
+        fresh = [r for r in by["reject"] if f"{r['line']} — " not in head]  # a rerun after a failed edit: not twice
+        if fresh:
+            rf.write_text(head.rstrip("\n") + "\n\n" + f"## {stamp}\n\n"
+                          + "\n".join(f"{r['line']} — {verdicts[r['i']]['why']}" for r in fresh) + "\n")
 
     clashed: list[dict] = []
     aliased: list[str] = []
 
     def apply(bank):
-        """On the bank as it is now (bankedit refuses the write if it changed again before writing)."""
+        """On the bank as it is now (bankedit refuses the write if it changed again before writing). Every judged
+        Inbox line must still read exactly as it was judged: a hand edit during the calls stops the category."""
+        for r in [*acc, *by["alias"], *by["reject"]]:
+            _, e = bank.find(r["names"][0], "Inbox")
+            if e.line("Inbox") != r["line"]:
+                raise TriageError(f"{cid}: Inbox line changed during triage ({r['line']!r} -> {e.line('Inbox')!r}): rerun")
         taken = {misses.norm(n) for _, e in bank.tiered() for n in e.names}  # the game's looser key, as in play
         for r in acc:
             if {misses.norm(n) for n in r["names"]} & taken:

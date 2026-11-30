@@ -5,8 +5,9 @@ Every script that rewrites a bank file goes through `write()`, which, under the 
   2. checks the owner's invariants against the file as it was:
      - a confirmed line (a tier line without " (auto)") is never moved, deleted or edited, except by appending
        aliases to it;
-     - the Bit Flip and Works on my machine sections are not touched (`owner=True` lifts both rules for edits the
-       owner asked for: repinning, re-picking Works on my machine);
+     - nothing joins or leaves the Bit Flip and Works on my machine sections (the picks are confirmed lines: they
+       too may only gain aliases); `owner=True`, for an edit the owner asked for (repinning, re-picking Works on my
+       machine, a fresh draft's fill), lets lines move into or out of those sections and nothing more;
      - no name or alias appears twice in the category (case-insensitive, tiers and Inbox: the game's loader rule);
      - only tier sections and the Inbox, in tier order;
   3. writes the file, then keeps the per-answer files in step: a tiered answer that is gone leaves bank/links and
@@ -41,6 +42,8 @@ SUGGEST = {"Off-by-one": "off-by-one", "Null pointer exception": "npe", "Memory 
            "Race condition": "race", "Heisenbug": "heisenbug"}  # the tiers a script may suggest or fill
 HEADING = {v: k for k, v in SUGGEST.items()}
 AUTO = re.compile(r"\s+\(auto\)$")
+COMMENT = re.compile(r"^\s*<!--.*-->\s*$")  # skipped by the loader (src/data/bank-format.ts)
+NOTE = re.compile(r"^\s+note: ")
 SUGGESTED = re.compile(r"^(.*?)\s+\(suggested: ([a-z-]+)\)$")
 
 
@@ -79,8 +82,13 @@ class Bank:
         self.sections: dict[str, list[Entry]] = {}
         self.renames: dict[str, str] = {}  # old tiered name -> new, for write()
         self.placeholders: set[str] = set()  # sections that were empty as read (a draft's ## Works on my machine): kept
-        sec = None
+        self.leads: dict[str, list[str]] = {}  # comment lines between a section heading and its first entry
+        sec, prev = None, ""
         for l in self.text.split("\n"):
+            if sec is not None and COMMENT.match(l):  # the loader skips them; they stay with what they follow
+                (self.sections[sec][-1].notes if self.sections[sec] else self.leads.setdefault(sec, [])).append(l)
+                prev = l
+                continue
             if l.startswith("## "):
                 sec = l[3:].strip()
                 if sec not in TIERS and sec != "Inbox":
@@ -99,12 +107,14 @@ class Bank:
                 else:
                     auto = bool(AUTO.search(body))
                     self.sections[sec].append(Entry(split(AUTO.sub("", body)), auto=auto))
-            elif l.startswith("  ") and l.strip():
-                if not self.sections[sec]:
-                    raise BankEditError(f"{path.name}: an indented line before any entry in {sec!r}: {l!r}")
-                self.sections[sec][-1].notes.append(l)
+            elif NOTE.match(l):  # the loader's rule: one note, directly under a tiered answer
+                last = self.sections[sec][-1] if self.sections[sec] else None
+                if sec == "Inbox" or last is None or not prev.startswith("- ") or any(NOTE.match(x) for x in last.notes):
+                    raise BankEditError(f"{path.name}: a note must sit directly under a tiered answer, once: {l!r}")
+                last.notes.append(l)
             elif l.strip():
                 raise BankEditError(f"{path.name}: unexpected line in {sec!r}: {l!r}")
+            prev = l
         self.placeholders = {s for s, lst in self.sections.items() if not lst}
 
     # ---------------------------------------------------------------- lookups
@@ -138,8 +148,10 @@ class Bank:
         s, e = self.find(name, "tiers")
         if not e.auto or s in OWNER:
             raise BankEditError(f"{self.path.name}: {name!r} is a confirmed or owner line; only (auto) lines move")
+        if any(NOTE.match(x) for x in e.notes):  # the Inbox holds no notes: dropping one would lose it unseen
+            raise BankEditError(f"{self.path.name}: {name!r} has a note; move it to the Inbox by hand")
         self.sections[s].remove(e)
-        self.sections.setdefault("Inbox", []).append(Entry(e.names, suggested=SUGGEST[s]))
+        self.sections.setdefault("Inbox", []).append(Entry(e.names, suggested=SUGGEST[s], notes=e.notes))
         return s
 
     def promote(self, name: str, tier: str | None = None) -> None:
@@ -169,11 +181,10 @@ class Bank:
             self.renames[old] = new
 
     def add_aliases(self, name: str, aliases: list[str]) -> list[str]:
-        """Append aliases to a tier line (confirmed lines too: the one edit allowed on them; never an owner line).
-        Aliases any entry already holds are skipped. Returns the ones added."""
-        s, e = self.find(name, "tiers")
-        if s in OWNER:
-            raise BankEditError(f"{self.path.name}: {name!r} is the owner's pick; scripts do not add to it")
+        """Append aliases to a tier line: the one edit allowed on a confirmed line, the owner's picks included (a
+        spelling players type does not change the pick). Aliases any entry already holds are skipped. Returns the
+        ones added."""
+        _, e = self.find(name, "tiers")
         taken, new = self.keys(), []
         for a in aliases:
             if a.strip() and norm(a) not in taken:
@@ -225,7 +236,7 @@ class Bank:
             lst = self.sections.get(s)
             if lst is None or (not lst and s not in self.placeholders):
                 continue  # a section the edits emptied is dropped (absent tiers are fine); one empty as read stays
-            out += ["", f"## {s}"]
+            out += ["", f"## {s}", *self.leads.get(s, [])]
             for e in lst:
                 out.append(e.line(s))
                 out += e.notes
@@ -243,28 +254,42 @@ def split(body: str) -> list[str]:
 
 
 def check(before: str, after: str, path: pathlib.Path, owner: bool = False) -> None:
-    """The invariants write() enforces (raises BankEditError). Exposed for tests and dry runs."""
+    """The invariants write() enforces (raises BankEditError). Exposed for tests and dry runs.
+
+    Every confirmed line (tier line without " (auto)"; the owner's picks are confirmed lines) keeps its names, in
+    order, and its notes; it may only gain aliases. It stays in its section and stays confirmed, and nothing joins or
+    leaves the Bit Flip and Works on my machine sections, unless `owner=True` (an owner-asked edit: the repin, the
+    Works on my machine re-pick, a fresh draft's fill), which lets lines move INTO or OUT OF those two sections and
+    nothing more: a confirmed line elsewhere is still held to the rule."""
     b, a = Bank(path, before), Bank(path, after)
     if [l for l in b.head if l.strip()] != [l for l in a.head if l.strip()]:
         raise BankEditError(f"{path.name}: the title, id line or accepts changed")
-    order = [s for s in a.sections]
+    order = list(a.sections)
     if order != sorted(order, key=lambda s: TIERS.index(s) if s in TIERS else len(TIERS)):
         raise BankEditError(f"{path.name}: sections out of order: {order}")
+    after_by_name = {e.name: (s, e) for s, e in a.tiered()}
+    for s, e in b.tiered():
+        if e.auto:
+            continue
+        got = after_by_name.get(e.name)
+        if got is None:
+            raise BankEditError(f"{path.name}: confirmed line {e.name!r} ({s}) is gone: scripts never move or delete one")
+        s2, e2 = got
+        if e2.names[:len(e.names)] != e.names or e2.notes != e.notes:
+            raise BankEditError(f"{path.name}: confirmed line {e.name!r} changed beyond appended aliases "
+                                f"({e.names} -> {e2.names}; notes {e.notes} -> {e2.notes})")
+        if (s2 != s or e2.auto) and not (owner and (s in OWNER or s2 in OWNER)):
+            raise BankEditError(f"{path.name}: confirmed line {e.name!r} moved {s} -> {s2}{' (auto)' if e2.auto else ''}: "
+                                f"only an owner-asked edit moves a line into or out of the picks")
     if not owner:
         for s in OWNER:
-            if [(e.names, e.notes) for e in b.sections.get(s, [])] != [(e.names, e.notes) for e in a.sections.get(s, [])]:
-                raise BankEditError(f"{path.name}: the owner's {s} section changed (pass owner=True for an owner-asked edit)")
-        after_by_name = {e.name: (s, e) for s, e in a.tiered()}
-        for s, e in b.tiered():
-            if e.auto:
-                continue
-            got = after_by_name.get(e.name)
-            if got is None:
-                raise BankEditError(f"{path.name}: confirmed line {e.name!r} ({s}) is gone: scripts never move or delete one")
-            s2, e2 = got
-            if s2 != s or e2.auto or e2.names[:len(e.names)] != e.names or e2.notes != e.notes:
-                raise BankEditError(f"{path.name}: confirmed line {e.name!r} changed beyond appended aliases "
-                                    f"({s} {e.names} -> {s2} {e2.names}{' (auto)' if e2.auto else ''})")
+            if [e.name for e in b.sections.get(s, [])] != [e.name for e in a.sections.get(s, [])]:
+                raise BankEditError(f"{path.name}: the owner's {s} picks changed (an owner-asked edit passes owner=True)")
+    for s in OWNER:
+        if any(e.auto for e in a.sections.get(s, [])):
+            raise BankEditError(f"{path.name}: {s} is picked by a person: no (auto) line there")
+    if re.search(r"·\s*status:\s*approved\b", "\n".join(a.head)) and len(a.sections.get("Bit Flip", [])) != 1:
+        raise BankEditError(f"{path.name}: an approved category needs exactly one Bit Flip answer")
     seen: dict[str, str] = {}
     for s, lst in a.sections.items():
         for e in lst:
@@ -287,41 +312,55 @@ def _dump(path: pathlib.Path, obj, like: str) -> None:
 
 
 def reindex() -> None:
-    """npm run bank:index (bank/index.md is the game's manifest); its output is the error when it fails."""
-    r = subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, capture_output=True, text=True)
-    if r.returncode:
-        raise BankEditError(f"npm run bank:index failed:\n{(r.stdout + r.stderr)[-3000:]}")
+    """npm run bank:index (bank/index.md is the game's manifest), under the bank lock (it reads every bank file);
+    its output is the error when it fails."""
+    def run():
+        r = subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, capture_output=True, text=True)
+        if r.returncode:
+            raise BankEditError(f"npm run bank:index failed:\n{(r.stdout + r.stderr)[-3000:]}")
+    if getattr(_held, "on", False):
+        run()
+    else:
+        with bank_lock():
+            run()
 
 
-HOLDER = "NULLION_BANK_LOCK_PID"  # set while a process holds the bank lock; its child processes inherit it
+HOLDER = "NULLION_BANK_LOCK_PID"  # in a child's environment only: "my parent holds the bank lock for me"
+
+
+def child_env() -> dict[str, str]:
+    """The environment for a subprocess this thread starts (pipeline.sh passes it): it carries the lock to the child
+    only when THIS thread holds it, so another thread's child never skips the lock."""
+    env = dict(os.environ)
+    env.pop(HOLDER, None)
+    if getattr(_held, "on", False):
+        env[HOLDER] = str(os.getpid())
+    return env
 
 
 @contextlib.contextmanager
 def bank_lock():
     """The bank lock (pipeline.global_lock("bank") is this). flock belongs to an open file, so a script a stage runs
-    while holding the lock would wait on its own parent forever: a process whose inherited HOLDER is another (its
-    ancestor's) pid runs under that lock instead of taking it. Threads share their process's pid, so another thread
-    still waits for the lock, as it must. In one thread, nesting is a bug (it would deadlock): it raises instead."""
-    holder = os.environ.get(HOLDER)
-    if holder and holder != str(os.getpid()):
-        yield  # an ancestor process holds it for us
-        return
+    while holding the lock would wait on its own parent forever: a process whose parent passed it the lock (HOLDER ==
+    its parent's pid, set by child_env) runs under it instead of taking it. It is tracked per thread: another thread
+    of the holder waits, as it must. Nesting it in one thread is a bug (it would deadlock): it raises."""
     if getattr(_held, "on", False):
         raise BankEditError("the bank lock is already held by this thread: an edit inside a locked block would deadlock")
-    RUNS.mkdir(parents=True, exist_ok=True)
-    with open(RUNS / ".bank.lock", "w") as f:
-        fcntl.flock(f, fcntl.LOCK_EX)
-        prev = os.environ.get(HOLDER)
-        os.environ[HOLDER] = str(os.getpid())
+    if os.environ.get(HOLDER) == str(os.getppid()):  # our parent holds it for us
         _held.on = True
         try:
             yield
         finally:
             _held.on = False
-            if prev is None:
-                os.environ.pop(HOLDER, None)
-            else:
-                os.environ[HOLDER] = prev
+        return
+    RUNS.mkdir(parents=True, exist_ok=True)
+    with open(RUNS / ".bank.lock", "w") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        _held.on = True
+        try:
+            yield
+        finally:
+            _held.on = False
             fcntl.flock(f, fcntl.LOCK_UN)
 
 
@@ -331,8 +370,8 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
     text the edit was made from (a different file on disk is a stale edit). Returns the tiered answers new to the
     file: they need the names stages. `held`: the caller already holds the bank lock in this thread (checked)."""
     renames = renames or {}
-    if held and not getattr(_held, "on", False) and not os.environ.get(HOLDER):
-        raise BankEditError("write(held=True) without the bank lock held")
+    if held and not getattr(_held, "on", False):
+        raise BankEditError("write(held=True) but this thread does not hold the bank lock")
     with (contextlib.nullcontext() if held else bank_lock()):
         if path.read_text() != before:
             raise BankEditError(f"{path.name}: the file changed since it was read: redo the edit on the new file")
