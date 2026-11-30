@@ -3,7 +3,7 @@
 STATUSLINE_COLS = the columns it may use). Reads scripts/bank/runs/<id>/state.json (204 files in ~40 ms).
 
 Line 1  the builds, running first, then the rest of the last hour, "+N" when they do not fit. Each is its short name
-        drawn as a progress bar (a green background fills it from the left; the name stays readable throughout),
+        drawn as a progress bar (its letters turn bold green and underlined from the left; the rest stays grey),
         then the current stage in 4 letters coloured by its state, a status icon and that stage's elapsed time.
         Progress is EXPECTED TIME, not stage count: each stage weighs its median duration over every finished
         build (aliases ~160 s, compare ~0 s), so the fill moves steadily instead of stalling and jumping.
@@ -51,8 +51,8 @@ MAXLEN = 12
 RECENT, SHOWN, STALE = 12 * 3600, 3600, 30 * 60
 I_BANK, I_RUN, I_GATE, I_FAIL, I_OK, I_STALE, I_AGE = "\U000f01bc", "", "", "", "", "", ""
 RST = "\033[0m"
-FILL = "\033[48;5;28;38;5;231m"  # green background, bright white text: the done part of the name
-EMPTY = "\033[38;5;250m"         # the part still to go: plain light grey text, no background
+FILL = "\033[1;4;32m"   # the done part of the name: bold green, underlined (no backgrounds: they render oddly)
+EMPTY = "\033[38;5;245m"  # the part still to go: plain grey
 STATE = {"running": ("1;33", I_RUN), "gate": ("33", I_GATE), "failed": ("31", I_FAIL), "stale": ("90", I_STALE),
          "built": ("32", I_OK), "partial": ("90", I_STALE)}
 ANSI = re.compile(r"\033\[[0-9;]*m")
