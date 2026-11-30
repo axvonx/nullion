@@ -4,9 +4,9 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - quicksort | quick sort
-- merge sort | mergesort
+- merge sort | mergesort | In-place merge sort
 - bubble sort
-- insertion sort
+- insertion sort | Binary insertion sort
 - selection sort | straight selection sort
 
 ## Works on my machine
@@ -16,7 +16,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Null pointer exception
 - heapsort | heap sort
-- radix sort
+- radix sort | LSD radix sort | MSD radix sort
 - counting sort | count sort
 
 ## Memory leak
@@ -33,6 +33,9 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - cycle sort (auto)
 - Powersort (auto)
 - pancake sorting | Pancake sort (auto)
+- Fluxsort (auto)
+- Crumsort (auto)
+- Weak-heap sort (auto)
 
 ## Heisenbug
 - pdqsort | pattern-defeating quicksort
@@ -82,12 +85,3 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Cartesian tree sort (suggested: race)
-- Weak-heap sort (suggested: race)
-- In-place merge sort (suggested: leak)
-- Fluxsort (suggested: race)
-- Crumsort (suggested: race)
-- LSD radix sort (suggested: npe)
-- MSD radix sort (suggested: npe)
-- Binary insertion sort (suggested: leak)
-- std::sort | C++ sort (suggested: npe)
-- External sorting (suggested: leak)

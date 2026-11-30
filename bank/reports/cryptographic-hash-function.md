@@ -50,3 +50,14 @@ In the bank file but not scored: ascon-hash, blake, blake2b, blake2s, blake3, bl
 - **Null pointer exception** (1): Secure Hash Algorithms
 - **Race condition** (6): HAS-160, Kupyna, LANE, SIMD, RIPEMD-256, Spectral Hash
 - **Heisenbug** (11): MASH-1, HAS-V, Quark, SMASH, SANDstorm hash, Very smooth hash, VEST, NaSHA, UUHash, Fast syndrome-based hash, Elliptic curve only hash
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): ECOH, FSB, MASH-2, VSH, SHA3-224, SHA3-384.
+- Folded into an existing answer as an alias (18): HAVAL-3-128 -> HAVAL, HAVAL-3-160 -> HAVAL, HAVAL-3-192 -> HAVAL, HAVAL-3-224 -> HAVAL, HAVAL-3-256 -> HAVAL, HAVAL-4-128 -> HAVAL, HAVAL-4-160 -> HAVAL, HAVAL-4-192 -> HAVAL, HAVAL-4-224 -> HAVAL, HAVAL-4-256 -> HAVAL, HAVAL-5-128 -> HAVAL, HAVAL-5-160 -> HAVAL, HAVAL-5-192 -> HAVAL, HAVAL-5-224 -> HAVAL, HAVAL-5-256 -> HAVAL, Tiger-192 -> Tiger, Tiger-160 -> Tiger, Tiger-128 -> Tiger.
+- Rejected to design/inbox-rejected/cryptographic-hash-function.md: 6.
+- Left for you in the Inbox: 1.

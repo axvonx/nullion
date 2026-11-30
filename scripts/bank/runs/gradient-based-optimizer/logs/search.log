@@ -27,3 +27,10 @@ note: map-projection.json belongs to a retired or missing category
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py gradient-based-optimizer  [0s, exit 0]
 gradient-based-optimizer: Keras 22/67, PyTorch 22/67, Optax 14/67
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py gradient-based-optimizer  [0s, exit 0]
+gradient-based-optimizer: 69 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py gradient-based-optimizer  [0s, exit 0]
+gradient-based-optimizer: Keras 23/69, PyTorch 23/69, Optax 15/69
+

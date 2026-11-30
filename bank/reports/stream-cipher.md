@@ -52,3 +52,14 @@ In the bank file but not scored: a5/1, a5/2, achterbahn, alternating step genera
 - **Null pointer exception** (1): Grain 128a
 - **Race condition** (2): FISH, ABC
 - **Heisenbug** (17): NLS, ORYX, Pike, QUAD, VEST, Hermes8, SFINKS, Mir-1, Frogbit, LILI-128, MULTI-S01, Polar Bear, SSS, Solitaire, TSC-3, Schlüsselgerät 41, TRBDK3 YAEA
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Moustique, Edon80, MOSQUITO, Pomaranch, Fubuki, Py6, Pypy.
+- Folded into an existing answer as an alias (32): RC4+ -> RC4, Achterbahn v1 -> Achterbahn, Achterbahn-80 -> Achterbahn, Achterbahn-128 -> Achterbahn, ChaCha6 -> ChaCha20, ChaCha7 -> ChaCha20, ChaCha10 -> ChaCha20, CryptMT v1 -> CryptMT, CryptMT v2 -> CryptMT, CryptMT v3 -> CryptMT, DECIM v1 -> DECIM, DECIM v2 -> DECIM, DECIM-128 -> DECIM, F-FCSR-8 -> F-FCSR, F-FCSR-H -> F-FCSR, F-FCSR-16 -> F-FCSR, Grain v0 -> Grain, Hermes8-128 -> Hermes8, Hermes8F -> Hermes8, Hermes8F-128 -> Hermes8, MICKEY v1 -> MICKEY, MICKEY-128 v1 -> MICKEY, MICKEY v2 -> MICKEY, MICKEY-128 v2 -> MICKEY, Pomaranch v2 -> Pomaranch, Pomaranch v3 -> Pomaranch, Salsa20/5 -> Salsa20, Salsa20/6 -> Salsa20, Salsa20/7 -> Salsa20, Salsa20/8 -> Salsa20, Salsa20/12 -> Salsa20, Salsa20/20 -> Salsa20.
+- Rejected to design/inbox-rejected/stream-cipher.md: 0.
+- Left for you in the Inbox: 1.

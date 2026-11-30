@@ -40,11 +40,17 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - SGML (auto)
 - WDDX (auto)
 - IDoc (auto)
+- BER (auto)
 
 ## Race condition
 - Fast Infoset (auto)
 - Turtle (auto)
 - Recutils (auto)
+- Netstrings (auto)
+- OPC UA Binary (auto)
+- DER (auto)
+- XER (auto)
+- JER (auto)
 
 ## Heisenbug
 - Bencode | BitTorrent bencode (auto)
@@ -66,22 +72,16 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - Action Message Format | AMF (auto)
 - PER (auto)
 - Common Data Representation (auto)
+- OER (auto)
+- GSER (auto)
 
 ## Bit Flip
 - Ion | Amazon Ion
   note: Amazon's typed superset of JSON, with interchangeable text and binary forms.
 
 ## Inbox
-- OER (suggested: heisenbug)
 - Apache Arrow (suggested: leak)
 - D-Bus | D-Bus Message Protocol (suggested: race)
-- Netstrings (suggested: race)
-- OPC UA Binary (suggested: race)
 - XML-RPC (suggested: leak)
-- BER (suggested: leak)
-- DER (suggested: race)
-- XER (suggested: race)
-- JER (suggested: race)
-- GSER (suggested: heisenbug)
 - HL7 | Health Level 7 (suggested: leak)
 - FHIR | Fast Healthcare Interoperability Resources (suggested: leak)

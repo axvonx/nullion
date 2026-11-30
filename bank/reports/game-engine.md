@@ -123,3 +123,14 @@ In the bank file but not scored: adventure game studio, agi, agos, amazon lumber
 - **Memory leak** (22): Gold Box, GoldSrc, M.U.G.E.N, RenderWare, Crystal Tools, IW Engine, PhyreEngine, Unigine, Buildbox, Fox Engine, Luminous Engine, RE Engine, Build engine, Quake II engine, GDevelop, jMonkeyEngine, Luanti, S&box, EGO, Wolfenstein 3D engine, Jade, SAGE
 - **Race condition** (20): 3D GameStudio, Dark Engine, Jedi Engine, LithTech, NScripter, C4 Engine, GameSalad, MT Framework, Stencyl, UbiArt Framework, Crystal Space, Blender Game Engine, Solar2D, Chrome Engine, Dagor Engine, Divinity Engine, DX Studio, Messiah Engine, Essence Engine, StepMania
 - **Heisenbug** (42): Virtual Theatre, Flare3D, HeroEngine, Leadwerks, Vision Engine, Pixel Game Maker MV, Stratagus, Bork3D Game Engine, dim3, Thousand Parsec, Delta3D, ORX, Aleph One, Blend4Web, CraftStudio, Vengeance Engine, Vicious Engine, Filmation, Ignite, Pie in the Sky, Katana Engine, Odyssey Engine, Iron Engine, Enigma Engine, Genie Engine, Kinetica, Plasma, Enforce, Cobra, Shark 3D, Silent Storm engine, Panta Rhei, Visual Pinball, Turbulenz, LayaBox, OHRRPGCE, Sherlock engine, Sword2 engine, DimensioneX Multiplayer Engine, Qfusion, Xconq, Visual3D Game Engine
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Virtools, Marmalade, 4A Engine, Felgo, Forgelight, Irrlicht Engine, Dæmon Engine, Horde3D, Moai, AppGameKit, Aurora Engine, Babylon.js, Cube Engine, Cube 2 Engine, Platinum Arts Sandbox, Mugen, Glacier, LURE engine.
+- Folded into an existing answer as an alias (1): id Tech 2 -> id Tech.
+- Rejected to design/inbox-rejected/game-engine.md: 20.
+- Left for you in the Inbox: 2.

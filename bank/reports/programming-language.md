@@ -158,3 +158,14 @@ Bit Flip:
 - **Memory leak** (9): T, F, E, S, J, K, NXT-G, PowerBuilder, Q
 - **Race condition** (6): Bend, COMPASS, Ezhil, Mortran, Promela, S-Lang
 - **Heisenbug** (7): A-0 System, C*, Euler, CMS EXEC, FFP, Ratfiv, Visual DataFlex
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (23): M (MUMPS), Pig Latin, BlooP, CFEngine, ColdFusion, DinkC, Easy PL/I, Easytrieve Plus, @Formula, GOTRAN, Groovy, IBM Basic Assembly Language, J++, JScript .NET, Kodu, Power Query M, MHEG-5, NSIS, POV-Ray SDL, Pure Data, QtScript, Serpent, Tensilica Instruction Extension.
+- Folded into an existing answer as an alias (3): Jython -> Python, TopSpeed Modula-2 -> Modula-2, Visual LISP -> AutoLISP.
+- Rejected to design/inbox-rejected/programming-language.md: 0.
+- Left for you in the Inbox: 21.

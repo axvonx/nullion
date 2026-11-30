@@ -1,0 +1,33 @@
+--- sonnet call, 15s, exit 0, prompt 8304 chars, stdout 2201 chars
+ a named license identifier"},{"n":13,"v":"alias","of":"Affero General Public License v1.0 only","why":"or-later is the same license as AGPL-1.0"},{"n":14,"v":"alias","of":"AGPL-3.0","why":"Full name and -only form of AGPL-3.0"},{"n":15,"v":"alias","of":"AGPL-3.0","why":"or-later form of AGPL-3.0"},{"n":16,"v":"accept","why":"SPDX AMDPLPA"},{"n":17,"v":"accept","why":"SPDX AML-glslang"},{"n":18,"v":"accept","why":"SPDX AMPAS"},{"n":19,"v":"accept","why":"SPDX ANTLR-PD-fallback"},{"n":20,"v":"accept","why":"SPDX Apache-1.0"},{"n":21,"v":"accept","why":"SPDX APL-1.0"},{"n":22,"v":"accept","why":"SPDX APSL-1.0"},{"n":23,"v":"accept","why":"SPDX APSL-1.1"},{"n":24,"v":"accept","why":"SPDX APSL-1.2"},{"n":25,"v":"accept","why":"SPDX APSL-2.0"},{"n":26,"v":"accept","why":"SPDX Artistic-1.0"},{"n":27,"v":"unsure","why":"Clause variant of Artistic-1.0; owner should decide if separate"},{"n":28,"v":"accept","why":"SPDX Aspell-ru"},{"n":29,"v":"accept","why":"SPDX ASWF-Digital-Assets-1.0"},{"n":30,"v":"accept","why":"SPDX ASWF-Digital-Assets-1.1"},{"n":31,"v":"accept","why":"SPDX Baekmuk"},{"n":32,"v":"accept","why":"SPDX Bahyph"},{"n":33,"v":"accept","why":"SPDX Barr"},{"n":34,"v":"accept","why":"SPDX bcrypt-Solar-Designer"},{"n":35,"v":"accept","why":"SPDX Beerware, named in scope"},{"n":36,"v":"accept","why":"SPDX Bitstream-Charter"},{"n":37,"v":"accept","why":"SPDX Bitstream-Vera"},{"n":38,"v":"accept","why":"SPDX BitTorrent-1.0"},{"n":39,"v":"accept","why":"SPDX BitTorrent-1.1"}]}
+stderr: usage: 4309 in, 2443 out
+--- sonnet call, 11s, exit 0, prompt 8500 chars, stdout 2968 chars
+ersion; family handling unclear"},
+{"n":20,"v":"unsure","why":"Jurisdiction-specific CC port; not a software license"},
+{"n":21,"v":"unsure","why":"CC-BY-3.0 version; family handling unclear"},
+{"n":22,"v":"unsure","why":"Jurisdiction-specific CC port; not a software license"},
+{"n":23,"v":"unsure","why":"Jurisdiction-specific CC port; not a software license"},
+{"n":24,"v":"unsure","why":"Jurisdiction-specific CC port; not a software license"},
+{"n":25,"v":"unsure","why":"CC IGO port; not a software license"},
+{"n":26,"v":"unsure","why":"Jurisdiction-specific CC port; not a software license"},
+{"n":27,"v":"unsure","why":"Jurisdiction-specific CC port; not a software license"},
+{"n":28,"v":"unsure","why":"CC-BY-4.0 well known; not software-specific, owner decide CC family"},
+{"n":29,"v":"unsure","why":"Jurisdiction-specific CC port; not a software license"},
+{"n":30,"v":"unsure","why":"CC IGO port; not a software license"},
+{"n":31,"v":"unsure","why":"Obscure CC SA 1.0; not a software license"},
+{"n":32,"v":"alias","of":"CC0-1.0","why":"Full name of CC0-1.0"},
+{"n":33,"v":"accept","why":"SPDX CDDL-1.0 full name"},
+{"n":34,"v":"accept","why":"SPDX CDDL-1.1, distinct license version"},
+{"n":35,"v":"accept","why":"SPDX CDLA-Permissive-1.0"},
+{"n":36,"v":"accept","why":"SPDX CDLA-Permissive-2.0"},
+{"n":37,"v":"accept","why":"SPDX CDLA-Sharing-1.0"},
+{"n":38,"v":"accept","why":"SPDX CECILL-1.0 standalone license"},
+{"n":39,"v":"accept","why":"SPDX CECILL-1.1 standalone license"}
+]}
+stderr: usage: 12464 in, 1567 out
+--- sonnet call, 10s, exit 0, prompt 6652 chars, stdout 1382 chars
+{"verdicts":[{"n":0,"v":"accept","why":"SPDX CECILL-2.0, a standalone license"},{"n":1,"v":"accept","why":"SPDX CECILL-2.1, a separate license version"},{"n":2,"v":"accept","why":"SPDX CECILL-B"},{"n":3,"v":"accept","why":"SPDX CECILL-C"},{"n":4,"v":"accept","why":"SPDX CERN-OHL-1.1"},{"n":5,"v":"accept","why":"SPDX CERN-OHL-1.2"},{"n":6,"v":"unsure","why":"SPDX lists only the -S/-W/-P variants of v2, not a generic Version 2"},{"n":7,"v":"accept","why":"SPDX CFITSIO"},{"n":8,"v":"accept","why":"SPDX check-cvs"},{"n":9,"v":"accept","why":"SPDX CMU-Mach"},{"n":10,"v":"accept","why":"SPDX CNRI-Jython"},{"n":11,"v":"accept","why":"SPDX CNRI-Python"},{"n":12,"v":"accept","why":"SPDX COIL-1.0"},{"n":13,"v":"accept","why":"SPDX Community-Spec-1.0"},{"n":14,"v":"accept","why":"SPDX Condor-1.1"},{"n":15,"v":"accept","why":"SPDX Cornell-Lossless-JPEG"},{"n":16,"v":"accept","why":"SPDX CPAL-1.0"},{"n":17,"v":"accept","why":"SPDX CPL-1.0"},{"n":18,"v":"accept","why":"SPDX CPOL-1.02"},{"n":19,"v":"accept","why":"SPDX Crossword, listed in scope examples"},{"n":20,"v":"accept","why":"SPDX CrystalStacker"},{"n":21,"v":"accept","why":"SPDX CUA-OPL-1.0"},{"n":22,"v":"accept","why":"SPDX D-FSL-1.0"},{"n":23,"v":"accept","why":"SPDX DEC-3-Clause"},{"n":24,"v":"accept","why":"SPDX diffmark"},{"n":25,"v":"accept","why":"SPDX DOC"},{"n":26,"v":"accept","why":"SPDX DocBook-Schema"}]}
+stderr: usage: 3740 in, 1509 out
+--- haiku call, 15s, exit 0, prompt 7216 chars, stdout 2271 chars
+tion license with its own SPDX ID. Specialist-level, so race fits."}, "BitTorrent Open Source License v1.1": {"member": true, "tier_ok": true, "why": "Kept from memory, no source line. Real standalone license (SPDX BitTorrent-1.1). Specialist-level, so race fits."}, "Cryptographic Autonomy License 1.0": {"member": true, "tier_ok": false, "why": "Kept from memory, no source line. Real standalone license (SPDX CAL-1.0). Known to licensing specialists, not deep internals, so heisenbug is too deep; race fits better."}, "CeCILL Free Software License Agreement v1.1": {"member": true, "tier_ok": false, "why": "Kept from memory, no source line. Real license (SPDX CECILL-1.1). Each version is its own SPDX license, like GPL-2.0 and GPL-3.0, so not a variant of CECILL-2.1. Specialist-level, so race fits better than heisenbug."}, "CMU Mach License": {"member": true, "tier_ok": true, "why": "Kept from memory, no source line. Real published license used by Mach, corresponding to SPDX MIT-CMU. Specialist-level, so race fits."}, "Common Public License 1.0": {"member": true, "tier_ok": false, "why": "Wikipedia article 'Common Public License' is evidence it exists (SPDX CPL-1.0). Null-pointer tier implies many people know it, which overstates a niche license; race or leak fits better."}, "DocBook Schema License": {"member": true, "tier_ok": true, "why": "Kept from memory, no source line. Believed to be an SPDX-listed DocBook license (DocBook-Schema). Very obscure, so heisenbug is plausible."}}
+stderr: usage: 3994 in, 3307 out

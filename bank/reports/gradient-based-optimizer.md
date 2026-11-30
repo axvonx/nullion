@@ -107,3 +107,14 @@ Bit Flip:
 
 - **Null pointer exception** (1): Sharpness-Aware Minimization
 - **Heisenbug** (9): AdEMAMix, ADOPT, Barzilai–Borwein method, COCOB, DoG, GaLore, MoMo, ACProp, Landweber iteration
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Signum, SM3.
+- Folded into an existing answer as an alias (2): Polyak SGD -> SGD, D-Adaptation AdamW -> D-Adaptation.
+- Rejected to design/inbox-rejected/gradient-based-optimizer.md: 0.
+- Left for you in the Inbox: 3.

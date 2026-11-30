@@ -43,3 +43,14 @@ In the bank file but not scored: 9p, adfs, advfs, affs, afs, amiga old file syst
 
 - **Race condition** (2): QFS, TrueFFS
 - **Heisenbug** (9): Reliance Nitro, Xsan, High Throughput File System, JFS2, Nasan, Veritas Cluster File System, OCFS, Oracle ACFS, SkyFS
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): ext, ext3cow, FLEX file system, OS-9 RBF, Amiga OFS, NSS, PFS, Reliance, High Sierra File System (HSF), Episode.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/filesystem.md: 23.
+- Left for you in the Inbox: 9.

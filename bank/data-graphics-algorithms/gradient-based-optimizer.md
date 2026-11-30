@@ -3,7 +3,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 > Any named first-order or preconditioned optimizer that updates parameters from gradients, from papers or library implementations.
 
 ## Off-by-one
-- SGD | Stochastic Gradient Descent | gradient descent (auto)
+- SGD | Stochastic Gradient Descent | gradient descent | Polyak SGD (auto)
 - Adam | Adaptive Moment Estimation (auto)
 
 ## Works on my machine
@@ -30,13 +30,14 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - LARS | Layer-wise Adaptive Rate Scaling (auto)
 - Ranger (auto)
 - Conjugate gradient | CG (auto)
+- Signum | optax.signum (auto)
 
 ## Heisenbug
 - Schedule-Free AdamW | Schedule-Free (auto)
 - AdaHessian (auto)
 - Adan (auto)
 - Prodigy (auto)
-- D-Adaptation (auto)
+- D-Adaptation | D-Adaptation AdamW | DAdaptAdamW (auto)
 - QHAdam (auto)
 - Madgrad (auto)
 - Novograd (auto)
@@ -80,6 +81,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - ACProp (auto)
 - Landweber iteration (auto)
 - Sharpness-Aware Minimization | SAM (auto)
+- SM3 | optax.sm3 (auto)
 
 ## Bit Flip
 - Shampoo
@@ -89,7 +91,3 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - AdamaxW | optax.adamaxw (suggested: heisenbug)
 - NAdamW | optax.nadamw (suggested: heisenbug)
 - Noisy SGD | optax.noisy_sgd (suggested: heisenbug)
-- Signum | optax.signum (suggested: race)
-- SM3 | optax.sm3 (suggested: heisenbug)
-- Polyak SGD (suggested: race)
-- D-Adaptation AdamW | DAdaptAdamW (suggested: heisenbug)

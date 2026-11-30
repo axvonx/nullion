@@ -1,0 +1,26 @@
+--- sonnet call, 13s, exit 0, prompt 7928 chars, stdout 2553 chars
+page"},{"n":17,"v":"accept","why":"Documented in codecs page"},{"n":18,"v":"accept","why":"Documented importlib submodule"},{"n":19,"v":"accept","why":"Documented importlib submodule"},{"n":20,"v":"accept","why":"Documented importlib submodule"},{"n":21,"v":"accept","why":"Documented python -m tool module"},{"n":22,"v":"accept","why":"Documented multiprocessing submodule"},{"n":23,"v":"accept","why":"Documented multiprocessing submodule"},{"n":24,"v":"accept","why":"Documented multiprocessing submodule"},{"n":25,"v":"accept","why":"Documented multiprocessing submodule"},{"n":26,"v":"accept","why":"Documented multiprocessing submodule"},{"n":27,"v":"accept","why":"Documented pathlib.types, added in 3.14"},{"n":28,"v":"accept","why":"Doc/library has profiling page; new package"},{"n":29,"v":"unsure","why":"Docs describe python -m test; regrtest entry unclear"},{"n":30,"v":"accept","why":"Documented in test package docs"},{"n":31,"v":"accept","why":"Documented test.support submodule"},{"n":32,"v":"accept","why":"Documented test.support submodule"},{"n":33,"v":"accept","why":"Documented test.support submodule"},{"n":34,"v":"accept","why":"Documented test.support submodule"},{"n":35,"v":"accept","why":"Documented test.support submodule"},{"n":36,"v":"accept","why":"Documented test.support submodule"},{"n":37,"v":"accept","why":"Documented test.support submodule"},{"n":38,"v":"accept","why":"Documented tkinter submodule"},{"n":39,"v":"accept","why":"Documented tkinter submodule"}]}
+stderr: usage: 4060 in, 1894 out
+--- sonnet call, 5s, exit 0, prompt 5442 chars, stdout 1527 chars
+accept","why":"tkinter.simpledialog is a documented tkinter submodule."},
+{"n":1,"v":"accept","why":"turtledemo documented in turtle docs, run with python -m turtledemo."},
+{"n":2,"v":"unsure","why":"urllib.response is in the docs only as a brief module reference; unclear separate entry."},
+{"n":3,"v":"accept","why":"wsgiref.handlers is a documented wsgiref submodule."},
+{"n":4,"v":"accept","why":"wsgiref.headers is a documented wsgiref submodule."},
+{"n":5,"v":"accept","why":"wsgiref.simple_server is a documented wsgiref submodule."},
+{"n":6,"v":"accept","why":"wsgiref.types is documented (added in 3.11)."},
+{"n":7,"v":"accept","why":"wsgiref.util is a documented wsgiref submodule."},
+{"n":8,"v":"accept","why":"wsgiref.validate is a documented wsgiref submodule."},
+{"n":9,"v":"accept","why":"xml.parsers.expat is a documented module."},
+{"n":10,"v":"accept","why":"xml.parsers.expat.errors is documented under pyexpat."},
+{"n":11,"v":"accept","why":"xml.parsers.expat.model is documented under pyexpat."},
+{"n":12,"v":"accept","why":"xml.sax.saxutils is a documented module."},
+{"n":13,"v":"accept","why":"xml.sax.xmlreader is a documented module."},
+{"n":14,"v":"reject","why":"idlelib is IDLE's internal package; IDLE is excluded as a shipped application."},
+{"n":15,"v":"accept","why":"sitecustomize is documented in the site module docs as an importable hook module."},
+{"n":16,"v":"accept","why":"usercustomize is documented in the site module docs as an importable hook module."}
+]}
+stderr: usage: 3218 in, 685 out
+--- haiku call, 13s, exit 0, prompt 7116 chars, stdout 2059 chars
+oo well-known for the deep heisenbug tier."}, "importlib.machinery": {"member": true, "tier_ok": true, "why": "Documented importlib submodule. Import-system internals fit systems/domain-level knowledge, so leak is plausible."}, "multiprocessing.pool": {"member": true, "tier_ok": true, "why": "Documented multiprocessing submodule. The scope lists multiprocessing as a leak example, so leak is plausible."}, "test.support.bytecode_helper": {"member": true, "tier_ok": true, "why": "Documented in the test.support section of the library docs (Doc/library/test.rst), from memory. Niche bytecode-testing internals fit heisenbug."}, "test.support.warnings_helper": {"member": true, "tier_ok": false, "why": "Documented in the test.support section of the library docs, from memory. A warnings test helper is not deep-internals knowledge, so heisenbug is too deep."}, "wsgiref.headers": {"member": true, "tier_ok": false, "why": "Documented wsgiref submodule (Doc/library/wsgiref.rst). A WSGI header helper is known to web-framework people, so heisenbug is too deep."}, "xml.parsers.expat": {"member": true, "tier_ok": true, "why": "Documented xml.parsers.expat package in the library docs. Parser-internals knowledge for systems/domain people fits leak."}, "usercustomize": {"member": false, "tier_ok": true, "why": "Documented in the site module docs, but it is a user-supplied hook module, not one shipped with CPython, so it is out of scope. Tier is plausible for an obscure startup hook regardless."}}
+stderr: usage: 3834 in, 2588 out

@@ -56,3 +56,14 @@ In the bank file but not scored: #p, (np-cap-conp)/poly, +exp, +p, a_0pp, ac0, a
 - **Memory leak** (5): BPL, E, LOGCFL, NE, SL
 - **Race condition** (8): ELEMENTARY, ACC0, DLOGTIME, ESPACE, NSPACE, NTIME, SC, TC
 - **Heisenbug** (7): ⊕L/poly, 2-EXPTIME, DLIN, NLIN, PL, PolyL, CC
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (69): 1NAuxPDA, 2-EXP, AC^0[m], AC^1, ACC^0, AL, ALogTime, Almost-NP, Almost-P, AM ∩ coAM, AM[polylog], APSPACE, ASPACE, ATIME, AvgP, AW[P], AW[SAT], AW[*], BH, BPE, BPEE, BP·NP, BPP/log, BPP/rlog, BPP-OBDD, BPQP, BQNC, BQNP, BQP/log, BQP/mlog, BQP/qlog, BQP-OBDD, BQP_CTC, k-BWBP, C=L, C=P, CC^0, C_kP, coAM, coC=P, coMA, coModkP, coNE, coNEXP, coNL, coNP/poly, coNQP, coRP, coSL, coUP, Δ₂P, DET, DistNP, DP, DQC1, DQP, DynFO, EESPACE, EH, AuxPDA, AvBPP, BPP/mlog, BPSPACE, BPTIME, CNP, CZK, Dyn-TC0, EEXP, L/poly.
+- Folded into an existing answer as an alias (1): EE -> EXP.
+- Rejected to design/inbox-rejected/complexity-class.md: 2.
+- Left for you in the Inbox: 14.

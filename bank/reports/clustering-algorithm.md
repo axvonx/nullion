@@ -45,3 +45,14 @@ In the bank file but not scored: affinity propagation, agglomerative clustering,
 - **Null pointer exception** (1): k-medians
 - **Race condition** (2): Neighbor joining, WPGMA
 - **Heisenbug** (10): BFR, Linde-Buzo-Gray, FLAME, Farthest-first traversal, Brown clustering, Cluster-weighted modeling, K q-flats, Jenks natural breaks, WACA, quantum clustering
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): HCS clustering, Latent class analysis.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/clustering-algorithm.md: 1.
+- Left for you in the Inbox: 3.

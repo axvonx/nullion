@@ -23,6 +23,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - PTR | pointer | reverse | reverse pointer (auto)
 - TXT | text | text record | TXT record (auto)
 - SPF | sender policy framework | SPF record (auto)
+- NULL (auto)
 
 ## Memory leak
 - HTTPS | HTTPS binding | HTTPS RR | HTTPS record (auto)
@@ -34,10 +35,20 @@ id: dns-record-type · domain: os-systems · status: approved
 - RT (auto)
 - LP (auto)
 - CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization (auto)
+- MD (auto)
+- MF (auto)
+- MINFO (auto)
 
 ## Race condition
 - CERT | certificate | CERT record (auto)
 - DLV (auto)
+- MB (auto)
+- MG (auto)
+- MR (auto)
+- NXT (auto)
+- A6 (auto)
+- UNSPEC (auto)
+- NB (auto)
 
 ## Heisenbug
 - AMTRELAY (auto)
@@ -83,37 +94,22 @@ id: dns-record-type · domain: os-systems · status: approved
 - NSEC3 | NSEC version 3 | hashed NSEC (auto)
 - DNAME | delegation name | DNAME record (auto)
 - HIP (auto)
+- EID (auto)
+- NIMLOC (auto)
+- ATMA (auto)
+- SINK (auto)
+- RKEY (auto)
+- TALINK (auto)
+- UINFO (auto)
+- UID (auto)
+- GID (auto)
+- DOA (auto)
+- TA (auto)
+- NBSTAT (auto)
 
 ## Bit Flip
 - X25
   note: RFC 1183's record mapping a name to an X.25 packet-switched network address.
 
 ## Inbox
-- MD (suggested: leak)
-- MF (suggested: leak)
-- MB (suggested: race)
-- MG (suggested: race)
-- MR (suggested: race)
-- NULL (suggested: npe)
-- MINFO (suggested: leak)
-- NXT (suggested: race)
-- EID (suggested: heisenbug)
-- NIMLOC (suggested: heisenbug)
-- ATMA (suggested: heisenbug)
-- A6 (suggested: race)
-- SINK (suggested: heisenbug)
-- RKEY (suggested: heisenbug)
-- TALINK (suggested: heisenbug)
-- UINFO (suggested: heisenbug)
-- UID (suggested: heisenbug)
-- GID (suggested: heisenbug)
-- UNSPEC (suggested: race)
 - NXNAME (suggested: heisenbug)
-- IXFR (suggested: leak)
-- AXFR (suggested: leak)
-- MAILB (suggested: heisenbug)
-- MAILA (suggested: heisenbug)
-- DOA (suggested: heisenbug)
-- TA (suggested: heisenbug)
-- NB (suggested: race)
-- NBSTAT (suggested: heisenbug)

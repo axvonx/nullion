@@ -33,6 +33,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Louvain method (auto)
 - Karger's algorithm | Karger (auto)
 - D* (auto)
+- TrustRank (auto)
 
 ## Heisenbug
 - Christofides algorithm (auto)
@@ -90,13 +91,11 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Suurballe's algorithm (auto)
 - Tarjan's off-line lowest common ancestors algorithm (auto)
 - Fringe search (auto)
+- Beam stack search (auto)
 
 ## Bit Flip
 - Gomory-Hu tree
   note: Encodes all pairwise minimum s-t cuts of an undirected graph in a single weighted tree.
 
 ## Inbox
-- TrustRank (suggested: race)
 - Nearest neighbour algorithm (suggested: leak)
-- Beam stack search (suggested: heisenbug)
-- Ant colony optimization | Swarm intelligence Ant colony optimization (suggested: leak)

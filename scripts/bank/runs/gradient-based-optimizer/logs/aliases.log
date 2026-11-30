@@ -15,3 +15,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 gradient-based-optimizer: {'cid': 'gradient-based-optimizer', 'applied': 0, 'proposed': 4, 'dropped': 5}
 1 categories: 0 entries got aliases, 4 proposals
 
+--- haiku call, 11s, exit 0, prompt 5408 chars, stdout 585 chars
+{"aliases": {"Adan": ["Adaptive Nesterov momentum algorithm"], "QHAdam": ["Quasi-Hyperbolic Adam"], "Madgrad": ["Momentumized adaptive dual averaged gradient"], "Fromage": ["Frobenius matching gradient descent"], "K-FAC": ["Kronecker-factored approximate curvature"], "Muon": ["MomentUm Orthogonalized by Newton-Schulz"], "SOAP": ["Shampoo with Adam in the Preconditioner's eigenbasis"], "COCOB": ["Continuous Coin Betting"], "GaLore": ["Gradient Low-Rank Projection"]}, "queries": {"Signum": "Signum signSGD with momentum optimizer", "SM3": "SM3 memory-efficient adaptive optimizer"}}
+stderr: usage: 3484 in, 2150 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py gradient-based-optimizer --bare-only --with-search  [11s, exit 0]
+gradient-based-optimizer: {'cid': 'gradient-based-optimizer', 'applied': 0, 'proposed': 4, 'dropped': 5}
+1 categories: 0 entries got aliases, 4 proposals
+

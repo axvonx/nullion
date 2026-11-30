@@ -24,6 +24,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Race condition
 - self-organizing map | SOM | Kohonen map | Kohonen network (auto)
+- Latent class analysis (auto)
 
 ## Heisenbug
 - Elkan's k-means | Elkan k-means (auto)
@@ -78,15 +79,13 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - k-medians | K-medians clustering (auto)
 - Neighbor joining (auto)
 - WPGMA | weighted pair group method average (auto)
+- HCS clustering (auto)
 
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies
   note: Balanced Iterative Reducing and Clustering using Hierarchies — builds a CF-tree in a single pass.
 
 ## Inbox
-- Latent Dirichlet Allocation | LDA (suggested: race)
 - Non-negative matrix factorization | NMF (suggested: race)
 - Consensus clustering (suggested: leak)
-- HCS clustering (suggested: heisenbug)
 - Sequence clustering (suggested: race)
-- Latent class analysis (suggested: race)

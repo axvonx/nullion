@@ -1,0 +1,31 @@
+# Rejected from the compiler Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-11-30
+
+- A86 (suggested: race) — A86 is an assembler; assemblers out of scope.
+- GNU Assembler (suggested: npe) — Assembler as a class is out of scope.
+- JWasm | JWasm Assembler [ 3 ] (suggested: race) — JWasm is an assembler; out of scope.
+- NASM | Netwide Assembler (suggested: leak) — NASM is an assembler; explicitly out.
+- Turbo Assembler (suggested: leak) — Turbo Assembler is an assembler; out of scope.
+- Microsoft MACRO-80 (suggested: race) — MACRO-80 is an assembler; out of scope.
+- Zeus Assembler (suggested: heisenbug) — Zeus Assembler is an assembler; out of scope.
+- QBasic (suggested: leak) — QBasic is an interpreter.
+- Chipmunk Basic (suggested: heisenbug) — Chipmunk Basic is an interpreter.
+- TI Extended BASIC (suggested: race) — TI Extended BASIC is an interpreter.
+- Yabasic (suggested: heisenbug) — Yabasic is an interpreter.
+- Level I BASIC (suggested: heisenbug) — Level I BASIC is an interpreter in ROM.
+- Level II BASIC (suggested: race) — Level II BASIC is an interpreter.
+- Level III BASIC (suggested: heisenbug) — Level III BASIC is an interpreter.
+- Ch (suggested: heisenbug) — Ch is a C interpreter.
+- EDG C++ Front End (suggested: heisenbug) — EDG front end is a compiler front-end library, not standalone.
+- RyuJIT (suggested: race) — RyuJIT is a JIT inside the .NET runtime, out of scope.
+- gc (suggested: heisenbug) — Too ambiguous; 'gc' is a bare tool name, better under Go's gc.
+- Psyco (suggested: race) — Psyco was a Python JIT specializing extension, not a compiler.
+- YARV (suggested: race) — YARV is a bytecode VM interpreter, not a compiler program.
+- JRuby (suggested: leak) — JRuby is a Ruby implementation/interpreter on the JVM, not primarily a named compiler.
+- Gambas (suggested: leak) — Gambas is a BASIC-like language/IDE with an interpreter, not a compiler.
+- Screen COBOL | Screen COBOL [ 73 ] (suggested: leak) — Screen COBOL is a language, not a compiler program.
+- D (suggested: leak) — D is a language name, not a compiler (DMD, LDC, GDC are).
+- Clean (suggested: race) — Clean is a language name, not a compiler program.

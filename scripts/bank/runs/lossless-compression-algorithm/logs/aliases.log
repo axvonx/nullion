@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 lossless-compression-algorithm: {'cid': 'lossless-compression-algorithm', 'applied': 0, 'proposed': 13, 'dropped': 6}
 1 categories: 0 entries got aliases, 13 proposals
 
+--- haiku call, 19s, exit 0, prompt 6360 chars, stdout 1415 chars
+{"aliases": {"Lempel-Ziv": ["LZ"], "Byte-pair encoding": ["BPE"], "QOI": ["Quite OK Image"], "Apple Lossless": ["ALAC", "Apple Lossless Audio Codec"], "LZFSE": ["Lempel-Ziv Finite State Entropy"], "FLIF": ["Free Lossless Image Format"], "JPEG-LS": ["LOCO-I"], "Lizard": ["LZ5"], "Finite State Entropy": ["FSE"], "Rice coding": ["Golomb-Rice coding"], "Lossless Transform Audio Compression": ["LTAC"], "FELICS": ["Fast Efficient Lossless Image Compression System"], "FFV1": ["FFmpeg Video Codec 1"], "Monkey's Audio": ["APE"], "Context mixing": ["CM"], "Dolby TrueHD": ["Meridian Lossless Packing", "MLP"], "DTS-HD Master Audio": ["DTS-HD MA"], "Meridian Lossless Packing": ["MLP"], "Grammar-based code": ["grammar compression"], "Lossless JPEG": ["LJPEG"], "Direct Stream Transfer": ["DST"], "TTA": ["True Audio"], "Lempel–Ziv 842": ["LZ842"]}, "queries": {"Apple Lossless": "Apple Lossless audio codec", "WMA Lossless": "WMA Lossless Windows Media Audio codec", "JBIG2": "JBIG2 bi-level image compression", "JPEG-LS": "JPEG-LS lossless image compression", "Sequitur": "Sequitur grammar compression algorithm", "Direct Stream Transfer": "Direct Stream Transfer DST audio compression", "TTA": "TTA True Audio lossless codec", "Lempel–Ziv 842": "Lempel-Ziv 842 LZ842 compression", "Context Tree Weighting (CTW)": "Context Tree Weighting CTW compression algorithm", "LZS": "LZS Lempel-Ziv-Stac compression algorithm"}}
+stderr: usage: 4015 in, 4309 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py lossless-compression-algorithm --bare-only --with-search  [19s, exit 0]
+lossless-compression-algorithm: {'cid': 'lossless-compression-algorithm', 'applied': 0, 'proposed': 15, 'dropped': 10}
+1 categories: 0 entries got aliases, 15 proposals
+

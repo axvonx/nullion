@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 clustering-algorithm: {'cid': 'clustering-algorithm', 'applied': 0, 'proposed': 7, 'dropped': 2}
 1 categories: 0 entries got aliases, 7 proposals
 
+--- haiku call, 10s, exit 0, prompt 6010 chars, stdout 580 chars
+{"aliases": {"Latent class analysis": ["LCA"], "ROCK": ["RObust Clustering using linKs"], "Jarvis-Patrick clustering": ["JP clustering"], "density peaks clustering": ["DPC", "CFSFDP"], "PROCLUS": ["PROjected CLUStering"], "growing neural gas": ["GNG"], "Farthest-first traversal": ["Gonzalez algorithm"], "Cluster-weighted modeling": ["CWM"], "Neighbor joining": ["NJ"], "HCS clustering": ["Highly Connected Subgraphs"]}, "queries": {"Latent class analysis": "Latent class analysis statistical clustering", "HCS clustering": "HCS clustering Highly Connected Subgraphs algorithm"}}
+stderr: usage: 3661 in, 2101 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py clustering-algorithm --bare-only --with-search  [10s, exit 0]
+clustering-algorithm: {'cid': 'clustering-algorithm', 'applied': 0, 'proposed': 8, 'dropped': 2}
+1 categories: 0 entries got aliases, 8 proposals
+

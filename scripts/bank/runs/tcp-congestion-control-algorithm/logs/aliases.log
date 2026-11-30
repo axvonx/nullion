@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 tcp-congestion-control-algorithm: {'cid': 'tcp-congestion-control-algorithm', 'applied': 0, 'proposed': 0, 'dropped': 0}
 1 categories: 0 entries got aliases, 0 proposals
 
+--- haiku call, 8s, exit 0, prompt 5289 chars, stdout 480 chars
+{"aliases": {"GAIMD": ["Generalized AIMD"]}, "queries": {"Binomial congestion control": "Binomial congestion control TCP", "GAIMD": "GAIMD Generalized AIMD TCP congestion control", "TCP Jersey": "TCP Jersey congestion control algorithm wireless", "TCP Prague": "TCP Prague ECN congestion control", "TCP-Real": "TCP-Real congestion control algorithm", "Elastic-TCP": "Elastic-TCP congestion control algorithm high bandwidth", "Agile-TCP": "Agile-TCP congestion control algorithm"}}
+stderr: usage: 3422 in, 1484 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py tcp-congestion-control-algorithm --bare-only --with-search  [8s, exit 0]
+tcp-congestion-control-algorithm: {'cid': 'tcp-congestion-control-algorithm', 'applied': 0, 'proposed': 0, 'dropped': 1}
+1 categories: 0 entries got aliases, 0 proposals
+

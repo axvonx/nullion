@@ -474,3 +474,13 @@ In the bank file but not scored: none
 
 ### Added, by tier
 
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (66): fsconfig, fsmount, fsopen, fspick, io_uring_enter, io_uring_register, io_uring_setup, landlock_add_rule, landlock_create_ruleset, landlock_restrict_self, move_mount, open_tree, quotactl_fd, riscv_flush_icache, arc_gettls, arc_settls, arc_usr_cmpxchg, atomic_cmpxchg_32, breakpoint, get_tls, getdtablesize, getxgid, getxpid, getxuid, io_pgetevents, or1k_atomic, perfctr, rseq, rtas, sethae, switch_endian, debug_setcontext, sysmips, usr26, usr32, utrap_install, osf_getdomainname, clock_adjtime64, clock_getres_time64, clock_gettime64, clock_nanosleep_time64, clock_settime64, epoll_ctl_old, epoll_wait_old, futex_time64, io_pgetevents_time64, mq_timedreceive_time64, mq_timedsend_time64, ppoll_time64, pselect6_time64, recvmmsg_time64, rt_sigtimedwait_time64, semtimedop_time64, timer_gettime64, timer_settime64, timerfd_gettime64, timerfd_settime64, utimensat_time64, cachestat, file_getattr, file_setattr, futex_waitv, listmount, open_tree_attr, statmount, uretprobe.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/linux-system-call.md: 5.
+- Left for you in the Inbox: 14.

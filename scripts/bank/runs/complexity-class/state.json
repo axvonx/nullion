@@ -61,27 +61,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T15:56:39+00:00",
-   "seconds": 22,
+   "started": "2026-11-30T18:52:12+00:00",
+   "seconds": 38,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T15:57:01+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T18:52:50+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T15:57:01+00:00",
+   "started": "2026-11-30T18:52:50+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T15:57:01+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T18:52:50+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T15:57:01+00:00",
+   "started": "2026-11-30T18:52:50+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T15:57:01+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T18:52:50+00:00"
   }
  },
  "gates": {
@@ -102,8 +102,8 @@
   },
   "link coverage": {
    "stage": "links",
-   "level": "pass",
-   "detail": "58/125 answers have an article (16 found now) (46%); score.py looks up the rest itself"
+   "level": "warn",
+   "detail": "59/192 answers have an article (1 found now) (31%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -146,9 +146,9 @@
  "obvious_origin": "existing",
  "obvious": "complexity-class: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "dupes": [],
- "links": "58/125 answers have an article (16 found now)",
+ "links": "59/192 answers have an article (1 found now)",
  "report": "bank/reports/complexity-class.md",
  "samename": "4 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
- "aliases": "1 categories: 0 entries got aliases, 4 proposals",
- "search": "complexity-class: 125 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 13 proposals",
+ "search": "complexity-class: 192 answers, 0 asked, 0 stale dropped"
 }

@@ -20,3 +20,19 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 linux-system-call: {'cid': 'linux-system-call', 'applied': 0, 'proposed': 3, 'dropped': 0}
 1 categories: 0 entries got aliases, 3 proposals
 
+--- haiku call, 29s, exit 0, prompt 7400 chars, stdout 3858 chars
+, "osf_getdomainname": "osf_getdomainname Alpha Linux system call", "clock_adjtime64": "clock_adjtime64 Linux system call", "clock_getres_time64": "clock_getres_time64 Linux system call", "clock_gettime64": "clock_gettime64 Linux system call", "clock_nanosleep_time64": "clock_nanosleep_time64 Linux system call", "clock_settime64": "clock_settime64 Linux system call", "epoll_ctl_old": "epoll_ctl_old Linux system call", "epoll_wait_old": "epoll_wait_old Linux system call", "io_pgetevents_time64": "io_pgetevents_time64 Linux system call", "mq_timedreceive_time64": "mq_timedreceive_time64 Linux system call", "mq_timedsend_time64": "mq_timedsend_time64 Linux system call", "ppoll_time64": "ppoll_time64 Linux system call", "pselect6_time64": "pselect6_time64 Linux system call", "recvmmsg_time64": "recvmmsg_time64 Linux system call", "rt_sigtimedwait_time64": "rt_sigtimedwait_time64 Linux system call", "semtimedop_time64": "semtimedop_time64 Linux system call", "timer_gettime64": "timer_gettime64 Linux system call", "timer_settime64": "timer_settime64 Linux system call", "timerfd_gettime64": "timerfd_gettime64 Linux system call", "timerfd_settime64": "timerfd_settime64 Linux system call", "utimensat_time64": "utimensat_time64 Linux system call", "cachestat": "cachestat Linux system call", "file_getattr": "file_getattr Linux system call", "file_setattr": "file_setattr Linux system call", "open_tree_attr": "open_tree_attr Linux system call", "uretprobe": "uretprobe Linux system call"}}
+stderr: usage: 4492 in, 7789 out
+--- haiku call, 9s, exit 0, prompt 5327 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 3622 in, 1955 out
+--- haiku call, 13s, exit 0, prompt 5281 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 3591 in, 2812 out
+--- haiku call, 4s, exit 0, prompt 4108 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 2957 in, 560 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py linux-system-call --bare-only --with-search  [56s, exit 0]
+linux-system-call: {'cid': 'linux-system-call', 'applied': 0, 'proposed': 7, 'dropped': 1}
+1 categories: 0 entries got aliases, 7 proposals
+

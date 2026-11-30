@@ -59,19 +59,35 @@
    "commit": "724a876+dirty",
    "finished": "2026-11-30T05:41:31+00:00"
   },
-  "aliases": {
-   "status": "done",
-   "started": "2026-11-30T05:41:31+00:00",
-   "seconds": 11,
-   "pipeline": 1,
-   "commit": "724a876+dirty",
-   "finished": "2026-11-30T05:41:42+00:00"
-  },
   "recall": {
    "status": "failed",
    "started": "2026-11-30T05:42:23+00:00",
    "seconds": 7,
    "error": "GATE FAILED: head recall: 44/56 real probe answers playable (79%); 11 Inbox-only, 1 added to the Inbox; misses: Mercury, Gwydion Dylan, erlc, ecj, fsc, Koka, Plan 9's 8c, Zortech C++, MesCC, Digital Mars DMC, Pascal P-compiler, Clean (design/recall/compiler-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T18:55:08+00:00",
+   "seconds": 58,
+   "pipeline": 1,
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T18:56:06+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T18:56:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T18:56:06+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T18:56:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T18:56:06+00:00"
   }
  },
  "gates": {
@@ -99,6 +115,11 @@
    "stage": "precision",
    "level": "pass",
    "detail": "19/20 sampled answers are members (95%), 17/20 with acceptable tier"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "130/204 answers have an article (71 found now) (64%); score.py looks up the rest itself"
   }
  },
  "warnings": [
@@ -131,14 +152,10 @@
  "obvious_origin": "existing",
  "obvious": "compiler: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "dupes": [],
- "links": [
-  "59/66 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 1}",
-  "1 links on other hosts left out → design/links/review.txt"
- ],
+ "links": "130/204 answers have an article (71 found now)",
  "report": "bank/reports/compiler.md",
  "samename": "86 look-alike pairs asked; 1 lines took new aliases, 0 candidates joined",
- "aliases": "1 categories: 0 entries got aliases, 8 proposals",
+ "aliases": "1 categories: 0 entries got aliases, 23 proposals",
  "sources": "12 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/compiler.md)",
  "recall": {
   "playable": 44,
@@ -147,5 +164,6 @@
   "added": 1,
   "not_members": 0,
   "report": "design/recall/compiler-probe.md"
- }
+ },
+ "search": "compiler: 204 answers, 0 asked, 0 stale dropped"
 }

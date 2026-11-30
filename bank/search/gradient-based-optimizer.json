@@ -9,7 +9,6 @@
  "RMSProp": "RMSProp optimizer",
  "Momentum": "classical momentum gradient descent optimizer",
  "Nesterov accelerated gradient": "Nesterov accelerated gradient optimizer",
- "Sharpness-Aware Minimization": "Sharpness-Aware Minimization SAM deep learning optimizer",
  "Lookahead": "Lookahead optimizer k steps slow weights",
  "Apollo": "Apollo adaptive quasi-Newton optimizer",
  "Levenberg-Marquardt": "Levenberg-Marquardt algorithm nonlinear least squares",
@@ -18,6 +17,7 @@
  "LARS": "LARS layer-wise adaptive rate scaling optimizer",
  "Ranger": "Ranger optimizer RAdam Lookahead",
  "Conjugate gradient": "conjugate gradient method optimization",
+ "Signum": "Signum signSGD with momentum optimizer",
  "Schedule-Free AdamW": "Schedule-Free AdamW optimizer",
  "AdaHessian": "AdaHessian second-order adaptive optimizer",
  "Adan": "Adan adaptive Nesterov momentum optimizer",
@@ -65,5 +65,7 @@
  "MoMo": "MoMo momentum models adaptive learning rates optimizer",
  "ACProp": "ACProp adaptive gradient optimizer",
  "Landweber iteration": "Landweber iteration gradient descent least squares",
+ "Sharpness-Aware Minimization": "Sharpness-Aware Minimization SAM deep learning optimizer",
+ "SM3": "SM3 memory-efficient adaptive optimizer",
  "Shampoo": "Shampoo preconditioned stochastic tensor optimization"
 }

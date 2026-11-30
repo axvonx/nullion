@@ -61,27 +61,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T08:43:56+00:00",
-   "seconds": 33,
+   "started": "2026-11-30T19:18:17+00:00",
+   "seconds": 21,
    "pipeline": 1,
-   "commit": "4ac4f77+dirty",
-   "finished": "2026-11-30T08:44:28+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:18:38+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T08:44:28+00:00",
+   "started": "2026-11-30T19:18:38+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "4ac4f77+dirty",
-   "finished": "2026-11-30T08:44:29+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:18:39+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T08:44:29+00:00",
+   "started": "2026-11-30T19:18:39+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "4ac4f77+dirty",
-   "finished": "2026-11-30T08:44:29+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:18:39+00:00"
   }
  },
  "gates": {
@@ -103,7 +103,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "119/152 answers have an article (76 found now) (78%); score.py looks up the rest itself"
+   "detail": "125/169 answers have an article (0 found now) (74%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -150,7 +150,7 @@
  "obvious_origin": "llm-drafted",
  "obvious": "game-engine: 1 aliases, 34 new answers, 7 promoted from the Inbox",
  "dupes": [],
- "links": "119/152 answers have an article (76 found now)",
+ "links": "125/169 answers have an article (0 found now)",
  "report": "bank/reports/game-engine.md",
  "samename": "385 look-alike pairs asked; 1 lines took new aliases, 1 candidates joined",
  "inbox_dropped": [
@@ -165,6 +165,6 @@
   "id Tech 3 (suggested: npe)",
   "id Tech 8 (suggested: race)"
  ],
- "aliases": "1 categories: 0 entries got aliases, 13 proposals",
- "search": "game-engine: 152 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 21 proposals",
+ "search": "game-engine: 169 answers, 0 asked, 0 stale dropped"
 }

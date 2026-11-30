@@ -61,27 +61,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T17:55:51+00:00",
-   "seconds": 125,
+   "started": "2026-11-30T19:04:16+00:00",
+   "seconds": 51,
    "pipeline": 1,
-   "commit": "954dd0f+dirty",
-   "finished": "2026-11-30T17:57:56+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:05:07+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T17:57:56+00:00",
+   "started": "2026-11-30T19:05:07+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "954dd0f+dirty",
-   "finished": "2026-11-30T17:57:56+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:05:07+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T17:57:56+00:00",
+   "started": "2026-11-30T19:05:07+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "954dd0f+dirty",
-   "finished": "2026-11-30T17:57:56+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:05:08+00:00"
   }
  },
  "gates": {
@@ -103,7 +103,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "448/524 answers have an article (287 found now) (85%); score.py looks up the rest itself"
+   "detail": "455/567 answers have an article (7 found now) (80%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -154,9 +154,9 @@
  "dupes": [
   "network-protocol: 'HTTPS' duplicates 'HTTP'"
  ],
- "links": "448/524 answers have an article (287 found now)",
+ "links": "455/567 answers have an article (7 found now)",
  "report": "bank/reports/network-protocol.md",
  "samename": "288 look-alike pairs asked; 4 lines took new aliases, 2 candidates joined",
- "aliases": "1 categories: 0 entries got aliases, 81 proposals",
- "search": "network-protocol: 524 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 70 proposals",
+ "search": "network-protocol: 567 answers, 0 asked, 0 stale dropped"
 }

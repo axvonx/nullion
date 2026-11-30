@@ -43,27 +43,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T05:58:47+00:00",
-   "seconds": 5,
+   "started": "2026-11-30T19:18:38+00:00",
+   "seconds": 20,
    "pipeline": 1,
-   "commit": "0572938+dirty",
-   "finished": "2026-11-30T05:58:52+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:18:58+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T05:58:52+00:00",
+   "started": "2026-11-30T19:18:58+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0572938+dirty",
-   "finished": "2026-11-30T05:58:52+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:18:58+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T05:58:52+00:00",
+   "started": "2026-11-30T19:18:58+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "0572938+dirty",
-   "finished": "2026-11-30T05:58:52+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:18:59+00:00"
   }
  },
  "gates": {
@@ -75,7 +75,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "21/34 answers have an article (0 found now) (62%); score.py looks up the rest itself"
+   "detail": "21/41 answers have an article (0 found now) (51%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -103,6 +103,6 @@
  "samename": "0 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
  "merge": "31 tiered answers, 17 in the Inbox",
  "aliases": "1 categories: 0 entries got aliases, 0 proposals",
- "links": "21/34 answers have an article (0 found now)",
- "search": "tcp-congestion-control-algorithm: 34 answers, 0 asked, 0 stale dropped"
+ "links": "21/41 answers have an article (0 found now)",
+ "search": "tcp-congestion-control-algorithm: 41 answers, 0 asked, 0 stale dropped"
 }

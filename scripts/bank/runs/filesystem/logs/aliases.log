@@ -22,3 +22,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 filesystem: {'cid': 'filesystem', 'applied': 0, 'proposed': 43, 'dropped': 8}
 1 categories: 0 entries got aliases, 43 proposals
 
+--- haiku call, 30s, exit 0, prompt 6495 chars, stdout 1923 chars
+a Old File System"], "NSS": ["Novell Storage Services"], "dlmfs": ["Distributed Lock Manager File System"], "OrangeFS": ["PVFS2"], "V7FS": ["Version 7 File System"], "lofs": ["Loopback File System"], "EROFS": ["Enhanced Read-Only File System"], "cramfs": ["Compressed ROM File System"], "AXFS": ["Advanced XIP File System"], "Disc Filing System": ["Acorn DFS"], "JFFS": ["Journaling Flash File System"], "AdvFS": ["Advanced File System"], "YAFFS": ["Yet Another Flash File System"], "WinFS": ["Windows Future Storage"], "Files-11": ["ODS-2"], "TiVo Media File System": ["TiVo MFS"], "NetWare File System": ["NWFS"], "Smart File System": ["SFS"], "Log-structured File System (BSD)": ["LFS"], "Fusion-io NVMFS": ["NVMFS"], "Veritas Cluster File System": ["VxCFS"], "OCFS": ["Oracle Cluster File System"], "Oracle ACFS": ["ACFS", "Oracle Automatic Storage Management Cluster File System"], "QFS": ["Quick File System"], "TrueFFS": ["True Flash File System"], "PFS": ["Professional File System"]}, "queries": {"ext": "ext extended file system Linux", "OS-9 RBF": "OS-9 RBF random block file system", "Amiga OFS": "Amiga Old File System OFS", "NSS": "NSS Novell Storage Services file system", "High Sierra File System (HSF)": "High Sierra file system CD-ROM", "ext3cow": "ext3cow file system snapshots copy-on-write", "FLEX file system": "FLEX file system Motorola 6800", "PFS": "PFS Professional File System Amiga", "Reliance": "Reliance Edge file system", "Episode": "Episode file system Transarc DCE"}}
+stderr: usage: 4165 in, 7351 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py filesystem --bare-only --with-search  [30s, exit 0]
+filesystem: {'cid': 'filesystem', 'applied': 0, 'proposed': 31, 'dropped': 5}
+1 categories: 0 entries got aliases, 31 proposals
+

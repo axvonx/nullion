@@ -8,3 +8,24 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 game-engine: {'cid': 'game-engine', 'applied': 0, 'proposed': 13, 'dropped': 6}
 1 categories: 0 entries got aliases, 13 proposals
 
+--- haiku call, 23s, exit 0, prompt 6327 chars, stdout 969 chars
+{"aliases": {"SCUMM": ["Script Creation Utility for Maniac Mansion"], "HUGO": ["Hugo Game System"], "Luanti": ["Minetest"], "jMonkeyEngine": ["jME"], "EGO": ["Codemasters EGO"], "Dagor Engine": ["Dagor"], "Solar2D": ["Corona SDK", "Corona Engine"], "Virtools": ["3DVIA Virtools"], "Virtual Theatre": ["Virtual Theater"], "Pixel Game Maker MV": ["PGMMV"], "ORX": ["Orx Portable Game Engine"], "LayaBox": ["LayaAir"], "Qfusion": ["Warsow engine"], "Luminous Engine": ["Luminous Studio"], "UbiArt Framework": ["UbiArt"], "Blender Game Engine": ["BGE"], "Dæmon Engine": ["Daemon Engine"], "DGDS": ["Dynamix Game Development System"]}, "queries": {"Virtools": "Virtools game engine", "4A Engine": "4A Engine 4A Games game engine", "Forgelight": "Forgelight game engine Daybreak", "Aurora Engine": "Aurora Engine BioWare game engine", "Dæmon Engine": "Dæmon Engine game engine", "Cube Engine": "Cube game engine Sauerbraten", "Glacier": "Glacier game engine IO Interactive"}}
+stderr: usage: 3993 in, 5314 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py game-engine --bare-only --with-search  [23s, exit 0]
+game-engine: {'cid': 'game-engine', 'applied': 0, 'proposed': 18, 'dropped': 0}
+1 categories: 0 entries got aliases, 18 proposals
+
+--- haiku call, 28s, exit 0, prompt 6476 chars, stdout 1103 chars
+{"aliases": {"SCUMM": ["Script Creation Utility for Maniac Mansion"], "Doom engine": ["id Tech 1"], "Quake II engine": ["id Tech 2"], "RE Engine": ["Resident Evil Engine"], "jMonkeyEngine": ["jME"], "Luanti": ["Minetest"], "Babylon.js": ["Babylon"], "Solar2D": ["Corona SDK", "Corona"], "Marmalade": ["Marmalade SDK", "AirPlay SDK"], "AppGameKit": ["AGK"], "DGDS": ["Dynamix Game Development System"], "Dæmon Engine": ["Daemon Engine"], "ORX": ["Orx Portable Game Engine"], "C4 Engine": ["C4"], "UbiArt Framework": ["UbiArt"], "Blender Game Engine": ["BGE"], "LayaBox": ["LayaAir", "Laya"], "PhyreEngine": ["Phyre"], "Pixel Game Maker MV": ["PGMMV"]}, "queries": {"Irrlicht Engine": "Irrlicht Engine C++ 3D game engine", "Moai": "Moai game engine SDK", "Babylon.js": "Babylon.js JavaScript 3D engine", "Marmalade": "Marmalade SDK cross-platform game engine", "Felgo": "Felgo Qt game engine", "AppGameKit": "AppGameKit game engine", "Platinum Arts Sandbox": "Platinum Arts Sandbox game engine", "Horde3D": "Horde3D graphics game engine", "LURE engine": "LURE engine Revolution Software adventure games"}}
+stderr: usage: 4086 in, 6861 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py game-engine --bare-only --with-search  [28s, exit 0]
+game-engine: {'cid': 'game-engine', 'applied': 0, 'proposed': 15, 'dropped': 5}
+1 categories: 0 entries got aliases, 15 proposals
+
+--- haiku call, 21s, exit 0, prompt 6381 chars, stdout 853 chars
+{"aliases": {"SCUMM": ["Script Creation Utility for Maniac Mansion"], "Quake engine": ["id Tech 2"], "HUGO": ["Hugo Game System"], "GoldSrc": ["Half-Life engine"], "jMonkeyEngine": ["jME"], "Luanti": ["Minetest"], "Bork3D Game Engine": ["Bork3D"], "Irrlicht Engine": ["Irrlicht"], "Virtools": ["3DVIA Virtools"], "Marmalade": ["Marmalade SDK"], "AppGameKit": ["AGK"], "mTropolis": ["Macromedia mTropolis"], "DGDS": ["Dynamix Game Development System"], "Pixel Game Maker MV": ["PGMMV"], "Visual Pinball": ["VPinball"], "LayaBox": ["LayaAir"], "PhyreEngine": ["Phyre"], "Luminous Engine": ["Luminous Studio"], "C4 Engine": ["C4"], "UbiArt Framework": ["UbiArt"], "Blender Game Engine": ["BGE"], "Dæmon Engine": ["Daemon Engine"], "Solar2D": ["Corona SDK"], "Quake II engine": ["id Tech 2"]}, "queries": {"Cube 2 Engine": "Cube 2 Sauerbraten game engine"}}
+stderr: usage: 4035 in, 4821 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py game-engine --bare-only --with-search  [21s, exit 0]
+game-engine: {'cid': 'game-engine', 'applied': 0, 'proposed': 21, 'dropped': 3}
+1 categories: 0 entries got aliases, 21 proposals
+

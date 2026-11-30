@@ -16,6 +16,12 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - NewReno | cc_newreno | TCP NewReno (auto)
 - CUBIC | TCP CUBIC | cc_cubic | CUBIC TCP (auto)
 
+## Race condition
+- Binomial congestion control | Binomial Mechanisms (auto)
+- GAIMD (auto)
+- TCP Jersey (auto)
+- TCP Prague | Prague (auto)
+
 ## Heisenbug
 - TCP-NV | New Vegas (auto)
 - TCP-LP | Low Priority TCP (auto)
@@ -43,23 +49,17 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - Swift | Swift congestion control (auto)
 - Zeta-TCP (auto)
 - FAST TCP | FAST (auto)
+- TCP-Real (auto)
+- Elastic-TCP (auto)
+- Agile-TCP (auto)
 
 ## Bit Flip
 - CDG | tcp_cdg | cc_cdg | CAIA Delay-Gradient
   note: CAIA Delay-Gradient — infers queue buildup from RTT gradients while coexisting with loss-based flows.
 
 ## Inbox
-- Generalized FAST TCP | Generalized FAST TCP [ 44 ] (suggested: race)
-- Binomial congestion control | Binomial Mechanisms (suggested: race)
-- GAIMD (suggested: race)
-- TCP-Real (suggested: heisenbug)
-- TCP Jersey (suggested: race)
-- Elastic-TCP (suggested: heisenbug)
-- Agile-TCP (suggested: heisenbug)
+- Generalized FAST TCP (suggested: race)
 - TFRC (suggested: leak)
 - XCP (suggested: race)
 - VCP (suggested: heisenbug)
 - MaxNet (suggested: heisenbug)
-- TCP Prague | Prague [ 16 ] (suggested: race)
-- L4S (suggested: race)
-- Fast Retransmit/Fast Recovery (suggested: npe)

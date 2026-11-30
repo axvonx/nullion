@@ -23,9 +23,13 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 ## Memory leak
 - BLAKE3 (auto)
 - SIMD (auto)
+- SHA3-224 (auto)
+- SHA3-384 (auto)
 
 ## Race condition
 - RIPEMD-160 | RIPEMD | rmd160 (auto)
+- ECOH (auto)
+- FSB (auto)
 
 ## Heisenbug
 - Streebog | streebog_generic | GOST R 34.11-2012 (auto)
@@ -51,7 +55,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - MD2 | MD2 (hash function) (auto)
 - SM3 | SM3 (hash function) (auto)
 - MD6 (auto)
-- HAVAL (auto)
+- HAVAL | HAVAL-3-128 | HAVAL-3-160 | HAVAL-3-192 | HAVAL-3-224 | HAVAL-3-256 | HAVAL-4-128 | HAVAL-4-160 | HAVAL-4-192 | HAVAL-4-224 | HAVAL-4-256 | HAVAL-5-128 | HAVAL-5-160 | HAVAL-5-192 | HAVAL-5-224 | HAVAL-5-256 (auto)
 - Skein | Skein (hash function) (auto)
 - Groestl | Grøstl (auto)
 - JH | JH (hash function) (auto)
@@ -66,7 +70,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - BLAKE2b | BLAKE2 (auto)
 - BLAKE | BLAKE-256 | BLAKE-512 | BLAKE (hash function) (auto)
 - BLAKE2s (auto)
-- Tiger | Tiger (hash function) (auto)
+- Tiger | Tiger (hash function) | Tiger-192 | Tiger-160 | Tiger-128 (auto)
 - LSH | LSH (hash function) (auto)
 - MASH-1 (auto)
 - HAS-V (auto)
@@ -84,40 +88,12 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - LANE (auto)
 - RIPEMD-256 (auto)
 - Spectral Hash (auto)
+- MASH-2 (auto)
+- VSH (auto)
 
 ## Bit Flip
 - RadioGatun
   note: Bertoni, Daemen, Peeters and Van Assche's belt-and-mill sponge precursor to Keccak/SHA-3.
 
 ## Inbox
-- ECOH (suggested: race)
-- FSB (suggested: race)
-- MASH-2 (suggested: heisenbug)
-- VSH (suggested: heisenbug)
-- Argon2 (suggested: npe)
-- Balloon (suggested: race)
-- Catena (suggested: heisenbug)
-- Lyra2 (suggested: heisenbug)
-- Makwa (suggested: heisenbug)
-- SHA3-224 (suggested: leak)
-- SHA3-384 (suggested: leak)
-- HAVAL-3-128 (suggested: heisenbug)
-- HAVAL-3-160 (suggested: heisenbug)
-- HAVAL-3-192 (suggested: heisenbug)
-- HAVAL-3-224 (suggested: heisenbug)
-- HAVAL-3-256 (suggested: heisenbug)
-- HAVAL-4-128 (suggested: heisenbug)
-- HAVAL-4-160 (suggested: heisenbug)
-- HAVAL-4-192 (suggested: heisenbug)
-- HAVAL-4-224 (suggested: heisenbug)
-- HAVAL-4-256 (suggested: heisenbug)
-- HAVAL-5-128 (suggested: heisenbug)
-- HAVAL-5-160 (suggested: heisenbug)
-- HAVAL-5-192 (suggested: heisenbug)
-- HAVAL-5-224 (suggested: heisenbug)
-- HAVAL-5-256 (suggested: race)
-- Tiger-192 (suggested: leak)
-- Tiger-160 (suggested: race)
-- Tiger-128 (suggested: heisenbug)
 - BLAKE2X (suggested: race)
-- SipHash (suggested: race)

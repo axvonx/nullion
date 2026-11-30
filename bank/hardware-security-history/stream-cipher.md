@@ -3,14 +3,14 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 > a named symmetric cipher that generates a keystream to encrypt data bit by bit or byte by byte.
 
 ## Off-by-one
-- RC4 | ARC4 | ARCFOUR (auto)
+- RC4 | ARC4 | ARCFOUR | RC4+ (auto)
 
 ## Works on my machine
-- Salsa20 | Salsa
+- Salsa20 | Salsa | Salsa20/5 | Salsa20/6 | Salsa20/7 | Salsa20/8 | Salsa20/12 | Salsa20/20
   note: Daniel J. Bernstein's ARX cipher — everyone's go-to pick right beside ChaCha20.
 
 ## Null pointer exception
-- ChaCha20 | ChaCha | chacha20poly1305 (auto)
+- ChaCha20 | ChaCha | chacha20poly1305 | ChaCha6 | ChaCha7 | ChaCha10 (auto)
 - One-time pad | OTP | Vernam cipher (auto)
 
 ## Memory leak
@@ -19,6 +19,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 ## Race condition
 - FISH (auto)
 - ORYX (auto)
+- Pypy (auto)
 
 ## Heisenbug
 - SNOW 2.0 (auto)
@@ -27,9 +28,9 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - LEVIATHAN | LEVIATHAN (cipher) (auto)
 - Scream | Scream (cipher) (auto)
 - VMPC | Variably Modified Permutation Composition (auto)
-- Achterbahn | Achterbahn (stream cipher) (auto)
-- F-FCSR (auto)
-- DECIM (auto)
+- Achterbahn | Achterbahn (stream cipher) | Achterbahn v1 | Achterbahn-80 | Achterbahn-128 (auto)
+- F-FCSR | F-FCSR-8 | F-FCSR-H | F-FCSR-16 (auto)
+- DECIM | DECIM v1 | DECIM v2 | DECIM-128 (auto)
 - MUGI (auto)
 - Dragon | Dragon (cipher) (auto)
 - Plantlet (auto)
@@ -37,7 +38,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Sprout (auto)
 - KCipher-2 (auto)
 - WG | WG (cipher) (auto)
-- CryptMT (auto)
+- CryptMT | CryptMT v1 | CryptMT v2 | CryptMT v3 (auto)
 - Hitag2 (auto)
 - SNOW-V (auto)
 - Panama | Panama (cipher) | Panama (cryptography) (auto)
@@ -46,11 +47,11 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - SOBER-128 | SOBER (auto)
 - Shrinking generator (auto)
 - Alternating step generator | ASG (auto)
-- MICKEY | MICKEY 2.0 (auto)
+- MICKEY | MICKEY 2.0 | MICKEY v1 | MICKEY-128 v1 | MICKEY v2 | MICKEY-128 v2 (auto)
 - Rabbit | Rabbit (cipher) (auto)
 - E0 | E0 (cipher) (auto)
 - ZUC | ZUC-128 | ZUC-256 | ZUC stream cipher (auto)
-- Grain | Grain v1 | Grain (cipher) (auto)
+- Grain | Grain v1 | Grain (cipher) | Grain v0 (auto)
 - Grain-128 (auto)
 - Trivium | Trivium (cipher) (auto)
 - HC-128 (auto)
@@ -75,7 +76,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Pike (auto)
 - QUAD (auto)
 - VEST (auto)
-- Hermes8 (auto)
+- Hermes8 | Hermes8-128 | Hermes8F | Hermes8F-128 (auto)
 - SFINKS (auto)
 - Mir-1 (auto)
 - Frogbit | Frogbit (cipher) (auto)
@@ -89,49 +90,16 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - TRBDK3 YAEA (auto)
 - Grain 128a (auto)
 - ABC (auto)
+- Moustique (auto)
+- Edon80 (auto)
+- Pomaranch | Pomaranch v2 | Pomaranch v3 (auto)
+- Fubuki (auto)
+- Py6 (auto)
+- MOSQUITO (auto)
 
 ## Bit Flip
 - Lorenz cipher | SZ40 | SZ42
   note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
 
 ## Inbox
-- Moustique (suggested: heisenbug)
-- RC4+ (suggested: race)
-- Edon80 (suggested: heisenbug)
-- MOSQUITO (suggested: heisenbug)
-- Pomaranch (suggested: heisenbug)
-- Fubuki (suggested: heisenbug)
 - MAG (suggested: heisenbug)
-- Achterbahn v1 (suggested: race)
-- Achterbahn-80 (suggested: leak)
-- Achterbahn-128 (suggested: leak)
-- ChaCha6 (suggested: race)
-- ChaCha7 (suggested: race)
-- ChaCha10 (suggested: leak)
-- CryptMT v1 (suggested: race)
-- CryptMT v2 (suggested: leak)
-- CryptMT v3 (suggested: race)
-- DECIM v1 (suggested: leak)
-- DECIM v2 (suggested: leak)
-- DECIM-128 (suggested: race)
-- F-FCSR-8 (suggested: race)
-- F-FCSR-H (suggested: heisenbug)
-- F-FCSR-16 (suggested: race)
-- Grain v0 (suggested: npe)
-- Hermes8-128 (suggested: race)
-- Hermes8F (suggested: race)
-- Hermes8F-128 (suggested: heisenbug)
-- MICKEY v1 (suggested: leak)
-- MICKEY-128 v1 (suggested: race)
-- MICKEY v2 (suggested: npe)
-- MICKEY-128 v2 (suggested: leak)
-- Pomaranch v2 (suggested: race)
-- Pomaranch v3 (suggested: race)
-- Py6 (suggested: heisenbug)
-- Pypy (suggested: race)
-- Salsa20/5 (suggested: heisenbug)
-- Salsa20/6 (suggested: race)
-- Salsa20/7 (suggested: race)
-- Salsa20/8 (suggested: leak)
-- Salsa20/12 (suggested: leak)
-- Salsa20/20 (suggested: npe)

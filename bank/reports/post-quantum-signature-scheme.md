@@ -34,3 +34,14 @@ In the bank file but not scored: alteq, biscuit, bliss, cross, dme-sign, eaglesi
 
 - **Race condition** (1): NTRUSign
 - **Heisenbug** (1): GGH
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): RaCoSS, RankSign, Giophantus, DualModeMS, Gui, HiMQ-3, HAETAE, MIRA, Lamport.
+- Folded into an existing answer as an alias (2): TUOV -> UOV, SPHINCS-α -> SLH-DSA.
+- Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
+- Left for you in the Inbox: 4.

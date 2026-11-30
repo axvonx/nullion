@@ -1,0 +1,39 @@
+--- sonnet call, 17s, exit 0, prompt 7187 chars, stdout 3538 chars
+iant name; obscure, not clearly a separate cipher.","v":"unsure"},{"n":24,"why":"Hermes8 variant name; obscure, not clearly a separate cipher.","v":"unsure"},{"n":25,"why":"Hermes8 variant name; obscure, not clearly a separate cipher.","v":"unsure"},{"n":26,"why":"Version string of MICKEY; scope may exclude version strings.","v":"unsure"},{"n":27,"why":"Version string of MICKEY-128; scope may exclude version strings.","v":"unsure"},{"n":28,"why":"Version string of MICKEY; scope may exclude version strings.","v":"unsure"},{"n":29,"why":"Version string of MICKEY-128; scope may exclude version strings.","v":"unsure"},{"n":30,"why":"Version string of Pomaranch; scope may exclude version strings.","v":"unsure"},{"n":31,"why":"Version string of Pomaranch; scope may exclude version strings.","v":"unsure"},{"n":32,"why":"Py6 is a real eSTREAM-era stream cipher in the Py family.","v":"accept"},{"n":33,"why":"Pypy is a real stream cipher in the Py family.","v":"accept"},{"n":34,"why":"Reduced-round Salsa20 variant, not a standard named cipher.","v":"unsure"},{"n":35,"why":"Reduced-round Salsa20 variant, not a standard named cipher.","v":"unsure"},{"n":36,"why":"Reduced-round Salsa20 variant, not a standard named cipher.","v":"unsure"},{"n":37,"why":"Salsa20/8 is a well-known real variant, used in scrypt.","v":"accept"},{"n":38,"why":"Salsa20/12 is the eSTREAM-selected real variant.","v":"accept"},{"n":39,"why":"Salsa20/20 is the full Salsa20 under its round-count name.","v":"accept"}]}
+stderr: usage: 4023 in, 2759 out
+--- haiku call, 15s, exit 0, prompt 6821 chars, stdout 1844 chars
+ier is a specialist-level guess."},"Pomaranch": {"member": true, "tier_ok": true, "why": "Real eSTREAM Phase 2 candidate stream cipher from my knowledge; no source line. Deep-internals tier fits."},"Fubuki": {"member": true, "tier_ok": true, "why": "Real eSTREAM Phase 2 stream cipher from my knowledge. The disambiguation page is only a namesake hint, so the existence rests on memory."},"Achterbahn-128": {"member": true, "tier_ok": false, "why": "Real Achterbahn stream cipher (eSTREAM candidate) from my knowledge. Only cryptographers know it, so memory leak is too shallow; race or heisenbug fits better."},"F-FCSR-8": {"member": true, "tier_ok": true, "why": "Real F-FCSR eSTREAM candidate with its own 8-bit design, from my knowledge. Specialist tier fits."},"F-FCSR-16": {"member": true, "tier_ok": true, "why": "Real F-FCSR eSTREAM candidate with its own 16-bit design, from my knowledge. Specialist tier fits."},"Py6": {"member": true, "tier_ok": true, "why": "Real Py-family eSTREAM stream cipher by Biham and Seberry, from my knowledge. The Wikipedia hit is a namesake (Russian ruble), so it is not evidence."},"Salsa20/8": {"member": false, "tier_ok": true, "why": "Reduced-round version of Salsa20, which is already a kept entry, so it is a version variant of another answer."},"Salsa20/20": {"member": false, "tier_ok": false, "why": "Full-round Salsa20 under another name, so it is a version variant of the kept Salsa20 entry. The NPE tier does not match Salsa20's off-by-one tier."}}
+stderr: usage: 3889 in, 3315 out
+--- sonnet call, 10s, exit 0, prompt 7517 chars, stdout 3046 chars
+9,"v":"alias","of":"F-FCSR","why":"Variant of F-FCSR."},
+{"n":20,"v":"alias","of":"F-FCSR","why":"Variant of F-FCSR."},
+{"n":21,"v":"alias","of":"F-FCSR","why":"Variant of F-FCSR."},
+{"n":22,"v":"alias","of":"Grain","why":"Version of Grain."},
+{"n":23,"v":"alias","of":"Hermes8","why":"Variant of Hermes8."},
+{"n":24,"v":"alias","of":"Hermes8","why":"Variant of Hermes8."},
+{"n":25,"v":"alias","of":"Hermes8","why":"Variant of Hermes8."},
+{"n":26,"v":"alias","of":"MICKEY","why":"Version of MICKEY."},
+{"n":27,"v":"alias","of":"MICKEY","why":"Version of MICKEY."},
+{"n":28,"v":"alias","of":"MICKEY","why":"Version of MICKEY, per scope."},
+{"n":29,"v":"alias","of":"MICKEY","why":"Version of MICKEY."},
+{"n":30,"v":"alias","of":"Pomaranch","why":"Version of Pomaranch."},
+{"n":31,"v":"alias","of":"Pomaranch","why":"Version of Pomaranch."},
+{"n":32,"v":"accept","why":"Py6 is a real stream cipher in the Py family (Biham/Seberry)."},
+{"n":33,"v":"accept","why":"Pypy is a real stream cipher, Py's variant by Biham and Seberry."},
+{"n":34,"v":"alias","of":"Salsa20","why":"Reduced-round variant of Salsa20."},
+{"n":35,"v":"alias","of":"Salsa20","why":"Reduced-round variant of Salsa20."},
+{"n":36,"v":"alias","of":"Salsa20","why":"Reduced-round variant of Salsa20."},
+{"n":37,"v":"alias","of":"Salsa20","why":"Reduced-round variant of Salsa20."},
+{"n":38,"v":"alias","of":"Salsa20","why":"Reduced-round variant of Salsa20."},
+{"n":39,"v":"alias","of":"Salsa20","why":"Salsa20/20 is Salsa20 itself."}
+]}
+stderr: usage: 4148 in, 1646 out
+--- haiku call, 12s, exit 0, prompt 6326 chars, stdout 1138 chars
+{"Moustique": {"member": true, "tier_ok": true, "why": "Named stream cipher from the eSTREAM-era candidate literature; the Wikipedia hit is a namesake, so existence rests on memory. Heisenbug suits its obscurity."}, "Edon80": {"member": true, "tier_ok": true, "why": "Known eSTREAM Phase 2 software stream cipher by Gligoroski et al.; no source line, but it is a real named design. Deep-internals tier fits."}, "Pomaranch": {"member": true, "tier_ok": true, "why": "Real eSTREAM-candidate stream cipher; a named design, not an alias. Heisenbug fits its specialist status."}, "Fubuki": {"member": true, "tier_ok": true, "why": "Real eSTREAM candidate stream cipher (Wu). The Wikipedia hit is a disambiguation page, so existence is from memory. Heisenbug fits."}, "Py6": {"member": true, "tier_ok": true, "why": "Real eSTREAM candidate from the Py family by Biham and Seberry, a distinct named design. Heisenbug fits."}, "Pypy": {"member": true, "tier_ok": false, "why": "Distinct eSTREAM-era Py-family stream cipher, not an alias of the Python implementation or of Py6. It is niche enough that heisenbug fits better than race condition."}}
+stderr: usage: 3696 in, 2280 out
+--- sonnet call, 7s, exit 0, prompt 3845 chars, stdout 427 chars
+{"verdicts":[{"n":0,"v":"accept","why":"MOSQUITO is an eSTREAM self-synchronizing stream cipher by Daemen and Kitsos."},{"n":1,"v":"unsure","why":"Possibly an eSTREAM candidate named MAG, but I can't confirm it and the name is ambiguous."},{"n":2,"v":"alias","of":"Pomaranch","why":"Version of the eSTREAM Pomaranch stream cipher."},{"n":3,"v":"alias","of":"Pomaranch","why":"Version of the eSTREAM Pomaranch stream cipher."}]}
+stderr: usage: 2797 in, 662 out
+--- haiku call, 5s, exit 0, prompt 5468 chars, stdout 273 chars
+{"MOSQUITO": {"member": true, "tier_ok": true, "why": "Wikipedia article MOSQUITO covers the eSTREAM hardware-oriented stream cipher, a named keystream-XOR design; the namesake caveat is minor. Obscure eSTREAM candidate, comparable to the Pike/Phelix heisenbug examples."}}
+stderr: usage: 3378 in, 795 out

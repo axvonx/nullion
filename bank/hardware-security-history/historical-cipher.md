@@ -30,6 +30,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Autokey cipher | autokey (auto)
 - Pigpen cipher | pigpen | Freemason cipher (auto)
 - Lorenz cipher | Lorenz machine | Lorenz SZ40 | Tunny (auto)
+- Trithemius cipher | Trithemius (auto)
 
 ## Race condition
 - Baconian cipher | Bacon's cipher | Bacon cipher (auto)
@@ -38,6 +39,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Purple cipher | Purple machine | Angooki Taipu B (auto)
 - Book cipher | book code (auto)
 - Tap code (auto)
+- Route cipher | Route (auto)
 
 ## Heisenbug
 - Fractionated Morse | fracmorse | Fractionated Morse cipher (auto)
@@ -90,6 +92,8 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - KL-7 (auto)
 - NEMA | NEMA (machine) (auto)
 - Shackle code (auto)
+- Myszkowski transposition cipher | Myszkowski (auto)
+- Slidex (auto)
 
 ## Bit Flip
 - M-209 | Hagelin M-209 | Hagelin cipher machine
@@ -97,10 +101,6 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 
 ## Inbox
 - D'Agapeyeff cipher | D'Agapeyeff (suggested: race)
-- Trithemius cipher | Trithemius (suggested: leak)
-- Myszkowski transposition cipher | Myszkowski (suggested: heisenbug)
-- Route cipher | Route (suggested: race)
-- Slidex (suggested: heisenbug)
 - Null cipher | Null (suggested: race)
 - Zodiac cipher | Zodiac (suggested: leak)
 - Keyword cipher (suggested: npe)

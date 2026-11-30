@@ -33,6 +33,7 @@ id: filesystem · domain: os-systems · status: approved
 - UFS | ufs2 | FFS | Unix File System | Berkeley Fast File System | UFS1 | UFS1 (file system) | UFS2 (file system) (auto)
 - devfs (auto)
 - EFS | Extent File System (auto)
+- ext (auto)
 
 ## Memory leak
 - SquashFS (auto)
@@ -50,6 +51,8 @@ id: filesystem · domain: os-systems · status: approved
 - debugfs (auto)
 - JFFS2 (auto)
 - VMFS | VMFS2 | VMFS3 | VMware VMFS (auto)
+- OS-9 RBF | OS-9 file system (auto)
+- Amiga OFS (auto)
 
 ## Race condition
 - GFS2 | Global File System 2 | Global File System (auto)
@@ -59,6 +62,8 @@ id: filesystem · domain: os-systems · status: approved
 - bcachefs (auto)
 - UDF | udfs | Universal Disk Format (auto)
 - BeFS | bfs | Be File System (auto)
+- NSS (auto)
+- High Sierra File System (HSF) | HSF (auto)
 
 ## Heisenbug
 - ntfs3 (auto)
@@ -168,51 +173,23 @@ id: filesystem · domain: os-systems · status: approved
 - SkyFS (auto)
 - QFS (auto)
 - TrueFFS (auto)
+- ext3cow (auto)
+- FLEX file system | Flex machine file system (auto)
+- PFS (auto)
+- Reliance (auto)
+- Episode (auto)
 
 ## Bit Flip
 - spufs
   note: The Cell Broadband Engine's virtual filesystem for driving PlayStation 3 SPU cores.
 
 ## Inbox
-- DCE DFS | DFS (suggested: leak)
-- ext (suggested: npe)
-- ext3cow (suggested: heisenbug)
-- FLEX file system | Flex machine file system (suggested: heisenbug)
 - LFS (suggested: npe)
-- OS-9 RBF | OS-9 file system (suggested: leak)
 - RFS (suggested: race)
 - LTFS (suggested: leak)
-- EncFS (suggested: leak)
-- Amiga OFS (suggested: leak)
 - HAMMER / HAMMER2 (suggested: leak)
-- NSS (suggested: race)
-- OneFS (suggested: race)
-- PFS (suggested: heisenbug)
 - ReiserFS / Reiser4 (suggested: npe)
-- Reliance (suggested: heisenbug)
-- SNFS (suggested: heisenbug)
 - Soup (suggested: heisenbug)
-- High Sierra File System (HSF) | HSF (suggested: race)
-- BeeGFS (suggested: race)
-- Google File System (suggested: npe)
-- PVFS (suggested: race)
-- SSHFS (suggested: race)
-- AUFS (suggested: race)
 - MVFS (suggested: heisenbug)
 - specfs (suggested: heisenbug)
-- Alluxio (suggested: race)
-- CloudStore (suggested: leak)
-- dCache (suggested: leak)
-- Gfarm | Gfarm file system (suggested: race)
-- HDFS | Hadoop Distributed File System (suggested: npe)
-- IBRIX Fusion (suggested: race)
-- JuiceFS (suggested: race)
-- LizardFS (suggested: heisenbug)
-- MooseFS (suggested: race)
-- ObjectiveFS (suggested: heisenbug)
-- PanFS | PanFS [ 28 ] (suggested: race)
-- Quobyte DCFS (suggested: heisenbug)
-- RozoFS (suggested: heisenbug)
-- Scality | Scality is a distributed fault-tolerant filesystem (suggested: race)
-- Episode (suggested: heisenbug)
 - GFS | Clustered Global (suggested: leak)

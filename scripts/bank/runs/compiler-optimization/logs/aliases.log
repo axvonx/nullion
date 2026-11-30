@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 compiler-optimization: {'cid': 'compiler-optimization', 'applied': 0, 'proposed': 6, 'dropped': 0}
 1 categories: 0 entries got aliases, 6 proposals
 
+--- haiku call, 13s, exit 0, prompt 7375 chars, stdout 461 chars
+{"aliases": {"Local value numbering": ["LVN"], "lazy code motion": ["LCM"], "Partial redundancy elimination": ["PRE"], "CFG flattening": ["control flow flattening"], "merged load-store motion": ["MLSM"], "Loop nest optimization": ["LNO"], "DFA jump threading": ["dataflow analysis jump threading"]}, "queries": {"Induction variable elimination": "induction variable elimination compiler", "Local value numbering": "local value numbering compiler optimization"}}
+stderr: usage: 3864 in, 2680 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py compiler-optimization --bare-only --with-search  [13s, exit 0]
+compiler-optimization: {'cid': 'compiler-optimization', 'applied': 0, 'proposed': 6, 'dropped': 1}
+1 categories: 0 entries got aliases, 6 proposals
+

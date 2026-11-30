@@ -109,3 +109,14 @@ Bit Flip:
 - **Memory leak** (4): Sorting network, Splaysort, Polyphase merge sort, Interpolation sort
 - **Race condition** (6): Proportion extend sort, Cascade merge sort, American flag sort, Flashsort, Spreadsort, Adaptive heap sort
 - **Heisenbug** (3): Funnelsort, Quantum sort, X + Y sorting
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Weak-heap sort, Fluxsort, Crumsort.
+- Folded into an existing answer as an alias (4): In-place merge sort -> merge sort, LSD radix sort -> radix sort, MSD radix sort -> radix sort, Binary insertion sort -> insertion sort.
+- Rejected to design/inbox-rejected/sorting-algorithm.md: 2.
+- Left for you in the Inbox: 1.

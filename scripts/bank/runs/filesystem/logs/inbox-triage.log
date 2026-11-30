@@ -1,0 +1,29 @@
+--- sonnet call, 10s, exit 0, prompt 12271 chars, stdout 3355 chars
+Google File System is distributed."},
+{"n":21,"v":"reject","why":"PVFS is a parallel distributed filesystem."},
+{"n":22,"v":"reject","why":"SSHFS is a network filesystem, explicitly out."},
+{"n":23,"v":"reject","why":"AUFS is a union layer, explicitly out."},
+{"n":24,"v":"unsure","why":"MVFS is ClearCase's versioned filesystem; networked/virtual, unclear scope."},
+{"n":25,"v":"unsure","why":"specfs is a kernel-internal device special-file layer, not clearly a filesystem."},
+{"n":26,"v":"reject","why":"Alluxio is a distributed virtual filesystem layer."},
+{"n":27,"v":"reject","why":"CloudStore is a distributed filesystem."},
+{"n":28,"v":"reject","why":"dCache is a distributed storage system."},
+{"n":29,"v":"reject","why":"Gfarm is a distributed filesystem."},
+{"n":30,"v":"reject","why":"HDFS is a distributed filesystem."},
+{"n":31,"v":"reject","why":"IBRIX Fusion is a distributed filesystem."},
+{"n":32,"v":"reject","why":"JuiceFS is a distributed filesystem."},
+{"n":33,"v":"reject","why":"LizardFS is a distributed filesystem."},
+{"n":34,"v":"reject","why":"MooseFS is a distributed filesystem."},
+{"n":35,"v":"reject","why":"ObjectiveFS is a distributed filesystem."},
+{"n":36,"v":"reject","why":"PanFS is a parallel distributed filesystem."},
+{"n":37,"v":"reject","why":"Quobyte DCFS is a distributed filesystem."},
+{"n":38,"v":"reject","why":"RozoFS is a distributed filesystem."},
+{"n":39,"v":"reject","why":"Scality is a distributed storage system, and the name is a sentence."}
+]}
+stderr: usage: 6131 in, 1573 out
+--- sonnet call, 3s, exit 0, prompt 4859 chars, stdout 284 chars
+{"verdicts":[{"n":0,"v":"accept","why":"Episode is a real on-disk filesystem (Transarc DCE/DFS local fs), listed in Wikipedia category."},{"n":1,"v":"unsure","why":"GFS ambiguous: Google File System and Red Hat GFS are distributed/clustered, likely out of scope; GFS2 shared-disk."}]}
+stderr: usage: 3245 in, 137 out
+--- haiku call, 21s, exit 0, prompt 8516 chars, stdout 2260 chars
+kept from memory and I am confident it exists. Specialist knowledge, so leak fits."}, "LTFS": {"member": false, "tier_ok": true, "why": "Linear Tape File System is a tape filesystem, and the scope and prompt limit members to local disk, flash, or in-memory filesystems. It is listed in the Wikipedia list, but tape falls outside those storage media."}, "NSS": {"member": true, "tier_ok": true, "why": "Novell Storage Services, a named disk filesystem in Wikipedia's Disk file systems category; the acronym is the entry's own name, not an alias."}, "PFS": {"member": true, "tier_ok": true, "why": "Professional File System, a named disk filesystem in Wikipedia's Disk file systems category (Amiga). Niche specialist knowledge fits heisenbug."}, "Reliance": {"member": true, "tier_ok": true, "why": "Reliance (file system) appears as a source line in the Wikipedia list of file systems. Proper name, not an alias, and obscure enough for heisenbug."}, "High Sierra File System (HSF)": {"member": true, "tier_ok": true, "why": "Historic CD-ROM filesystem specification that ISO 9660 was derived from, supported by Linux's hsfs/isofs driver; no source line here, kept from memory and I am confident it exists. It is a distinct predecessor, not an alias, so race fits specialist knowledge."}, "Episode": {"member": true, "tier_ok": true, "why": "Episode filesystem (Transarc/CMU) is named in Wikipedia's Disk file systems category and in the Wikipedia list of file systems. Deep internals fit heisenbug."}}
+stderr: usage: 4590 in, 4394 out

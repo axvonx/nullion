@@ -41,3 +41,14 @@ In the bank file but not scored: a5hash, adler-32, aesni-hash, ahash, beamsplitt
 - **Memory leak** (3): cksum, CRC-8, CRC-16
 - **Race condition** (4): BSD checksum, SYSV checksum, Toeplitz Hash Algorithm, Rabin fingerprint
 - **Heisenbug** (2): Longitudinal redundancy check, SimHash
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): t1ha2_atonce -> t1ha.
+- Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 27.
+- Left for you in the Inbox: 3.

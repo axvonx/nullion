@@ -5,3 +5,10 @@ note: map-projection.json belongs to a retired or missing category
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py complexity-class  [0s, exit 0]
 complexity-class: Complexity Zoo 93/125, Wikipedia 78/125
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py complexity-class  [0s, exit 0]
+complexity-class: 192 answers, 0 asked, 0 stale dropped
+note: map-projection.json belongs to a retired or missing category
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py complexity-class  [0s, exit 0]
+complexity-class: Complexity Zoo 97/192, Wikipedia 94/192
+

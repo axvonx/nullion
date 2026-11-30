@@ -1,10 +1,11 @@
 """LLM calls for the content pipeline (scripts/bank/pipeline.py). Stdlib only.
 
-Two backends, both headless:
+Backends, all headless:
   gemini  `agy -p <prompt> --model gemini-4-hydrogen-low --dangerously-skip-permissions`, cwd = the repo. The
           prompt tells the model to WRITE a JSON file; we read and validate that file (stdout is the fallback).
   haiku   `claude -p --model haiku --tools ""`, prompt on stdin, JSON on stdout. No tools means no permission
           prompts; we write any files ourselves.
+  sonnet  the same lean `claude -p`, on Sonnet: for judgement calls Haiku was unsure of (inbox-triage.py).
 
 Every output is validated by a caller-supplied function (raises ValueError with a message that says what is
 wrong). On a failure the call is retried ONCE with that message appended to the prompt, then LLMError is raised.
@@ -36,6 +37,7 @@ from typing import Any, Callable
 REPO = pathlib.Path(__file__).resolve().parent.parent.parent
 GEMINI_MODEL = os.environ.get("NULLION_GEMINI_MODEL", "gemini-4-hydrogen-low")
 HAIKU_MODEL = os.environ.get("NULLION_HAIKU_MODEL", "claude-haiku-5-5")
+SONNET_MODEL = os.environ.get("NULLION_SONNET_MODEL", "claude-sonnet-5-5")  # judgement calls Haiku was unsure of (inbox-triage.py)
 A_BACKEND = os.environ.get("NULLION_A_BACKEND", "claude")  # agy (Gemini) is out of credits since 2026-11-28
 A_MODEL = os.environ.get("NULLION_A_MODEL", "claude-haiku-5-5")
 if A_BACKEND not in ("agy", "claude"):
@@ -145,6 +147,8 @@ def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.P
             r = run_group(["agy", "-p", prompt, "--model", GEMINI_MODEL, "--dangerously-skip-permissions"])
     elif model == "haiku":
         r = claude_text(HAIKU_MODEL, prompt)
+    elif model == "sonnet":
+        r = claude_text(SONNET_MODEL, prompt)
     else:
         raise LLMError(f"unknown model backend {model!r}")
     who = f"{model} via claude:{A_MODEL}" if model == "gemini" and A_BACKEND == "claude" else model

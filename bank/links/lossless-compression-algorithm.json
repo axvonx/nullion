@@ -1,6 +1,7 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Lossless_compression",
  "answers": {
+  "842": "https://en.wikipedia.org/wiki/842_(compression_algorithm)",
   "AZ64": "https://en.wikipedia.org/wiki/AZ64",
   "Algorithm BSTW": "https://en.wikipedia.org/wiki/Algorithm_BSTW",
   "Binary Ordered Compression for Unicode": "https://en.wikipedia.org/wiki/Binary_Ordered_Compression_for_Unicode",
@@ -27,6 +28,7 @@
   "Huffman coding": "https://en.wikipedia.org/wiki/Huffman_coding",
   "Huffyuv": "https://en.wikipedia.org/wiki/Huffyuv",
   "JBIG": "https://en.wikipedia.org/wiki/JBIG",
+  "JBIG2": "https://en.wikipedia.org/wiki/JBIG2",
   "LZ4": "https://en.wikipedia.org/wiki/LZ4_(compression_algorithm)",
   "LZ4HC": "https://github.com/lz4/lz4",
   "LZ77": "https://en.wikipedia.org/wiki/LZ77_and_LZ78#LZ77",
@@ -38,6 +40,7 @@
   "LZMA2": "https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Markov_chain_algorithm",
   "LZO": "https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Oberhumer",
   "LZRW": "https://en.wikipedia.org/wiki/LZRW",
+  "LZS": "https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Stac",
   "LZSS": "https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Storer%E2%80%93Szymanski",
   "LZW": "https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Welch",
   "LZWL": "https://en.wikipedia.org/wiki/LZWL",
@@ -79,7 +82,6 @@
   "dynamic Markov compression": "https://en.wikipedia.org/wiki/Dynamic_Markov_compression",
   "move-to-front transform": "https://en.wikipedia.org/wiki/Move-to-front_transform",
   "range coding": "https://en.wikipedia.org/wiki/Range_coding",
-  "run-length encoding": "https://en.wikipedia.org/wiki/Run-length_encoding",
-  "842": "https://en.wikipedia.org/wiki/842_(compression_algorithm)"
+  "run-length encoding": "https://en.wikipedia.org/wiki/Run-length_encoding"
  }
 }

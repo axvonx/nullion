@@ -8,3 +8,17 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 stream-cipher: {'cid': 'stream-cipher', 'applied': 0, 'proposed': 2, 'dropped': 2}
 1 categories: 0 entries got aliases, 2 proposals
 
+--- haiku call, 13s, exit 0, prompt 4818 chars, stdout 310 chars
+{"aliases": {"SNOW 2.0": ["SNOW2"], "Schlüsselgerät 41": ["SG-41", "Schluesselgeraet 41"]}, "queries": {"Pypy": "Pypy stream cipher", "Moustique": "Moustique stream cipher", "Edon80": "Edon80 stream cipher", "Pomaranch": "Pomaranch stream cipher", "Fubuki": "Fubuki stream cipher", "Py6": "Py6 stream cipher"}}
+stderr: usage: 3348 in, 2721 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py stream-cipher --bare-only --with-search  [13s, exit 0]
+stream-cipher: {'cid': 'stream-cipher', 'applied': 0, 'proposed': 2, 'dropped': 0}
+1 categories: 0 entries got aliases, 2 proposals
+
+--- haiku call, 17s, exit 0, prompt 4768 chars, stdout 154 chars
+{"aliases": {"NLS": ["Non-Linear Stream Cipher"], "Schlüsselgerät 41": ["SG-41", "Schlusselgerat 41"]}, "queries": {"MOSQUITO": "Mosquito stream cipher"}}
+stderr: usage: 3320 in, 3618 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py stream-cipher --bare-only --with-search  [17s, exit 0]
+stream-cipher: {'cid': 'stream-cipher', 'applied': 0, 'proposed': 2, 'dropped': 1}
+1 categories: 0 entries got aliases, 2 proposals
+

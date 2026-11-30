@@ -40,9 +40,11 @@ id: compiler-optimization · domain: languages-tools · status: approved
 ## Memory leak
 - Escape analysis (auto)
 - copy elision (auto)
+- Induction variable elimination | Induction variable (auto)
 
 ## Race condition
 - whole-program devirtualization | devirtualization | WholeProgramDevirt (auto)
+- Local value numbering (auto)
 
 ## Heisenbug
 - argument promotion (auto)
@@ -125,8 +127,5 @@ id: compiler-optimization · domain: languages-tools · status: approved
   note: Uses a finite automaton over control-flow paths to thread redundant conditional branches.
 
 ## Inbox
-- Local value numbering (suggested: race)
 - Induction variable recognition and elimination (suggested: heisenbug)
 - Constant folding and propagation (suggested: off-by-one)
-- Chaitin's algorithm (suggested: leak)
-- Induction variable elimination | Induction variable (suggested: leak)

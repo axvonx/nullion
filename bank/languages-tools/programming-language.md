@@ -3,7 +3,7 @@ id: programming-language · domain: languages-tools · status: approved
 > Any programming language, current or historical.
 
 ## Off-by-one
-- Python
+- Python | Jython
 - JavaScript | js | ECMAScript
 - Java
 - C
@@ -123,6 +123,9 @@ id: programming-language · domain: languages-tools · status: approved
 - Ampersand | .adg language | Ampersand language | Ampersand-lang (auto)
 - Helium (auto)
 - Jai (auto)
+- ColdFusion (auto)
+- Groovy (auto)
+- J++ (auto)
 
 ## Memory leak
 - Erlang
@@ -160,7 +163,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Server Side Includes | SSI | Server-parsed HTML | SHTML (auto)
 - Business Process Execution Language | BPEL | BPEL4WS | WS-BPEL (auto)
 - AspectJ (auto)
-- AutoLISP (auto)
+- AutoLISP | Visual LISP (auto)
 - Game Maker Language (auto)
 - Turbo C++ | Borland Turbo C++ | tcc (auto)
 - Wolfram Language | Wolfram | .nb | .wl | Mathematica language (auto)
@@ -395,6 +398,16 @@ id: programming-language · domain: languages-tools · status: approved
 - Alpaca (auto)
 - Viper (auto)
 - Qi (auto)
+- M (MUMPS) | M (auto)
+- Pig Latin | Apache Pig latin (auto)
+- DinkC (auto)
+- @Formula (auto)
+- IBM Basic Assembly Language | IBM Basic assembly language and successors (auto)
+- JScript .NET (auto)
+- Kodu (auto)
+- NSIS | Nullsoft Scriptable Install System (auto)
+- Pure Data (auto)
+- Serpent (auto)
 
 ## Race condition
 - APL
@@ -477,7 +490,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Austral (auto)
 - BQN (auto)
 - Uiua (auto)
-- Modula-2 (auto)
+- Modula-2 | TopSpeed Modula-2 | Topspeed (auto)
 - INTERCAL (auto)
 - LOLCODE (auto)
 - Oberon (auto)
@@ -526,6 +539,13 @@ id: programming-language · domain: languages-tools · status: approved
 - MUMPS | Massachusetts General Hospital Utility Multi-Programming System | Multi-User Multi-Programming System (auto)
 - Guppy (auto)
 - S2 (auto)
+- CFEngine (auto)
+- Easy PL/I (auto)
+- Easytrieve Plus (auto)
+- Power Query M | M Formula language (auto)
+- MHEG-5 (auto)
+- POV-Ray SDL (auto)
+- QtScript (auto)
 
 ## Heisenbug
 - BCPL
@@ -1896,52 +1916,29 @@ id: programming-language · domain: languages-tools · status: approved
 - COMPASS (auto)
 - Ezhil (auto)
 - Mortran (auto)
+- BlooP (auto)
+- GOTRAN (auto)
+- Tensilica Instruction Extension (auto)
 
 ## Bit Flip
 - Plankalkül | plankalkul
   note: Konrad Zuse, 1942–45: the first high-level language, implemented decades later.
 
 ## Inbox
-- M (MUMPS) | M (suggested: leak)
-- Pig Latin | Apache Pig latin (suggested: leak)
-- BlooP (suggested: heisenbug)
 - Calcpad (suggested: heisenbug)
-- CFEngine (suggested: race)
-- ColdFusion (suggested: npe)
-- DinkC (suggested: leak)
 - DAX (suggested: leak)
-- Easy PL/I (suggested: race)
-- Easytrieve Plus (suggested: race)
-- @Formula (suggested: leak)
-- GOTRAN (suggested: heisenbug)
 - Grasshopper (suggested: race)
-- Groovy (suggested: npe)
-- IBM Basic Assembly Language | IBM Basic assembly language and successors (suggested: leak)
-- J++ (suggested: npe)
-- JScript .NET (suggested: leak)
-- Jython (suggested: npe)
-- Kodu (suggested: leak)
 - LANSA (suggested: race)
 - LIL (suggested: heisenbug)
 - LINC (suggested: heisenbug)
 - LLL (suggested: heisenbug)
-- Power Query M | M Formula language (suggested: race)
 - Machine code (suggested: npe)
 - Magma (suggested: race)
 - Maxima (suggested: race)
-- MHEG-5 (suggested: race)
 - MuPAD (suggested: leak)
-- NSIS | Nullsoft Scriptable Install System (suggested: leak)
 - PortablE (suggested: heisenbug)
-- POV-Ray SDL (suggested: race)
-- Pure Data (suggested: leak)
-- QtScript (suggested: race)
 - Rocq (suggested: leak)
-- Serpent (suggested: leak)
 - SPL (suggested: leak)
-- Tensilica Instruction Extension (suggested: heisenbug)
-- TopSpeed Modula-2 | Topspeed (suggested: race)
-- Visual LISP (suggested: heisenbug)
 - YQL (suggested: heisenbug)
 - LETA (AI assistant) | Leta CAI Technology | LETA legal AI (suggested: heisenbug)
 - ARTEMIS (pentest platform) | ARTEMIS CAI | ARTEMIS Hunt Reveal Strike | Scanope (suggested: heisenbug)

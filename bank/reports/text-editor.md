@@ -83,3 +83,14 @@ In the bank file but not scored: acme, alpha, alphatk, amp, aquamacs, atom, bbed
 - **Memory leak** (2): Brief, Light Table
 - **Race condition** (5): Epsilon, KEDIT, mcedit, TED Notepad, The SemWare Editor
 - **Heisenbug** (44): Red, Tex-Edit Plus, WinEdt, DR-DOS EDIT, Pe, E (1970s text editor), Lapis, LEXX, O26, STET, SETEDIT, PolyEdit, Eddie, EDIX, Univac Text Editor, Edinburgh Compatible Context Editor, DEC SED, Freemacs, MarkEdit, Apostrophe, Fresh, FXite, HTE, EncryptPad, elementary Code, DeforaOS Editor, EDT (Univac), E (PC DOS), ED (CP/M), QUED/M, GoMate, Aewan, MINCE, MoonEdit, Source Program Maintenance Online II, bvi, aee, Xeditor, Cream, CPEditor, Xerlin, Jedit X, e93, ecrire
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Arachnophilia, GoldED, TPU.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/text-editor.md: 1.
+- Left for you in the Inbox: 7.

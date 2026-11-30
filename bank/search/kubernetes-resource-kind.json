@@ -25,8 +25,10 @@
  "Endpoints": "Kubernetes Endpoints resource",
  "LimitRange": "Kubernetes LimitRange",
  "IPAddress": "Kubernetes IPAddress networking API",
+ "Binding": "Kubernetes Binding API resource",
  "CSIDriver": "Kubernetes CSIDriver storage",
  "CertificateSigningRequest": "Kubernetes CertificateSigningRequest",
+ "StorageVersion": "Kubernetes StorageVersion API resource",
  "MutatingAdmissionPolicyBinding": "Kubernetes MutatingAdmissionPolicyBinding",
  "MutatingAdmissionPolicy": "Kubernetes MutatingAdmissionPolicy",
  "ClusterTrustBundle": "Kubernetes ClusterTrustBundle",
@@ -65,5 +67,6 @@
  "Event": "Kubernetes Event",
  "Workload": "Kubernetes Workload API",
  "StorageClass": "Kubernetes StorageClass",
+ "StorageVersionMigration": "Kubernetes StorageVersionMigration API resource",
  "FlowSchema": "Kubernetes FlowSchema API Priority and Fairness"
 }

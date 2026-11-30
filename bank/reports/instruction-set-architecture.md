@@ -57,3 +57,14 @@ In the bank file but not scored: 6502, 8051, 8086, aarch64, adapteva epiphany, a
 - **Memory leak** (6): AVR32, Nova, Clipper, 6800, 8080, Transputer
 - **Race condition** (5): 6809, Motorola 88000, TRIPS architecture, Intel iAPX 432, TMS320
 - **Heisenbug** (14): eSi-RISC, PDP-8, System/370, DLX, DEC PRISM, MIPS-X, NS320xx, S+core, Nios II, Unicore, Burroughs B6x00-7x00, Unisys 2200 Series, Elbrus 2000, PDP-5
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (30): EISC, AM29000, SHARC, ARCompact, WE 32000, XAP, CDC 160 series, CDC 3000 series, CDC 6000 series, M8C, PDP-1, MIX, Fujitsu FR, CP1600, IBM Series/1, IBM System/7, ROMP, C166, MCS-48, i860, MAXQ, Motorola 6805, Freescale HC11, ColdFire, COP8, CR16, 78K0R, 78K/0S, 78K/I, OpenRISC 1000.
+- Folded into an existing answer as an alias (18): ARMv2 -> ARM, ARMv3 -> ARM, ARMv4 -> ARM, PIC17 -> PIC, PIC18 -> PIC, MIPS III -> MIPS, MIPS IV -> MIPS, V850E1 -> NEC V850, V850ES -> NEC V850, V850E2 -> NEC V850, V850E2S -> NEC V850, SH-2 -> SuperH, SH2-DSP -> SuperH, SH-2A -> SuperH, SH-3 -> SuperH, SH-3E -> SuperH, SH3-DSP -> SuperH, SH-4A -> SuperH.
+- Rejected to design/inbox-rejected/instruction-set-architecture.md: 4.
+- Left for you in the Inbox: 38.

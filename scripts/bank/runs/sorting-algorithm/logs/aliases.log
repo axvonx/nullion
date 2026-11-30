@@ -15,3 +15,17 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 sorting-algorithm: {'cid': 'sorting-algorithm', 'applied': 0, 'proposed': 3, 'dropped': 3}
 1 categories: 0 entries got aliases, 3 proposals
 
+--- haiku call, 9s, exit 0, prompt 5382 chars, stdout 260 chars
+{"aliases": {"bubble sort": ["sinking sort"], "gnome sort": ["stupid sort"], "tree sort": ["binary tree sort"], "American flag sort": ["in-place MSD radix sort"]}, "queries": {"Fluxsort": "Fluxsort sorting algorithm", "Crumsort": "Crumsort sorting algorithm"}}
+stderr: usage: 3382 in, 1879 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py sorting-algorithm --bare-only --with-search  [10s, exit 0]
+sorting-algorithm: {'cid': 'sorting-algorithm', 'applied': 0, 'proposed': 2, 'dropped': 2}
+1 categories: 0 entries got aliases, 2 proposals
+
+--- haiku call, 7s, exit 0, prompt 5393 chars, stdout 240 chars
+{"aliases": {"Sorting network": ["comparator network"], "gnome sort": ["stupid sort"], "tree sort": ["binary tree sort"], "American flag sort": ["in-place MSD radix sort"]}, "queries": {"Weak-heap sort": "Weak heap sort sorting algorithm"}}
+stderr: usage: 3387 in, 1335 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py sorting-algorithm --bare-only --with-search  [7s, exit 0]
+sorting-algorithm: {'cid': 'sorting-algorithm', 'applied': 0, 'proposed': 2, 'dropped': 2}
+1 categories: 0 entries got aliases, 2 proposals
+

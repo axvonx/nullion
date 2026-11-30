@@ -1,0 +1,26 @@
+--- sonnet call, 11s, exit 0, prompt 10858 chars, stdout 3657 chars
+:"accept","why":"ARINC 818 is a documented avionics video protocol standard."},{"n":23,"v":"accept","why":"ITU G.hn home networking standard (G.9960)."},{"n":24,"v":"accept","why":"DCAP is a Cisco DLSw client access protocol, RFC 2114."},{"n":25,"v":"accept","why":"Econet is Acorn's historic networking protocol."},{"n":26,"v":"alias","of":"Wi-Fi","why":"IEEE 802.11 is the Wi-Fi standard; unsure it's in bank."},{"n":27,"v":"unsure","of":"","why":"IEEE 802.16 WiMAX, wireless standard; borderline whether counted."},{"n":28,"v":"accept","why":"Link Aggregation Control Protocol, IEEE 802.1AX."},{"n":29,"v":"accept","why":"LattisNet was SynOptics' historic vendor protocol/networking system."},{"n":30,"v":"accept","why":"Link Layer Discovery Protocol, IEEE 802.1AB."},{"n":31,"v":"unsure","of":"","why":"Q.710 SS7 variant; name form awkward and rarely typed."},{"n":32,"v":"accept","why":"Neighbor Discovery Protocol, RFC 4861."},{"n":33,"v":"accept","why":"Password Authentication Protocol, PPP auth, RFC 1334."},{"n":34,"v":"accept","why":"Resilient Packet Ring, IEEE 802.17."},{"n":35,"v":"accept","why":"Spanning Tree Protocol, IEEE 802.1D."},{"n":36,"v":"accept","why":"Split Multi-Link Trunking is a Nortel/Avaya vendor protocol."},{"n":37,"v":"accept","why":"Shortest Path Bridging, IEEE 802.1aq."},{"n":38,"v":"accept","why":"Message Transfer Part is an SS7 protocol layer."},{"n":39,"v":"unsure","of":"","why":"Network Service Part is SS7 grouping of MTP3+SCCP, not a protocol itself."}]}
+stderr: usage: 5375 in, 1737 out
+--- sonnet call, 9s, exit 0, prompt 9234 chars, stdout 2487 chars
+S7) is a protocol, but name is ambiguous."},
+{"n":11,"v":"accept","why":"AppleTalk Data Stream Protocol is a real AppleTalk protocol."},
+{"n":12,"v":"unsure","why":"AppleTalk Session Protocol real, but ASP is ambiguous with other expansions."},
+{"n":13,"v":"accept","why":"iSNS is specified in RFC 4171."},
+{"n":14,"v":"accept","why":"NetBEUI is a documented historic Microsoft/IBM protocol."},
+{"n":15,"v":"unsure","why":"NCP ambiguous: NetWare Core Protocol vs ARPANET Network Control Protocol; both valid."},
+{"n":16,"v":"accept","why":"Remote Procedure Call protocol, ONC RPC specified in RFC 5531."},
+{"n":17,"v":"unsure","why":"AppleTalk Zone Information Protocol real, but ZIP also means file format."},
+{"n":18,"v":"accept","why":"SSL is a historic secure transport protocol, widely named."},
+{"n":19,"v":"accept","why":"Lightweight Presentation Protocol is specified in RFC 1085."},
+{"n":20,"v":"accept","why":"X.25 PAD is an ITU-T protocol (X.3, X.28, X.29)."},
+{"n":21,"v":"accept","why":"SOAP is a W3C messaging protocol, commonly called a protocol."},
+{"n":22,"v":"accept","why":"Cisco HDLC is a vendor link-layer protocol."},
+{"n":23,"v":"accept","why":"IEEE 1905.1 is an IEEE standard for hybrid home networking."},
+{"n":24,"v":"accept","why":"RFCOMM is a Bluetooth serial-emulation protocol."},
+{"n":25,"v":"alias","of":"SFTP","why":"SSH File Transfer Protocol is SFTP, assuming SFTP is in the category."},
+{"n":26,"v":"accept","why":"X11 is the X Window System network protocol."}
+]}
+stderr: usage: 4805 in, 1211 out
+--- haiku call, 12s, exit 0, prompt 7619 chars, stdout 2113 chars
+ainly to avionics specialists, so heisenbug is too deep; leak fits better."}, "LACP": {"member": true, "tier_ok": true, "why": "Link Aggregation Control Protocol is specified in IEEE 802.1AX, and the LACP article exists. Many networking people know it, which fits null pointer exception."}, "RPR": {"member": true, "tier_ok": true, "why": "Resilient Packet Ring is the IEEE 802.17 protocol, with a Wikipedia article. Domain and systems people know it, which fits memory leak."}, "TRILL": {"member": true, "tier_ok": true, "why": "TRILL (Transparent Interconnection of Lots of Links) is an IETF protocol in RFC 5556 with a Wikipedia article. Networking specialists know it, which fits memory leak."}, "NBF": {"member": true, "tier_ok": true, "why": "NetBIOS Frames is a historic protocol, documented in the NBF article. Specialist knowledge fits race condition."}, "iSNS": {"member": true, "tier_ok": true, "why": "Internet Storage Name Service (RFC 4171) appears in the source line under Wikipedia Category:Network protocols. Storage and systems people know it, which fits memory leak."}, "X.25 PAD": {"member": false, "tier_ok": true, "why": "Packet Assembler/Disassembler is a device or function, not a protocol name. The actual protocols are X.3, X.28 and X.29, and no source line names this entry."}, "X11": {"member": true, "tier_ok": true, "why": "X11 is the X Window System network protocol, listed under Wikipedia Category:Network protocols. Systems people know it, which fits memory leak."}}
+stderr: usage: 4125 in, 2431 out

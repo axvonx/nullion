@@ -20,7 +20,7 @@ id: operating-system · domain: os-systems · status: approved
 
 ## Null pointer exception
 - FreeBSD
-- Unix
+- Unix | UNIX Time-Sharing System v2 | UNIX Time-Sharing System v3 | UNIX Time-Sharing System v4 | UNIX Time-Sharing System v5 | UNIX Time-Sharing System v8
 - MS-DOS | dos
 - Windows 8 (auto)
 - GNU | GNU's Not Unix (auto)
@@ -144,7 +144,7 @@ id: operating-system · domain: os-systems · status: approved
 - Windows 10 Mobile | Microsoft Windows 10 Mobile | Windows Phone 10 | Windows Phone 8.2 | Windows Phone 9 (auto)
 - MIUI | Me You I (auto)
 - Firefox OS | B2G | B2G OS | Boot to Gecko OS (auto)
-- Windows Embedded Compact | Microsoft Windows CE | WinCE | Windows CE | Windows Embedded CE | Windows Embedded Compact efficient (auto)
+- Windows Embedded Compact | Microsoft Windows CE | WinCE | Windows CE | Windows Embedded CE | Windows Embedded Compact efficient | Windows Embedded Compact 2013 (auto)
 - Android 12 | Snow Coner (auto)
 - OpenSolaris (auto)
 - Android 13 | Tiramisu (auto)
@@ -345,6 +345,8 @@ id: operating-system · domain: os-systems · status: approved
 - visionOS | rOS (auto)
 - SteamOS (auto)
 - XNU (auto)
+- Pick (auto)
+- IBM System/38 CPF (auto)
 
 ## Race condition
 - Minix
@@ -433,7 +435,7 @@ id: operating-system · domain: os-systems · status: approved
 - Inferno (auto)
 - 386BSD | Jolix (auto)
 - RISC OS (auto)
-- DR-DOS | Digital Research Disk Operating System | Digital Research DOS | Novell DOS 7 | Novell DOS (auto)
+- DR-DOS | Digital Research Disk Operating System | Digital Research DOS | Novell DOS 7 | Novell DOS | DR-DOS 7.06 | OEM DR-DOS 7.06 | DR-DOS 7.07 | OEM DR-DOS 7.07 (auto)
 - Xinuos OpenServer | SCO OpenServer | SCO UNIX | OpenServer (auto)
 - TWRP (auto)
 - Windows XP Professional x64 Edition (auto)
@@ -469,6 +471,10 @@ id: operating-system · domain: os-systems · status: approved
 - Damn Small Linux | DSL (auto)
 - Tiny Core Linux | TCL (auto)
 - L4 | L4 microkernel | L4 kernel | L4 microkernel family (auto)
+- DOS/BATCH-11 | Batch-11/DOS-11 (auto)
+- EXEC II (auto)
+- Accent (auto)
+- PERQ Operating System (auto)
 
 ## Heisenbug
 - THE multiprogramming system | the os
@@ -578,7 +584,7 @@ id: operating-system · domain: os-systems · status: approved
 - Xebian | Xebian Sid (auto)
 - Data General AOS (auto)
 - Wifislax (auto)
-- CP/CMS | Control Program/Cambridge Monitor System (auto)
+- CP/CMS | Control Program/Cambridge Monitor System | CP-67/CMS (auto)
 - OS/8 (auto)
 - Sunwah Linux | Sun Wah RAYS LX (auto)
 - Progeny Componentized Linux | Progeny Debian (auto)
@@ -877,7 +883,7 @@ id: operating-system · domain: os-systems · status: approved
 - Dirty Unicorns (auto)
 - Fuzix OS | FUZIX (auto)
 - SUNMOS | Sandia/UNM Operating System (auto)
-- CDC SCOPE (auto)
+- CDC SCOPE | SCOPE (auto)
 - KallistiOS | KOS (auto)
 - Dolphin OS | Nintendo GameCube system software (auto)
 - PlayStation 5 system software | PS5 system software (auto)
@@ -2091,7 +2097,7 @@ id: operating-system · domain: os-systems · status: approved
 - machine code monitor (auto)
 - TRIPOS (auto)
 - Vine Linux (auto)
-- MP/M (auto)
+- MP/M | MP/M II | MP/M Multi-user version of CP/M-80 MP/M II (auto)
 - Nobara (auto)
 - U-Lite | Ubuntu Lite (auto)
 - Resurrection Remix OS | RROS (auto)
@@ -2252,40 +2258,16 @@ id: operating-system · domain: os-systems · status: approved
 - GNU Mach (auto)
 - Apollo Domain (auto)
 - HongMeng Kernel | HongMeng (auto)
+- CP-6 (auto)
+- Croquet OS | Croquet (auto)
+- IBM 1130 DMS (auto)
 
 ## Bit Flip
 - Atlas Supervisor
   note: Manchester, 1962: arguably the first OS, and where virtual memory began.
 
 ## Inbox
-- Pink (suggested: heisenbug)
-- UNIX Time-Sharing System v2 (suggested: race)
-- UNIX Time-Sharing System v3 (suggested: race)
-- UNIX Time-Sharing System v4 (suggested: race)
-- UNIX Time-Sharing System v5 (suggested: leak)
-- UNIX Time-Sharing System v8 (suggested: race)
-- SCOPE (suggested: leak)
-- MP/M II | MP/M Multi-user version of CP/M-80 MP/M II (suggested: race)
-- DOS/BATCH-11 | Batch-11/DOS-11 (suggested: race)
-- CP-6 (suggested: heisenbug)
-- CP-67/CMS (suggested: race)
-- Linux on IBM Z (suggested: race)
-- IBM 1130 DMS (suggested: heisenbug)
 - IBM System/3 DMS (suggested: heisenbug)
-- IBM System/38 CPF (suggested: leak)
-- Windows Embedded Compact 2013 (suggested: leak)
-- Xbox Series X/S system software (suggested: leak)
-- MontaVista Mobilinux (suggested: heisenbug)
-- EXEC II (suggested: race)
-- PERQ Operating System (suggested: race)
-- Accent (suggested: race)
-- Croquet OS | Croquet (suggested: heisenbug)
-- V (suggested: heisenbug)
-- DR-DOS 7.06 | OEM DR-DOS 7.06 (suggested: race)
-- DR-DOS 7.07 | OEM DR-DOS 7.07 (suggested: race)
 - MERLIN | MERLIN for the Corvus Concept (suggested: heisenbug)
-- Pick (suggested: leak)
 - Serpent OS | SerpaeOS (suggested: heisenbug)
 - LCOS (suggested: heisenbug)
-- Exokernel (suggested: heisenbug)
-- Rump kernel (suggested: heisenbug)

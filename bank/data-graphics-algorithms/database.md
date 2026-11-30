@@ -126,6 +126,7 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Essbase (auto)
 - BaseX (auto)
 - Extensible Storage Engine (auto)
+- DataEase (auto)
 
 ## Race condition
 - StarRocks (auto)
@@ -146,6 +147,8 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Starcounter (auto)
 - TerminusDB (auto)
 - Xeround (auto)
+- Aster Data nCluster | Aster Data Systems (auto)
+- Progress OpenEdge (auto)
 
 ## Heisenbug
 - Hologres (auto)
@@ -255,21 +258,16 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Postgres Plus Advanced Server (auto)
 - SAND CDBMS (auto)
 - WebScaleSQL (auto)
+- Britton Lee IDM | Britton Lee IDMs (auto)
+- Polyhedra (auto)
+- Unisys RDMS 2200 (auto)
+- IBM PRTV (auto)
 
 ## Bit Flip
 - Ocient
   note: A hyperscale SQL data warehouse from the Chicago startup founded by Cleversafe's creator.
 
 ## Inbox
-- Britton Lee IDM | Britton Lee IDMs (suggested: heisenbug)
 - DM/BASIS Plus (suggested: heisenbug)
-- Pick (suggested: race)
-- Aster Data nCluster | Aster Data Systems (suggested: race)
 - EDB Postgres Advanced Server | EnterpriseDB (suggested: race)
 - Percona XtraDB Cluster (suggested: race)
-- Polyhedra (suggested: heisenbug)
-- Progress OpenEdge (suggested: race)
-- Unisys RDMS 2200 (suggested: heisenbug)
-- IBM PRTV (suggested: heisenbug)
-- DataEase (suggested: leak)
-- Britton Lee (suggested: heisenbug)

@@ -61,3 +61,14 @@ In the bank file but not scored: asn.1, avro, bencode, bson, cap'n proto, cbor, 
 - **Memory leak** (7): Efficient XML Interchange, PHP serialize, JSON-LD, Netstring, SGML, Action Message Format, Delimiter-separated values
 - **Race condition** (5): PER, Common Data Representation, Fast Infoset, Turtle, WDDX
 - **Heisenbug** (9): OGDL, OpenDDL, SDXF, HDT, JsonML, IDoc, Data Interchange Format, JData, Recutils
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): OER, Netstrings, OPC UA Binary, BER, DER, XER, JER, GSER.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/serialization-format.md: 0.
+- Left for you in the Inbox: 5.

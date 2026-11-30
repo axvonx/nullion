@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 serialization-format: {'cid': 'serialization-format', 'applied': 0, 'proposed': 10, 'dropped': 2}
 1 categories: 0 entries got aliases, 10 proposals
 
+--- haiku call, 10s, exit 0, prompt 5619 chars, stdout 1188 chars
+{"aliases": {"JSON-LD": ["JSON for Linked Data"], "SGML": ["Standard Generalized Markup Language"], "WDDX": ["Web Distributed Data Exchange"], "IDoc": ["Intermediate Document", "SAP IDoc"], "BER": ["Basic Encoding Rules"], "Turtle": ["Terse RDF Triple Language", "TTL"], "Recutils": ["GNU recutils"], "OPC UA Binary": ["OPC Unified Architecture Binary"], "DER": ["Distinguished Encoding Rules"], "XER": ["XML Encoding Rules"], "JER": ["JSON Encoding Rules"], "PER": ["Packed Encoding Rules"], "OER": ["Octet Encoding Rules"], "Common Data Representation": ["CDR"], "GSER": ["Generic String Encoding Rules"], "HDT": ["Header Dictionary Triples"], "JsonML": ["JSON Markup Language"], "Efficient XML Interchange": ["EXI"], "OpenDDL": ["Open Data Description Language"], "OGDL": ["Ordered Graph Data Language"]}, "queries": {"BER": "Basic Encoding Rules ASN.1 BER format", "Netstrings": "netstrings data encoding format", "OPC UA Binary": "OPC UA Binary encoding format", "DER": "Distinguished Encoding Rules ASN.1 DER", "XER": "XML Encoding Rules ASN.1 XER", "JER": "JSON Encoding Rules ASN.1 JER", "OER": "Octet Encoding Rules ASN.1 OER", "GSER": "GSER Generic String Encoding Rules LDAP"}}
+stderr: usage: 3450 in, 2143 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py serialization-format --bare-only --with-search  [10s, exit 0]
+serialization-format: {'cid': 'serialization-format', 'applied': 0, 'proposed': 16, 'dropped': 4}
+1 categories: 0 entries got aliases, 16 proposals
+

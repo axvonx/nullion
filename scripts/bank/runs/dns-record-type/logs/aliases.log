@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 dns-record-type: {'cid': 'dns-record-type', 'applied': 0, 'proposed': 15, 'dropped': 9}
 1 categories: 0 entries got aliases, 15 proposals
 
+--- haiku call, 20s, exit 0, prompt 5204 chars, stdout 2252 chars
+rent synchronization"], "RP": ["responsible person"], "HIP": ["host identity protocol"], "EID": ["endpoint identifier"], "NIMLOC": ["Nimrod locator"], "ATMA": ["ATM address"], "SINK": ["kitchen sink"], "TALINK": ["trust anchor link"], "UINFO": ["user information"], "UID": ["user identifier"], "GID": ["group identifier"], "DOA": ["Digital Object Architecture"], "TA": ["DNSSEC trust anchor"], "NBSTAT": ["NetBIOS node status"]}, "queries": {"NULL": "NULL DNS resource record type", "MD": "MD DNS record type mail destination", "MF": "MF DNS record type mail forwarder", "MINFO": "MINFO DNS record type mailbox information", "MB": "MB DNS record type mailbox", "MG": "MG DNS record type mail group", "MR": "MR DNS record type mail rename", "NXT": "NXT DNS record type DNSSEC next", "A6": "A6 DNS record type IPv6 address chain", "UNSPEC": "UNSPEC DNS record type unspecified", "NB": "NB DNS record type NetBIOS name", "EID": "EID DNS record type endpoint identifier", "NIMLOC": "NIMLOC DNS record type Nimrod locator", "ATMA": "ATMA DNS record type ATM address", "SINK": "SINK DNS record type kitchen sink", "RKEY": "RKEY DNS record type", "TALINK": "TALINK DNS record type trust anchor link", "UINFO": "UINFO DNS record type user information", "UID": "UID DNS record type user identifier", "GID": "GID DNS record type group identifier", "DOA": "DOA DNS record type Digital Object Architecture", "TA": "TA DNS record type DNSSEC trust anchor", "NBSTAT": "NBSTAT DNS record type NetBIOS node status"}}
+stderr: usage: 3586 in, 5091 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py dns-record-type --bare-only --with-search  [20s, exit 0]
+dns-record-type: {'cid': 'dns-record-type', 'applied': 0, 'proposed': 29, 'dropped': 7}
+1 categories: 0 entries got aliases, 29 proposals
+

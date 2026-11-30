@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 complexity-class: {'cid': 'complexity-class', 'applied': 0, 'proposed': 4, 'dropped': 4}
 1 categories: 0 entries got aliases, 4 proposals
 
+--- haiku call, 38s, exit 0, prompt 6837 chars, stdout 4855 chars
+lass", "BPTIME": "BPTIME bounded-error probabilistic time complexity class", "CNP": "CNP counting NP complexity class", "CZK": "CZK computational zero-knowledge complexity class", "1NAuxPDA": "1NAuxPDA one-way nondeterministic auxiliary pushdown automata", "AW[*]": "AW[*] parameterized complexity class", "BPP/rlog": "BPP/rlog randomized logarithmic advice complexity class", "BPP-OBDD": "BPP-OBDD ordered binary decision diagrams complexity class", "BPQP": "BPQP bounded-error probabilistic quasi-polynomial time", "BQNC": "BQNC quantum NC complexity class", "BQNP": "BQNP bounded-error quantum NP complexity class", "BQP/log": "BQP/log quantum complexity class logarithmic advice", "BQP/mlog": "BQP/mlog quantum complexity class", "BQP/qlog": "BQP/qlog quantum complexity class", "BQP-OBDD": "BQP-OBDD quantum ordered binary decision diagrams complexity class", "BQP_CTC": "BQP_CTC quantum closed timelike curves complexity class", "k-BWBP": "k-BWBP bounded width branching programs complexity class", "CC^0": "CC0 counting circuits complexity class", "C_kP": "C_kP counting class complexity", "coModkP": "coModkP modular counting complexity class", "DQC1": "DQC1 deterministic quantum computation one clean qubit", "DQP": "DQP quantum complexity class", "EESPACE": "EESPACE double exponential space complexity class", "AvBPP": "AvBPP average-case BPP complexity class", "BPP/mlog": "BPP/mlog complexity class logarithmic advice", "Dyn-TC0": "Dyn-TC0 dynamic threshold circuits complexity class"}}
+stderr: usage: 4522 in, 10109 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py complexity-class --bare-only --with-search  [38s, exit 0]
+complexity-class: {'cid': 'complexity-class', 'applied': 0, 'proposed': 13, 'dropped': 14}
+1 categories: 0 entries got aliases, 13 proposals
+

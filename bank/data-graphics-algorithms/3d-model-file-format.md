@@ -35,10 +35,16 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - AMF | Additive Manufacturing File Format (auto)
 - MD5 | MD5mesh | id Tech 4 model (auto)
 - MDC (auto)
+- JT (auto)
+- U3D (auto)
+- Rhinoceros 3DM | Rhino 3D Models (auto)
 
 ## Race condition
 - Ogre XML (auto)
 - SMD | Studiomdl Data (auto)
+- IPT (auto)
+- GTS (auto)
+- DWF | Autodesk Design Web Format (auto)
 
 ## Heisenbug
 - Assbin (auto)
@@ -80,20 +86,12 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - BIP (suggested: race)
-- F3D (suggested: leak)
 - MTL (suggested: npe)
-- POV-Ray | POV (suggested: leak)
 - Draco | DRC (suggested: race)
 - E57 (suggested: race)
-- JT (suggested: leak)
-- IPT (suggested: race)
 - PRC (suggested: heisenbug)
 - RVM (suggested: heisenbug)
-- U3D (suggested: leak)
-- GTS (suggested: race)
 - VDA-FS | VDA (suggested: heisenbug)
 - ACIS (suggested: leak)
-- DWF | Autodesk Design Web Format (suggested: race)
-- Rhinoceros 3DM | Rhino 3D Models (suggested: leak)
 - OFF (Object File Format) | Geomview OFF (suggested: leak)
 - Rhino 3DM | Rhino 2~8 3D Models (suggested: leak)

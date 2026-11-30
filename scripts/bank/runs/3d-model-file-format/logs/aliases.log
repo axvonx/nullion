@@ -1,3 +1,10 @@
 --- haiku call, 18s, exit 0, prompt 3544 chars, stdout 395 chars
 {"aliases": {"STL": ["Standard Triangle Language"], "VRML": ["Virtual Reality Markup Language"], "MAX": ["3D Studio Max"], "DWG": ["AutoCAD"], "COLLADA": ["Collaborative Design Activity"], "Q3BSP": ["Quake 3 BSP"], "X3D": ["Extensible 3D"], "STEP": ["Standard for the Exchange of Product Model Data"], "IGES": ["Initial Graphics Exchange Specification"], "MD3": ["Quake 3 model"]}, "merges": []}
 stderr: usage: 2985 in, 3923 out
+--- haiku call, 8s, exit 0, prompt 4636 chars, stdout 530 chars
+{"aliases": {"X3D": ["Extensible 3D"], "JT": ["Jupiter Tessellation"], "U3D": ["Universal 3D"], "IPT": ["Inventor part"], "GTS": ["GNU Triangulated Surface"], "Assbin": ["Assimp binary"], "Assjson": ["Assimp JSON"], "Assxml": ["Assimp XML"]}, "queries": {"JT": "JT Jupiter Tessellation 3D CAD format", "U3D": "U3D Universal 3D file format", "Rhinoceros 3DM": "Rhinoceros 3DM file format", "IPT": "IPT Autodesk Inventor part file format", "GTS": "GNU Triangulated Surface GTS file format", "DWF": "DWF Design Web Format Autodesk"}}
+stderr: usage: 3088 in, 1445 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py 3d-model-file-format --bare-only --with-search  [8s, exit 0]
+3d-model-file-format: {'cid': '3d-model-file-format', 'applied': 0, 'proposed': 8, 'dropped': 0}
+1 categories: 0 entries got aliases, 8 proposals
+

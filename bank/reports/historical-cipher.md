@@ -71,3 +71,14 @@ In the bank file but not scored: adfgvx, adfgx, affine cipher, alberti cipher, a
 - **Memory leak** (5): Tap code, Grille (cryptography), SIGABA, Typex, Polyalphabetic cipher
 - **Race condition** (10): Trifid cipher, Two-square cipher, Chaocipher, Great Cipher, M-94 (cipher machine), Straddling checkerboard, Combined Cipher Machine, KL-7, NEMA (machine), Shackle code
 - **Heisenbug** (21): Rasterschlüssel 44, Reihenschieber, Arnold Cipher, Mlecchita vikalpa, Reservehandverfahren, Sheshach, BID/60, Fialka, Lacida, M-325, OMI cryptograph, PC Bruno, SIGCUM, Schlüsselgerät 39, Schlüsselgerät 41, Type A Cipher Machine, Alphabetum Kaldeorum, The Alphabet Cipher, Cadix, DRYAD, Wahlwort
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Trithemius cipher, Myszkowski transposition cipher, Route cipher, Slidex.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/historical-cipher.md: 0.
+- Left for you in the Inbox: 5.

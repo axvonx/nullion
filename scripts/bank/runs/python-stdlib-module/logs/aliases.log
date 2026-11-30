@@ -14,3 +14,13 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 python-stdlib-module: {'cid': 'python-stdlib-module', 'applied': 0, 'proposed': 15, 'dropped': 6}
 1 categories: 0 entries got aliases, 15 proposals
 
+--- haiku call, 21s, exit 0, prompt 7835 chars, stdout 3276 chars
+: "Python xml.sax.saxutils module", "sitecustomize": "Python sitecustomize module", "dbm.gnu": "Python dbm.gnu module", "dbm.ndbm": "Python dbm.ndbm module", "dbm.sqlite3": "Python dbm.sqlite3 module", "email.mime.nonmultipart": "Python email.mime.nonmultipart module", "encodings.idna": "Python encodings.idna module", "encodings.mbcs": "Python encodings.mbcs module", "encodings.utf_8_sig": "Python encodings.utf_8_sig codec module", "pathlib.types": "Python pathlib.types module", "profiling": "Python profiling module", "test.support.bytecode_helper": "Python test.support.bytecode_helper module", "test.support.import_helper": "Python test.support.import_helper module", "test.support.os_helper": "Python test.support.os_helper module", "test.support.script_helper": "Python test.support.script_helper module", "test.support.socket_helper": "Python test.support.socket_helper module", "test.support.threading_helper": "Python test.support.threading_helper module", "test.support.warnings_helper": "Python test.support.warnings_helper module", "tkinter.commondialog": "Python tkinter.commondialog module", "turtledemo": "Python turtledemo module", "wsgiref.headers": "Python wsgiref.headers module", "wsgiref.types": "Python wsgiref.types module", "wsgiref.validate": "Python wsgiref.validate module", "xml.parsers.expat.errors": "Python xml.parsers.expat.errors module", "xml.parsers.expat.model": "Python xml.parsers.expat.model module", "xml.sax.xmlreader": "Python xml.sax.xmlreader module"}}
+stderr: usage: 4487 in, 5639 out
+--- haiku call, 22s, exit 0, prompt 5576 chars, stdout 133 chars
+{"aliases": {"compression.zstd": ["zstd"], "dbm.gnu": ["gdbm"], "xml.sax": ["simple api for xml"], "abc": ["abstract base classes"]}}
+stderr: usage: 3549 in, 4916 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py python-stdlib-module --bare-only --with-search  [43s, exit 0]
+python-stdlib-module: {'cid': 'python-stdlib-module', 'applied': 0, 'proposed': 11, 'dropped': 4}
+1 categories: 0 entries got aliases, 11 proposals
+

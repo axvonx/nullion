@@ -8,7 +8,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Spectre-PHT (auto)
 
 ## Works on my machine
-- L1 Terminal Fault | L1TF | Foreshadow
+- L1 Terminal Fault | L1TF | Foreshadow | Foreshadow-NG (OS) | Foreshadow-OS | Foreshadow-NG (VMM) | Foreshadow-VMM
   note: Foreshadow — the first speculative-execution leak people name after Spectre and Meltdown.
 
 ## Null pointer exception
@@ -19,14 +19,19 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - ZombieLoad (auto)
 - Spectre v1 (auto)
 - Spectre v2 (auto)
+- Spectre-BHI (auto)
 
 ## Memory leak
 - PACMAN (auto)
 - Special Register Buffer Data Sampling | SRBDS | CrossTalk (auto)
+- Transient Scheduler Attacks (auto)
+- Meltdown-GP (auto)
 
 ## Race condition
 - Speculative Return Stack Overflow | SRSO | Inception (auto)
 - PortSmash (auto)
+- TikTag (auto)
+- Meltdown-NM (auto)
 
 ## Heisenbug
 - VMSCAPE (auto)
@@ -75,24 +80,16 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Spoiler (auto)
 - cross-thread-rsb | Cross-thread Return Address Predictions (auto)
 - Lazy FP | Lazy FP state restore (auto)
+- SQUIP (auto)
+- Indirector (auto)
 
 ## Bit Flip
 - Collide+Power
   note: Leaks secrets across cores by measuring power-draw differences when cache lines collide.
 
 ## Inbox
-- Meltdown-GP (suggested: leak)
-- Meltdown-NM (suggested: race)
-- Foreshadow-NG (OS) | Foreshadow-OS (suggested: leak)
-- Foreshadow-NG (VMM) | Foreshadow-VMM (suggested: race)
 - Meltdown-PK and Meltdown-BND (suggested: leak)
 - Spectre-BTB-SA-IP and Spectre-BTB-SA-OP (suggested: heisenbug)
-- Spectre-BHI (suggested: npe)
-- SQUIP (suggested: heisenbug)
 - SLAM (suggested: race)
-- TikTag (suggested: race)
-- Indirector (suggested: heisenbug)
-- Transient Scheduler Attacks (suggested: leak)
-- RAMBleed (suggested: race)
 - Spectre-LAM | Spectre based on Linear Address Masking (suggested: race)
 - LoongLeak (suggested: heisenbug)

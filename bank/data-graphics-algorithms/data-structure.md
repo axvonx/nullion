@@ -44,6 +44,9 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Search tree (auto)
 - Edge list (auto)
 - Approximate membership query filter (auto)
+- Lookup table (auto)
+- Decision tree (auto)
+- Record (auto)
 
 ## Memory leak
 - doubly linked list | double linked list | list_head | IntrusiveList | DLL
@@ -95,6 +98,8 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Sparse matrix (auto)
 - Bitboard (auto)
 - MinHash (auto)
+- Bit field (auto)
+- Distributed hash table (auto)
 
 ## Race condition
 - Fenwick tree | binary indexed tree | BIT
@@ -152,6 +157,9 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Bounding volume hierarchy (auto)
 - SimHash (auto)
 - Leftist tree (auto)
+- AND-OR tree (auto)
+- Alternating decision tree (auto)
+- Routing table (auto)
 
 ## Heisenbug
 - skew heap
@@ -341,27 +349,19 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Algebraic decision diagram (auto)
 - Pagoda | Pagoda (data structure) (auto)
 - Retrieval Data Structure (auto)
+- VList (auto)
+- Bx-tree (auto)
+- Leonardo heap (auto)
+- Enfilade (auto)
+- Dynamic perfect hash table (auto)
 
 ## Bit Flip
 - fusion tree
   note: Fredman & Willard, 1990: beats comparison-sort bounds with word-level parallelism.
 
 ## Inbox
-- Bit field (suggested: leak)
-- Lookup table (suggested: npe)
-- VList (suggested: heisenbug)
-- Bx-tree (suggested: heisenbug)
-- Leonardo heap (suggested: heisenbug)
-- AND-OR tree (suggested: race)
-- Enfilade (suggested: heisenbug)
 - Min/max k-d tree (suggested: heisenbug)
-- Decision tree (suggested: npe)
-- Alternating decision tree (suggested: race)
-- Distributed hash table (suggested: leak)
-- Dynamic perfect hash table (suggested: heisenbug)
 - Koorde (suggested: heisenbug)
-- Record (suggested: npe)
-- Routing table (suggested: race)
 - Purely functional data structure (suggested: race)
 - 2–3 heap (suggested: npe)
 - PQ tree (suggested: heisenbug)

@@ -84,3 +84,14 @@ In the bank file but not scored: adaptive huffman coding, arithmetic coding, asy
 - **Memory leak** (9): Monkey's Audio, WavPack, Byte-pair encoding, Modified Huffman coding, Shannon coding, Elias delta coding, Exponential-Golomb coding, Context mixing, 842 (compression algorithm)
 - **Race condition** (15): Dolby TrueHD, DTS-HD Master Audio, Meridian Lossless Packing, OptimFROG, FLIF, QOI, Shannon–Fano–Elias coding, Fibonacci coding, Grammar-based code, Sequitur algorithm, Lossless JPEG, JBIG, Apple Lossless Audio Codec, Huffyuv, Microsoft Point-to-Point Compression
 - **Heisenbug** (20): Shorten, Lossless Transform Audio Compression, Levenshtein coding, Re-Pair, Elias omega coding, Negafibonacci coding, Even–Rodeh coding, FELICS, FFV1, Audio Lossless Coding, MSU Lossless Video Codec, Lagarith, Ut Video Codec Suite, AZ64, Binary Ordered Compression for Unicode, Algorithm BSTW, LZWL, YULS, Modulo-N code, Package-merge algorithm
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Apple Lossless, Direct Stream Transfer, TTA, WMA Lossless, JBIG2, JPEG-LS, Lempel–Ziv 842, Context Tree Weighting (CTW), Sequitur, LZS.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 2.
+- Left for you in the Inbox: 4.

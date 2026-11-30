@@ -35,3 +35,14 @@ In the bank file but not scored: bbr, bbrv2, bbrv3, cdg, chd, compound tcp, copa
 - **Null pointer exception** (1): FAST TCP
 - **Memory leak** (1): Additive increase/multiplicative decrease
 - **Heisenbug** (1): Zeta-TCP
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Binomial congestion control, GAIMD, TCP-Real, TCP Jersey, Elastic-TCP, Agile-TCP, TCP Prague.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 2.
+- Left for you in the Inbox: 5.

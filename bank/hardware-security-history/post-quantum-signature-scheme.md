@@ -13,8 +13,13 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 ## Null pointer exception
 - Lamport signature | Lamport OTS | Lamport one-time signature (auto)
 
+## Memory leak
+- Lamport (auto)
+
 ## Race condition
 - LESS (auto)
+- RankSign (auto)
+- Gui (auto)
 
 ## Heisenbug
 - CROSS (auto)
@@ -38,8 +43,8 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - pqsigRM (auto)
 - EagleSign (auto)
 - SOFIA (auto)
-- SLH-DSA | SPHINCS+ (auto)
-- UOV | Unbalanced Oil and Vinegar | Unbalanced oil and vinegar scheme (auto)
+- SLH-DSA | SPHINCS+ | SPHINCS-α | SPHINCS-alpha (auto)
+- UOV | Unbalanced Oil and Vinegar | Unbalanced oil and vinegar scheme | TUOV (auto)
 - MAYO (auto)
 - Rainbow (auto)
 - Picnic (auto)
@@ -59,6 +64,12 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - Merkle signature scheme | MSS (auto)
 - GGH | GGH signature scheme (auto)
 - NTRUSign (auto)
+- RaCoSS (auto)
+- Giophantus (auto)
+- DualModeMS (auto)
+- HiMQ-3 (auto)
+- HAETAE (auto)
+- MIRA (auto)
 
 ## Bit Flip
 - SQIsign
@@ -66,17 +77,6 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 
 ## Inbox
 - DRS (suggested: race)
-- RaCoSS (suggested: heisenbug)
-- RankSign (suggested: race)
-- Giophantus (suggested: heisenbug)
-- DualModeMS (suggested: heisenbug)
-- Gui (suggested: race)
-- HiMQ-3 (suggested: heisenbug)
 - WalnutDSA (suggested: heisenbug)
-- HAETAE | HAETAE [ 73 ] (suggested: heisenbug)
-- MIRA | MIRA [ 84 ] (suggested: heisenbug)
-- TUOV | TUOV [ 97 ] (suggested: heisenbug)
-- SPHINCS-α | SPHINCS-alpha (suggested: heisenbug)
 - Xifrat1-Sign.I (suggested: heisenbug)
 - HFE (suggested: heisenbug)
-- Lamport (suggested: leak)

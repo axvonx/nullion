@@ -184,6 +184,7 @@ def listing(spec: dict) -> list[str]:
 
 REGISTRY_SUFFIXES = {".txt", ".dat", ".tsv", ".csv", ".list"}
 COMMENT = re.compile(r"^\s*(#|;|//|%|--)")
+CITATION = re.compile(r"(\s*\[\s*(\d+|note \d+|citation needed)\s*\])+$")  # a Wikipedia footnote marker: "MAXQ [ 110 ]"
 MIN_REGISTRY_MATCH = 0.95
 
 
@@ -211,7 +212,7 @@ def extract(spec: dict) -> list[str]:
         # every <varname>, so match() found none in 12 of them for weeks); anchor with ^ to mean the line start.
         ms = list(rx.finditer(line))
         for m in ms:
-            found.append(" - ".join(g.strip() for g in m.groups() if g and g.strip()))
+            found.append(CITATION.sub("", " - ".join(g.strip() for g in m.groups() if g and g.strip())))
         if not ms and line.strip() and not COMMENT.match(line):
             missed.append(line)
     where = f"{spec['tree']}/{spec['file']}"

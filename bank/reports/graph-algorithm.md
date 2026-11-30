@@ -55,3 +55,14 @@ In the bank file but not scored: a* search, bellman-ford algorithm, bidirectiona
 - **Memory leak** (2): D*, Network simplex algorithm
 - **Race condition** (8): Reverse-delete algorithm, Clique percolation method, Colour refinement algorithm, Dulmage–Mendelsohn decomposition, Seidel's algorithm, Suurballe's algorithm, Tarjan's off-line lowest common ancestors algorithm, Fringe search
 - **Heisenbug** (11): Path-based strong component algorithm, Theta*, SMA*, Coffman–Graham algorithm, FKT algorithm, HCS clustering algorithm, Knuth's Simpath algorithm, MaxCliqueDyn algorithm, Rocha–Thatte cycle detection algorithm, Kleitman–Wang algorithm, Misra & Gries edge-coloring algorithm
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): TrustRank, Beam stack search.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/graph-algorithm.md: 1.
+- Left for you in the Inbox: 1.

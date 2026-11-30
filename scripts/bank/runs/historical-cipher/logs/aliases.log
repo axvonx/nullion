@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 historical-cipher: {'cid': 'historical-cipher', 'applied': 0, 'proposed': 5, 'dropped': 1}
 1 categories: 0 entries got aliases, 5 proposals
 
+--- haiku call, 14s, exit 0, prompt 5573 chars, stdout 560 chars
+{"aliases": {"Rasterschlüssel 44": ["Rasterschluessel 44", "RS-44"], "Lacida": ["Lacida machine"], "The Alphabet Cipher": ["Alphabet cipher"], "SIGABA": ["ECM Mark II", "CSP-888"], "Great Cipher": ["Grand Chiffre"], "Straddling checkerboard": ["Straddle checkerboard"], "KL-7": ["ADONIS", "AFSAM 7"]}, "queries": {"Trithemius cipher": "Trithemius cipher Renaissance polyalphabetic", "Route cipher": "route cipher transposition cryptography", "Myszkowski transposition cipher": "Myszkowski transposition cipher", "Slidex": "Slidex cipher British World War II"}}
+stderr: usage: 3497 in, 2788 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py historical-cipher --bare-only --with-search  [14s, exit 0]
+historical-cipher: {'cid': 'historical-cipher', 'applied': 0, 'proposed': 7, 'dropped': 1}
+1 categories: 0 entries got aliases, 7 proposals
+

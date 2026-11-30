@@ -88,3 +88,13 @@ In the bank file but not scored: none
 
 ### Added, by tier
 
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): JT, IPT, U3D, GTS, DWF, Rhinoceros 3DM.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/3d-model-file-format.md: 2.
+- Left for you in the Inbox: 10.

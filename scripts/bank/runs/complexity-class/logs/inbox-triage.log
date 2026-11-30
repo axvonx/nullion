@@ -1,0 +1,31 @@
+--- sonnet call, 16s, exit 0, prompt 8438 chars, stdout 3032 chars
+ept","why":"Average-case polynomial time class, in the Zoo."},{"n":20,"v":"accept","why":"Parameterized AW hierarchy class in the Zoo."},{"n":21,"v":"accept","why":"Parameterized AW hierarchy class in the Zoo."},{"n":22,"v":"accept","why":"Parameterized AW[*] class in the Zoo."},{"n":23,"v":"accept","why":"Boolean Hierarchy, a Zoo class."},{"n":24,"v":"accept","why":"Zoo class: exponential-time analogue of BPP."},{"n":25,"v":"accept","why":"Zoo class: BPP analogue at doubly exponential time."},{"n":26,"v":"accept","why":"BP·NP, a Zoo class."},{"n":27,"v":"accept","why":"BPP with logarithmic advice, in the Zoo."},{"n":28,"v":"accept","why":"BPP with random logarithmic advice, in the Zoo."},{"n":29,"v":"accept","why":"Bounded-error probabilistic OBDD class, in the Zoo."},{"n":30,"v":"accept","why":"Zoo class: bounded-error quasipolynomial-time quantum."},{"n":31,"v":"accept","why":"Listed in scope quantum sub-kinds."},{"n":32,"v":"accept","why":"Zoo class: bounded-error quantum NP."},{"n":33,"v":"accept","why":"BQP with log advice, in the Zoo."},{"n":34,"v":"accept","why":"BQP with classical advice, a Zoo variant."},{"n":35,"v":"accept","why":"BQP with quantum log advice, in the Zoo."},{"n":36,"v":"accept","why":"Quantum OBDD class, in the Zoo."},{"n":37,"v":"accept","why":"BQP with closed timelike curves, a Zoo class."},{"n":38,"v":"accept","why":"Bounded-width branching program class, in the Zoo."},{"n":39,"v":"accept","why":"Exact counting logspace, a Zoo decision class."}]}
+stderr: usage: 4496 in, 2535 out
+--- sonnet call, 18s, exit 0, prompt 9049 chars, stdout 6748 chars
+ss"},
+{"n":22,"v":"unsure","why":"DiffAC⁰ is obscure; unclear if a Zoo class"},
+{"n":23,"v":"accept","why":"DistNP is a distributional NP class in the literature"},
+{"n":24,"v":"accept","why":"DP is the Zoo class of differences of two NP languages"},
+{"n":25,"v":"accept","why":"DQC1 is the one clean qubit quantum class"},
+{"n":26,"v":"accept","why":"DQP is a Zoo class (quantum with nonlinear dynamical model)"},
+{"n":27,"v":"unsure","why":"DTISP is a simultaneous time-space class, likely valid but unusual spelling"},
+{"n":28,"v":"accept","why":"DynFO is the dynamic first-order class from descriptive complexity"},
+{"n":29,"v":"accept","why":"EE is double-exponential time with linear exponent, a Zoo class"},
+{"n":30,"v":"unsure","why":"EEE is a triple-exponential class, rarely named"},
+{"n":31,"v":"accept","why":"EESPACE is a Zoo class"},
+{"n":32,"v":"accept","why":"EH is the exponential hierarchy, a Zoo class"},
+{"n":33,"v":"accept","why":"AuxPDA is a Zoo class of auxiliary pushdown automata languages"},
+{"n":34,"v":"unsure","why":"AvBPP is obscure; unsure of Zoo naming (AvgBPP more common)"},
+{"n":35,"v":"accept","why":"BPP/mlog is a Zoo advice class"},
+{"n":36,"v":"accept","why":"BPSPACE is a standard probabilistic space class family"},
+{"n":37,"v":"accept","why":"BPTIME is a standard probabilistic time class family"},
+{"n":38,"v":"unsure","why":"CNP exists in the Zoo but meaning is uncertain"},
+{"n":39,"v":"accept","why":"CZK is computational zero knowledge, a Zoo class"}
+]}
+stderr: usage: 4666 in, 3198 out
+--- sonnet call, 4s, exit 0, prompt 4758 chars, stdout 487 chars
+{"verdicts":[{"n":0,"v":"unsure","why":"DisNP is a Complexity Zoo class (distributional NP) but defined for distributional problems; uncertain."},{"n":1,"v":"accept","of":"","why":"Dyn-TC0 is a dynamic complexity class in the literature (Dyn-ThC0 variant), decision problems."},{"n":2,"v":"accept","why":"EEXP is double-exponential time, a standard Complexity Zoo class (also 2EXP)."},{"n":3,"v":"accept","why":"L/poly is logspace with polynomial advice, a standard nonuniform class."}]}
+stderr: usage: 3132 in, 223 out
+--- haiku call, 16s, exit 0, prompt 7779 chars, stdout 2360 chars
+arithmic randomized advice). Deep internals, so heisenbug fits. No source line, so existence rests on recall."}, "BQP/qlog": {"member": true, "tier_ok": true, "why": "Named quantum-advice class in the Complexity Zoo, the logarithmic counterpart of BQP/qpoly. Deep internals, so heisenbug fits. No source line, so existence rests on recall."}, "coAM": {"member": true, "tier_ok": true, "why": "Complement of AM, a standard co- class allowed by the In rules (Arthur-Merlin protocol article). Known to complexity specialists, so leak is plausible."}, "coNP/poly": {"member": true, "tier_ok": true, "why": "Complement of NP/poly, a standard named nonuniform class in the Zoo and literature. The source line cited is (NP-cap-coNP)/poly, not this class, so existence rests on recall. Leak is plausible."}, "DP": {"member": true, "tier_ok": true, "why": "Difference-polynomial class of Papadimitriou and Yannakakis (differences of NP languages), a named class in the Zoo. The Wikipedia disambiguation line is only a title match. Leak is plausible for algorithms-literate players."}, "AvBPP": {"member": true, "tier_ok": true, "why": "Average-case BPP, a named class in the Complexity Zoo and average-case literature (Impagliazzo-Levin). Deep internals, so heisenbug fits. No source line, so existence rests on recall."}, "L/poly": {"member": true, "tier_ok": true, "why": "Standard nonuniform logspace class, present in Wikipedia's complexity-class article titles. Specialist-level, so race is plausible."}}
+stderr: usage: 4252 in, 3344 out

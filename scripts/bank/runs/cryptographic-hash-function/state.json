@@ -43,27 +43,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T06:28:53+00:00",
-   "seconds": 16,
+   "started": "2026-11-30T18:53:43+00:00",
+   "seconds": 14,
    "pipeline": 1,
-   "commit": "05bdfb8+dirty",
-   "finished": "2026-11-30T06:29:09+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T18:53:58+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T06:29:09+00:00",
+   "started": "2026-11-30T18:53:58+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "05bdfb8+dirty",
-   "finished": "2026-11-30T06:29:10+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T18:53:58+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T06:29:10+00:00",
+   "started": "2026-11-30T18:53:58+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "05bdfb8+dirty",
-   "finished": "2026-11-30T06:29:10+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T18:53:58+00:00"
   }
  },
  "gates": {
@@ -75,7 +75,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "58/71 answers have an article (15 found now) (82%); score.py looks up the rest itself"
+   "detail": "58/77 answers have an article (0 found now) (75%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -106,6 +106,6 @@
  ],
  "merge": "53 tiered answers, 49 in the Inbox",
  "aliases": "1 categories: 0 entries got aliases, 10 proposals",
- "links": "58/71 answers have an article (15 found now)",
- "search": "cryptographic-hash-function: 71 answers, 0 asked, 0 stale dropped"
+ "links": "58/77 answers have an article (0 found now)",
+ "search": "cryptographic-hash-function: 77 answers, 0 asked, 0 stale dropped"
 }

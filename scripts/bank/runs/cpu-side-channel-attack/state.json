@@ -43,27 +43,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T06:25:27+00:00",
-   "seconds": 11,
+   "started": "2026-11-30T19:13:01+00:00",
+   "seconds": 20,
    "pipeline": 1,
-   "commit": "05bdfb8+dirty",
-   "finished": "2026-11-30T06:25:38+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:13:20+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T06:25:38+00:00",
+   "started": "2026-11-30T19:13:20+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "05bdfb8+dirty",
-   "finished": "2026-11-30T06:25:38+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:13:20+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T06:25:38+00:00",
+   "started": "2026-11-30T19:13:20+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "05bdfb8+dirty",
-   "finished": "2026-11-30T06:25:38+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:13:21+00:00"
   }
  },
  "gates": {
@@ -75,7 +75,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "32/62 answers have an article (4 found now) (52%); score.py looks up the rest itself"
+   "detail": "32/69 answers have an article (0 found now) (46%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -102,7 +102,7 @@
  "escalate": "2 disputes in 1 calls -> 1 kept (0 low-confidence -> Inbox), 1 dropped",
  "samename": "1 look-alike pairs asked; 1 lines took new aliases, 0 candidates joined",
  "merge": "59 tiered answers, 18 in the Inbox",
- "aliases": "1 categories: 0 entries got aliases, 3 proposals",
- "links": "32/62 answers have an article (4 found now)",
- "search": "cpu-side-channel-attack: 62 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 6 proposals",
+ "links": "32/69 answers have an article (0 found now)",
+ "search": "cpu-side-channel-attack: 69 answers, 0 asked, 0 stale dropped"
 }

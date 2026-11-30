@@ -43,27 +43,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T17:48:32+00:00",
-   "seconds": 234,
+   "started": "2026-11-30T18:56:06+00:00",
+   "seconds": 263,
    "pipeline": 1,
-   "commit": "954dd0f+dirty",
-   "finished": "2026-11-30T17:52:26+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:00:29+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T17:52:26+00:00",
+   "started": "2026-11-30T19:00:29+00:00",
    "seconds": 1,
    "pipeline": 1,
-   "commit": "954dd0f+dirty",
-   "finished": "2026-11-30T17:52:27+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:00:30+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T17:52:27+00:00",
+   "started": "2026-11-30T19:00:30+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "954dd0f+dirty",
-   "finished": "2026-11-30T17:52:28+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:00:30+00:00"
   }
  },
  "gates": {
@@ -75,7 +75,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "1134/1889 answers have an article (1008 found now) (60%); score.py looks up the rest itself"
+   "detail": "1142/1906 answers have an article (8 found now) (60%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -114,6 +114,6 @@
  ],
  "merge": "1857 tiered answers, 94 in the Inbox",
  "aliases": "1 categories: 0 entries got aliases, 77 proposals",
- "links": "1134/1889 answers have an article (1008 found now)",
- "search": "programming-language: 1889 answers, 0 asked, 0 stale dropped"
+ "links": "1142/1906 answers have an article (8 found now)",
+ "search": "programming-language: 1906 answers, 0 asked, 0 stale dropped"
 }

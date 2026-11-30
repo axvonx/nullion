@@ -204,3 +204,14 @@ Bit Flip:
 ## Precision sample
 
 19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: GraalVM (Named as a runtime distribution; its compiler role is native-image (AOT) and the Graal JIT is out of scope as a runtime tier. Tier not evaluated for a non-member.).
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (47): Green Hills Ada, Janus/Ada, True BASIC, VSI BASIC for OpenVMS, bcc, MPW C, PGCC, Whitesmiths C compiler, EKOPath, IAR C/C++ Compiler, KAI C++, Microtec C/C++, EDG C/C++, PGC++, Arm Compiler, Salford C++ Compiler, Diab Compiler, Visual C#, RemObjects C#, IL2CPP, CoreRT, Otterkit, mocl, LDC, SwiftForth, Acorn Fortran 77, Absoft Pro Fortran, Classic Flang, LLVM Flang, FTN95, NAG Fortran Compiler, Tandem Fortran, XL Fortran, Easy-ISLisp, Delphi, Oxygene, Kylix, Tandem Pascal, Jython, gccrs, Gwydion Dylan, erlc, ecj, fsc, Zortech C++, MesCC, Pascal P-compiler.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 25.
+- Left for you in the Inbox: 27.

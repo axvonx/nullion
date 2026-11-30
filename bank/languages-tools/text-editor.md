@@ -84,6 +84,7 @@ id: text-editor · domain: languages-tools · status: approved
 - ed | GNU ed | Ed (text editor) (auto)
 - ConTEXT (auto)
 - CPEditor (auto)
+- TPU (auto)
 
 ## Heisenbug
 - Diakonos (auto)
@@ -214,20 +215,18 @@ id: text-editor · domain: languages-tools · status: approved
 - Epsilon (auto)
 - KEDIT (auto)
 - The SemWare Editor (auto)
+- GoldED (auto)
+- Arachnophilia (auto)
 
 ## Bit Flip
 - SciTECO
   note: A modern revival of TECO, the editor language Emacs began as macros for, built on Scintilla.
 
 ## Inbox
-- Arachnophilia (suggested: heisenbug)
 - CodeWright (suggested: leak)
-- GoldED (suggested: heisenbug)
 - iA Writer (suggested: leak)
 - Kile (suggested: race)
 - Leo (suggested: race)
 - TeXnicCenter (suggested: leak)
 - TeXShop (suggested: leak)
-- sed (suggested: leak)
-- TPU (suggested: race)
 - E (PC DOS) (suggested: heisenbug)

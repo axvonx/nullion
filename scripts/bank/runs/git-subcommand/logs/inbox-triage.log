@@ -1,0 +1,3 @@
+--- sonnet call, 4s, exit 0, prompt 3750 chars, stdout 144 chars
+{"verdicts":[{"n":0,"v":"unsure","why":"Scalar is documented in git's tree, but it runs as its own `scalar` executable, not as `git scalar`."}]}
+stderr: usage: 2616 in, 284 out

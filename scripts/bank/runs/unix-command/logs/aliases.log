@@ -20,3 +20,16 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 unix-command: {'cid': 'unix-command', 'applied': 0, 'proposed': 17, 'dropped': 2}
 1 categories: 0 entries got aliases, 17 proposals
 
+--- haiku call, 24s, exit 0, prompt 6767 chars, stdout 2481 chars
+n tool Unix", "mailx": "mailx Unix mail command", "uncompress": "uncompress Unix command decompress .Z files", "zcat": "zcat Unix command decompress to standard output", "chattr": "chattr Linux command change file attributes", "fuser": "fuser Linux command identify processes using files", "tput": "tput terminal capabilities command terminfo", "ex": "ex Unix line editor", "troff": "troff Unix typesetting program", "strip": "strip Unix command remove symbols from object files", "lp": "lp Unix print command", "batch": "batch Unix command run jobs when load is low", "msgfmt": "msgfmt GNU gettext message compiler", "sccs": "SCCS Source Code Control System Unix", "uucp": "uucp Unix to Unix copy command", "uudecode": "uudecode Unix command decode uuencoded files", "uuencode": "uuencode Unix command encode binary files", "xgettext": "xgettext GNU gettext string extraction", "cflow": "cflow GNU C call graph generator", "delta": "delta SCCS Unix command create change delta", "get": "SCCS get command retrieve version", "gettext": "GNU gettext command translation message lookup", "ngettext": "ngettext GNU gettext plural message lookup", "prs": "SCCS prs command print history", "uux": "uux Unix to Unix execution command", "rmdel": "SCCS rmdel command remove delta", "sact": "SCCS sact command show editing activity", "unget": "SCCS unget command cancel get", "uustat": "uustat UUCP status command", "val": "SCCS val command validate sccs file", "admin": "SCCS admin command create sccs file"}}
+stderr: usage: 4136 in, 6042 out
+--- haiku call, 11s, exit 0, prompt 5396 chars, stdout 82 chars
+{"aliases": {"zcat": ["gzcat"], "zstd": ["zstandard"], "pkgconf": ["pkg-config"]}}
+stderr: usage: 3657 in, 2201 out
+--- haiku call, 12s, exit 0, prompt 5337 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 3646 in, 2694 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py unix-command --bare-only --with-search  [47s, exit 0]
+unix-command: {'cid': 'unix-command', 'applied': 0, 'proposed': 29, 'dropped': 6}
+1 categories: 0 entries got aliases, 29 proposals
+

@@ -186,3 +186,14 @@ In the bank file but not scored: amazon aurora, amazon dynamodb, amazon redshift
 - **Memory leak** (36): HSQLDB, IBM System R, Access Database Engine, Microsoft Visual FoxPro, mSQL, NuoDB, Oracle Rdb, Paradox, R:Base, SQL Anywhere, TimesTen, Postgres-XL, Oracle NoSQL Database, Aerospike, Amazon DocumentDB, Amazon Neptune, Bigtable, Berkeley DB, Clusterpoint, Db4o, Hypertable, OrientDB, RavenDB, Realm, SQL Server Compact, Tarantool, Valkey, MarkLogic Server, Milvus, Percona Server for MySQL, Advantage Database Server, MySQL Cluster, ADABAS, Amazon SimpleDB, Drizzle, OpenEdge Database
 - **Race condition** (38): Google Fusion Tables, IBM SQL/DS, 4th Dimension, Actian Vector, Altibase, CUBRID, GaussDB, InterBase, MaxDB, Mimer SQL, NexusDB, NonStop SQL, OpenLink Virtuoso, solidDB, SQLBase, SQream DB, UniData, UniVerse, Vectorwise, DataFlex, Apache OpenOffice Base, LibreOffice Base, OpenOffice.org Base, Apache Accumulo, Empress Embedded Database, GemStone/S, Multics Relational Data Store, ObjectStore, Objectivity/DB, Polyhedra DBMS, SciDB, IBM IS1, IDMS, MICRO Relational Database Management System, Postgres Plus Advanced Server, SAND CDBMS, SAP IQ, WebScaleSQL
 - **Heisenbug** (77): IBM Business System 12, PRTV, Actian Zen, Adabas D, CA Datacom/DB, Clustrix, Dataphor, eXtremeDB, FrontBase, IBM Lotus Approach, Infobright, InterSystems Caché, Linter SQL RDBMS, Apache Trafodion, Transbase, Panorama, StarBase, IBM Peterlee Relational Test Vehicle, Actian NoSQL Object Database, ArcSDE, Borland Database Engine, Borland Reflex, Btrieve, Bento, C-Store, Comdb2, EXist, Elliptics, Fluidinfo, GUN, IMAGE, InfinityDB, InfiniDB, Integrated Data Store, LucidDB, NitrosBase, ObjectDB, ObjectDatabase++, Odaba, Palo, Perst, PointBase, Prevayler, REAL Server, Rocket U2, Rasdaman, Sedna, SESAM, Starcounter, Superbase, TerminusDB, Tkrzw, Truviso, Voldemort, Xeround, Zope Object Database, Strozzi NoSQL, XLeratorDB, Cdb, GPUdb, InfiniteGraph, Keyspace, MUMPS, SequoiaDB, System 2000, Essbase, BaseX, Basis Database, Butler SQL, DBOMP, ELDIS, IdeaList, Kirix Strata, NoSQLz, QuickDex, Windows Internal Database, Extensible Storage Engine
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Britton Lee IDM, Aster Data nCluster, Polyhedra, Progress OpenEdge, Unisys RDMS 2200, IBM PRTV, DataEase.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/database.md: 2.
+- Left for you in the Inbox: 3.

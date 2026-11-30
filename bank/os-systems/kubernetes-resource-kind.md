@@ -36,10 +36,12 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - Endpoints | endpoints-v1 | ep (auto)
 - LimitRange | limit-range-v1 | limits (auto)
 - IPAddress | ip-address-v1 (auto)
+- Binding (auto)
 
 ## Race condition
 - CSIDriver | csi-driver-v1 (auto)
 - CertificateSigningRequest | CSR | certificate-signing-request-v1 (auto)
+- StorageVersion (auto)
 
 ## Heisenbug
 - MutatingAdmissionPolicyBinding | mutating-admission-policy-binding-v1 (auto)
@@ -80,12 +82,10 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - Event | event-v1 | ev (auto)
 - Workload | workload-v1beta1 (auto)
 - StorageClass | storage-class-v1 | sc (auto)
+- StorageVersionMigration (auto)
 
 ## Bit Flip
 - FlowSchema | flow-schema-v1
   note: Part of API Priority and Fairness — classifies incoming API requests into priority queues.
 
 ## Inbox
-- Binding (suggested: leak)
-- StorageVersion (suggested: race)
-- StorageVersionMigration (suggested: heisenbug)

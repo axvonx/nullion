@@ -43,27 +43,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T16:54:29+00:00",
-   "seconds": 225,
+   "started": "2026-11-30T19:18:58+00:00",
+   "seconds": 216,
    "pipeline": 1,
-   "commit": "f4707cb+dirty",
-   "finished": "2026-11-30T16:58:14+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:22:35+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T16:58:14+00:00",
+   "started": "2026-11-30T19:22:35+00:00",
    "seconds": 1,
    "pipeline": 1,
-   "commit": "f4707cb+dirty",
-   "finished": "2026-11-30T16:58:15+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:22:36+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T16:58:15+00:00",
+   "started": "2026-11-30T19:22:36+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "f4707cb+dirty",
-   "finished": "2026-11-30T16:58:15+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:22:36+00:00"
   }
  },
  "gates": {
@@ -75,7 +75,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "1364/2239 answers have an article (62 found now) (61%); score.py looks up the rest itself"
+   "detail": "1364/2248 answers have an article (0 found now) (61%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -107,7 +107,7 @@
   "Google Fuchsia (suggested: leak)"
  ],
  "merge": "2226 tiered answers, 44 in the Inbox",
- "aliases": "1 categories: 0 entries got aliases, 89 proposals",
- "links": "1364/2239 answers have an article (62 found now)",
- "search": "operating-system: 2239 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 72 proposals",
+ "links": "1364/2248 answers have an article (0 found now)",
+ "search": "operating-system: 2248 answers, 0 asked, 0 stale dropped"
 }

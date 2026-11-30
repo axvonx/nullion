@@ -43,3 +43,14 @@ In the bank file but not scored: +3dos, /e/os, 386bsd, 3cx phone system, 4.3bsd,
 - **Memory leak** (4): TRON, GNU Mach, SteamOS, Apollo Domain
 - **Race condition** (2): XNU, HongMeng Kernel
 - **Heisenbug** (7): Quark, Vanguard, EKA1, EKA2, Nukernel, WarpOS, Sony NEWS
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): DOS/BATCH-11, CP-6, IBM 1130 DMS, IBM System/38 CPF, EXEC II, PERQ Operating System, Accent, Croquet OS, Pick.
+- Folded into an existing answer as an alias (11): UNIX Time-Sharing System v2 -> Unix, UNIX Time-Sharing System v3 -> Unix, UNIX Time-Sharing System v4 -> Unix, UNIX Time-Sharing System v5 -> Unix, UNIX Time-Sharing System v8 -> Unix, SCOPE -> CDC SCOPE, MP/M II -> MP/M, CP-67/CMS -> CP/CMS, Windows Embedded Compact 2013 -> Windows Embedded Compact, DR-DOS 7.06 -> DR-DOS, DR-DOS 7.07 -> DR-DOS.
+- Rejected to design/inbox-rejected/operating-system.md: 7.
+- Left for you in the Inbox: 4.

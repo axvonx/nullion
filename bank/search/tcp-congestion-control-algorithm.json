@@ -1,12 +1,15 @@
 {
  "Reno": "TCP Reno congestion control algorithm",
- "CUBIC": "CUBIC TCP congestion control algorithm",
+ "Additive increase/multiplicative decrease": "AIMD additive increase multiplicative decrease TCP congestion control",
  "TCP Vegas": "TCP Vegas congestion control algorithm",
  "BBR": "BBR congestion control algorithm TCP",
  "TCP Tahoe": "TCP Tahoe congestion control algorithm",
  "NewReno": "TCP NewReno congestion control algorithm",
- "FAST TCP": "FAST TCP congestion control algorithm",
- "Additive increase/multiplicative decrease": "AIMD additive increase multiplicative decrease TCP congestion control",
+ "CUBIC": "CUBIC TCP congestion control algorithm",
+ "Binomial congestion control": "Binomial congestion control TCP",
+ "GAIMD": "GAIMD Generalized AIMD TCP congestion control",
+ "TCP Jersey": "TCP Jersey congestion control algorithm wireless",
+ "TCP Prague": "TCP Prague ECN congestion control",
  "TCP-NV": "TCP-NV congestion control algorithm",
  "TCP-LP": "TCP-LP low priority congestion control algorithm",
  "Veno": "TCP Veno congestion control algorithm",
@@ -32,5 +35,9 @@
  "PCC": "PCC performance-oriented congestion control algorithm",
  "Swift": "Swift delay-based datacenter congestion control algorithm",
  "Zeta-TCP": "Zeta-TCP congestion control algorithm",
+ "FAST TCP": "FAST TCP congestion control algorithm",
+ "TCP-Real": "TCP-Real congestion control algorithm",
+ "Elastic-TCP": "Elastic-TCP congestion control algorithm high bandwidth",
+ "Agile-TCP": "Agile-TCP congestion control algorithm",
  "CDG": "CDG CAIA delay-gradient TCP congestion control algorithm"
 }

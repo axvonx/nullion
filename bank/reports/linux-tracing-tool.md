@@ -35,3 +35,13 @@ In the bank file but not scored: apitrace, argdist, auditd, bashreadline, bcc, b
 
 ### Added, by tier
 
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): CTF.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/linux-tracing-tool.md: 0.
+- Left for you in the Inbox: 2.

@@ -8,3 +8,17 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 cpu-side-channel-attack: {'cid': 'cpu-side-channel-attack', 'applied': 0, 'proposed': 3, 'dropped': 6}
 1 categories: 0 entries got aliases, 3 proposals
 
+--- haiku call, 18s, exit 0, prompt 5841 chars, stdout 594 chars
+{"aliases": {"Spectre v1": ["Bounds Check Bypass"], "Spectre v2": ["Branch Target Injection"], "Spectre-PHT": ["Bounds Check Bypass"], "Branch History Injection": ["BHI"], "Transient Scheduler Attacks": ["TSA"], "CacheOut": ["L1D Eviction Sampling", "L1DES"]}, "queries": {"Spectre-BHI": "Spectre-BHI Branch History Injection attack", "Transient Scheduler Attacks": "Transient Scheduler Attacks AMD CPU vulnerability", "TikTag": "TikTag Arm Memory Tagging Extension attack", "SQUIP": "SQUIP scheduler queue side-channel attack", "Indirector": "Indirector branch predictor side-channel attack"}}
+stderr: usage: 3612 in, 4197 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py cpu-side-channel-attack --bare-only --with-search  [19s, exit 0]
+cpu-side-channel-attack: {'cid': 'cpu-side-channel-attack', 'applied': 0, 'proposed': 3, 'dropped': 3}
+1 categories: 0 entries got aliases, 3 proposals
+
+--- haiku call, 19s, exit 0, prompt 5820 chars, stdout 553 chars
+{"aliases": {"Spectre-PHT": ["Bounds Check Bypass"], "Spectre v1": ["Bounds Check Bypass"], "Spectre v2": ["Branch Target Injection", "Spectre-BTB"], "Spectre-BHI": ["BHI"], "ZombieLoad": ["MFBDS"], "Transient Scheduler Attacks": ["TSA"], "Meltdown-GP": ["Rogue Data Cache Load"], "Meltdown-NM": ["Lazy FP"], "GhostRace": ["Speculative Race Conditions"], "CacheOut": ["L1DES"]}, "queries": {"Meltdown-GP": "Meltdown GP general protection fault CPU side-channel attack", "Meltdown-NM": "Meltdown NM device not available Lazy FP CPU side-channel attack"}}
+stderr: usage: 3609 in, 4114 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py cpu-side-channel-attack --bare-only --with-search  [20s, exit 0]
+cpu-side-channel-attack: {'cid': 'cpu-side-channel-attack', 'applied': 0, 'proposed': 6, 'dropped': 5}
+1 categories: 0 entries got aliases, 6 proposals
+

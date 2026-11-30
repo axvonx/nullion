@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 graph-algorithm: {'cid': 'graph-algorithm', 'applied': 0, 'proposed': 15, 'dropped': 4}
 1 categories: 0 entries got aliases, 15 proposals
 
+--- haiku call, 14s, exit 0, prompt 7187 chars, stdout 1355 chars
+{"aliases": {"Louvain method": ["Louvain algorithm"], "D*": ["D* algorithm"], "Christofides algorithm": ["Christofides heuristic"], "Yen's algorithm": ["Yen's KSP"], "contraction hierarchies": ["CH"], "Cuthill-McKee algorithm": ["CM algorithm"], "DSatur": ["Brélaz's algorithm", "degree of saturation algorithm"], "Weisfeiler-Lehman algorithm": ["WL algorithm"], "Held-Karp algorithm": ["Bellman-Held-Karp algorithm"], "HITS algorithm": ["Hyperlink-Induced Topic Search", "hubs and authorities algorithm"], "Lexicographic breadth-first search": ["LexBFS"], "Path-based strong component algorithm": ["Gabow's algorithm"], "SMA*": ["Simplified memory-bounded A*"], "FKT algorithm": ["Fisher-Kasteleyn-Temperley algorithm"], "HCS clustering algorithm": ["Highly Connected Subgraphs clustering"], "Misra & Gries edge-coloring algorithm": ["Misra-Gries algorithm"], "Network simplex algorithm": ["network simplex method"], "Dulmage–Mendelsohn decomposition": ["DM decomposition"], "Suurballe's algorithm": ["Suurballe-Tarjan algorithm"], "Tarjan's off-line lowest common ancestors algorithm": ["Tarjan's LCA algorithm"], "Gomory-Hu tree": ["Gomory-Hu algorithm"], "Hopcroft-Tarjan planarity testing": ["Hopcroft-Tarjan algorithm"]}, "queries": {"TrustRank": "TrustRank link analysis algorithm", "Beam stack search": "beam stack search graph search algorithm"}}
+stderr: usage: 4196 in, 3288 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py graph-algorithm --bare-only --with-search  [14s, exit 0]
+graph-algorithm: {'cid': 'graph-algorithm', 'applied': 0, 'proposed': 19, 'dropped': 3}
+1 categories: 0 entries got aliases, 19 proposals
+

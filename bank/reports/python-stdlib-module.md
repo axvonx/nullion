@@ -36,3 +36,14 @@ In the bank file but not scored: __future__, __main__, _thread, abc, aifc, annot
 
 - **Null pointer exception** (1): cProfile
 - **Heisenbug** (3): opcode, posixpath, ntpath
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (51): curses.textpad, dbm.dumb, dbm.gnu, dbm.ndbm, dbm.sqlite3, email.mime.application, email.mime.audio, email.mime.base, email.mime.image, email.mime.message, email.mime.multipart, email.mime.nonmultipart, email.mime.text, encodings.idna, encodings.mbcs, encodings.utf_8_sig, importlib.abc, importlib.machinery, importlib.util, json.tool, multiprocessing.connection, multiprocessing.dummy, multiprocessing.managers, multiprocessing.pool, multiprocessing.sharedctypes, pathlib.types, profiling, test.support, test.support.bytecode_helper, test.support.import_helper, test.support.os_helper, test.support.script_helper, test.support.socket_helper, test.support.threading_helper, test.support.warnings_helper, tkinter.commondialog, tkinter.filedialog, tkinter.simpledialog, turtledemo, wsgiref.handlers, wsgiref.headers, wsgiref.simple_server, wsgiref.types, wsgiref.util, wsgiref.validate, xml.parsers.expat, xml.parsers.expat.errors, xml.parsers.expat.model, xml.sax.saxutils, xml.sax.xmlreader, sitecustomize.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/python-stdlib-module.md: 1.
+- Left for you in the Inbox: 5.

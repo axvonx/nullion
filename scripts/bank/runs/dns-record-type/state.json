@@ -61,27 +61,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T08:43:16+00:00",
-   "seconds": 16,
+   "started": "2026-11-30T19:02:12+00:00",
+   "seconds": 20,
    "pipeline": 1,
-   "commit": "4ac4f77+dirty",
-   "finished": "2026-11-30T08:43:32+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:02:32+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T08:43:32+00:00",
+   "started": "2026-11-30T19:02:32+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "4ac4f77+dirty",
-   "finished": "2026-11-30T08:43:32+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:02:32+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T08:43:32+00:00",
+   "started": "2026-11-30T19:02:32+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "4ac4f77+dirty",
-   "finished": "2026-11-30T08:43:32+00:00"
+   "commit": "a1eabd0+dirty",
+   "finished": "2026-11-30T19:02:33+00:00"
   }
  },
  "gates": {
@@ -103,7 +103,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "62/68 answers have an article (0 found now) (91%); score.py looks up the rest itself"
+   "detail": "62/91 answers have an article (0 found now) (68%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -149,8 +149,8 @@
  "obvious_origin": "llm-drafted",
  "obvious": "dns-record-type: 64 aliases, 0 new answers, 0 promoted from the Inbox",
  "dupes": [],
- "links": "62/68 answers have an article (0 found now)",
+ "links": "62/91 answers have an article (0 found now)",
  "report": "bank/reports/dns-record-type.md",
- "aliases": "1 categories: 0 entries got aliases, 15 proposals",
- "search": "dns-record-type: 68 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 29 proposals",
+ "search": "dns-record-type: 91 answers, 0 asked, 0 stale dropped"
 }

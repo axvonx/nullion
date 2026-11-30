@@ -34,3 +34,14 @@ In the bank file but not scored: acoustic cryptanalysis, augury, bounds check by
 
 - **Race condition** (1): Lazy FP
 - **Heisenbug** (2): Spoiler, cross-thread-rsb
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-11-30 (Sonnet; the day's passes combined, measured against the bank before them)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Meltdown-GP, Meltdown-NM, Spectre-BHI, SQUIP, TikTag, Indirector, Transient Scheduler Attacks.
+- Folded into an existing answer as an alias (2): Foreshadow-NG (OS) -> L1 Terminal Fault, Foreshadow-NG (VMM) -> L1 Terminal Fault.
+- Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 1.
+- Left for you in the Inbox: 5.

@@ -32,6 +32,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Fibonacci coding | Fibonacci (auto)
 - Levenshtein coding | Levenshtein (auto)
 - Re-Pair | Grammar Re-Pair (auto)
+- Apple Lossless (auto)
 
 ## Race condition
 - LZFSE (auto)
@@ -41,6 +42,10 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - FLIF (auto)
 - Apple Lossless Audio Codec | ALAC (auto)
 - WavPack (auto)
+- WMA Lossless | Windows Media Audio 9 Lossless (auto)
+- JBIG2 (auto)
+- JPEG-LS (auto)
+- Sequitur (auto)
 
 ## Heisenbug
 - LZRW (auto)
@@ -110,25 +115,18 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - JBIG (auto)
 - Huffyuv (auto)
 - Microsoft Point-to-Point Compression | MPPC (auto)
+- Direct Stream Transfer (auto)
+- TTA (auto)
+- Lempel–Ziv 842 (auto)
+- Context Tree Weighting (CTW) | CTW (auto)
+- LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac (auto)
 
 ## Bit Flip
 - Tunstall coding
   note: Variable-to-fixed-length prefix-free coding — the dual of Huffman coding.
 
 ## Inbox
-- Apple Lossless (suggested: leak)
-- Direct Stream Transfer (suggested: heisenbug)
-- TTA (suggested: heisenbug)
-- WMA Lossless | Windows Media Audio 9 Lossless (suggested: race)
 - PNG (suggested: npe)
 - GIF (suggested: npe)
-- ILBM (suggested: heisenbug)
-- JBIG2 (suggested: race)
-- JPEG-LS (suggested: race)
-- PCX (suggested: race)
-- Lempel–Ziv 842 (suggested: heisenbug)
-- Context Tree Weighting (CTW) | CTW (suggested: heisenbug)
-- Sequitur (suggested: race)
-- LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac (suggested: heisenbug)
 - LZH | LZSS + Huffman LHA/LZH (suggested: heisenbug)
 - Freeman chain code | Chain code (suggested: heisenbug)
