@@ -1,7 +1,140 @@
 {
  "cid": "database",
  "prompt": "Name a database",
- "pairs": 15,
+ "pairs": 53,
  "suspects": [],
- "dups": []
+ "dups": [
+  {
+   "score": 1.88,
+   "a": "Adabas D",
+   "b": "ADABAS",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.8,
+   "a": "FoxPro",
+   "b": "Microsoft Visual FoxPro",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.65,
+   "a": "InfiniDB",
+   "b": "InfinityDB",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.4,
+   "a": "Apache OpenOffice Base",
+   "b": "OpenOffice.org Base",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.08,
+   "a": "ObjectDB",
+   "b": "Objectivity/DB",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.07,
+   "a": "Voldemort",
+   "b": "Keyspace",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "MySQL",
+   "b": "Percona Server for MySQL",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Microsoft Access",
+   "b": "Access Database Engine",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "PostgreSQL",
+   "b": "Postgres Plus Advanced Server",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "MySQL",
+   "b": "MySQL Cluster",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "PostgreSQL",
+   "b": "Postgres-XL",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Microsoft SQL Server",
+   "b": "SQL Server Compact",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  }
+ ]
 }

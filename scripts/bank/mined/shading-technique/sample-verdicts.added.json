@@ -1,0 +1,17 @@
+{
+ "Volumetric lighting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named lighting technique (light shafts and participating-media lighting). Source line in Wikipedia Category:3D rendering and a Wikipedia article of that title. Leak tier fits a domain-knowledgeable audience."
+ },
+ "Color bleeding": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named global-illumination lighting effect. Source line for Color bleeding (computer graphics) in Wikipedia Category:3D rendering, and a Wikipedia disambiguation page of that title. Not a bare generic word. Leak tier fits GI specialists."
+ },
+ "Irregular z-buffer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named shadow and visibility method (Wyman's irregular z-buffer for shadow computation). Source line in Wikipedia Category:3D rendering and a Wikipedia article of that title. Heisenbug tier fits a specialist, deep-internals technique."
+ }
+}

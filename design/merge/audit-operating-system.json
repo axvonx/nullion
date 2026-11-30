@@ -1,15 +1,8 @@
 {
  "cid": "operating-system",
  "prompt": "Name an operating system",
- "pairs": 6466,
+ "pairs": 6354,
  "suspects": [
-  {
-   "score": 0.02,
-   "line": "OS/360",
-   "alias": "Al Ciriello",
-   "auto": true,
-   "vetted": "drop"
-  },
   {
    "score": 0.05,
    "line": "Windows 12",
@@ -36,26 +29,12 @@
    "line": "Imagineos",
    "alias": "GoblinX",
    "auto": true,
-   "vetted": "keep"
+   "vetted": "drop"
   },
   {
    "score": 0.11,
    "line": "Happy MacLinux",
    "alias": "Open Tech Lab",
-   "auto": true,
-   "vetted": "keep"
-  },
-  {
-   "score": 0.12,
-   "line": "Miru directory server",
-   "alias": "ocean",
-   "auto": true,
-   "vetted": "drop"
-  },
-  {
-   "score": 0.13,
-   "line": "Android KitKat",
-   "alias": "Shahriar",
    "auto": true,
    "vetted": "drop"
   },
@@ -99,7 +78,7 @@
    "line": "dotOS",
    "alias": "DroidOnTime",
    "auto": true,
-   "vetted": "keep"
+   "vetted": "drop"
   },
   {
    "score": 0.19,
@@ -113,7 +92,7 @@
    "line": "Happy MacLinux",
    "alias": "opentechlab.org",
    "auto": true,
-   "vetted": "keep"
+   "vetted": "drop"
   },
   {
    "score": 0.2,
@@ -135,13 +114,6 @@
    "alias": "AiryxOS",
    "auto": true,
    "vetted": "keep"
-  },
-  {
-   "score": 0.22,
-   "line": "United Linux",
-   "alias": "LLC",
-   "auto": true,
-   "vetted": "drop"
   },
   {
    "score": 0.25,
@@ -176,7 +148,7 @@
    "line": "StartOS",
    "alias": "Ylmf OS",
    "auto": true,
-   "vetted": "keep"
+   "vetted": "drop"
   },
   {
    "score": 0.31,
@@ -219,6 +191,13 @@
    "alias": "ob Edit Service SYstem",
    "auto": true,
    "vetted": "drop"
+  },
+  {
+   "score": 0.36,
+   "line": "Pearl",
+   "alias": "POS",
+   "auto": true,
+   "vetted": "keep"
   },
   {
    "score": 0.37,
@@ -274,7 +253,7 @@
    "line": "DEMOS",
    "alias": "UNAS",
    "auto": true,
-   "vetted": "drop"
+   "vetted": "keep"
   },
   {
    "score": 0.45,
@@ -316,40 +295,10 @@
    "line": "Zephyr",
    "alias": "Virtuoso RTOS",
    "auto": true,
-   "vetted": "keep"
+   "vetted": "drop"
   }
  ],
  "dups": [
-  {
-   "score": 1.99,
-   "a": "Firefox OS",
-   "b": "B2G OS",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.99,
-   "a": "Cray Operating System",
-   "b": "COS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.98,
-   "a": "Xbox 360 system software",
-   "b": "360 OS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
   {
    "score": 1.98,
    "a": "Research Unix",
@@ -358,97 +307,8 @@
    "tiers": [
     "Race condition",
     "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.98,
-   "a": "NX-OS",
-   "b": "Cisco NX-OS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.98,
-   "a": "IBM Academic Operating System",
-   "b": "Academic Operating System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.98,
-   "a": "Apache Mynewt OS",
-   "b": "Apache Mynewt",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.97,
-   "a": "Windows Vista",
-   "b": "Windows Longhorn",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.97,
-   "a": "Qimo 4 Kids",
-   "b": "Qimo",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.97,
-   "a": "IBM Workplace OS",
-   "b": "Workplace OS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.97,
-   "a": "BSD",
-   "b": "Berkeley Software Distribution",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Memory leak"
-   ]
-  },
-  {
-   "score": 1.96,
-   "a": "IBM PC DOS",
-   "b": "PC DOS",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Memory leak"
-   ]
-  },
-  {
-   "score": 1.96,
-   "a": "IBM CP-40",
-   "b": "CP-40",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
+   ],
+   "vetted": "same"
   },
   {
    "score": 1.95,
@@ -458,87 +318,8 @@
    "tiers": [
     "Heisenbug",
     "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.94,
-   "a": "TOSS",
-   "b": "Tri-Lab Operating System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.93,
-   "a": "Windows",
-   "b": "Microsoft Windows",
-   "auto": false,
-   "tiers": [
-    "Off-by-one",
-    "Off-by-one"
-   ]
-  },
-  {
-   "score": 1.93,
-   "a": "Azure Sphere",
-   "b": "Azure Sphere OS",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.92,
-   "a": "Oracle Linux",
-   "b": "Oracle Unbreakable Linux",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.92,
-   "a": "Neptune",
-   "b": "Windows Neptune",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Race condition"
-   ]
-  },
-  {
-   "score": 1.92,
-   "a": "MDOS",
-   "b": "Myarc Disk Operating System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.91,
-   "a": "RDOS",
-   "b": "Data General RDOS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.91,
-   "a": "MOS",
-   "b": "Acorn MOS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
+   ],
+   "vetted": "different"
   },
   {
    "score": 1.9,
@@ -548,7 +329,8 @@
    "tiers": [
     "Heisenbug",
     "Heisenbug"
-   ]
+   ],
+   "vetted": "same"
   },
   {
    "score": 1.9,
@@ -558,7 +340,8 @@
    "tiers": [
     "Heisenbug",
     "Heisenbug"
-   ]
+   ],
+   "vetted": "different"
   },
   {
    "score": 1.89,
@@ -569,34 +352,12 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.88,
-   "a": "UNIVAC EXEC 8",
-   "b": "EXEC 8",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.87,
    "a": "Boot-root",
    "b": "tomsrtbt",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.86,
-   "a": "openSUSE MicroOS",
-   "b": "MicroOS",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -616,75 +377,9 @@
    "vetted": "different"
   },
   {
-   "score": 1.86,
-   "a": "Lisa OS",
-   "b": "Lisa Office System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
    "score": 1.84,
    "a": "UOS",
    "b": "Unity Operating System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.84,
-   "a": "Brew Mobile Platform",
-   "b": "Binary Runtime Environment for Wireless",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.83,
-   "a": "360 OS",
-   "b": "OS/360",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.82,
-   "a": "Windows RT",
-   "b": "Windows 8 RT",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.82,
-   "a": "SlimRoms",
-   "b": "SlimRom",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.82,
-   "a": "Multi-Environment Real-Time",
-   "b": "UX/RT",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -726,15 +421,15 @@
    "vetted": "different"
   },
   {
-   "score": 1.8,
-   "a": "Splashtop OS",
-   "b": "Splashtop",
+   "score": 1.81,
+   "a": "Computer System Operating System",
+   "b": "COS",
    "auto": true,
    "tiers": [
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.8,
@@ -757,17 +452,6 @@
     "Heisenbug"
    ],
    "vetted": "different"
-  },
-  {
-   "score": 1.78,
-   "a": "RED OS",
-   "b": "RedOS Linux",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
   },
   {
    "score": 1.78,
@@ -806,28 +490,6 @@
    "score": 1.76,
    "a": "Xenta OS",
    "b": "Nexenta OS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.76,
-   "a": "MTS system architecture",
-   "b": "Michigan Terminal System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.76,
-   "a": "Cray Operating System",
-   "b": "HPE Cray Operating System",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -910,7 +572,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.73,
@@ -943,18 +605,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.69,
-   "a": "Windows 3.1x",
-   "b": "Windows 3.x",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.69,
@@ -1031,7 +682,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.65,
@@ -1134,17 +785,6 @@
   },
   {
    "score": 1.6,
-   "a": "DR-DOS",
-   "b": "Novell DOS",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.6,
    "a": "Chippewa Operating System",
    "b": "COS",
    "auto": true,
@@ -1174,7 +814,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.58,
@@ -1207,7 +847,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.57,
@@ -1244,34 +884,12 @@
   },
   {
    "score": 1.56,
-   "a": "Pearl",
-   "b": "PEARL Operating System",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.56,
    "a": "Android 17",
    "b": "Android Nougat",
    "auto": true,
    "tiers": [
     "Null pointer exception",
     "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.55,
-   "a": "Myarc Disk Operating System",
-   "b": "LDOS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -1317,7 +935,7 @@
     "Memory leak",
     "Memory leak"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.54,
@@ -1328,7 +946,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.53,
@@ -1383,7 +1001,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.53,
@@ -1442,17 +1060,6 @@
   },
   {
    "score": 1.5,
-   "a": "rPath",
-   "b": "rPath Linux",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.5,
    "a": "Time Sharing Operating System",
    "b": "BBN Time-Sharing System",
    "auto": true,
@@ -1477,17 +1084,6 @@
    "score": 1.5,
    "a": "CP/M-86 Plus",
    "b": "Personal CP/M",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.49,
-   "a": "Tri-Lab Operating System",
-   "b": "Atari TOS",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -1603,7 +1199,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.46,
@@ -1691,7 +1287,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.45,
@@ -1713,18 +1309,7 @@
     "Race condition",
     "Heisenbug"
    ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.44,
-   "a": "Windows 3.1",
-   "b": "Windows 3.1x",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.44,
@@ -1779,7 +1364,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.44,
@@ -1830,17 +1415,6 @@
    "a": "TR-DOS",
    "b": "Atari DOS",
    "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.43,
-   "a": "THE multiprogramming system",
-   "b": "360 OS",
-   "auto": false,
    "tiers": [
     "Heisenbug",
     "Heisenbug"
@@ -1903,17 +1477,6 @@
    "vetted": "different"
   },
   {
-   "score": 1.41,
-   "a": "Pick operating system",
-   "b": "PEARL Operating System",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
    "score": 1.4,
    "a": "SUSE Linux Enterprise Server",
    "b": "SUSE Linux Enterprise",
@@ -1922,7 +1485,7 @@
     "Memory leak",
     "Race condition"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.4,
@@ -1933,7 +1496,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.39,
@@ -2003,17 +1566,6 @@
   },
   {
    "score": 1.38,
-   "a": "Windows 11",
-   "b": "Windows Longhorn",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.38,
    "a": "SMSQ/E",
    "b": "SMSQ",
    "auto": true,
@@ -2032,7 +1584,7 @@
     "Null pointer exception",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.36,
@@ -2055,28 +1607,6 @@
     "Heisenbug"
    ],
    "vetted": "different"
-  },
-  {
-   "score": 1.36,
-   "a": "Myarc Disk Operating System",
-   "b": "Edos",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.36,
-   "a": "EXEC",
-   "b": "UNIVAC EXEC 8",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "same"
   },
   {
    "score": 1.35,
@@ -2109,7 +1639,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.34,
@@ -2131,7 +1661,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.34,
@@ -2189,17 +1719,6 @@
    "vetted": "different"
   },
   {
-   "score": 1.33,
-   "a": "Cray Operating System",
-   "b": "Cray Time Sharing System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
    "score": 1.32,
    "a": "Version 6 Unix",
    "b": "Universal Time-Sharing System",
@@ -2217,17 +1736,6 @@
    "auto": false,
    "tiers": [
     "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.31,
-   "a": "Windows Server 2012",
-   "b": "Windows Longhorn",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -2377,17 +1885,6 @@
   },
   {
    "score": 1.29,
-   "a": "Cray Operating System",
-   "b": "Commercial Operating System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.29,
    "a": "Commercial Operating System",
    "b": "HPE Cray Operating System",
    "auto": true,
@@ -2472,7 +1969,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.26,
@@ -2505,7 +2002,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.26,
@@ -2615,7 +2112,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.24,
@@ -2791,7 +2288,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.22,
@@ -2808,17 +2305,6 @@
    "score": 1.22,
    "a": "VSE/SP",
    "b": "VSE",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.22,
-   "a": "RedOS Linux",
-   "b": "Redcore Linux",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -2929,17 +2415,6 @@
    "score": 1.21,
    "a": "Genera",
    "b": "General Comprehensive Operating System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.21,
-   "a": "360 OS",
-   "b": "OS/360 MVT",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -3099,7 +2574,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.2,
@@ -3176,7 +2651,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.19,
@@ -3191,17 +2666,6 @@
   },
   {
    "score": 1.19,
-   "a": "Microsoft Windows",
-   "b": "Windows Nashville",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.19,
    "a": "Kylin",
    "b": "Ubuntu Kylin",
    "auto": true,
@@ -3209,7 +2673,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.19,
@@ -3251,6 +2715,17 @@
    "auto": true,
    "tiers": [
     "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.18,
+   "a": "iOS",
+   "b": "I5 OS",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -3341,7 +2816,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.18,
@@ -3421,6 +2896,17 @@
    "vetted": "different"
   },
   {
+   "score": 1.18,
+   "a": "BTRON",
+   "b": "TRON",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.17,
    "a": "Xbox system software",
    "b": "Xbox One system software",
@@ -3466,17 +2952,6 @@
   },
   {
    "score": 1.17,
-   "a": "MOS",
-   "b": "PC-MOS/386",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.17,
    "a": "Harmony",
    "b": "HarmonyOS 2.0",
    "auto": true,
@@ -3505,28 +2980,6 @@
    "tiers": [
     "Memory leak",
     "Race condition"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.17,
-   "a": "Cray Operating System",
-   "b": "CNK operating system",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.17,
-   "a": "360 OS",
-   "b": "OS/360 MFT",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -3636,17 +3089,6 @@
    "auto": false,
    "tiers": [
     "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.16,
-   "a": "Cray Operating System",
-   "b": "OASIS operating system",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -3786,17 +3228,6 @@
   {
    "score": 1.15,
    "a": "MS-DOS",
-   "b": "PC DOS",
-   "auto": false,
-   "tiers": [
-    "Null pointer exception",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.15,
-   "a": "MS-DOS",
    "b": "Multi-tasking MS-DOS 4.0",
    "auto": false,
    "tiers": [
@@ -3858,7 +3289,7 @@
     "Off-by-one",
     "Null pointer exception"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.14,
@@ -3923,17 +3354,6 @@
    "tiers": [
     "Off-by-one",
     "Race condition"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.14,
-   "a": "Windows",
-   "b": "Windows Longhorn",
-   "auto": false,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -4032,17 +3452,6 @@
    "auto": true,
    "tiers": [
     "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.14,
-   "a": "Cray Operating System",
-   "b": "TOSS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -4199,7 +3608,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.12,
@@ -4346,6 +3755,17 @@
   },
   {
    "score": 1.12,
+   "a": "Mach",
+   "b": "GNU Mach",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.12,
    "a": "Linux",
    "b": "Linux Kamarada",
    "auto": false,
@@ -4436,6 +3856,17 @@
    "score": 1.11,
    "a": "SODA OS",
    "b": "SO",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.11,
+   "a": "RED OS",
+   "b": "Roj Linux",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -4541,17 +3972,6 @@
     "Heisenbug"
    ],
    "vetted": "same"
-  },
-  {
-   "score": 1.1,
-   "a": "Windows Phone 8",
-   "b": "Windows 8 RT",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "different"
   },
   {
    "score": 1.1,
@@ -4848,7 +4268,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.09,
@@ -4925,7 +4345,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.09,
@@ -4986,17 +4406,6 @@
    "score": 1.09,
    "a": "EterTICs GNU/Linux",
    "b": "GobMis GNU/Linux",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.09,
-   "a": "Commercial Operating System",
-   "b": "Myarc Disk Operating System",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -5244,7 +4653,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.08,
@@ -5353,17 +4762,6 @@
    "tiers": [
     "Off-by-one",
     "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.08,
-   "a": "360 OS",
-   "b": "OS/360 PCP",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -5530,7 +4928,7 @@
     "Off-by-one",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.07,
@@ -5552,7 +4950,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.07,
@@ -5563,7 +4961,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.07,
@@ -5574,18 +4972,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.07,
-   "a": "Novell DOS",
-   "b": "PalmDOS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.07,
@@ -5629,7 +5016,7 @@
     "Off-by-one",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.07,
@@ -5651,7 +5038,7 @@
     "Null pointer exception",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.07,
@@ -5882,7 +5269,7 @@
     "Off-by-one",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.06,
@@ -5937,18 +5324,7 @@
     "Null pointer exception",
     "Memory leak"
    ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.06,
-   "a": "Windows Embedded 8",
-   "b": "Windows 8 RT",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.06,
@@ -6249,6 +5625,17 @@
   },
   {
    "score": 1.06,
+   "a": "China Operating System",
+   "b": "TOSS",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
    "a": "CP/M-86 Plus",
    "b": "CP/M Plus",
    "auto": true,
@@ -6354,6 +5741,17 @@
    "tiers": [
     "Off-by-one",
     "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "Advanced Comprehensive Operating System",
+   "b": "COS",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -6766,17 +6164,6 @@
   },
   {
    "score": 1.05,
-   "a": "Microsoft Windows",
-   "b": "Windows Longhorn",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.05,
    "a": "Maemo",
    "b": "Maemo Leste",
    "auto": true,
@@ -6804,17 +6191,6 @@
    "auto": true,
    "tiers": [
     "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.05,
-   "a": "MS-DOS",
-   "b": "Novell DOS",
-   "auto": false,
-   "tiers": [
-    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -7140,17 +6516,6 @@
   },
   {
    "score": 1.04,
-   "a": "Windows 3.1x",
-   "b": "Windows 3.2",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.04,
    "a": "Windows 10, version 22H2",
    "b": "Windows 10 Version 1903",
    "auto": true,
@@ -7382,17 +6747,6 @@
   },
   {
    "score": 1.04,
-   "a": "Unix",
-   "b": "Berkeley Software Distribution",
-   "auto": false,
-   "tiers": [
-    "Null pointer exception",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.04,
    "a": "Ultimate Edition",
    "b": "Ubuntu Satanic Edition",
    "auto": true,
@@ -7465,17 +6819,6 @@
    "tiers": [
     "Heisenbug",
     "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.04,
-   "a": "Microsoft Windows",
-   "b": "Windows NT",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
    ],
    "vetted": "different"
   },
@@ -7965,17 +7308,6 @@
   },
   {
    "score": 1.03,
-   "a": "Windows 8",
-   "b": "Windows 8 RT",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.03,
    "a": "Windows 3.x",
    "b": "Windows 3.2",
    "auto": true,
@@ -8262,17 +7594,6 @@
   },
   {
    "score": 1.03,
-   "a": "UNIVAC EXEC 8",
-   "b": "UNIVAC EXEC I",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.03,
    "a": "THE multiprogramming system",
    "b": "OS/4",
    "auto": false,
@@ -8328,17 +7649,6 @@
   },
   {
    "score": 1.03,
-   "a": "PC DOS",
-   "b": "DOS/V",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.03,
    "a": "OpenELEC",
    "b": "OSMC",
    "auto": true,
@@ -8378,39 +7688,6 @@
    "tiers": [
     "Null pointer exception",
     "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.03,
-   "a": "Microsoft Windows",
-   "b": "Windows NT 3.5",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Race condition"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.03,
-   "a": "Microsoft Windows",
-   "b": "Windows NT 3.1",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.03,
-   "a": "Microsoft Windows",
-   "b": "Windows 2.0",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Memory leak"
    ],
    "vetted": "different"
   },
@@ -8867,17 +8144,6 @@
   },
   {
    "score": 1.02,
-   "a": "Xerox Operating System",
-   "b": "PEARL Operating System",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
    "a": "Xbox One and Xbox Series X/S system software",
    "b": "Xbox One system software",
    "auto": true,
@@ -9297,17 +8563,6 @@
   {
    "score": 1.02,
    "a": "Windows",
-   "b": "Windows Neptune",
-   "auto": false,
-   "tiers": [
-    "Off-by-one",
-    "Race condition"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
-   "a": "Windows",
    "b": "Windows NT Server 4.0",
    "auto": false,
    "tiers": [
@@ -9527,6 +8782,17 @@
   },
   {
    "score": 1.02,
+   "a": "Windows",
+   "b": "Neptune",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
    "a": "Unix",
    "b": "UNIX System V",
    "auto": false,
@@ -9687,94 +8953,6 @@
    "tiers": [
     "Memory leak",
     "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
-   "a": "Microsoft Windows",
-   "b": "Windows XP",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Off-by-one"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
-   "a": "Microsoft Windows",
-   "b": "Windows NT 4.0",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
-   "a": "Microsoft Windows",
-   "b": "Windows NT 3.51",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Race condition"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
-   "a": "Microsoft Windows",
-   "b": "Windows ME",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
-   "a": "Microsoft Windows",
-   "b": "Windows 95",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
-   "a": "Microsoft Windows",
-   "b": "Windows 8.1",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
-   "a": "Microsoft Windows",
-   "b": "Windows 11",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Off-by-one"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
-   "a": "Microsoft Windows",
-   "b": "Microsoft Windows 98 Second Edition",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
    ],
    "vetted": "different"
   },
@@ -10414,7 +9592,7 @@
     "Null pointer exception",
     "Null pointer exception"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.01,
@@ -10689,7 +9867,7 @@
     "Off-by-one",
     "Null pointer exception"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.01,
@@ -10969,17 +10147,6 @@
   {
    "score": 1.01,
    "a": "Windows",
-   "b": "Windows 8 RT",
-   "auto": false,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Windows",
    "b": "Windows 8",
    "auto": false,
    "tiers": [
@@ -10996,17 +10163,6 @@
    "tiers": [
     "Off-by-one",
     "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Windows",
-   "b": "Windows 3.1x",
-   "auto": false,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
    ],
    "vetted": "different"
   },
@@ -11134,17 +10290,6 @@
   {
    "score": 1.01,
    "a": "THE multiprogramming system",
-   "b": "Workplace OS",
-   "auto": false,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "THE multiprogramming system",
    "b": "OS/VX",
    "auto": false,
    "tiers": [
@@ -11243,105 +10388,6 @@
   },
   {
    "score": 1.01,
-   "a": "Microsoft Windows",
-   "b": "Windows Vista",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Microsoft Windows",
-   "b": "Windows RT",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Microsoft Windows",
-   "b": "Windows Home Server",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Microsoft Windows",
-   "b": "Windows 98",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Microsoft Windows",
-   "b": "Windows 97",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Microsoft Windows",
-   "b": "Windows 7 Home Premium",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Microsoft Windows",
-   "b": "Windows 3.x",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Microsoft Windows",
-   "b": "Windows 2000",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Microsoft Windows",
-   "b": "Windows 10 IoT",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
    "a": "Mac OS X 10.0",
    "b": "Mac OS X Server 1.0",
    "auto": true,
@@ -11392,17 +10438,6 @@
    "tiers": [
     "Null pointer exception",
     "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Linux",
-   "b": "rPath Linux",
-   "auto": false,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -11651,17 +10686,6 @@
   {
    "score": 1.01,
    "a": "Linux",
-   "b": "RedOS Linux",
-   "auto": false,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Linux",
    "b": "Red Hat Enterprise Linux",
    "auto": false,
    "tiers": [
@@ -11751,17 +10775,6 @@
    "score": 1.01,
    "a": "Linux",
    "b": "PLD Linux",
-   "auto": false,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Linux",
-   "b": "Oracle Unbreakable Linux",
    "auto": false,
    "tiers": [
     "Off-by-one",
@@ -12438,7 +11451,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.01,
@@ -12601,17 +11614,6 @@
    "auto": true,
    "tiers": [
     "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "Berkeley Software Distribution",
-   "b": "4.3BSD",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -13597,39 +12599,6 @@
   },
   {
    "score": 1.0,
-   "a": "Windows 3.1x",
-   "b": "Windows NT 3.1",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Windows 3.1x",
-   "b": "Windows 2.0",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Windows 3.0",
-   "b": "Windows 3.1x",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
    "a": "Windows 2000",
    "b": "Windows NT 4.0",
    "auto": true,
@@ -13879,7 +12848,7 @@
     "Off-by-one",
     "Null pointer exception"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.0,
@@ -14752,94 +13721,6 @@
   },
   {
    "score": 1.0,
-   "a": "Myarc Disk Operating System",
-   "b": "DIP-DOS",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Microsoft Windows",
-   "b": "Windows 10 Mobile",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Microsoft Windows",
-   "b": "Windows Server 2022",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Microsoft Windows",
-   "b": "Windows Server 2019",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Microsoft Windows",
-   "b": "Windows Server 2012",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Microsoft Windows",
-   "b": "Windows Server 2008 R2",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Microsoft Windows",
-   "b": "Windows Server 2003",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Microsoft Windows",
-   "b": "Windows Mobile",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
    "a": "Mac OS X Tiger",
    "b": "Mac OS X Panther",
    "auto": true,
@@ -15077,6 +13958,17 @@
    "tiers": [
     "Null pointer exception",
     "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Linux",
+   "b": "rPath",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
    ],
    "vetted": "different"
   },
@@ -16673,7 +15565,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.0,

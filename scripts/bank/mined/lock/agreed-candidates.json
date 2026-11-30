@@ -1,89 +1,29 @@
 {
  "lock": [
   {
-   "name": "Array Based Queuing Locks",
-   "aliases": [
-    "array-based queuing lock"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Eisenberg & McGuire algorithm",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Lamport's distributed mutual exclusion algorithm",
+   "name": "rt mutex",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Locks with ordered sharing",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Maekawa's algorithm",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Monitor (synchronization)",
-   "aliases": [
-    "monitor"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Multiple granularity locking",
+   "name": "ww mutex",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Naimi–Trehel algorithm",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Priority ceiling protocol",
+   "name": "qspinlock",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Priority inheritance",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Record locking",
+   "name": "MCS lock",
    "aliases": [
-    "record lock"
+    "mcs_spinlock"
    ],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
-   "name": "Semaphore (programming)",
-   "aliases": [
-    "semaphore"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Read/write lock pattern",
-   "aliases": [
-    "read-write lock"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Critical sections",
-   "aliases": [
-    "critical section"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Szymański's algorithm",
+   "name": "room synchronization",
    "aliases": [],
    "judge": "heisenbug"
   }

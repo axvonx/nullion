@@ -26,17 +26,13 @@ In the bank file but not scored: aba problem, algorithm downgrade, ansi injectio
 
 ## Re-source report
 
-2026-11-30 16:25 UTC, scripts/bank/resource.py (pipeline v1, 567a81a). Everything added is `(auto)`: skim it, flagged lines first.
+2026-11-30 18:26 UTC, scripts/bank/resource.py (pipeline v1, 10859a3+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-- Answers: 108 -> 117 (9 added). Scope: drafted (anchored; the owner may veto).
-- Head recall (probe of 59): 38 -> 38 playable. Still missed (no source names them; add by hand if they belong): uninitialized memory read, wild pointer, use-after-return, use-after-scope, uninitialized pointer, integer truncation, catastrophic cancellation, sign extension error, sign extension defect, boundary condition error, starvation, lost update, lock convoy, memory ordering bug, lost wakeup, double fetch, lock-order inversion, double unlock, reentrancy bug, probe effect, observer effect.
-- Precision on added answers: 9/9 members.
-- Sources added to the plan: Category:Software bugs.
-- **Sub-kinds with no source** (nothing harvested for them; name a listing for each, or edit scripts/bank/scopes/bug.md if the sub-kind is wrong): arithmetic and numeric defects, concurrency defects, heisenbug.
-- Cost: 8 calls, 32,067 tokens in, 30,818 out; 194 s wall (scope 6s, memory 49s, sources 47s, pipeline 48s, names 31s, precision 12s).
+- Answers: 117 -> 117 (0 added). Scope: existing.
+- Head recall (probe of 55): 40 -> 40 playable. Still missed (no source names them; add by hand if they belong): wild pointer, strict aliasing violation, catastrophic cancellation, truncation error, Y10K problem, leap second bug, endianness bug, sign extension bug, dangling else, resource starvation, lost update, lock convoy, lock-order inversion, lost wakeup, memory ordering bug.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 4,793 tokens in, 16,395 out; 66 s wall (memory 65s, sources 2s).
 
 ### Added, by tier
 
-- **Null pointer exception** (2): Leap year problem, Scunthorpe problem
-- **Memory leak** (3): Handle leak, Stale pointer bug, Lapsed listener problem
-- **Race condition** (4): Fragile binary interface problem, Sorcerer's Apprentice syndrome, GPS week number rollover, Japanese calendar era bug

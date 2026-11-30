@@ -1,6 +1,6 @@
 # Same-answer audit: dns-record-type
 
-"Name a DNS record type": 61 pairs scored.
+"Name a DNS record type": 73 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 

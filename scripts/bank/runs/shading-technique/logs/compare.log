@@ -1,3 +1,6 @@
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py shading-technique  [0s, exit 0]
 shading-technique: 19 agreed, 0 disputed (0%) across 1 batches
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py shading-technique  [0s, exit 0]
+shading-technique: 2 agreed, 5 disputed (71%) across 1 batches
+

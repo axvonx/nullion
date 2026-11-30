@@ -1,6 +1,6 @@
 # Same-answer audit: complexity-class
 
-"Name a complexity class": 306 pairs scored.
+"Name a complexity class": 310 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 

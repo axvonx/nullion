@@ -1,13 +1,46 @@
 {
  "cid": "stream-cipher",
  "prompt": "Name a stream cipher",
- "pairs": 9,
+ "pairs": 32,
  "suspects": [],
  "dups": [
+  {
+   "score": 1.13,
+   "a": "Grain-128",
+   "b": "Grain 128a",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
   {
    "score": 1.1,
    "a": "Grain",
    "b": "Grain-128",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.1,
+   "a": "Content Scramble System",
+   "b": "SSS",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Grain",
+   "b": "Grain 128a",
    "auto": true,
    "tiers": [
     "Heisenbug",

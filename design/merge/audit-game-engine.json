@@ -1,7 +1,52 @@
 {
  "cid": "game-engine",
  "prompt": "Name a game engine",
- "pairs": 26,
+ "pairs": 264,
  "suspects": [],
- "dups": []
+ "dups": [
+  {
+   "score": 1.23,
+   "a": "RE Engine",
+   "b": "Iron Engine",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.17,
+   "a": "Iron Engine",
+   "b": "IW Engine",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.16,
+   "a": "Z-Vision",
+   "b": "Vision Engine",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.0,
+   "a": "Quake engine",
+   "b": "Quake II engine",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  }
+ ]
 }

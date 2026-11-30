@@ -1,9 +1,31 @@
 {
  "cid": "data-structure",
  "prompt": "Name a data structure",
- "pairs": 292,
+ "pairs": 717,
  "suspects": [],
  "dups": [
+  {
+   "score": 1.76,
+   "a": "Bounding volume hierarchy",
+   "b": "Bounding interval hierarchy",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.72,
+   "a": "hash array mapped trie",
+   "b": "Hash trie",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
   {
    "score": 1.57,
    "a": "inverted index",
@@ -13,12 +35,34 @@
     "Null pointer exception",
     "Race condition"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.56,
    "a": "page table",
    "b": "block translation table",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.56,
+   "a": "Hash trie",
+   "b": "HAT-trie",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.48,
+   "a": "heap",
+   "b": "B-heap",
    "auto": false,
    "tiers": [
     "Null pointer exception",
@@ -35,6 +79,17 @@
     "Memory leak",
     "Race condition"
    ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.45,
+   "a": "(a,b)-tree",
+   "b": "B*-tree",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
    "vetted": "different"
   },
   {
@@ -44,6 +99,17 @@
    "auto": false,
    "tiers": [
     "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.44,
+   "a": "B-tree",
+   "b": "(a,b)-tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -60,12 +126,56 @@
    "vetted": "different"
   },
   {
+   "score": 1.39,
+   "a": "CHAMP",
+   "b": "Prefix hash tree",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.37,
    "a": "linked list",
    "b": "SLIST",
    "auto": false,
    "tiers": [
     "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.33,
+   "a": "d-ary heap",
+   "b": "K-D heap",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.33,
+   "a": "Bx-tree Moving Object Index",
+   "b": "X-tree",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.27,
+   "a": "van Emde Boas tree",
+   "b": "UB-tree",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -82,6 +192,50 @@
    "vetted": "different"
   },
   {
+   "score": 1.23,
+   "a": "Merkle tree",
+   "b": "Prefix hash tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.22,
+   "a": "heap",
+   "b": "Addressable heap",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.19,
+   "a": "array",
+   "b": "Variable-length array",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.18,
+   "a": "radix tree",
+   "b": "Prefix hash tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.17,
    "a": "tree",
    "b": "rax",
@@ -89,6 +243,17 @@
    "tiers": [
     "Off-by-one",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.16,
+   "a": "trie",
+   "b": "Prefix hash tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -148,12 +313,45 @@
    "vetted": "different"
   },
   {
+   "score": 1.12,
+   "a": "Ternary search tree",
+   "b": "Ternary tree",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.11,
    "a": "queue",
    "b": "device queue",
    "auto": false,
    "tiers": [
     "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.11,
+   "a": "SLIST",
+   "b": "Non-blocking linked list",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.11,
+   "a": "Fibonacci heap",
+   "b": "Strict Fibonacci heap",
+   "auto": false,
+   "tiers": [
+    "Race condition",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -204,11 +402,33 @@
   },
   {
    "score": 1.09,
+   "a": "red-black tree",
+   "b": "Left-leaning red–black tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
    "a": "queue",
    "b": "CLH queue",
    "auto": false,
    "tiers": [
     "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "heap",
+   "b": "AF-heap",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -221,6 +441,61 @@
    "tiers": [
     "Off-by-one",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "Search tree",
+   "b": "binary search tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "Cardinal tree",
+   "b": "Ordinal tree",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "octree",
+   "b": "Linear octree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "k-d tree",
+   "b": "Min/max kd-tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "E-graph",
+   "b": "Term graph",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -258,6 +533,39 @@
    "vetted": "different"
   },
   {
+   "score": 1.06,
+   "a": "Relaxed k-d tree",
+   "b": "Adaptive k-d tree",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "Parse tree",
+   "b": "Rose tree",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "Implicit k-d tree",
+   "b": "Relaxed k-d tree",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.05,
    "a": "trie",
    "b": "radix tree",
@@ -272,6 +580,17 @@
    "score": 1.05,
    "a": "tree",
    "b": "RRB vector",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "tree",
+   "b": "Parent pointer tree",
    "auto": false,
    "tiers": [
     "Off-by-one",
@@ -303,12 +622,34 @@
   },
   {
    "score": 1.05,
+   "a": "k-d tree",
+   "b": "Implicit k-d tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
    "a": "heap",
    "b": "min-heap",
    "auto": false,
    "tiers": [
     "Null pointer exception",
     "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "heap",
+   "b": "Mergeable heap",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -325,11 +666,99 @@
   },
   {
    "score": 1.04,
+   "a": "trie",
+   "b": "HAT-trie",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "tree",
+   "b": "Left-child right-sibling binary tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "stack",
+   "b": "Spaghetti stack",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
    "a": "bit array",
    "b": "write-intent bitmap",
    "auto": false,
    "tiers": [
     "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.04,
+   "a": "binary tree",
+   "b": "Left-child right-sibling binary tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.04,
+   "a": "R+ tree",
+   "b": "X-tree",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "Cover tree",
+   "b": "Compressed cover tree",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "trie",
+   "b": "Hash trie",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "tree",
+   "b": "(a,b)-tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -347,12 +776,45 @@
   },
   {
    "score": 1.03,
+   "a": "linked list",
+   "b": "Non-blocking linked list",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.03,
    "a": "heap",
    "b": "max-heap",
    "auto": false,
    "tiers": [
     "Null pointer exception",
     "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "hash table",
+   "b": "Concurrent hash table",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.03,
+   "a": "array",
+   "b": "Iliffe vector",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -425,6 +887,39 @@
   {
    "score": 1.02,
    "a": "tree",
+   "b": "Search tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "tree",
+   "b": "Rose tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "tree",
+   "b": "Ordinal tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "tree",
    "b": "Merkle tree",
    "auto": false,
    "tiers": [
@@ -436,11 +931,66 @@
   {
    "score": 1.02,
    "a": "tree",
+   "b": "Implicit k-d tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "tree",
    "b": "Fenwick tree",
    "auto": false,
    "tiers": [
     "Off-by-one",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "tree",
+   "b": "Cardinal tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "tree",
+   "b": "Binary space partitioning tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "tree",
+   "b": "Adaptive k-d tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "suffix tree",
+   "b": "Generalized suffix tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -468,6 +1018,39 @@
   },
   {
    "score": 1.02,
+   "a": "list",
+   "b": "Non-blocking linked list",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "list",
+   "b": "Conc-tree list",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "k-d tree",
+   "b": "Adaptive k-d tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
    "a": "heap",
    "b": "d-ary heap",
    "auto": false,
@@ -487,6 +1070,39 @@
     "Null pointer exception"
    ],
    "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "graph",
+   "b": "Term graph",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "graph",
+   "b": "And-inverter graph",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "directed acyclic graph",
+   "b": "Propositional directed acyclic graph",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "same"
   },
   {
    "score": 1.02,
@@ -512,9 +1128,75 @@
   },
   {
    "score": 1.02,
+   "a": "binary search tree",
+   "b": "Optimal binary search tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.02,
    "a": "adaptive radix tree",
    "b": "generic radix tree",
    "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Self-balancing binary search tree",
+   "b": "binary search tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Search tree",
+   "b": "Optimal binary search tree",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Search tree",
+   "b": "Exponential search tree",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "R-tree",
+   "b": "Hilbert R-tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Implicit k-d tree",
+   "b": "Adaptive k-d tree",
+   "auto": true,
    "tiers": [
     "Heisenbug",
     "Heisenbug"
@@ -529,6 +1211,28 @@
    "tiers": [
     "Null pointer exception",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "trie",
+   "b": "Y-fast trie",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "trie",
+   "b": "X-fast trie",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -574,7 +1278,7 @@
     "Off-by-one",
     "Memory leak"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.01,
@@ -585,7 +1289,7 @@
     "Off-by-one",
     "Memory leak"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.01,
@@ -595,6 +1299,204 @@
    "tiers": [
     "Off-by-one",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Zip tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "X-tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Weight-balanced tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "WAVL tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Threaded binary tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Ternary search tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Stern–Brocot tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Self-balancing binary search tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Relaxed k-d tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Randomized binary search tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Program structure tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Prefix hash tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Parse tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Optimal binary search tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Min/max kd-tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Metric tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Leftist tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Left-leaning red–black tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -612,7 +1514,84 @@
   {
    "score": 1.01,
    "a": "tree",
+   "b": "K-ary tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Hilbert R-tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Hashed array tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Finger search tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Expression tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
    "b": "Euler tour tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "Compressed cover tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "tree",
+   "b": "B*-tree",
    "auto": false,
    "tiers": [
     "Off-by-one",
@@ -639,6 +1618,17 @@
    "tiers": [
     "Off-by-one",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "suffix array",
+   "b": "Compressed suffix array",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -721,6 +1711,28 @@
   },
   {
    "score": 1.01,
+   "a": "list",
+   "b": "Self-organizing list",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "k-d tree",
+   "b": "Relaxed k-d tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
    "a": "heap",
    "b": "radix heap",
    "auto": false,
@@ -765,6 +1777,39 @@
   },
   {
    "score": 1.01,
+   "a": "heap",
+   "b": "Weak heap",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "heap",
+   "b": "Ternary heap",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "heap",
+   "b": "Kinetic heap",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
    "a": "hash table",
    "b": "hash array mapped trie",
    "auto": false,
@@ -793,6 +1838,259 @@
    "tiers": [
     "Off-by-one",
     "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "graph",
+   "b": "Scene graph",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "graph",
+   "b": "Propositional directed acyclic graph",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "graph",
+   "b": "E-graph",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "count-min sketch",
+   "b": "Count sketch",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "binomial heap",
+   "b": "Skew binomial heap",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "binary tree",
+   "b": "Threaded binary tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "binary tree",
+   "b": "Randomized binary search tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "binary tree",
+   "b": "Optimal binary search tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "binary search tree",
+   "b": "Randomized binary search tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "array",
+   "b": "Sorted array",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Sentential decision diagram",
+   "b": "Algebraic decision diagram",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Self-balancing binary search tree",
+   "b": "Search tree",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Search tree",
+   "b": "Ternary search tree",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Search tree",
+   "b": "Randomized binary search tree",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Search tree",
+   "b": "Finger search tree",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "R-tree",
+   "b": "R+ tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "R-tree",
+   "b": "R*-tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Merkle tree",
+   "b": "Hash trie",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Matrix",
+   "b": "Incidence matrix",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "F14 hash table",
+   "b": "Concurrent hash table",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Binary decision diagram",
+   "b": "Sentential decision diagram",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Binary decision diagram",
+   "b": "Binary moment diagram",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Binary decision diagram",
+   "b": "Algebraic decision diagram",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -909,11 +2207,154 @@
   {
    "score": 1.0,
    "a": "tree",
+   "b": "Ternary tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "Tango tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "SPQR-tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "Range tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
    "b": "R-tree",
    "auto": false,
    "tiers": [
     "Off-by-one",
     "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "R+ tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "R*-tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "Priority search tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "PH-tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "Generalized suffix tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "Game tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "Exponential search tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "Doubly logarithmic tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "Cover tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -932,6 +2373,17 @@
    "score": 1.0,
    "a": "tree",
    "b": "Bw-tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
+   "b": "Ball tree",
    "auto": false,
    "tiers": [
     "Off-by-one",
@@ -986,6 +2438,17 @@
   {
    "score": 1.0,
    "a": "tree",
+   "b": "AA tree",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "tree",
    "b": "2-3 tree",
    "auto": false,
    "tiers": [
@@ -996,11 +2459,44 @@
   },
   {
    "score": 1.0,
+   "a": "stack",
+   "b": "Graph-structured stack",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
    "a": "skip list",
    "b": "concurrent B-skip list",
    "auto": false,
    "tiers": [
     "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "skew heap",
+   "b": "Skew binomial heap",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "priority queue",
+   "b": "Double-ended priority queue",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -1057,6 +2553,17 @@
    "tiers": [
     "Off-by-one",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "list",
+   "b": "Difference list",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -1140,11 +2647,44 @@
   {
    "score": 1.0,
    "a": "heap",
+   "b": "Skew binomial heap",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "heap",
+   "b": "K-D heap",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "heap",
    "b": "Fibonacci heap",
    "auto": false,
    "tiers": [
     "Null pointer exception",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "heap",
+   "b": "2-3 heap",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -1161,12 +2701,155 @@
   },
   {
    "score": 1.0,
+   "a": "bloom filter",
+   "b": "Counting Bloom filter",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
    "a": "binary tree",
    "b": "binary search tree",
    "auto": false,
    "tiers": [
     "Null pointer exception",
     "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "binary tree",
+   "b": "Self-balancing binary search tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "binary tree",
+   "b": "K-ary tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "binary search tree",
+   "b": "Threaded binary tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "X-fast trie",
+   "b": "Y-fast trie",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Self-balancing binary search tree",
+   "b": "Randomized binary search tree",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Search tree",
+   "b": "generalized search tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Search tree",
+   "b": "Priority search tree",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "R-tree",
+   "b": "X-tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "R-tree",
+   "b": "Priority R-tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "R*-tree",
+   "b": "R+ tree",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Matrix",
+   "b": "Sparse matrix",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Edge list",
+   "b": "Doubly connected edge list",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -1189,6 +2872,39 @@
    "tiers": [
     "Null pointer exception",
     "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "B-tree",
+   "b": "B*-tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "B+ tree",
+   "b": "(a,b)-tree",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "AVL tree",
+   "b": "WAVL tree",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
    ],
    "vetted": "different"
   },

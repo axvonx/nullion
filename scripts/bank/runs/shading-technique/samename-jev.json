@@ -115,5 +115,10 @@
 "Oren-Nayar reflectance model\tWard BRDF": 0.96,
 "Cone tracing\tVoxel cone tracing": 1.56,
 "Global illumination\tScreen-space global illumination": 1.01,
-"ReSTIR\tSpatiotemporal reservoir resampling": 1.9
+"ReSTIR\tSpatiotemporal reservoir resampling": 1.9,
+"Lafortune\tOren-Nayar": 0.93,
+"Oren-Nayar\tStrauss shading": 0.92,
+"Oren-Nayar\tWard BRDF": 0.97,
+"Reyes rendering\tReyes shading": 1.13,
+"Volumetric lighting\tVolumetric path tracing": 1.0
 }

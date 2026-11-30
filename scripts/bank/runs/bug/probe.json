@@ -2,10 +2,10 @@
  {
   "name": "null pointer dereference",
   "aliases": [
-   "null pointer",
+   "NPE",
    "null deref",
    "null dereference",
-   "NPE"
+   "null pointer deref"
   ],
   "sub_kind": "memory errors",
   "depth": "common"
@@ -14,16 +14,7 @@
   "name": "memory leak",
   "aliases": [
    "leak",
-   "heap leak"
-  ],
-  "sub_kind": "memory errors",
-  "depth": "common"
- },
- {
-  "name": "use-after-free",
-  "aliases": [
-   "use after free",
-   "UAF"
+   "memory leaks"
   ],
   "sub_kind": "memory errors",
   "depth": "common"
@@ -32,7 +23,16 @@
   "name": "buffer overflow",
   "aliases": [
    "buffer overrun",
-   "overrun"
+   "buffer overflows"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "common"
+ },
+ {
+  "name": "segfault",
+  "aliases": [
+   "segmentation fault",
+   "seg fault"
   ],
   "sub_kind": "memory errors",
   "depth": "common"
@@ -41,16 +41,16 @@
   "name": "stack overflow",
   "aliases": [
    "stack exhaustion",
-   "stack overrun"
+   "stack overflows"
   ],
   "sub_kind": "memory errors",
   "depth": "common"
  },
  {
-  "name": "segfault",
+  "name": "use-after-free",
   "aliases": [
-   "seg fault",
-   "segmentation fault"
+   "UAF",
+   "use after free"
   ],
   "sub_kind": "memory errors",
   "depth": "common"
@@ -67,25 +67,35 @@
  {
   "name": "dangling pointer",
   "aliases": [
-   "dangling reference",
+   "dangling pointers",
    "stale pointer"
   ],
   "sub_kind": "memory errors",
   "depth": "mid"
  },
  {
-  "name": "buffer over-read",
+  "name": "heap overflow",
   "aliases": [
-   "over-read",
-   "out-of-bounds read"
+   "heap buffer overflow",
+   "heap overrun"
   ],
   "sub_kind": "memory errors",
   "depth": "mid"
  },
  {
-  "name": "uninitialized memory read",
+  "name": "out-of-bounds read",
   "aliases": [
-   "uninitialised read",
+   "OOB read",
+   "out of bounds read"
+  ],
+  "sub_kind": "memory errors",
+  "depth": "mid"
+ },
+ {
+  "name": "uninitialized variable",
+  "aliases": [
+   "uninitialised variable",
+   "uninitialized read",
    "uninit read"
   ],
   "sub_kind": "memory errors",
@@ -95,25 +105,7 @@
   "name": "memory corruption",
   "aliases": [
    "heap corruption",
-   "corruption"
-  ],
-  "sub_kind": "memory errors",
-  "depth": "mid"
- },
- {
-  "name": "heap overflow",
-  "aliases": [
-   "heap overrun",
-   "heap buffer overflow"
-  ],
-  "sub_kind": "memory errors",
-  "depth": "mid"
- },
- {
-  "name": "out-of-bounds write",
-  "aliases": [
-   "OOB write",
-   "out-of-bounds store"
+   "corrupted memory"
   ],
   "sub_kind": "memory errors",
   "depth": "mid"
@@ -121,44 +113,25 @@
  {
   "name": "wild pointer",
   "aliases": [
-   "wild pointer bug",
-   "wild pointer dereference"
+   "wild pointers"
   ],
   "sub_kind": "memory errors",
   "depth": "deep"
  },
  {
-  "name": "type confusion",
+  "name": "buffer over-read",
   "aliases": [
-   "type confusion bug",
-   "type-confusion"
+   "buffer overread",
+   "over-read"
   ],
   "sub_kind": "memory errors",
   "depth": "deep"
  },
  {
-  "name": "use-after-return",
+  "name": "strict aliasing violation",
   "aliases": [
-   "stack use-after-return",
-   "use after return"
-  ],
-  "sub_kind": "memory errors",
-  "depth": "deep"
- },
- {
-  "name": "use-after-scope",
-  "aliases": [
-   "use after scope",
-   "stack use-after-scope"
-  ],
-  "sub_kind": "memory errors",
-  "depth": "deep"
- },
- {
-  "name": "uninitialized pointer",
-  "aliases": [
-   "uninit pointer",
-   "uninitialised pointer"
+   "strict aliasing",
+   "type punning bug"
   ],
   "sub_kind": "memory errors",
   "depth": "deep"
@@ -168,7 +141,7 @@
   "aliases": [
    "off by one",
    "OBO",
-   "off-by-1"
+   "off-by-one error"
   ],
   "sub_kind": "arithmetic and numeric defects",
   "depth": "common"
@@ -177,6 +150,7 @@
   "name": "integer overflow",
   "aliases": [
    "int overflow",
+   "integer wraparound",
    "wraparound"
   ],
   "sub_kind": "arithmetic and numeric defects",
@@ -187,7 +161,7 @@
   "aliases": [
    "Y2K bug",
    "Year 2000 problem",
-   "millennium bug"
+   "Y2K problem"
   ],
   "sub_kind": "arithmetic and numeric defects",
   "depth": "common"
@@ -197,26 +171,26 @@
   "aliases": [
    "divide by zero",
    "div by zero",
-   "zero division"
+   "division by 0"
   ],
   "sub_kind": "arithmetic and numeric defects",
   "depth": "common"
  },
  {
-  "name": "Y2038",
+  "name": "bit flip",
   "aliases": [
-   "Y2038 problem",
-   "Year 2038 problem",
-   "Unix 2038"
+   "bitflip",
+   "bit-flip"
   ],
   "sub_kind": "arithmetic and numeric defects",
   "depth": "mid"
  },
  {
-  "name": "bit flip",
+  "name": "Y2038 problem",
   "aliases": [
-   "bit-flip",
-   "bit rot"
+   "Y2038",
+   "Year 2038 problem",
+   "Unix 2038 problem"
   ],
   "sub_kind": "arithmetic and numeric defects",
   "depth": "mid"
@@ -224,17 +198,18 @@
  {
   "name": "integer underflow",
   "aliases": [
-   "int underflow",
-   "unsigned underflow"
+   "underflow",
+   "int underflow"
   ],
   "sub_kind": "arithmetic and numeric defects",
   "depth": "mid"
  },
  {
-  "name": "integer truncation",
+  "name": "floating-point rounding error",
   "aliases": [
-   "int truncation",
-   "truncation bug"
+   "rounding error",
+   "FP rounding error",
+   "floating point error"
   ],
   "sub_kind": "arithmetic and numeric defects",
   "depth": "mid"
@@ -242,26 +217,54 @@
  {
   "name": "catastrophic cancellation",
   "aliases": [
-   "cancellation",
-   "precision loss"
+   "cancellation error",
+   "cancellation bug"
   ],
   "sub_kind": "arithmetic and numeric defects",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "sign extension error",
+  "name": "truncation error",
   "aliases": [
-   "sign extension bug",
-   "sign extension"
+   "truncation bug",
+   "integer truncation"
   ],
   "sub_kind": "arithmetic and numeric defects",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "sign extension defect",
+  "name": "Y10K problem",
   "aliases": [
-   "sign-extension defect",
-   "signedness error"
+   "Year 10000 problem",
+   "Y10K bug"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "deep"
+ },
+ {
+  "name": "leap second bug",
+  "aliases": [
+   "leap second problem",
+   "leapsecond bug"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "deep"
+ },
+ {
+  "name": "endianness bug",
+  "aliases": [
+   "endianness problem",
+   "byte order bug",
+   "endian bug"
+  ],
+  "sub_kind": "arithmetic and numeric defects",
+  "depth": "deep"
+ },
+ {
+  "name": "sign extension bug",
+  "aliases": [
+   "sign extension",
+   "sign-extension bug"
   ],
   "sub_kind": "arithmetic and numeric defects",
   "depth": "deep"
@@ -270,8 +273,7 @@
   "name": "infinite loop",
   "aliases": [
    "endless loop",
-   "infinite loop bug",
-   "loop forever"
+   "infinite loops"
   ],
   "sub_kind": "control-flow and logic defects",
   "depth": "common"
@@ -280,7 +282,8 @@
   "name": "logic error",
   "aliases": [
    "logic bug",
-   "logic defect"
+   "logical error",
+   "logic flaw"
   ],
   "sub_kind": "control-flow and logic defects",
   "depth": "common"
@@ -289,25 +292,7 @@
   "name": "fencepost error",
   "aliases": [
    "fence-post error",
-   "fencepost"
-  ],
-  "sub_kind": "control-flow and logic defects",
-  "depth": "mid"
- },
- {
-  "name": "moth",
-  "aliases": [
-   "first bug",
-   "Harvard moth"
-  ],
-  "sub_kind": "control-flow and logic defects",
-  "depth": "mid"
- },
- {
-  "name": "boundary condition error",
-  "aliases": [
-   "boundary bug",
-   "edge case bug"
+   "fencepost bug"
   ],
   "sub_kind": "control-flow and logic defects",
   "depth": "mid"
@@ -316,25 +301,34 @@
   "name": "Bohrbug",
   "aliases": [
    "Bohr bug",
-   "Bohr"
+   "Bohrbugs"
   ],
   "sub_kind": "control-flow and logic defects",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "Mandelbug",
   "aliases": [
-   "Mandel bug",
-   "Mandelbug defect"
+   "Mandelbugs",
+   "Mandel bug"
   ],
   "sub_kind": "control-flow and logic defects",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
-  "name": "Schrödinbug",
+  "name": "moth",
   "aliases": [
-   "Schrodinbug",
-   "Schrödinger bug"
+   "computer moth",
+   "bug moth"
+  ],
+  "sub_kind": "control-flow and logic defects",
+  "depth": "mid"
+ },
+ {
+  "name": "dangling else",
+  "aliases": [
+   "dangling-else",
+   "dangling else problem"
   ],
   "sub_kind": "control-flow and logic defects",
   "depth": "deep"
@@ -352,8 +346,8 @@
   "name": "race condition",
   "aliases": [
    "race",
-   "data race",
-   "race bug"
+   "race bug",
+   "race conditions"
   ],
   "sub_kind": "concurrency defects",
   "depth": "common"
@@ -362,7 +356,7 @@
   "name": "deadlock",
   "aliases": [
    "dead lock",
-   "deadly embrace"
+   "deadlocks"
   ],
   "sub_kind": "concurrency defects",
   "depth": "common"
@@ -371,16 +365,16 @@
   "name": "livelock",
   "aliases": [
    "live lock",
-   "livelock bug"
+   "livelocks"
   ],
   "sub_kind": "concurrency defects",
   "depth": "mid"
  },
  {
-  "name": "starvation",
+  "name": "resource starvation",
   "aliases": [
-   "thread starvation",
-   "lock starvation"
+   "starvation",
+   "thread starvation"
   ],
   "sub_kind": "concurrency defects",
   "depth": "mid"
@@ -388,8 +382,16 @@
  {
   "name": "priority inversion",
   "aliases": [
-   "priority-inversion",
-   "inversion"
+   "priority inversion bug"
+  ],
+  "sub_kind": "concurrency defects",
+  "depth": "mid"
+ },
+ {
+  "name": "data race",
+  "aliases": [
+   "data-race",
+   "data race condition"
   ],
   "sub_kind": "concurrency defects",
   "depth": "mid"
@@ -397,8 +399,8 @@
  {
   "name": "lost update",
   "aliases": [
-   "lost write",
-   "lost update bug"
+   "lost updates",
+   "lost write"
   ],
   "sub_kind": "concurrency defects",
   "depth": "mid"
@@ -415,9 +417,9 @@
  {
   "name": "TOCTOU",
   "aliases": [
-   "time of check time of use",
-   "time-of-check to time-of-use",
-   "TOCTTOU"
+   "TOCTTOU",
+   "time of check to time of use",
+   "time-of-check to time-of-use"
   ],
   "sub_kind": "concurrency defects",
   "depth": "deep"
@@ -425,8 +427,8 @@
  {
   "name": "torn write",
   "aliases": [
-   "torn read",
-   "torn write bug"
+   "torn writes",
+   "tearing"
   ],
   "sub_kind": "concurrency defects",
   "depth": "deep"
@@ -435,7 +437,7 @@
   "name": "false sharing",
   "aliases": [
    "false-sharing",
-   "cache line false sharing"
+   "cache false sharing"
   ],
   "sub_kind": "concurrency defects",
   "depth": "deep"
@@ -443,44 +445,18 @@
  {
   "name": "lock convoy",
   "aliases": [
-   "convoy",
-   "lock convoying"
+   "lock convoying",
+   "convoy"
   ],
   "sub_kind": "concurrency defects",
   "depth": "deep"
  },
  {
-  "name": "memory ordering bug",
+  "name": "double-checked locking bug",
   "aliases": [
-   "reordering bug",
-   "memory reordering bug"
-  ],
-  "sub_kind": "concurrency defects",
-  "depth": "deep"
- },
- {
-  "name": "lost wakeup",
-  "aliases": [
-   "missed wakeup",
-   "missed signal"
-  ],
-  "sub_kind": "concurrency defects",
-  "depth": "deep"
- },
- {
-  "name": "double fetch",
-  "aliases": [
-   "double-fetch",
-   "double fetch bug"
-  ],
-  "sub_kind": "concurrency defects",
-  "depth": "deep"
- },
- {
-  "name": "double-checked locking",
-  "aliases": [
-   "DCL",
-   "double checked locking bug"
+   "DCL bug",
+   "double checked locking",
+   "double-checked locking"
   ],
   "sub_kind": "concurrency defects",
   "depth": "deep"
@@ -489,25 +465,25 @@
   "name": "lock-order inversion",
   "aliases": [
    "lock order inversion",
-   "lock ordering violation"
+   "lock inversion"
   ],
   "sub_kind": "concurrency defects",
   "depth": "deep"
  },
  {
-  "name": "double unlock",
+  "name": "lost wakeup",
   "aliases": [
-   "double-unlock",
-   "unlock twice"
+   "missed wakeup",
+   "lost wake-up"
   ],
   "sub_kind": "concurrency defects",
   "depth": "deep"
  },
  {
-  "name": "reentrancy bug",
+  "name": "memory ordering bug",
   "aliases": [
-   "re-entrancy bug",
-   "non-reentrant"
+   "memory reordering bug",
+   "memory reordering"
   ],
   "sub_kind": "concurrency defects",
   "depth": "deep"
@@ -515,27 +491,18 @@
  {
   "name": "heisenbug",
   "aliases": [
-   "Heisen bug",
-   "heisen-bug",
-   "Heisenberg bug"
+   "Heisenberg bug",
+   "heisenbugs"
   ],
   "sub_kind": "heisenbug",
   "depth": "mid"
  },
  {
-  "name": "probe effect",
+  "name": "Schrödinbug",
   "aliases": [
-   "probe-effect",
-   "observation effect"
-  ],
-  "sub_kind": "heisenbug",
-  "depth": "deep"
- },
- {
-  "name": "observer effect",
-  "aliases": [
-   "observer-effect bug",
-   "observation-induced bug"
+   "Schroedinbug",
+   "Schrodinbug",
+   "Schrodinger bug"
   ],
   "sub_kind": "heisenbug",
   "depth": "deep"

@@ -1,30 +1,9 @@
 {
  "cid": "it-outage",
  "prompt": "Name a famous IT outage",
- "pairs": 61,
+ "pairs": 55,
  "suspects": [],
  "dups": [
-  {
-   "score": 2.0,
-   "a": "AT&T long-distance crash",
-   "b": "1990 AT&T long-distance crash",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 1.65,
-   "a": "Google Cloud outage (2019)",
-   "b": "Google Cloud Service Control outage",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
   {
    "score": 1.51,
    "a": "Sentry outage (2015)",
@@ -32,39 +11,6 @@
    "auto": true,
    "tiers": [
     "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.47,
-   "a": "2014 Google outage",
-   "b": "Google Cloud Service Control outage",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.31,
-   "a": "Google Cloud outage 2025",
-   "b": "Google Cloud Service Control outage",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.29,
-   "a": "Google outage 2013",
-   "b": "Google Cloud Service Control outage",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"

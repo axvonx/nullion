@@ -1,43 +1,8 @@
 {
  "cid": "programming-language",
  "prompt": "Name a programming language",
- "pairs": 3564,
+ "pairs": 3594,
  "suspects": [
-  {
-   "score": 0.02,
-   "line": "BETA",
-   "alias": "chhattisgarhi",
-   "auto": true,
-   "vetted": "drop"
-  },
-  {
-   "score": 0.03,
-   "line": "Applesoft BASIC",
-   "alias": "badgear NT POINT BREAK",
-   "auto": true,
-   "vetted": "drop"
-  },
-  {
-   "score": 0.05,
-   "line": "Logtalk",
-   "alias": "StackPortal-Labs",
-   "auto": true,
-   "vetted": "drop"
-  },
-  {
-   "score": 0.05,
-   "line": "Pixilang",
-   "alias": ".txt",
-   "auto": true,
-   "vetted": "drop"
-  },
-  {
-   "score": 0.07,
-   "line": "BSASPEC",
-   "alias": "Co-owner",
-   "auto": true,
-   "vetted": "drop"
-  },
   {
    "score": 0.1,
    "line": "Pascal Script",
@@ -78,21 +43,7 @@
    "line": "Xerox Escape Sequence",
    "alias": "UDK",
    "auto": true,
-   "vetted": "drop"
-  },
-  {
-   "score": 0.22,
-   "line": "ABC",
-   "alias": "JSON",
-   "auto": true,
-   "vetted": "drop"
-  },
-  {
-   "score": 0.23,
-   "line": "ARTEMIS (pentest platform)",
-   "alias": "Scanope",
-   "auto": true,
-   "vetted": "drop"
+   "vetted": "keep"
   },
   {
    "score": 0.23,
@@ -116,25 +67,18 @@
    "vetted": "keep"
   },
   {
-   "score": 0.33,
-   "line": "ZhPy",
-   "alias": "gasolin",
-   "auto": true,
-   "vetted": "drop"
-  },
-  {
    "score": 0.35,
    "line": "SolidThinking Embed",
    "alias": "VisSim",
    "auto": true,
-   "vetted": "drop"
+   "vetted": "keep"
   },
   {
    "score": 0.37,
    "line": "MAD",
    "alias": "GOM",
    "auto": true,
-   "vetted": "drop"
+   "vetted": "keep"
   },
   {
    "score": 0.4,
@@ -148,14 +92,7 @@
    "line": "NekoVM",
    "alias": "NXML",
    "auto": true,
-   "vetted": "drop"
-  },
-  {
-   "score": 0.41,
-   "line": "ZhPy",
-   "alias": "Fred Lin",
-   "auto": true,
-   "vetted": "drop"
+   "vetted": "keep"
   },
   {
    "score": 0.46,
@@ -183,30 +120,10 @@
    "line": "GraalVM",
    "alias": "Oracle Enterprise Edition",
    "auto": true,
-   "vetted": "keep"
+   "vetted": "drop"
   }
  ],
  "dups": [
-  {
-   "score": 2.0,
-   "a": "NCAR Command Language",
-   "b": "NCL",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.99,
-   "a": "Nushell",
-   "b": "Nu",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ]
-  },
   {
    "score": 1.99,
    "a": "Kinetic Rule Language",
@@ -215,7 +132,8 @@
    "tiers": [
     "Heisenbug",
     "Heisenbug"
-   ]
+   ],
+   "vetted": "same"
   },
   {
    "score": 1.99,
@@ -225,37 +143,8 @@
    "tiers": [
     "Heisenbug",
     "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.99,
-   "a": "AutoHotkey",
-   "b": "AutoHotkey language",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.98,
-   "a": "BASIC",
-   "b": "BASIC Programming",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 1.97,
-   "a": "Octave",
-   "b": "GNU Octave",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Race condition"
-   ]
+   ],
+   "vetted": "same"
   },
   {
    "score": 1.91,
@@ -265,7 +154,8 @@
    "tiers": [
     "Null pointer exception",
     "Heisenbug"
-   ]
+   ],
+   "vetted": "different"
   },
   {
    "score": 1.88,
@@ -287,51 +177,18 @@
     "Off-by-one",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
-   "score": 1.88,
-   "a": "Avenue",
-   "b": "ESRI-Avenue",
+   "score": 1.86,
+   "a": "Polyphonic C#",
+   "b": "C*",
    "auto": true,
    "tiers": [
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.87,
-   "a": "Game Oriented Assembly Lisp",
-   "b": "GOAL",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.87,
-   "a": "ANSI X3.226",
-   "b": "ANSI INCITS 226",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.85,
-   "a": "Edinburgh IMP",
-   "b": "IMP",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.85,
@@ -340,28 +197,6 @@
    "auto": true,
    "tiers": [
     "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.84,
-   "a": "Distributed Application Specification Language",
-   "b": "DASL",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.83,
-   "a": "SPARQL 1.1 Query Language",
-   "b": "SPARQL 1.1",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "same"
@@ -423,17 +258,6 @@
   },
   {
    "score": 1.79,
-   "a": "SiMPLE",
-   "b": "Simple Yet Powerful Scripting Language",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.79,
    "a": "FLOW-MATIC",
    "b": "FLOW",
    "auto": true,
@@ -461,6 +285,17 @@
    "auto": true,
    "tiers": [
     "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.76,
+   "a": "Cg",
+   "b": "C*",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -499,6 +334,17 @@
    "vetted": "different"
   },
   {
+   "score": 1.75,
+   "a": "Amiga E",
+   "b": "E",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.74,
    "a": "Work Flow Language",
    "b": "FLOW",
@@ -518,18 +364,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.72,
-   "a": "URBI",
-   "b": "urbiscript",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.72,
@@ -577,17 +412,6 @@
   },
   {
    "score": 1.71,
-   "a": "SiMPLE",
-   "b": "Simple Object Language",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.71,
    "a": "Graphics Programming Language",
    "b": "Grap",
    "auto": true,
@@ -632,14 +456,14 @@
   },
   {
    "score": 1.69,
-   "a": "GNU epsilon",
-   "b": "EPSILON",
+   "a": "Managed Extensions for C++",
+   "b": "C*",
    "auto": true,
    "tiers": [
-    "Heisenbug",
+    "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.69,
@@ -650,7 +474,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.68,
@@ -661,7 +485,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.67,
@@ -698,14 +522,14 @@
   },
   {
    "score": 1.66,
-   "a": "GNU E",
-   "b": "GNU epsilon",
+   "a": "GNU epsilon",
+   "b": "GNU E",
    "auto": true,
    "tiers": [
-    "Heisenbug",
+    "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.65,
@@ -716,7 +540,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.64,
@@ -749,23 +573,12 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.63,
    "a": "Language H",
    "b": "H🌍",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.63,
-   "a": "A#",
-   "b": "A♯",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -797,17 +610,6 @@
   },
   {
    "score": 1.62,
-   "a": "Cadence SKILL",
-   "b": "SKILL",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.62,
    "a": ".QL",
    "b": "Overpass QL",
    "auto": true,
@@ -826,7 +628,7 @@
     "Null pointer exception",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.59,
@@ -874,8 +676,19 @@
   },
   {
    "score": 1.55,
-   "a": "SUBLEQ",
-   "b": "SubL",
+   "a": "SubL",
+   "b": "SUBLEQ",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.55,
+   "a": "GNU E",
+   "b": "E",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -892,7 +705,7 @@
     "Race condition",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.53,
@@ -1093,6 +906,17 @@
    "vetted": "different"
   },
   {
+   "score": 1.45,
+   "a": "MC#",
+   "b": "C*",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.44,
    "a": "flow chart language",
    "b": "FLOW",
@@ -1105,6 +929,17 @@
   },
   {
    "score": 1.44,
+   "a": "Visual T#",
+   "b": "T",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.44,
    "a": "PS 440",
    "b": "P4",
    "auto": true,
@@ -1113,6 +948,17 @@
     "Heisenbug"
    ],
    "vetted": "different"
+  },
+  {
+   "score": 1.44,
+   "a": "Dataparallel C",
+   "b": "C*",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
   },
   {
    "score": 1.44,
@@ -1167,7 +1013,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.42,
@@ -1204,17 +1050,6 @@
   },
   {
    "score": 1.39,
-   "a": "ESC/POS",
-   "b": "Epson Standard Code for Printers",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Race condition"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.39,
    "a": "ASIC",
    "b": "Open Programming Language",
    "auto": true,
@@ -1241,7 +1076,7 @@
    "b": "ORCA/Modula-2",
    "auto": true,
    "tiers": [
-    "Memory leak",
+    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -1281,6 +1116,17 @@
   },
   {
    "score": 1.36,
+   "a": "C++/CLI",
+   "b": "C*",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.36,
    "a": "AmiBlitz",
    "b": "Blitz BASIC",
    "auto": true,
@@ -1292,22 +1138,11 @@
   },
   {
    "score": 1.35,
-   "a": "bs",
-   "b": "Script",
+   "a": "Script",
+   "b": "bs",
    "auto": true,
    "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.35,
-   "a": "SiMPLE",
-   "b": "SIMPL",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
+    "Memory leak",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -1321,7 +1156,7 @@
     "Null pointer exception",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.35,
@@ -1330,6 +1165,17 @@
    "auto": true,
    "tiers": [
     "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.34,
+   "a": "SP/k",
+   "b": "K",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -1352,17 +1198,6 @@
    "auto": true,
    "tiers": [
     "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.33,
-   "a": "FL",
-   "b": "ZhPy",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -1589,6 +1424,17 @@
   },
   {
    "score": 1.28,
+   "a": "Split-C",
+   "b": "C*",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.28,
    "a": "Pic Micro Pascal",
    "b": "PIC",
    "auto": true,
@@ -1600,11 +1446,11 @@
   },
   {
    "score": 1.28,
-   "a": "Arduino",
-   "b": "Arduino programming language",
+   "a": "Concurrent C",
+   "b": "C*",
    "auto": true,
    "tiers": [
-    "Memory leak",
+    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "same"
@@ -1640,7 +1486,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.27,
@@ -2017,6 +1863,17 @@
    "vetted": "different"
   },
   {
+   "score": 1.22,
+   "a": "B",
+   "b": "FLOW-MATIC",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.21,
    "a": "Turbo Basic",
    "b": "PowerBASIC",
@@ -2168,7 +2025,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.2,
@@ -2256,7 +2113,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.19,
@@ -2312,6 +2169,17 @@
     "Heisenbug"
    ],
    "vetted": "same"
+  },
+  {
+   "score": 1.19,
+   "a": "DataFlex",
+   "b": "Visual DataFlex",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
   },
   {
    "score": 1.19,
@@ -2502,6 +2370,17 @@
   },
   {
    "score": 1.16,
+   "a": "THINK C",
+   "b": "C*",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.16,
    "a": "SPARQL",
    "b": "SPARQL 1.1 Query Language",
    "auto": true,
@@ -2568,6 +2447,17 @@
   },
   {
    "score": 1.16,
+   "a": "April APL",
+   "b": "APL",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.16,
    "a": "Ada",
    "b": "Ada 83",
    "auto": true,
@@ -2601,22 +2491,22 @@
   },
   {
    "score": 1.16,
-   "a": "APL",
-   "b": "April APL",
-   "auto": false,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.16,
    "a": "ALGOL 68S",
    "b": "ALGOL 68RS",
    "auto": true,
    "tiers": [
     "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.15,
+   "a": "S",
+   "b": "S-algol",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -2859,7 +2749,7 @@
    "auto": false,
    "tiers": [
     "Off-by-one",
-    "Heisenbug"
+    "Race condition"
    ],
    "vetted": "different"
   },
@@ -2925,6 +2815,17 @@
    "auto": true,
    "tiers": [
     "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.13,
+   "a": "S",
+   "b": "S/SL",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -3239,17 +3140,6 @@
   },
   {
    "score": 1.1,
-   "a": "SPARQL",
-   "b": "SPARQL 1.1",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.1,
    "a": "Pascal",
    "b": "Microsoft Pascal",
    "auto": true,
@@ -3430,10 +3320,10 @@
    "b": "PROSE",
    "auto": true,
    "tiers": [
-    "Heisenbug",
+    "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.09,
@@ -3486,17 +3376,6 @@
    "auto": true,
    "tiers": [
     "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.09,
-   "a": "BASIC Programming",
-   "b": "BASIC A+",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -3965,6 +3844,17 @@
   },
   {
    "score": 1.06,
+   "a": "S",
+   "b": "S-PLUS",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
    "a": "Robotc",
    "b": "RCML",
    "auto": true,
@@ -4097,6 +3987,17 @@
   },
   {
    "score": 1.06,
+   "a": "Checked C",
+   "b": "C*",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
    "a": "C#",
    "b": "Polyphonic C#",
    "auto": true,
@@ -4203,7 +4104,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.05,
@@ -4665,7 +4566,18 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "F",
+   "b": "BASIC-F",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
   },
   {
    "score": 1.04,
@@ -4907,7 +4819,7 @@
     "Null pointer exception",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.03,
@@ -4929,7 +4841,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.03,
@@ -5391,7 +5303,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.03,
@@ -5879,17 +5791,6 @@
   },
   {
    "score": 1.02,
-   "a": "BASIC Programming",
-   "b": "AMOS",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Race condition"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.02,
    "a": "BASIC A+",
    "b": "Vilnius BASIC",
    "auto": true,
@@ -6126,6 +6027,17 @@
    "auto": true,
    "tiers": [
     "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "B",
+   "b": "Little b",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -6440,6 +6352,28 @@
   },
   {
    "score": 1.01,
+   "a": "Lazy K",
+   "b": "K",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Joe-E",
+   "b": "E",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
    "a": "JavaScript",
    "b": "asm.js",
    "auto": false,
@@ -6519,6 +6453,17 @@
    "score": 1.01,
    "a": "Embedded Visual Basic",
    "b": "Visual Basic types",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "EXAPT",
+   "b": "Automatically Programmed Tool",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -6770,17 +6715,6 @@
   },
   {
    "score": 1.01,
-   "a": "Automatically Programmed Tool",
-   "b": "EXAPT",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
    "a": "Atari Microsoft BASIC",
    "b": "BASIC A+",
    "auto": true,
@@ -6821,7 +6755,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.01,
@@ -6984,7 +6918,7 @@
    "auto": true,
    "tiers": [
     "Off-by-one",
-    "Heisenbug"
+    "Memory leak"
    ],
    "vetted": "different"
   },
@@ -7116,6 +7050,17 @@
    "auto": false,
    "tiers": [
     "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Interactive C",
+   "b": "C*",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"

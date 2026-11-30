@@ -1,7 +1,7 @@
 {
  "cid": "clustering-algorithm",
  "prompt": "Name a clustering algorithm",
- "pairs": 63,
+ "pairs": 79,
  "suspects": [],
  "dups": [
   {
@@ -34,6 +34,28 @@
    "tiers": [
     "Null pointer exception",
     "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "UPGMA",
+   "b": "WPGMA",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "k-medoids",
+   "b": "k-medians",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -129,6 +151,17 @@
    "score": 1.0,
    "a": "k-means",
    "b": "kernel k-means",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "k-means",
+   "b": "k-medians",
    "auto": true,
    "tiers": [
     "Off-by-one",

@@ -8,3 +8,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 lock: {'cid': 'lock', 'applied': 0, 'proposed': 5, 'dropped': 4}
 1 categories: 0 entries got aliases, 5 proposals
 
+--- haiku call, 12s, exit 0, prompt 6818 chars, stdout 576 chars
+{"aliases": {"distributed lock": ["distributed mutex"], "Redlock": ["Redlock algorithm"], "remove lock": ["IO remove lock"], "Eisenberg & McGuire algorithm": ["Eisenberg and McGuire algorithm"], "Szymański's algorithm": ["Szymanski's algorithm"], "Priority ceiling protocol": ["PCP"], "Priority inheritance": ["priority inheritance protocol", "PIP"], "Lamport's distributed mutual exclusion algorithm": ["Lamport's mutual exclusion algorithm"], "Multiple granularity locking": ["MGL"]}, "queries": {"room synchronization": "room synchronization mutual exclusion concurrency"}}
+stderr: usage: 3947 in, 2564 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py lock --bare-only --with-search  [12s, exit 0]
+lock: {'cid': 'lock', 'applied': 0, 'proposed': 7, 'dropped': 3}
+1 categories: 0 entries got aliases, 7 proposals
+

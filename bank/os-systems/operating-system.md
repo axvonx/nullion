@@ -1598,7 +1598,7 @@ id: operating-system · domain: os-systems · status: approved
 - Solaris version 11.1 | Solaris 11.1 (auto)
 - Solaris version 11.2 | Solaris 11.2 (auto)
 - Solaris version 11.3 | Solaris 11.3 (auto)
-- Volumio (music player) | RaspyFi | RaspyFi distro (auto)
+- Volumio | Volumio (music player) | RaspyFi | RaspyFi distro (auto)
 - KISS Linux | KISS (auto)
 - GNU Anastasis | Anastasis (auto)
 - ITsART | ITsART Spa (auto)

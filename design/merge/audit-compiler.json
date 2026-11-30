@@ -1,9 +1,20 @@
 {
  "cid": "compiler",
  "prompt": "Name a compiler",
- "pairs": 110,
+ "pairs": 186,
  "suspects": [],
  "dups": [
+  {
+   "score": 1.66,
+   "a": "Open Watcom",
+   "b": "Watcom C/C++",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "same"
+  },
   {
    "score": 1.55,
    "a": "OCaml",
@@ -16,6 +27,61 @@
    "vetted": "different"
   },
   {
+   "score": 1.48,
+   "a": "ALGOL 68RS",
+   "b": "ALGOL 68-R",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.13,
+   "a": "ALGOL 68C",
+   "b": "ALGOL 68RS",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "IBM XL C++",
+   "b": "XL C",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "ALGOL 68RS",
+   "b": "ALGOL 68S",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.07,
+   "a": "ALGOL 68C",
+   "b": "ALGOL 68-R",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.04,
    "a": "Clang",
    "b": "LLVM",
@@ -23,6 +89,83 @@
    "tiers": [
     "Null pointer exception",
     "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Turbo Pascal",
+   "b": "Turbo Pascal for Windows",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "ALGOL 68S",
+   "b": "ALGOL 68-R",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "ALGOL 68C",
+   "b": "ALGOL 68S",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Small-C",
+   "b": "Small Device C Compiler",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "GCC",
+   "b": "MILEPOST GCC",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "javac",
+   "b": "GNU Compiler for Java",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Turbo C++",
+   "b": "Turbo C",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
    ],
    "vetted": "different"
   }

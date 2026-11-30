@@ -1,432 +1,165 @@
 {
  "filesystem": [
   {
-   "name": "AXFS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AdvFS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Disc Filing System",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Amiga Old File System",
+   "name": "ext",
    "aliases": [
-    "OFS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Boot File System",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CMS file system",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Chiron FS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Episode filesystem",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Extended file system",
-   "aliases": [
-    "ext"
+    "Extended file system"
    ],
    "judge": "race"
   },
   {
-   "name": "Files-11",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Fusion-io NVMFS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Hierarchical File System (IBM MVS)",
-   "aliases": [
-    "IBM HFS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Log-structured File System (BSD)",
+   "name": "TrueFFS",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "LogFS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "NetWare File System",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Next3",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Novell Storage Services",
+   "name": "High Throughput File System",
    "aliases": [
-    "NSS"
+    "HTFS"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Professional File System",
+   "name": "NSS",
    "aliases": [
-    "PFS"
+    "Novell Storage Services"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Reiser4",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Smart File System",
+   "name": "PFS",
    "aliases": [
-    "SFS"
+    "Professional File System"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "StegFS",
+   "name": "JFS2",
    "aliases": [
-    "Steganographic file system"
+    "IBM Journaled File System 2 (JFS2)"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "TiVo Media File System",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tux3",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Transaction-Safe FAT File System",
-   "aliases": [
-    "TFAT"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Veritas File System",
-   "aliases": [
-    "VxFS"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Xiafs",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CHFS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "JFFS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "YAFFS",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "FATX",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MultiVersion File System",
-   "aliases": [
-    "Rational MultiVersion File System"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "UMSDOS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AtheOS File System",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "EXOFS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Live File System",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Logic File System",
+   "name": "Nasan",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
   },
   {
-   "name": "WinFS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Non-Volatile File System",
+   "name": "Veritas Cluster File System",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
   },
   {
-   "name": "NOVA",
-   "aliases": [
-    "NOVA (filesystem)"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Kernfs",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "UVFAT",
+   "name": "OCFS",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
   },
   {
-   "name": "VMFS",
+   "name": "Oracle ACFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "QFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Reliance Nitro",
    "aliases": [
-    "VMFS2",
-    "VMFS3"
+    "Reliance (file system)"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Rubberhose",
+   "name": "SkyFS",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "CMS Shared File System",
+   "name": "Xsan",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CP/M file system",
-   "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
  "_samename": {
   "folded": {
-   "Minix FS": [
-    "MINIX file system"
-   ],
-   "Fossil": [
-    "Fossil (file system)"
-   ],
-   "QNX4": [
-    "QNX4FS"
+   "GPFS": [
+    "General Parallel File System",
+    "IBM General Parallel File System"
    ]
   },
   "joined": [],
   "decisions": [
    {
-    "a": "ReiserFS",
-    "b": "Reiser4",
-    "score": 1.0,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "ZFS",
-    "b": "Hierarchical File System (IBM MVS)",
-    "score": 0.25,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "APFS",
-    "b": "AtheOS File System",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "FAT32",
-    "b": "Transaction-Safe FAT File System",
-    "score": 1.02,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "NFS",
-    "b": "NetWare File System",
-    "score": 0.39,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "HFS",
-    "b": "Hierarchical File System (IBM MVS)",
-    "score": 0.54,
-    "vetted": null,
-    "same": false
-   },
-   {
     "a": "HFS+",
-    "b": "Extended file system",
-    "score": 0.24,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "HFS+",
-    "b": "Hierarchical File System (IBM MVS)",
-    "score": 0.51,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "UFS",
-    "b": "Fossil (file system)",
-    "score": 0.08,
+    "b": "ext",
+    "score": 0.33,
     "vetted": null,
     "same": false
    },
    {
     "a": "EFS",
-    "b": "Extended file system",
-    "score": 0.8,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Minix FS",
-    "b": "MINIX file system",
-    "score": 2.0,
-    "vetted": "same",
-    "same": true
-   },
-   {
-    "a": "ADFS",
-    "b": "Disc Filing System",
-    "score": 1.18,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "JFFS2",
-    "b": "JFFS",
-    "score": 1.02,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Fossil",
-    "b": "Fossil (file system)",
-    "score": 1.92,
-    "vetted": "same",
-    "same": true
-   },
-   {
-    "a": "BeFS",
-    "b": "Boot File System",
-    "score": 1.42,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "AFFS",
-    "b": "Amiga Old File System",
-    "score": 0.98,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "QNX4",
-    "b": "QNX4FS",
-    "score": 1.76,
-    "vetted": "same",
-    "same": true
-   },
-   {
-    "a": "MFS",
-    "b": "MINIX file system",
-    "score": 0.13,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "MFS",
-    "b": "MultiVersion File System",
-    "score": 0.31,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "AFS",
-    "b": "AtheOS File System",
-    "score": 0.2,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "CMS file system",
-    "b": "CMS Shared File System",
-    "score": 1.7,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Smart File System",
-    "b": "StegFS",
-    "score": 0.09,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Live File System",
-    "b": "Logic File System",
+    "b": "ext",
     "score": 0.93,
     "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ReFS",
+    "b": "Reliance Nitro",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OCFS2",
+    "b": "OCFS",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GFS2",
+    "b": "JFS2",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HPFS",
+    "b": "High Throughput File System",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GPFS",
+    "b": "General Parallel File System",
+    "score": 1.96,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "JFS",
+    "b": "JFS2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "VxFS",
+    "b": "Veritas Cluster File System",
+    "score": 1.12,
+    "vetted": "different",
     "same": false
    }
   ]

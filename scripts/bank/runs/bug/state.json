@@ -80,7 +80,7 @@
   "head recall (re-source: no drop)": {
    "stage": "recall",
    "level": "pass",
-   "detail": "38/59 -> 38/59 probe answers playable; misses: uninitialized memory read, wild pointer, use-after-return, use-after-scope, uninitialized pointer, integer truncation, catastrophic cancellation, sign extension error, sign extension defect, boundary condition error, starvation, lost update"
+   "detail": "40/55 -> 40/55 probe answers playable; misses: wild pointer, strict aliasing violation, catastrophic cancellation, truncation error, Y10K problem, leap second bug, endianness bug, sign extension bug, dangling else, resource starvation, lost update, lock convoy"
   },
   "precision (added answers)": {
    "stage": "precision",

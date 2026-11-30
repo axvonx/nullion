@@ -3,106 +3,106 @@
  "stages": {
   "harvest": {
    "status": "done",
-   "started": "2026-11-30T16:23:44+00:00",
+   "started": "2026-11-30T18:27:50+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:23:44+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:27:50+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-30T16:23:44+00:00",
-   "seconds": 21,
+   "started": "2026-11-30T18:27:50+00:00",
+   "seconds": 13,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:05+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:03+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-30T16:24:05+00:00",
+   "started": "2026-11-30T18:28:03+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:05+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:03+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-30T16:24:05+00:00",
-   "seconds": 0,
+   "started": "2026-11-30T18:28:03+00:00",
+   "seconds": 9,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:05+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:12+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-11-30T16:24:05+00:00",
-   "seconds": 5,
+   "started": "2026-11-30T18:28:12+00:00",
+   "seconds": 4,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:10+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:16+00:00"
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T16:24:11+00:00",
-   "seconds": 12,
+   "started": "2026-11-30T18:28:17+00:00",
+   "seconds": 10,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:23+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:27+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T16:24:23+00:00",
+   "started": "2026-11-30T18:28:27+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:23+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:27+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T16:24:23+00:00",
+   "started": "2026-11-30T18:28:27+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:23+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:27+00:00"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 19, pass B kept 19 of 88 harvested lines"
+   "detail": "pass A kept 3, pass B kept 6 of 173 harvested lines"
   },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "53/94 answers have an article (13 found now) (56%); score.py looks up the rest itself"
+   "detail": "55/97 answers have an article (2 found now) (57%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
    "level": "pass",
-   "detail": "42/49 -> 44/49 probe answers playable; misses: Ward model, non-photorealistic rendering, cascaded shadow maps, variance shadow maps, percentage-closer filtering"
+   "detail": "51/60 -> 51/60 probe answers playable; misses: Cascaded shadow maps, Variance shadow maps, Exponential shadow maps, Percentage-closer soft shadows, Light tracing, Monte Carlo ray tracing, Horizon-based ambient occlusion, Bidirectional path tracing, Irradiance caching"
   },
   "precision (added answers)": {
    "stage": "precision",
    "level": "pass",
-   "detail": "9/10 sampled additions are members"
+   "detail": "3/3 sampled additions are members"
   }
  },
  "warnings": [],
  "harvest": {
   "batches": 1,
-  "lines": 88,
-  "summary": "shading-technique: 85 mined lines from 3 sources -> 1 batches in scripts/bank/mined/shading-technique"
+  "lines": 173,
+  "summary": "shading-technique: 169 mined lines from 4 sources -> 1 batches in scripts/bank/mined/shading-technique"
  },
  "filter": [
-  "batch-00.a: 19 kept (20 batch lines already in the bank)",
-  "batch-00.b: 19 kept (20 batch lines already in the bank)"
+  "batch-00.a: 3 kept (71 batch lines already in the bank)",
+  "batch-00.b: 6 kept (71 batch lines already in the bank)"
  ],
- "compare": "shading-technique: 19 agreed, 0 disputed (0%) across 1 batches",
- "escalate": "no disputes",
- "samename": "15 look-alike pairs asked; 2 lines took new aliases, 0 candidates joined",
- "merge": "81 tiered answers, 13 in the Inbox",
- "aliases": "1 categories: 0 entries got aliases, 6 proposals",
- "links": "53/94 answers have an article (13 found now)",
- "search": "shading-technique: 94 answers, 0 asked, 0 stale dropped"
+ "compare": "shading-technique: 2 agreed, 5 disputed (71%) across 1 batches",
+ "escalate": "5 disputes in 1 calls -> 2 kept (1 low-confidence -> Inbox), 3 dropped",
+ "samename": "2 look-alike pairs asked; 1 lines took new aliases, 0 candidates joined",
+ "merge": "94 tiered answers, 3 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 8 proposals",
+ "links": "55/97 answers have an article (2 found now)",
+ "search": "shading-technique: 97 answers, 0 asked, 0 stale dropped"
 }

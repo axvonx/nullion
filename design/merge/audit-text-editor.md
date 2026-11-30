@@ -1,27 +1,48 @@
 # Same-answer audit: text-editor
 
-"Name a text editor": 64 pairs scored.
+"Name a text editor": 757 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 
-- 0.06 SPFPC / computers
-- 0.12 SPFPC / computer
+- none
 
 ## Possible duplicates (score, a / b, tiers; * = a confirmed line)
 
+- 1.87 Pluma / GNOME Text Editor (Race condition / Race condition)
+- 1.77 EDT / EDT (Univac) (Heisenbug / Heisenbug)
+- 1.51 ConTEXT / Edinburgh Compatible Context Editor (Race condition / Heisenbug)
+- 1.50 Wily / vile (Heisenbug / Heisenbug)
+- 1.49 jed / DEC SED (Heisenbug / Heisenbug)
 - 1.40 micro / mg (Null pointer exception / Heisenbug)
 - 1.40 jEdit / Jedit Ω (Memory leak / Heisenbug)
+- 1.40 XEDIT / Xeditor (Race condition / Heisenbug)
+- 1.36 EINE / ZWEI (Heisenbug / Heisenbug)
+- 1.31 jEdit / Jedit X (Memory leak / Heisenbug)
 - 1.28 gedit / GNOME Text Editor (Null pointer exception / Race condition)
+- 1.19 THE / The SemWare Editor (Heisenbug / Heisenbug)
 - 1.19 Programmer's Notepad / Programmer's File Editor (Memory leak / Heisenbug)
+- 1.18 ex / le (Heisenbug / Heisenbug)
 - 1.17 ee / ex (Null pointer exception / Heisenbug)
+- 1.13 EVE / E (1970s text editor) (Heisenbug / Heisenbug)
 - 1.10 emacs / Gosling Emacs (Off-by-one / Heisenbug)
 - 1.08 Notepad++ / Notepadqq (Off-by-one / Race condition)
 - 1.08 Alphatk / Alpha (Heisenbug / Heisenbug)
 - 1.07 emacs / Multics Emacs (Off-by-one / Heisenbug)
+- 1.06 ex / se (Heisenbug / Heisenbug)
 - 1.05 vim / vi (Off-by-one / Off-by-one)
+- 1.05 vi / nvi (Off-by-one / Heisenbug)
 - 1.05 vi / ex (Off-by-one / Heisenbug)
+- 1.03 ed / ex (Race condition / Heisenbug)
+- 1.02 gedit / Pluma (Null pointer exception / Race condition)
 - 1.02 emacs / Aquamacs (Off-by-one / Memory leak)
+- 1.02 Jedit Ω / Jedit X (Heisenbug / Heisenbug)
+- 1.02 Hemlock / HTE (Heisenbug / Heisenbug)
+- 1.01 vim / ex (Off-by-one / Heisenbug)
+- 1.01 le / E (1970s text editor) (Heisenbug / Heisenbug)
+- 1.01 ex / nvi (Heisenbug / Heisenbug)
 - 1.01 emacs / JOVE (Off-by-one / Heisenbug)
+- 1.00 vim / nvi (Off-by-one / Heisenbug)
+- 1.00 se / DEC SED (Heisenbug / Heisenbug)
 - 1.00 emacs / XEmacs (Off-by-one / Memory leak)
 - 1.00 Notepad++ / NotepadNext (Off-by-one / Memory leak)
 - 1.00 Notepad / NotepadNext (Off-by-one / Memory leak)

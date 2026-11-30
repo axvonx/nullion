@@ -1,6 +1,6 @@
 # Same-answer audit: linux-device-node
 
-"Name a Linux device node": 120 pairs scored.
+"Name a Linux device node": 116 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 
@@ -8,8 +8,6 @@
 
 ## Possible duplicates (score, a / b, tiers; * = a confirmed line)
 
-- 1.56 /dev/uinput / /dev/input/uinput (Memory leak / Heisenbug)
-- 1.44 /dev/rtc0 / /dev/rtc (Heisenbug / Heisenbug)
 - 1.22 /dev/userio / /dev/cuse (Heisenbug / Heisenbug)
 - 1.12 /dev/st0 / /dev/nst0 (Heisenbug / Heisenbug)
 - 1.09 /dev/kmem / /dev/oldmem (Works on my machine / Heisenbug) *

@@ -46,7 +46,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: dra
 - Simplex noise (Gustavson) | Gustavson simplex noise (suggested: race)
 - Perlin-Worley noise (suggested: race)
 - Lévy noise (suggested: race)
-- Cellular texture basis (Worley noise) | Cellular texture basis (suggested: race)
+- Cellular texture basis | Cellular texture basis (Worley noise) (suggested: race)
 - Fourier-synthesis noise (suggested: race)
 - curl noise (suggested: heisenbug)
 - Spot noise (suggested: heisenbug)

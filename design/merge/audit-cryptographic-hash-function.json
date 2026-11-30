@@ -1,9 +1,20 @@
 {
  "cid": "cryptographic-hash-function",
  "prompt": "Name a cryptographic hash function",
- "pairs": 20,
+ "pairs": 75,
  "suspects": [],
  "dups": [
+  {
+   "score": 1.11,
+   "a": "SHA-2",
+   "b": "Secure Hash Algorithms",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Off-by-one"
+   ],
+   "vetted": "different"
+  },
   {
    "score": 1.06,
    "a": "SHA-3",
@@ -17,11 +28,99 @@
   },
   {
    "score": 1.04,
+   "a": "Secure Hash Algorithms",
+   "b": "SHA-3",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
    "a": "SHA-3",
    "b": "SHA3-512",
    "auto": true,
    "tiers": [
     "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "SHA-1",
+   "b": "Secure Hash Algorithms",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Off-by-one"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Secure Hash Algorithms",
+   "b": "SHA-512/256",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Secure Hash Algorithms",
+   "b": "SHA-0",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "SHA-256",
+   "b": "Secure Hash Algorithms",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Off-by-one"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Secure Hash Algorithms",
+   "b": "SHA-512",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Secure Hash Algorithms",
+   "b": "SHA-384",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Secure Hash Algorithms",
+   "b": "SHA-224",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
     "Null pointer exception"
    ],
    "vetted": "different"

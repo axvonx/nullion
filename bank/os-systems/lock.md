@@ -14,7 +14,7 @@ id: lock · domain: os-systems · status: approved
 ## Null pointer exception
 - read-write lock | rwlock | readers-writer lock | reader-writer lock | shared-exclusive lock | std::shared_mutex | rw_lock | struct rwlock | Read/write lock pattern
 - test-and-set lock | tas lock | test and set lock
-- optimistic lock | optimistic locking
+- optimistic lock | optimistic locking | optimistic concurrency control
 - pessimistic lock | pessimistic locking
 - two-phase locking | 2pl
 - shared lock | s lock | SHARE lock | ShareLock | read lock
@@ -48,7 +48,7 @@ id: lock · domain: os-systems · status: approved
 - named mutex
 
 ## Race condition
-- MCS lock | mellor-crummey scott lock | Mellor-Crummey and Scott lock
+- MCS lock | mellor-crummey scott lock | Mellor-Crummey and Scott lock | mcs_spinlock
 - CLH lock | craig landin hagersten lock | Craig, Landin, and Hagersten lock
 - qspinlock | queued spinlock
 - big kernel lock | bkl
@@ -131,6 +131,7 @@ id: lock · domain: os-systems · status: approved
 - Priority inheritance (auto)
 - Lamport's distributed mutual exclusion algorithm (auto)
 - Multiple granularity locking (auto)
+- room synchronization (auto)
 
 ## Bit Flip
 - fissile lock

@@ -15,3 +15,10 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 filesystem: {'cid': 'filesystem', 'applied': 0, 'proposed': 47, 'dropped': 40}
 1 categories: 0 entries got aliases, 47 proposals
 
+--- haiku call, 39s, exit 0, prompt 6456 chars, stdout 2439 chars
+rminal File System"], "ramfs": ["RAM File System"], "hugetlbfs": ["Huge TLB File System"], "lofs": ["Loopback File System"], "EROFS": ["Enhanced Read-Only File System"], "vboxsf": ["VirtualBox Shared Folders"], "tracefs": ["Trace File System"], "cramfs": ["Compressed ROM File System"], "AXFS": ["Advanced XIP File System"], "Disc Filing System": ["DFS"], "Boot File System": ["BFS"], "CMS file system": ["CMS"], "Fusion-io NVMFS": ["NVMFS"], "CMS Shared File System": ["CMS SFS"], "JFFS": ["Journalling Flash File System"], "AdvFS": ["Advanced File System"], "YAFFS": ["Yet Another Flash File System"], "WinFS": ["Windows Future Storage"], "Files-11": ["ODS-2"], "TiVo Media File System": ["TiVo MFS"], "Smart File System": ["SFS"], "UMSDOS": ["Unix-like MS-DOS"], "Log-structured File System (BSD)": ["LFS"], "Veritas Cluster File System": ["VxCFS"], "OCFS": ["Oracle Cluster File System"], "Oracle ACFS": ["ASM Cluster File System"], "spufs": ["SPU File System"]}, "queries": {"QFS": "QFS Quick File System Sun Microsystems", "TrueFFS": "TrueFFS True Flash File System Wind River", "Reliance Nitro": "Reliance Nitro file system", "Xsan": "Apple Xsan SAN file system", "High Throughput File System": "High Throughput File System", "JFS2": "JFS2 IBM journaled file system", "Nasan": "Nasan file system", "Veritas Cluster File System": "Veritas Cluster File System VxCFS", "OCFS": "OCFS Oracle Cluster File System", "Oracle ACFS": "Oracle ACFS ASM Cluster File System", "SkyFS": "SkyFS file system"}}
+stderr: usage: 4136 in, 9716 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py filesystem --bare-only --with-search  [39s, exit 0]
+filesystem: {'cid': 'filesystem', 'applied': 0, 'proposed': 43, 'dropped': 8}
+1 categories: 0 entries got aliases, 43 proposals
+

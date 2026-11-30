@@ -1,7 +1,7 @@
 {
  "cid": "compiler-optimization",
  "prompt": "Name a compiler optimization",
- "pairs": 77,
+ "pairs": 96,
  "suspects": [],
  "dups": [
   {
@@ -12,7 +12,8 @@
    "tiers": [
     "Heisenbug",
     "Heisenbug"
-   ]
+   ],
+   "vetted": "different"
   },
   {
    "score": 1.51,
@@ -59,6 +60,17 @@
    "vetted": "different"
   },
   {
+   "score": 1.32,
+   "a": "global value numbering",
+   "b": "value numbering",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.3,
    "a": "aggressive dead code elimination",
    "b": "global dead code elimination",
@@ -66,6 +78,17 @@
    "tiers": [
     "Null pointer exception",
     "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.28,
+   "a": "loop-invariant code motion",
+   "b": "code motion",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
    ],
    "vetted": "different"
   },
@@ -172,6 +195,17 @@
    "score": 1.04,
    "a": "dead code elimination",
    "b": "bit-tracking dead code elimination",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "code motion",
+   "b": "lazy code motion",
    "auto": true,
    "tiers": [
     "Null pointer exception",

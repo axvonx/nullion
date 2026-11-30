@@ -1,9 +1,42 @@
 {
  "cid": "instruction-set-architecture",
  "prompt": "Name an instruction set architecture",
- "pairs": 40,
+ "pairs": 65,
  "suspects": [],
  "dups": [
+  {
+   "score": 1.08,
+   "a": "TI C6000",
+   "b": "TMS320",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "z/Architecture",
+   "b": "System/370",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "MIPS",
+   "b": "MIPS-X",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
   {
    "score": 1.0,
    "a": "ARM",

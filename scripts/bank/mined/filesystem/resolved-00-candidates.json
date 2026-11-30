@@ -1,102 +1,134 @@
 {
  "filesystem": [
   {
-   "name": "EXOFS",
+   "name": "FAT",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "Linux object-based kernel filesystem, in-tree"
+   "judge": "off-by-one",
+   "why": "Canonical FAT family, widely known"
   },
   {
-   "name": "Live File System",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Microsoft UDF-based CD-RW filesystem"
-  },
-  {
-   "name": "Logic File System",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Unsure of the named implementation"
-  },
-  {
-   "name": "WinFS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Microsoft database-based filesystem, cancelled"
-  },
-  {
-   "name": "Non-Volatile File System",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Flash filesystem name, unsure of identity"
-  },
-  {
-   "name": "HAMMER",
+   "name": "UFS",
    "aliases": [
-    "HAMMER (file system)"
+    "UFS1",
+    "UFS2",
+    "UFS1 (file system)",
+    "UFS2 (file system)"
    ],
-   "judge": "heisenbug",
-   "why": "DragonFly BSD on-disk filesystem"
+   "judge": "off-by-one",
+   "why": "UFS family; versions folded as aliases"
   },
   {
-   "name": "NOVA",
-   "aliases": [
-    "NOVA (filesystem)"
-   ],
-   "judge": "heisenbug",
-   "why": "Log-structured filesystem for persistent memory"
-  },
-  {
-   "name": "Kernfs",
+   "name": "JFS",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "BSD kernel pseudo filesystem"
-  },
-  {
-   "name": "UVFAT",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "FAT variant, unsure of scope"
-  },
-  {
-   "name": "ISO 9660",
-   "aliases": [
-    "High Sierra Format",
-    "ISO 9660:1988",
-    "ISO 9660:1999"
-   ],
    "judge": "npe",
-   "why": "Standard read-only CD filesystem; version aliases"
+   "why": "IBM JFS, widely known"
+  },
+  {
+   "name": "JFS2",
+   "aliases": [
+    "IBM Journaled File System 2 (JFS2)"
+   ],
+   "judge": "heisenbug",
+   "why": "AIX JFS2, distinct from JFS"
+  },
+  {
+   "name": "Nasan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unsure; category title only"
+  },
+  {
+   "name": "ZFS",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Canonical ZFS; appliance alias dropped"
+  },
+  {
+   "name": "Veritas Cluster File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Shared-disk cluster FS; scope unclear"
+  },
+  {
+   "name": "GFS2",
+   "aliases": [
+    "Global File System 2",
+    "Global File System"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Shared-disk cluster FS; scope unclear"
+  },
+  {
+   "name": "General Parallel File System",
+   "aliases": [
+    "IBM General Parallel File System"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Shared-disk parallel FS; scope unclear"
+  },
+  {
+   "name": "OCFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Shared-disk cluster FS; scope unclear"
+  },
+  {
+   "name": "Oracle ACFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Oracle cluster FS; scope unclear"
+  },
+  {
+   "name": "QFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Shared-SAN FS; scope unclear"
+  },
+  {
+   "name": "Reliance Nitro",
+   "aliases": [
+    "Reliance (file system)"
+   ],
+   "judge": "heisenbug",
+   "why": "Historic Reliance Nitro filesystem"
+  },
+  {
+   "name": "Rubberhose",
+   "aliases": [
+    "Rubberhose (file system)"
+   ],
+   "judge": "heisenbug",
+   "why": "Deniable-encryption on-disk filesystem"
+  },
+  {
+   "name": "SkyFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure historic FS; existence uncertain"
   },
   {
    "name": "VMFS",
    "aliases": [
-    "VMFS2",
-    "VMFS3"
+    "VMware VMFS"
    ],
-   "judge": "heisenbug",
-   "why": "VMware clustered disk filesystem"
+   "judge": "race",
+   "confidence": "low",
+   "why": "VMware SAN cluster FS; scope unclear"
   },
   {
-   "name": "Rubberhose",
+   "name": "Xsan",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Deniable-encryption disk filesystem"
-  },
-  {
-   "name": "CMS Shared File System",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Historic IBM VM/CMS filesystem"
-  },
-  {
-   "name": "CP/M file system",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Historic CP/M disk filesystem"
+   "confidence": "low",
+   "why": "Apple SAN FS; scope unclear"
   }
  ]
 }

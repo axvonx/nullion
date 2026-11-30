@@ -49,5 +49,8 @@
 "Sorting network\tpairwise sorting network": 1.49,
 "Block sort\tCascade merge sort": 0.81,
 "Block sort\tPolyphase merge sort": 0.89,
-"Cascade merge sort\tPolyphase merge sort": 0.99
+"Cascade merge sort\tPolyphase merge sort": 0.99,
+"Cache-oblivious distribution sort\tFunnelsort": 0.9,
+"bitonic sort\tmerge sort": 0.95,
+"Block sort\tbitonic sort": 0.58
 }

@@ -1,109 +1,15 @@
 {
  "shading-technique": [
   {
-   "name": "Blinn-Phong reflection model",
-   "aliases": [
-    "Blinn–Phong reflection model",
-    "Blinn-Phong"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Horizon mapping",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Oren-Nayar reflectance model",
-   "aliases": [
-    "Oren–Nayar reflectance model"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Per-pixel lighting",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Phong reflection model",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Ray tracing",
-   "aliases": [
-    "Ray tracing (graphics)"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Ray-traced ambient occlusion",
+   "name": "Volumetric lighting",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Screen space directional occlusion",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Shadow volume",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Relief mapping",
+   "name": "Reyes rendering",
    "aliases": [
-    "Relief mapping (computer graphics)"
+    "REYES"
    ],
-   "judge": "race"
-  },
-  {
-   "name": "Polynomial texture mapping",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Beam tracing",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Cone tracing",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Distributed ray tracing",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Global illumination",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Metropolis light transport",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Radiosity",
-   "aliases": [
-    "Radiosity (computer graphics)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Spatiotemporal reservoir resampling",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Volumetric path tracing",
-   "aliases": [],
    "judge": "race"
   }
  ]

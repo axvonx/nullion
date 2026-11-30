@@ -1,9 +1,163 @@
 {
  "cid": "network-protocol",
  "prompt": "Name a network protocol",
- "pairs": 63,
+ "pairs": 413,
  "suspects": [],
  "dups": [
+  {
+   "score": 1.8,
+   "a": "Devices Profile for Web Services",
+   "b": "Web Services for Devices",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.33,
+   "a": "Remote Database Access",
+   "b": "DRDA",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.25,
+   "a": "Internet Gateway Device Protocol",
+   "b": "Internet Protocol Device Control",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.23,
+   "a": "IP",
+   "b": "IDP",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.19,
+   "a": "Motorola FLEX",
+   "b": "FlexRay",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.17,
+   "a": "IPX",
+   "b": "IPX/SPX",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.13,
+   "a": "Fibre Channel",
+   "b": "Fibre Channel Protocol",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "Internet Stream Protocol",
+   "b": "IDP",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "Host Monitoring Protocol",
+   "b": "Simple Gateway Monitoring Protocol",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.07,
+   "a": "HART-IP",
+   "b": "Highway Addressable Remote Transducer Protocol",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "X.25",
+   "b": "XOT",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "NetBIOS",
+   "b": "NetBIOS over TCP/IP",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "IEC 60870-5-104",
+   "b": "IEC 60870-5",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "L2TP",
+   "b": "L2TPv3",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
   {
    "score": 1.04,
    "a": "HTTP",
@@ -28,8 +182,107 @@
   },
   {
    "score": 1.02,
+   "a": "WHOIS",
+   "b": "WHOIS++",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "MPLS",
+   "b": "T-MPLS",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Geneve",
+   "b": "Network Virtualization using Generic Routing Encapsulation",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
    "a": "GARP Multicast Registration Protocol",
    "b": "GARP VLAN Registration Protocol",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "PPP",
+   "b": "Point-to-Point Protocol over ATM",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Network Virtualization using Generic Routing Encapsulation",
+   "b": "GRE",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "MPLS",
+   "b": "MPLS-TP",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "MPLS",
+   "b": "Generalized Multi-Protocol Label Switching",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "LDAP",
+   "b": "Directory Access Protocol",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Internet Stream Protocol",
+   "b": "Reliable Internet Stream Transport",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -44,7 +297,216 @@
    "auto": true,
    "tiers": [
     "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "EAPOL",
+   "b": "EAP",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "DNS",
+   "b": "DNS over TLS",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "DNS",
+   "b": "DNS over HTTPS",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Constraint-based Routing Label Distribution Protocol",
+   "b": "Label Distribution Protocol",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Certificate Management Protocol",
+   "b": "Certificate Management over CMS",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "CHAP",
+   "b": "MS-CHAP",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "AppleTalk",
+   "b": "AARP",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "ATM",
+   "b": "Dynamic synchronous transfer mode",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "UDP",
+   "b": "Reliable User Datagram Protocol",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "UDP",
+   "b": "IDP",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "TLS",
+   "b": "DTLS",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
     "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "TLS",
+   "b": "DNS over TLS",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "SSR",
+   "b": "DSR",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "RTP",
+   "b": "RTCP",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Protected Extensible Authentication Protocol",
+   "b": "EAP",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "PPPoE",
+   "b": "Point-to-Point Protocol over ATM",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "PPP",
+   "b": "PPPoE",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "L2TP",
+   "b": "L2F",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "IPv6",
+   "b": "Proxy Mobile IPv6",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -72,12 +534,210 @@
   },
   {
    "score": 1.0,
+   "a": "ICMP",
+   "b": "ICMPv6",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "IBM Advanced Program-to-Program Communication",
+   "b": "IBM Advanced Peer-to-Peer Networking",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Fibre Channel Protocol",
+   "b": "iFCP",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Fibre Channel Protocol",
+   "b": "FCoE",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Fibre Channel",
+   "b": "iFCP",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Fibre Channel",
+   "b": "FCoE",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "FCoE",
+   "b": "FIP",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "EIGRP",
+   "b": "IGRP",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "EAP",
+   "b": "LEAP",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "DNS over TLS",
+   "b": "DNS over HTTPS",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "DHCP",
+   "b": "DHCPv6",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "BGP",
+   "b": "EGP",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
    "a": "BGP",
    "b": "BMP",
    "auto": true,
    "tiers": [
     "Null pointer exception",
-    "Memory leak"
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "BGP",
+   "b": "BGMP",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ATM Adaptation Layer 2",
+   "b": "AAL5",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ATM",
+   "b": "Point-to-Point Protocol over ATM",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ATM",
+   "b": "ATM Adaptation Layer 2",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ATM",
+   "b": "AAL5",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ARP",
+   "b": "Reverse Address Resolution Protocol",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
    ],
    "vetted": "different"
   }

@@ -778,5 +778,17 @@
 "prometheus-nextcloud-exporter\tprometheus_sysctl_exporter": 0.71,
 "prometheus-apache-exporter\tprometheus_sysctl_exporter": 0.85,
 "X Font Server\tnats-server": 0.03,
-"X Font Server\tconserver": 0.06
+"X Font Server\tconserver": 0.06,
+"atd\tauditd": 0.23,
+"logind\tsystemd": 1.01,
+"logind\tsystemd-oomd": 0.96,
+"klogd\tsyslogd": 0.99,
+"comsat\timap4d": 0.84,
+"imap4d\tmailutils-pop3d": 0.99,
+"acpid\tauditd": 0.28,
+"auditd\tdlt-daemon": 0.07,
+"gvfs-daemon\tgvfsd-dnssd": 1.0,
+"gvfs-daemon\tgvfsd-wsdd": 1.03,
+"gssd\trpc-svcgssd": 1.59,
+"usbguard-daemon\tusbguard-notifier": 1.02
 }

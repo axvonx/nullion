@@ -1,0 +1,52 @@
+{
+ "QFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Quantum File System is named in both the Comparison and List of file systems source lines and has a Wikipedia article; it is a named on-disk SAN filesystem implementation."
+ },
+ "Oracle ACFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the List of file systems source line as a cluster filesystem implementation; niche enterprise software, so a deep tier fits."
+ },
+ "Reliance Nitro": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the List of file systems source line as Datalight's embedded flash filesystem; obscure, so heisenbug fits."
+ },
+ "JFS2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the List of file systems source line as IBM's AIX JFS2, a distinct implementation from JFS, not a spelling variant; AIX-specific, so a deep tier fits."
+ },
+ "OCFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the Comparison of file systems source line as the original Oracle Cluster File System (OCFS1), distinct from OCFS2 and not itself a variant entry in this batch; obscure, so heisenbug fits."
+ },
+ "Veritas Cluster File System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in both the Disk file systems category and List of file systems source lines as Veritas's cluster variant of VxFS; a deep-internals name."
+ },
+ "SkyFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the List of file systems source line as the SkyOS filesystem; obscure, so heisenbug fits."
+ },
+ "High Throughput File System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the Disk file systems category and List of file systems source lines with its own article; HTFS is an abbreviation, so only the full name is kept as the entry."
+ },
+ "Nasan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the Disk file systems category and List of file systems source lines; obscure, so heisenbug fits."
+ },
+ "TrueFFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the List of file systems source line as M-Systems' flash filesystem; a specialist flash name, so race fits."
+ }
+}

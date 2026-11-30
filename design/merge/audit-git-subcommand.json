@@ -1,7 +1,7 @@
 {
  "cid": "git-subcommand",
  "prompt": "Name a git subcommand",
- "pairs": 262,
+ "pairs": 260,
  "suspects": [],
  "dups": [
   {
@@ -14,28 +14,6 @@
     "Heisenbug"
    ],
    "vetted": "different"
-  },
-  {
-   "score": 1.52,
-   "a": "fsck",
-   "b": "fsck-objects",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.22,
-   "a": "init",
-   "b": "init-db",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "same"
   },
   {
    "score": 1.19,

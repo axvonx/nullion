@@ -50,7 +50,7 @@
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | draft | 60 | 59 | 1 |
 | query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 53 | 49 | 13 |
-| shading-technique | Name a shading technique | data-graphics-algorithms | approved | 94 | 74 | 0 |
+| shading-technique | Name a shading technique | data-graphics-algorithms | approved | 97 | 77 | 0 |
 | sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 62 | 41 | 10 |
 | storage-engine | Name a storage engine | data-graphics-algorithms | draft | 64 | 62 | 1 |
 | stream-processing-system | Name a stream processing system | data-graphics-algorithms | draft | 63 | 62 | 0 |
@@ -139,7 +139,7 @@
 | package-manager | Name a package manager | languages-tools | draft | 68 | 66 | 1 |
 | parser-generator | Name a parser generator | languages-tools | draft | 62 | 60 | 5 |
 | profiler | Name a profiler | languages-tools | draft | 78 | 77 | 0 |
-| programming-language | Name a programming language | languages-tools | approved | 1889 | 1868 | 41 |
+| programming-language | Name a programming language | languages-tools | approved | 1883 | 1862 | 47 |
 | programming-paradigm | Name a programming paradigm | languages-tools | draft | 83 | 81 | 0 |
 | python-stdlib-module | Name a Python standard library module | languages-tools | approved | 271 | 269 | 57 |
 | refactoring | Name a refactoring | languages-tools | draft | 71 | 69 | 8 |
@@ -153,7 +153,7 @@
 | terminal-emulator | Name a terminal emulator | languages-tools | draft | 77 | 75 | 0 |
 | test-framework | Name a test framework | languages-tools | draft | 79 | 78 | 0 |
 | testing-technique | Name a software testing technique | languages-tools | draft | 110 | 109 | 1 |
-| text-editor | Name a text editor | languages-tools | approved | 201 | 198 | 10 |
+| text-editor | Name a text editor | languages-tools | approved | 200 | 197 | 11 |
 | version-control-system | Name a version control system | languages-tools | draft | 57 | 55 | 0 |
 | vim-plugin | Name a Vim plugin | languages-tools | draft | 0 | 0 | 7 |
 | web-framework | Name a web framework | languages-tools | draft | 126 | 125 | 4 |
@@ -166,7 +166,7 @@
 | eap-method | Name an EAP method | os-systems | draft | 0 | 0 | 7 |
 | elf-section | Name an ELF section | os-systems | draft | 72 | 71 | 0 |
 | erasure-code | Name an erasure code | os-systems | draft | 0 | 0 | 7 |
-| filesystem | Name a filesystem | os-systems | approved | 144 | 142 | 45 |
+| filesystem | Name a filesystem | os-systems | approved | 155 | 153 | 42 |
 | http-status-code | Name an HTTP status code | os-systems | approved | 62 | 60 | 0 |
 | ieee-802-standard | Name an IEEE 802 standard | os-systems | draft | 105 | 103 | 0 |
 | kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 67 | 65 | 3 |
@@ -182,7 +182,7 @@
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | draft | 80 | 78 | 0 |
 | linux-system-call | Name a Linux system call | os-systems | approved | 440 | 438 | 84 |
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 205 | 193 | 3 |
-| lock | Name a type of lock | os-systems | approved | 118 | 11 | 0 |
+| lock | Name a type of lock | os-systems | approved | 119 | 12 | 0 |
 | macho-load-command | Name a Mach-O load command | os-systems | draft | 0 | 0 | 7 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 54 | 52 | 0 |
 | memory-consistency-model | Name a memory consistency model | os-systems | draft | 61 | 60 | 0 |

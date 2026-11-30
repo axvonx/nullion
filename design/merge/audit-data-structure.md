@@ -1,6 +1,6 @@
 # Same-answer audit: data-structure
 
-"Name a data structure": 292 pairs scored.
+"Name a data structure": 717 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 
@@ -8,64 +8,154 @@
 
 ## Possible duplicates (score, a / b, tiers; * = a confirmed line)
 
+- 1.76 Bounding volume hierarchy / Bounding interval hierarchy (Race condition / Heisenbug)
+- 1.72 hash array mapped trie / Hash trie (Race condition / Heisenbug) *
 - 1.57 inverted index / GIN (Null pointer exception / Race condition) *
 - 1.56 page table / block translation table (Null pointer exception / Heisenbug) *
+- 1.56 Hash trie / HAT-trie (Heisenbug / Heisenbug)
+- 1.48 heap / B-heap (Null pointer exception / Heisenbug) *
 - 1.47 radix tree / rax (Memory leak / Race condition) *
+- 1.45 (a,b)-tree / B*-tree (Heisenbug / Heisenbug)
 - 1.44 radix tree / generic radix tree (Memory leak / Heisenbug) *
+- 1.44 B-tree / (a,b)-tree (Null pointer exception / Heisenbug) *
 - 1.41 hash table / F14 hash table (Off-by-one / Heisenbug) *
+- 1.39 CHAMP / Prefix hash tree (Heisenbug / Heisenbug) *
 - 1.37 linked list / SLIST (Null pointer exception / Heisenbug) *
+- 1.33 d-ary heap / K-D heap (Race condition / Heisenbug) *
+- 1.33 Bx-tree Moving Object Index / X-tree (Heisenbug / Heisenbug)
+- 1.27 van Emde Boas tree / UB-tree (Heisenbug / Heisenbug) *
 - 1.24 tree / CHAMP (Off-by-one / Heisenbug) *
+- 1.23 Merkle tree / Prefix hash tree (Null pointer exception / Heisenbug) *
+- 1.22 heap / Addressable heap (Null pointer exception / Heisenbug) *
+- 1.19 array / Variable-length array (Off-by-one / Memory leak) *
+- 1.18 radix tree / Prefix hash tree (Memory leak / Heisenbug) *
 - 1.17 tree / rax (Off-by-one / Race condition) *
+- 1.16 trie / Prefix hash tree (Null pointer exception / Heisenbug) *
 - 1.16 queue / folio_queue (Off-by-one / Heisenbug) *
 - 1.15 shadow page table / extended page table (Race condition / Race condition) *
 - 1.13 trie / fib_trie (Null pointer exception / Heisenbug) *
 - 1.12 directed acyclic graph / DAWG (Null pointer exception / Memory leak) *
 - 1.12 bit array / sbitmap (Null pointer exception / Heisenbug) *
+- 1.12 Ternary search tree / Ternary tree (Memory leak / Memory leak)
 - 1.11 queue / device queue (Off-by-one / Heisenbug) *
+- 1.11 SLIST / Non-blocking linked list (Heisenbug / Heisenbug) *
+- 1.11 Fibonacci heap / Strict Fibonacci heap (Race condition / Heisenbug) *
 - 1.10 queue / cancel-safe IRP queue (Off-by-one / Heisenbug) *
 - 1.10 list / SLIST (Off-by-one / Heisenbug) *
 - 1.10 Matrix / adjacency matrix (Null pointer exception / Memory leak) *
 - 1.09 tree / combining tree (Off-by-one / Heisenbug) *
+- 1.09 red-black tree / Left-leaning red–black tree (Memory leak / Heisenbug) *
 - 1.09 queue / CLH queue (Off-by-one / Heisenbug) *
+- 1.09 heap / AF-heap (Null pointer exception / Heisenbug) *
 - 1.09 hash table / Swiss table (Off-by-one / Race condition) *
+- 1.09 Search tree / binary search tree (Null pointer exception / Memory leak) *
+- 1.09 Cardinal tree / Ordinal tree (Heisenbug / Heisenbug)
+- 1.08 octree / Linear octree (Memory leak / Heisenbug) *
+- 1.08 k-d tree / Min/max kd-tree (Memory leak / Heisenbug) *
+- 1.08 E-graph / Term graph (Heisenbug / Heisenbug)
 - 1.06 trie / CHAMP (Null pointer exception / Heisenbug) *
 - 1.06 stack / Treiber stack (Off-by-one / Race condition) *
 - 1.06 queue / ring buffer (Off-by-one / Memory leak) *
+- 1.06 Relaxed k-d tree / Adaptive k-d tree (Heisenbug / Heisenbug)
+- 1.06 Parse tree / Rose tree (Null pointer exception / Heisenbug)
+- 1.06 Implicit k-d tree / Relaxed k-d tree (Heisenbug / Heisenbug)
 - 1.05 trie / radix tree (Null pointer exception / Memory leak) *
 - 1.05 tree / RRB vector (Off-by-one / Heisenbug) *
+- 1.05 tree / Parent pointer tree (Off-by-one / Heisenbug) *
 - 1.05 set / Swiss table (Off-by-one / Race condition) *
 - 1.05 queue / bounded MPMC queue (Off-by-one / Race condition) *
+- 1.05 k-d tree / Implicit k-d tree (Memory leak / Heisenbug) *
 - 1.05 heap / min-heap (Null pointer exception / Null pointer exception) *
+- 1.05 heap / Mergeable heap (Null pointer exception / Heisenbug) *
 - 1.04 trie / LPM trie (Null pointer exception / Race condition) *
+- 1.04 trie / HAT-trie (Null pointer exception / Heisenbug) *
+- 1.04 tree / Left-child right-sibling binary tree (Off-by-one / Heisenbug) *
+- 1.04 stack / Spaghetti stack (Off-by-one / Heisenbug) *
 - 1.04 bit array / write-intent bitmap (Null pointer exception / Heisenbug) *
+- 1.04 binary tree / Left-child right-sibling binary tree (Null pointer exception / Heisenbug) *
+- 1.04 R+ tree / X-tree (Heisenbug / Heisenbug)
+- 1.04 Cover tree / Compressed cover tree (Heisenbug / Heisenbug)
+- 1.03 trie / Hash trie (Null pointer exception / Heisenbug) *
+- 1.03 tree / (a,b)-tree (Off-by-one / Heisenbug) *
 - 1.03 queue / Brodal queue (Off-by-one / Heisenbug) *
+- 1.03 linked list / Non-blocking linked list (Null pointer exception / Heisenbug) *
 - 1.03 heap / max-heap (Null pointer exception / Null pointer exception) *
+- 1.03 hash table / Concurrent hash table (Off-by-one / Heisenbug) *
+- 1.03 array / Iliffe vector (Off-by-one / Heisenbug) *
 - 1.02 tree / van Emde Boas tree (Off-by-one / Heisenbug) *
 - 1.02 tree / order-statistic tree (Off-by-one / Race condition) *
 - 1.02 tree / generic radix tree (Off-by-one / Heisenbug) *
 - 1.02 tree / dominator tree (Off-by-one / Memory leak) *
 - 1.02 tree / adaptive radix tree (Off-by-one / Heisenbug) *
 - 1.02 tree / abstract syntax tree (Off-by-one / Null pointer exception) *
+- 1.02 tree / Search tree (Off-by-one / Null pointer exception) *
+- 1.02 tree / Rose tree (Off-by-one / Heisenbug) *
+- 1.02 tree / Ordinal tree (Off-by-one / Heisenbug) *
 - 1.02 tree / Merkle tree (Off-by-one / Null pointer exception) *
+- 1.02 tree / Implicit k-d tree (Off-by-one / Heisenbug) *
 - 1.02 tree / Fenwick tree (Off-by-one / Race condition) *
+- 1.02 tree / Cardinal tree (Off-by-one / Heisenbug) *
+- 1.02 tree / Binary space partitioning tree (Off-by-one / Memory leak) *
+- 1.02 tree / Adaptive k-d tree (Off-by-one / Heisenbug) *
+- 1.02 suffix tree / Generalized suffix tree (Memory leak / Heisenbug) *
 - 1.02 list / posting list (Off-by-one / Race condition) *
 - 1.02 list / free list (Off-by-one / Memory leak) *
+- 1.02 list / Non-blocking linked list (Off-by-one / Heisenbug) *
+- 1.02 list / Conc-tree list (Off-by-one / Heisenbug) *
+- 1.02 k-d tree / Adaptive k-d tree (Memory leak / Heisenbug) *
 - 1.02 heap / d-ary heap (Null pointer exception / Race condition) *
 - 1.02 graph / call graph (Off-by-one / Null pointer exception) *
+- 1.02 graph / Term graph (Off-by-one / Heisenbug) *
+- 1.02 graph / And-inverter graph (Off-by-one / Heisenbug) *
+- 1.02 directed acyclic graph / Propositional directed acyclic graph (Null pointer exception / Heisenbug) *
 - 1.02 concurrent skip list / concurrent B-skip list (Race condition / Heisenbug) *
 - 1.02 bit array / roaring bitmap (Null pointer exception / Memory leak) *
+- 1.02 binary search tree / Optimal binary search tree (Memory leak / Heisenbug) *
 - 1.02 adaptive radix tree / generic radix tree (Heisenbug / Heisenbug) *
+- 1.02 Self-balancing binary search tree / binary search tree (Null pointer exception / Memory leak) *
+- 1.02 Search tree / Optimal binary search tree (Null pointer exception / Heisenbug)
+- 1.02 Search tree / Exponential search tree (Null pointer exception / Heisenbug)
+- 1.02 R-tree / Hilbert R-tree (Memory leak / Heisenbug) *
+- 1.02 Implicit k-d tree / Adaptive k-d tree (Heisenbug / Heisenbug)
 - 1.01 trie / hash array mapped trie (Null pointer exception / Race condition) *
+- 1.01 trie / Y-fast trie (Null pointer exception / Heisenbug) *
+- 1.01 trie / X-fast trie (Null pointer exception / Heisenbug) *
 - 1.01 tree / trie (Off-by-one / Null pointer exception) *
 - 1.01 tree / splay tree (Off-by-one / Memory leak) *
 - 1.01 tree / scapegoat tree (Off-by-one / Heisenbug) *
 - 1.01 tree / red-black tree (Off-by-one / Memory leak) *
 - 1.01 tree / radix tree (Off-by-one / Memory leak) *
 - 1.01 tree / generalized search tree (Off-by-one / Race condition) *
+- 1.01 tree / Zip tree (Off-by-one / Heisenbug) *
+- 1.01 tree / X-tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Weight-balanced tree (Off-by-one / Heisenbug) *
+- 1.01 tree / WAVL tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Threaded binary tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Ternary search tree (Off-by-one / Memory leak) *
+- 1.01 tree / Stern–Brocot tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Self-balancing binary search tree (Off-by-one / Null pointer exception) *
+- 1.01 tree / Relaxed k-d tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Randomized binary search tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Program structure tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Prefix hash tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Parse tree (Off-by-one / Null pointer exception) *
+- 1.01 tree / Optimal binary search tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Min/max kd-tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Metric tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Leftist tree (Off-by-one / Race condition) *
+- 1.01 tree / Left-leaning red–black tree (Off-by-one / Heisenbug) *
 - 1.01 tree / LSM tree (Off-by-one / Memory leak) *
+- 1.01 tree / K-ary tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Hilbert R-tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Hashed array tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Finger search tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Expression tree (Off-by-one / Heisenbug) *
 - 1.01 tree / Euler tour tree (Off-by-one / Heisenbug) *
+- 1.01 tree / Compressed cover tree (Off-by-one / Heisenbug) *
+- 1.01 tree / B*-tree (Off-by-one / Heisenbug) *
 - 1.01 tree / AVL tree (Off-by-one / Memory leak) *
 - 1.01 tree / 2-3-4 tree (Off-by-one / Race condition) *
+- 1.01 suffix array / Compressed suffix array (Memory leak / Heisenbug) *
 - 1.01 skip list / concurrent skip list (Memory leak / Race condition) *
 - 1.01 radix tree / adaptive radix tree (Memory leak / Heisenbug) *
 - 1.01 page table / extended page table (Null pointer exception / Race condition) *
@@ -73,13 +163,41 @@
 - 1.01 list / lookaside list (Off-by-one / Race condition) *
 - 1.01 list / concurrent B-skip list (Off-by-one / Heisenbug) *
 - 1.01 list / XOR linked list (Off-by-one / Race condition) *
+- 1.01 list / Self-organizing list (Off-by-one / Heisenbug) *
+- 1.01 k-d tree / Relaxed k-d tree (Memory leak / Heisenbug) *
 - 1.01 heap / radix heap (Null pointer exception / Heisenbug) *
 - 1.01 heap / pairing heap (Null pointer exception / Race condition) *
 - 1.01 heap / min-max heap (Null pointer exception / Heisenbug) *
 - 1.01 heap / intrusive heap (Null pointer exception / Race condition) *
+- 1.01 heap / Weak heap (Null pointer exception / Heisenbug) *
+- 1.01 heap / Ternary heap (Null pointer exception / Heisenbug) *
+- 1.01 heap / Kinetic heap (Null pointer exception / Heisenbug) *
 - 1.01 hash table / hash array mapped trie (Off-by-one / Race condition) *
 - 1.01 hash table / cuckoo hash table (Off-by-one / Memory leak) *
 - 1.01 graph / control flow graph (Off-by-one / Null pointer exception) *
+- 1.01 graph / Scene graph (Off-by-one / Memory leak) *
+- 1.01 graph / Propositional directed acyclic graph (Off-by-one / Heisenbug) *
+- 1.01 graph / E-graph (Off-by-one / Heisenbug) *
+- 1.01 count-min sketch / Count sketch (Memory leak / Heisenbug) *
+- 1.01 binomial heap / Skew binomial heap (Race condition / Heisenbug) *
+- 1.01 binary tree / Threaded binary tree (Null pointer exception / Heisenbug) *
+- 1.01 binary tree / Randomized binary search tree (Null pointer exception / Heisenbug) *
+- 1.01 binary tree / Optimal binary search tree (Null pointer exception / Heisenbug) *
+- 1.01 binary search tree / Randomized binary search tree (Memory leak / Heisenbug) *
+- 1.01 array / Sorted array (Off-by-one / Null pointer exception) *
+- 1.01 Sentential decision diagram / Algebraic decision diagram (Heisenbug / Heisenbug)
+- 1.01 Self-balancing binary search tree / Search tree (Null pointer exception / Null pointer exception)
+- 1.01 Search tree / Ternary search tree (Null pointer exception / Memory leak)
+- 1.01 Search tree / Randomized binary search tree (Null pointer exception / Heisenbug)
+- 1.01 Search tree / Finger search tree (Null pointer exception / Heisenbug)
+- 1.01 R-tree / R+ tree (Memory leak / Heisenbug) *
+- 1.01 R-tree / R*-tree (Memory leak / Heisenbug) *
+- 1.01 Merkle tree / Hash trie (Null pointer exception / Heisenbug) *
+- 1.01 Matrix / Incidence matrix (Null pointer exception / Heisenbug)
+- 1.01 F14 hash table / Concurrent hash table (Heisenbug / Heisenbug) *
+- 1.01 Binary decision diagram / Sentential decision diagram (Memory leak / Heisenbug)
+- 1.01 Binary decision diagram / Binary moment diagram (Memory leak / Heisenbug)
+- 1.01 Binary decision diagram / Algebraic decision diagram (Memory leak / Heisenbug)
 - 1.00 tree / wavelet tree (Off-by-one / Heisenbug) *
 - 1.00 tree / suffix tree (Off-by-one / Memory leak) *
 - 1.00 tree / segment tree (Off-by-one / Memory leak) *
@@ -90,20 +208,39 @@
 - 1.00 tree / finger tree (Off-by-one / Race condition) *
 - 1.00 tree / binary tree (Off-by-one / Null pointer exception) *
 - 1.00 tree / binary search tree (Off-by-one / Memory leak) *
+- 1.00 tree / Ternary tree (Off-by-one / Memory leak) *
+- 1.00 tree / Tango tree (Off-by-one / Heisenbug) *
+- 1.00 tree / SPQR-tree (Off-by-one / Heisenbug) *
+- 1.00 tree / Range tree (Off-by-one / Race condition) *
 - 1.00 tree / R-tree (Off-by-one / Memory leak) *
+- 1.00 tree / R+ tree (Off-by-one / Heisenbug) *
+- 1.00 tree / R*-tree (Off-by-one / Heisenbug) *
+- 1.00 tree / Priority search tree (Off-by-one / Heisenbug) *
+- 1.00 tree / PH-tree (Off-by-one / Heisenbug) *
+- 1.00 tree / Generalized suffix tree (Off-by-one / Heisenbug) *
+- 1.00 tree / Game tree (Off-by-one / Heisenbug) *
+- 1.00 tree / Exponential search tree (Off-by-one / Heisenbug) *
+- 1.00 tree / Doubly logarithmic tree (Off-by-one / Heisenbug) *
+- 1.00 tree / Cover tree (Off-by-one / Heisenbug) *
 - 1.00 tree / Cartesian tree (Off-by-one / Race condition) *
 - 1.00 tree / Bw-tree (Off-by-one / Heisenbug) *
+- 1.00 tree / Ball tree (Off-by-one / Heisenbug) *
 - 1.00 tree / BK-tree (Off-by-one / Heisenbug) *
 - 1.00 tree / B-tree (Off-by-one / Null pointer exception) *
 - 1.00 tree / B-epsilon tree (Off-by-one / Race condition) *
 - 1.00 tree / B+ tree (Off-by-one / Null pointer exception) *
+- 1.00 tree / AA tree (Off-by-one / Heisenbug) *
 - 1.00 tree / 2-3 tree (Off-by-one / Race condition) *
+- 1.00 stack / Graph-structured stack (Off-by-one / Heisenbug) *
 - 1.00 skip list / concurrent B-skip list (Memory leak / Heisenbug) *
+- 1.00 skew heap / Skew binomial heap (Heisenbug / Heisenbug) *
+- 1.00 priority queue / Double-ended priority queue (Null pointer exception / Heisenbug) *
 - 1.00 page table / shadow page table (Null pointer exception / Race condition) *
 - 1.00 min-heap / min-max heap (Null pointer exception / Heisenbug) *
 - 1.00 list / hlist (Off-by-one / Heisenbug) *
 - 1.00 list / doubly linked list (Off-by-one / Memory leak) *
 - 1.00 list / concurrent skip list (Off-by-one / Race condition) *
+- 1.00 list / Difference list (Off-by-one / Heisenbug) *
 - 1.00 linked list / unrolled linked list (Null pointer exception / Race condition) *
 - 1.00 linked list / doubly linked list (Null pointer exception / Memory leak) *
 - 1.00 linked list / XOR linked list (Null pointer exception / Race condition) *
@@ -111,9 +248,28 @@
 - 1.00 heap / skew heap (Null pointer exception / Heisenbug) *
 - 1.00 heap / leftist heap (Null pointer exception / Race condition) *
 - 1.00 heap / binomial heap (Null pointer exception / Race condition) *
+- 1.00 heap / Skew binomial heap (Null pointer exception / Heisenbug) *
+- 1.00 heap / K-D heap (Null pointer exception / Heisenbug) *
 - 1.00 heap / Fibonacci heap (Null pointer exception / Race condition) *
+- 1.00 heap / 2-3 heap (Null pointer exception / Heisenbug) *
 - 1.00 graph / directed acyclic graph (Off-by-one / Null pointer exception) *
+- 1.00 bloom filter / Counting Bloom filter (Works on my machine / Heisenbug) *
 - 1.00 binary tree / binary search tree (Null pointer exception / Memory leak) *
+- 1.00 binary tree / Self-balancing binary search tree (Null pointer exception / Null pointer exception) *
+- 1.00 binary tree / K-ary tree (Null pointer exception / Heisenbug) *
+- 1.00 binary search tree / Threaded binary tree (Memory leak / Heisenbug) *
+- 1.00 X-fast trie / Y-fast trie (Heisenbug / Heisenbug)
+- 1.00 Self-balancing binary search tree / Randomized binary search tree (Null pointer exception / Heisenbug)
+- 1.00 Search tree / generalized search tree (Null pointer exception / Race condition) *
+- 1.00 Search tree / Priority search tree (Null pointer exception / Heisenbug)
+- 1.00 R-tree / X-tree (Memory leak / Heisenbug) *
+- 1.00 R-tree / Priority R-tree (Memory leak / Heisenbug) *
+- 1.00 R*-tree / R+ tree (Heisenbug / Heisenbug)
+- 1.00 Matrix / Sparse matrix (Null pointer exception / Memory leak)
+- 1.00 Edge list / Doubly connected edge list (Null pointer exception / Heisenbug)
 - 1.00 B-tree / B-epsilon tree (Null pointer exception / Race condition) *
 - 1.00 B-tree / B+ tree (Null pointer exception / Null pointer exception) *
+- 1.00 B-tree / B*-tree (Null pointer exception / Heisenbug) *
+- 1.00 B+ tree / (a,b)-tree (Null pointer exception / Heisenbug) *
+- 1.00 AVL tree / WAVL tree (Memory leak / Heisenbug) *
 - 1.00 2-3 tree / 2-3-4 tree (Race condition / Race condition) *

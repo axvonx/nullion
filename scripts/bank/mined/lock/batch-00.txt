@@ -1,3 +1,34 @@
+## source: torvalds/linux/kernel/locking (file names)
+Makefile
+irqflag-debug
+lock_events
+lock_events_list
+lockdep
+lockdep_internals
+lockdep_proc
+lockdep_states
+locktorture
+mcs_spinlock
+mutex
+mutex-debug
+osq_lock
+percpu-rwsem
+qrwlock
+qspinlock
+qspinlock_paravirt
+qspinlock_stat
+rtmutex
+rtmutex_api
+rtmutex_common
+rwbase_rt
+rwsem
+semaphore
+spinlock
+spinlock_debug
+spinlock_rt
+test-ww_mutex
+ww_mutex
+ww_rt_mutex
 ## source: Wikipedia Category:Concurrency control (article titles)
 ACID
 Advanced Synchronization Facility

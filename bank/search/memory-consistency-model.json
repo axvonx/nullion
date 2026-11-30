@@ -50,7 +50,6 @@
  "Itanium memory model": "Itanium memory model IA-64",
  "Alpha memory model": "DEC Alpha memory model",
  "SPIR-V memory model": "SPIR-V memory model Khronos",
- "HRF (heterogeneous-race-free)": "heterogeneous race free memory model HRF",
  "SPARC RMO": "SPARC relaxed memory order RMO",
  "HSA memory model": "HSA memory model heterogeneous system architecture",
  "Original Java memory model": "original Java memory model 1996 Java language specification",
@@ -59,5 +58,6 @@
  "OCaml memory model": "OCaml memory model multicore",
  "WebAssembly memory model": "WebAssembly memory model threads",
  "Slow memory": "slow memory consistency model",
- "Entry consistency": "entry consistency memory model"
+ "Entry consistency": "entry consistency memory model",
+ "HRF": "heterogeneous race free memory model HRF"
 }

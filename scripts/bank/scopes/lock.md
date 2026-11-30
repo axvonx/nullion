@@ -14,6 +14,11 @@ A locking or mutual-exclusion primitive, protocol or scheme that controls concur
 - OS, file and kernel-global locks: file lock, advisory lock, mandatory lock, record lock, big kernel lock, Giant, brlock, lglock, local lock, push lock, executive spin lock, ERESOURCE, critical section
 - runtime and distributed locks: global interpreter lock, intrinsic lock, named mutex, biased lock, thin lock, distributed lock, Redlock
 
+## Main sources
+- Lock (computer science): linked lock algorithm articles (172 names new to the bank)
+- Concurrency control: named lock algorithms (146 names new to the bank)
+- torvalds/linux/kernel/locking: queued and NUMA-aware spinlock variants (19 names new to the bank)
+
 ## In
 - Any named lock, mutex, semaphore or lock-based synchronization scheme from any kernel, language runtime, database or distributed system.
 - Software algorithms that achieve mutual exclusion using only ordinary memory operations (Peterson lock, Dekker's algorithm).

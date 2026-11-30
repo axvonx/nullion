@@ -1,7 +1,7 @@
 {
  "cid": "lock",
  "prompt": "Name a type of lock",
- "pairs": 360,
+ "pairs": 364,
  "suspects": [
   {
    "score": 0.26,
@@ -15,7 +15,7 @@
    "line": "parking lot lock",
    "alias": "WTF::Lock",
    "auto": false,
-   "vetted": "drop"
+   "vetted": "keep"
   },
   {
    "score": 0.33,

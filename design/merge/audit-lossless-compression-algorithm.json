@@ -1,7 +1,7 @@
 {
  "cid": "lossless-compression-algorithm",
  "prompt": "Name a lossless compression algorithm",
- "pairs": 30,
+ "pairs": 46,
  "suspects": [
   {
    "score": 0.38,
@@ -41,6 +41,17 @@
    "auto": true,
    "tiers": [
     "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.21,
+   "a": "Shannon-Fano coding",
+   "b": "Shannon coding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -112,12 +123,45 @@
    "vetted": "different"
   },
   {
+   "score": 1.03,
+   "a": "Huffman coding",
+   "b": "Modified Huffman coding",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.02,
    "a": "Huffman coding",
    "b": "adaptive Huffman coding",
    "auto": true,
    "tiers": [
     "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Golomb coding",
+   "b": "Exponential-Golomb coding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Shannon-Fano coding",
+   "b": "Shannon–Fano–Elias coding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -146,12 +190,78 @@
   },
   {
    "score": 1.0,
+   "a": "Shannon coding",
+   "b": "Shannon–Fano–Elias coding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
    "a": "LZW",
    "b": "LZ77",
    "auto": false,
    "tiers": [
     "Works on my machine",
     "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Fibonacci coding",
+   "b": "Negafibonacci coding",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Elias omega coding",
+   "b": "Elias delta coding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Elias gamma coding",
+   "b": "Elias omega coding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Elias gamma coding",
+   "b": "Elias delta coding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Canonical Huffman coding",
+   "b": "Modified Huffman coding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
    ],
    "vetted": "different"
   }

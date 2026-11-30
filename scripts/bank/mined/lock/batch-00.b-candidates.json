@@ -1,120 +1,40 @@
 {
  "lock": [
   {
-   "name": "semaphore",
+   "name": "MCS lock",
    "aliases": [
-    "Semaphore (programming)"
+    "mcs_spinlock"
    ],
-   "judge": "off-by-one",
-   "evidence": "Semaphore (programming) (Wikipedia Category:Concurrency control (article titles))"
+   "judge": "leak",
+   "evidence": "mcs_spinlock (torvalds/linux/kernel/locking (file names))"
   },
   {
-   "name": "read-write lock",
-   "aliases": [
-    "Read/write lock pattern"
-   ],
-   "judge": "off-by-one",
-   "evidence": "Read/write lock pattern (refs/wikipedia-lists/Lock_(computer_science).links.txt (registry lines))"
+   "name": "qspinlock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "qspinlock_paravirt (torvalds/linux/kernel/locking (file names))"
   },
   {
-   "name": "monitor",
+   "name": "rt mutex",
    "aliases": [
-    "Monitor (synchronization)"
-   ],
-   "judge": "npe",
-   "evidence": "Monitor (synchronization) (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "critical section",
-   "aliases": [
-    "Critical sections"
-   ],
-   "judge": "npe",
-   "evidence": "Critical sections (refs/wikipedia-lists/Lock_(computer_science).links.txt (registry lines))"
-  },
-  {
-   "name": "record lock",
-   "aliases": [
-    "Record locking"
-   ],
-   "judge": "npe",
-   "evidence": "Record locking (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "test-and-test-and-set lock",
-   "aliases": [
-    "Test and test-and-set"
+    "rtmutex"
    ],
    "judge": "race",
-   "evidence": "Test and test-and-set (Wikipedia Category:Concurrency control (article titles))"
+   "evidence": "rtmutex_api (torvalds/linux/kernel/locking (file names))"
   },
   {
-   "name": "array-based queuing lock",
+   "name": "ww mutex",
    "aliases": [
-    "Array Based Queuing Locks"
+    "ww_mutex"
    ],
-   "judge": "heisenbug",
-   "evidence": "Array Based Queuing Locks (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "Lamport's distributed mutual exclusion algorithm",
-   "aliases": [],
    "judge": "race",
-   "evidence": "Lamport's distributed mutual exclusion algorithm (Wikipedia Category:Concurrency control (article titles))"
+   "evidence": "test-ww_mutex (torvalds/linux/kernel/locking (file names))"
   },
   {
-   "name": "Maekawa's algorithm",
+   "name": "room synchronization",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Maekawa's algorithm (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "Naimi–Trehel algorithm",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Naimi–Trehel algorithm (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "Raymond's algorithm",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Raymond's algorithm (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "Szymański's algorithm",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Szymański's algorithm (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "Eisenberg & McGuire algorithm",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Eisenberg & McGuire algorithm (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "priority ceiling protocol",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Priority ceiling protocol (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "priority inheritance",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Priority inheritance (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "multiple granularity locking",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Multiple granularity locking (Wikipedia Category:Concurrency control (article titles))"
-  },
-  {
-   "name": "locks with ordered sharing",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Locks with ordered sharing (Wikipedia Category:Concurrency control (article titles))"
+   "evidence": "Room synchronization (Wikipedia Category:Concurrency control (article titles))"
   }
  ]
 }

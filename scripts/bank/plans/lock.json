@@ -10,7 +10,12 @@
   "Category:Concurrency control"
  ],
  "covers": {
+  "spin locks": [
+   "Category:Concurrency control",
+   "torvalds/linux/kernel/locking"
+  ],
   "blocking mutexes and semaphores": [
+   "Category:Concurrency control",
    "refs/wikipedia-lists/Lock_(computer_science).links.txt"
   ],
   "reader-writer and read-mostly schemes": [
@@ -22,13 +27,40 @@
   ],
   "NUMA-aware and scalable locks": [
    "Category:Concurrency control",
-   "refs/wikipedia-lists/Lock_(computer_science).links.txt"
+   "refs/wikipedia-lists/Lock_(computer_science).links.txt",
+   "torvalds/linux/kernel/locking"
   ],
   "database and transaction locks": [
    "Category:Concurrency control"
   ],
   "lock modes": [
+   "Category:Concurrency control",
    "refs/wikipedia-lists/Lock_(computer_science).links.txt"
+  ],
+  "OS, file and kernel-global locks": [
+   "Category:Concurrency control",
+   "torvalds/linux/kernel/locking"
+  ],
+  "runtime and distributed locks": [
+   "Category:Concurrency control"
+  ]
+ },
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "kernel/locking",
+   "type": "file"
+  }
+ ],
+ "main": {
+  "Lock (computer science)": [
+   "refs/wikipedia-lists/Lock_(computer_science).links.txt"
+  ],
+  "Concurrency control": [
+   "Category:Concurrency control"
+  ],
+  "torvalds/linux/kernel/locking": [
+   "torvalds/linux/kernel/locking"
   ]
  }
 }

@@ -1,15 +1,5 @@
 [
- "Phong reflection model",
- "Per-pixel lighting",
- "Shadow volume",
- "Global illumination",
- "Ray-traced ambient occlusion",
- "Polynomial texture mapping",
- "Horizon mapping",
- "Screen space directional occlusion",
- "Beam tracing",
- "Cone tracing",
- "Distributed ray tracing",
- "Metropolis light transport",
- "Volumetric path tracing"
+ "Volumetric lighting",
+ "Color bleeding",
+ "Irregular z-buffer"
 ]

@@ -9,11 +9,11 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - cel shading | toon shading | cel
 
 ## Works on my machine
-- ray tracing | raytracing
+- ray tracing | raytracing | Ray tracing (graphics)
   note: The photorealistic rendering buzzword everyone reaches for first.
 
 ## Null pointer exception
-- Blinn-Phong | blinn phong shading | Blinn shading
+- Blinn-Phong | blinn phong shading | Blinn shading | Blinn-Phong reflection model | Blinn–Phong reflection model
 - normal mapping
 - ambient occlusion | ssao | AO | Screen-space ambient occlusion
 - physically based rendering | pbr | PBR shading
@@ -30,13 +30,15 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 ## Race condition
 - subsurface scattering | sss
 - Cook-Torrance | Cook-Torrance shading
-- Oren-Nayar | Oren-Nayar shading
+- Oren-Nayar | Oren-Nayar shading | Oren-Nayar reflectance model | Oren–Nayar reflectance model
 - clustered shading | clustered forward shading
 - Thin-film interference (auto)
 - Hatching | cross-hatching | tonal art maps (auto)
 - Halftone shading | halftoning | Ben-Day shading (auto)
 - Path tracing (auto)
 - Stipple shading (auto)
+- Phong reflection model (auto)
+- Shadow volume (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -70,7 +72,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Forward+ | tiled forward shading (auto)
 - Variable rate shading | VRS | coarse pixel shading (auto)
 - Image-based lighting | IBL (auto)
-- Radiosity (auto)
+- Radiosity | Radiosity (computer graphics) (auto)
 - Photon mapping (auto)
 - Procedural shading (auto)
 - Hemisphere lighting (auto)
@@ -84,16 +86,27 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Tiled deferred shading | tile-based deferred shading (auto)
 - Deferred lighting | light pre-pass (auto)
 - Texture-space shading (auto)
-- Relief mapping (auto)
+- Relief mapping | Relief mapping (computer graphics) (auto)
 - Voxel cone tracing | VXGI (auto)
 - Screen-space global illumination | SSGI (auto)
 - Virtual point lights | instant radiosity | VPL (auto)
-- ReSTIR | reservoir resampling (auto)
+- ReSTIR | reservoir resampling | Spatiotemporal reservoir resampling (auto)
 - Neural shading | neural deferred shading (auto)
 - Relief shading | hillshading | cartographic relief shading (auto)
 - Parallax occlusion mapping | POM (auto)
 - Screen-space reflections | SSR (auto)
 - Reflective shadow maps | RSM (auto)
+- Per-pixel lighting (auto)
+- Global illumination (auto)
+- Ray-traced ambient occlusion (auto)
+- Polynomial texture mapping (auto)
+- Horizon mapping (auto)
+- Screen space directional occlusion (auto)
+- Beam tracing (auto)
+- Cone tracing (auto)
+- Distributed ray tracing (auto)
+- Metropolis light transport (auto)
+- Volumetric path tracing (auto)
 
 ## Bit Flip
 - Lommel-Seeliger

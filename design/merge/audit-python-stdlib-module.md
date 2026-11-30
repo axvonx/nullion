@@ -1,6 +1,6 @@
 # Same-answer audit: python-stdlib-module
 
-"Name a Python standard library module": 98 pairs scored.
+"Name a Python standard library module": 104 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 
@@ -8,6 +8,7 @@
 
 ## Possible duplicates (score, a / b, tiers; * = a confirmed line)
 
+- 1.54 os / posix (Off-by-one / Memory leak)
 - 1.23 xmlrpc / xmlrpc.client (Memory leak / Memory leak)
 - 1.16 collections.abc / abc (Heisenbug / Heisenbug)
 - 1.13 xmlrpc / xmlrpc.server (Memory leak / Heisenbug)

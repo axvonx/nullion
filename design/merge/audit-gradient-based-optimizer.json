@@ -1,19 +1,9 @@
 {
  "cid": "gradient-based-optimizer",
  "prompt": "Name a gradient-based optimizer",
- "pairs": 47,
+ "pairs": 45,
  "suspects": [],
  "dups": [
-  {
-   "score": 1.97,
-   "a": "Momentum",
-   "b": "momentum SGD",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
   {
    "score": 1.42,
    "a": "Adagrad",
@@ -40,17 +30,6 @@
    "score": 1.04,
    "a": "SGD",
    "b": "Momentum",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.03,
-   "a": "SGD",
-   "b": "momentum SGD",
    "auto": true,
    "tiers": [
     "Off-by-one",

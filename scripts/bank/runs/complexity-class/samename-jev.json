@@ -308,5 +308,7 @@
 "L/poly\tP/poly": 0.98,
 "2-EXPTIME\tEXP": 0.99,
 "NE\tQMIP_ne": 0.66,
-"L\tL/poly": 1.0
+"L\tL/poly": 1.0,
+"P/poly\t⊕L/poly": 0.9,
+"L\t⊕L/poly": 0.98
 }

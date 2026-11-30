@@ -362,5 +362,8 @@
 "Array Based Queuing Locks\tfile lock": 0.67,
 "Multiple granularity locking\tfile lock": 0.8,
 "Array Based Queuing Locks\tqueue lock": 1.21,
-"Anderson lock\tArray Based Queuing Locks": 1.91
+"Anderson lock\tArray Based Queuing Locks": 1.91,
+"Monitor (synchronization)\tintrinsic lock": 1.91,
+"Anderson lock\tarray-based queuing lock": 0.61,
+"intrinsic lock\troom synchronization": 0.6
 }

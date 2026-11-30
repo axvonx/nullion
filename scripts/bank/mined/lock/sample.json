@@ -1,51 +1,6 @@
 [
  {
-  "name": "Priority inheritance",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Eisenberg & McGuire algorithm",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Naimi–Trehel algorithm",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Szymański's algorithm",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Raymond's algorithm",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Multiple granularity locking",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Lamport's distributed mutual exclusion algorithm",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Priority ceiling protocol",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Locks with ordered sharing",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Maekawa's algorithm",
+  "name": "room synchronization",
   "aliases": [],
   "tier": "Heisenbug"
  }

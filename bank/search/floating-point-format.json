@@ -23,7 +23,6 @@
  "Unum type II": "Unum type II universal number format",
  "PowerPC double-double": "PowerPC double-double arithmetic floating point",
  "Turbo Pascal Real48": "Turbo Pascal Real48 floating point format",
- "FP24 (ATI R300)": "FP24 24-bit floating point ATI R300 shader format",
  "MIL-STD-1750A floating point": "MIL-STD-1750A floating point format",
  "CDC 6600 60-bit floating point": "CDC 6600 60-bit floating point format",
  "Apple SANE extended": "Apple SANE extended floating point format",
@@ -57,5 +56,6 @@
  "quad-double": "quad-double arithmetic floating point",
  "x87 extended": "x87 extended precision 80-bit floating point",
  "IBM HFP": "IBM HFP hexadecimal floating point format",
- "DLFloat": "DLFloat deep learning floating point format"
+ "DLFloat": "DLFloat deep learning floating point format",
+ "FP24": "FP24 24-bit floating point ATI R300 shader format"
 }

@@ -1,14 +1,21 @@
 {
  "cid": "block-cipher",
  "prompt": "Name a block cipher",
- "pairs": 22,
+ "pairs": 29,
  "suspects": [
+  {
+   "score": 0.4,
+   "line": "IDEA NXT",
+   "alias": "FOX",
+   "auto": true,
+   "vetted": "keep"
+  },
   {
    "score": 0.47,
    "line": "GOST 28147-89",
    "alias": "Magma",
    "auto": true,
-   "vetted": "keep"
+   "vetted": "drop"
   }
  ],
  "dups": [
@@ -20,6 +27,39 @@
    "tiers": [
     "Race condition",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "LOKI",
+   "b": "LOKI97",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "CIPHERUNICORN-A",
+   "b": "CIPHERUNICORN-E",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "DES",
+   "b": "Ladder-DES",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
    ],
    "vetted": "different"
   },

@@ -3,106 +3,106 @@
  "stages": {
   "harvest": {
    "status": "done",
-   "started": "2026-11-30T16:23:48+00:00",
-   "seconds": 0,
+   "started": "2026-11-30T18:27:50+00:00",
+   "seconds": 1,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:23:48+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:27:51+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-30T16:23:48+00:00",
-   "seconds": 19,
+   "started": "2026-11-30T18:27:51+00:00",
+   "seconds": 20,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:07+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:12+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-30T16:24:07+00:00",
+   "started": "2026-11-30T18:28:12+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:07+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:12+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-30T16:24:07+00:00",
-   "seconds": 7,
+   "started": "2026-11-30T18:28:12+00:00",
+   "seconds": 6,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:15+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:18+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-11-30T16:24:15+00:00",
-   "seconds": 12,
+   "started": "2026-11-30T18:28:18+00:00",
+   "seconds": 10,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:27+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:28+00:00"
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T16:24:27+00:00",
-   "seconds": 18,
+   "started": "2026-11-30T18:28:28+00:00",
+   "seconds": 12,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:45+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:41+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T16:24:45+00:00",
+   "started": "2026-11-30T18:28:41+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:45+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:41+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T16:24:45+00:00",
+   "started": "2026-11-30T18:28:41+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:24:45+00:00"
+   "commit": "10859a3+dirty",
+   "finished": "2026-11-30T18:28:41+00:00"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 16, pass B kept 17 of 365 harvested lines"
+   "detail": "pass A kept 7, pass B kept 5 of 396 harvested lines"
   },
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "74/118 answers have an article (4 found now) (63%); score.py looks up the rest itself"
+   "detail": "75/119 answers have an article (1 found now) (63%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
    "level": "pass",
-   "detail": "64/64 -> 64/64 probe answers playable; misses: none"
+   "detail": "62/62 -> 62/62 probe answers playable; misses: none"
   },
   "precision (added answers)": {
    "stage": "precision",
    "level": "pass",
-   "detail": "10/10 sampled additions are members"
+   "detail": "1/1 sampled additions are members"
   }
  },
  "warnings": [],
  "harvest": {
   "batches": 1,
-  "lines": 365,
-  "summary": "lock: 363 mined lines from 2 sources -> 1 batches in scripts/bank/mined/lock"
+  "lines": 396,
+  "summary": "lock: 393 mined lines from 3 sources -> 1 batches in scripts/bank/mined/lock"
  },
  "filter": [
-  "batch-00.a: 16 kept (24 batch lines already in the bank)",
-  "batch-00.b: 17 kept (24 batch lines already in the bank)"
+  "batch-00.a: 7 kept (55 batch lines already in the bank)",
+  "batch-00.b: 5 kept (55 batch lines already in the bank)"
  ],
- "compare": "lock: 15 agreed, 2 disputed (12%) across 1 batches",
+ "compare": "lock: 5 agreed, 2 disputed (29%) across 1 batches",
  "escalate": "2 disputes in 1 calls -> 2 kept (0 low-confidence -> Inbox), 0 dropped",
- "samename": "4 look-alike pairs asked; 1 lines took new aliases, 0 candidates joined",
- "merge": "108 tiered answers, 10 in the Inbox",
- "aliases": "1 categories: 0 entries got aliases, 5 proposals",
- "links": "74/118 answers have an article (4 found now)",
- "search": "lock: 118 answers, 0 asked, 0 stale dropped"
+ "samename": "1 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
+ "merge": "118 tiered answers, 1 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 7 proposals",
+ "links": "75/119 answers have an article (1 found now)",
+ "search": "lock: 119 answers, 0 asked, 0 stale dropped"
 }

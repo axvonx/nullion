@@ -21,6 +21,8 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Forward shading | forward rendering (auto)
 - Bump mapping (auto)
 - Lightmapping | lightmap | baked lighting (auto)
+- Volumetric lighting (auto)
+- Color bleeding (auto)
 
 ## Memory leak
 - deferred shading | deferred rendering
@@ -55,7 +57,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Kulla-Conty | Kulla-Conty approximation (auto)
 - Object-space shading (auto)
 - Decoupled deferred shading | decoupled sampling (auto)
-- Reyes shading | micropolygon shading (auto)
+- Reyes shading | micropolygon shading | Reyes rendering | REYES (auto)
 - Precomputed radiance transfer | PRT (auto)
 - Light propagation volumes | LPV (auto)
 - Linearly transformed cosines | LTC (auto)
@@ -107,6 +109,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Distributed ray tracing (auto)
 - Metropolis light transport (auto)
 - Volumetric path tracing (auto)
+- Irregular z-buffer (auto)
 
 ## Bit Flip
 - Lommel-Seeliger

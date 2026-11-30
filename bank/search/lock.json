@@ -35,8 +35,6 @@
  "latch": "latch database lightweight synchronization",
  "intrinsic lock": "Java intrinsic lock monitor",
  "named mutex": "Windows named mutex",
- "Priority ceiling protocol": "Priority ceiling protocol real-time scheduling lock",
- "Priority inheritance": "Priority inheritance protocol real-time scheduling",
  "MCS lock": "MCS queue spinlock Mellor-Crummey Scott",
  "CLH lock": "CLH queue lock Craig Landin Hagersten",
  "qspinlock": "Linux qspinlock queued spinlock",
@@ -57,8 +55,6 @@
  "Giant": "FreeBSD Giant kernel lock",
  "mandatory lock": "mandatory file locking Linux",
  "ACCESS EXCLUSIVE lock": "PostgreSQL ACCESS EXCLUSIVE lock",
- "Lamport's distributed mutual exclusion algorithm": "Lamport distributed mutual exclusion algorithm logical clocks",
- "Multiple granularity locking": "Multiple granularity locking database hierarchy intention locks",
  "qrwlock": "Linux qrwlock queued reader-writer lock",
  "hierarchical backoff lock": "hierarchical backoff lock NUMA",
  "lock cohorting": "lock cohorting NUMA locks",
@@ -116,5 +112,10 @@
  "Naimi–Trehel algorithm": "Naimi Trehel distributed mutual exclusion algorithm",
  "Szymański's algorithm": "Szymanski's mutual exclusion algorithm",
  "Raymond's algorithm": "Raymond's tree-based distributed mutual exclusion algorithm",
+ "Priority ceiling protocol": "Priority ceiling protocol real-time scheduling lock",
+ "Priority inheritance": "Priority inheritance protocol real-time scheduling",
+ "Lamport's distributed mutual exclusion algorithm": "Lamport distributed mutual exclusion algorithm logical clocks",
+ "Multiple granularity locking": "Multiple granularity locking database hierarchy intention locks",
+ "room synchronization": "room synchronization mutual exclusion concurrency",
  "fissile lock": "fissile lock NUMA"
 }

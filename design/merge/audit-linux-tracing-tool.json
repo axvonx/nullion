@@ -1,19 +1,9 @@
 {
  "cid": "linux-tracing-tool",
  "prompt": "Name a Linux tracing tool",
- "pairs": 36,
+ "pairs": 34,
  "suspects": [],
  "dups": [
-  {
-   "score": 1.91,
-   "a": "function_graph",
-   "b": "funcgraph",
-   "auto": false,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ]
-  },
   {
    "score": 1.22,
    "a": "wakeuptime",
@@ -53,7 +43,7 @@
    "b": "perf-stat-hist",
    "auto": true,
    "tiers": [
-    "Off-by-one",
+    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -93,22 +83,11 @@
   },
   {
    "score": 1.03,
-   "a": "reset-trace",
-   "b": "reset-ftrace",
+   "a": "perf-tools",
+   "b": "perf",
    "auto": true,
    "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.03,
-   "a": "perf",
-   "b": "perf-tools",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
+    "Null pointer exception",
     "Null pointer exception"
    ],
    "vetted": "different"

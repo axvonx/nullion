@@ -194,5 +194,17 @@
 "Corman Common Lisp\tMacintosh Common Lisp": 0.92,
 "Allegro Common Lisp\tCorman Common Lisp": 0.95,
 "Allegro Common Lisp\tMacintosh Common Lisp": 0.92,
-"ALGOL 68-R\tALGOL 68S": 1.03
+"ALGOL 68-R\tALGOL 68S": 1.03,
+"GCC\tlcc": 0.55,
+"CHICKEN\tGambit": 0.96,
+"Clang\tlcc": 0.53,
+"Go\tlcc": 0.15,
+"Turbo Pascal\tlcc": 0.07,
+"LLVM\tlcc": 0.58,
+"Scala\tlcc": 0.07,
+"GraalVM\tlcc": 0.12,
+"ICC\tlcc": 0.23,
+"TCC\tlcc": 0.4,
+"IBM XL Fortran\tXL C": 0.96,
+"lcc\tocamlc": 0.18
 }

@@ -1,50 +1,9 @@
 {
  "cid": "garbage-collection-algorithm",
  "prompt": "Name a garbage collection algorithm",
- "pairs": 69,
+ "pairs": 63,
  "suspects": [],
  "dups": [
-  {
-   "score": 1.99,
-   "a": "Copying garbage collection",
-   "b": "semispace collector",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 1.98,
-   "a": "copying collector",
-   "b": "Copying garbage collection",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 1.97,
-   "a": "generational garbage collection",
-   "b": "generational",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 1.78,
-   "a": "Bacon-Rajan cycle collection",
-   "b": "Bacon-Rajan cycle collector",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
   {
    "score": 1.6,
    "a": "Ulterior reference counting",
@@ -123,17 +82,6 @@
    "vetted": "different"
   },
   {
-   "score": 1.23,
-   "a": "Serial GC",
-   "b": "semispace collector",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ],
-   "vetted": "different"
-  },
-  {
    "score": 1.22,
    "a": "weighted reference counting",
    "b": "deferred reference counting",
@@ -162,17 +110,6 @@
    "auto": true,
    "tiers": [
     "Off-by-one",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.04,
-   "a": "generational",
-   "b": "Generational ZGC",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"

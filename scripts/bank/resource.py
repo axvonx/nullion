@@ -243,7 +243,24 @@ class Resource:
         """Why this re-source adds nothing (then pipeline..precision are no-ops and the bank file is untouched)."""
         return self.st.get("unchanged")
 
+    def unharvested(self) -> list[str]:
+        """Plan sources the last harvest did not read (its batch `## source:` headers): ones the owner added by hand.
+        They count as new, so a hand-added source reaches the filter without the memory call proposing it."""
+        plan_f = P.PLANS / f"{self.cid}.json"
+        if not plan_f.exists():
+            return []
+        heads = {re.sub(r" \([^()]*\)$", "", l[len("## source: "):].strip()).removeprefix("Wikipedia ")
+                 for f in self.run.mined.glob("batch-*.txt") for l in f.read_text().split("\n") if l.startswith("## source: ")}
+        if not heads:
+            return []  # never harvested (a planless category): the memory-proposed sources decide
+        return sorted(sid for sid in P.plan_source_ids(json.loads(plan_f.read_text())) if sid not in heads and not any(sid in h for h in heads))
+
     def pipeline(self) -> None:
+        new = self.unharvested()
+        if new and not self.st["sources"]["added"]:
+            self.st["sources"]["added"] = new
+            self.st["sources"]["notes"] = [*self.st["sources"].get("notes", []), f"hand-added plan sources not harvested before: {', '.join(new)}"]
+            self.save()
         if not self.st["sources"]["added"]:
             # The same plan again would only re-find names its filter already judged: no calls, nothing to add.
             self.st["unchanged"] = "no proposed source verified (the source-gap report lists what was proposed)"

@@ -1,29 +1,19 @@
 {
  "cid": "sorting-algorithm",
  "prompt": "Name a sorting algorithm",
- "pairs": 39,
+ "pairs": 50,
  "suspects": [],
  "dups": [
   {
-   "score": 1.98,
-   "a": "selection sort",
-   "b": "straight selection sort",
-   "auto": false,
+   "score": 1.49,
+   "a": "Sorting network",
+   "b": "pairwise sorting network",
+   "auto": true,
    "tiers": [
-    "Off-by-one",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.87,
-   "a": "bitonic sort",
-   "b": "bitonic sorter",
-   "auto": false,
-   "tiers": [
-    "Heisenbug",
+    "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.07,
@@ -32,6 +22,17 @@
    "auto": false,
    "tiers": [
     "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "heapsort",
+   "b": "Adaptive heap sort",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -51,6 +52,28 @@
    "score": 1.04,
    "a": "merge sort",
    "b": "Block sort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "oscillating merge sort",
+   "b": "Cascade merge sort",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "merge sort",
+   "b": "Polyphase merge sort",
    "auto": false,
    "tiers": [
     "Off-by-one",
@@ -84,6 +107,17 @@
    "score": 1.01,
    "a": "quicksort",
    "b": "multi-key quicksort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "merge sort",
+   "b": "Cascade merge sort",
    "auto": false,
    "tiers": [
     "Off-by-one",

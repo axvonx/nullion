@@ -4,40 +4,28 @@ Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(ref
 
 ## lock
 
-10 candidates; 4 with no evidence.
+1 candidates; 0 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| Multiple granularity locking | 0 | 3 | 0 | 0.40 | race | judge | race | — |
-| Priority ceiling protocol | 0 | 18 | 1 | 0.40 | leak | counts | race | — |
-| Priority inheritance | 21 | 36 | 15 | 0.40 | leak | counts | race | — |
-| Locks with ordered sharing | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
-| Szymański's algorithm | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
-| Raymond's algorithm | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
-| Eisenberg & McGuire algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Lamport's distributed mutual exclusion algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Maekawa's algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Naimi–Trehel algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| room synchronization | 0 | 2 | 1 | 0.80 | heisenbug | judge | heisenbug | — |
 
 Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: access exclusive lock, access share lock, adaptive mutex, advisory lock, anderson lock, auto-inc lock, backoff lock, bakery lock, biased lock, big kernel lock, binary semaphore, bit spinlock, bpf spin lock, brlock, clh lock, cna lock, counting semaphore, critical section, dekker's algorithm, distributed lock, eresource, exclusive lock, executive spin lock, fair lock, fast mutex, file lock, filter lock, fissile lock, futex, gap lock, giant, global interpreter lock, guarded mutex, heavyweight lock, hemlock, hierarchical backoff lock, hmcs lock, in-stack queued spin lock, insert intention lock, intention lock, interrupt spin lock, intrinsic lock, is lock, ix lock, key-range lock, latch, lglock, local lock, lock cohorting, lockmgr lock, lwlock, malthusian lock, mandatory lock, mcs lock, mutex, named mutex, next-key lock, optimistic lock, osq lock, page lock, parking lot lock, partitioned ticket lock, percpu rwsem, pessimistic lock, peterson lock, predicate lock, push lock, qrwlock, qspinlock, queue lock, raw spinlock, rcu, read-write lock, reciprocating lock, record lock, recursive mutex, redlock, relation extension lock, remove lock, rmlock, row exclusive lock, row share lock, row-level lock, rt mutex, rw semaphore, schema lock, semaphore, seqlock, share row exclusive lock, share update exclusive lock, shared lock, shuffle lock, six lock, sleep mutex, spin mutex, spinlock, srw lock, stampedlock, sx lock, table lock, test-and-set lock, test-and-test-and-set lock, thin lock, ticket lock, twa lock, two-phase locking, update lock, ww mutex
+In the bank file but not scored: access exclusive lock, access share lock, adaptive mutex, advisory lock, anderson lock, auto-inc lock, backoff lock, bakery lock, biased lock, big kernel lock, binary semaphore, bit spinlock, bpf spin lock, brlock, clh lock, cna lock, counting semaphore, critical section, dekker's algorithm, distributed lock, eisenberg & mcguire algorithm, eresource, exclusive lock, executive spin lock, fair lock, fast mutex, file lock, filter lock, fissile lock, futex, gap lock, giant, global interpreter lock, guarded mutex, heavyweight lock, hemlock, hierarchical backoff lock, hmcs lock, in-stack queued spin lock, insert intention lock, intention lock, interrupt spin lock, intrinsic lock, is lock, ix lock, key-range lock, lamport's distributed mutual exclusion algorithm, latch, lglock, local lock, lock cohorting, lockmgr lock, locks with ordered sharing, lwlock, maekawa's algorithm, malthusian lock, mandatory lock, mcs lock, multiple granularity locking, mutex, naimi–trehel algorithm, named mutex, next-key lock, optimistic lock, osq lock, page lock, parking lot lock, partitioned ticket lock, percpu rwsem, pessimistic lock, peterson lock, predicate lock, priority ceiling protocol, priority inheritance, push lock, qrwlock, qspinlock, queue lock, raw spinlock, raymond's algorithm, rcu, read-write lock, reciprocating lock, record lock, recursive mutex, redlock, relation extension lock, remove lock, rmlock, row exclusive lock, row share lock, row-level lock, rt mutex, rw semaphore, schema lock, semaphore, seqlock, share row exclusive lock, share update exclusive lock, shared lock, shuffle lock, six lock, sleep mutex, spin mutex, spinlock, srw lock, stampedlock, sx lock, szymański's algorithm, table lock, test-and-set lock, test-and-test-and-set lock, thin lock, ticket lock, twa lock, two-phase locking, update lock, ww mutex
 
 ## Re-source report
 
-2026-11-30 16:24 UTC, scripts/bank/resource.py (pipeline v1, 567a81a). Everything added is `(auto)`: skim it, flagged lines first.
+2026-11-30 18:28 UTC, scripts/bank/resource.py (pipeline v1, 10859a3+dirty). Everything added is `(auto)`: skim it, flagged lines first.
 
-- Answers: 108 -> 118 (10 added). Scope: drafted (anchored; the owner may veto).
-- Head recall (probe of 64): 64 -> 64 playable. Still missed (no source names them; add by hand if they belong): none.
-- Precision on added answers: 10/10 members.
-- Sources added to the plan: Category:Concurrency control, refs/wikipedia-lists/Lock_(computer_science).links.txt.
-- **Sub-kinds with no source** (nothing harvested for them; name a listing for each, or edit scripts/bank/scopes/lock.md if the sub-kind is wrong): spin locks, OS, file and kernel-global locks, runtime and distributed locks.
-- Cost: 7 calls, 34,769 tokens in, 31,074 out; 161 s wall (scope 32s, memory 55s, sources 8s, pipeline 39s, names 18s, precision 9s).
+- Answers: 118 -> 119 (1 added). Scope: existing.
+- Head recall (probe of 62): 62 -> 62 playable. Still missed (no source names them; add by hand if they belong): none.
+- Precision on added answers: 1/1 members; tier questionable: room synchronization.
+- Sources added to the plan: torvalds/linux/kernel/locking; scope Main sources written: Lock (computer science), Concurrency control, torvalds/linux/kernel/locking. Note: hand-added plan sources not harvested before: torvalds/linux/kernel/locking.
+- Cost: 6 calls, 32,502 tokens in, 25,149 out; 110 s wall (memory 50s, sources 5s, pipeline 38s, names 13s, precision 5s).
 
 ### Added, by tier
 
-- **Memory leak** (2): Priority ceiling protocol, Priority inheritance
-- **Race condition** (2): Lamport's distributed mutual exclusion algorithm, Multiple granularity locking
-- **Heisenbug** (6): Eisenberg & McGuire algorithm, Locks with ordered sharing, Maekawa's algorithm, Naimi–Trehel algorithm, Szymański's algorithm, Raymond's algorithm
+- **Heisenbug** (1): room synchronization

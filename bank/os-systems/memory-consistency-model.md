@@ -60,7 +60,7 @@ id: memory-consistency-model · domain: os-systems · status: draft
 - Itanium memory model | IA-64 memory model (auto)
 - Alpha memory model | DEC Alpha memory model (auto)
 - SPIR-V memory model (auto)
-- HRF (heterogeneous-race-free) | HRF (auto)
+- HRF | HRF (heterogeneous-race-free) | heterogeneous-race-free (auto)
 - SPARC RMO | RMO | Relaxed Memory Order (auto)
 - HSA memory model | Heterogeneous System Architecture memory model (auto)
 - Original Java memory model (auto)

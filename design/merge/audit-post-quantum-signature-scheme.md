@@ -1,6 +1,6 @@
 # Same-answer audit: post-quantum-signature-scheme
 
-"Name a post-quantum signature scheme": 16 pairs scored.
+"Name a post-quantum signature scheme": 23 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 

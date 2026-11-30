@@ -59,5 +59,17 @@
 "KEY\tSSHFP": 0.88,
 "DNSKEY\tKEY": 1.1,
 "DNAME\tDS": 0.9,
-"NSEC\tNSEC3": 1.0
+"NSEC\tNSEC3": 1.0,
+"CNAME\tCanonical name record": 2.0,
+"DNS-based Authentication of Named Entities\tTLSA": 1.71,
+"CAA\tDNS Certification Authority Authorization": 1.99,
+"CAA\tCNAME": 0.87,
+"LOC\tSOA": 0.83,
+"LOC\tSRV": 0.71,
+"CAA\tLOC": 0.7,
+"SOA\tSPF": 0.71,
+"CAA\tSOA": 0.88,
+"TKEY\tTXT": 0.74,
+"SPF\tSSHFP": 0.57,
+"SSHFP\tTKEY": 0.7
 }

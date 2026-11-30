@@ -366,5 +366,17 @@
  "Volumetric path tracing": {
   "score": 1.05,
   "confidence": 0.71
+ },
+ "Volumetric lighting": {
+  "score": 2.03,
+  "confidence": 0.58
+ },
+ "Color bleeding": {
+  "score": 1.25,
+  "confidence": 0.38
+ },
+ "Irregular z-buffer": {
+  "score": 0.77,
+  "confidence": 0.63
  }
 }

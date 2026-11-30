@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 11 (10%) | 8 | 4 |
-| npe | 35 (31%) | 31 | 7 |
-| leak | 6 (5%) | 10 | 1 |
-| race | 10 (9%) | 16 | 0 |
-| heisenbug | 51 (45%) | 48 | 1 |
+| npe | 35 (31%) | 32 | 7 |
+| leak | 6 (5%) | 8 | 1 |
+| race | 10 (9%) | 13 | 0 |
+| heisenbug | 51 (45%) | 52 | 1 |
 
-Same tier as today: 93/113 (82%).
+Same tier as today: 100/113 (88%).
 
 ## Off-by-one (11)
 

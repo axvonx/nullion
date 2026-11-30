@@ -1,6 +1,6 @@
 # Same-answer audit: tcp-congestion-control-algorithm
 
-"Name a TCP congestion control algorithm": 27 pairs scored.
+"Name a TCP congestion control algorithm": 28 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 

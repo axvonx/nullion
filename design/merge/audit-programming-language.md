@@ -1,31 +1,22 @@
 # Same-answer audit: programming-language
 
-"Name a programming language": 3564 pairs scored.
+"Name a programming language": 3594 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 
-- 0.02 BETA / chhattisgarhi
-- 0.03 Applesoft BASIC / badgear NT POINT BREAK
-- 0.05 Logtalk / StackPortal-Labs
-- 0.05 Pixilang / .txt
-- 0.07 BSASPEC / Co-owner
 - 0.10 Pascal Script / IFPS3
 - 0.11 SA-C / sassy
 - 0.13 Axum / Maestro
 - 0.16 GNU Prolog / Calypso
 - 0.19 CAI-AUTH / CHAP-1
 - 0.21 Xerox Escape Sequence / UDK
-- 0.22 ABC / JSON
-- 0.23 ARTEMIS (pentest platform) / Scanope
 - 0.23 Croc / MiniD
 - 0.25 General Refine Expression Language / Gridworks Expression Language
 - 0.30 Close to Metal / Data Parallel Virtual Machine
-- 0.33 ZhPy / gasolin
 - 0.35 SolidThinking Embed / VisSim
 - 0.37 MAD / GOM
 - 0.40 BASIC / Symbolic Instruction Code
 - 0.41 NekoVM / NXML
-- 0.41 ZhPy / Fred Lin
 - 0.46 BASIC 8 / Enhanced Graphics System For The C128
 - 0.46 SCM Script / Gta Mission Script
 - 0.47 Con Script / .CON Files
@@ -33,70 +24,58 @@
 
 ## Possible duplicates (score, a / b, tiers; * = a confirmed line)
 
-- 2.00 NCAR Command Language / NCL (Heisenbug / Heisenbug)
-- 1.99 Nushell / Nu (Memory leak / Heisenbug)
 - 1.99 Kinetic Rule Language / KRL (Heisenbug / Heisenbug)
 - 1.99 KUKA Robot Language / KRL (Heisenbug / Heisenbug)
-- 1.99 AutoHotkey / AutoHotkey language (Null pointer exception / Heisenbug)
-- 1.98 BASIC / BASIC Programming (Null pointer exception / Null pointer exception)
-- 1.97 Octave / GNU Octave (Race condition / Race condition)
 - 1.91 OpenEdge Advanced Business Language / PROGRES (Null pointer exception / Heisenbug)
 - 1.88 Realtime Programming Language / RPL (Heisenbug / Heisenbug)
 - 1.88 C++ / C with Classes (Off-by-one / Heisenbug) *
-- 1.88 Avenue / ESRI-Avenue (Heisenbug / Heisenbug)
-- 1.87 Game Oriented Assembly Lisp / GOAL (Heisenbug / Heisenbug)
-- 1.87 ANSI X3.226 / ANSI INCITS 226 (Heisenbug / Heisenbug)
-- 1.85 Edinburgh IMP / IMP (Heisenbug / Heisenbug)
+- 1.86 Polyphonic C# / C* (Heisenbug / Heisenbug)
 - 1.85 ALGOL / ALGO (Race condition / Heisenbug)
-- 1.84 Distributed Application Specification Language / DASL (Heisenbug / Heisenbug)
-- 1.83 SPARQL 1.1 Query Language / SPARQL 1.1 (Heisenbug / Heisenbug)
 - 1.82 RPG / RPG Code (Race condition / Heisenbug)
 - 1.82 Polyphonic C# / Cω (Heisenbug / Heisenbug)
 - 1.82 Honeywell ARGUS / Argus (Heisenbug / Heisenbug)
 - 1.82 Business Process Execution Language / BPEL script (Memory leak / Heisenbug)
 - 1.81 ML / M language (Race condition / Heisenbug)
-- 1.79 SiMPLE / Simple Yet Powerful Scripting Language (Heisenbug / Heisenbug)
 - 1.79 FLOW-MATIC / FLOW (Race condition / Heisenbug)
 - 1.78 CoffeeScript / COFFEE (Memory leak / Heisenbug)
 - 1.76 Simulink / Simul (Null pointer exception / Heisenbug)
+- 1.76 Cg / C* (Heisenbug / Heisenbug)
 - 1.76 BASIC A+ / IBM Advanced BASIC (Heisenbug / Heisenbug)
 - 1.75 PLEXIL / PLEX (Heisenbug / Heisenbug)
 - 1.75 Dylan / Apple Dylan (Race condition / Heisenbug)
+- 1.75 Amiga E / E (Heisenbug / Heisenbug)
 - 1.74 Work Flow Language / FLOW (Heisenbug / Heisenbug)
 - 1.74 Classic Visual Basic / Visual Basic 6 (Memory leak / Heisenbug)
-- 1.72 URBI / urbiscript (Heisenbug / Heisenbug)
 - 1.72 Short Code / ENIAC Short Code (Memory leak / Heisenbug)
 - 1.72 HP-GL / Graphics Programming Language (Heisenbug / Heisenbug)
 - 1.72 Atari Microsoft BASIC / Atari BASIC (Heisenbug / Heisenbug)
 - 1.71 Zebra / ZPL (Heisenbug / Heisenbug)
-- 1.71 SiMPLE / Simple Object Language (Heisenbug / Heisenbug)
 - 1.71 Graphics Programming Language / Grap (Heisenbug / Heisenbug)
 - 1.71 FL / Formula language (Heisenbug / Heisenbug)
 - 1.70 Variable Assembly Language / BAL (Heisenbug / Heisenbug)
 - 1.70 BASIC A+ / IBM BASIC (Heisenbug / Heisenbug)
-- 1.69 GNU epsilon / EPSILON (Heisenbug / Heisenbug)
+- 1.69 Managed Extensions for C++ / C* (Memory leak / Heisenbug)
 - 1.69 ARB assembly language / Regional Assembly Language (Heisenbug / Heisenbug)
 - 1.68 Business Application Language / AL (Heisenbug / Heisenbug)
 - 1.67 Level I BASIC / BASIC-I (Heisenbug / Heisenbug)
 - 1.67 IBM Advanced BASIC / IBM BASIC (Heisenbug / Heisenbug)
 - 1.66 Polymorphic Programming Language / PPL (Heisenbug / Heisenbug)
-- 1.66 GNU E / GNU epsilon (Heisenbug / Heisenbug)
+- 1.66 GNU epsilon / GNU E (Memory leak / Heisenbug)
 - 1.65 Not Quite C / Not eXactly C (Heisenbug / Heisenbug)
 - 1.64 assembly language / assembler (Null pointer exception / Null pointer exception)
 - 1.64 Intermediate Programming Language / CPL (Heisenbug / Heisenbug)
 - 1.63 webMethods Flow / FLOW (Heisenbug / Heisenbug)
 - 1.63 Language H / H🌍 (Heisenbug / Heisenbug)
-- 1.63 A# / A♯ (Heisenbug / Heisenbug)
 - 1.62 LISP 2 / L2 (Race condition / Heisenbug)
 - 1.62 FP84 / FP (Heisenbug / Heisenbug)
-- 1.62 Cadence SKILL / SKILL (Heisenbug / Heisenbug)
 - 1.62 .QL / Overpass QL (Heisenbug / Heisenbug)
 - 1.60 Scala / Scalable Application Language (Null pointer exception / Heisenbug)
 - 1.59 Simple Object Language / SIMPL (Heisenbug / Heisenbug)
 - 1.58 RAPID / Raptor (Heisenbug / Heisenbug)
 - 1.58 ALGO / ALGOL 58 (Heisenbug / Heisenbug)
 - 1.57 Tiny BASIC / Tiny (Heisenbug / Heisenbug)
-- 1.55 SUBLEQ / SubL (Heisenbug / Heisenbug)
+- 1.55 SubL / SUBLEQ (Race condition / Heisenbug)
+- 1.55 GNU E / E (Heisenbug / Heisenbug)
 - 1.54 kobo programming language / Open Programming Language (Race condition / Heisenbug)
 - 1.53 Lisp / Le Lisp (Null pointer exception / Heisenbug) *
 - 1.53 BPEL script / bs (Heisenbug / Heisenbug)
@@ -116,8 +95,11 @@
 - 1.46 Spice Lisp / Spice (Heisenbug / Heisenbug)
 - 1.46 Racket / PL/Scheme (Null pointer exception / Heisenbug)
 - 1.46 Common Lisp / GNU Common Lisp (Null pointer exception / Race condition)
+- 1.45 MC# / C* (Heisenbug / Heisenbug)
 - 1.44 flow chart language / FLOW (Heisenbug / Heisenbug)
+- 1.44 Visual T# / T (Heisenbug / Heisenbug)
 - 1.44 PS 440 / P4 (Heisenbug / Heisenbug)
+- 1.44 Dataparallel C / C* (Heisenbug / Heisenbug)
 - 1.44 CAL Actor Language / Actor (Heisenbug / Heisenbug)
 - 1.44 BAL / Advanced Business Application Language (Heisenbug / Heisenbug)
 - 1.43 ALGO / ALGOL N (Heisenbug / Heisenbug)
@@ -126,21 +108,20 @@
 - 1.42 BASIC A+ / BASIC-PLUS (Heisenbug / Heisenbug)
 - 1.41 Printer Command Language / PRINT (Heisenbug / Heisenbug)
 - 1.40 Intermediate Programming Language / Information Processing Language (Heisenbug / Heisenbug)
-- 1.39 ESC/POS / Epson Standard Code for Printers (Memory leak / Race condition)
 - 1.39 ASIC / Open Programming Language (Memory leak / Heisenbug)
 - 1.39 APL / dzaima APL (Race condition / Heisenbug) *
-- 1.38 Orca / ORCA/Modula-2 (Memory leak / Heisenbug)
+- 1.38 Orca / ORCA/Modula-2 (Null pointer exception / Heisenbug)
 - 1.38 Graphics Programming Language / PPL (Heisenbug / Heisenbug)
 - 1.37 kobo programming language / Eltron Programming Language (Race condition / Heisenbug)
 - 1.36 ISETL / ISETLW (Heisenbug / Heisenbug)
+- 1.36 C++/CLI / C* (Memory leak / Heisenbug)
 - 1.36 AmiBlitz / Blitz BASIC (Heisenbug / Heisenbug)
-- 1.35 bs / Script (Heisenbug / Heisenbug)
-- 1.35 SiMPLE / SIMPL (Heisenbug / Heisenbug)
+- 1.35 Script / bs (Memory leak / Heisenbug)
 - 1.35 Bourne shell / bs (Null pointer exception / Heisenbug)
 - 1.35 ABAP / Business Application Language (Null pointer exception / Heisenbug)
+- 1.34 SP/k / K (Heisenbug / Heisenbug)
 - 1.34 Optimization Programming Language / SAC programming language (Heisenbug / Heisenbug)
 - 1.34 ALGOL / ALGOL 58 (Race condition / Heisenbug)
-- 1.33 FL / ZhPy (Heisenbug / Heisenbug)
 - 1.33 BAL / Business Application Language (Heisenbug / Heisenbug)
 - 1.33 ALGOL 68 / ALGO (Race condition / Heisenbug)
 - 1.32 Turbo-BASIC XL / Turbo Basic (Heisenbug / Heisenbug)
@@ -161,8 +142,9 @@
 - 1.29 Mathematica / Wolfram Language (Null pointer exception / Memory leak)
 - 1.29 FOCAL / FOCAL-69 (Heisenbug / Heisenbug)
 - 1.29 C shell / Hamilton C shell (Null pointer exception / Heisenbug)
+- 1.28 Split-C / C* (Heisenbug / Heisenbug)
 - 1.28 Pic Micro Pascal / PIC (Heisenbug / Heisenbug)
-- 1.28 Arduino / Arduino programming language (Memory leak / Heisenbug)
+- 1.28 Concurrent C / C* (Heisenbug / Heisenbug)
 - 1.28 Address programming language / AL (Heisenbug / Heisenbug)
 - 1.28 ATLAS Transformation Language / Abbreviated Test Language for All Systems (Heisenbug / Heisenbug)
 - 1.27 Optimization Programming Language / CPL (Heisenbug / Heisenbug)
@@ -200,6 +182,7 @@
 - 1.22 Stan / Standard ML of New Jersey (Memory leak / Heisenbug)
 - 1.22 Realtime Programming Language / PPL (Heisenbug / Heisenbug)
 - 1.22 IBM System/36 BASIC / IBM BASIC (Heisenbug / Heisenbug)
+- 1.22 B / FLOW-MATIC (Memory leak / Race condition)
 - 1.21 Turbo Basic / PowerBASIC (Heisenbug / Heisenbug)
 - 1.21 Standard ML / Standard ML of New Jersey (Null pointer exception / Heisenbug)
 - 1.21 R / Accent R (Null pointer exception / Heisenbug)
@@ -227,6 +210,7 @@
 - 1.19 HC-BASIC / BBC BASIC (Heisenbug / Heisenbug)
 - 1.19 Embedded C / eC (Null pointer exception / Heisenbug)
 - 1.19 Easy Programming Language / Kid’s Programming Language (Heisenbug / Heisenbug)
+- 1.19 DataFlex / Visual DataFlex (Race condition / Heisenbug)
 - 1.19 BASIC A+ / NS Basic (Heisenbug / Heisenbug)
 - 1.19 BASIC A+ / Basic Sound Extension (Heisenbug / Heisenbug)
 - 1.18 Prolog / GNU Prolog (Memory leak / Memory leak) *
@@ -244,17 +228,19 @@
 - 1.17 Loglan 88 / Loglan (Heisenbug / Heisenbug)
 - 1.17 Loglan 82 / Loglan (Heisenbug / Heisenbug)
 - 1.17 ALGO / ALGOL W (Heisenbug / Heisenbug)
+- 1.16 THINK C / C* (Heisenbug / Heisenbug)
 - 1.16 SPARQL / SPARQL 1.1 Query Language (Null pointer exception / Heisenbug)
 - 1.16 S-PLUS / Plus (Race condition / Heisenbug)
 - 1.16 Plus / A+ (Heisenbug / Heisenbug)
 - 1.16 LOOPS / Object Lisp (Memory leak / Heisenbug)
 - 1.16 BASIC A+ / Data General Business Basic (Heisenbug / Heisenbug)
 - 1.16 BASIC A+ / Commodore BASIC (Heisenbug / Heisenbug)
+- 1.16 April APL / APL (Memory leak / Race condition) *
 - 1.16 Ada / Ada 83 (Memory leak / Heisenbug)
 - 1.16 Ada / Ada 2005 (Memory leak / Heisenbug)
 - 1.16 AWK / GNU Awk (Null pointer exception / Heisenbug)
-- 1.16 APL / April APL (Race condition / Heisenbug) *
 - 1.16 ALGOL 68S / ALGOL 68RS (Heisenbug / Heisenbug)
+- 1.15 S / S-algol (Null pointer exception / Heisenbug)
 - 1.15 PS-algol / S-algol (Heisenbug / Heisenbug)
 - 1.15 Microsoft BASIC / QuickBASIC (Null pointer exception / Memory leak)
 - 1.15 Extended Syntax of Sinclair BASIC / Sinclair BASIC (Heisenbug / Heisenbug)
@@ -276,13 +262,14 @@
 - 1.14 EP-BASIC / Commodore BASIC (Heisenbug / Heisenbug)
 - 1.14 Curl / CurlyWas (Race condition / Heisenbug)
 - 1.14 C / Not Quite C (Off-by-one / Heisenbug) *
-- 1.14 C / Microsoft C (Off-by-one / Heisenbug) *
+- 1.14 C / Microsoft C (Off-by-one / Race condition) *
 - 1.14 BASIC A+ / Level I BASIC (Heisenbug / Heisenbug)
 - 1.14 BASIC A+ / Disk Extended Color BASIC (Heisenbug / Heisenbug)
 - 1.14 ALGO / ALCOR (Heisenbug / Heisenbug)
 - 1.13 assembler / PLASMA (Null pointer exception / Heisenbug)
 - 1.13 XML / o:XML (Memory leak / Heisenbug)
 - 1.13 TI-BASIC / TI-BASIC 83 (Memory leak / Heisenbug)
+- 1.13 S / S/SL (Null pointer exception / Heisenbug)
 - 1.13 RPG / IBM RPG III (Race condition / Heisenbug)
 - 1.13 Gforth / Forth (Memory leak / Race condition) *
 - 1.13 Basic4GL / BASIC-G (Heisenbug / Heisenbug)
@@ -311,7 +298,6 @@
 - 1.11 BASIC / IBM System/36 BASIC (Null pointer exception / Heisenbug)
 - 1.11 Amiga Basic / SAM BASIC (Heisenbug / Heisenbug)
 - 1.11 ALGOL 68 / ALGOL 68R (Race condition / Heisenbug)
-- 1.10 SPARQL / SPARQL 1.1 (Null pointer exception / Heisenbug)
 - 1.10 Pascal / Microsoft Pascal (Null pointer exception / Heisenbug)
 - 1.10 PAL / PAL-11R (Heisenbug / Heisenbug)
 - 1.10 Optimization Programming Language / PPL (Heisenbug / Heisenbug)
@@ -328,13 +314,12 @@
 - 1.09 assembly language / PLASMA (Null pointer exception / Heisenbug)
 - 1.09 assembler / High Level Assembly (Null pointer exception / Heisenbug)
 - 1.09 R / Programming with Big Data in R (Null pointer exception / Heisenbug)
-- 1.09 ProSet / PROSE (Heisenbug / Heisenbug)
+- 1.09 ProSet / PROSE (Memory leak / Heisenbug)
 - 1.09 Lisp / Object Lisp (Null pointer exception / Heisenbug) *
 - 1.09 Lisp / Game Oriented Assembly Lisp (Null pointer exception / Heisenbug) *
 - 1.09 KiriKiri / KiriKiri Z (Heisenbug / Heisenbug)
 - 1.09 Constraint Handling Rules / CHIP (Race condition / Heisenbug)
 - 1.09 C# / MC# (Off-by-one / Heisenbug)
-- 1.09 BASIC Programming / BASIC A+ (Null pointer exception / Heisenbug)
 - 1.09 BASIC A+ / HP Time-Shared BASIC (Heisenbug / Heisenbug)
 - 1.09 BASIC A+ / Color BASIC (Heisenbug / Heisenbug)
 - 1.09 BASIC A+ / BBC BASIC (Heisenbug / Heisenbug)
@@ -377,6 +362,7 @@
 - 1.07 ALGO / Algoid (Heisenbug / Heisenbug)
 - 1.06 assembly language / OMNIBAC Symbolic Assembler (Null pointer exception / Heisenbug)
 - 1.06 Turing / Turing+ (Memory leak / Heisenbug)
+- 1.06 S / S-PLUS (Null pointer exception / Race condition)
 - 1.06 Robotc / RCML (Race condition / Heisenbug)
 - 1.06 Pascal / Turbo Pascal OOP (Null pointer exception / Heisenbug)
 - 1.06 Pascal / Turbo Pascal (Null pointer exception / Memory leak)
@@ -389,6 +375,7 @@
 - 1.06 Dylan / Dylan.NET (Race condition / Heisenbug)
 - 1.06 Color BASIC / Disk Extended Color BASIC (Heisenbug / Heisenbug)
 - 1.06 Classic Visual Basic / Visual Basic types (Memory leak / Heisenbug)
+- 1.06 Checked C / C* (Heisenbug / Heisenbug)
 - 1.06 C# / Polyphonic C# (Off-by-one / Heisenbug)
 - 1.06 C / C with Classes (Off-by-one / Heisenbug) *
 - 1.06 BASIC A+ / Mobile BASIC (Heisenbug / Heisenbug)
@@ -441,6 +428,7 @@
 - 1.04 GNU Common Lisp / CMU Common Lisp (Race condition / Heisenbug)
 - 1.04 Fortran / DAP FORTRAN (Null pointer exception / Heisenbug) *
 - 1.04 Fenix Project / FP (Heisenbug / Heisenbug)
+- 1.04 F / BASIC-F (Null pointer exception / Heisenbug)
 - 1.04 Easy Programming Language / CPL (Heisenbug / Heisenbug)
 - 1.04 Delphi / Delphi Prism (Null pointer exception / Memory leak)
 - 1.04 Common Lisp Music / Macintosh Common Lisp (Heisenbug / Heisenbug)
@@ -551,7 +539,6 @@
 - 1.02 C++ / Turbo C++ (Off-by-one / Memory leak) *
 - 1.02 C / Turbo C++ (Off-by-one / Memory leak) *
 - 1.02 BASIC-F / IBM BASIC (Heisenbug / Heisenbug)
-- 1.02 BASIC Programming / AMOS (Null pointer exception / Race condition)
 - 1.02 BASIC A+ / Vilnius BASIC (Heisenbug / Heisenbug)
 - 1.02 BASIC A+ / Minimal BASIC (Heisenbug / Heisenbug)
 - 1.02 BASIC / True BASIC (Null pointer exception / Heisenbug)
@@ -574,6 +561,7 @@
 - 1.02 BASIC / Atari BASIC (Null pointer exception / Heisenbug)
 - 1.02 BASIC / Applesoft BASIC (Null pointer exception / Heisenbug)
 - 1.02 BASIC / Acorn System BASIC (Null pointer exception / Heisenbug)
+- 1.02 B / Little b (Memory leak / Heisenbug)
 - 1.02 Alice / ML (Race condition / Race condition)
 - 1.02 ALGOL 68S / ALGOL 68R (Heisenbug / Heisenbug)
 - 1.02 ALGOL / S-algol (Race condition / Heisenbug)
@@ -602,6 +590,8 @@
 - 1.01 Lisp / LispWorks (Null pointer exception / Memory leak) *
 - 1.01 Lisp / LFE (Null pointer exception / Heisenbug) *
 - 1.01 Lisp / Emacs Lisp (Null pointer exception / Memory leak) *
+- 1.01 Lazy K / K (Heisenbug / Heisenbug)
+- 1.01 Joe-E / E (Heisenbug / Heisenbug)
 - 1.01 JavaScript / asm.js (Off-by-one / Memory leak) *
 - 1.01 JavaScript / Processing.js (Off-by-one / Memory leak) *
 - 1.01 IBM System/36 BASIC / IBM Disk BASIC (Heisenbug / Heisenbug)
@@ -610,6 +600,7 @@
 - 1.01 Fortran / High Performance Fortran (Null pointer exception / Heisenbug) *
 - 1.01 Erlang / LFE (Memory leak / Heisenbug) *
 - 1.01 Embedded Visual Basic / Visual Basic types (Heisenbug / Heisenbug)
+- 1.01 EXAPT / Automatically Programmed Tool (Heisenbug / Heisenbug)
 - 1.01 Datalog / linear Datalog (Memory leak / Heisenbug)
 - 1.01 Datalog / frontier-guarded Datalog (Memory leak / Heisenbug)
 - 1.01 Clojure / ClojureScript (Null pointer exception / Memory leak)
@@ -632,7 +623,6 @@
 - 1.01 BASIC / Disk Extended Color BASIC (Null pointer exception / Heisenbug)
 - 1.01 BASIC / BASIC09 (Null pointer exception / Heisenbug)
 - 1.01 BANCStar programming language / Eltron Programming Language (Heisenbug / Heisenbug)
-- 1.01 Automatically Programmed Tool / EXAPT (Memory leak / Heisenbug)
 - 1.01 Atari Microsoft BASIC / BASIC A+ (Heisenbug / Heisenbug)
 - 1.01 Ada / SPARK (Memory leak / Race condition)
 - 1.01 ALGOL N / ALGOL W (Heisenbug / Heisenbug)
@@ -651,7 +641,7 @@
 - 1.00 SPARK / Ada 2022 (Race condition / Heisenbug)
 - 1.00 SPARK / Ada 2005 (Race condition / Heisenbug)
 - 1.00 SMETANA / Tiny (Heisenbug / Heisenbug)
-- 1.00 Ruby / RGSS (Off-by-one / Heisenbug)
+- 1.00 Ruby / RGSS (Off-by-one / Memory leak)
 - 1.00 Python / PL/Python (Off-by-one / Memory leak) *
 - 1.00 Prolog / λProlog (Memory leak / Race condition) *
 - 1.00 Prolog / Concurrent Prolog (Memory leak / Heisenbug) *
@@ -664,6 +654,7 @@
 - 1.00 Lisp / MAGMA-Lisp (Null pointer exception / Heisenbug) *
 - 1.00 JavaScript / Jsish (Off-by-one / Heisenbug) *
 - 1.00 JavaScript / JavaScript for Automation (Off-by-one / Heisenbug) *
+- 1.00 Interactive C / C* (Heisenbug / Heisenbug)
 - 1.00 Incr Tcl / Tcl (Memory leak / Memory leak)
 - 1.00 IBM BASIC / MSX BASIC (Heisenbug / Heisenbug)
 - 1.00 Fortran / Ratfor (Null pointer exception / Heisenbug) *

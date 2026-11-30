@@ -1,9 +1,53 @@
 {
  "cid": "serialization-format",
  "prompt": "Name a data serialization format",
- "pairs": 21,
+ "pairs": 34,
  "suspects": [],
  "dups": [
+  {
+   "score": 1.45,
+   "a": "XDR",
+   "b": "Common Data Representation",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "TSV",
+   "b": "Delimiter-separated values",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "CSV",
+   "b": "Delimiter-separated values",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "JSON",
+   "b": "JSON-LD",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
   {
    "score": 1.01,
    "a": "JSON",
@@ -12,6 +56,17 @@
    "tiers": [
     "Off-by-one",
     "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "XML",
+   "b": "Efficient XML Interchange",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
    ],
    "vetted": "different"
   },

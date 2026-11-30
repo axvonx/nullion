@@ -2,7 +2,8 @@
  "wiki": [
   "Category:Shading",
   "Category:Texture mapping",
-  "Category:Global illumination algorithms"
+  "Category:Global illumination algorithms",
+  "Category:3D rendering"
  ],
  "main": {
   "Shading": [
@@ -17,16 +18,27 @@
  },
  "covers": {
   "per-vertex and per-pixel shading models": [
+   "Category:3D rendering",
    "Category:Shading"
   ],
   "analytic reflectance models": [
    "Category:Shading"
   ],
+  "stylised and physically based models": [
+   "Category:3D rendering",
+   "Category:Shading"
+  ],
   "surface detail and shadowing": [
+   "Category:Shading",
    "Category:Texture mapping"
   ],
   "light transport and environment lighting": [
    "Category:Global illumination algorithms"
+  ],
+  "pipeline and visibility schemes for shading": [
+   "Category:3D rendering",
+   "Category:Global illumination algorithms",
+   "Category:Shading"
   ]
  }
 }

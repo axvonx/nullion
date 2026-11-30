@@ -1,0 +1,63 @@
+[
+ {
+  "name": "Color bleeding",
+  "a": {
+   "name": "Color bleeding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Color bleeding (computer graphics) (Wikipedia Category:3D rendering (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Irregular z-buffer",
+  "a": null,
+  "b": {
+   "name": "Irregular z-buffer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Irregular z-buffer (Wikipedia Category:3D rendering (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bidirectional reflectance distribution function",
+  "a": null,
+  "b": {
+   "name": "Bidirectional reflectance distribution function",
+   "aliases": [
+    "BRDF"
+   ],
+   "judge": "leak",
+   "evidence": "Bidirectional reflectance distribution function (Wikipedia Category:3D rendering (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bidirectional scattering distribution function",
+  "a": null,
+  "b": {
+   "name": "Bidirectional scattering distribution function",
+   "aliases": [
+    "BSDF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bidirectional scattering distribution function (Wikipedia Category:3D rendering (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bidirectional texture function",
+  "a": null,
+  "b": {
+   "name": "Bidirectional texture function",
+   "aliases": [
+    "BTF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bidirectional texture function (Wikipedia Category:3D rendering (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

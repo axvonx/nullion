@@ -1,7 +1,27 @@
+## source: torvalds/linux/kernel/locking (file names)
+Makefile
+irqflag-debug
+lock_events
+lock_events_list
+lockdep
+lockdep_internals
+lockdep_proc
+lockdep_states
+locktorture
+mcs_spinlock
+mutex-debug
+qspinlock_paravirt
+qspinlock_stat
+rtmutex_api
+rtmutex_common
+rwbase_rt
+spinlock_debug
+spinlock_rt
+test-ww_mutex
+ww_rt_mutex
 ## source: Wikipedia Category:Concurrency control (article titles)
 ACID
 Advanced Synchronization Facility
-Array Based Queuing Locks
 Asynchronous I/O
 Atomic commit
 Atomic semantics
@@ -43,7 +63,6 @@ Double-checked locking
 Durability (database systems)
 E-LOTOS
 Ease (programming language)
-Eisenberg & McGuire algorithm
 Encina (software)
 Error account
 FASTER (software)
@@ -67,26 +86,20 @@ Intent log
 Isolation (database systems)
 Kaby Lake
 Kernel Transaction Manager
-Lamport's distributed mutual exclusion algorithm
 Language of Temporal Ordering Specification
 Lease (computer science)
 Linearizability
 Load-link/store-conditional
 Lock (computer science)
 Lock convoy
-Locks with ordered sharing
 Long-lived transaction
 Long-running transaction
-Maekawa's algorithm
 Memory semantics (computing)
 Microsoft Distributed Transaction Coordinator
 Microsoft Transaction Server
-Monitor (synchronization)
 Multi-model database
-Multiple granularity locking
 Multiversion concurrency control
 Mutual exclusion
-Naimi–Trehel algorithm
 Nested transaction
 Non-blocking algorithm
 Non-lock concurrency control
@@ -99,16 +112,12 @@ Overlapped I/O
 POWER8
 POWER9
 Path expression
-Priority ceiling protocol
-Priority inheritance
 Priority inversion
 Pseudoconversational transaction
 Purchase-to-pay
 Quorum (distributed computing)
-Raymond's algorithm
 Read–modify–write
 Read–write conflict
-Record locking
 Redo log
 Regular semantics
 Rock (processor)
@@ -117,7 +126,6 @@ Room synchronization
 Safe semantics
 Same-day affirmation
 Savepoint
-Semaphore (programming)
 Serializing tokens
 Skylake (microarchitecture)
 Snapshot isolation
@@ -126,12 +134,10 @@ Speculative multithreading
 Squatting attack
 Straight-through processing
 Stride scheduling
-Szymański's algorithm
 TATP Benchmark
 Tandem Computers
 Teleprocessing monitor
 Temporal database
-Test and test-and-set
 Test-and-set
 The Groundwork
 Thomas write rule
@@ -203,7 +209,6 @@ Concurrency control
 Concurrency pattern
 Concurrent user
 Creational pattern
-Critical sections
 Data access object
 Data transfer object
 Database management system
@@ -266,7 +271,6 @@ Mock object
 Model–view–controller
 Model–view–presenter
 Model–view–viewmodel
-Monitor (synchronization)
 Multiprocessor
 Multitier architecture
 Mutual exclusion
@@ -284,8 +288,6 @@ PHP
 POSIX Threads
 Portland Pattern Repository
 Power cycling
-Priority ceiling protocol
-Priority inheritance
 Priority inversion
 Proactor pattern
 Prototype pattern
@@ -295,7 +297,6 @@ Python (programming language)
 Race condition
 Ralph Johnson (computer scientist)
 Reactor pattern
-Read/write lock pattern
 Real-time operating system
 Resource contention
 Robert C. Martin
@@ -304,7 +305,6 @@ Run time (program lifecycle phase)
 Rust (programming language)
 Scheduled-task pattern
 Scheduler pattern
-Semaphore (programming)
 Serializing tokens
 Servant (design pattern)
 Service locator pattern

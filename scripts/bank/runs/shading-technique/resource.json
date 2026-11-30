@@ -13,16 +13,16 @@
   "report"
  ],
  "times": {
-  "baseline": 0.023495912551879883,
-  "scope": 15.013566017150879,
-  "memory": 34.491145849227905,
-  "sources": 0.3964657783508301,
-  "pipeline": 26.008776903152466,
-  "promote": 0.5085368156433105,
-  "names": 12.316299676895142,
-  "recall": 0.0028688907623291016,
-  "precision": 11.672347068786621,
-  "report": 0.003879070281982422
+  "baseline": 0.03341412544250488,
+  "scope": 0.0025408267974853516,
+  "memory": 54.982511043548584,
+  "sources": 0.05680084228515625,
+  "pipeline": 26.3987557888031,
+  "promote": 0.522791862487793,
+  "names": 10.062059879302979,
+  "recall": 0.006253719329833984,
+  "precision": 5.907571077346802,
+  "report": 0.005446195602416992
  },
  "before": [
   "flat shading",
@@ -50,6 +50,8 @@
   "Halftone shading",
   "Path tracing",
   "Stipple shading",
+  "Phong reflection model",
+  "Shadow volume",
   "visibility buffer",
   "spherical harmonic lighting",
   "Minnaert shading",
@@ -105,70 +107,7 @@
   "Parallax occlusion mapping",
   "Screen-space reflections",
   "Reflective shadow maps",
-  "Lommel-Seeliger"
- ],
- "mark": {
-  "source-audit.log": 3202,
-  "search-names.log": 1599,
-  "aliases.log": 271,
-  "discover.log": 1494
- },
- "started": "2026-11-30T08:43:32+00:00",
- "pipeline": 1,
- "commit": "4ac4f77+dirty",
- "scope": "drafted (anchored; the owner may veto)",
- "recall_before": {
-  "hit": 42,
-  "of": 49,
-  "misses": [
-   "Ward model",
-   "non-photorealistic rendering",
-   "cascaded shadow maps",
-   "shadow volumes",
-   "variance shadow maps",
-   "percentage-closer filtering",
-   "Metropolis light transport"
-  ],
-  "probe": "memory"
- },
- "plan_was": "none (built before plans)",
- "main_written": [
-  "Shading",
-  "Global illumination algorithms",
-  "Texture mapping"
- ],
- "sources": {
-  "added": [
-   "Category:Global illumination algorithms",
-   "Category:Shading",
-   "Category:Texture mapping"
-  ],
-  "notes": [],
-  "yield": {
-   "Category:Shading": 33,
-   "Category:Texture mapping": 12,
-   "Category:Global illumination algorithms": 16
-  },
-  "rejected": [
-   "wiki Category:Computer graphics lighting (no such category in the local index)",
-   "wiki Category:Computer graphics lighting (no such category in the local index)",
-   "wiki Category:Non-photorealistic rendering (no such category in the local index)",
-   "wiki Category:Computer graphics lighting (no such category in the local index)",
-   "wiki Category:Computer graphics algorithms (shared 9)",
-   "wiki Category:Ray tracing (graphics) (shared 2)",
-   "wiki Category:Rendering (computer graphics) (no such category in the local index)"
-  ],
-  "gaps": 7,
-  "subkind_gaps": [
-   "stylised and physically based models",
-   "pipeline and visibility schemes for shading"
-  ]
- },
- "pipeline_reset": true,
- "added": [
-  "Phong reflection model",
   "Per-pixel lighting",
-  "Shadow volume",
   "Global illumination",
   "Ray-traced ambient occlusion",
   "Polynomial texture mapping",
@@ -178,29 +117,91 @@
   "Cone tracing",
   "Distributed ray tracing",
   "Metropolis light transport",
-  "Volumetric path tracing"
+  "Volumetric path tracing",
+  "Lommel-Seeliger"
+ ],
+ "mark": {
+  "compare.log": 193,
+  "precision.log": 1935,
+  "source-audit.log": 3202,
+  "merge.log": 1273,
+  "search-names.log": 1599,
+  "aliases.log": 2004,
+  "filter.log": 3235,
+  "recall.log": 1600,
+  "promote.log": 49,
+  "search.log": 449,
+  "samename.log": 594,
+  "discover.log": 1494,
+  "harvest.log": 324
+ },
+ "started": "2026-11-30T18:25:33+00:00",
+ "pipeline": 1,
+ "commit": "10859a3+dirty",
+ "scope": "existing",
+ "recall_before": {
+  "hit": 51,
+  "of": 60,
+  "misses": [
+   "Cascaded shadow maps",
+   "Variance shadow maps",
+   "Exponential shadow maps",
+   "Percentage-closer soft shadows",
+   "Light tracing",
+   "Monte Carlo ray tracing",
+   "Horizon-based ambient occlusion",
+   "Bidirectional path tracing",
+   "Irradiance caching"
+  ],
+  "probe": "memory"
+ },
+ "plan_was": "existing",
+ "sources": {
+  "added": [
+   "Category:3D rendering"
+  ],
+  "notes": [
+   "hand-added plan sources not harvested before: Category:3D rendering"
+  ],
+  "yield": {
+   "Category:Shading": 25,
+   "Category:3D rendering": 57,
+   "Category:Texture mapping": 10,
+   "Category:Global illumination algorithms": 6
+  },
+  "rejected": [],
+  "gaps": 9,
+  "subkind_gaps": []
+ },
+ "pipeline_reset": true,
+ "added": [
+  "Volumetric lighting",
+  "Color bleeding",
+  "Irregular z-buffer"
  ],
  "recall_after": {
-  "hit": 44,
-  "of": 49,
+  "hit": 51,
+  "of": 60,
   "misses": [
-   "Ward model",
-   "non-photorealistic rendering",
-   "cascaded shadow maps",
-   "variance shadow maps",
-   "percentage-closer filtering"
+   "Cascaded shadow maps",
+   "Variance shadow maps",
+   "Exponential shadow maps",
+   "Percentage-closer soft shadows",
+   "Light tracing",
+   "Monte Carlo ray tracing",
+   "Horizon-based ambient occlusion",
+   "Bidirectional path tracing",
+   "Irradiance caching"
   ]
  },
  "precision": {
-  "members": 9,
-  "of": 10,
-  "flagged": [
-   "Global illumination (Umbrella name for a class of light-transport methods (the Wikipedia category title), not a specific technique.)"
-  ],
-  "tier_off": [
-   "Shadow volume"
-  ]
+  "members": 3,
+  "of": 3,
+  "first": "3/3",
+  "inboxed": [],
+  "flagged": [],
+  "tier_off": []
  },
- "summary": "81 -> 94 answers; recall 42->44/49; precision 9/10; 6 calls, 22k in / 23k out; 100s; NO SOURCE for sub-kinds: stylised and physically based models, pipeline and visibility schemes for shading",
- "finished": "2026-11-30T16:24:35+00:00"
+ "summary": "94 -> 97 answers; recall 51->51/60; precision 3/3; 7 calls, 27k in / 24k out; 98s",
+ "finished": "2026-11-30T18:28:33+00:00"
 }

@@ -52,7 +52,6 @@
  "XSL attack": "XSL attack algebraic cryptanalysis",
  "Turingery": "Turingery Bletchley Park cryptanalysis",
  "Davies attack": "Davies attack DES cryptanalysis",
- "gardening (cryptanalysis)": "gardening cryptanalysis Bletchley Park",
  "MDS attack": "MDS attack cryptanalysis",
  "TAA attack": "TAA TSX Asynchronous Abort side-channel attack",
  "BHI attack": "Branch History Injection Spectre attack",
@@ -100,5 +99,6 @@
  "Electromagnetic analysis": "electromagnetic analysis side-channel attack",
  "Pohlig-Hellman attack": "Pohlig-Hellman attack discrete logarithm",
  "Hertzbleed": "Hertzbleed frequency side-channel attack",
- "Bar mitzvah attack": "Bar mitzvah attack RC4 TLS"
+ "Bar mitzvah attack": "Bar mitzvah attack RC4 TLS",
+ "gardening": "gardening cryptanalysis Bletchley Park"
 }

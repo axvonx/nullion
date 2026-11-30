@@ -1,20 +1,9 @@
 {
  "cid": "bug",
  "prompt": "Name a type of bug",
- "pairs": 140,
+ "pairs": 143,
  "suspects": [],
  "dups": [
-  {
-   "score": 1.6,
-   "a": "Out-of-bounds array index",
-   "b": "Out-of-bounds access",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ],
-   "vetted": "same"
-  },
   {
    "score": 1.33,
    "a": "stack overflow",
@@ -24,7 +13,7 @@
     "Null pointer exception",
     "Null pointer exception"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.19,
@@ -34,6 +23,17 @@
    "tiers": [
     "Null pointer exception",
     "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.12,
+   "a": "Y2K",
+   "b": "Leap year problem",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Null pointer exception"
    ],
    "vetted": "different"
   },
@@ -94,7 +94,7 @@
   },
   {
    "score": 1.03,
-   "a": "Out-of-bounds access",
+   "a": "Out-of-bounds array index",
    "b": "Out-of-bounds read",
    "auto": true,
    "tiers": [
@@ -183,17 +183,6 @@
   {
    "score": 1.0,
    "a": "Out-of-bounds array index",
-   "b": "Out-of-bounds write",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Memory leak"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "Out-of-bounds access",
    "b": "Out-of-bounds write",
    "auto": true,
    "tiers": [

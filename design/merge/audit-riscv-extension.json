@@ -1,7 +1,7 @@
 {
  "cid": "riscv-extension",
  "prompt": "Name a RISC-V extension",
- "pairs": 123,
+ "pairs": 82,
  "suspects": [
   {
    "score": 0.09,
@@ -12,86 +12,6 @@
   }
  ],
  "dups": [
-  {
-   "score": 2.0,
-   "a": "M",
-   "b": "M extension",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 2.0,
-   "a": "H",
-   "b": "H extension",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 2.0,
-   "a": "F",
-   "b": "F extension",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 2.0,
-   "a": "D",
-   "b": "D extension",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 2.0,
-   "a": "C",
-   "b": "C extension",
-   "auto": true,
-   "tiers": [
-    "Off-by-one",
-    "Off-by-one"
-   ]
-  },
-  {
-   "score": 2.0,
-   "a": "B",
-   "b": "B extension",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 1.99,
-   "a": "V extension",
-   "b": "V",
-   "auto": false,
-   "tiers": [
-    "Works on my machine",
-    "Null pointer exception"
-   ]
-  },
-  {
-   "score": 1.99,
-   "a": "Q",
-   "b": "Q extension",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
   {
    "score": 1.65,
    "a": "B",

@@ -1,0 +1,3 @@
+--- gemini via claude:claude-haiku-5-5 call, 9s, exit 0, prompt 3781 chars, stdout 437 chars
+{"files": {"scripts/bank/mined/shading-technique/resolved-00-candidates.json": {"shading-technique": [{"name": "Color bleeding", "aliases": [], "judge": "race", "confidence": "low", "why": "Indirect light transfer effect; borderline technique."}, {"name": "Irregular z-buffer", "aliases": [], "judge": "heisenbug", "why": "Named GPU shadow and visibility method."}]}, "scripts/bank/mined/shading-technique/resolved-00-aliases.json": {}}}
+stderr: usage: 4939 in, 1670 out

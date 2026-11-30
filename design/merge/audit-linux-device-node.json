@@ -1,31 +1,9 @@
 {
  "cid": "linux-device-node",
  "prompt": "Name a Linux device node",
- "pairs": 120,
+ "pairs": 116,
  "suspects": [],
  "dups": [
-  {
-   "score": 1.56,
-   "a": "/dev/uinput",
-   "b": "/dev/input/uinput",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.44,
-   "a": "/dev/rtc0",
-   "b": "/dev/rtc",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
   {
    "score": 1.22,
    "a": "/dev/userio",

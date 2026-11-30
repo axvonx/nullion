@@ -1,24 +1,64 @@
 {
  "cid": "text-editor",
  "prompt": "Name a text editor",
- "pairs": 64,
- "suspects": [
+ "pairs": 757,
+ "suspects": [],
+ "dups": [
   {
-   "score": 0.06,
-   "line": "SPFPC",
-   "alias": "computers",
+   "score": 1.87,
+   "a": "Pluma",
+   "b": "GNOME Text Editor",
    "auto": true,
-   "vetted": "drop"
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
   },
   {
-   "score": 0.12,
-   "line": "SPFPC",
-   "alias": "computer",
+   "score": 1.77,
+   "a": "EDT",
+   "b": "EDT (Univac)",
    "auto": true,
-   "vetted": "drop"
-  }
- ],
- "dups": [
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.51,
+   "a": "ConTEXT",
+   "b": "Edinburgh Compatible Context Editor",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.5,
+   "a": "Wily",
+   "b": "vile",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.49,
+   "a": "jed",
+   "b": "DEC SED",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
   {
    "score": 1.4,
    "a": "micro",
@@ -42,6 +82,39 @@
    "vetted": "different"
   },
   {
+   "score": 1.4,
+   "a": "XEDIT",
+   "b": "Xeditor",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.36,
+   "a": "EINE",
+   "b": "ZWEI",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.31,
+   "a": "jEdit",
+   "b": "Jedit X",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.28,
    "a": "gedit",
    "b": "GNOME Text Editor",
@@ -49,6 +122,17 @@
    "tiers": [
     "Null pointer exception",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.19,
+   "a": "THE",
+   "b": "The SemWare Editor",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -64,12 +148,34 @@
    "vetted": "different"
   },
   {
+   "score": 1.18,
+   "a": "ex",
+   "b": "le",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.17,
    "a": "ee",
    "b": "ex",
    "auto": true,
    "tiers": [
     "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.13,
+   "a": "EVE",
+   "b": "E (1970s text editor)",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -119,6 +225,17 @@
    "vetted": "different"
   },
   {
+   "score": 1.06,
+   "a": "ex",
+   "b": "se",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.05,
    "a": "vim",
    "b": "vi",
@@ -126,6 +243,17 @@
    "tiers": [
     "Off-by-one",
     "Off-by-one"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "vi",
+   "b": "nvi",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -141,6 +269,28 @@
    "vetted": "different"
   },
   {
+   "score": 1.03,
+   "a": "ed",
+   "b": "ex",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "gedit",
+   "b": "Pluma",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.02,
    "a": "emacs",
    "b": "Aquamacs",
@@ -152,12 +302,89 @@
    "vetted": "different"
   },
   {
+   "score": 1.02,
+   "a": "Jedit Ω",
+   "b": "Jedit X",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Hemlock",
+   "b": "HTE",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "vim",
+   "b": "ex",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "le",
+   "b": "E (1970s text editor)",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "ex",
+   "b": "nvi",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.01,
    "a": "emacs",
    "b": "JOVE",
    "auto": true,
    "tiers": [
     "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "vim",
+   "b": "nvi",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "se",
+   "b": "DEC SED",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"

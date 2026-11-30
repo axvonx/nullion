@@ -1,7 +1,9 @@
 {
  "wiki": [
   "Category:Disk file systems",
-  "Category:Flash file systems"
+  "Category:Flash file systems",
+  "Category:Special-purpose file systems",
+  "Category:Free special-purpose file systems"
  ],
  "extract": [
   {
@@ -40,6 +42,10 @@
   ],
   "read-only and archive": [
    "refs/wikipedia-lists/Comparison_of_file_systems.links.txt"
+  ],
+  "in-memory and pseudo": [
+   "Category:Free special-purpose file systems",
+   "Category:Special-purpose file systems"
   ],
   "historic": [
    "Category:Disk file systems",

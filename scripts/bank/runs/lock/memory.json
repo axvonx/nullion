@@ -14,8 +14,7 @@
     {
      "name": "ticket lock",
      "aliases": [
-      "ticketlock",
-      "ticket spin lock"
+      "ticket spinlock"
      ],
      "depth": "npe"
     },
@@ -38,16 +37,16 @@
     {
      "name": "Anderson lock",
      "aliases": [
-      "Anderson's lock",
+      "Anderson array lock",
       "array-based queue lock"
      ],
      "depth": "deep"
     },
     {
-     "name": "qspinlock",
+     "name": "backoff lock",
      "aliases": [
-      "queued spinlock",
-      "queued spin lock"
+      "exponential backoff lock",
+      "test-and-set backoff lock"
      ],
      "depth": "deep"
     }
@@ -55,13 +54,13 @@
    "sources": [
     {
      "kind": "local",
-     "ref": "src/linux/kernel/locking",
-     "why": "Linux spin lock implementations"
+     "ref": "kernel/linux-src/kernel/locking",
+     "why": "Linux spin and queued lock implementations"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Synchronization",
-     "why": "synchronization primitives"
+     "ref": "Category:Concurrency control",
+     "why": "named lock algorithms"
     }
    ]
   },
@@ -72,15 +71,14 @@
      "name": "mutex",
      "aliases": [
       "mutual exclusion lock",
-      "mtx"
+      "mutual exclusion"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "semaphore",
      "aliases": [
-      "sem",
-      "counting and binary semaphore"
+      "sema"
      ],
      "depth": "off-by-one"
     },
@@ -88,7 +86,7 @@
      "name": "binary semaphore",
      "aliases": [
       "binary sem",
-      "mutex semaphore"
+      "bin semaphore"
      ],
      "depth": "npe"
     },
@@ -98,28 +96,26 @@
       "counting sem",
       "general semaphore"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "futex",
      "aliases": [
-      "fast userspace mutex",
-      "fast user-space mutex"
+      "fast userspace mutex"
      ],
      "depth": "mid"
     },
     {
      "name": "adaptive mutex",
      "aliases": [
-      "adaptive lock",
-      "adaptive mutual exclusion lock"
+      "adaptive lock"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "rt mutex",
      "aliases": [
-      "RT-mutex",
+      "RT mutex",
       "real-time mutex",
       "rtmutex"
      ],
@@ -129,7 +125,14 @@
      "name": "ww mutex",
      "aliases": [
       "wound-wait mutex",
-      "ww_mutex"
+      "WW mutex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fast mutex",
+     "aliases": [
+      "executive fast mutex"
      ],
      "depth": "deep"
     }
@@ -137,13 +140,18 @@
    "sources": [
     {
      "kind": "local",
-     "ref": "src/linux/kernel/locking",
-     "why": "mutex, semaphore and rtmutex implementations"
+     "ref": "kernel/linux-src/kernel/locking",
+     "why": "Linux mutex, rtmutex and semaphore code"
     },
     {
      "kind": "local",
-     "ref": "refs/wikipedia-lists/Lock_(computer_science).json",
-     "why": "Wikipedia lock list"
+     "ref": "kernel/linux-src/kernel/futex",
+     "why": "Linux futex implementation"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency control",
+     "why": "named blocking primitives"
     }
    ]
   },
@@ -160,18 +168,10 @@
      "depth": "off-by-one"
     },
     {
-     "name": "RCU",
-     "aliases": [
-      "read-copy-update",
-      "read copy update"
-     ],
-     "depth": "npe"
-    },
-    {
      "name": "SRW lock",
      "aliases": [
-      "slim reader/writer lock",
-      "slim read-write lock"
+      "slim reader-writer lock",
+      "slim RW lock"
      ],
      "depth": "mid"
     },
@@ -190,6 +190,14 @@
       "seqcount lock"
      ],
      "depth": "mid"
+    },
+    {
+     "name": "RCU",
+     "aliases": [
+      "read-copy-update",
+      "Read-Copy-Update"
+     ],
+     "depth": "npe"
     },
     {
      "name": "qrwlock",
@@ -211,13 +219,19 @@
    "sources": [
     {
      "kind": "local",
-     "ref": "src/linux/kernel/locking",
-     "why": "rwsem, qrwlock and percpu rwsem code"
+     "ref": "kernel/linux-src/kernel/locking",
+     "why": "Linux rwsem and queued rwlock code"
+    },
+    {
+     "kind": "github",
+     "ref": "facebook/folly",
+     "path": "folly/synchronization",
+     "why": "read-mostly and seqlock implementations"
     },
     {
      "kind": "wiki",
      "ref": "Category:Concurrency control",
-     "why": "concurrency control topics"
+     "why": "reader-writer schemes"
     }
    ]
   },
@@ -228,45 +242,45 @@
      "name": "Peterson lock",
      "aliases": [
       "Peterson's algorithm",
-      "Peterson's lock"
+      "Peterson mutex"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Dekker's algorithm",
      "aliases": [
       "Dekker algorithm",
-      "Dekker's lock"
+      "Dekker mutex"
      ],
      "depth": "mid"
     },
     {
      "name": "bakery lock",
      "aliases": [
-      "bakery algorithm",
-      "Lamport's bakery"
+      "Lamport's bakery algorithm",
+      "bakery algorithm"
      ],
      "depth": "mid"
     },
     {
      "name": "filter lock",
      "aliases": [
-      "filter algorithm",
-      "Peterson filter lock"
+      "Peterson filter lock",
+      "n-process Peterson lock"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "local",
-     "ref": "refs/wikipedia-lists/Lock_(computer_science).json",
-     "why": "Wikipedia lock list"
-    },
-    {
      "kind": "wiki",
      "ref": "Category:Concurrency control",
-     "why": "mutual exclusion algorithms"
+     "why": "software mutual exclusion algorithms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Lock_(computer_science).links.txt",
+     "why": "linked lock algorithm articles"
     }
    ]
   },
@@ -285,7 +299,7 @@
      "name": "CNA lock",
      "aliases": [
       "compact NUMA-aware lock",
-      "compact NUMA aware lock"
+      "CNA"
      ],
      "depth": "deep"
     },
@@ -293,7 +307,23 @@
      "name": "HMCS lock",
      "aliases": [
       "hierarchical MCS lock",
-      "hierarchical MCS"
+      "HMCS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hierarchical backoff lock",
+     "aliases": [
+      "HBO lock",
+      "hierarchical backoff"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "partitioned ticket lock",
+     "aliases": [
+      "partitioned ticket",
+      "PTL lock"
      ],
      "depth": "deep"
     },
@@ -301,29 +331,35 @@
      "name": "Hemlock",
      "aliases": [
       "Hemlock lock",
-      "Hemlock spin lock"
+      "Hemlock spinlock"
      ],
      "depth": "deep"
     },
     {
-     "name": "shuffle lock",
+     "name": "reciprocating lock",
      "aliases": [
-      "shuffling lock",
-      "shuffle-lock"
+      "reciprocating locks",
+      "Reciprocating Lock"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/locking",
+     "why": "queued and NUMA-aware spinlock variants"
+    },
+    {
      "kind": "wiki",
      "ref": "Category:Concurrency control",
-     "why": "concurrency control topics"
+     "why": "scalable lock algorithms"
     },
     {
      "kind": "local",
-     "ref": "refs/wikipedia-lists/Lock_(computer_science).json",
-     "why": "Wikipedia lock list"
+     "ref": "refs/wikipedia-lists/Lock_(computer_science).links.txt",
+     "why": "linked lock algorithm articles"
     }
    ]
   },
@@ -342,41 +378,49 @@
      "name": "table lock",
      "aliases": [
       "table-level lock",
-      "table locking"
+      "LOCK TABLE lock"
      ],
      "depth": "mid"
     },
     {
-     "name": "page lock",
+     "name": "gap lock",
      "aliases": [
-      "page-level lock",
-      "page locking"
+      "gap locks",
+      "gap-lock"
      ],
      "depth": "mid"
+    },
+    {
+     "name": "predicate lock",
+     "aliases": [
+      "predicate locks",
+      "predicate-lock"
+     ],
+     "depth": "deep"
     },
     {
      "name": "ACCESS EXCLUSIVE lock",
      "aliases": [
       "ACCESS EXCLUSIVE",
-      "access exclusive lock"
+      "AccessExclusiveLock"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "optimistic lock",
      "aliases": [
       "optimistic locking",
-      "optimistic concurrency control"
+      "optimistic concurrency lock"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "pessimistic lock",
      "aliases": [
       "pessimistic locking",
-      "pessimistic concurrency control"
+      "pessimistic concurrency lock"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "two-phase locking",
@@ -387,49 +431,25 @@
      "depth": "mid"
     },
     {
-     "name": "gap lock",
-     "aliases": [
-      "gap locking",
-      "gap-lock"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "next-key lock",
-     "aliases": [
-      "next-key locking",
-      "next key lock"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "predicate lock",
-     "aliases": [
-      "predicate locking",
-      "predicate-lock"
-     ],
-     "depth": "deep"
-    },
-    {
      "name": "latch",
      "aliases": [
       "lightweight lock",
-      "latching"
+      "short-term lock"
      ],
-     "depth": "deep"
+     "depth": "mid"
     }
    ],
    "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres/src/backend/storage/lmgr",
+     "why": "PostgreSQL lock manager and lock modes"
+    },
     {
      "kind": "github",
      "ref": "postgres/postgres",
      "path": "src/backend/storage/lmgr",
      "why": "PostgreSQL lock manager"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:Concurrency control",
-     "why": "concurrency control topics"
     }
    ]
   },
@@ -442,7 +462,7 @@
       "X lock",
       "write lock"
      ],
-     "depth": "off-by-one"
+     "depth": "npe"
     },
     {
      "name": "shared lock",
@@ -450,52 +470,35 @@
       "S lock",
       "read lock"
      ],
-     "depth": "off-by-one"
-    },
-    {
-     "name": "update lock",
-     "aliases": [
-      "U lock",
-      "update mode lock"
-     ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "intention lock",
      "aliases": [
-      "intent lock",
-      "intention mode lock"
+      "intention lock mode",
+      "intent lock"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
-     "name": "IX lock",
+     "name": "IS lock",
      "aliases": [
-      "intention exclusive lock",
-      "intent exclusive lock"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "SIX lock",
-     "aliases": [
-      "shared intention exclusive lock",
-      "SIX"
+      "intention shared lock",
+      "IS mode"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "github",
-     "ref": "postgres/postgres",
-     "path": "src/backend/storage/lmgr",
-     "why": "lock mode definitions"
+     "kind": "local",
+     "ref": "src/postgres/src/backend/storage/lmgr",
+     "why": "PostgreSQL lock mode definitions"
     },
     {
-     "kind": "local",
-     "ref": "refs/wikipedia-lists/Lock_(computer_science).json",
-     "why": "Wikipedia lock list"
+     "kind": "wiki",
+     "ref": "Category:Concurrency control",
+     "why": "database lock modes"
     }
    ]
   },
@@ -506,7 +509,7 @@
      "name": "file lock",
      "aliases": [
       "file locking",
-      "file-level lock"
+      "file-lock"
      ],
      "depth": "off-by-one"
     },
@@ -538,31 +541,23 @@
      "name": "big kernel lock",
      "aliases": [
       "BKL",
-      "big lock"
+      "Big Kernel Lock"
      ],
      "depth": "mid"
-    },
-    {
-     "name": "critical section",
-     "aliases": [
-      "critical region",
-      "CRITICAL_SECTION"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Giant",
-     "aliases": [
-      "Giant lock",
-      "Giant kernel lock"
-     ],
-     "depth": "deep"
     },
     {
      "name": "brlock",
      "aliases": [
       "big reader lock",
-      "brlocks"
+      "br lock"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lglock",
+     "aliases": [
+      "local-global lock",
+      "lg lock"
      ],
      "depth": "deep"
     },
@@ -570,7 +565,15 @@
      "name": "push lock",
      "aliases": [
       "pushlock",
-      "EX_PUSH_LOCK"
+      "executive push lock"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "executive spin lock",
+     "aliases": [
+      "executive spinlock",
+      "ExSpinLock"
      ],
      "depth": "deep"
     },
@@ -578,23 +581,26 @@
      "name": "ERESOURCE",
      "aliases": [
       "executive resource",
-      "ERESOURCE lock"
+      "Executive Resource"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "github",
-     "ref": "torvalds/linux",
-     "path": "fs",
-     "why": "Linux file locking code"
+     "kind": "local",
+     "ref": "kernel/linux-src/fs/locks.c",
+     "why": "Linux file lock implementation"
     },
     {
-     "kind": "github",
-     "ref": "freebsd/freebsd-src",
-     "path": "sys/kern",
-     "why": "FreeBSD kernel locks"
+     "kind": "local",
+     "ref": "src/xnu/osfmk/kern",
+     "why": "XNU kernel lock primitives"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency control",
+     "why": "kernel-global locking schemes"
     }
    ]
   },
@@ -605,15 +611,15 @@
      "name": "global interpreter lock",
      "aliases": [
       "GIL",
-      "global interpreter lock"
+      "Global Interpreter Lock"
      ],
      "depth": "npe"
     },
     {
-     "name": "named mutex",
+     "name": "intrinsic lock",
      "aliases": [
-      "named mutex object",
-      "named mutexes"
+      "monitor lock",
+      "intrinsic monitor"
      ],
      "depth": "mid"
     },
@@ -628,47 +634,45 @@
     {
      "name": "Redlock",
      "aliases": [
-      "RedLock",
+      "Red Lock",
       "Redis distributed lock"
      ],
      "depth": "mid"
     },
     {
-     "name": "intrinsic lock",
-     "aliases": [
-      "monitor lock",
-      "synchronized lock"
-     ],
-     "depth": "deep"
-    },
-    {
      "name": "biased lock",
      "aliases": [
       "biased locking",
-      "biasing lock"
+      "biasable lock"
      ],
      "depth": "deep"
     },
     {
      "name": "thin lock",
      "aliases": [
-      "thin locks",
-      "thin locking"
+      "thin locking",
+      "thin lock word"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "local",
-     "ref": "src/cpython/Python",
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Python",
      "why": "CPython GIL implementation"
     },
     {
      "kind": "github",
      "ref": "openjdk/jdk",
      "path": "src/hotspot/share/runtime",
-     "why": "JVM monitor and locking code"
+     "why": "JVM monitor and biased locking code"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Concurrency control",
+     "why": "runtime and distributed lock schemes"
     }
    ]
   }

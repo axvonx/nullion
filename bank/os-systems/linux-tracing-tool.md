@@ -224,6 +224,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
   note: An eBPF/bcc tool that tracks long preemption-off and interrupt-disabled kernel sections.
 
 ## Inbox
-- CTF (Common Trace Format) | CTF (suggested: leak)
+- CTF | CTF (Common Trace Format) | Common Trace Format (suggested: leak)
 - Perfetto trace processor (suggested: race)
 - fatrace (suggested: heisenbug)

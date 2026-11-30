@@ -89,5 +89,21 @@
 "Dead global elimination\tdead argument elimination": 0.9,
 "Dead global elimination\tglobal dead code elimination": 1.97,
 "loop nest optimization\tloop rotation": 0.92,
-"loop nest optimization\tmemcpy optimization": 0.59
+"loop nest optimization\tmemcpy optimization": 0.59,
+"Inliner\tinlining": 1.6,
+"dead code elimination\tunreachable code": 1.27,
+"automatic vectorization\tloop vectorization": 1.55,
+"Vectorize\tloop vectorization": 1.92,
+"Reassociate\texpression reassociation": 1.97,
+"loop inversion\tloop rotation": 1.19,
+"Scalarizer\tscalarization": 1.84,
+"Block layout\tcode layout": 1.56,
+"FlattenCFG\tflattening transformation": 1.63,
+"constraint elimination\tdead store elimination": 0.54,
+"global dead code elimination\ttail call optimization": 0.75,
+"Loop nest optimization\tlink-time optimization": 0.84,
+"Loop nest optimization\tloop vectorization": 0.92,
+"loop distribution\tloop rotation": 0.89,
+"dead argument elimination\tglobal dead code elimination": 0.95,
+"loop rotation\tloop versioning": 0.75
 }

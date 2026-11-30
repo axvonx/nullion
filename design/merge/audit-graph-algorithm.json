@@ -1,19 +1,30 @@
 {
  "cid": "graph-algorithm",
  "prompt": "Name a graph algorithm",
- "pairs": 53,
+ "pairs": 63,
  "suspects": [],
  "dups": [
   {
-   "score": 1.84,
-   "a": "Gabow's algorithm",
-   "b": "Gabow's path-based SCC algorithm",
+   "score": 1.15,
+   "a": "A* search",
+   "b": "Fringe search",
    "auto": true,
    "tiers": [
-    "Heisenbug",
+    "Off-by-one",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "D*",
+   "b": "D* Lite",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
   },
   {
    "score": 1.02,

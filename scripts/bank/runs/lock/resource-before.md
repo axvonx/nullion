@@ -5,14 +5,14 @@ id: lock · domain: os-systems · status: approved
 ## Off-by-one
 - mutex | mutual exclusion lock | std::mutex | pthread mutex | pthread_mutex | struct mutex | unnamed mutex
 - spinlock | spin lock | spinlock_t | slock_t
-- semaphore | struct semaphore | unnamed semaphore
+- semaphore | struct semaphore | unnamed semaphore | Semaphore (programming)
 
 ## Works on my machine
 - RCU | read-copy-update
   note: Not technically a lock, which is why everyone says it.
 
 ## Null pointer exception
-- read-write lock | rwlock | readers-writer lock | reader-writer lock | shared-exclusive lock | std::shared_mutex | rw_lock | struct rwlock
+- read-write lock | rwlock | readers-writer lock | reader-writer lock | shared-exclusive lock | std::shared_mutex | rw_lock | struct rwlock | Read/write lock pattern
 - test-and-set lock | tas lock | test and set lock
 - optimistic lock | optimistic locking
 - pessimistic lock | pessimistic locking
@@ -32,7 +32,7 @@ id: lock · domain: os-systems · status: approved
 - ticket lock | ticket spinlock
 - seqlock | sequence lock | seqcount | sequential lock
 - futex | fast userspace mutex | fast user mutex
-- test-and-test-and-set lock | ttas lock | test and test and set lock
+- test-and-test-and-set lock | ttas lock | test and test and set lock | Test and test-and-set
 - backoff lock | exponential backoff lock
 - Peterson lock | peterson's algorithm | petersons lock
 - bakery lock | lamport's bakery algorithm | bakery algorithm | Lamport's bakery lock
@@ -40,11 +40,11 @@ id: lock · domain: os-systems · status: approved
 - exclusive lock | x lock | ExclusiveLock | write lock
 - advisory lock | session-level advisory lock | transaction-level advisory lock
 - queue lock | queuing lock | queue-based lock
-- critical section | CRITICAL_SECTION
-- record lock | posix lock
+- critical section | CRITICAL_SECTION | Critical sections
+- record lock | posix lock | Record locking
 - page lock | page-level lock
 - latch
-- intrinsic lock | monitor lock | Monitor
+- intrinsic lock | monitor lock | Monitor | Monitor (synchronization)
 - named mutex
 
 ## Race condition
@@ -52,7 +52,7 @@ id: lock · domain: os-systems · status: approved
 - CLH lock | craig landin hagersten lock | Craig, Landin, and Hagersten lock
 - qspinlock | queued spinlock
 - big kernel lock | bkl
-- Anderson lock | array-based queue lock | array lock
+- Anderson lock | array-based queue lock | array lock | Array Based Queuing Locks | array-based queuing lock
 - filter lock
 - intention lock | intent lock
 - Redlock
@@ -121,6 +121,16 @@ id: lock · domain: os-systems · status: approved
 - SHARE ROW EXCLUSIVE lock | ShareRowExclusiveLock
 - SHARE UPDATE EXCLUSIVE lock | ShareUpdateExclusiveLock
 - Fair lock | FIFO lock (auto)
+- Eisenberg & McGuire algorithm (auto)
+- Locks with ordered sharing (auto)
+- Maekawa's algorithm (auto)
+- Naimi–Trehel algorithm (auto)
+- Szymański's algorithm (auto)
+- Raymond's algorithm (auto)
+- Priority ceiling protocol (auto)
+- Priority inheritance (auto)
+- Lamport's distributed mutual exclusion algorithm (auto)
+- Multiple granularity locking (auto)
 
 ## Bit Flip
 - fissile lock

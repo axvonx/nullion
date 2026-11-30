@@ -1,9 +1,20 @@
 {
  "cid": "python-stdlib-module",
  "prompt": "Name a Python standard library module",
- "pairs": 98,
+ "pairs": 104,
  "suspects": [],
  "dups": [
+  {
+   "score": 1.54,
+   "a": "os",
+   "b": "posix",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
   {
    "score": 1.23,
    "a": "xmlrpc",
@@ -673,7 +684,7 @@
     "Memory leak",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   }
  ]
 }

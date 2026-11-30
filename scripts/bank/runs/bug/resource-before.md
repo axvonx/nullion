@@ -16,7 +16,7 @@ id: bug · domain: languages-tools · status: approved
 - heisenbug
   note: The bug that vanishes when you try to observe it — everyone's favorite jargon pick (and our 8-frame tier!).
 - bit flip | cosmic ray | cosmic ray bit flip
-- Y2K | y2k bug | millennium bug
+- Y2K | y2k bug | millennium bug | Year 2000 problem
 
 ## Null pointer exception
 - race condition | data race
@@ -48,6 +48,9 @@ id: bug · domain: languages-tools · status: approved
 - Uncontrolled recursion (auto)
 - Dangling pointer | expired pointer dereference (auto)
 - Bit rot | software rot (auto)
+- Leap year problem | Year 1900 problem (auto)
+- Handle leak (auto)
+- Stale pointer bug (auto)
 
 ## Memory leak
 - use-after-free | uaf
@@ -57,6 +60,7 @@ id: bug · domain: languages-tools · status: approved
 - Out-of-bounds write | memory corruption (auto)
 - Double-checked locking (auto)
 - Mass assignment | AutoBinding (auto)
+- Scunthorpe problem (auto)
 
 ## Race condition
 - TOCTOU | time-of-check to time-of-use
@@ -71,6 +75,7 @@ id: bug · domain: languages-tools · status: approved
 - NoSQL injection | NoSQLi (auto)
 - Log forging (auto)
 - Confused deputy (auto)
+- GPS week number rollover (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -121,6 +126,10 @@ id: bug · domain: languages-tools · status: approved
 - Open redirect | cross-site redirect | cross-domain redirect | unvalidated redirect (auto)
 - Higgs-bugson (auto)
 - XXE (auto)
+- Lapsed listener problem (auto)
+- Fragile binary interface problem (auto)
+- Sorcerer's Apprentice syndrome (auto)
+- Japanese calendar era bug (auto)
 
 ## Bit Flip
 - moth | the moth

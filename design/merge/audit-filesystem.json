@@ -1,7 +1,7 @@
 {
  "cid": "filesystem",
  "prompt": "Name a filesystem",
- "pairs": 29,
+ "pairs": 60,
  "suspects": [
   {
    "score": 0.37,
@@ -13,6 +13,17 @@
  ],
  "dups": [
   {
+   "score": 1.7,
+   "a": "CMS file system",
+   "b": "CMS Shared File System",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
    "score": 1.49,
    "a": "Ceph",
    "b": "CephFS",
@@ -20,6 +31,28 @@
    "tiers": [
     "Null pointer exception",
     "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.42,
+   "a": "BeFS",
+   "b": "Boot File System",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.36,
+   "a": "SFS",
+   "b": "Smart File System",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -35,12 +68,45 @@
    "vetted": "different"
   },
   {
+   "score": 1.18,
+   "a": "ADFS",
+   "b": "Disc Filing System",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "JFFS2",
+   "b": "JFFS",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
    "score": 1.02,
    "a": "HAMMER2",
    "b": "HAMMER",
    "auto": true,
    "tiers": [
     "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ReiserFS",
+   "b": "Reiser4",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
     "Heisenbug"
    ],
    "vetted": "different"

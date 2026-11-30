@@ -1,6 +1,6 @@
 # Same-answer audit: lock
 
-"Name a type of lock": 360 pairs scored.
+"Name a type of lock": 364 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 

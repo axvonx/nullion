@@ -2,3 +2,7 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/h
 shading-technique: 85 mined lines from 3 sources -> 1 batches in scripts/bank/mined/shading-technique
 next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py shading-technique  [0s, exit 0]
+shading-technique: 169 mined lines from 4 sources -> 1 batches in scripts/bank/mined/shading-technique
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

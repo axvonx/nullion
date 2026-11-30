@@ -37,7 +37,7 @@ id: floating-point-format · domain: hardware-security-history · status: draft
 - Unum type II (auto)
 - PowerPC double-double (auto)
 - Turbo Pascal Real48 (auto)
-- FP24 (ATI R300) | FP24 | ATI FP24 (auto)
+- FP24 | FP24 (ATI R300) | ATI FP24 (auto)
 - MIL-STD-1750A floating point | MIL-STD-1750A (auto)
 - CDC 6600 60-bit floating point | CDC 6600 floating point (auto)
 - Apple SANE extended (auto)

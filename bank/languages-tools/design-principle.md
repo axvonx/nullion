@@ -36,7 +36,7 @@ id: design-principle · domain: languages-tools · status: draft
 - Principle of locality | Locality of reference (auto)
 - Acyclic dependencies principle | ADP (auto)
 - Package principles (auto)
-- Natural mapping (interface design) (auto)
+- Natural mapping | Natural mapping (interface design) (auto)
 - Twelve-Factor App methodology | Twelve-Factor App | 12-Factor App (auto)
 - Fail-safe defaults (auto)
 - End-to-end principle | End-to-end argument (auto)

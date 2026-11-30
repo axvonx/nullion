@@ -1,63 +1,35 @@
 ## source: Wikipedia Category:Disk file systems (article titles)
-AXFS
 Acronis Secure Zone
-AdvFS
-Advanced Disc Filing System
 Allocation group
-Amiga Fast File System
-Amiga Old File System
 Amiga rigid disk block
 Apple Disk Image
 Apple Partition Map
 Aufs
 BIOS boot partition
 BSD disklabel
-Be File System
-Boot File System
-CMS Shared File System
-CMS file system
 Captive NTFS
-Chiron FS
 Cloop
 CrossDOS
 Dirhash
-Disc Filing System
 Disk compression
 Disk partitioning
 Distribution Media Format
 DriveSpace
 EFI system partition
-EXOFS
 Encrypting File System
-Episode filesystem
 Ext2Fsd
 Extended boot record
 Extended file system
-Extent File System
 FAT filesystem and Linux
 Fast Virtual Disk
-File Allocation Table
 File Control Block
-Files-11
-Fossil (file system)
-Fusion-io NVMFS
 GUID Partition Table
 HTree
-Hierarchical File System (Apple)
-Hierarchical File System (IBM MVS)
-High Performance File System
 High Throughput File System
 Hybrid disc
 ISO 13490
-JFS (file system)
 Journaling block device
 KSMBD
-Live File System
-Log-structured File System (BSD)
-LogFS
-Logic File System
-MINIX file system
-Macintosh File System
 Master boot record
 Microsoft basic data partition
 Microsoft reserved partition
@@ -67,48 +39,71 @@ NTFS links
 NTFS reparse point
 NTFS-3G
 Nasan
-NetWare File System
-Next3
 Novell Storage Services
 Oracle ZFS
 Partition type
 Professional File System
-QNX4FS
 RAM drive
 Ranish Partition Manager
 Recover (command)
-Reiser4
 Semantic file system
-Smart File System
 Soft updates
-StegFS
-Steganographic file system
 System partition and boot partition
 Tagsistant
-TiVo Media File System
 Transaction-Safe FAT File System
-Tux3
 USN Journal
 Veritas Cluster File System
 Veritas File System
 Virtual folder
 Volume (computing)
-WinFS
 Write Ahead Physical Block Logging
-Xiafs
 ZFS (IBM file system project)
-ZFS (z/OS file system)
-ZFS+
 ## source: Wikipedia Category:Flash file systems (article titles)
-CHFS
 Flash file system
-Fusion-io NVMFS
-JFFS
-LogFS
-Non-Volatile File System
 Transaction-Safe FAT File System
 Wear leveling
-YAFFS
+## source: Wikipedia Category:Special-purpose file systems (article titles)
+Archivemount
+Aufs
+Binfmt misc
+Davfs2
+Dell Technologies PowerFlex
+Device file
+EncFS
+Encrypting File System
+FAT filesystem and Linux
+Fast Virtual Disk
+Filesystem in Userspace
+Filesystem-level encryption
+Flash file system
+Kernfs (BSD)
+Lnfs
+Lustre (file system)
+Macfusion
+NOVA (filesystem)
+OpenSFS
+Rclone
+SSHFS
+Synthetic file system
+Transaction-Safe FAT File System
+Wear leveling
+## source: Wikipedia Category:Free special-purpose file systems (article titles)
+Archivemount
+Aufs
+Binfmt misc
+Davfs2
+Dell Technologies PowerFlex
+EncFS
+FAT filesystem and Linux
+Fast Virtual Disk
+Filesystem in Userspace
+Lnfs
+Lustre (file system)
+Macfusion
+NOVA (filesystem)
+OpenSFS
+Rclone
+SSHFS
 ## source: refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines)
 "classic" Mac OS
 4.2BSD
@@ -124,13 +119,9 @@ Access control list
 Acorn Computers Ltd
 Acorn Electron
 Acorn MOS
-AdvFS
-Advanced Disc Filing System
 Allocate-on-flush
-Amiga Fast File System
 Amiga OS
 Amiga OS 1.3
-Amiga Old File System
 AmigaOS
 AmigaOS 4.1
 Andrew S. Tanenbaum
@@ -145,21 +136,17 @@ Atari DOS
 Atari TOS
 BBC Micro
 BSD
-Be File System
 Be Inc.
 BeOS
 BeeGFS
 Bell Labs
-Berkeley Fast File System
 Block suballocation
 Byte
 CBM DOS
-CHFS
 COM1:
 CON:
 CP/M
 CP/M 2.2
-CP/M file system
 Cache (computing)
 Case-preserving
 Case-sensitive
@@ -189,7 +176,6 @@ Device name
 Digital Equipment Corporation
 Digital Research
 Digital Unix
-Disc Filing System
 Disk formatting
 Dm-crypt
 Dominic Giampaolo
@@ -206,22 +192,18 @@ Extended attribute
 Extended file system
 Extent (file systems)
 FAT (8-bit)
-FAT12
 FAT16B
 FAT16X
 FAT32X
-FATX
 Fdisk
 File Change Log
 File system
 FileVault
 Filename
-Files-11
 Filesystem in Userspace
 Filesystem-level encryption
 Flat file system
 Fork (filesystem)
-Fossil (file system)
 FreeBSD
 FreeBSD 5.0
 GEC DOS
@@ -239,35 +221,24 @@ Global File System 2
 Google
 Google File System
 Gzip
-HAMMER (file system)
 Haiku (operating system)
 Hard link
-Hierarchical File System (Apple)
-Hierarchical File System (IBM MVS)
-High Performance File System
-High Sierra Format
 Huawei
 Hurd
 Hyperion Entertainment
 IBM
 IBM AIX
-IBM HFS
-IBM zFS
 IEEE
 IOS 10.3
 IRIX
 ISO
 ISO 8859-1
-ISO 9660:1988
-ISO 9660:1999
 InfoWorld
 Inode
 Installable File System
 International Computers Limited
 International Computers and Tabulators
 International Organization for Standardization
-JFS (file system)
-JFS file system
 Journaling file system
 Kibibyte
 Kilobyte
@@ -279,7 +250,6 @@ Libburnia
 Linux
 List of archive formats
 List of file systems
-Log-structured File System (BSD)
 Log-structured file system
 Logical Volume Manager (Linux)
 Long filename
@@ -287,7 +257,6 @@ Lustre (file system)
 MINIX 1.0
 MINIX 2.0
 MINIX 3
-MINIX file system
 MS-DOS
 MS-DOS 3.0
 MS-DOS 7.0
@@ -298,7 +267,6 @@ MVS/ESA
 Mac OS 8.1
 MacOS
 MacOS High Sierra
-Macintosh File System
 Man page
 Mandatory Integrity Control
 Mandatory access control
@@ -316,7 +284,6 @@ Microsoft Standalone Disk BASIC-80
 Microsoft Standalone Disk BASIC-86
 Microsoft TechNet
 Microsoft Windows
-Minix file system
 NCR Voyix
 NOVA (filesystem)
 NUL:
@@ -327,10 +294,8 @@ NetApp filer
 NetBSD
 NetWare 286
 NetWare 5
-NetWare File System
 Nimble Storage
 Nippon Telegraph and Telephone
-Non-Volatile File System
 Novell
 Novell Directory Services
 Novell Storage Services
@@ -371,7 +336,6 @@ RISC OS
 RSX-11
 RT-11
 Red Hat
-Reiser4
 Rémy Card
 SECURITY.BIN
 Samsung Electronics
@@ -426,8 +390,6 @@ University of Szeged
 Unix
 Unix epoch
 Unix-like
-VMFS2
-VMFS3
 VMware
 VMware ESX Server 2.0
 VMware ESX Server 3.0
@@ -456,13 +418,11 @@ Windows Subsystem for Linux
 Windows XP
 Write once read many
 Xbox
-Xiafs
 Year 2038 problem
 Yobibyte
 Yottabyte
 Z/OS
 ZDNet
-ZFS (z/OS file system)
 Zebibyte
 Zettabyte
 Zlib
@@ -476,19 +436,14 @@ Zstd
 8.3 filename
 9P (protocol)
 AIX operating system
-AXFS
 Access control lists
 Access methods
 Access token manager
 Access-control list
 Acorn Computers Ltd
-AdvFS
-Advanced Disc Filing System
 Alluxio
 Amazon S3
 Amiga
-Amiga Fast File System
-Amiga Old File System
 Android (operating system)
 Apache Hadoop
 Apache Kafka
@@ -503,7 +458,6 @@ Apple Partition Map
 Apple ProDOS
 Asymmetry
 AtheOS
-AtheOS File System
 Aufs
 Automotive SPICE
 Avere Systems
@@ -514,23 +468,17 @@ Barracuda Networks
 Basic Partitioned Access Method
 Basic Sequential Access Method
 Bcache
-Be File System
 BeOS
 BeeGFS
-Berkeley Fast File System
 Block (data storage)
 Blue Whale Clustered file system
-Boot File System
 CD-ROM
-CHFS
-CMS file system
 CP/M
 CRFS
 Cache (computing)
 Carnegie Mellon University
 Case preservation
 Ceph (software)
-Chiron FS
 Chmod
 Chord (peer-to-peer)
 Classic Mac OS
@@ -540,7 +488,6 @@ Cluster (computing)
 Cluster File Systems
 Clustered file system
 Coda (file system)
-Compact Disc File System
 Compact disc
 CompactFlash
 Comparison of distributed file systems
@@ -573,7 +520,6 @@ Deterministic algorithm
 Device file
 Digital Equipment Corporation
 Direct-access storage device
-Disc Filing System
 Disk encryption software
 Distributed File System (Microsoft)
 Distributed computing environment
@@ -589,7 +535,6 @@ Elliptics
 Embedded system
 EncFS
 Encrypting File System
-Episode filesystem
 Erasure code
 Error detection and correction
 EulerOS
@@ -597,10 +542,7 @@ Execute in place
 Extended file attributes
 Extended file system
 Extent (file systems)
-Extent File System
 FAT filesystem and Linux
-FAT12
-FATX
 FTPFS
 FUSE (Linux)
 FUSE (filesystem)
@@ -611,14 +553,12 @@ Fault tolerant
 Fault-tolerance
 Fault-tolerant
 File Access Listener
-File Allocation Table
 File attribute
 File change log
 File manager
 File system
 File system API
 File-system permissions
-Files-11
 Filesystem
 Filesystem in Userspace
 Filesystem-level encryption
@@ -628,7 +568,6 @@ Flash memory
 Flex machine
 FlexOS
 Fork (file system)
-Fossil (file system)
 Fraunhofer Society
 FreeBSD
 Freenet
@@ -644,7 +583,6 @@ Global file system
 Google
 Google File System
 Grid file system
-HAMMER (file system)
 HP-UX
 HTTP
 Hadoop Distributed File System
@@ -653,11 +591,7 @@ Hard link
 HarmonyOS
 HarmonyOS NEXT
 Hewlett-Packard
-Hierarchical File System (Apple)
-Hierarchical File System (IBM MVS)
 High Performance Computing
-High Performance File System
-High Sierra Format
 High Throughput File System
 High availability
 High-availability cluster
@@ -681,8 +615,6 @@ InterPlanetary File System
 Interface (computing)
 Isilon
 Isilon Systems
-JFFS
-JFS (file system)
 Joliet (file system)
 Journaling file system
 Kerberos (protocol)
@@ -701,15 +633,11 @@ List of default file systems
 List of log-structured file systems
 LizardFS
 Lnfs
-Log-structured File System (BSD)
 Log-structured file system
-LogFS
 Lustre (file system)
-MINIX file system
 MISRA C
 MVS
 MacOS
-Macintosh File System
 MagmaFS
 Mainframe computer
 MapR
@@ -722,13 +650,11 @@ Microsoft
 Microsoft Office Groove
 Microsoft Windows
 Minicomputer
-Minix file system
 Mojette Transform
 MongoDB
 Moose File System
 MooseFS
 MultiMediaCard
-MultiVersion File System
 Multitenancy
 NAND flash
 NOR flash
@@ -741,13 +667,10 @@ NeXTstation
 NetApp
 NetBSD
 NetWare Core Protocol
-NetWare File System
 Network File System (protocol)
 Network protocols
 Network-attached storage
 Newton (platform)
-Next3
-Non-Volatile File System
 Non-standard RAID levels
 NortonLifeLock
 Novell
@@ -791,8 +714,6 @@ Professional File System
 Proprietary software
 QFS
 QNX
-QNX4FS
-Qnx4fs
 Quantcast File System
 Quantcast File System (QFS)
 Quantum Corporation
@@ -800,14 +721,12 @@ Queued Sequential Access Method
 RAID
 RHEL
 RTEMS
-Rational MultiVersion File System
 Real-time operating system
 Record (computer science)
 Record-oriented filesystem
 Red Hat
 Redis
 Reed–Solomon error correction
-Reiser4
 Reliable autonomic distributed object store
 Reliance (file system)
 Reliance Nitro
@@ -836,14 +755,12 @@ Shared resource
 Silicon Graphics
 SkyFS
 SkyOS
-Smart File System
 Soft updates
 Solaris (operating system)
 Solid-state drive
 Soup (Apple)
 Split-brain (computing)
 StarWind Software
-Steganographic file system
 Sticky bit
 StorNext File System
 Storage area network
@@ -857,7 +774,6 @@ Sysctl
 Tahoe-LAFS
 Throughput
 TiVo
-TiVo Media File System
 Top-500
 Transaction logging
 Transaction-Safe FAT File System
@@ -866,12 +782,9 @@ Transport Layer Security
 Trim (computing)
 Tru64 UNIX
 TrueFFS
-Tux3
 Tuxera
 UC Berkeley
-UMSDOS
 UNIX
-UVFAT
 Union mount
 Universal Flash Storage
 UnixWare
@@ -896,7 +809,6 @@ Wear leveling
 WebDAV
 Wiki
 Wikifs
-WinFS
 Wind River Systems
 Windows NT
 Write Ahead Physical Block Logging
@@ -905,12 +817,9 @@ X11 License
 XCFiles
 XIP
 Xbox (console)
-Xiafs
 Xsan
 XtreemFS
-YAFFS
 Z/OS
 Z/VM
 Z/VSE
 ZFS (IBM file system project)
-ZFS (z/OS file system)

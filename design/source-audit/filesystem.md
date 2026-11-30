@@ -1,42 +1,40 @@
 # Source audit: filesystem (Name a filesystem)
 
-Status approved, 101 tiered answers, scope spec: yes.
+Status approved, 144 tiered answers, scope spec: yes.
 Missing members are only those no bank name or alias matches; sources are checked (exists, size, names new to the bank).
 
-## historic · ~7 in bank · 6 verified missing
+## flash and embedded · ~6 in bank · 2 verified missing
 
-Missing: Xenix fs, System V file system, LFS, Files-11, RT-11 file system, Plan 9 kfs
+Missing: LittleFS, SPIFFS
 
-- ✓ wiki `Category:Disk file systems`: 126 entries, 45 already in the bank, 81 new, 22% of it already in the tiers; lists 1 of the missing (Files-11). New: Acronis Secure Zone, Advanced Disc Filing System, Allocation group, Amiga Fast File System, Amiga Old File System, Amiga rigid disk block, Apple Disk Image, Apple Partition Map, BIOS boot partition, BSD disklabel
-- ✓ local `refs/wikipedia-lists/List_of_file_systems.json`: 497 entries, 105 already in the bank, 392 new, 12% of it already in the tiers; lists 1 of the missing (Files-11). New: Flash file system, Comparison of distributed file systems, 16 bit, 32 bit, 4680 OS, 4690 OS, 64 bit computing, 8.3 filename, AIX operating system, Access control list
-- ✓ url `https://en.wikipedia.org/wiki/List_of_file_systems`: HTTP 200, 342129 bytes, naming 2 of the missing (LFS, Files-11): needs fetching (fetch-references.py) and an extract
+- ✓ wiki `Category:Flash file systems`: 14 entries, 11 already in the bank, 3 new, 79% of it already in the tiers. New: Flash file system, Transaction Safe FAT File System, Wear leveling
+- ~ local `kernel/linux-src/fs/jffs2`: 32 entries, 0 already in the bank, 32 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: super, compr, xattr trusted, xattr, compr zlib, compr lzo, writev, erase, xattr user, Kconfig
+- ~ local `kernel/linux-src/fs/ubifs`: 32 entries, 1 already in the bank, 31 new, 3% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: super, replay, log, tnc misc, lpt, auth, recovery, xattr, master, compress
 
-## on-disk general-purpose · ~21 in bank · 4 verified missing
+## in-memory and pseudo · ~8 in bank · 1 verified missing
 
-Missing: AdvFS, VxFS, Reiser4, Tux3
+Missing: devtmpfs
 
-- ✓ wiki `Category:Disk file systems`: 126 entries, 45 already in the bank, 81 new, 22% of it already in the tiers; lists 3 of the missing (AdvFS, Reiser4, Tux3). New: Acronis Secure Zone, Advanced Disc Filing System, Allocation group, Amiga Fast File System, Amiga Old File System, Amiga rigid disk block, Apple Disk Image, Apple Partition Map, BIOS boot partition, BSD disklabel
-- ✓ local `refs/wikipedia-lists/Comparison_of_file_systems.json`: 387 entries, 50 already in the bank, 337 new, 10% of it already in the tiers; lists 2 of the missing (AdvFS, Reiser4). New: Operating system, Linux, "classic" Mac OS, 4, 4, 6.3 filename, 8.3 filename, 86 DOS, AIX, ASCII
-- ✗ local `kernel/linux/fs`: no such path under ~/nullion-corpora
+- ~ local `kernel/linux-src/fs/proc`: 33 entries, 0 already in the bank, 33 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: namespaces, task nommu, thread self, util, task mmu, array, uptime, softirqs, Kconfig, root
+- ~ local `kernel/linux-src/fs/sysfs`: 6 entries, 0 already in the bank, 6 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: group, mount, Kconfig, dir, symlink, file
+- ~ local `kernel/linux-src/fs/configfs`: 7 entries, 0 already in the bank, 7 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: mount, Kconfig, dir, inode, symlink, file, item
 
-## in-memory and pseudo · ~10 in bank · 3 verified missing
+## historic · ~7 in bank · 1 verified missing
 
-Missing: devtmpfs, bpffs, securityfs
+Missing: Xenix fs
 
-- ✗ wiki `Category:Virtual file systems`: no such category in the local index
-- ✗ local `kernel/linux/fs`: no such path under ~/nullion-corpora
-- ✓ url `https://en.wikipedia.org/wiki/List_of_file_systems`: HTTP 200, 342474 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
+- ~ local `kernel/linux-src/fs/minix`: 9 entries, 0 already in the bank, 9 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: bitmap, itree common, Kconfig, dir, inode, itree v2, namei, file, itree v1
+- ~ local `kernel/linux-src/fs/hpfs`: 14 entries, 0 already in the bank, 14 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: super, buffer, dnode, anode, Kconfig, alloc, dir, inode, namei, ea
+- ~ local `kernel/linux-src/fs/affs`: 9 entries, 1 already in the bank, 8 new, 11% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: super, bitmap, Kconfig, dir, inode, namei, symlink, file
 
-## flash and embedded · ~3 in bank · 2 verified missing
+## on-disk general-purpose · ~24 in bank · 0 verified missing
 
-Missing: YAFFS, LittleFS
+- ✓ wiki `Category:Disk file systems`: 126 entries, 69 already in the bank, 57 new, 56% of it already in the tiers. New: Acronis Secure Zone, Allocation group, Amiga rigid disk block, Apple Disk Image, Apple Partition Map, BIOS boot partition, BSD disklabel, Captive NTFS, Cloop, CrossDOS
+- ✓ local `kernel/linux-src/fs`: 151 entries, 60 already in the bank, 91 new, 39% of it already in the tiers. New: super, eventpoll, verity, bpf fs kfuncs, file table, notify, fs pin, crypto, buffer, splice
+- ✓ local `refs/wikipedia-lists/Comparison_of_file_systems.links.txt`: 387 entries, 75 already in the bank, 312 new, 19% of it already in the tiers. New: Operating system, Linux, "classic" Mac OS, 4, 4, 6.3 filename, 8.3 filename, 86 DOS, AIX, ASCII
 
-- ✓ wiki `Category:Flash file systems`: 14 entries, 8 already in the bank, 6 new, 36% of it already in the tiers; lists 1 of the missing (YAFFS). New: CHFS, Flash file system, Fusion io NVMFS, Non Volatile File System, Transaction Safe FAT File System, Wear leveling
-- ✓ local `refs/wikipedia-lists/List_of_file_systems.json`: 497 entries, 105 already in the bank, 392 new, 12% of it already in the tiers; lists 1 of the missing (YAFFS). New: Flash file system, Comparison of distributed file systems, 16 bit, 32 bit, 4680 OS, 4690 OS, 64 bit computing, 8.3 filename, AIX operating system, Access control list
-- ✗ local `kernel/linux/fs`: no such path under ~/nullion-corpora
+## read-only and archive · ~6 in bank · 0 verified missing
 
-## read-only and archive · ~5 in bank · 0 verified missing
-
-- ✗ wiki `Category:Virtual file systems`: no such category in the local index
-- ✓ local `refs/wikipedia-lists/Comparison_of_file_systems.json`: 387 entries, 50 already in the bank, 337 new, 10% of it already in the tiers. New: Operating system, Linux, "classic" Mac OS, 4, 4, 6.3 filename, 8.3 filename, 86 DOS, AIX, ASCII
-- ✗ local `kernel/linux/fs`: no such path under ~/nullion-corpora
+- ~ local `kernel/linux-src/fs/squashfs`: 26 entries, 0 already in the bank, 26 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: super, fragment, block, xattr, zstd wrapper, decompressor multi percpu, xz wrapper, decompressor multi, Kconfig, decompressor single
+- ~ local `kernel/linux-src/fs/isofs`: 9 entries, 0 already in the bank, 9 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: joliet, util, compress, Kconfig, dir, inode, namei, rock, export
+- ~ local `kernel/linux-src/fs/romfs`: 4 entries, 0 already in the bank, 4 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: super, storage, Kconfig, mmap nommu

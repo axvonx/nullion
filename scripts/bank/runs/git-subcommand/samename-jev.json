@@ -260,5 +260,8 @@
 "receive-pack\trepack": 0.66,
 "receive-pack\tupload-pack": 0.99,
 "repack\treplay": 0.21,
-"verify-commit\tverify-tag": 0.97
+"verify-commit\tverify-tag": 0.97,
+"fsck\tunpack-objects": 0.74,
+"count-objects\tfsck": 0.82,
+"fsck\tpack-objects": 0.64
 }

@@ -15,102 +15,10 @@
    "line": "udevmon",
    "alias": "interception-tools",
    "auto": true,
-   "vetted": "keep"
-  },
-  {
-   "score": 0.25,
-   "line": "gdomap",
-   "alias": "gnustep-base-runtime",
-   "auto": true,
    "vetted": "drop"
   }
  ],
  "dups": [
-  {
-   "score": 1.97,
-   "a": "gvfs-daemon",
-   "b": "gvfsd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.93,
-   "a": "fingerd",
-   "b": "in.fingerd",
-   "auto": false,
-   "tiers": [
-    "Works on my machine",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.91,
-   "a": "talkd",
-   "b": "in.talkd",
-   "auto": false,
-   "tiers": [
-    "Works on my machine",
-    "Heisenbug"
-   ]
-  },
-  {
-   "score": 1.87,
-   "a": "nfsd",
-   "b": "rpc.nfsd",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.85,
-   "a": "speech-dispatcher",
-   "b": "speech-dispatcherd",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.85,
-   "a": "mountd",
-   "b": "rpc.mountd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.85,
-   "a": "accounts-daemon",
-   "b": "accountsd",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.83,
-   "a": "rpc.yppasswdd",
-   "b": "yppasswdd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
   {
    "score": 1.81,
    "a": "smsd",
@@ -120,166 +28,12 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.79,
-   "a": "ctdb",
-   "b": "ctdbd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.78,
-   "a": "rbldns",
-   "b": "rbldnsd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.77,
-   "a": "systemd-oomd",
-   "b": "oomd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.77,
-   "a": "bootparamd",
-   "b": "rpc.bootparamd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.75,
-   "a": "in.ntalkd",
-   "b": "ntalkd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.74,
-   "a": "winbind",
-   "b": "winbindd",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.73,
-   "a": "rpc.ypxfrd",
-   "b": "ypxfrd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.73,
-   "a": "gssd",
-   "b": "rpc-gssd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.71,
-   "a": "parsec",
-   "b": "parsecd",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
    "vetted": "same"
   },
   {
    "score": 1.71,
    "a": "munged",
    "b": "munge",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.69,
-   "a": "krb5-kpropd",
-   "b": "kpropd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.66,
-   "a": "logind",
-   "b": "systemd-logind",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.66,
-   "a": "distcc",
-   "b": "distccd",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.64,
-   "a": "rpc-gssd",
-   "b": "rpc-svcgssd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.63,
-   "a": "mailutils-comsatd",
-   "b": "comsatd",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -299,28 +53,6 @@
    "vetted": "same"
   },
   {
-   "score": 1.61,
-   "a": "plymouth",
-   "b": "plymouthd",
-   "auto": true,
-   "tiers": [
-    "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.61,
-   "a": "comsat",
-   "b": "comsatd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
    "score": 1.6,
    "a": "svc.configd",
    "b": "configd",
@@ -333,14 +65,14 @@
   },
   {
    "score": 1.59,
-   "a": "systemd-homed",
-   "b": "homed",
+   "a": "gssd",
+   "b": "rpc-svcgssd",
    "auto": true,
    "tiers": [
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.58,
@@ -355,17 +87,6 @@
   },
   {
    "score": 1.57,
-   "a": "spice-vdagent",
-   "b": "spice-vdagentd",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.57,
    "a": "AssetCache",
    "b": "AssetCacheManagerService",
    "auto": true,
@@ -373,29 +94,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.56,
-   "a": "tftpd",
-   "b": "in.tftpd",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.54,
-   "a": "upower",
-   "b": "upowerd",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.54,
@@ -407,17 +106,6 @@
     "Heisenbug"
    ],
    "vetted": "different"
-  },
-  {
-   "score": 1.52,
-   "a": "usbguard-daemon",
-   "b": "usbguard",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
   },
   {
    "score": 1.47,
@@ -442,17 +130,6 @@
    "vetted": "different"
   },
   {
-   "score": 1.44,
-   "a": "watchdog",
-   "b": "watchdogd",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
    "score": 1.43,
    "a": "psad",
    "b": "fwcheck_psad",
@@ -462,17 +139,6 @@
     "Heisenbug"
    ],
    "vetted": "different"
-  },
-  {
-   "score": 1.43,
-   "a": "iodine",
-   "b": "iodined",
-   "auto": true,
-   "tiers": [
-    "Race condition",
-    "Heisenbug"
-   ],
-   "vetted": "same"
   },
   {
    "score": 1.43,
@@ -495,39 +161,6 @@
     "Heisenbug"
    ],
    "vetted": "different"
-  },
-  {
-   "score": 1.41,
-   "a": "telnetd",
-   "b": "in.telnetd",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.4,
-   "a": "imap4d",
-   "b": "mailutils-imap4d",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.36,
-   "a": "smcrouted",
-   "b": "smcroute",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
   },
   {
    "score": 1.36,
@@ -574,17 +207,6 @@
    "vetted": "different"
   },
   {
-   "score": 1.3,
-   "a": "powermand",
-   "b": "powerman",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "same"
-  },
-  {
    "score": 1.29,
    "a": "installd",
    "b": "system_installd",
@@ -603,17 +225,6 @@
    "tiers": [
     "Off-by-one",
     "Null pointer exception"
-   ],
-   "vetted": "same"
-  },
-  {
-   "score": 1.26,
-   "a": "yadifad",
-   "b": "yadifa",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
    ],
    "vetted": "same"
   },
@@ -747,7 +358,7 @@
     "Heisenbug",
     "Heisenbug"
    ],
-   "vetted": "different"
+   "vetted": "same"
   },
   {
    "score": 1.19,
@@ -1224,6 +835,17 @@
   },
   {
    "score": 1.03,
+   "a": "gvfs-daemon",
+   "b": "gvfsd-wsdd",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
    "a": "corosync",
    "b": "corosync-notifyd",
    "auto": true,
@@ -1248,6 +870,17 @@
    "score": 1.03,
    "a": "PerfPowerServices",
    "b": "PerfPowerServicesExtended",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "usbguard-notifier",
+   "b": "usbguard-daemon",
    "auto": true,
    "tiers": [
     "Heisenbug",
@@ -1306,17 +939,6 @@
    "auto": true,
    "tiers": [
     "Memory leak",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "usbguard-notifier",
-   "b": "usbguard",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -1389,23 +1011,12 @@
   },
   {
    "score": 1.01,
-   "a": "gvfsd",
-   "b": "gvfsd-wsdd",
+   "a": "logind",
+   "b": "systemd",
    "auto": true,
    "tiers": [
-    "Heisenbug",
-    "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.01,
-   "a": "gvfsd",
-   "b": "gvfsd-dnssd",
-   "auto": true,
-   "tiers": [
-    "Heisenbug",
-    "Heisenbug"
+    "Null pointer exception",
+    "Null pointer exception"
    ],
    "vetted": "different"
   },
@@ -1483,17 +1094,6 @@
    "tiers": [
     "Null pointer exception",
     "Heisenbug"
-   ],
-   "vetted": "different"
-  },
-  {
-   "score": 1.0,
-   "a": "systemd",
-   "b": "systemd-logind",
-   "auto": true,
-   "tiers": [
-    "Null pointer exception",
-    "Null pointer exception"
    ],
    "vetted": "different"
   },
@@ -1648,6 +1248,17 @@
    "tiers": [
     "Works on my machine",
     "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "gvfs-daemon",
+   "b": "gvfsd-dnssd",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
    ],
    "vetted": "different"
   },

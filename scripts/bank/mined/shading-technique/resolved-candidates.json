@@ -1,3 +1,17 @@
 {
- "shading-technique": []
+ "shading-technique": [
+  {
+   "name": "Color bleeding",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Indirect light transfer effect; borderline technique."
+  },
+  {
+   "name": "Irregular z-buffer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named GPU shadow and visibility method."
+  }
+ ]
 }

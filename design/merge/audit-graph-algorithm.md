@@ -1,6 +1,6 @@
 # Same-answer audit: graph-algorithm
 
-"Name a graph algorithm": 53 pairs scored.
+"Name a graph algorithm": 63 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 
@@ -8,7 +8,8 @@
 
 ## Possible duplicates (score, a / b, tiers; * = a confirmed line)
 
-- 1.84 Gabow's algorithm / Gabow's path-based SCC algorithm (Heisenbug / Heisenbug)
+- 1.15 A* search / Fringe search (Off-by-one / Heisenbug)
+- 1.03 D* / D* Lite (Race condition / Heisenbug)
 - 1.02 breadth-first search / Lexicographic breadth-first search (Off-by-one / Heisenbug)
 - 1.01 breadth-first search / bidirectional search (Off-by-one / Null pointer exception)
 - 1.00 depth-first search / Iterative deepening DFS (Off-by-one / Null pointer exception)

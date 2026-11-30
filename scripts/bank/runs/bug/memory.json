@@ -6,10 +6,10 @@
     {
      "name": "null pointer dereference",
      "aliases": [
-      "null pointer",
+      "NPE",
       "null deref",
       "null dereference",
-      "NPE"
+      "null pointer deref"
      ],
      "depth": "npe"
     },
@@ -17,15 +17,7 @@
      "name": "memory leak",
      "aliases": [
       "leak",
-      "heap leak"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "use-after-free",
-     "aliases": [
-      "use after free",
-      "UAF"
+      "memory leaks"
      ],
      "depth": "npe"
     },
@@ -33,7 +25,15 @@
      "name": "buffer overflow",
      "aliases": [
       "buffer overrun",
-      "overrun"
+      "buffer overflows"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "segfault",
+     "aliases": [
+      "segmentation fault",
+      "seg fault"
      ],
      "depth": "npe"
     },
@@ -41,15 +41,15 @@
      "name": "stack overflow",
      "aliases": [
       "stack exhaustion",
-      "stack overrun"
+      "stack overflows"
      ],
      "depth": "npe"
     },
     {
-     "name": "segfault",
+     "name": "use-after-free",
      "aliases": [
-      "seg fault",
-      "segmentation fault"
+      "UAF",
+      "use after free"
      ],
      "depth": "npe"
     },
@@ -64,23 +64,32 @@
     {
      "name": "dangling pointer",
      "aliases": [
-      "dangling reference",
+      "dangling pointers",
       "stale pointer"
      ],
      "depth": "mid"
     },
     {
-     "name": "buffer over-read",
+     "name": "heap overflow",
      "aliases": [
-      "over-read",
-      "out-of-bounds read"
+      "heap buffer overflow",
+      "heap overrun"
      ],
      "depth": "mid"
     },
     {
-     "name": "uninitialized memory read",
+     "name": "out-of-bounds read",
      "aliases": [
-      "uninitialised read",
+      "OOB read",
+      "out of bounds read"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "uninitialized variable",
+     "aliases": [
+      "uninitialised variable",
+      "uninitialized read",
       "uninit read"
      ],
      "depth": "mid"
@@ -89,63 +98,30 @@
      "name": "memory corruption",
      "aliases": [
       "heap corruption",
-      "corruption"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "heap overflow",
-     "aliases": [
-      "heap overrun",
-      "heap buffer overflow"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "out-of-bounds write",
-     "aliases": [
-      "OOB write",
-      "out-of-bounds store"
+      "corrupted memory"
      ],
      "depth": "mid"
     },
     {
      "name": "wild pointer",
      "aliases": [
-      "wild pointer bug",
-      "wild pointer dereference"
+      "wild pointers"
      ],
      "depth": "deep"
     },
     {
-     "name": "type confusion",
+     "name": "buffer over-read",
      "aliases": [
-      "type confusion bug",
-      "type-confusion"
+      "buffer overread",
+      "over-read"
      ],
      "depth": "deep"
     },
     {
-     "name": "use-after-return",
+     "name": "strict aliasing violation",
      "aliases": [
-      "stack use-after-return",
-      "use after return"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "use-after-scope",
-     "aliases": [
-      "use after scope",
-      "stack use-after-scope"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "uninitialized pointer",
-     "aliases": [
-      "uninit pointer",
-      "uninitialised pointer"
+      "strict aliasing",
+      "type punning bug"
      ],
      "depth": "deep"
     }
@@ -153,23 +129,17 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:Memory management",
-     "why": "memory-management and memory-error articles"
+     "ref": "Category:Software bugs",
+     "why": "general software defect category"
     },
     {
      "kind": "local",
-     "ref": "src/linux/mm",
-     "why": "kernel memory-management tree"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:Software bugs",
-     "why": "bug-kind articles"
+     "ref": "kernel/linux-src/mm",
+     "why": "kernel memory management code where these defects are discussed and fixed"
     }
    ]
   },
   {
-   "subkind": "arithmetic and numeric defects",
    "name": "arithmetic and numeric defects",
    "answers": [
     {
@@ -177,7 +147,7 @@
      "aliases": [
       "off by one",
       "OBO",
-      "off-by-1"
+      "off-by-one error"
      ],
      "depth": "off-by-one"
     },
@@ -185,6 +155,7 @@
      "name": "integer overflow",
      "aliases": [
       "int overflow",
+      "integer wraparound",
       "wraparound"
      ],
      "depth": "npe"
@@ -194,7 +165,7 @@
      "aliases": [
       "Y2K bug",
       "Year 2000 problem",
-      "millennium bug"
+      "Y2K problem"
      ],
      "depth": "npe"
     },
@@ -203,64 +174,90 @@
      "aliases": [
       "divide by zero",
       "div by zero",
-      "zero division"
+      "division by 0"
      ],
      "depth": "npe"
     },
     {
-     "name": "Y2038",
+     "name": "bit flip",
      "aliases": [
-      "Y2038 problem",
-      "Year 2038 problem",
-      "Unix 2038"
+      "bitflip",
+      "bit-flip"
      ],
      "depth": "mid"
     },
     {
-     "name": "bit flip",
+     "name": "Y2038 problem",
      "aliases": [
-      "bit-flip",
-      "bit rot"
+      "Y2038",
+      "Year 2038 problem",
+      "Unix 2038 problem"
      ],
      "depth": "mid"
     },
     {
      "name": "integer underflow",
      "aliases": [
-      "int underflow",
-      "unsigned underflow"
+      "underflow",
+      "int underflow"
      ],
      "depth": "mid"
     },
     {
-     "name": "integer truncation",
+     "name": "floating-point rounding error",
      "aliases": [
-      "int truncation",
-      "truncation bug"
+      "rounding error",
+      "FP rounding error",
+      "floating point error"
      ],
      "depth": "mid"
     },
     {
      "name": "catastrophic cancellation",
      "aliases": [
-      "cancellation",
-      "precision loss"
+      "cancellation error",
+      "cancellation bug"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
-     "name": "sign extension error",
+     "name": "truncation error",
      "aliases": [
-      "sign extension bug",
-      "sign extension"
+      "truncation bug",
+      "integer truncation"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
-     "name": "sign extension defect",
+     "name": "Y10K problem",
      "aliases": [
-      "sign-extension defect",
-      "signedness error"
+      "Year 10000 problem",
+      "Y10K bug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "leap second bug",
+     "aliases": [
+      "leap second problem",
+      "leapsecond bug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "endianness bug",
+     "aliases": [
+      "endianness problem",
+      "byte order bug",
+      "endian bug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "sign extension bug",
+     "aliases": [
+      "sign extension",
+      "sign-extension bug"
      ],
      "depth": "deep"
     }
@@ -269,25 +266,23 @@
     {
      "kind": "wiki",
      "ref": "Category:Floating-point arithmetic",
-     "why": "numeric-error articles"
+     "why": "numeric representation and rounding topics"
     },
     {
      "kind": "local",
      "ref": "refs/foldoc-Dictionary.txt",
-     "why": "computing dictionary entries for numeric defects"
+     "why": "FOLDOC dictionary entries for computing defect terms"
     }
    ]
   },
   {
-   "subkind": "control-flow and logic defects",
    "name": "control-flow and logic defects",
    "answers": [
     {
      "name": "infinite loop",
      "aliases": [
       "endless loop",
-      "infinite loop bug",
-      "loop forever"
+      "infinite loops"
      ],
      "depth": "npe"
     },
@@ -295,7 +290,8 @@
      "name": "logic error",
      "aliases": [
       "logic bug",
-      "logic defect"
+      "logical error",
+      "logic flaw"
      ],
      "depth": "npe"
     },
@@ -303,23 +299,7 @@
      "name": "fencepost error",
      "aliases": [
       "fence-post error",
-      "fencepost"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "moth",
-     "aliases": [
-      "first bug",
-      "Harvard moth"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "boundary condition error",
-     "aliases": [
-      "boundary bug",
-      "edge case bug"
+      "fencepost bug"
      ],
      "depth": "mid"
     },
@@ -327,23 +307,31 @@
      "name": "Bohrbug",
      "aliases": [
       "Bohr bug",
-      "Bohr"
+      "Bohrbugs"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "Mandelbug",
      "aliases": [
-      "Mandel bug",
-      "Mandelbug defect"
+      "Mandelbugs",
+      "Mandel bug"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
-     "name": "Schrödinbug",
+     "name": "moth",
      "aliases": [
-      "Schrodinbug",
-      "Schrödinger bug"
+      "computer moth",
+      "bug moth"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dangling else",
+     "aliases": [
+      "dangling-else",
+      "dangling else problem"
      ],
      "depth": "deep"
     },
@@ -360,25 +348,24 @@
     {
      "kind": "wiki",
      "ref": "Category:Software bugs",
-     "why": "bug-kind articles"
+     "why": "general software defect category"
     },
     {
      "kind": "local",
      "ref": "refs/jargon",
-     "why": "Jargon File folklore bug names"
+     "why": "jargon file entries for folklore bug names"
     }
    ]
   },
   {
-   "subkind": "concurrency defects",
    "name": "concurrency defects",
    "answers": [
     {
      "name": "race condition",
      "aliases": [
       "race",
-      "data race",
-      "race bug"
+      "race bug",
+      "race conditions"
      ],
      "depth": "npe"
     },
@@ -386,7 +373,7 @@
      "name": "deadlock",
      "aliases": [
       "dead lock",
-      "deadly embrace"
+      "deadlocks"
      ],
      "depth": "npe"
     },
@@ -394,31 +381,38 @@
      "name": "livelock",
      "aliases": [
       "live lock",
-      "livelock bug"
+      "livelocks"
      ],
      "depth": "mid"
     },
     {
-     "name": "starvation",
+     "name": "resource starvation",
      "aliases": [
-      "thread starvation",
-      "lock starvation"
+      "starvation",
+      "thread starvation"
      ],
      "depth": "mid"
     },
     {
      "name": "priority inversion",
      "aliases": [
-      "priority-inversion",
-      "inversion"
+      "priority inversion bug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "data race",
+     "aliases": [
+      "data-race",
+      "data race condition"
      ],
      "depth": "mid"
     },
     {
      "name": "lost update",
      "aliases": [
-      "lost write",
-      "lost update bug"
+      "lost updates",
+      "lost write"
      ],
      "depth": "mid"
     },
@@ -433,17 +427,17 @@
     {
      "name": "TOCTOU",
      "aliases": [
-      "time of check time of use",
-      "time-of-check to time-of-use",
-      "TOCTTOU"
+      "TOCTTOU",
+      "time of check to time of use",
+      "time-of-check to time-of-use"
      ],
      "depth": "deep"
     },
     {
      "name": "torn write",
      "aliases": [
-      "torn read",
-      "torn write bug"
+      "torn writes",
+      "tearing"
      ],
      "depth": "deep"
     },
@@ -451,47 +445,24 @@
      "name": "false sharing",
      "aliases": [
       "false-sharing",
-      "cache line false sharing"
+      "cache false sharing"
      ],
      "depth": "deep"
     },
     {
      "name": "lock convoy",
      "aliases": [
-      "convoy",
-      "lock convoying"
+      "lock convoying",
+      "convoy"
      ],
      "depth": "deep"
     },
     {
-     "name": "memory ordering bug",
+     "name": "double-checked locking bug",
      "aliases": [
-      "reordering bug",
-      "memory reordering bug"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "lost wakeup",
-     "aliases": [
-      "missed wakeup",
-      "missed signal"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "double fetch",
-     "aliases": [
-      "double-fetch",
-      "double fetch bug"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "double-checked locking",
-     "aliases": [
-      "DCL",
-      "double checked locking bug"
+      "DCL bug",
+      "double checked locking",
+      "double-checked locking"
      ],
      "depth": "deep"
     },
@@ -499,23 +470,23 @@
      "name": "lock-order inversion",
      "aliases": [
       "lock order inversion",
-      "lock ordering violation"
+      "lock inversion"
      ],
      "depth": "deep"
     },
     {
-     "name": "double unlock",
+     "name": "lost wakeup",
      "aliases": [
-      "double-unlock",
-      "unlock twice"
+      "missed wakeup",
+      "lost wake-up"
      ],
      "depth": "deep"
     },
     {
-     "name": "reentrancy bug",
+     "name": "memory ordering bug",
      "aliases": [
-      "re-entrancy bug",
-      "non-reentrant"
+      "memory reordering bug",
+      "memory reordering"
      ],
      "depth": "deep"
     }
@@ -524,55 +495,41 @@
     {
      "kind": "wiki",
      "ref": "Category:Concurrency control",
-     "why": "concurrency-control articles"
+     "why": "concurrency control topics including locking and races"
     },
     {
      "kind": "local",
-     "ref": "src/linux/kernel/locking",
-     "why": "kernel locking implementations and docs"
+     "ref": "kernel/linux-src/kernel/locking",
+     "why": "kernel locking primitives where these defect classes are documented"
     }
    ]
   },
   {
-   "subkind": "heisenbug",
    "name": "heisenbug",
    "answers": [
     {
      "name": "heisenbug",
      "aliases": [
-      "Heisen bug",
-      "heisen-bug",
-      "Heisenberg bug"
+      "Heisenberg bug",
+      "heisenbugs"
      ],
      "depth": "mid"
     },
     {
-     "name": "probe effect",
+     "name": "Schrödinbug",
      "aliases": [
-      "probe-effect",
-      "observation effect"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "observer effect",
-     "aliases": [
-      "observer-effect bug",
-      "observation-induced bug"
+      "Schroedinbug",
+      "Schrodinbug",
+      "Schrodinger bug"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "local",
-     "ref": "refs/jargon",
-     "why": "Jargon File glossary with heisenbug entry"
-    },
-    {
      "kind": "url",
-     "ref": "http://www.catb.org/jargon/html/index.html",
-     "why": "Jargon File index of folklore terms"
+     "ref": "https://en.wikipedia.org/wiki/Heisenbug",
+     "why": "article on the observation-sensitive bug class"
     }
    ]
   }

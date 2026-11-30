@@ -1,52 +1,17 @@
 [
  {
-  "name": "Global illumination",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Distributed ray tracing",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Beam tracing",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Screen space directional occlusion",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Polynomial texture mapping",
+  "name": "Volumetric lighting",
   "aliases": [],
   "tier": "Memory leak"
  },
  {
-  "name": "Per-pixel lighting",
+  "name": "Color bleeding",
   "aliases": [],
-  "tier": "Null pointer exception"
+  "tier": "Memory leak"
  },
  {
-  "name": "Shadow volume",
+  "name": "Irregular z-buffer",
   "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "Volumetric path tracing",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Cone tracing",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Metropolis light transport",
-  "aliases": [],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  }
 ]

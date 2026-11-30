@@ -11,8 +11,7 @@
  {
   "name": "ticket lock",
   "aliases": [
-   "ticketlock",
-   "ticket spin lock"
+   "ticket spinlock"
   ],
   "sub_kind": "spin locks",
   "depth": "common"
@@ -38,17 +37,17 @@
  {
   "name": "Anderson lock",
   "aliases": [
-   "Anderson's lock",
+   "Anderson array lock",
    "array-based queue lock"
   ],
   "sub_kind": "spin locks",
   "depth": "deep"
  },
  {
-  "name": "qspinlock",
+  "name": "backoff lock",
   "aliases": [
-   "queued spinlock",
-   "queued spin lock"
+   "exponential backoff lock",
+   "test-and-set backoff lock"
   ],
   "sub_kind": "spin locks",
   "depth": "deep"
@@ -57,7 +56,7 @@
   "name": "mutex",
   "aliases": [
    "mutual exclusion lock",
-   "mtx"
+   "mutual exclusion"
   ],
   "sub_kind": "blocking mutexes and semaphores",
   "depth": "common"
@@ -65,8 +64,7 @@
  {
   "name": "semaphore",
   "aliases": [
-   "sem",
-   "counting and binary semaphore"
+   "sema"
   ],
   "sub_kind": "blocking mutexes and semaphores",
   "depth": "common"
@@ -75,7 +73,7 @@
   "name": "binary semaphore",
   "aliases": [
    "binary sem",
-   "mutex semaphore"
+   "bin semaphore"
   ],
   "sub_kind": "blocking mutexes and semaphores",
   "depth": "common"
@@ -87,13 +85,12 @@
    "general semaphore"
   ],
   "sub_kind": "blocking mutexes and semaphores",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "futex",
   "aliases": [
-   "fast userspace mutex",
-   "fast user-space mutex"
+   "fast userspace mutex"
   ],
   "sub_kind": "blocking mutexes and semaphores",
   "depth": "mid"
@@ -101,16 +98,15 @@
  {
   "name": "adaptive mutex",
   "aliases": [
-   "adaptive lock",
-   "adaptive mutual exclusion lock"
+   "adaptive lock"
   ],
   "sub_kind": "blocking mutexes and semaphores",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "rt mutex",
   "aliases": [
-   "RT-mutex",
+   "RT mutex",
    "real-time mutex",
    "rtmutex"
   ],
@@ -121,7 +117,15 @@
   "name": "ww mutex",
   "aliases": [
    "wound-wait mutex",
-   "ww_mutex"
+   "WW mutex"
+  ],
+  "sub_kind": "blocking mutexes and semaphores",
+  "depth": "deep"
+ },
+ {
+  "name": "fast mutex",
+  "aliases": [
+   "executive fast mutex"
   ],
   "sub_kind": "blocking mutexes and semaphores",
   "depth": "deep"
@@ -137,19 +141,10 @@
   "depth": "common"
  },
  {
-  "name": "RCU",
-  "aliases": [
-   "read-copy-update",
-   "read copy update"
-  ],
-  "sub_kind": "reader-writer and read-mostly schemes",
-  "depth": "common"
- },
- {
   "name": "SRW lock",
   "aliases": [
-   "slim reader/writer lock",
-   "slim read-write lock"
+   "slim reader-writer lock",
+   "slim RW lock"
   ],
   "sub_kind": "reader-writer and read-mostly schemes",
   "depth": "mid"
@@ -173,6 +168,15 @@
   "depth": "mid"
  },
  {
+  "name": "RCU",
+  "aliases": [
+   "read-copy-update",
+   "Read-Copy-Update"
+  ],
+  "sub_kind": "reader-writer and read-mostly schemes",
+  "depth": "common"
+ },
+ {
   "name": "qrwlock",
   "aliases": [
    "queued rwlock",
@@ -194,16 +198,16 @@
   "name": "Peterson lock",
   "aliases": [
    "Peterson's algorithm",
-   "Peterson's lock"
+   "Peterson mutex"
   ],
   "sub_kind": "software-only mutual exclusion",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Dekker's algorithm",
   "aliases": [
    "Dekker algorithm",
-   "Dekker's lock"
+   "Dekker mutex"
   ],
   "sub_kind": "software-only mutual exclusion",
   "depth": "mid"
@@ -211,8 +215,8 @@
  {
   "name": "bakery lock",
   "aliases": [
-   "bakery algorithm",
-   "Lamport's bakery"
+   "Lamport's bakery algorithm",
+   "bakery algorithm"
   ],
   "sub_kind": "software-only mutual exclusion",
   "depth": "mid"
@@ -220,8 +224,8 @@
  {
   "name": "filter lock",
   "aliases": [
-   "filter algorithm",
-   "Peterson filter lock"
+   "Peterson filter lock",
+   "n-process Peterson lock"
   ],
   "sub_kind": "software-only mutual exclusion",
   "depth": "deep"
@@ -239,7 +243,7 @@
   "name": "CNA lock",
   "aliases": [
    "compact NUMA-aware lock",
-   "compact NUMA aware lock"
+   "CNA"
   ],
   "sub_kind": "NUMA-aware and scalable locks",
   "depth": "deep"
@@ -248,7 +252,25 @@
   "name": "HMCS lock",
   "aliases": [
    "hierarchical MCS lock",
-   "hierarchical MCS"
+   "HMCS"
+  ],
+  "sub_kind": "NUMA-aware and scalable locks",
+  "depth": "deep"
+ },
+ {
+  "name": "hierarchical backoff lock",
+  "aliases": [
+   "HBO lock",
+   "hierarchical backoff"
+  ],
+  "sub_kind": "NUMA-aware and scalable locks",
+  "depth": "deep"
+ },
+ {
+  "name": "partitioned ticket lock",
+  "aliases": [
+   "partitioned ticket",
+   "PTL lock"
   ],
   "sub_kind": "NUMA-aware and scalable locks",
   "depth": "deep"
@@ -257,16 +279,16 @@
   "name": "Hemlock",
   "aliases": [
    "Hemlock lock",
-   "Hemlock spin lock"
+   "Hemlock spinlock"
   ],
   "sub_kind": "NUMA-aware and scalable locks",
   "depth": "deep"
  },
  {
-  "name": "shuffle lock",
+  "name": "reciprocating lock",
   "aliases": [
-   "shuffling lock",
-   "shuffle-lock"
+   "reciprocating locks",
+   "Reciprocating Lock"
   ],
   "sub_kind": "NUMA-aware and scalable locks",
   "depth": "deep"
@@ -284,46 +306,55 @@
   "name": "table lock",
   "aliases": [
    "table-level lock",
-   "table locking"
+   "LOCK TABLE lock"
   ],
   "sub_kind": "database and transaction locks",
   "depth": "mid"
  },
  {
-  "name": "page lock",
+  "name": "gap lock",
   "aliases": [
-   "page-level lock",
-   "page locking"
+   "gap locks",
+   "gap-lock"
   ],
   "sub_kind": "database and transaction locks",
   "depth": "mid"
+ },
+ {
+  "name": "predicate lock",
+  "aliases": [
+   "predicate locks",
+   "predicate-lock"
+  ],
+  "sub_kind": "database and transaction locks",
+  "depth": "deep"
  },
  {
   "name": "ACCESS EXCLUSIVE lock",
   "aliases": [
    "ACCESS EXCLUSIVE",
-   "access exclusive lock"
+   "AccessExclusiveLock"
   ],
   "sub_kind": "database and transaction locks",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "optimistic lock",
   "aliases": [
    "optimistic locking",
-   "optimistic concurrency control"
+   "optimistic concurrency lock"
   ],
   "sub_kind": "database and transaction locks",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "pessimistic lock",
   "aliases": [
    "pessimistic locking",
-   "pessimistic concurrency control"
+   "pessimistic concurrency lock"
   ],
   "sub_kind": "database and transaction locks",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "two-phase locking",
@@ -335,40 +366,13 @@
   "depth": "mid"
  },
  {
-  "name": "gap lock",
-  "aliases": [
-   "gap locking",
-   "gap-lock"
-  ],
-  "sub_kind": "database and transaction locks",
-  "depth": "deep"
- },
- {
-  "name": "next-key lock",
-  "aliases": [
-   "next-key locking",
-   "next key lock"
-  ],
-  "sub_kind": "database and transaction locks",
-  "depth": "deep"
- },
- {
-  "name": "predicate lock",
-  "aliases": [
-   "predicate locking",
-   "predicate-lock"
-  ],
-  "sub_kind": "database and transaction locks",
-  "depth": "deep"
- },
- {
   "name": "latch",
   "aliases": [
    "lightweight lock",
-   "latching"
+   "short-term lock"
   ],
   "sub_kind": "database and transaction locks",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "exclusive lock",
@@ -389,37 +393,19 @@
   "depth": "common"
  },
  {
-  "name": "update lock",
+  "name": "intention lock",
   "aliases": [
-   "U lock",
-   "update mode lock"
+   "intention lock mode",
+   "intent lock"
   ],
   "sub_kind": "lock modes",
   "depth": "mid"
  },
  {
-  "name": "intention lock",
+  "name": "IS lock",
   "aliases": [
-   "intent lock",
-   "intention mode lock"
-  ],
-  "sub_kind": "lock modes",
-  "depth": "deep"
- },
- {
-  "name": "IX lock",
-  "aliases": [
-   "intention exclusive lock",
-   "intent exclusive lock"
-  ],
-  "sub_kind": "lock modes",
-  "depth": "deep"
- },
- {
-  "name": "SIX lock",
-  "aliases": [
-   "shared intention exclusive lock",
-   "SIX"
+   "intention shared lock",
+   "IS mode"
   ],
   "sub_kind": "lock modes",
   "depth": "deep"
@@ -428,7 +414,7 @@
   "name": "file lock",
   "aliases": [
    "file locking",
-   "file-level lock"
+   "file-lock"
   ],
   "sub_kind": "OS, file and kernel-global locks",
   "depth": "common"
@@ -464,34 +450,25 @@
   "name": "big kernel lock",
   "aliases": [
    "BKL",
-   "big lock"
+   "Big Kernel Lock"
   ],
   "sub_kind": "OS, file and kernel-global locks",
   "depth": "mid"
- },
- {
-  "name": "critical section",
-  "aliases": [
-   "critical region",
-   "CRITICAL_SECTION"
-  ],
-  "sub_kind": "OS, file and kernel-global locks",
-  "depth": "mid"
- },
- {
-  "name": "Giant",
-  "aliases": [
-   "Giant lock",
-   "Giant kernel lock"
-  ],
-  "sub_kind": "OS, file and kernel-global locks",
-  "depth": "deep"
  },
  {
   "name": "brlock",
   "aliases": [
    "big reader lock",
-   "brlocks"
+   "br lock"
+  ],
+  "sub_kind": "OS, file and kernel-global locks",
+  "depth": "deep"
+ },
+ {
+  "name": "lglock",
+  "aliases": [
+   "local-global lock",
+   "lg lock"
   ],
   "sub_kind": "OS, file and kernel-global locks",
   "depth": "deep"
@@ -500,7 +477,16 @@
   "name": "push lock",
   "aliases": [
    "pushlock",
-   "EX_PUSH_LOCK"
+   "executive push lock"
+  ],
+  "sub_kind": "OS, file and kernel-global locks",
+  "depth": "deep"
+ },
+ {
+  "name": "executive spin lock",
+  "aliases": [
+   "executive spinlock",
+   "ExSpinLock"
   ],
   "sub_kind": "OS, file and kernel-global locks",
   "depth": "deep"
@@ -509,7 +495,7 @@
   "name": "ERESOURCE",
   "aliases": [
    "executive resource",
-   "ERESOURCE lock"
+   "Executive Resource"
   ],
   "sub_kind": "OS, file and kernel-global locks",
   "depth": "deep"
@@ -518,16 +504,16 @@
   "name": "global interpreter lock",
   "aliases": [
    "GIL",
-   "global interpreter lock"
+   "Global Interpreter Lock"
   ],
   "sub_kind": "runtime and distributed locks",
   "depth": "common"
  },
  {
-  "name": "named mutex",
+  "name": "intrinsic lock",
   "aliases": [
-   "named mutex object",
-   "named mutexes"
+   "monitor lock",
+   "intrinsic monitor"
   ],
   "sub_kind": "runtime and distributed locks",
   "depth": "mid"
@@ -544,26 +530,17 @@
  {
   "name": "Redlock",
   "aliases": [
-   "RedLock",
+   "Red Lock",
    "Redis distributed lock"
   ],
   "sub_kind": "runtime and distributed locks",
   "depth": "mid"
  },
  {
-  "name": "intrinsic lock",
-  "aliases": [
-   "monitor lock",
-   "synchronized lock"
-  ],
-  "sub_kind": "runtime and distributed locks",
-  "depth": "deep"
- },
- {
   "name": "biased lock",
   "aliases": [
    "biased locking",
-   "biasing lock"
+   "biasable lock"
   ],
   "sub_kind": "runtime and distributed locks",
   "depth": "deep"
@@ -571,8 +548,8 @@
  {
   "name": "thin lock",
   "aliases": [
-   "thin locks",
-   "thin locking"
+   "thin locking",
+   "thin lock word"
   ],
   "sub_kind": "runtime and distributed locks",
   "depth": "deep"

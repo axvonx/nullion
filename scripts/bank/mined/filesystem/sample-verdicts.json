@@ -1,52 +1,52 @@
 {
- "YAFFS": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Flash file system listed in Wikipedia's flash and disk category and the List of file systems. The scope examples place YAFFS at race condition, not memory leak."
- },
- "Logic File System": {
+ "QFS": {
   "member": true,
   "tier_ok": true,
-  "why": "Historic Amiga disk file system in Wikipedia's disk file systems category. Obscure enough for heisenbug."
+  "why": "Quantum File System is named in both the Comparison and List of file systems source lines and has a Wikipedia article; it is a named on-disk SAN filesystem implementation."
  },
- "Smart File System": {
+ "Oracle ACFS": {
   "member": true,
   "tier_ok": true,
-  "why": "AmigaOS disk file system in the disk file systems category and the List of file systems. Specialist-level, so race condition fits."
+  "why": "Named in the List of file systems source line as a cluster filesystem implementation; niche enterprise software, so a deep tier fits."
  },
- "Non-Volatile File System": {
+ "Reliance Nitro": {
   "member": true,
   "tier_ok": true,
-  "why": "Flash file system in the flash file systems category and the Comparison of file systems list. Deep-internals tier fits."
+  "why": "Named in the List of file systems source line as Datalight's embedded flash filesystem; obscure, so heisenbug fits."
  },
- "SFS": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Alias for Self-certifying File System, which is a network/distributed file system and is out of scope. Tier is not decisive here."
- },
- "kernfs": {
+ "JFS2": {
   "member": true,
   "tier_ok": true,
-  "why": "BSD kernel pseudo file system that mounts a file tree, listed as Kernfs (BSD) in the List of file systems. In scope as a pseudo file system."
+  "why": "Named in the List of file systems source line as IBM's AIX JFS2, a distinct implementation from JFS, not a spelling variant; AIX-specific, so a deep tier fits."
  },
- "WinFS": {
+ "OCFS": {
   "member": true,
   "tier_ok": true,
-  "why": "Microsoft relational file system layered on NTFS, in the disk file systems category and the List of file systems. Specialist tier fits."
+  "why": "Named in the Comparison of file systems source line as the original Oracle Cluster File System (OCFS1), distinct from OCFS2 and not itself a variant entry in this batch; obscure, so heisenbug fits."
  },
- "LogFS": {
+ "Veritas Cluster File System": {
   "member": true,
   "tier_ok": true,
-  "why": "Log-structured file system for flash, in both the disk and flash categories. Systems people know it, so memory leak fits."
+  "why": "Named in both the Disk file systems category and List of file systems source lines as Veritas's cluster variant of VxFS; a deep-internals name."
  },
- "AtheOS File System": {
+ "SkyFS": {
   "member": true,
   "tier_ok": true,
-  "why": "Named file system of the AtheOS OS, listed in the List of file systems. Deep-internals tier fits."
+  "why": "Named in the List of file systems source line as the SkyOS filesystem; obscure, so heisenbug fits."
  },
- "CHFS": {
+ "High Throughput File System": {
   "member": true,
   "tier_ok": true,
-  "why": "Flash file system in the flash file systems category and the Comparison of file systems list. Deep-internals tier fits."
+  "why": "Named in the Disk file systems category and List of file systems source lines with its own article; HTFS is an abbreviation, so only the full name is kept as the entry."
+ },
+ "Nasan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the Disk file systems category and List of file systems source lines; obscure, so heisenbug fits."
+ },
+ "TrueFFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the List of file systems source line as M-Systems' flash filesystem; a specialist flash name, so race fits."
  }
 }

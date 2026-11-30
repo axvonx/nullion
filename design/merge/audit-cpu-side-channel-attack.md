@@ -1,6 +1,6 @@
 # Same-answer audit: cpu-side-channel-attack
 
-"Name a CPU side-channel attack": 35 pairs scored.
+"Name a CPU side-channel attack": 36 pairs scored.
 
 ## Suspect aliases (score, line, alias; * = confirmed line)
 

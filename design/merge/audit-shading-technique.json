@@ -1,7 +1,7 @@
 {
  "cid": "shading-technique",
  "prompt": "Name a shading technique",
- "pairs": 102,
+ "pairs": 116,
  "suspects": [
   {
    "score": 0.4,
@@ -20,6 +20,28 @@
    "tiers": [
     "Race condition",
     "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.56,
+   "a": "Voxel cone tracing",
+   "b": "Cone tracing",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.37,
+   "a": "Phong shading",
+   "b": "Phong reflection model",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
    ],
    "vetted": "different"
   },
@@ -102,11 +124,44 @@
   },
   {
    "score": 1.01,
+   "a": "ambient occlusion",
+   "b": "Ray-traced ambient occlusion",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Screen-space global illumination",
+   "b": "Global illumination",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
    "a": "Relief mapping",
    "b": "Relief shading",
    "auto": true,
    "tiers": [
     "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Path tracing",
+   "b": "Volumetric path tracing",
+   "auto": true,
+   "tiers": [
+    "Race condition",
     "Heisenbug"
    ],
    "vetted": "different"
@@ -130,6 +185,17 @@
    "tiers": [
     "Works on my machine",
     "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ray tracing",
+   "b": "Distributed ray tracing",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Heisenbug"
    ],
    "vetted": "different"
   },
@@ -163,6 +229,17 @@
    "tiers": [
     "Heisenbug",
     "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Blinn-Phong",
+   "b": "Phong reflection model",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
    ],
    "vetted": "different"
   }

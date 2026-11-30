@@ -1,3 +1,6 @@
 --- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 4705 chars, stdout 397 chars
 {"files": {"scripts/bank/mined/lock/resolved-00-candidates.json": {"lock": [{"name": "test-and-test-and-set lock", "aliases": ["Test and test-and-set"], "judge": "race", "why": "Named spin lock, listed in scope"}, {"name": "Raymond's algorithm", "aliases": [], "judge": "heisenbug", "why": "Named distributed mutual exclusion algorithm"}]}, "scripts/bank/mined/lock/resolved-00-aliases.json": {}}}
 stderr: usage: 5044 in, 1293 out
+--- gemini via claude:claude-haiku-5-5 call, 6s, exit 0, prompt 4981 chars, stdout 394 chars
+{"files": {"scripts/bank/mined/lock/resolved-00-candidates.json": {"lock": [{"name": "spinlock", "aliases": [], "judge": "off-by-one", "why": "Named spin lock kind, explicitly in scope"}, {"name": "optimistic lock", "aliases": ["optimistic concurrency control"], "judge": "npe", "why": "Named database lock type, explicitly in scope"}]}, "scripts/bank/mined/lock/resolved-00-aliases.json": {}}}
+stderr: usage: 5059 in, 1007 out

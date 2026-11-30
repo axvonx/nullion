@@ -25,15 +25,23 @@ _TITLE = re.compile(r"^(.+?) \(([^()]+)\)$")
 
 
 class _Paren:
-    """Matches "Name (disambiguator)", a Wikipedia title. Not a year or number ("Cloudflare outage (2019)": the date
-    is the name) and not an acronym ("Xerox Network Systems (XNS)"): those brackets are part of what players type."""
+    """Matches "Name (disambiguator)", a Wikipedia title. Not a number or anything dated ("Cloudflare outage (2019)",
+    "Mac Pro (Late 2013)": the date is the name) and not an acronym ("Xerox Network Systems (XNS)"): those brackets
+    are part of what players type."""
 
     @staticmethod
     def match(n: str):
         m = _TITLE.match(n)
-        if m and not re.fullmatch(r"\d+s?|[A-Z][A-Za-z0-9./+-]{0,11}", m.group(2)):
+        if m and not re.fullmatch(r"\d+s?|[A-Z][A-Za-z0-9./+-]{0,11}", m.group(2)) and not re.search(r"\b\d{4}s?\b", m.group(2)):
             return m
         return None
+
+
+def expansion(m) -> list[str]:
+    """The bracket when it spells out the bare acronym ("CTF (Common Trace Format)"): an alias players type too."""
+    bare, words = m.group(1).strip(), re.split(r"[\s-]+", m.group(2).strip())
+    letters = re.sub(r"[^A-Za-z]", "", bare)
+    return [m.group(2).strip()] if len(words) >= 2 and letters and "".join(w[0] for w in words if w).lower() == letters.lower() else []
 
 
 PAREN = _Paren()
@@ -56,6 +64,7 @@ def main() -> None:
     # Loose key of every tiered name/alias -> its line. Inbox lines are not answers yet: a candidate that
     # matches one stays a candidate (the scorer drops the Inbox line once it is scored).
     line_of: dict[str, int] = {}
+    line_names: list[str] = []  # tiered names as written (line_of only keeps loose keys)
     section = None
     for i, l in enumerate(lines):
         if l.startswith("## "):
@@ -63,6 +72,7 @@ def main() -> None:
         elif l.startswith("- ") and section != "Inbox":
             for n in AUTO.sub("", l[2:].strip()).split(" | "):
                 line_of[key(n)] = i
+                line_names.append(n)
 
     merged: dict[str, dict] = {}
     alias_adds: dict[int, list[str]] = {}
@@ -90,23 +100,24 @@ def main() -> None:
             # an alias) under the bare key; a plain candidate with no titled form counts as itself ("Swift" vs
             # "Swift (parallel scripting language)" are two things).
             def bare_of(n: str) -> str:
-                mt = PAREN.match(n)
+                mt = _TITLE.match(n)  # any title shape: "E (1970s text editor)" holds "E" against "E (PC DOS)"
                 return key(mt.group(1) if mt else n)
             bare = bare_of(c["name"])
             titled = next((n for n in [c["name"], *c.get("aliases", [])] if PAREN.match(n) and bare_of(n) == bare), None)
             titles.setdefault(bare, set()).add(key(titled or c["name"]))
     to_inbox: set[str] = set()
+    titled_lines = {key(mt.group(1)) for n in list(line_names) if (mt := _TITLE.match(n))}
 
     for p in prefixes:
         cands = batches[p]
         for c in cands:
             if (mt := PAREN.match(c["name"])):
                 bare = mt.group(1).strip()
-                if key(bare) in line_of or len(titles[key(bare)]) > 1:
+                if key(bare) in line_of or key(bare) in titled_lines or len(titles[key(bare)]) > 1:
                     to_inbox.add(key(c["name"]))
                     print(f"note: {c['name']!r}: its bare name {bare!r} is taken; kept whole and sent to the Inbox")
                 else:
-                    c = {**c, "name": bare, "aliases": [c["name"], *c.get("aliases", [])]}
+                    c = {**c, "name": bare, "aliases": [c["name"], *expansion(mt), *c.get("aliases", [])]}
             if c.get("judge") not in LADDER:
                 raise RuntimeError(f"{p}: {c.get('name')!r} has judge {c.get('judge')!r}")
             names = [c["name"], *c.get("aliases", [])]

@@ -66,7 +66,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: draft
 - XSL attack (auto)
 - Turingery (auto)
 - Davies attack (auto)
-- gardening (cryptanalysis) (auto)
+- gardening | gardening (cryptanalysis) (auto)
 - MDS attack (auto)
 - TAA attack (auto)
 - BHI attack | Branch History Injection (auto)

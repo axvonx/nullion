@@ -13,16 +13,16 @@
   "report"
  ],
  "times": {
-  "baseline": 0.040415048599243164,
-  "scope": 19.618930101394653,
-  "memory": 43.68118405342102,
-  "sources": 4.681810140609741,
-  "pipeline": 98.02709770202637,
-  "promote": 0.559722900390625,
-  "names": 45.63355493545532,
-  "recall": 0.0041141510009765625,
-  "precision": 11.173145055770874,
-  "report": 0.003920793533325195
+  "baseline": 0.033455848693847656,
+  "scope": 0.002599954605102539,
+  "memory": 54.95710587501526,
+  "sources": 0.08141088485717773,
+  "pipeline": 93.41440010070801,
+  "promote": 0.5703628063201904,
+  "names": 39.70769739151001,
+  "recall": 0.005900859832763672,
+  "precision": 12.604749917984009,
+  "report": 0.005846977233886719
  },
  "before": [
   "NTFS",
@@ -64,6 +64,7 @@
   "CephFS",
   "debugfs",
   "JFFS2",
+  "VMFS",
   "GFS2",
   "F2FS",
   "Fossil",
@@ -125,78 +126,32 @@
   "HAMMER",
   "JFS",
   "AFS",
-  "spufs"
- ],
- "mark": {
-  "source-audit.log": 3202,
-  "search-names.log": 1600,
-  "aliases.log": 1082,
-  "discover.log": 1109
- },
- "started": "2026-11-30T15:54:37+00:00",
- "pipeline": 1,
- "commit": "567a81a",
- "scope": "drafted (anchored; the owner may veto)",
- "recall_before": {
-  "hit": 46,
-  "of": 61,
-  "misses": [
-   "AdvFS",
-   "VxFS",
-   "Reiser4",
-   "Tux3",
-   "YAFFS",
-   "LittleFS",
-   "devtmpfs",
-   "bpffs",
-   "securityfs",
-   "Xenix fs",
-   "System V file system",
-   "LFS",
-   "Files-11",
-   "RT-11 file system",
-   "Plan 9 kfs"
-  ],
-  "probe": "memory"
- },
- "plan_was": "none (built before plans)",
- "main_written": [
-  "List of file systems",
-  "Comparison of file systems",
-  "Disk file systems",
-  "Flash file systems"
- ],
- "sources": {
-  "added": [
-   "Category:Disk file systems",
-   "Category:Flash file systems",
-   "refs/wikipedia-lists/Comparison_of_file_systems.links.txt",
-   "refs/wikipedia-lists/List_of_file_systems.links.txt"
-  ],
-  "notes": [],
-  "yield": {
-   "Category:Disk file systems": 81,
-   "refs/wikipedia-lists/Comparison_of_file_systems.links.txt": 337,
-   "Category:Flash file systems": 6,
-   "refs/wikipedia-lists/List_of_file_systems.links.txt": 392
-  },
-  "rejected": [
-   "local kernel/linux/fs (no such path under ~/nullion-corpora)",
-   "local kernel/linux/fs (no such path under ~/nullion-corpora)",
-   "wiki Category:Virtual file systems (no such category in the local index)",
-   "local kernel/linux/fs (no such path under ~/nullion-corpora)",
-   "wiki Category:Virtual file systems (no such category in the local index)",
-   "local kernel/linux/fs (no such path under ~/nullion-corpora)",
-   "url https://en.wikipedia.org/wiki/List_of_file_systems (HTTP 200, 342474 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract)",
-   "url https://en.wikipedia.org/wiki/List_of_file_systems (HTTP 200, 342129 bytes, naming 2 of the missing (LFS, Files-11): needs fetching (fetch-references.py) and an extract)"
-  ],
-  "gaps": 15,
-  "subkind_gaps": [
-   "in-memory and pseudo"
-  ]
- },
- "pipeline_reset": true,
- "added": [
+  "Next3",
+  "TFAT",
+  "AXFS",
+  "Xiafs",
+  "kernfs",
+  "SFS",
+  "Disc Filing System",
+  "Amiga Old File System",
+  "Boot File System",
+  "CMS file system",
+  "Chiron FS",
+  "Episode filesystem",
+  "Fusion-io NVMFS",
+  "Hierarchical File System",
+  "StegFS",
+  "CHFS",
+  "FATX",
+  "MultiVersion File System",
+  "AtheOS File System",
+  "EXOFS",
+  "Live File System",
+  "Logic File System",
+  "Non-Volatile File System",
+  "UVFAT",
+  "CMS Shared File System",
+  "CP/M file system",
   "JFFS",
   "AdvFS",
   "LogFS",
@@ -213,59 +168,101 @@
   "Rubberhose",
   "Log-structured File System (BSD)",
   "Reiser4",
-  "Next3",
-  "TFAT",
-  "AXFS",
-  "Xiafs",
-  "kernfs",
-  "SFS",
-  "Disc Filing System",
-  "Amiga Old File System",
-  "Boot File System",
-  "CMS file system",
-  "Chiron FS",
-  "Episode filesystem",
-  "Fusion-io NVMFS",
-  "Hierarchical File System (IBM MVS)",
-  "StegFS",
-  "CHFS",
-  "FATX",
-  "MultiVersion File System",
-  "AtheOS File System",
-  "EXOFS",
-  "Live File System",
-  "Logic File System",
-  "Non-Volatile File System",
-  "UVFAT",
-  "VMFS",
-  "CMS Shared File System",
-  "CP/M file system"
+  "spufs"
  ],
- "recall_after": {
-  "hit": 52,
-  "of": 61,
+ "mark": {
+  "compare.log": 181,
+  "precision.log": 1907,
+  "source-audit.log": 3202,
+  "merge.log": 1191,
+  "search-names.log": 1600,
+  "aliases.log": 4839,
+  "filter.log": 3233,
+  "escalate.log": 1629,
+  "recall.log": 1601,
+  "promote.log": 3281,
+  "search.log": 1392,
+  "samename.log": 379,
+  "discover.log": 1109,
+  "harvest.log": 305
+ },
+ "started": "2026-11-30T18:25:33+00:00",
+ "pipeline": 1,
+ "commit": "10859a3+dirty",
+ "scope": "existing",
+ "recall_before": {
+  "hit": 51,
+  "of": 55,
   "misses": [
    "LittleFS",
+   "SPIFFS",
    "devtmpfs",
-   "bpffs",
-   "securityfs",
-   "Xenix fs",
-   "System V file system",
-   "LFS",
-   "RT-11 file system",
-   "Plan 9 kfs"
+   "Xenix fs"
+  ],
+  "probe": "memory"
+ },
+ "plan_was": "existing",
+ "sources": {
+  "added": [
+   "Category:Free special-purpose file systems",
+   "Category:Special-purpose file systems"
+  ],
+  "notes": [
+   "hand-added plan sources not harvested before: Category:Free special-purpose file systems, Category:Special-purpose file systems"
+  ],
+  "yield": {
+   "Category:Disk file systems": 57,
+   "refs/wikipedia-lists/Comparison_of_file_systems.links.txt": 312,
+   "Category:Flash file systems": 3
+  },
+  "rejected": [
+   "local kernel/linux-src/fs/jffs2 (shared 0)",
+   "local kernel/linux-src/fs/ubifs (shared 1)",
+   "local kernel/linux-src/fs/squashfs (shared 0)",
+   "local kernel/linux-src/fs/isofs (shared 0)",
+   "local kernel/linux-src/fs/romfs (shared 0)",
+   "local kernel/linux-src/fs/proc (shared 0)",
+   "local kernel/linux-src/fs/sysfs (shared 0)",
+   "local kernel/linux-src/fs/configfs (shared 0)",
+   "local kernel/linux-src/fs/minix (shared 0)",
+   "local kernel/linux-src/fs/hpfs (shared 0)",
+   "local kernel/linux-src/fs/affs (shared 1)"
+  ],
+  "gaps": 4,
+  "subkind_gaps": []
+ },
+ "pipeline_reset": true,
+ "added": [
+  "QFS",
+  "TrueFFS",
+  "Reliance Nitro",
+  "Xsan",
+  "High Throughput File System",
+  "JFS2",
+  "Nasan",
+  "Veritas Cluster File System",
+  "OCFS",
+  "Oracle ACFS",
+  "SkyFS"
+ ],
+ "recall_after": {
+  "hit": 51,
+  "of": 55,
+  "misses": [
+   "LittleFS",
+   "SPIFFS",
+   "devtmpfs",
+   "Xenix fs"
   ]
  },
  "precision": {
-  "members": 9,
+  "members": 10,
   "of": 10,
-  "flagged": [
-   "SFS (Alias for Self-certifying File System, which is a network/distributed file system and is out of scope. Tier is not decisive here.)"
-  ],
-  "tier_off": [
-   "YAFFS"
-  ]
+  "first": "10/10",
+  "inboxed": [],
+  "flagged": [],
+  "tier_off": []
  },
- "summary": "101 -> 144 answers; recall 46->52/61; precision 9/10; 8 calls, 48k in / 56k out; 223s; NO SOURCE for sub-kinds: in-memory and pseudo",
- "finished": "2026-11-30T16:34:44+00:00"
+ "summary": "144 -> 155 answers; recall 51->51/55; precision 10/10; 7 calls, 43k in / 59k out; 201s",
+ "finished": "2026-11-30T18:30:16+00:00"
 }

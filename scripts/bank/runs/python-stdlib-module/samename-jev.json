@@ -98,5 +98,10 @@
 "xml.sax.handler\txml.sax.utils": 0.93,
 "xml.sax.reader\txml.sax.utils": 0.98,
 "posix\tposixpath": 0.99,
-"dbm\tdbm.gnu": 1.01
+"dbm\tdbm.gnu": 1.01,
+"os\tposixmodule": 1.29,
+"_hashopenssl\thashlib": 0.97,
+"_interpretersmodule\tconcurrent.interpreters": 1.25,
+"gc\tgcmodule": 1.09,
+"os\tposix": 1.54
 }

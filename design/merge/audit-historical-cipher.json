@@ -1,9 +1,42 @@
 {
  "cid": "historical-cipher",
  "prompt": "Name a historical cipher",
- "pairs": 37,
+ "pairs": 55,
  "suspects": [],
  "dups": [
+  {
+   "score": 1.91,
+   "a": "Cardan grille",
+   "b": "Grille",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.07,
+   "a": "Rotor machine",
+   "b": "Hebern machine",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Polyalphabetic cipher",
+   "b": "The Alphabet Cipher",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
   {
    "score": 1.03,
    "a": "ADFGVX",
@@ -12,6 +45,17 @@
    "tiers": [
     "Works on my machine",
     "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Columnar transposition",
+   "b": "Transposition cipher",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
    ],
    "vetted": "different"
   }

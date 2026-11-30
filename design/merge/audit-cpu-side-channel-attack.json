@@ -1,7 +1,7 @@
 {
  "cid": "cpu-side-channel-attack",
  "prompt": "Name a CPU side-channel attack",
- "pairs": 35,
+ "pairs": 36,
  "suspects": [],
  "dups": [
   {
@@ -24,7 +24,7 @@
     "Off-by-one",
     "Off-by-one"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.33,
@@ -57,7 +57,7 @@
     "Off-by-one",
     "Null pointer exception"
    ],
-   "vetted": "same"
+   "vetted": "different"
   },
   {
    "score": 1.16,

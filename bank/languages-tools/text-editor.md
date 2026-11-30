@@ -195,7 +195,6 @@ id: text-editor · domain: languages-tools · status: approved
 - elementary Code (auto)
 - DeforaOS Editor (auto)
 - EDT (Univac) (auto)
-- E (PC DOS) (auto)
 - ED (CP/M) (auto)
 - QUED/M (auto)
 - GoMate (auto)
@@ -231,3 +230,4 @@ id: text-editor · domain: languages-tools · status: approved
 - TeXShop (suggested: leak)
 - sed (suggested: leak)
 - TPU (suggested: race)
+- E (PC DOS) (suggested: heisenbug)
