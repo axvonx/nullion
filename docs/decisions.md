@@ -24,3 +24,29 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   `bank/themes.md` pins themed categories onto days (fixed dates, nth weekdays like Ada Lovelace Day's `2nd-tue-10`, Cyber Monday's `4th-thu-11+4`, `day-256`) and boosts observance months (`MM` or `MM-DD..MM-DD`, MONTH_BOOST = 3; regional months like Black History Month Feb US / Oct UK are boosted in both, since one global schedule cannot follow a player's country). Endless should use the same entry
   levels, deeper as the player descends (ROADMAP's schedule item). Open: how many broad categories make chance alone
   balance well, and whether krillion-style qualifiers ("released before 2000") should mint extra prompts from one bank.
+- **Content control panel (pinned 2026-11-30, not built).** Today every batch is "owner asks, one Claude session
+  coordinates". As categories multiply, the owner wants one place to see running builds and their progress, issues
+  and errors, open an agent console to debug, and submit category or domain ideas, with cheap models doing cheap work.
+  Recommendation (Claude, 2026-11-30): **compose, don't build a panel yet.** The pipeline still changes weekly, so a
+  bespoke console would mostly be rework, and the project rule (no infrastructure before playtests justify it) applies
+  in spirit. In order of value per effort:
+  1. *Status:* the state already exists as files (`scripts/bank/runs/<id>/state.json`, stage logs, gates, token
+     usage lines). A generated read-only status page (or `bank:build -- status` grown a few columns: stage, gate
+     failures, tokens, age) covers "what is running, what broke" with no server.
+  2. *Ideas intake:* GitHub Issues with an issue form and a `category-idea` label, the same channel as missed-answer
+     reports (locked decision: GitHub links). A scheduled Sonnet agent can triage new ideas into the
+     `REVIEW-categories` sheet format (rank, source, reason).
+  3. *Agent console:* Claude Code itself: Agent View (`claude agents`) lists many sessions; cloud sessions and Remote
+     Control reach them from a phone. Repo-defined subagents (`.claude/agents/*.md`, `model: sonnet` in the
+     frontmatter) route cheap jobs (idea scouting, sheet triage) off Opus without a custom UI.
+  4. *Orchestration, only when batch runs become routine or scheduled:* wrap `build.py`'s per-category work as Prefect
+     flows (Python-native decorators, a self-hosted UI on SQLite with run history, logs and retries) after a one-day
+     spike. Windmill fits better if forms and approval steps matter more (but needs Postgres and Docker, and is AGPL);
+     Dagster's asset model ("a category is an asset") is attractive but heavier. Langfuse adds cost per model and per
+     stage if the usage lines in the logs stop being enough.
+  Revisit when: more than one batch a day, or the owner wants to queue work without a session open.
+- **Model per pipeline stage (pinned 2026-11-30, to measure, not decided).** `scripts/bank/llm.py` has haiku, sonnet
+  and gemini backends; stages pick theirs in code. Idea: "thinking-heavy, token-light" stages on Sonnet (the
+  re-source memory call that proposes sources, the plan, choose_pins, inbox-triage already), token-heavy ones stay on
+  Haiku (the filter passes, aliases, search queries). Make the model a per-stage table, then A/B a handful of categories
+  per change (recall, precision, sources verified, tokens) before switching anything: baseline before blame.
