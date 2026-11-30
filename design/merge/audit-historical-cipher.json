@@ -1,0 +1,19 @@
+{
+ "cid": "historical-cipher",
+ "prompt": "Name a historical cipher",
+ "pairs": 37,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.03,
+   "a": "ADFGVX",
+   "b": "ADFGX",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

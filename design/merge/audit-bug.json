@@ -1,0 +1,228 @@
+{
+ "cid": "bug",
+ "prompt": "Name a type of bug",
+ "pairs": 140,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.6,
+   "a": "Out-of-bounds array index",
+   "b": "Out-of-bounds access",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.33,
+   "a": "stack overflow",
+   "b": "Stack-based buffer overflow",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.19,
+   "a": "Buffer underwrite",
+   "b": "Buffer under-read",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.12,
+   "a": "CSV injection",
+   "b": "ANSI injection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "race condition",
+   "b": "Signal handler race condition",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "HTTP request splitting",
+   "b": "HTTP request smuggling",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "EL injection",
+   "b": "Eval injection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Code injection",
+   "b": "Eval injection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Out-of-bounds access",
+   "b": "Out-of-bounds read",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Code injection",
+   "b": "EL injection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "buffer overflow",
+   "b": "Stack-based buffer overflow",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "buffer overflow",
+   "b": "Heap-based buffer overflow",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "XPath injection",
+   "b": "XML injection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Stack-based buffer overflow",
+   "b": "Heap-based buffer overflow",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "SQL injection",
+   "b": "HQL injection",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Out-of-bounds write",
+   "b": "Out-of-bounds read",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Out-of-bounds array index",
+   "b": "Out-of-bounds write",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Out-of-bounds access",
+   "b": "Out-of-bounds write",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "File descriptor leak",
+   "b": "Stale file descriptor",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Code injection",
+   "b": "LDAP injection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

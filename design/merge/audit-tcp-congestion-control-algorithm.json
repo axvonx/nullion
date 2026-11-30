@@ -1,0 +1,52 @@
+{
+ "cid": "tcp-congestion-control-algorithm",
+ "prompt": "Name a TCP congestion control algorithm",
+ "pairs": 27,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.67,
+   "a": "TCP Vegas",
+   "b": "TCP-NV",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "TCP Westwood+",
+   "b": "TCP Westwood",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Reno",
+   "b": "Veno",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Reno",
+   "b": "NewReno",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

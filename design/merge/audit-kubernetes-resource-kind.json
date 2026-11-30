@@ -1,0 +1,107 @@
+{
+ "cid": "kubernetes-resource-kind",
+ "prompt": "Name a Kubernetes resource kind",
+ "pairs": 86,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.1,
+   "a": "LeaseCandidate",
+   "b": "Lease",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "CompositePodGroup",
+   "b": "PodGroup",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "RoleBinding",
+   "b": "ClusterRoleBinding",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ResourceClaimTemplate",
+   "b": "ResourceClaim",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "MutatingWebhookConfiguration",
+   "b": "ValidatingWebhookConfiguration",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "MutatingAdmissionPolicyBinding",
+   "b": "ValidatingAdmissionPolicyBinding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "MutatingAdmissionPolicy",
+   "b": "ValidatingAdmissionPolicy",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Endpoints",
+   "b": "EndpointSlice",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ClusterRole",
+   "b": "Role",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

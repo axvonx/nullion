@@ -1,0 +1,170 @@
+{
+ "cid": "shading-technique",
+ "prompt": "Name a shading technique",
+ "pairs": 102,
+ "suspects": [
+  {
+   "score": 0.4,
+   "line": "Charlie sheen",
+   "alias": "Charlie BRDF",
+   "auto": true,
+   "vetted": "keep"
+  }
+ ],
+ "dups": [
+  {
+   "score": 1.58,
+   "a": "clustered shading",
+   "b": "Forward+",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.11,
+   "a": "Radiosity",
+   "b": "Virtual point lights",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "deferred shading",
+   "b": "Decoupled deferred shading",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "parallax mapping",
+   "b": "Parallax occlusion mapping",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "deferred shading",
+   "b": "Tiled deferred shading",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Forward shading",
+   "b": "Forward+",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "deferred shading",
+   "b": "Neural shading",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "deferred shading",
+   "b": "Deferred lighting",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Relief mapping",
+   "b": "Relief shading",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Forward shading",
+   "b": "clustered shading",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ray tracing",
+   "b": "Path tracing",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Phong shading",
+   "b": "Blinn-Phong",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Lambertian shading",
+   "b": "Half-Lambert",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Decoupled deferred shading",
+   "b": "Tiled deferred shading",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

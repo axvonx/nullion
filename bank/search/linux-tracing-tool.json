@@ -191,7 +191,6 @@
  "preemptoff": "ftrace preemptoff tracer Linux",
  "wakeup_rt": "ftrace wakeup_rt tracer Linux",
  "reset-trace": "Linux ftrace reset trace command",
- "reset-ftrace": "Linux ftrace reset tracing state",
  "loads": "bcc loads tool eBPF load averages",
  "profile": "bcc profile tool eBPF CPU stack sampling",
  "deadlock": "deadlock Linux kernel lock tracing",

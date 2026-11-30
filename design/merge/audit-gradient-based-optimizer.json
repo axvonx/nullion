@@ -1,0 +1,194 @@
+{
+ "cid": "gradient-based-optimizer",
+ "prompt": "Name a gradient-based optimizer",
+ "pairs": 47,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.97,
+   "a": "Momentum",
+   "b": "momentum SGD",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ]
+  },
+  {
+   "score": 1.42,
+   "a": "Adagrad",
+   "b": "AdaGrad-Norm",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.26,
+   "a": "Conjugate gradient",
+   "b": "nonlinear conjugate gradient",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "SGD",
+   "b": "Momentum",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "SGD",
+   "b": "momentum SGD",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "AdamW",
+   "b": "Schedule-Free AdamW",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Adam",
+   "b": "Adam-mini",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "SGD",
+   "b": "ASGD",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Momentum",
+   "b": "Nesterov accelerated gradient",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "LARS",
+   "b": "LAMB",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "SGD",
+   "b": "Proximal gradient descent",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "L-BFGS",
+   "b": "BFGS",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "AdamW",
+   "b": "NAdam",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Adam",
+   "b": "RAdam",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Adam",
+   "b": "NAdam",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Adam",
+   "b": "Adamax",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Adam",
+   "b": "AdamW",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

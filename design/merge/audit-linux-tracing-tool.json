@@ -1,0 +1,150 @@
+{
+ "cid": "linux-tracing-tool",
+ "prompt": "Name a Linux tracing tool",
+ "pairs": 36,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.91,
+   "a": "function_graph",
+   "b": "funcgraph",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.22,
+   "a": "wakeuptime",
+   "b": "wakeup_rt",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.2,
+   "a": "trace-cmd",
+   "b": "trace",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.12,
+   "a": "wakeup",
+   "b": "wakeuptime",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.11,
+   "a": "perf",
+   "b": "perf-stat-hist",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "wakeup",
+   "b": "wakeup_rt",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "wakeup",
+   "b": "wakeup_dl",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "trace",
+   "b": "trace events",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "reset-trace",
+   "b": "reset-ftrace",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.03,
+   "a": "perf",
+   "b": "perf-tools",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "LTTng",
+   "b": "LTTng-UST",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "function",
+   "b": "function_graph",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "eBPF",
+   "b": "BCC",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "cid": "serialization-format",
+ "prompt": "Name a data serialization format",
+ "pairs": 21,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.01,
+   "a": "JSON",
+   "b": "JSON Lines",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "JSON",
+   "b": "UBJSON",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "JSON",
+   "b": "Smile",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "JSON",
+   "b": "BSON",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "CSV",
+   "b": "TSV",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "BSON",
+   "b": "UBJSON",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

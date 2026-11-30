@@ -1,0 +1,19 @@
+{
+ "cid": "instruction-set-architecture",
+ "prompt": "Name an instruction set architecture",
+ "pairs": 40,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.0,
+   "a": "ARM",
+   "b": "AArch64",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

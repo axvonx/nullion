@@ -1,0 +1,30 @@
+{
+ "cid": "compiler",
+ "prompt": "Name a compiler",
+ "pairs": 110,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.55,
+   "a": "OCaml",
+   "b": "ocamlc",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "Clang",
+   "b": "LLVM",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

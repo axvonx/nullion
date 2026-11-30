@@ -1,0 +1,100 @@
+# Same-answer audit: complexity-class
+
+"Name a complexity class": 306 pairs scored.
+
+## Suspect aliases (score, line, alias; * = confirmed line)
+
+- none
+
+## Possible duplicates (score, a / b, tiers; * = a confirmed line)
+
+- 1.91 NEXP_plo / NEXP/poly (Heisenbug / Heisenbug)
+- 1.74 MIP* / QMIP (Works on my machine / Heisenbug) *
+- 1.70 MIP* / MIP*_cme (Works on my machine / Heisenbug) *
+- 1.68 NEXP_plo / NEXP (Heisenbug / Heisenbug)
+- 1.56 QIP / QIP(3) (Heisenbug / Heisenbug)
+- 1.56 PSPACE / NPSPACE (Null pointer exception / Heisenbug)
+- 1.56 AP / AH_plo (Memory leak / Heisenbug)
+- 1.52 AH / AH_plo (Race condition / Heisenbug)
+- 1.36 QMIP_cme / QMIP (Heisenbug / Heisenbug)
+- 1.32 BQP/mpoly / BQP/poly (Heisenbug / Heisenbug)
+- 1.29 MIP* / MIP*_fe (Works on my machine / Heisenbug) *
+- 1.28 QIP / QIP(2) (Heisenbug / Heisenbug)
+- 1.28 P^PP / P^Sharp-P (Memory leak / Heisenbug)
+- 1.17 EXP_plo / EXP^NP (Heisenbug / Heisenbug)
+- 1.16 QMIP_le / QMIP (Heisenbug / Heisenbug)
+- 1.15 QMIP_cme / QMIP_le (Heisenbug / Heisenbug)
+- 1.13 MIP*_cme / MIP (Heisenbug / Heisenbug)
+- 1.12 AM / MA (Heisenbug / Heisenbug)
+- 1.08 RG(3) / RG (Heisenbug / Heisenbug)
+- 1.08 QRG(1) / QRG (Heisenbug / Heisenbug)
+- 1.08 PSPACE / BQPSPACE (Null pointer exception / Heisenbug)
+- 1.08 MIP*_fe / MIP (Heisenbug / Heisenbug)
+- 1.07 RG(2) / RG (Heisenbug / Heisenbug)
+- 1.07 QRG(2) / QRG (Heisenbug / Heisenbug)
+- 1.07 QMIP_fe / QMIP (Heisenbug / Heisenbug)
+- 1.07 QMIP_cme / QMIP_fe (Heisenbug / Heisenbug)
+- 1.07 MIP* / QIP (Works on my machine / Heisenbug) *
+- 1.06 #P / +P (Heisenbug / Heisenbug)
+- 1.05 RG(1) / RG (Heisenbug / Heisenbug)
+- 1.05 QMIP_cme / QMIP_ne (Heisenbug / Heisenbug)
+- 1.05 NEXP / ER (Heisenbug / Heisenbug)
+- 1.05 MIP*_fe / QMIP_fe (Heisenbug / Heisenbug)
+- 1.05 MIP*_cme / QMIP_cme (Heisenbug / Heisenbug)
+- 1.05 EXP_plo / NEXP_plo (Heisenbug / Heisenbug)
+- 1.05 EXP_plo / +EXP (Heisenbug / Heisenbug)
+- 1.04 QRG(2) / RG (Heisenbug / Heisenbug)
+- 1.04 QMIP_le / QMIP_ne (Heisenbug / Heisenbug)
+- 1.04 QMIP_fe / QMIP_le (Heisenbug / Heisenbug)
+- 1.04 QAM / QMA (Heisenbug / Heisenbug)
+- 1.03 QRG(1) / RG (Heisenbug / Heisenbug)
+- 1.03 QMIP_ne / QMIP (Heisenbug / Heisenbug)
+- 1.03 IP / IPP (Memory leak / Memory leak)
+- 1.03 EXP / EXP_plo (Memory leak / Heisenbug)
+- 1.02 QSZK / NIQSZK (Heisenbug / Heisenbug)
+- 1.02 QRG(1) / RG(1) (Heisenbug / Heisenbug)
+- 1.02 QCMA/qpoly / QMA/qpoly (Heisenbug / Heisenbug)
+- 1.02 BQP / BQP/mpoly (Works on my machine / Heisenbug) *
+- 1.01 QRG(2) / RG(2) (Heisenbug / Heisenbug)
+- 1.01 QMIP_fe / QMIP_ne (Heisenbug / Heisenbug)
+- 1.01 QMA/mpoly / QMA (Heisenbug / Heisenbug)
+- 1.01 EXP / +EXP (Memory leak / Heisenbug)
+- 1.01 BQP / SBQP (Works on my machine / Heisenbug) *
+- 1.00 ZPP / RP (Heisenbug / Heisenbug)
+- 1.00 SZK / QSZK (Memory leak / Heisenbug)
+- 1.00 SZK / NISZK (Memory leak / Heisenbug)
+- 1.00 RL / L (Race condition / Heisenbug)
+- 1.00 QRG / RG (Heisenbug / Heisenbug)
+- 1.00 QMA/qpoly / QMA (Heisenbug / Heisenbug)
+- 1.00 QMA(2) / QMA (Heisenbug / Heisenbug)
+- 1.00 QIP / QMIP (Heisenbug / Heisenbug)
+- 1.00 QCMA / QMA (Heisenbug / Heisenbug)
+- 1.00 QCMA / QCMA/qpoly (Heisenbug / Heisenbug)
+- 1.00 QCMA / MA (Heisenbug / Heisenbug)
+- 1.00 PSPACE / PSPACE/poly (Null pointer exception / Heisenbug)
+- 1.00 PSPACE / PPSPACE (Null pointer exception / Heisenbug)
+- 1.00 PSPACE / EXPSPACE (Null pointer exception / Heisenbug)
+- 1.00 PR / R (Heisenbug / Heisenbug)
+- 1.00 PP / PP/poly (Memory leak / Heisenbug)
+- 1.00 PP / BPP (Memory leak / Race condition)
+- 1.00 P / RP (Off-by-one / Heisenbug)
+- 1.00 P / P/poly (Off-by-one / Works on my machine) *
+- 1.00 NPSPACE / PPSPACE (Heisenbug / Heisenbug)
+- 1.00 NP / NP/poly (Off-by-one / Heisenbug)
+- 1.00 NP / NEXP (Off-by-one / Heisenbug)
+- 1.00 NP / (NP-cap-coNP)/poly (Off-by-one / Heisenbug)
+- 1.00 NEXP / NEXP/poly (Heisenbug / Heisenbug)
+- 1.00 MIP* / MIP (Works on my machine / Heisenbug) *
+- 1.00 MIP / QMIP (Heisenbug / Heisenbug)
+- 1.00 MA / QMA (Heisenbug / Heisenbug)
+- 1.00 MA / MAEXP (Heisenbug / Heisenbug)
+- 1.00 IP / QIP (Memory leak / Heisenbug)
+- 1.00 IP / MIP (Memory leak / Heisenbug)
+- 1.00 EXP / PEXP (Memory leak / Heisenbug)
+- 1.00 EXP / NEXP (Memory leak / Heisenbug)
+- 1.00 BQP / PostBQP (Works on my machine / Heisenbug) *
+- 1.00 BQP / BQP/qpoly (Works on my machine / Heisenbug) *
+- 1.00 BQP / BQP/poly (Works on my machine / Heisenbug) *
+- 1.00 BQP / BPP (Works on my machine / Race condition) *
+- 1.00 BPP / PostBPP (Race condition / Heisenbug)
+- 1.00 AM / QAM (Heisenbug / Heisenbug)

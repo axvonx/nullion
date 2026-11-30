@@ -1,0 +1,162 @@
+{
+ "cid": "cpu-side-channel-attack",
+ "prompt": "Name a CPU side-channel attack",
+ "pairs": 35,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.64,
+   "a": "Branch History Injection",
+   "b": "Branch target injection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.38,
+   "a": "Spectre",
+   "b": "Spectre-PHT",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Off-by-one"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.33,
+   "a": "Branch Privilege Injection",
+   "b": "Branch target injection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.17,
+   "a": "Register File Data Sampling",
+   "b": "Microarchitectural Data Sampling",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.16,
+   "a": "Spectre",
+   "b": "Spectre v1",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.16,
+   "a": "Branch Privilege Injection",
+   "b": "Branch History Injection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.14,
+   "a": "Meltdown",
+   "b": "MeltdownPrime",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "Spectre",
+   "b": "SpectrePrime",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "Fallout",
+   "b": "Microarchitectural Data Sampling",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Spectre",
+   "b": "Spectre v4",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Spectre",
+   "b": "Spectre v2",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Spectre",
+   "b": "SpectreRSB",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Gather Data Sampling",
+   "b": "Register File Data Sampling",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Flush+Reload",
+   "b": "Flush+Flush",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

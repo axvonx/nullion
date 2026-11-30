@@ -1,0 +1,85 @@
+{
+ "cid": "graph-algorithm",
+ "prompt": "Name a graph algorithm",
+ "pairs": 53,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.84,
+   "a": "Gabow's algorithm",
+   "b": "Gabow's path-based SCC algorithm",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.02,
+   "a": "breadth-first search",
+   "b": "Lexicographic breadth-first search",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "breadth-first search",
+   "b": "bidirectional search",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "depth-first search",
+   "b": "Iterative deepening DFS",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Tarjan's strongly connected components algorithm",
+   "b": "Kosaraju's algorithm",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Dijkstra's algorithm",
+   "b": "Dial's algorithm",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "A* search",
+   "b": "Jump Point Search",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

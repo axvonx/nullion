@@ -1,0 +1,151 @@
+{
+ "cid": "linux-device-node",
+ "prompt": "Name a Linux device node",
+ "pairs": 120,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.56,
+   "a": "/dev/uinput",
+   "b": "/dev/input/uinput",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.44,
+   "a": "/dev/rtc0",
+   "b": "/dev/rtc",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.22,
+   "a": "/dev/userio",
+   "b": "/dev/cuse",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.12,
+   "a": "/dev/st0",
+   "b": "/dev/nst0",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "/dev/kmem",
+   "b": "/dev/oldmem",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "/dev/vda",
+   "b": "/dev/xvda",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "/dev/tty0",
+   "b": "/dev/tty",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "/dev/input/mice",
+   "b": "/dev/input/mouse0",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "/dev/sda",
+   "b": "/dev/vda",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "/dev/sda",
+   "b": "/dev/hda",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "/dev/mem",
+   "b": "/dev/oldmem",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "/dev/vcs",
+   "b": "/dev/vcsa",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "/dev/sda",
+   "b": "/dev/dasda",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

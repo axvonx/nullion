@@ -1,0 +1,106 @@
+{
+ "cid": "sorting-algorithm",
+ "prompt": "Name a sorting algorithm",
+ "pairs": 39,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.98,
+   "a": "selection sort",
+   "b": "straight selection sort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.87,
+   "a": "bitonic sort",
+   "b": "bitonic sorter",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.07,
+   "a": "quicksort",
+   "b": "pdqsort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "merge sort",
+   "b": "oscillating merge sort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "merge sort",
+   "b": "Block sort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "insertion sort",
+   "b": "library sort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "bubble sort",
+   "b": "cocktail shaker sort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "quicksort",
+   "b": "multi-key quicksort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "merge sort",
+   "b": "Batcher odd–even mergesort",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

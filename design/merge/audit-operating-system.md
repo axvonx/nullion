@@ -1,0 +1,1611 @@
+# Same-answer audit: operating-system
+
+"Name an operating system": 6466 pairs scored.
+
+## Suspect aliases (score, line, alias; * = confirmed line)
+
+- 0.02 OS/360 / Al Ciriello
+- 0.05 Windows 12 / Hudson Valley
+- 0.05 Xiaomi HyperOS / ThePaper OS
+- 0.07 BackTrack / Midoflow
+- 0.10 Imagineos / GoblinX
+- 0.11 Happy MacLinux / Open Tech Lab
+- 0.12 Miru directory server / ocean
+- 0.13 Android KitKat / Shahriar
+- 0.13 Nura / pmOS
+- 0.13 Ubix Linux / Universal Business Intelligence Computing System
+- 0.13 Windows 12 / Next Valley
+- 0.14 SabineOS / Doscthbm
+- 0.16 Zephyr / Rocket
+- 0.16 dotOS / DroidOnTime
+- 0.19 GeckOS / OS/A
+- 0.20 Happy MacLinux / opentechlab.org
+- 0.20 Intent / Elate
+- 0.21 PrivatOS / Silent OS
+- 0.21 ravynOS / AiryxOS
+- 0.22 United Linux / LLC
+- 0.25 Gentoo Linux / Enoch
+- 0.25 Googlebook OS / ALOS
+- 0.26 GeckOS / OS/A65
+- 0.30 Googlebook OS / Aluminum OS
+- 0.30 StartOS / Ylmf OS
+- 0.31 Intent / TAOS
+- 0.31 Portfolio / 3DO OS
+- 0.32 Android 12 / Snow Coner
+- 0.34 Xiaomi HyperOS / Pengpai OS
+- 0.36 Apple ProDOS / P16
+- 0.36 Jessy / ob Edit Service SYstem
+- 0.37 Aurora / Eeebuntu
+- 0.39 Windows 10, version 20H2 / 2009
+- 0.40 ArtistX / Mediainlinux
+- 0.40 Nura / Postmarket OS
+- 0.41 DGA4131 FW_248 / VBNT-O firmware
+- 0.41 Googlebook OS / Aluminium OS
+- 0.42 Aurora / EeeUbuntu
+- 0.43 DEMOS / UNAS
+- 0.45 NeoKylin / COSIX Linux
+- 0.45 STOP OS / BAE STOP
+- 0.45 Xiaomi HyperOS / SurgeOS
+- 0.47 openSUSE MicroOS / Micro Service OS
+- 0.48 Zephyr / Wind River Rocket
+- 0.49 Zephyr / Virtuoso RTOS
+
+## Possible duplicates (score, a / b, tiers; * = a confirmed line)
+
+- 1.99 Firefox OS / B2G OS (Memory leak / Heisenbug)
+- 1.99 Cray Operating System / COS (Heisenbug / Heisenbug)
+- 1.98 Xbox 360 system software / 360 OS (Heisenbug / Heisenbug)
+- 1.98 Research Unix / Version 7 Unix (Race condition / Heisenbug)
+- 1.98 NX-OS / Cisco NX-OS (Heisenbug / Heisenbug)
+- 1.98 IBM Academic Operating System / Academic Operating System (Heisenbug / Heisenbug)
+- 1.98 Apache Mynewt OS / Apache Mynewt (Heisenbug / Heisenbug)
+- 1.97 Windows Vista / Windows Longhorn (Null pointer exception / Heisenbug)
+- 1.97 Qimo 4 Kids / Qimo (Heisenbug / Heisenbug)
+- 1.97 IBM Workplace OS / Workplace OS (Heisenbug / Heisenbug)
+- 1.97 BSD / Berkeley Software Distribution (Null pointer exception / Memory leak)
+- 1.96 IBM PC DOS / PC DOS (Null pointer exception / Memory leak)
+- 1.96 IBM CP-40 / CP-40 (Heisenbug / Heisenbug)
+- 1.95 PorteuX / Porteus (Heisenbug / Heisenbug)
+- 1.94 TOSS / Tri-Lab Operating System (Heisenbug / Heisenbug)
+- 1.93 Windows / Microsoft Windows (Off-by-one / Off-by-one) *
+- 1.93 Azure Sphere / Azure Sphere OS (Memory leak / Heisenbug)
+- 1.92 Oracle Linux / Oracle Unbreakable Linux (Memory leak / Heisenbug)
+- 1.92 Neptune / Windows Neptune (Null pointer exception / Race condition)
+- 1.92 MDOS / Myarc Disk Operating System (Heisenbug / Heisenbug)
+- 1.91 RDOS / Data General RDOS (Heisenbug / Heisenbug)
+- 1.91 MOS / Acorn MOS (Heisenbug / Heisenbug)
+- 1.90 OSF/1 / Tru64 UNIX (Heisenbug / Heisenbug)
+- 1.90 HPE Cray Operating System / COS (Heisenbug / Heisenbug)
+- 1.89 MULTOS / MultiTOS (Heisenbug / Heisenbug)
+- 1.88 UNIVAC EXEC 8 / EXEC 8 (Heisenbug / Heisenbug)
+- 1.87 Boot-root / tomsrtbt (Heisenbug / Heisenbug)
+- 1.86 openSUSE MicroOS / MicroOS (Heisenbug / Heisenbug)
+- 1.86 NexentaStor / Nexenta OS (Heisenbug / Heisenbug)
+- 1.86 Lisa OS / Lisa Office System (Heisenbug / Heisenbug)
+- 1.84 UOS / Unity Operating System (Heisenbug / Heisenbug)
+- 1.84 Brew Mobile Platform / Binary Runtime Environment for Wireless (Heisenbug / Heisenbug)
+- 1.83 360 OS / OS/360 (Heisenbug / Heisenbug)
+- 1.82 Windows RT / Windows 8 RT (Memory leak / Heisenbug)
+- 1.82 SlimRoms / SlimRom (Heisenbug / Heisenbug)
+- 1.82 Multi-Environment Real-Time / UX/RT (Heisenbug / Heisenbug)
+- 1.82 Control Program Facility / OS/360 PCP (Heisenbug / Heisenbug)
+- 1.82 Arch Linux / Ark Linux (Null pointer exception / Heisenbug)
+- 1.81 Multi-tasking MS-DOS 4.0 / MS-DOS 4.0 (Heisenbug / Heisenbug)
+- 1.80 Splashtop OS / Splashtop (Heisenbug / Heisenbug)
+- 1.80 Minix / MINI-UNIX (Race condition / Heisenbug) *
+- 1.78 SHARE Operating System / Time Sharing Operating System (Heisenbug / Heisenbug)
+- 1.78 RED OS / RedOS Linux (Heisenbug / Heisenbug)
+- 1.78 Magic Cap / MagiC (Heisenbug / Heisenbug)
+- 1.77 PICO OS / iPod software (Heisenbug / Heisenbug)
+- 1.77 Mabox Linux / Madbox Linux (Heisenbug / Heisenbug)
+- 1.76 Xenta OS / Nexenta OS (Heisenbug / Heisenbug)
+- 1.76 MTS system architecture / Michigan Terminal System (Heisenbug / Heisenbug)
+- 1.76 Cray Operating System / HPE Cray Operating System (Heisenbug / Heisenbug)
+- 1.76 Arch Linux / Archie Linux (Null pointer exception / Null pointer exception)
+- 1.75 THE multiprogramming system / RC 4000 Multiprogramming System (Heisenbug / Heisenbug) *
+- 1.75 SO3 / UNIVAC OS/3 (Heisenbug / Heisenbug)
+- 1.75 Loc-OS / Honeywell LOCK (Heisenbug / Heisenbug)
+- 1.74 Commercial Operating System / COS (Heisenbug / Heisenbug)
+- 1.74 ALT Linux / Alter Linux (Race condition / Heisenbug)
+- 1.73 elementary OS / Element OS (Memory leak / Heisenbug)
+- 1.73 Xinuos OpenServer / SO (Race condition / Heisenbug)
+- 1.73 OSIV/MSP / Fujitsu MSP (Heisenbug / Heisenbug)
+- 1.72 Phoenix OS / PhoeNUX OS (Heisenbug / Heisenbug)
+- 1.69 Windows 3.1x / Windows 3.x (Null pointer exception / Null pointer exception)
+- 1.69 VM-CP / VM (Heisenbug / Heisenbug)
+- 1.69 Unix / AT&T UNIX (Null pointer exception / Null pointer exception) *
+- 1.69 NOI Linux / No1.Linux (Heisenbug / Heisenbug)
+- 1.67 Multiuser DOS / CCI Multiuser DOS (Heisenbug / Heisenbug)
+- 1.66 NonStop OS / STOP OS (Heisenbug / Heisenbug)
+- 1.65 T-Kernel / Lightweight Kernel Operating System (Heisenbug / Heisenbug)
+- 1.65 System 4 / OS/4 (Heisenbug / Heisenbug)
+- 1.65 Lycoris / Lycoris Desktop/LX (Heisenbug / Heisenbug)
+- 1.65 KSI Linux / KISS Linux (Heisenbug / Heisenbug)
+- 1.65 IBM 8100 DPPX / IBM DPPX (Heisenbug / Heisenbug)
+- 1.64 Xinuos OpenServer / SOX Unix (Race condition / Heisenbug)
+- 1.64 TRSDOS / RS-DOS (Heisenbug / Heisenbug)
+- 1.63 XOS / Xerox Operating System (Heisenbug / Heisenbug)
+- 1.62 Windows IoT Core / Windows 10 IoT (Memory leak / Heisenbug)
+- 1.62 COSIX / NeoKylin (Heisenbug / Heisenbug)
+- 1.61 Miosix / MIDIbox Operating System (Heisenbug / Heisenbug)
+- 1.60 DR-DOS / Novell DOS (Race condition / Heisenbug)
+- 1.60 Chippewa Operating System / COS (Heisenbug / Heisenbug)
+- 1.60 CDC SCOPE / Drum SCOPE (Heisenbug / Heisenbug)
+- 1.58 Fire OS / Fira OS (Memory leak / Heisenbug)
+- 1.58 EXEC / UNIVAC EXEC I (Memory leak / Heisenbug)
+- 1.57 System Support Program / IBM System/34, 36 System Support Product (Heisenbug / Heisenbug)
+- 1.57 SEP OS / SO (Heisenbug / Heisenbug)
+- 1.57 Cosmos / Cosmos (Olivetti) (Memory leak / Heisenbug)
+- 1.56 Tinfoil Hat Linux / Tin Hat Linux (Heisenbug / Heisenbug)
+- 1.56 RISC OS / MIPS RISC/os (Race condition / Heisenbug)
+- 1.56 Pearl / PEARL Operating System (Memory leak / Heisenbug)
+- 1.56 Android 17 / Android Nougat (Null pointer exception / Memory leak)
+- 1.55 Myarc Disk Operating System / LDOS (Heisenbug / Heisenbug)
+- 1.55 China Operating System / CNK operating system (Heisenbug / Heisenbug)
+- 1.54 Transaction Processing Facility / z/TPF (Heisenbug / Heisenbug)
+- 1.54 Samsung Orsay / SO (Heisenbug / Heisenbug)
+- 1.54 HarmonyOS NEXT / Harmony (Memory leak / Memory leak)
+- 1.54 Berry Linux / Luberri Linux (Heisenbug / Heisenbug)
+- 1.53 Windows 95 / Windows Nashville (Null pointer exception / Heisenbug)
+- 1.53 USU / UCLA Secure UNIX (Heisenbug / Heisenbug)
+- 1.53 THE multiprogramming system / OS/360 MVT (Heisenbug / Heisenbug) *
+- 1.53 Super OS / SO (Heisenbug / Heisenbug)
+- 1.53 SAMity Linux / TAMU Linux (Heisenbug / Heisenbug)
+- 1.53 Knoppix / Knoppix STD (Memory leak / Heisenbug)
+- 1.53 AT&T UNIX / UNIX System III (Null pointer exception / Heisenbug)
+- 1.51 Spri / Sprite (Heisenbug / Heisenbug)
+- 1.51 Smartisan OS / SO (Heisenbug / Heisenbug)
+- 1.51 OLPC XS / OLPC OS (Heisenbug / Heisenbug)
+- 1.50 rPath / rPath Linux (Memory leak / Heisenbug)
+- 1.50 Time Sharing Operating System / BBN Time-Sharing System (Heisenbug / Heisenbug)
+- 1.50 Devil-Linux / DeLi Linux (Heisenbug / Heisenbug)
+- 1.50 CP/M-86 Plus / Personal CP/M (Heisenbug / Heisenbug)
+- 1.49 Tri-Lab Operating System / Atari TOS (Heisenbug / Heisenbug)
+- 1.49 THE multiprogramming system / OS/360 MFT (Heisenbug / Heisenbug) *
+- 1.49 Subgraph OS / SO (Heisenbug / Heisenbug)
+- 1.49 Pingo Linux / PING (Heisenbug / Heisenbug)
+- 1.49 Càtix / CTIX (Heisenbug / Heisenbug)
+- 1.49 AT&T UNIX / USG Unix (Null pointer exception / Heisenbug)
+- 1.48 Xbox system software / Xbox One and Xbox Series X/S system software (Race condition / Heisenbug)
+- 1.48 Runtu / RUNT (Heisenbug / Heisenbug)
+- 1.48 CNK operating system / Chippewa Operating System (Heisenbug / Heisenbug)
+- 1.47 OS/4 / OS/2 Warp 4 (Heisenbug / Heisenbug)
+- 1.47 Linux Mobile System / OPhone (Heisenbug / Heisenbug)
+- 1.46 THE multiprogramming system / IMOS (Heisenbug / Heisenbug) *
+- 1.46 System 1 / Honeywell Mod 1 (Race condition / Heisenbug)
+- 1.46 Parted Magic / MagiC (Race condition / Heisenbug)
+- 1.46 NLTSS / Livermore Time Sharing System (Heisenbug / Heisenbug)
+- 1.46 MagicSix / MagiC (Heisenbug / Heisenbug)
+- 1.46 LinuxTLE / Linux Lite (Heisenbug / Heisenbug)
+- 1.45 Multiuser DOS / IMS Multiuser DOS (Heisenbug / Heisenbug)
+- 1.45 Egzekutor RTX / RTX (Heisenbug / Heisenbug)
+- 1.45 Cub Linux / Cucumber Linux (Heisenbug / Heisenbug)
+- 1.45 AmigaOS 4 / OS/4 (Race condition / Heisenbug)
+- 1.44 Windows 3.1 / Windows 3.1x (Null pointer exception / Null pointer exception)
+- 1.44 VOS3 / Hitachi VOS (Heisenbug / Heisenbug)
+- 1.44 Unity Linux / United Linux (Heisenbug / Heisenbug)
+- 1.44 Time Sharing Operating System / Cray Time Sharing System (Heisenbug / Heisenbug)
+- 1.44 OS/2 / IBM Workplace OS (Memory leak / Heisenbug)
+- 1.44 Multiuser DOS / Datapac Multiuser DOS (Heisenbug / Heisenbug)
+- 1.44 Commodore DOS / Commodore OS (Heisenbug / Heisenbug)
+- 1.44 Commercial Operating System / Xerox Operating System (Heisenbug / Heisenbug)
+- 1.44 +3DOS / Portfolio (Heisenbug / Heisenbug)
+- 1.43 Tails / Incognito (Memory leak / Heisenbug)
+- 1.43 TR-DOS / Atari DOS (Heisenbug / Heisenbug)
+- 1.43 THE multiprogramming system / 360 OS (Heisenbug / Heisenbug) *
+- 1.43 LinuxFX / Linux XP (Heisenbug / Heisenbug)
+- 1.43 CNK operating system / HPE Cray Operating System (Heisenbug / Heisenbug)
+- 1.43 Aurora / Aurora OS (Null pointer exception / Heisenbug)
+- 1.42 CNK operating system / Kid operating system (Heisenbug / Heisenbug)
+- 1.41 THE multiprogramming system / OS 2200 (Heisenbug / Heisenbug) *
+- 1.41 Pick operating system / PEARL Operating System (Race condition / Heisenbug)
+- 1.40 SUSE Linux Enterprise Server / SUSE Linux Enterprise (Memory leak / Race condition)
+- 1.40 Axyl OS / axle OS (Heisenbug / Heisenbug)
+- 1.39 Windows Embedded Compact / Windows CPC (Memory leak / Heisenbug)
+- 1.39 VPS/VM / VM (Heisenbug / Heisenbug)
+- 1.39 Time Sharing Operating System / Universal Time-Sharing System (Heisenbug / Heisenbug)
+- 1.39 THE multiprogramming system / os.bf (Heisenbug / Heisenbug) *
+- 1.39 OSIV/MSP / OS/IV (Heisenbug / Heisenbug)
+- 1.39 ICL VME / VME/K (Heisenbug / Heisenbug)
+- 1.38 Windows 11 / Windows Longhorn (Off-by-one / Heisenbug)
+- 1.38 SMSQ/E / SMSQ (Heisenbug / Heisenbug)
+- 1.37 FreeDOS / Freedows OS (Null pointer exception / Heisenbug)
+- 1.36 OS/IV / Fujitsu XSP (Heisenbug / Heisenbug)
+- 1.36 OS/360 / TOS/360 (Heisenbug / Heisenbug)
+- 1.36 Myarc Disk Operating System / Edos (Heisenbug / Heisenbug)
+- 1.36 EXEC / UNIVAC EXEC 8 (Memory leak / Heisenbug)
+- 1.35 SUSE Linux / Suicide Linux (Null pointer exception / Heisenbug)
+- 1.35 Newtoos / Newton OS (Heisenbug / Heisenbug)
+- 1.35 Imagineos / iMagic OS (Heisenbug / Heisenbug)
+- 1.34 System 4 / ICL J (Heisenbug / Heisenbug)
+- 1.34 SPARC64/OS / SO (Heisenbug / Heisenbug)
+- 1.34 MS-DOS / 86-DOS (Null pointer exception / Race condition) *
+- 1.34 GEMDOS / Atari TOS (Heisenbug / Heisenbug)
+- 1.34 CCI Multiuser DOS / Datapac Multiuser DOS (Heisenbug / Heisenbug)
+- 1.33 THE multiprogramming system / OS/VS1 (Heisenbug / Heisenbug) *
+- 1.33 THE multiprogramming system / OS/360 (Heisenbug / Heisenbug) *
+- 1.33 Cray Operating System / Cray Time Sharing System (Heisenbug / Heisenbug)
+- 1.32 Version 6 Unix / Universal Time-Sharing System (Heisenbug / Heisenbug)
+- 1.32 Linux / Lihuen GNU/Linux (Off-by-one / Heisenbug) *
+- 1.31 Windows Server 2012 / Windows Longhorn (Null pointer exception / Heisenbug)
+- 1.31 Mangaka Linux / Momonga Linux (Heisenbug / Heisenbug)
+- 1.31 KallistiOS / Kid operating system (Heisenbug / Heisenbug)
+- 1.30 mAid Linux / Maui Linux (Heisenbug / Heisenbug)
+- 1.30 THE multiprogramming system / OS 703 (Heisenbug / Heisenbug) *
+- 1.30 SHARE Operating System / OASIS operating system (Heisenbug / Heisenbug)
+- 1.30 ROCK Linux / Roj Linux (Heisenbug / Heisenbug)
+- 1.30 HP-UX / HI-UX (Memory leak / Heisenbug)
+- 1.30 GENtOS / Gentoox (Heisenbug / Heisenbug)
+- 1.29 Windows / RTX (Off-by-one / Heisenbug) *
+- 1.29 Wii U system software / System Software 5 (Heisenbug / Heisenbug)
+- 1.29 Version 8 Unix / Universal Time-Sharing System (Heisenbug / Heisenbug)
+- 1.29 Version 10 Unix / Universal Time-Sharing System (Heisenbug / Heisenbug)
+- 1.29 Versatile Real-Time Executive / REX OS (Heisenbug / Heisenbug)
+- 1.29 Cray Operating System / Commercial Operating System (Heisenbug / Heisenbug)
+- 1.29 Commercial Operating System / HPE Cray Operating System (Heisenbug / Heisenbug)
+- 1.28 Xbox 360 system software / System Software 5 (Heisenbug / Heisenbug)
+- 1.28 TR-DOS / RS-DOS (Heisenbug / Heisenbug)
+- 1.28 Nintendo Switch system software / Nintendo IOS (Race condition / Heisenbug)
+- 1.28 CP/M / CP/M-8000 (Memory leak / Heisenbug)
+- 1.28 BESYS / Business Operating System (Heisenbug / Heisenbug)
+- 1.27 V operating system / B-right/V (Heisenbug / Heisenbug)
+- 1.27 EXEC / EXEC 8 (Memory leak / Heisenbug)
+- 1.26 Windows XP Professional / Windows XP N (Heisenbug / Heisenbug)
+- 1.26 Windows Small Business Server 2008 / Windows Essential Business Server 2008 (Heisenbug / Heisenbug)
+- 1.26 STOP OS / SO (Heisenbug / Heisenbug)
+- 1.26 Pocket PC / Windows Mobile 2003 (Memory leak / Heisenbug)
+- 1.26 Personal CP/M / CP/M-86 (Heisenbug / Heisenbug)
+- 1.26 Cosmos / Cosmoe (Memory leak / Heisenbug)
+- 1.26 Apple CP/M / CP/M-8000 (Heisenbug / Heisenbug)
+- 1.25 UNIX System V / System 4 (Memory leak / Heisenbug)
+- 1.25 Redox / RED OS (Race condition / Heisenbug)
+- 1.25 NOS / NOS/BE (Heisenbug / Heisenbug)
+- 1.25 Impi Linux / Pisi Linux (Heisenbug / Heisenbug)
+- 1.25 IBM Airline Control Program / OS/360 PCP (Heisenbug / Heisenbug)
+- 1.24 vw.os / PVOS (Heisenbug / Heisenbug)
+- 1.24 Windows 10 / Windows 10 Version 1507 (Off-by-one / Heisenbug)
+- 1.24 Version 9 Unix / Universal Time-Sharing System (Heisenbug / Heisenbug)
+- 1.24 MS-DOS / IBM PC DOS (Null pointer exception / Null pointer exception) *
+- 1.24 Linux / Linux-Musterlösung (Off-by-one / Heisenbug) *
+- 1.24 IBM CP-40 / OS/360 PCP (Heisenbug / Heisenbug)
+- 1.24 BOS/360 / OS/360 (Heisenbug / Heisenbug)
+- 1.24 Athena OS / AtheOS (Heisenbug / Heisenbug)
+- 1.24 Archie Linux / Parch Linux (Null pointer exception / Heisenbug)
+- 1.23 Windows NT Server 4.0 / Windows NT Server 4.0 Enterprise Edition (Heisenbug / Heisenbug)
+- 1.23 Windows CPC / Windows CE 5.0 (Heisenbug / Heisenbug)
+- 1.23 Windows 8.1 / Windows 8.1 with Bing (Null pointer exception / Heisenbug)
+- 1.23 NeoKylin / KSI Linux (Heisenbug / Heisenbug)
+- 1.23 EXEC / UNIVAC EXEC II (Memory leak / Heisenbug)
+- 1.23 AT&T UNIX / UNIX System V (Null pointer exception / Memory leak)
+- 1.22 webOS / webOS Open Source Edition (Memory leak / Heisenbug)
+- 1.22 Windows IoT / Windows Embedded Industry (Memory leak / Heisenbug)
+- 1.22 Windows 10 / Windows 10, version 21H1 (Off-by-one / Heisenbug)
+- 1.22 VSE/SP / VSE (Heisenbug / Heisenbug)
+- 1.22 RedOS Linux / Redcore Linux (Heisenbug / Heisenbug)
+- 1.22 Phoenix/MVS / MVS (Heisenbug / Heisenbug)
+- 1.22 Nokia IPSO / Nokia OS (Heisenbug / Heisenbug)
+- 1.22 FreeBSD / Gentoo/FreeBSD (Null pointer exception / Heisenbug) *
+- 1.22 Debian GNU/Hurd / Debian Potato (Memory leak / Heisenbug)
+- 1.22 BS2000 / OSD/XC (Heisenbug / Heisenbug)
+- 1.22 ALinux / Alinex (Heisenbug / Heisenbug)
+- 1.21 Time Sharing Operating System / Livermore Time Sharing System (Heisenbug / Heisenbug)
+- 1.21 THE multiprogramming system / OS 901 (Heisenbug / Heisenbug) *
+- 1.21 SUPER-UX / SuperX (Heisenbug / Heisenbug)
+- 1.21 Genera / General Comprehensive Operating System (Heisenbug / Heisenbug)
+- 1.21 360 OS / OS/360 MVT (Heisenbug / Heisenbug)
+- 1.20 Windows Embedded Compact / Windows Embedded CE 6.0 (Memory leak / Heisenbug)
+- 1.20 Windows 10 / Windows 10 Version 1607 (Off-by-one / Heisenbug)
+- 1.20 Ubuntu 18.04 LTS / Ubuntu 18.04.1 LTS (Null pointer exception / Heisenbug)
+- 1.20 Ubuntu / Ubuntu Unity (Off-by-one / Memory leak)
+- 1.20 Solaris / Solaris version 1.x (Memory leak / Heisenbug) *
+- 1.20 Pardus 1.0 / Pardus (Heisenbug / Heisenbug)
+- 1.20 PC-UX / CX/UX (Heisenbug / Heisenbug)
+- 1.20 Linux / BinToo GNU / Linux (Off-by-one / Heisenbug) *
+- 1.20 Kiwi Linux / KSI Linux (Heisenbug / Heisenbug)
+- 1.20 ICL TME / Transaction Management eXecutive (Heisenbug / Heisenbug)
+- 1.20 EterTICs GNU/Linux / BinToo GNU / Linux (Heisenbug / Heisenbug)
+- 1.20 EterTICs GNU/Linux / ABC GNU/Linux (Heisenbug / Heisenbug)
+- 1.20 Datapac Multiuser DOS / IMS Multiuser DOS (Heisenbug / Heisenbug)
+- 1.20 CCI Multiuser DOS / IMS Multiuser DOS (Heisenbug / Heisenbug)
+- 1.20 Advanced Comprehensive Operating System / ACOS-4 (Heisenbug / Heisenbug)
+- 1.19 Windows Embedded 8 / Windows Embedded Industry (Race condition / Heisenbug)
+- 1.19 Windows 3.1 / Windows 3.x (Null pointer exception / Null pointer exception)
+- 1.19 Windows 10 / Windows 10 Version 1511 (Off-by-one / Heisenbug)
+- 1.19 TSX-Plus / IBM 1800 TSX (Heisenbug / Heisenbug)
+- 1.19 T-Kernel / Toro kernel (Heisenbug / Heisenbug)
+- 1.19 Spri / Spring (Heisenbug / Heisenbug)
+- 1.19 Pocket PC / PocketPC 2000 (Memory leak / Heisenbug)
+- 1.19 Microsoft Windows / Windows Nashville (Off-by-one / Heisenbug)
+- 1.19 Kylin / Ubuntu Kylin (Memory leak / Heisenbug)
+- 1.19 Debian GNU/Hurd / Debian-BR-CDD (Memory leak / Heisenbug)
+- 1.19 Control Program Facility / IBM Airline Control Program (Heisenbug / Heisenbug)
+- 1.19 CNK operating system / COS (Heisenbug / Heisenbug)
+- 1.19 Advanced Comprehensive Operating System / ACOS-6 (Heisenbug / Heisenbug)
+- 1.18 Windows Embedded Compact / Windows CE 1.0 (Memory leak / Heisenbug)
+- 1.18 Windows / Windows Nashville (Off-by-one / Heisenbug) *
+- 1.18 Uhuru Mobile / Ubuntu Mobile (Heisenbug / Heisenbug)
+- 1.18 Ubuntu / Ubuntu Satanic Edition (Off-by-one / Heisenbug)
+- 1.18 UNIX System V / USG Unix (Memory leak / Heisenbug)
+- 1.18 RTOS/360 / TOS/360 (Heisenbug / Heisenbug)
+- 1.18 OS/360 PCP / OS/360 (Heisenbug / Heisenbug)
+- 1.18 Nokia OS / Nokia Asha platform (Heisenbug / Heisenbug)
+- 1.18 Magic Linux / MagiC (Heisenbug / Heisenbug)
+- 1.18 Mac OS 9 / MagicOS 9 (Race condition / Heisenbug)
+- 1.18 MINIMOP / MiniOS (Heisenbug / Heisenbug)
+- 1.18 Linux / Suicide Linux (Off-by-one / Heisenbug) *
+- 1.18 GEOS / GEOS-SC (Memory leak / Heisenbug)
+- 1.18 FreeDOS / FreeDOS-32 (Null pointer exception / Heisenbug)
+- 1.18 Data General AOS / AOS/VS (Heisenbug / Heisenbug)
+- 1.17 Xbox system software / Xbox One system software (Race condition / Heisenbug)
+- 1.17 Tisa Linux / TTOS Linux (Heisenbug / Heisenbug)
+- 1.17 System 4 / MultiJob (Heisenbug / Heisenbug)
+- 1.17 MVS/SP / MVS (Heisenbug / Heisenbug)
+- 1.17 MOS / PC-MOS/386 (Heisenbug / Heisenbug)
+- 1.17 Harmony / HarmonyOS 2.0 (Memory leak / Heisenbug)
+- 1.17 Haiku / BeOS R5 (Memory leak / Heisenbug) *
+- 1.17 Debian GNU/Hurd / Debian Trixie (Memory leak / Race condition)
+- 1.17 Cray Operating System / CNK operating system (Heisenbug / Heisenbug)
+- 1.17 360 OS / OS/360 MFT (Heisenbug / Heisenbug)
+- 1.16 Windows NT 4.0 / Windows Nashville (Memory leak / Heisenbug)
+- 1.16 Windows Embedded Compact / Windows CE 4.0 (Memory leak / Heisenbug)
+- 1.16 Windows 10 / Windows 10, version 22H2 (Off-by-one / Heisenbug)
+- 1.16 Windows 10 / Windows 10, version 21H2 (Off-by-one / Heisenbug)
+- 1.16 Windows 10 / Windows 10, version 20H2 (Off-by-one / Heisenbug)
+- 1.16 Windows 10 / Windows 10 Version 1803 (Off-by-one / Heisenbug)
+- 1.16 Windows 10 / Windows 10 Version 1709 (Off-by-one / Heisenbug)
+- 1.16 THE multiprogramming system / RTMOS (Heisenbug / Heisenbug) *
+- 1.16 Linux / GobMis GNU/Linux (Off-by-one / Heisenbug) *
+- 1.16 Linux / Big Linux (Off-by-one / Heisenbug) *
+- 1.16 Cray Operating System / OASIS operating system (Heisenbug / Heisenbug)
+- 1.16 Android / Android Donut (Off-by-one / Race condition) *
+- 1.16 4K Disk Monitor System / Disk Monitor System (Heisenbug / Heisenbug)
+- 1.15 visionOS / visionOS 27 (Memory leak / Heisenbug)
+- 1.15 Windows XP / Windows XP Professional (Off-by-one / Heisenbug)
+- 1.15 Windows XP / Windows XP N (Off-by-one / Heisenbug)
+- 1.15 Windows Mobile 5.0 / Windows CE 5.0 (Memory leak / Heisenbug)
+- 1.15 Windows Mobile / Windows Mobile Smartphone (Null pointer exception / Heisenbug)
+- 1.15 Windows IoT Enterprise / Windows 10 IoT (Race condition / Heisenbug)
+- 1.15 Windows Embedded Compact / Windows CE 5.0 (Memory leak / Heisenbug)
+- 1.15 Windows 10 / Windows 10 Version 1909 (Off-by-one / Heisenbug)
+- 1.15 Windows 10 / Windows 10 Version 1903 (Off-by-one / Heisenbug)
+- 1.15 MagicOS / MagicOS 9 (Heisenbug / Heisenbug)
+- 1.15 MS-DOS / PC DOS (Null pointer exception / Memory leak) *
+- 1.15 MS-DOS / Multi-tasking MS-DOS 4.0 (Null pointer exception / Heisenbug) *
+- 1.15 Linux / Hybryde Linux (Off-by-one / Heisenbug) *
+- 1.15 ICL TME / VME/K (Heisenbug / Heisenbug)
+- 1.15 Haiku / BeOS R5.1d0 (Memory leak / Heisenbug) *
+- 1.15 Debian GNU/Hurd / GNU/Hurd (Memory leak / Heisenbug)
+- 1.15 Android / Android Open Source Project (Off-by-one / Null pointer exception) *
+- 1.14 watchOS / watchOS 6 (Null pointer exception / Memory leak)
+- 1.14 watchOS / watchOS 11 (Null pointer exception / Heisenbug)
+- 1.14 macOS / Mac OS X 10.0 (Off-by-one / Memory leak) *
+- 1.14 Windows NT 4.0 / Windows NT Server 4.0 (Memory leak / Heisenbug)
+- 1.14 Windows Embedded Compact / Windows CE 3.0 (Memory leak / Heisenbug)
+- 1.14 Windows 10 / Windows 10 Version 1703 (Off-by-one / Race condition)
+- 1.14 Windows / Windows Longhorn (Off-by-one / Heisenbug) *
+- 1.14 Unix / USG Unix (Null pointer exception / Heisenbug) *
+- 1.14 PlayStation 3 system software / System Software 5 (Race condition / Heisenbug)
+- 1.14 OS/360 / OS/360 MVT (Heisenbug / Heisenbug)
+- 1.14 Linux / Serbian GNU/Linux (Off-by-one / Heisenbug) *
+- 1.14 Linux / Insigne GNU Linux (Off-by-one / Heisenbug) *
+- 1.14 Linux / ABC GNU/Linux (Off-by-one / Heisenbug) *
+- 1.14 GNU / GNU/Hurd (Null pointer exception / Heisenbug)
+- 1.14 FLEX / FLEX9 (Race condition / Heisenbug)
+- 1.14 Debian GNU/Hurd / Debian Hamm (Memory leak / Heisenbug)
+- 1.14 Cray Operating System / TOSS (Heisenbug / Heisenbug)
+- 1.13 z/VM / VM (Heisenbug / Heisenbug)
+- 1.13 watchOS / watchOS 1 (Null pointer exception / Heisenbug)
+- 1.13 macOS Server / Mac OS X Server 1.0 (Memory leak / Race condition)
+- 1.13 iPadOS / iPadOS 27 (Null pointer exception / Memory leak)
+- 1.13 iPadOS / iPadOS 26 (Null pointer exception / Memory leak)
+- 1.13 Windows Embedded CE 6.0 / Windows Mobile 6.0 (Heisenbug / Heisenbug)
+- 1.13 SCO Open Desktop / SO (Heisenbug / Heisenbug)
+- 1.13 ROCK Linux / Loco Linux (Heisenbug / Heisenbug)
+- 1.13 OS/2 Warp Server / OS/2 Warp (Heisenbug / Heisenbug)
+- 1.13 NUR Linux / No1.Linux (Heisenbug / Heisenbug)
+- 1.13 Maryan Linux / Paranoid Linux (Heisenbug / Heisenbug)
+- 1.13 Linux / LinuX-gamers (Off-by-one / Heisenbug) *
+- 1.13 Debian GNU/Hurd / Debian Woody (Memory leak / Heisenbug)
+- 1.12 sharif linux / SharkLinux (Heisenbug / Heisenbug)
+- 1.12 iPadOS / iPadOS 16 (Null pointer exception / Null pointer exception)
+- 1.12 Windows for Workgroups / Windows for Workgroups 3.11 (Heisenbug / Heisenbug)
+- 1.12 Windows 3.0 / Windows 3.x (Null pointer exception / Null pointer exception)
+- 1.12 Windows 10 / Windows 10 Version 1809 (Off-by-one / Heisenbug)
+- 1.12 Unix / Unix/NS (Null pointer exception / Null pointer exception) *
+- 1.12 THE multiprogramming system / OS ES (Heisenbug / Heisenbug) *
+- 1.12 SHARE Operating System / Xerox Operating System (Heisenbug / Heisenbug)
+- 1.12 SHARE Operating System / Business Operating System (Heisenbug / Heisenbug)
+- 1.12 PlayStation 4 system software / System Software 5 (Memory leak / Heisenbug)
+- 1.12 Pick operating system / BESYS (Race condition / Heisenbug)
+- 1.12 OS/2 / OS/2 Warp (Memory leak / Heisenbug)
+- 1.12 OS 901 / OS-9 (Heisenbug / Heisenbug)
+- 1.12 NOS / NOS/VE (Heisenbug / Heisenbug)
+- 1.12 Linux / Linux Kamarada (Off-by-one / Heisenbug) *
+- 1.12 Debian GNU/Hurd / Debian Bullseye (Memory leak / Memory leak)
+- 1.11 watchOS / watchOS 8 (Null pointer exception / Race condition)
+- 1.11 watchOS / watchOS 4 (Null pointer exception / Memory leak)
+- 1.11 watchOS / watchOS 10 (Null pointer exception / Race condition)
+- 1.11 tvOS / tvOS 26 (Null pointer exception / Heisenbug)
+- 1.11 Windows 3.1 / Windows for Workgroups (Null pointer exception / Heisenbug)
+- 1.11 Solaris / Solaris version 11 Express 2010.11 (Memory leak / Heisenbug) *
+- 1.11 SODA OS / SO (Heisenbug / Heisenbug)
+- 1.11 OS/VS1 / OS/VS (Heisenbug / Heisenbug)
+- 1.11 Minix / Tinix (Race condition / Heisenbug) *
+- 1.11 MagicOS / MagicOS 10 (Heisenbug / Heisenbug)
+- 1.11 MS-DOS / MS-DOS 7 (Null pointer exception / Heisenbug) *
+- 1.11 Debian GNU/Hurd / Debian Etch (Memory leak / Memory leak)
+- 1.11 BinToo GNU / Linux / GobMis GNU/Linux (Heisenbug / Heisenbug)
+- 1.10 watchOS / watchOS 7 (Null pointer exception / Heisenbug)
+- 1.10 visionOS / visionOS 26 (Memory leak / Heisenbug)
+- 1.10 mAid Linux / Madbox Linux (Heisenbug / Heisenbug)
+- 1.10 Windows Phone 8 / Windows 8 RT (Null pointer exception / Heisenbug)
+- 1.10 Windows NT 4.0 / Windows NT Server 4.0 Enterprise Edition (Memory leak / Heisenbug)
+- 1.10 Windows NT 3.51 / Windows NT Server 3.51 (Race condition / Heisenbug)
+- 1.10 Windows 95 OSR2 / Windows 97 (Heisenbug / Heisenbug)
+- 1.10 Unix / Version 9 Unix (Null pointer exception / Heisenbug) *
+- 1.10 Unix / Research Unix (Null pointer exception / Race condition) *
+- 1.10 Unix / CB UNIX (Null pointer exception / Heisenbug) *
+- 1.10 Universal Time-Sharing System / Dartmouth Time Sharing System (Heisenbug / Heisenbug)
+- 1.10 THE multiprogramming system / CDC MACE (Heisenbug / Heisenbug) *
+- 1.10 SUSE Linux / SUSE Linux Enterprise (Null pointer exception / Race condition)
+- 1.10 Linux / No1.Linux (Off-by-one / Heisenbug) *
+- 1.10 Linux / Linux Unified Kernel (Off-by-one / Heisenbug) *
+- 1.10 Classic Mac OS / Mac OS 9 (Memory leak / Race condition)
+- 1.10 CCI Multiuser DOS / Concurrent DOS (Heisenbug / Heisenbug)
+- 1.10 Android / Android 16 (Off-by-one / Memory leak) *
+- 1.10 AOS/VS II / AOS/VS (Heisenbug / Heisenbug)
+- 1.09 watchOS / watchOS 9 (Null pointer exception / Heisenbug)
+- 1.09 tvOS / tvOS 17 (Null pointer exception / Heisenbug)
+- 1.09 iPadOS / iPadOS 18 (Null pointer exception / Race condition)
+- 1.09 iPadOS / iPadOS 14 (Null pointer exception / Heisenbug)
+- 1.09 Xerox Operating System / DIP-DOS (Heisenbug / Heisenbug)
+- 1.09 Windows Phone 8.1 / Windows 10 Mobile (Null pointer exception / Memory leak)
+- 1.09 Windows Home Server / Windows Home Server 2011 (Memory leak / Heisenbug)
+- 1.09 Windows 7 / Windows 7 Ultimate (Null pointer exception / Null pointer exception)
+- 1.09 Unix / Version 6 Unix (Null pointer exception / Heisenbug) *
+- 1.09 Unix / Version 10 Unix (Null pointer exception / Heisenbug) *
+- 1.09 UNIX System V / Atari System V (Memory leak / Heisenbug)
+- 1.09 SpartaDOS X / OS/4 (Heisenbug / Heisenbug)
+- 1.09 Solaris / Solaris version 9 (Memory leak / Heisenbug) *
+- 1.09 Solaris / Solaris version 8 update 6/00 (Memory leak / Heisenbug) *
+- 1.09 Solaris / Solaris version 7 update 3/99 (Memory leak / Heisenbug) *
+- 1.09 Sintran / Sintran III (Heisenbug / Heisenbug)
+- 1.09 OS/2 Warp Server / OS/2 Warp 4 (Heisenbug / Heisenbug)
+- 1.09 OS/2 Warp 4 / OS/2 Warp (Heisenbug / Heisenbug)
+- 1.09 NeXTSTEP / OPENSTEP (Memory leak / Heisenbug)
+- 1.09 Mandriva Linux / Mandriva Linux One Gnome (Race condition / Heisenbug)
+- 1.09 MagicOS 9 / MagiC (Heisenbug / Heisenbug)
+- 1.09 Linux / Kondara MNU/Linux (Off-by-one / Heisenbug) *
+- 1.09 Lihuen GNU/Linux / BinToo GNU / Linux (Heisenbug / Heisenbug)
+- 1.09 GNU/Hurd / Gentoo GNU/Hurd (Heisenbug / Heisenbug)
+- 1.09 EterTICs GNU/Linux / GobMis GNU/Linux (Heisenbug / Heisenbug)
+- 1.09 Commercial Operating System / Myarc Disk Operating System (Heisenbug / Heisenbug)
+- 1.09 Astra Linux / Truva Linux (Race condition / Heisenbug)
+- 1.08 watchOS / watchOS 3 (Null pointer exception / Memory leak)
+- 1.08 watchOS / watchOS 26 (Null pointer exception / Heisenbug)
+- 1.08 macOS / macOS Tahoe (Off-by-one / Null pointer exception) *
+- 1.08 iPadOS / iPadOS 17 (Null pointer exception / Null pointer exception)
+- 1.08 iPadOS / iPadOS 15 (Null pointer exception / Race condition)
+- 1.08 Windows Mobile / Windows Embedded Compact (Null pointer exception / Memory leak)
+- 1.08 Windows IoT / Windows Embedded 8 (Memory leak / Race condition)
+- 1.08 Windows Embedded Compact / Windows Embedded Compact 7 (Memory leak / Heisenbug)
+- 1.08 Windows 3.1 / Windows for Workgroups 3.11 (Null pointer exception / Heisenbug)
+- 1.08 Windows 10, version 22H2 / Windows 10 Version 1709 (Heisenbug / Heisenbug)
+- 1.08 Windows / Windows Odyssey (Off-by-one / Heisenbug) *
+- 1.08 Unix / Sun UNIX (Null pointer exception / Heisenbug) *
+- 1.08 Unix / MINI-UNIX (Null pointer exception / Heisenbug) *
+- 1.08 Unics / UNICOS (Heisenbug / Heisenbug)
+- 1.08 Ubuntu / Winux (Off-by-one / Race condition)
+- 1.08 THE multiprogramming system / OS/360 PCP (Heisenbug / Heisenbug) *
+- 1.08 Solaris / Solaris version 11.3 (Memory leak / Heisenbug) *
+- 1.08 Solaris / Solaris version 11.2 (Memory leak / Heisenbug) *
+- 1.08 Solaris / Solaris version 11.1 (Memory leak / Heisenbug) *
+- 1.08 Solaris / Solaris version 10 (Memory leak / Memory leak) *
+- 1.08 RadiOS / RS-DOS (Heisenbug / Heisenbug)
+- 1.08 Pocket PC / Pocket PC 2002 (Memory leak / Heisenbug)
+- 1.08 MS-DOS / MS-DOS 6.22 (Null pointer exception / Heisenbug) *
+- 1.08 MS-DOS / MS-DOS 4.0 (Null pointer exception / Heisenbug) *
+- 1.08 Linux / TAMU Linux (Off-by-one / Heisenbug) *
+- 1.08 Linux / BackSlash Linux (Off-by-one / Heisenbug) *
+- 1.08 ISIS / ISIS-II (Memory leak / Heisenbug)
+- 1.08 Gentoo Linux / Gentoo/Alt (Null pointer exception / Heisenbug)
+- 1.08 FLEX / FlexOS (Race condition / Heisenbug)
+- 1.08 CP/M / Apple CP/M (Memory leak / Heisenbug)
+- 1.08 Android / Android Lollipop (Off-by-one / Null pointer exception) *
+- 1.08 360 OS / OS/360 PCP (Heisenbug / Heisenbug)
+- 1.07 watchOS / watchOS 5 (Null pointer exception / Memory leak)
+- 1.07 watchOS / watchOS 2 (Null pointer exception / Memory leak)
+- 1.07 tvOS / tvOS 16 (Null pointer exception / Heisenbug)
+- 1.07 macOS / Mac OS X Public Beta (Off-by-one / Heisenbug) *
+- 1.07 Windows IoT Core / Windows IoT (Memory leak / Memory leak)
+- 1.07 Windows 10 Home / Windows 10 Version 1507 (Null pointer exception / Heisenbug)
+- 1.07 Windows / Windows XP N (Off-by-one / Heisenbug) *
+- 1.07 Windows / Windows NT (Off-by-one / Null pointer exception) *
+- 1.07 Wii system software / System Software 5 (Race condition / Heisenbug)
+- 1.07 Unix / Version 8 Unix (Null pointer exception / Heisenbug) *
+- 1.07 Unix / Version 7 Unix (Null pointer exception / Heisenbug) *
+- 1.07 Unix / SOX Unix (Null pointer exception / Heisenbug) *
+- 1.07 Unix / PWB/UNIX (Null pointer exception / Heisenbug) *
+- 1.07 Unix / Microport System V (Null pointer exception / Heisenbug) *
+- 1.07 Ubuntu / Ultimate Edition (Off-by-one / Heisenbug)
+- 1.07 THE multiprogramming system / LSE/OS (Heisenbug / Heisenbug) *
+- 1.07 Solaris / Solaris version 2.0 (Memory leak / Heisenbug) *
+- 1.07 SUSE Linux Enterprise Server / SLES15 SP2 (Memory leak / Heisenbug)
+- 1.07 Parch Linux / Ark Linux (Heisenbug / Heisenbug)
+- 1.07 Novell DOS / PalmDOS (Heisenbug / Heisenbug)
+- 1.07 NOI Linux / NeoKylin (Heisenbug / Heisenbug)
+- 1.07 Minix / MINIX 3 (Race condition / Heisenbug) *
+- 1.07 MagicSix / Magic UI (Heisenbug / Heisenbug)
+- 1.07 Linux / NUR Linux (Off-by-one / Heisenbug) *
+- 1.07 Linux / Linux Galiza (Off-by-one / Heisenbug) *
+- 1.07 Kali Linux / Kali Linux for Raspberry PI (Null pointer exception / Heisenbug)
+- 1.07 KVM/370 / VM (Heisenbug / Heisenbug)
+- 1.07 HarmonyOS NEXT / HarmonyOS 2.0 (Memory leak / Heisenbug)
+- 1.07 Devil-Linux / Debris linux (Heisenbug / Heisenbug)
+- 1.07 Deepin / Pingo Linux (Memory leak / Heisenbug)
+- 1.07 Debian GNU/Hurd / Debian Slink (Memory leak / Heisenbug)
+- 1.07 Debian GNU/Hurd / Debian Pure Blend (Memory leak / Heisenbug)
+- 1.07 Debian GNU/Hurd / Debian Live (Memory leak / Heisenbug)
+- 1.07 BeOS R5 / BeOS R5.1d0 (Heisenbug / Heisenbug)
+- 1.07 Android / Android Oreo (Off-by-one / Null pointer exception) *
+- 1.07 Android / Android Gingerbread (Off-by-one / Memory leak) *
+- 1.07 Android / Android Froyo (Off-by-one / Memory leak) *
+- 1.07 Android / Android Eclair (Off-by-one / Memory leak) *
+- 1.07 Android / Android 15 (Off-by-one / Memory leak) *
+- 1.06 visionOS / visionOS 2 (Memory leak / Heisenbug)
+- 1.06 tvOS / tvOS 9 (Null pointer exception / Heisenbug)
+- 1.06 tvOS / tvOS 15 (Null pointer exception / Heisenbug)
+- 1.06 tvOS / tvOS 13 (Null pointer exception / Race condition)
+- 1.06 tvOS / tvOS 12 (Null pointer exception / Heisenbug)
+- 1.06 tvOS / tvOS 11 (Null pointer exception / Heisenbug)
+- 1.06 tvOS / tvOS 10 (Null pointer exception / Memory leak)
+- 1.06 macOS / Mac OS X 10.2 (Off-by-one / Heisenbug) *
+- 1.06 macOS / Mac OS X 10.1 (Off-by-one / Race condition) *
+- 1.06 iOS / iOS 27 (Off-by-one / Null pointer exception) *
+- 1.06 Xbox system software / Xbox 360 system software (Race condition / Heisenbug)
+- 1.06 Windows NT 3.5 / Windows NT Server 3.5 (Race condition / Heisenbug)
+- 1.06 Windows Mobile / Windows Mobile 5.0 (Null pointer exception / Memory leak)
+- 1.06 Windows Embedded 8 / Windows 8 RT (Race condition / Heisenbug)
+- 1.06 Windows 10, version 22H2 / Windows 10 Version 1909 (Heisenbug / Heisenbug)
+- 1.06 Windows 10, version 21H2 / Windows 10 Version 1803 (Heisenbug / Heisenbug)
+- 1.06 Windows 10 Home / Windows 10 Version 1903 (Null pointer exception / Heisenbug)
+- 1.06 Wii U system software / GeckOS (Heisenbug / Heisenbug)
+- 1.06 Ubuntu / U-Lite (Off-by-one / Heisenbug)
+- 1.06 TSS/360 / TOS/360 (Heisenbug / Heisenbug)
+- 1.06 System 7 / OS/7 (Race condition / Heisenbug)
+- 1.06 Solaris version 1.x / Solaris version 9 (Heisenbug / Heisenbug)
+- 1.06 OpenSolaris / OpenSolaris for System z (Memory leak / Heisenbug)
+- 1.06 OS/360 / OS/360 MFT (Heisenbug / Heisenbug)
+- 1.06 OS/2 / OS/2 Warp Server (Memory leak / Heisenbug)
+- 1.06 OS/2 / OS/2 Warp 4 (Memory leak / Heisenbug)
+- 1.06 NOI Linux / Paranoid Linux (Heisenbug / Heisenbug)
+- 1.06 Momonga Linux / Qomo Linux (Heisenbug / Heisenbug)
+- 1.06 MVS/XA / MVS (Heisenbug / Heisenbug)
+- 1.06 MVS/SE / MVS (Heisenbug / Heisenbug)
+- 1.06 MVS/ESA / MVS (Heisenbug / Heisenbug)
+- 1.06 MS-DOS / MS-DOS 2.0 (Null pointer exception / Heisenbug) *
+- 1.06 MIUI / MIUI for POCO (Memory leak / Heisenbug)
+- 1.06 Linux / sharif linux (Off-by-one / Heisenbug) *
+- 1.06 Linux / iPhone Linux (Off-by-one / Heisenbug) *
+- 1.06 Linux / Think Blue Linux (Off-by-one / Heisenbug) *
+- 1.06 Linux / KDE Linux (Off-by-one / Heisenbug) *
+- 1.06 Linux / EterTICs GNU/Linux (Off-by-one / Heisenbug) *
+- 1.06 Kali Linux / Kali Purple (Null pointer exception / Heisenbug)
+- 1.06 Debian GNU/Hurd / Debian Squeeze (Memory leak / Memory leak)
+- 1.06 Debian GNU/Hurd / Debian Sarge (Memory leak / Heisenbug)
+- 1.06 CP/M-86 Plus / CP/M Plus (Heisenbug / Heisenbug)
+- 1.06 BOS/360 / TOS/360 (Heisenbug / Heisenbug)
+- 1.06 BBN Time-Sharing System / Compatible Time-Sharing System (Heisenbug / Heisenbug)
+- 1.06 Android / Android Nougat (Off-by-one / Memory leak) *
+- 1.06 Android / Android Marshmallow (Off-by-one / Null pointer exception) *
+- 1.06 Android / Android Jelly Bean (Off-by-one / Memory leak) *
+- 1.06 Android / Android Ice Cream Sandwich (Off-by-one / Null pointer exception) *
+- 1.06 Android / Android Canary (Off-by-one / Heisenbug) *
+- 1.06 Android / Android 17 (Off-by-one / Null pointer exception) *
+- 1.06 Android / Android 10 (Off-by-one / Memory leak) *
+- 1.05 tvOS / tvOS 14 (Null pointer exception / Heisenbug)
+- 1.05 Windows XP Embedded / Windows Embedded Industry (Memory leak / Heisenbug)
+- 1.05 Windows NT / Windows NT 4.0 (Null pointer exception / Memory leak)
+- 1.05 Windows Mobile / Windows Mobile 6.5 (Null pointer exception / Memory leak)
+- 1.05 Windows Mobile / Windows Mobile 6.0 (Null pointer exception / Heisenbug)
+- 1.05 Windows Mobile / Windows Mobile 2003 (Null pointer exception / Heisenbug)
+- 1.05 Windows IoT / Windows IoT Enterprise (Memory leak / Race condition)
+- 1.05 Windows IoT / Windows Embedded Compact 7 (Memory leak / Heisenbug)
+- 1.05 Windows IoT / Windows Embedded CE 6.0 (Memory leak / Heisenbug)
+- 1.05 Windows IoT / Windows 10 IoT (Memory leak / Heisenbug)
+- 1.05 Windows Embedded Compact 7 / Windows Embedded Automotive (Heisenbug / Heisenbug)
+- 1.05 Windows CE 1.0 / Windows Embedded CE 6.0 (Heisenbug / Heisenbug)
+- 1.05 Windows 98 / Windows Nashville (Null pointer exception / Heisenbug)
+- 1.05 Windows 95 / Windows 95 OSR2 (Null pointer exception / Heisenbug)
+- 1.05 Windows 10, version 22H2 / Windows 10 Version 1803 (Heisenbug / Heisenbug)
+- 1.05 Windows 10, version 21H2 / Windows 10 Version 1709 (Heisenbug / Heisenbug)
+- 1.05 Windows 10 / Windows Nashville (Off-by-one / Heisenbug)
+- 1.05 Windows 10 / Windows 10 Home (Off-by-one / Null pointer exception)
+- 1.05 Windows / Windows 97 (Off-by-one / Heisenbug) *
+- 1.05 Windows / Windows 10, version 21H2 (Off-by-one / Heisenbug) *
+- 1.05 Windows / Windows 10, version 21H1 (Off-by-one / Heisenbug) *
+- 1.05 Windows / Windows 10, version 20H2 (Off-by-one / Heisenbug) *
+- 1.05 Windows / Windows 10 Version 1909 (Off-by-one / Heisenbug) *
+- 1.05 Windows / Windows 10 Version 1607 (Off-by-one / Heisenbug) *
+- 1.05 Windows / Windows 10 Version 1507 (Off-by-one / Heisenbug) *
+- 1.05 Unix / Interactive Unix (Null pointer exception / Heisenbug) *
+- 1.05 Ubuntu / Ubuntu 24.04 (Off-by-one / Null pointer exception)
+- 1.05 Ubuntu / Ubuntu 18.04.1 LTS (Off-by-one / Heisenbug)
+- 1.05 USG Unix / UNIX System III (Heisenbug / Heisenbug)
+- 1.05 UNIX System V / Microport System V (Memory leak / Heisenbug)
+- 1.05 THE multiprogramming system / Online OS (Heisenbug / Heisenbug) *
+- 1.05 THE multiprogramming system / OS/VS (Heisenbug / Heisenbug) *
+- 1.05 THE multiprogramming system / 68K/OS (Heisenbug / Heisenbug) *
+- 1.05 T-Kernel / Micro T-Kernel (Heisenbug / Heisenbug)
+- 1.05 SUSE Linux / SUSE Linux Enterprise Server (Null pointer exception / Memory leak)
+- 1.05 Pisi Linux / Tisa Linux (Heisenbug / Heisenbug)
+- 1.05 OS/VS / MVS (Heisenbug / Heisenbug)
+- 1.05 Microsoft Windows / Windows Longhorn (Off-by-one / Heisenbug)
+- 1.05 Maemo / Maemo Leste (Memory leak / Heisenbug)
+- 1.05 MVS/SE / MVS/ESA (Heisenbug / Heisenbug)
+- 1.05 MVS/ESA / MVS/SP (Heisenbug / Heisenbug)
+- 1.05 MS-DOS / Novell DOS (Null pointer exception / Heisenbug) *
+- 1.05 MS-DOS / MS-DOS 5 Beta (Null pointer exception / Heisenbug) *
+- 1.05 MP/M / MP/M-86 (Heisenbug / Heisenbug)
+- 1.05 Linux / mAid Linux (Off-by-one / Heisenbug) *
+- 1.05 Linux / iGolaware Linux (Off-by-one / Heisenbug) *
+- 1.05 Linux / Tinfoil Hat Linux (Off-by-one / Heisenbug) *
+- 1.05 Linux / Luberri Linux (Off-by-one / Heisenbug) *
+- 1.05 Linux / LinuxPPC (Off-by-one / Heisenbug) *
+- 1.05 Linux / ISURU Linux (Off-by-one / Heisenbug) *
+- 1.05 Linux / College Linux (Off-by-one / Heisenbug) *
+- 1.05 Gentoo/Alt / Gentoox (Heisenbug / Heisenbug)
+- 1.05 Gentoo Linux / Gentoox (Null pointer exception / Heisenbug)
+- 1.05 GEOS / PEN/GEOS (Memory leak / Heisenbug)
+- 1.05 Fedora Linux / Russian Fedora Remix (Null pointer exception / Memory leak)
+- 1.05 EterTICs GNU/Linux / Insigne GNU Linux (Heisenbug / Heisenbug)
+- 1.05 Debian GNU/Hurd / Debian Lenny (Memory leak / Memory leak)
+- 1.05 ChromiumOS / Chromixium (Null pointer exception / Heisenbug)
+- 1.05 China Operating System / Commercial Operating System (Heisenbug / Heisenbug)
+- 1.05 CP/M-68K / Concurrent CP/M (Heisenbug / Heisenbug)
+- 1.05 BSD / BSD/OS (Null pointer exception / Heisenbug)
+- 1.05 Android / Android on Raspberry Pi (Off-by-one / Heisenbug) *
+- 1.05 Android / Android Go (Off-by-one / Null pointer exception) *
+- 1.05 Android / Android Cupcake (Off-by-one / Memory leak) *
+- 1.05 Android / Android 14 (Off-by-one / Memory leak) *
+- 1.05 Android / Android 12 (Off-by-one / Memory leak) *
+- 1.04 macOS / OS X El Capitan (Off-by-one / Null pointer exception) *
+- 1.04 macOS / Mac OS X Panther (Off-by-one / Race condition) *
+- 1.04 macOS / Mac OS X Leopard (Off-by-one / Memory leak) *
+- 1.04 Windows Phone 8 / Windows 10 Mobile (Null pointer exception / Memory leak)
+- 1.04 Windows CE 4.0 / Windows CPC (Heisenbug / Heisenbug)
+- 1.04 Windows 3.1x / Windows 3.2 (Null pointer exception / Heisenbug)
+- 1.04 Windows 10, version 22H2 / Windows 10 Version 1903 (Heisenbug / Heisenbug)
+- 1.04 Windows 10, version 22H2 / Windows 10 Version 1809 (Heisenbug / Heisenbug)
+- 1.04 Windows 10, version 21H2 / Windows 10 Version 1909 (Heisenbug / Heisenbug)
+- 1.04 Windows 10, version 21H2 / Windows 10 Version 1903 (Heisenbug / Heisenbug)
+- 1.04 Windows 10, version 21H2 / Windows 10 Version 1809 (Heisenbug / Heisenbug)
+- 1.04 Windows 10, version 21H2 / Windows 10 Version 1507 (Heisenbug / Heisenbug)
+- 1.04 Windows / Windows NT 3.1 (Off-by-one / Memory leak) *
+- 1.04 Windows / Windows ME (Off-by-one / Null pointer exception) *
+- 1.04 Windows / Windows 95 OSR2 (Off-by-one / Heisenbug) *
+- 1.04 Windows / Windows 8.1 with Bing (Off-by-one / Heisenbug) *
+- 1.04 Windows / Windows 3.x (Off-by-one / Null pointer exception) *
+- 1.04 Windows / Windows 2.1 (Off-by-one / Memory leak) *
+- 1.04 Windows / Windows 11 (Off-by-one / Off-by-one) *
+- 1.04 Windows / Windows 10, version 22H2 (Off-by-one / Heisenbug) *
+- 1.04 Windows / Windows 10 Version 1903 (Off-by-one / Heisenbug) *
+- 1.04 Windows / Windows 10 Version 1809 (Off-by-one / Heisenbug) *
+- 1.04 Windows / Windows 10 Version 1803 (Off-by-one / Heisenbug) *
+- 1.04 Windows / Windows 10 Version 1709 (Off-by-one / Heisenbug) *
+- 1.04 Windows / Windows 10 Version 1703 (Off-by-one / Race condition) *
+- 1.04 Windows / Windows 10 Version 1511 (Off-by-one / Heisenbug) *
+- 1.04 Windows / Microsoft Windows 98 Second Edition (Off-by-one / Null pointer exception) *
+- 1.04 Unix / Berkeley Software Distribution (Null pointer exception / Memory leak) *
+- 1.04 Ultimate Edition / Ubuntu Satanic Edition (Heisenbug / Heisenbug)
+- 1.04 Ubuntu / Ubuntu 18.04 LTS (Off-by-one / Null pointer exception)
+- 1.04 UNIX System V / Version 10 Unix (Memory leak / Heisenbug)
+- 1.04 Tizen / Tizen for Wearable (Null pointer exception / Heisenbug)
+- 1.04 SUSE Linux / SUSE Linux Enterprise Desktop (Null pointer exception / Heisenbug)
+- 1.04 Red Hat Enterprise Linux / Red Hat Linux (Null pointer exception / Null pointer exception)
+- 1.04 OS/VS2 / OS/VS (Heisenbug / Heisenbug)
+- 1.04 Microsoft Windows / Windows NT (Off-by-one / Null pointer exception)
+- 1.04 Linux / Xbox Linux (Off-by-one / Heisenbug) *
+- 1.04 Linux / NOI Linux (Off-by-one / Heisenbug) *
+- 1.04 Linux / Kongoni GNU/Linux (Off-by-one / Heisenbug) *
+- 1.04 Linux / Dizinha Linux (Off-by-one / Heisenbug) *
+- 1.04 Linux / Brutalware Linux (Off-by-one / Heisenbug) *
+- 1.04 Linux / Arabian Linux (Off-by-one / Heisenbug) *
+- 1.04 Linux / AnNyung Linux (Off-by-one / Heisenbug) *
+- 1.04 LineageOS / LineageOS for microG (Memory leak / Heisenbug)
+- 1.04 Kali Linux / NetHunter (Null pointer exception / Heisenbug)
+- 1.04 ISURU Linux / NUR Linux (Heisenbug / Heisenbug)
+- 1.04 Debian GNU/Hurd / Debian Wheezy (Memory leak / Memory leak)
+- 1.04 Classic Mac OS / System 7 (Memory leak / Race condition)
+- 1.04 Classic Mac OS / Mac OS 8 (Memory leak / Race condition)
+- 1.04 BSD / Frenzy BSD (Null pointer exception / Heisenbug)
+- 1.04 Arch Linux 32 / Parch Linux (Heisenbug / Heisenbug)
+- 1.04 Android 7.1 / Android Nougat (Null pointer exception / Memory leak)
+- 1.04 Android / Android KitKat (Off-by-one / Null pointer exception) *
+- 1.04 Android / Android Honeycomb (Off-by-one / Memory leak) *
+- 1.04 Android / Android 7.1 (Off-by-one / Null pointer exception) *
+- 1.04 Android / Android 13 (Off-by-one / Memory leak) *
+- 1.04 Android / Android 11 (Off-by-one / Memory leak) *
+- 1.03 macOS / macOS Sonoma (Off-by-one / Null pointer exception) *
+- 1.03 macOS / macOS Sequoia (Off-by-one / Null pointer exception) *
+- 1.03 macOS / macOS Monterey (Off-by-one / Null pointer exception) *
+- 1.03 macOS / macOS Catalina (Off-by-one / Null pointer exception) *
+- 1.03 macOS / macOS Big Sur (Off-by-one / Null pointer exception) *
+- 1.03 macOS / OS X Yosemite (Off-by-one / Null pointer exception) *
+- 1.03 macOS / OS X Mountain Lion (Off-by-one / Null pointer exception) *
+- 1.03 macOS / Mac OS X Tiger (Off-by-one / Memory leak) *
+- 1.03 macOS / Mac OS X Snow Leopard (Off-by-one / Null pointer exception) *
+- 1.03 macOS / Mac OS X Server 1.0 (Off-by-one / Race condition) *
+- 1.03 macOS / Mac OS X Lion (Off-by-one / Memory leak) *
+- 1.03 Xerox Operating System / SODA OS (Heisenbug / Heisenbug)
+- 1.03 Xenix / Trusted Xenix (Race condition / Heisenbug)
+- 1.03 Windows XP / Windows XP Professional x64 Edition (Off-by-one / Race condition)
+- 1.03 Windows XP / Windows XP Home (Off-by-one / Null pointer exception)
+- 1.03 Windows Vista / Windows Vista Starter (Null pointer exception / Heisenbug)
+- 1.03 Windows Phone / Windows 10 Mobile (Null pointer exception / Memory leak)
+- 1.03 Windows NT 3.1 / Windows NT 3.1 Advanced Server (Memory leak / Heisenbug)
+- 1.03 Windows NT / Windows NT 3.1 (Null pointer exception / Memory leak)
+- 1.03 Windows Mobile / Windows Mobile 6.1 (Null pointer exception / Memory leak)
+- 1.03 Windows IoT / Windows XP Embedded (Memory leak / Memory leak)
+- 1.03 Windows CE 3.0 / Windows CPC (Heisenbug / Heisenbug)
+- 1.03 Windows 98 / Microsoft Windows 98 Second Edition (Null pointer exception / Null pointer exception)
+- 1.03 Windows 8 / Windows 8 RT (Null pointer exception / Heisenbug)
+- 1.03 Windows 3.x / Windows 3.2 (Null pointer exception / Heisenbug)
+- 1.03 Windows 10 Version 1607 / Windows 10, version 22H2 (Heisenbug / Heisenbug)
+- 1.03 Windows 10 Version 1607 / Windows 10, version 21H1 (Heisenbug / Heisenbug)
+- 1.03 Windows 10 Home / Windows 10 Version 1909 (Null pointer exception / Heisenbug)
+- 1.03 Windows 10 / Windows 10 S (Off-by-one / Race condition)
+- 1.03 Windows / Windows for Workgroups 3.11 (Off-by-one / Heisenbug) *
+- 1.03 Windows / Windows XP Professional x64 Edition (Off-by-one / Race condition) *
+- 1.03 Windows / Windows XP Media Center Edition (Off-by-one / Race condition) *
+- 1.03 Windows / Windows XP Embedded (Off-by-one / Memory leak) *
+- 1.03 Windows / Windows XP (Off-by-one / Off-by-one) *
+- 1.03 Windows / Windows Polaris (Off-by-one / Heisenbug) *
+- 1.03 Windows / Windows NT Server 4.0 Enterprise Edition (Off-by-one / Heisenbug) *
+- 1.03 Windows / Windows NT 4.0 (Off-by-one / Memory leak) *
+- 1.03 Windows / Windows NT 3.51 (Off-by-one / Race condition) *
+- 1.03 Windows / Windows 7 Home Premium (Off-by-one / Null pointer exception) *
+- 1.03 Windows / Windows 3.1 (Off-by-one / Null pointer exception) *
+- 1.03 Windows / Windows 2000 (Off-by-one / Null pointer exception) *
+- 1.03 Windows / Windows 2.0 (Off-by-one / Memory leak) *
+- 1.03 Version 6 Unix / Cray Time Sharing System (Heisenbug / Heisenbug)
+- 1.03 VM/386 / VM (Heisenbug / Heisenbug)
+- 1.03 Unix / UNIX/32V (Null pointer exception / Heisenbug) *
+- 1.03 Unix / UNIX System III (Null pointer exception / Heisenbug) *
+- 1.03 Unix / UCLA Secure UNIX (Null pointer exception / Heisenbug) *
+- 1.03 Ubuntu Unity / Winux (Memory leak / Race condition)
+- 1.03 Ubuntu / Ubuntu Server Edition (Off-by-one / Null pointer exception)
+- 1.03 Ubuntu / Ubuntu Christian Edition (Off-by-one / Heisenbug)
+- 1.03 UNIVAC EXEC 8 / UNIVAC EXEC I (Heisenbug / Heisenbug)
+- 1.03 THE multiprogramming system / OS/4 (Heisenbug / Heisenbug) *
+- 1.03 Solaris version 11 Express 2010.11 / Solaris version 11.1 (Heisenbug / Heisenbug)
+- 1.03 Solaris version 1.x / Solaris version 2.0 (Heisenbug / Heisenbug)
+- 1.03 Solaris version 1.x / Solaris version 11.1 (Heisenbug / Heisenbug)
+- 1.03 Plan 9 / 9front (Works on my machine / Heisenbug) *
+- 1.03 PC DOS / DOS/V (Memory leak / Heisenbug)
+- 1.03 OpenELEC / OSMC (Race condition / Heisenbug)
+- 1.03 OpenELEC / LibreELEC (Race condition / Race condition)
+- 1.03 Nokia X / Nokia OS (Memory leak / Heisenbug)
+- 1.03 Microsoft Windows 98 Second Edition / Windows Nashville (Null pointer exception / Heisenbug)
+- 1.03 Microsoft Windows / Windows NT 3.5 (Off-by-one / Race condition)
+- 1.03 Microsoft Windows / Windows NT 3.1 (Off-by-one / Memory leak)
+- 1.03 Microsoft Windows / Windows 2.0 (Off-by-one / Memory leak)
+- 1.03 MS-DOS / IMS Multiuser DOS (Null pointer exception / Heisenbug) *
+- 1.03 MS-DOS / DOS/V (Null pointer exception / Heisenbug) *
+- 1.03 Linux / Yggdrasil Linux/GNU/X (Off-by-one / Heisenbug) *
+- 1.03 Linux / Uruk GNU/Linux (Off-by-one / Heisenbug) *
+- 1.03 Linux / Tisa Linux (Off-by-one / Heisenbug) *
+- 1.03 Linux / TTOS Linux (Off-by-one / Heisenbug) *
+- 1.03 Linux / Paranoid Linux (Off-by-one / Heisenbug) *
+- 1.03 Linux / Musix GNU/Linux (Off-by-one / Heisenbug) *
+- 1.03 Linux / LinuxEDU (Off-by-one / Heisenbug) *
+- 1.03 Linux / LinuxBBQ (Off-by-one / Heisenbug) *
+- 1.03 Linux / Linux4Space (Off-by-one / Heisenbug) *
+- 1.03 Linux / Linux for PlayStation 2 (Off-by-one / Race condition) *
+- 1.03 Linux / Linux Mobile System (Off-by-one / Heisenbug) *
+- 1.03 Linux / Joatha Linux (Off-by-one / Heisenbug) *
+- 1.03 Linux / Haansoft Linux (Off-by-one / Heisenbug) *
+- 1.03 Linux / Greenie Linux (Off-by-one / Heisenbug) *
+- 1.03 Linux / Ageless Linux (Off-by-one / Heisenbug) *
+- 1.03 Linux / ARMA aka Omoikane GNU/Linux (Off-by-one / Heisenbug) *
+- 1.03 Integrity / INTEGRITY-178B (Memory leak / Heisenbug)
+- 1.03 Insigne GNU Linux / GobMis GNU/Linux (Heisenbug / Heisenbug)
+- 1.03 ISURU Linux / UHU-Linux (Heisenbug / Heisenbug)
+- 1.03 Gentoo Linux / Hardened Gentoo (Null pointer exception / Heisenbug)
+- 1.03 FreeBSD / FreeBSD LiveCD (Null pointer exception / Heisenbug) *
+- 1.03 Debian GNU/Hurd / Debian GNU/w32 (Memory leak / Heisenbug)
+- 1.03 DR-DOS / PalmDOS (Race condition / Heisenbug)
+- 1.03 DOS/VS / OS/VS (Heisenbug / Heisenbug)
+- 1.03 Contiki / Contiki-NG (Memory leak / Memory leak)
+- 1.03 Concurrent CP/M / Concurrent DOS (Heisenbug / Heisenbug)
+- 1.03 Classic Mac OS / System 6 (Memory leak / Race condition)
+- 1.03 BinToo GNU / Linux / Serbian GNU/Linux (Heisenbug / Heisenbug)
+- 1.03 Archie Linux / Arch Linux ARM (Null pointer exception / Memory leak)
+- 1.03 Archie Linux / Arch Linux 32 (Null pointer exception / Heisenbug)
+- 1.03 Apple SOS / Lisa Office System (Heisenbug / Heisenbug)
+- 1.03 Android Auto / Android Automotive (Memory leak / Memory leak)
+- 1.03 Android 7.1 / Android 17 (Null pointer exception / Null pointer exception)
+- 1.03 Android / Paranoid Android (Off-by-one / Memory leak) *
+- 1.03 Android / AICP (Off-by-one / Heisenbug) *
+- 1.03 AmigaOS / AmigaOS 4 (Race condition / Race condition)
+- 1.02 macOS / macOS Ventura (Off-by-one / Memory leak) *
+- 1.02 macOS / macOS Sierra (Off-by-one / Null pointer exception) *
+- 1.02 macOS / macOS High Sierra (Off-by-one / Memory leak) *
+- 1.02 Xerox Operating System / PEARL Operating System (Heisenbug / Heisenbug)
+- 1.02 Xbox One and Xbox Series X/S system software / Xbox One system software (Heisenbug / Heisenbug)
+- 1.02 Windows XP Professional x64 Edition / Windows XP Professional (Race condition / Heisenbug)
+- 1.02 Windows XP Home / Windows XP N (Null pointer exception / Heisenbug)
+- 1.02 Windows XP / Windows XP Tablet PC Edition (Off-by-one / Heisenbug)
+- 1.02 Windows Server 2008 / Windows Small Business Server 2008 (Null pointer exception / Heisenbug)
+- 1.02 Windows NT / Windows NT Server 4.0 Enterprise Edition (Null pointer exception / Heisenbug)
+- 1.02 Windows NT / Windows NT Server 4.0 (Null pointer exception / Heisenbug)
+- 1.02 Windows NT / Windows NT 3.51 (Null pointer exception / Race condition)
+- 1.02 Windows NT / Windows NT 3.1 Advanced Server (Null pointer exception / Heisenbug)
+- 1.02 Windows Mobile 5.0 / Windows Mobile 2003 (Memory leak / Heisenbug)
+- 1.02 Windows IoT / Windows Embedded Standard 7 (Memory leak / Heisenbug)
+- 1.02 Windows IoT / Windows Embedded Automotive (Memory leak / Heisenbug)
+- 1.02 Windows Embedded CE 6.0 / Windows Embedded Compact 7 (Heisenbug / Heisenbug)
+- 1.02 Windows 8 / Windows Embedded 8 (Null pointer exception / Race condition)
+- 1.02 Windows 8 / Windows 8.1 with Bing (Null pointer exception / Heisenbug)
+- 1.02 Windows 7 / Windows 7 Home Premium (Null pointer exception / Null pointer exception)
+- 1.02 Windows 2000 / Windows Server 2000 (Null pointer exception / Null pointer exception)
+- 1.02 Windows 2000 / Windows NT (Null pointer exception / Null pointer exception)
+- 1.02 Windows 10, version 22H2 / Windows 10 Version 1511 (Heisenbug / Heisenbug)
+- 1.02 Windows 10, version 22H2 / Windows 10 Version 1507 (Heisenbug / Heisenbug)
+- 1.02 Windows 10, version 21H2 / Windows 10 Version 1511 (Heisenbug / Heisenbug)
+- 1.02 Windows 10, version 21H1 / Windows 10 Version 1909 (Heisenbug / Heisenbug)
+- 1.02 Windows 10, version 21H1 / Windows 10 Version 1809 (Heisenbug / Heisenbug)
+- 1.02 Windows 10, version 21H1 / Windows 10 Version 1709 (Heisenbug / Heisenbug)
+- 1.02 Windows 10 Version 1703 / Windows 10, version 22H2 (Race condition / Heisenbug)
+- 1.02 Windows 10 Version 1703 / Windows 10, version 21H2 (Race condition / Heisenbug)
+- 1.02 Windows 10 Version 1703 / Windows 10, version 20H2 (Race condition / Heisenbug)
+- 1.02 Windows 10 Version 1607 / Windows 10, version 21H2 (Heisenbug / Heisenbug)
+- 1.02 Windows 10 Version 1607 / Windows 10, version 20H2 (Heisenbug / Heisenbug)
+- 1.02 Windows 10 / Windows IoT Core (Off-by-one / Memory leak)
+- 1.02 Windows / Winux (Off-by-one / Race condition) *
+- 1.02 Windows / Windows for Workgroups (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows XP Tablet PC Edition (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows XP Home (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows Server 2019 (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows Server 2012 (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows Server 2003 (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows RT (Off-by-one / Memory leak) *
+- 1.02 Windows / Windows Neptune (Off-by-one / Race condition) *
+- 1.02 Windows / Windows NT Server 4.0 (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows NT Server 3.51 (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows NT Server 3.5 (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows NT 3.5 (Off-by-one / Race condition) *
+- 1.02 Windows / Windows NT 3.1 Advanced Server (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows IoT Enterprise (Off-by-one / Race condition) *
+- 1.02 Windows / Windows Fundamentals for Legacy PCs (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows Embedded Compact 7 (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows Embedded CE 6.0 (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows 98 (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows 95 (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows 8.1 (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows 7 Ultimate (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows 7 (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows 3.0 (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows 12 (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows 10 S (Off-by-one / Race condition) *
+- 1.02 Windows / Windows 10 IoT (Off-by-one / Heisenbug) *
+- 1.02 Windows / Windows 10 Home (Off-by-one / Null pointer exception) *
+- 1.02 Windows / Windows 10 (Off-by-one / Off-by-one) *
+- 1.02 Unix / UNIX System V (Null pointer exception / Memory leak) *
+- 1.02 Unix / Tru64 UNIX (Null pointer exception / Heisenbug) *
+- 1.02 Unix / Multi-Environment Real-Time (Null pointer exception / Heisenbug) *
+- 1.02 Ubuntu / Ubuntu Cinnamon (Off-by-one / Null pointer exception)
+- 1.02 Ubuntu / JeOS (Off-by-one / Heisenbug)
+- 1.02 THE multiprogramming system / vw.os (Heisenbug / Heisenbug) *
+- 1.02 Solaris version 11 Express 2010.11 / Solaris version 11.2 (Heisenbug / Heisenbug)
+- 1.02 Solaris version 10 / Solaris version 1.x (Memory leak / Heisenbug)
+- 1.02 Solaris version 1.x / Solaris version 11.3 (Heisenbug / Heisenbug)
+- 1.02 Solaris version 1.x / Solaris version 11.2 (Heisenbug / Heisenbug)
+- 1.02 Series 30+ / Series 30 (Race condition / Heisenbug)
+- 1.02 SalineOS / Salix OS (Heisenbug / Heisenbug)
+- 1.02 PICO OS / PicoBSD (Heisenbug / Heisenbug)
+- 1.02 OS/360 / RTOS/360 (Heisenbug / Heisenbug)
+- 1.02 NetBSD / Debian GNU/NetBSD (Memory leak / Heisenbug)
+- 1.02 Microsoft Windows / Windows XP (Off-by-one / Off-by-one)
+- 1.02 Microsoft Windows / Windows NT 4.0 (Off-by-one / Memory leak)
+- 1.02 Microsoft Windows / Windows NT 3.51 (Off-by-one / Race condition)
+- 1.02 Microsoft Windows / Windows ME (Off-by-one / Null pointer exception)
+- 1.02 Microsoft Windows / Windows 95 (Off-by-one / Null pointer exception)
+- 1.02 Microsoft Windows / Windows 8.1 (Off-by-one / Null pointer exception)
+- 1.02 Microsoft Windows / Windows 11 (Off-by-one / Off-by-one)
+- 1.02 Microsoft Windows / Microsoft Windows 98 Second Edition (Off-by-one / Null pointer exception)
+- 1.02 MVS/XA / MVS/SP (Heisenbug / Heisenbug)
+- 1.02 MS-DOS 7 / MS-DOS 4.0 (Heisenbug / Heisenbug)
+- 1.02 Linux / loong Arch Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Xanadu GNU/Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Ututo (Off-by-one / Heisenbug) *
+- 1.02 Linux / Tukaani Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Truva Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Toutou Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Softlanding Linux System (Off-by-one / Heisenbug) *
+- 1.02 Linux / Semplice Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Roj Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Red Hat Linux (Off-by-one / Null pointer exception) *
+- 1.02 Linux / Parsix (Off-by-one / Heisenbug) *
+- 1.02 Linux / Momonga Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Mandriva Linux One Gnome (Off-by-one / Heisenbug) *
+- 1.02 Linux / KSI Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Jazz Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Fusion Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Flash Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Familiar Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Draco GNU/Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Corel Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Bayanihan Linux (Off-by-one / Heisenbug) *
+- 1.02 Linux / Amber Linux (Off-by-one / Heisenbug) *
+- 1.02 Honeywell LOCK / Honeywell Mod 8 (Heisenbug / Heisenbug)
+- 1.02 Honeywell LOCK / Honeywell Mod 2 (Heisenbug / Heisenbug)
+- 1.02 Haiku / BeIA (Memory leak / Heisenbug) *
+- 1.02 GNU / BinToo GNU / Linux (Null pointer exception / Heisenbug)
+- 1.02 EasyPeasy / Winux (Memory leak / Race condition)
+- 1.02 Debian GNU/Hurd / Debian Med (Memory leak / Heisenbug)
+- 1.02 Debian Buster / Debian GNU/Hurd (Null pointer exception / Memory leak)
+- 1.02 Debian 12 "bookworm" / Debian GNU/Hurd (Null pointer exception / Memory leak)
+- 1.02 Container Linux / Fedora CoreOS (Memory leak / Race condition)
+- 1.02 ChromeOS / ChromeOS Flex (Null pointer exception / Race condition)
+- 1.02 CP/M-86 Plus / CP/M-86 (Heisenbug / Heisenbug)
+- 1.02 CP/M / Personal CP/M (Memory leak / Heisenbug)
+- 1.02 BSD / Arch BSD (Null pointer exception / Heisenbug)
+- 1.02 BSD / 4.3BSD (Null pointer exception / Heisenbug)
+- 1.02 BOS/360 / RTOS/360 (Heisenbug / Heisenbug)
+- 1.02 Atari TOS / MultiTOS (Heisenbug / Heisenbug)
+- 1.02 Astra Linux / Storm Linux (Race condition / Heisenbug)
+- 1.02 Arch Linux / loong Arch Linux (Null pointer exception / Heisenbug)
+- 1.02 Arch Linux / Archcraft (Null pointer exception / Heisenbug)
+- 1.02 Arch Linux / ArchBang (Null pointer exception / Heisenbug)
+- 1.02 Android / Wear OS (Off-by-one / Null pointer exception) *
+- 1.02 Android / General Mobile 4G Android One (Off-by-one / Heisenbug) *
+- 1.02 Android / Android-x86 (Off-by-one / Memory leak) *
+- 1.02 Android / Android Automotive (Off-by-one / Memory leak) *
+- 1.02 ACOS-4 / OS/4 (Heisenbug / Heisenbug)
+- 1.01 openSUSE / openSUSE MicroOS (Null pointer exception / Heisenbug)
+- 1.01 macOS / macOS Server (Off-by-one / Memory leak) *
+- 1.01 macOS / macOS Mojave (Off-by-one / Null pointer exception) *
+- 1.01 macOS / OS X Mavericks (Off-by-one / Null pointer exception) *
+- 1.01 macOS / Architecture of macOS (Off-by-one / Heisenbug) *
+- 1.01 Windows XP / Windows XP Media Center Edition (Off-by-one / Race condition)
+- 1.01 Windows Server 2008 / Windows Essential Business Server 2008 (Null pointer exception / Heisenbug)
+- 1.01 Windows Server 2003 / Windows Server 2003 R2 (Null pointer exception / Memory leak)
+- 1.01 Windows Phone / Windows Phone 8.1 (Null pointer exception / Null pointer exception)
+- 1.01 Windows Phone / Windows Phone 8 (Null pointer exception / Null pointer exception)
+- 1.01 Windows NT 3.51 / Windows NT Server 3.5 (Race condition / Heisenbug)
+- 1.01 Windows NT / Windows NT Server 3.51 (Null pointer exception / Heisenbug)
+- 1.01 Windows NT / Windows NT Server 3.5 (Null pointer exception / Heisenbug)
+- 1.01 Windows NT / Windows NT 3.5 (Null pointer exception / Race condition)
+- 1.01 Windows Embedded CE 6.0 / Windows CE 5.0 (Heisenbug / Heisenbug)
+- 1.01 Windows CE 4.0 / Windows Embedded CE 6.0 (Heisenbug / Heisenbug)
+- 1.01 Windows CE 3.0 / Windows Embedded CE 6.0 (Heisenbug / Heisenbug)
+- 1.01 Windows 8.1 / Windows Server 2012 (Null pointer exception / Null pointer exception)
+- 1.01 Windows 8 / Windows 8.1 (Null pointer exception / Null pointer exception)
+- 1.01 Windows 10, version 21H1 / Windows 10 Version 1903 (Heisenbug / Heisenbug)
+- 1.01 Windows 10, version 21H1 / Windows 10 Version 1803 (Heisenbug / Heisenbug)
+- 1.01 Windows 10, version 21H1 / Windows 10 Version 1511 (Heisenbug / Heisenbug)
+- 1.01 Windows 10, version 21H1 / Windows 10 Version 1507 (Heisenbug / Heisenbug)
+- 1.01 Windows 10, version 20H2 / Windows 10 Version 1909 (Heisenbug / Heisenbug)
+- 1.01 Windows 10, version 20H2 / Windows 10 Version 1809 (Heisenbug / Heisenbug)
+- 1.01 Windows 10, version 20H2 / Windows 10 Version 1803 (Heisenbug / Heisenbug)
+- 1.01 Windows 10, version 20H2 / Windows 10 Version 1709 (Heisenbug / Heisenbug)
+- 1.01 Windows 10, version 20H2 / Windows 10 Version 1507 (Heisenbug / Heisenbug)
+- 1.01 Windows 10 Version 1703 / Windows 10, version 21H1 (Race condition / Heisenbug)
+- 1.01 Windows 10 / Windows 10 IoT (Off-by-one / Heisenbug)
+- 1.01 Windows / Windows 10 Mobile (Off-by-one / Memory leak) *
+- 1.01 Windows / Windows XP Professional (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Vista Starter (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Vista (Off-by-one / Null pointer exception) *
+- 1.01 Windows / Windows Small Business Server 2008 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Server 2028 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Server 2025 (Off-by-one / Memory leak) *
+- 1.01 Windows / Windows Server 2022 (Off-by-one / Null pointer exception) *
+- 1.01 Windows / Windows Server 2016 (Off-by-one / Null pointer exception) *
+- 1.01 Windows / Windows Server 2012 R2 (Off-by-one / Null pointer exception) *
+- 1.01 Windows / Windows Server 2008 R2 (Off-by-one / Null pointer exception) *
+- 1.01 Windows / Windows Server 2008 (Off-by-one / Null pointer exception) *
+- 1.01 Windows / Windows Server 2003 R2 (Off-by-one / Memory leak) *
+- 1.01 Windows / Windows Server 2000 (Off-by-one / Null pointer exception) *
+- 1.01 Windows / Windows Mobile Smartphone (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows IoT Core (Off-by-one / Memory leak) *
+- 1.01 Windows / Windows IoT (Off-by-one / Memory leak) *
+- 1.01 Windows / Windows Home Server 2011 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Home Server (Off-by-one / Memory leak) *
+- 1.01 Windows / Windows Essential Business Server 2008 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Embedded Standard 7 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Embedded Industry (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Embedded Automotive (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Embedded 8 (Off-by-one / Race condition) *
+- 1.01 Windows / Windows CE 5.0 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows CE 4.0 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows CE 3.0 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows CE 1.0 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows Azure (Off-by-one / Memory leak) *
+- 1.01 Windows / Windows 8 RT (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows 8 (Off-by-one / Null pointer exception) *
+- 1.01 Windows / Windows 3.2 (Off-by-one / Heisenbug) *
+- 1.01 Windows / Windows 3.1x (Off-by-one / Null pointer exception) *
+- 1.01 Windows / LinuxFX (Off-by-one / Heisenbug) *
+- 1.01 Unix / Xinuos OpenServer (Null pointer exception / Race condition) *
+- 1.01 Ubuntu / Ubuntu Sway Remix (Off-by-one / Heisenbug)
+- 1.01 Ubuntu / Ubuntu Privacy Remix (Off-by-one / Heisenbug)
+- 1.01 Ubuntu / Ubuntu Netbook Edition (Off-by-one / Race condition)
+- 1.01 Ubuntu / Ubuntu Mobile (Off-by-one / Heisenbug)
+- 1.01 Ubuntu / Ubuntu MATE (Off-by-one / Memory leak)
+- 1.01 Ubuntu / Ubuntu GNOME (Off-by-one / Heisenbug)
+- 1.01 Ubuntu / Ubuntu Budgie (Off-by-one / Heisenbug)
+- 1.01 Ubuntu / Sabily (Off-by-one / Heisenbug)
+- 1.01 Ubuntu / EasyPeasy (Off-by-one / Memory leak)
+- 1.01 THE multiprogramming system / Workplace OS (Heisenbug / Heisenbug) *
+- 1.01 THE multiprogramming system / OS/VX (Heisenbug / Heisenbug) *
+- 1.01 Solaris version 2.0 / Solaris version 9 (Heisenbug / Heisenbug)
+- 1.01 Solaris version 11 Express 2010.11 / Solaris version 11.3 (Heisenbug / Heisenbug)
+- 1.01 Solaris / Trusted Solaris (Memory leak / Heisenbug) *
+- 1.01 SUSE Linux Enterprise / SUSE Linux Enterprise Desktop (Race condition / Heisenbug)
+- 1.01 Research Unix / Version 9 Unix (Race condition / Heisenbug)
+- 1.01 Research Unix / Version 6 Unix (Race condition / Heisenbug)
+- 1.01 Research Unix / Version 10 Unix (Race condition / Heisenbug)
+- 1.01 OS X El Capitan / Mac OS X 10.0 (Null pointer exception / Memory leak)
+- 1.01 Microsoft Windows / Windows Vista (Off-by-one / Null pointer exception)
+- 1.01 Microsoft Windows / Windows RT (Off-by-one / Memory leak)
+- 1.01 Microsoft Windows / Windows Home Server (Off-by-one / Memory leak)
+- 1.01 Microsoft Windows / Windows 98 (Off-by-one / Null pointer exception)
+- 1.01 Microsoft Windows / Windows 97 (Off-by-one / Heisenbug)
+- 1.01 Microsoft Windows / Windows 7 Home Premium (Off-by-one / Null pointer exception)
+- 1.01 Microsoft Windows / Windows 3.x (Off-by-one / Null pointer exception)
+- 1.01 Microsoft Windows / Windows 2000 (Off-by-one / Null pointer exception)
+- 1.01 Microsoft Windows / Windows 10 IoT (Off-by-one / Heisenbug)
+- 1.01 Mac OS X 10.0 / Mac OS X Server 1.0 (Memory leak / Race condition)
+- 1.01 MVS/SE / MVS/SP (Heisenbug / Heisenbug)
+- 1.01 MS-DOS 7 / MS-DOS 2.0 (Heisenbug / Heisenbug)
+- 1.01 MS-DOS / Datapac Multiuser DOS (Null pointer exception / Heisenbug) *
+- 1.01 Linux Mint / Linux Mint Debian Edition (Null pointer exception / Memory leak)
+- 1.01 Linux / rPath Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / openmamba (Off-by-one / Heisenbug) *
+- 1.01 Linux / Yellow Dog Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Xenon Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Wind River Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / White Box Enterprise Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Void Linux (Off-by-one / Memory leak) *
+- 1.01 Linux / Vine Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Unity Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Ultramarine Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Ultima Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / UHU-Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Trisquel (Off-by-one / Memory leak) *
+- 1.01 Linux / Tin Hat Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / StartCom Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Scientific Linux (Off-by-one / Memory leak) *
+- 1.01 Linux / Sabayon Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / SUSE Linux Enterprise Server (Off-by-one / Memory leak) *
+- 1.01 Linux / SUSE Linux Enterprise Desktop (Off-by-one / Heisenbug) *
+- 1.01 Linux / SUSE Linux Enterprise (Off-by-one / Race condition) *
+- 1.01 Linux / SUSE Linux (Off-by-one / Null pointer exception) *
+- 1.01 Linux / SAMity Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Rocky Linux (Off-by-one / Memory leak) *
+- 1.01 Linux / RedOS Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Red Hat Enterprise Linux (Off-by-one / Null pointer exception) *
+- 1.01 Linux / Red Flag Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Qomo Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Progeny Componentized Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Pocket Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Pisi Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Parabola GNU/Linux-libre (Off-by-one / Heisenbug) *
+- 1.01 Linux / Paldo GNU/Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / PLD Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Oracle Unbreakable Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Oracle Linux (Off-by-one / Memory leak) *
+- 1.01 Linux / Openmoko Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Ojuba Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / MontaVista CGX Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Miracle Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Maryan Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Mandriva Linux (Off-by-one / Race condition) *
+- 1.01 Linux / Magic Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Madbox Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / LinuxTLE (Off-by-one / Heisenbug) *
+- 1.01 Linux / Linux Mint Debian Edition (Off-by-one / Memory leak) *
+- 1.01 Linux / Linux Lite (Off-by-one / Heisenbug) *
+- 1.01 Linux / Linux Kodachi (Off-by-one / Heisenbug) *
+- 1.01 Linux / LXLE Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Kuki Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Knoppix STD (Off-by-one / Heisenbug) *
+- 1.01 Linux / Kali Linux for Raspberry PI (Off-by-one / Heisenbug) *
+- 1.01 Linux / Kalango Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Impi Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Hyperbola GNU/Linux-libre (Off-by-one / Heisenbug) *
+- 1.01 Linux / Huayra Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Holon Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Hanthana Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Gentoo Linux (Off-by-one / Null pointer exception) *
+- 1.01 Linux / Galsoft Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Funtoo Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Frugalware Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Fedora Linux (Off-by-one / Null pointer exception) *
+- 1.01 Linux / Estrella Roja (Off-by-one / Heisenbug) *
+- 1.01 Linux / Escuelas Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / EnGarde Secure Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Embeddable Linux Kernel Subset (Off-by-one / Heisenbug) *
+- 1.01 Linux / Elbrus Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Dragora GNU/Linux-libre (Off-by-one / Heisenbug) *
+- 1.01 Linux / Darkstar Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Coyote Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Compute Node Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / CAOS Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / CAINE Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Bonzai Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Black Lab Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Bharat Operating System Solutions (Off-by-one / Heisenbug) *
+- 1.01 Linux / Bedrock Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Baltix (Off-by-one / Heisenbug) *
+- 1.01 Linux / BLAG Linux and GNU (Off-by-one / Heisenbug) *
+- 1.01 Linux / Aurora SPARC Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Asahi Linux (Off-by-one / Race condition) *
+- 1.01 Linux / Artix Linux (Off-by-one / Memory leak) *
+- 1.01 Linux / Armbian Linux (Off-by-one / Memory leak) *
+- 1.01 Linux / Arch Linux ARM (Off-by-one / Memory leak) *
+- 1.01 Linux / Arch Linux 32 (Off-by-one / Heisenbug) *
+- 1.01 Linux / Arch Linux (Off-by-one / Null pointer exception) *
+- 1.01 Linux / Amazon Linux (Off-by-one / Memory leak) *
+- 1.01 Linux / Alter Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / Alpine Linux (Off-by-one / Null pointer exception) *
+- 1.01 Linux / AUSTRUMI Linux (Off-by-one / Heisenbug) *
+- 1.01 Linux / ALT Linux (Off-by-one / Race condition) *
+- 1.01 ICL Executive / Transaction Management eXecutive (Heisenbug / Heisenbug)
+- 1.01 IBM PC DOS / DOS/V (Null pointer exception / Heisenbug)
+- 1.01 IBM 8100 DPPX / IBM 8100 DPCX (Heisenbug / Heisenbug)
+- 1.01 GobMis GNU/Linux / Serbian GNU/Linux (Heisenbug / Heisenbug)
+- 1.01 Ghost / GhostBSD (Null pointer exception / Race condition)
+- 1.01 Gentoo Linux / Gentoo GNU/Hurd (Null pointer exception / Heisenbug)
+- 1.01 Genera / GMOS (Heisenbug / Heisenbug)
+- 1.01 GNU / Serbian GNU/Linux (Null pointer exception / Heisenbug)
+- 1.01 GNU / Lihuen GNU/Linux (Null pointer exception / Heisenbug)
+- 1.01 Debian GNU/Hurd / Debian GNU/kFreeBSD (Memory leak / Heisenbug)
+- 1.01 Debian Etch / Debian Slink (Memory leak / Heisenbug)
+- 1.01 Darwin / GNU-Darwin (Memory leak / Heisenbug)
+- 1.01 Cisco IOS / Cisco IOS XE (Memory leak / Heisenbug)
+- 1.01 ChromeOS / ChromiumOS (Null pointer exception / Null pointer exception)
+- 1.01 CentOS / CentOS Stream (Null pointer exception / Null pointer exception)
+- 1.01 CP/M / CP/M-86 Plus (Memory leak / Heisenbug)
+- 1.01 CP/M / CP/M-68K (Memory leak / Heisenbug)
+- 1.01 CP/M / CP/M Plus (Memory leak / Heisenbug)
+- 1.01 BlackBerry OS / BlackBerry Tablet OS (Race condition / Heisenbug)
+- 1.01 Berkeley Software Distribution / 4.3BSD (Memory leak / Heisenbug)
+- 1.01 BSD / TrueOS (Null pointer exception / Race condition)
+- 1.01 BSD / MirOS BSD (Null pointer exception / Heisenbug)
+- 1.01 Atari TOS / Atari DOS (Heisenbug / Heisenbug)
+- 1.01 Arch Linux / ArchLabs (Null pointer exception / Heisenbug)
+- 1.01 Arch Linux / Arch Linux ARM (Null pointer exception / Memory leak)
+- 1.01 Arch Linux / Arch Linux 32 (Null pointer exception / Heisenbug)
+- 1.01 Apple GS/OS / Apple SOS (Heisenbug / Heisenbug)
+- 1.01 Apple CP/M / CP/M-68K (Heisenbug / Heisenbug)
+- 1.01 Android Open Source Project / AospExtended (Null pointer exception / Heisenbug)
+- 1.01 Android 7.1 / Android 15 (Null pointer exception / Memory leak)
+- 1.01 Android 7.1 / Android 14 (Null pointer exception / Memory leak)
+- 1.01 Android 7.1 / Android 12 (Null pointer exception / Memory leak)
+- 1.01 Android 11 / Android Froyo (Memory leak / Memory leak)
+- 1.01 Android / Android XR (Off-by-one / Race condition) *
+- 1.01 Android / Android TV (Off-by-one / Null pointer exception) *
+- 1.01 Amoeba / Cambridge Distributed Computing System (Memory leak / Heisenbug)
+- 1.00 macOS Sonoma / macOS Monterey (Null pointer exception / Null pointer exception)
+- 1.00 macOS Sierra / macOS High Sierra (Null pointer exception / Memory leak)
+- 1.00 macOS Sierra / OS X El Capitan (Null pointer exception / Null pointer exception)
+- 1.00 macOS Sierra / Mac OS X 10.0 (Null pointer exception / Memory leak)
+- 1.00 macOS Server / Mac OS X 10.1 (Memory leak / Race condition)
+- 1.00 macOS Server / Mac OS X 10.0 (Memory leak / Memory leak)
+- 1.00 macOS Sequoia / macOS Sonoma (Null pointer exception / Null pointer exception)
+- 1.00 macOS Sequoia / macOS Monterey (Null pointer exception / Null pointer exception)
+- 1.00 macOS Sequoia / macOS Mojave (Null pointer exception / Null pointer exception)
+- 1.00 macOS Sequoia / macOS High Sierra (Null pointer exception / Memory leak)
+- 1.00 macOS Sequoia / macOS Big Sur (Null pointer exception / Null pointer exception)
+- 1.00 macOS Mojave / macOS High Sierra (Null pointer exception / Memory leak)
+- 1.00 macOS Mojave / Mac OS X 10.0 (Null pointer exception / Memory leak)
+- 1.00 macOS High Sierra / Mac OS X 10.0 (Memory leak / Memory leak)
+- 1.00 macOS Big Sur / macOS Monterey (Null pointer exception / Null pointer exception)
+- 1.00 macOS Big Sur / macOS Mojave (Null pointer exception / Null pointer exception)
+- 1.00 macOS Big Sur / macOS High Sierra (Null pointer exception / Memory leak)
+- 1.00 iOS 27 / iPadOS 27 (Null pointer exception / Memory leak)
+- 1.00 Windows XP Home / Windows XP Tablet PC Edition (Null pointer exception / Heisenbug)
+- 1.00 Windows XP Home / Windows XP Professional x64 Edition (Null pointer exception / Race condition)
+- 1.00 Windows XP Home / Windows XP Professional (Null pointer exception / Heisenbug)
+- 1.00 Windows XP Home / Windows XP Media Center Edition (Null pointer exception / Race condition)
+- 1.00 Windows XP Home / Windows XP Embedded (Null pointer exception / Memory leak)
+- 1.00 Windows XP Embedded / Windows XP Professional (Memory leak / Heisenbug)
+- 1.00 Windows XP Embedded / Windows Embedded Standard 7 (Memory leak / Heisenbug)
+- 1.00 Windows XP / Windows XP Embedded (Off-by-one / Memory leak)
+- 1.00 Windows Server 2022 / Windows Server 2012 R2 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2022 / Windows Server 2003 R2 (Null pointer exception / Memory leak)
+- 1.00 Windows Server 2019 / Windows Server 2012 R2 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2019 / Windows Server 2003 R2 (Null pointer exception / Memory leak)
+- 1.00 Windows Server 2016 / Windows Server 2012 R2 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2016 / Windows Server 2008 R2 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2016 / Windows Server 2003 R2 (Null pointer exception / Memory leak)
+- 1.00 Windows Server 2012 R2 / Windows Server 2025 (Null pointer exception / Memory leak)
+- 1.00 Windows Server 2012 / Windows Server 2012 R2 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2012 / Windows Server 2003 R2 (Null pointer exception / Memory leak)
+- 1.00 Windows Server 2008 R2 / Windows Server 2022 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2008 R2 / Windows Server 2019 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2008 R2 / Windows Server 2012 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2008 R2 / Windows Server 2003 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2008 / Windows Server 2012 R2 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2008 / Windows Server 2008 R2 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Server 2008 / Windows Server 2003 R2 (Null pointer exception / Memory leak)
+- 1.00 Windows Server 2008 / Windows NT Server 3.51 (Null pointer exception / Heisenbug)
+- 1.00 Windows Server 2008 / Windows NT Server 3.5 (Null pointer exception / Heisenbug)
+- 1.00 Windows Server 2000 / Windows Server 2003 R2 (Null pointer exception / Memory leak)
+- 1.00 Windows Phone 8 / Windows Phone 8.1 (Null pointer exception / Null pointer exception)
+- 1.00 Windows NT 3.5 / Windows NT Server 3.51 (Race condition / Heisenbug)
+- 1.00 Windows NT 3.1 / Windows NT Server 3.51 (Memory leak / Heisenbug)
+- 1.00 Windows NT 3.1 / Windows NT Server 3.5 (Memory leak / Heisenbug)
+- 1.00 Windows NT / Windows XP N (Null pointer exception / Heisenbug)
+- 1.00 Windows NT / Windows Server 2003 (Null pointer exception / Null pointer exception)
+- 1.00 Windows Mobile Smartphone / Windows Mobile 2003 (Heisenbug / Heisenbug)
+- 1.00 Windows Mobile 6.5 / Windows Mobile 2003 (Memory leak / Heisenbug)
+- 1.00 Windows Mobile 6.1 / Windows Mobile 2003 (Memory leak / Heisenbug)
+- 1.00 Windows Mobile 6.0 / Windows Mobile 2003 (Heisenbug / Heisenbug)
+- 1.00 Windows Mobile 2003 / Pocket PC 2002 (Heisenbug / Heisenbug)
+- 1.00 Windows Mobile / Windows 10 Mobile (Null pointer exception / Memory leak)
+- 1.00 Windows Mobile / Windows Phone (Null pointer exception / Null pointer exception)
+- 1.00 Windows IoT Core / Windows IoT Enterprise (Memory leak / Race condition)
+- 1.00 Windows Embedded Industry / Windows Embedded Automotive (Heisenbug / Heisenbug)
+- 1.00 Windows Embedded Compact / Windows IoT (Memory leak / Memory leak)
+- 1.00 Windows Embedded Compact / Windows Embedded Automotive (Memory leak / Heisenbug)
+- 1.00 Windows Embedded 8 / Windows Embedded Automotive (Race condition / Heisenbug)
+- 1.00 Windows 97 / Windows Nashville (Heisenbug / Heisenbug)
+- 1.00 Windows 95 / Windows ME (Null pointer exception / Null pointer exception)
+- 1.00 Windows 95 / Windows 3.0 (Null pointer exception / Null pointer exception)
+- 1.00 Windows 95 / Microsoft Windows 98 Second Edition (Null pointer exception / Null pointer exception)
+- 1.00 Windows 8.1 / Windows Embedded 8 (Null pointer exception / Race condition)
+- 1.00 Windows 8 / Windows RT (Null pointer exception / Memory leak)
+- 1.00 Windows 8 / Windows Phone 8 (Null pointer exception / Null pointer exception)
+- 1.00 Windows 8 / Windows 10 S (Null pointer exception / Race condition)
+- 1.00 Windows 7 / Windows Embedded Standard 7 (Null pointer exception / Heisenbug)
+- 1.00 Windows 3.1x / Windows NT 3.1 (Null pointer exception / Memory leak)
+- 1.00 Windows 3.1x / Windows 2.0 (Null pointer exception / Memory leak)
+- 1.00 Windows 3.0 / Windows 3.1x (Null pointer exception / Null pointer exception)
+- 1.00 Windows 2000 / Windows NT 4.0 (Null pointer exception / Memory leak)
+- 1.00 Windows 2000 / Windows NT 3.1 (Null pointer exception / Memory leak)
+- 1.00 Windows 11 / Windows Vista (Off-by-one / Null pointer exception)
+- 1.00 Windows 11 / Windows 8.1 (Off-by-one / Null pointer exception)
+- 1.00 Windows 10, version 20H2 / Windows 10 Version 1903 (Heisenbug / Heisenbug)
+- 1.00 Windows 10, version 20H2 / Windows 10 Version 1511 (Heisenbug / Heisenbug)
+- 1.00 Windows 10 S / Windows 10 Version 1903 (Race condition / Heisenbug)
+- 1.00 Windows 10 S / Windows 10 Version 1507 (Race condition / Heisenbug)
+- 1.00 Windows 10 Home / Windows 10 Mobile (Null pointer exception / Memory leak)
+- 1.00 Windows 10 Home / Windows IoT Core (Null pointer exception / Memory leak)
+- 1.00 Windows 10 Home / Windows 10 S (Null pointer exception / Race condition)
+- 1.00 Windows 10 Home / Windows 10 IoT (Null pointer exception / Heisenbug)
+- 1.00 Windows 10 / Windows 10 Mobile (Off-by-one / Memory leak)
+- 1.00 Windows 10 / Windows XP (Off-by-one / Off-by-one)
+- 1.00 Windows 10 / Windows RT (Off-by-one / Memory leak)
+- 1.00 Windows 10 / Windows NT (Off-by-one / Null pointer exception)
+- 1.00 Windows 10 / Windows IoT Enterprise (Off-by-one / Race condition)
+- 1.00 Windows 10 / Windows 8.1 (Off-by-one / Null pointer exception)
+- 1.00 Windows 10 / Windows 3.x (Off-by-one / Null pointer exception)
+- 1.00 Windows 10 / Windows 3.2 (Off-by-one / Heisenbug)
+- 1.00 Windows 10 / Windows 3.0 (Off-by-one / Null pointer exception)
+- 1.00 Windows 10 / Windows 2.0 (Off-by-one / Memory leak)
+- 1.00 Windows / Windows computer (Off-by-one / Null pointer exception) *
+- 1.00 Windows / Windows Preinstallation Environment (Off-by-one / Memory leak) *
+- 1.00 Windows / Windows Phone 8.1 (Off-by-one / Null pointer exception) *
+- 1.00 Windows / Windows Phone 8 (Off-by-one / Null pointer exception) *
+- 1.00 Windows / Windows Phone (Off-by-one / Null pointer exception) *
+- 1.00 Windows / Windows Mobile 6.5 (Off-by-one / Memory leak) *
+- 1.00 Windows / Windows Mobile 6.1 (Off-by-one / Memory leak) *
+- 1.00 Windows / Windows Mobile 6.0 (Off-by-one / Heisenbug) *
+- 1.00 Windows / Windows Mobile 5.0 (Off-by-one / Memory leak) *
+- 1.00 Windows / Windows Mobile 2003 (Off-by-one / Heisenbug) *
+- 1.00 Windows / Windows Mobile (Off-by-one / Null pointer exception) *
+- 1.00 Windows / Windows Embedded Compact (Off-by-one / Memory leak) *
+- 1.00 Windows / Windows 365 (Off-by-one / Heisenbug) *
+- 1.00 VSE / DOS/VS (Heisenbug / Heisenbug)
+- 1.00 Unix / UnixWare (Null pointer exception / Heisenbug) *
+- 1.00 Unix / UNIX System Services (Null pointer exception / Heisenbug) *
+- 1.00 Unix / Amiga Unix (Null pointer exception / Heisenbug) *
+- 1.00 Ubuntu Unity / Ubuntu Netbook Edition (Memory leak / Race condition)
+- 1.00 Ubuntu Unity / Ubuntu GNOME (Memory leak / Heisenbug)
+- 1.00 Ubuntu Touch / Ubuntu Core (Memory leak / Heisenbug)
+- 1.00 Ubuntu Studio / Ubuntu Budgie (Heisenbug / Heisenbug)
+- 1.00 Ubuntu Server Edition / Ubuntu Netbook Edition (Null pointer exception / Race condition)
+- 1.00 Ubuntu Server Edition / Sabily (Null pointer exception / Heisenbug)
+- 1.00 Ubuntu Privacy Remix / Ubuntu Sway Remix (Heisenbug / Heisenbug)
+- 1.00 Ubuntu Netbook Edition / Ubuntu GNOME (Race condition / Heisenbug)
+- 1.00 Ubuntu MATE / Ubuntu GNOME (Memory leak / Heisenbug)
+- 1.00 Ubuntu Budgie / Ubuntu Mobile (Heisenbug / Heisenbug)
+- 1.00 Ubuntu / UbuntuDDE Remix (Off-by-one / Heisenbug)
+- 1.00 Ubuntu / Ubuntu for Android (Off-by-one / Heisenbug)
+- 1.00 Ubuntu / Ubuntu Touch (Off-by-one / Memory leak)
+- 1.00 Ubuntu / Ubuntu Studio (Off-by-one / Heisenbug)
+- 1.00 Ubuntu / Ubuntu Kylin (Off-by-one / Heisenbug)
+- 1.00 Ubuntu / Ubuntu Core (Off-by-one / Heisenbug)
+- 1.00 UNIX System V / UNIX System III (Memory leak / Heisenbug)
+- 1.00 UNIVAC EXEC II / UNIVAC EXEC I (Heisenbug / Heisenbug)
+- 1.00 TSX-32 / IBM 1800 TSX (Heisenbug / Heisenbug)
+- 1.00 System 6 / System Software 5 (Race condition / Heisenbug)
+- 1.00 Solaris version 9 / Solaris version 11.3 (Heisenbug / Heisenbug)
+- 1.00 Solaris version 9 / Solaris version 11.2 (Heisenbug / Heisenbug)
+- 1.00 Solaris version 9 / Solaris version 11.1 (Heisenbug / Heisenbug)
+- 1.00 Solaris version 7 update 3/99 / Solaris version 9 (Heisenbug / Heisenbug)
+- 1.00 Solaris version 7 update 3/99 / Solaris version 11.3 (Heisenbug / Heisenbug)
+- 1.00 Solaris version 2.0 / Solaris version 8 update 6/00 (Heisenbug / Heisenbug)
+- 1.00 Solaris version 10 / Solaris version 8 update 6/00 (Memory leak / Heisenbug)
+- 1.00 Solaris version 10 / Solaris version 2.0 (Memory leak / Heisenbug)
+- 1.00 Solaris version 10 / Solaris version 11.3 (Memory leak / Heisenbug)
+- 1.00 Solaris version 10 / Solaris version 11.2 (Memory leak / Heisenbug)
+- 1.00 Solaris version 10 / Solaris version 11.1 (Memory leak / Heisenbug)
+- 1.00 Slackware / Slax (Memory leak / Race condition)
+- 1.00 SUSE Linux Enterprise Server / SUSE Linux Enterprise Desktop (Memory leak / Heisenbug)
+- 1.00 SUSE Linux Enterprise Server / Open Enterprise Server (Memory leak / Heisenbug)
+- 1.00 Research Unix / Version 8 Unix (Race condition / Heisenbug)
+- 1.00 PocketPC 2000 / Windows Mobile 2003 (Heisenbug / Heisenbug)
+- 1.00 PocketPC 2000 / Pocket PC 2002 (Heisenbug / Heisenbug)
+- 1.00 OS/360 MFT / OS/360 MVT (Heisenbug / Heisenbug)
+- 1.00 OS X Yosemite / macOS Sierra (Null pointer exception / Null pointer exception)
+- 1.00 OS X Yosemite / OS X Mavericks (Null pointer exception / Null pointer exception)
+- 1.00 OS X Yosemite / OS X El Capitan (Null pointer exception / Null pointer exception)
+- 1.00 OS X Yosemite / Mac OS X Tiger (Null pointer exception / Memory leak)
+- 1.00 OS X Yosemite / Mac OS X Lion (Null pointer exception / Memory leak)
+- 1.00 OS X Yosemite / Mac OS X Leopard (Null pointer exception / Memory leak)
+- 1.00 OS X Yosemite / Mac OS X 10.2 (Null pointer exception / Heisenbug)
+- 1.00 OS X Yosemite / Mac OS X 10.1 (Null pointer exception / Race condition)
+- 1.00 OS X Yosemite / Mac OS X 10.0 (Null pointer exception / Memory leak)
+- 1.00 OS X Mountain Lion / OS X Yosemite (Null pointer exception / Null pointer exception)
+- 1.00 OS X Mountain Lion / OS X Mavericks (Null pointer exception / Null pointer exception)
+- 1.00 OS X Mountain Lion / OS X El Capitan (Null pointer exception / Null pointer exception)
+- 1.00 OS X Mountain Lion / Mac OS X Lion (Null pointer exception / Memory leak)
+- 1.00 OS X Mountain Lion / Mac OS X Leopard (Null pointer exception / Memory leak)
+- 1.00 OS X Mavericks / Mac OS X Lion (Null pointer exception / Memory leak)
+- 1.00 OS X Mavericks / Mac OS X Leopard (Null pointer exception / Memory leak)
+- 1.00 OS X Mavericks / Mac OS X 10.2 (Null pointer exception / Heisenbug)
+- 1.00 OS X Mavericks / Mac OS X 10.1 (Null pointer exception / Race condition)
+- 1.00 OS X Mavericks / Mac OS X 10.0 (Null pointer exception / Memory leak)
+- 1.00 OS X Mavericks / Architecture of macOS (Null pointer exception / Heisenbug)
+- 1.00 OS X El Capitan / OS X Mavericks (Null pointer exception / Null pointer exception)
+- 1.00 OS X El Capitan / Mac OS X Lion (Null pointer exception / Memory leak)
+- 1.00 OS X El Capitan / Mac OS X Leopard (Null pointer exception / Memory leak)
+- 1.00 OS X El Capitan / Mac OS X 10.2 (Null pointer exception / Heisenbug)
+- 1.00 OS X El Capitan / Mac OS X 10.1 (Null pointer exception / Race condition)
+- 1.00 Myarc Disk Operating System / DIP-DOS (Heisenbug / Heisenbug)
+- 1.00 Microsoft Windows / Windows 10 Mobile (Off-by-one / Memory leak)
+- 1.00 Microsoft Windows / Windows Server 2022 (Off-by-one / Null pointer exception)
+- 1.00 Microsoft Windows / Windows Server 2019 (Off-by-one / Null pointer exception)
+- 1.00 Microsoft Windows / Windows Server 2012 (Off-by-one / Null pointer exception)
+- 1.00 Microsoft Windows / Windows Server 2008 R2 (Off-by-one / Null pointer exception)
+- 1.00 Microsoft Windows / Windows Server 2003 (Off-by-one / Null pointer exception)
+- 1.00 Microsoft Windows / Windows Mobile (Off-by-one / Null pointer exception)
+- 1.00 Mac OS X Tiger / Mac OS X Panther (Memory leak / Race condition)
+- 1.00 Mac OS X Tiger / Mac OS X 10.2 (Memory leak / Heisenbug)
+- 1.00 Mac OS X Tiger / Mac OS X 10.1 (Memory leak / Race condition)
+- 1.00 Mac OS X Snow Leopard / OS X Mountain Lion (Null pointer exception / Null pointer exception)
+- 1.00 Mac OS X Snow Leopard / Mac OS X Tiger (Null pointer exception / Memory leak)
+- 1.00 Mac OS X Snow Leopard / Mac OS X Panther (Null pointer exception / Race condition)
+- 1.00 Mac OS X Snow Leopard / Mac OS X Lion (Null pointer exception / Memory leak)
+- 1.00 Mac OS X Snow Leopard / Mac OS X Leopard (Null pointer exception / Memory leak)
+- 1.00 Mac OS X Lion / Mac OS X Tiger (Memory leak / Memory leak)
+- 1.00 Mac OS X Lion / Mac OS X Leopard (Memory leak / Memory leak)
+- 1.00 Mac OS X Lion / Mac OS X 10.2 (Memory leak / Heisenbug)
+- 1.00 Mac OS X Lion / Mac OS X 10.0 (Memory leak / Memory leak)
+- 1.00 Mac OS X Leopard / Mac OS X Tiger (Memory leak / Memory leak)
+- 1.00 Mac OS X Leopard / Mac OS X Panther (Memory leak / Race condition)
+- 1.00 Mac OS X Leopard / Mac OS X 10.2 (Memory leak / Heisenbug)
+- 1.00 Mac OS X Leopard / Mac OS X 10.0 (Memory leak / Memory leak)
+- 1.00 Mac OS X 10.1 / Mac OS X Server 1.0 (Race condition / Race condition)
+- 1.00 Mac OS X 10.0 / Mac OS X Tiger (Memory leak / Memory leak)
+- 1.00 MVS/SE / MVS/XA (Heisenbug / Heisenbug)
+- 1.00 MVS/ESA / MVS/XA (Heisenbug / Heisenbug)
+- 1.00 MS-DOS / PTS-DOS (Null pointer exception / Heisenbug) *
+- 1.00 MS-DOS / DOS Plus (Null pointer exception / Heisenbug) *
+- 1.00 Linux / gnuLinEx (Off-by-one / Heisenbug) *
+- 1.00 Linux / Xero Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Wando linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Ubuntu (Off-by-one / Off-by-one) *
+- 1.00 Linux / Tiny Core Linux (Off-by-one / Race condition) *
+- 1.00 Linux / Sunwah Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Storm Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Soyombo Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Slackware (Off-by-one / Memory leak) *
+- 1.00 Linux / Redcore Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / RedHawk Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / ROSA Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / ROCK Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Puppy Linux (Off-by-one / Memory leak) *
+- 1.00 Linux / Poseidon Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Plamo Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Pingo Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Pie Box Enterprise Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Peppermint Linux OS (Off-by-one / Heisenbug) *
+- 1.00 Linux / PCQ Linux 2005 (Off-by-one / Heisenbug) *
+- 1.00 Linux / NetHunter (Off-by-one / Heisenbug) *
+- 1.00 Linux / Minimal Linux Live (Off-by-one / Heisenbug) *
+- 1.00 Linux / Mangaka Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Mabox Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / MX Linux (Off-by-one / Memory leak) *
+- 1.00 Linux / MCC Interim Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Lunar Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / LinuxMCE (Off-by-one / Heisenbug) *
+- 1.00 Linux / Linux Mint (Off-by-one / Null pointer exception) *
+- 1.00 Linux / Linpus Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Kali Linux (Off-by-one / Null pointer exception) *
+- 1.00 Linux / Kaisen Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / KISS Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Jedi Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Injector Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Granular Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / GNU (Off-by-one / Null pointer exception) *
+- 1.00 Linux / Fox Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Foresight Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Fermi Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Feather Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Dynebolic (Off-by-one / Heisenbug) *
+- 1.00 Linux / Deepin (Off-by-one / Memory leak) *
+- 1.00 Linux / Debris linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / DeLi Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Daylight Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Damn Small Linux (Off-by-one / Race condition) *
+- 1.00 Linux / DEFT Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Cucumber Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / CrunchBang Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Clear Linux OS (Off-by-one / Race condition) *
+- 1.00 Linux / Chimera Linux (Off-by-one / Race condition) *
+- 1.00 Linux / Chakra Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Canaima (Off-by-one / Heisenbug) *
+- 1.00 Linux / Calculate Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / BunsenLabs (Off-by-one / Race condition) *
+- 1.00 Linux / Bodhi Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / BlackArch Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Berry Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Bazzite (Off-by-one / Heisenbug) *
+- 1.00 Linux / BRLix (Off-by-one / Heisenbug) *
+- 1.00 Linux / Azure Linux (Off-by-one / Memory leak) *
+- 1.00 Linux / Ark Linux (Off-by-one / Heisenbug) *
+- 1.00 Linux / Archie Linux (Off-by-one / Null pointer exception) *
+- 1.00 Linux / AVLinux (Off-by-one / Heisenbug) *
+- 1.00 GNU / Insigne GNU Linux (Null pointer exception / Heisenbug)
+- 1.00 GNU / GNU-Darwin (Null pointer exception / Heisenbug)
+- 1.00 GNU / GNU Guix System (Null pointer exception / Heisenbug)
+- 1.00 GNU / EterTICs GNU/Linux (Null pointer exception / Heisenbug)
+- 1.00 EasyPeasy / Ubuntu Web (Memory leak / Heisenbug)
+- 1.00 Debian Woody / Debian Slink (Heisenbug / Heisenbug)
+- 1.00 Debian Woody / Debian Sarge (Heisenbug / Heisenbug)
+- 1.00 Debian Woody / Debian Potato (Heisenbug / Heisenbug)
+- 1.00 Debian Woody / Debian Hamm (Heisenbug / Heisenbug)
+- 1.00 Debian Wheezy / Debian Woody (Memory leak / Heisenbug)
+- 1.00 Debian Wheezy / Debian Trixie (Memory leak / Race condition)
+- 1.00 Debian Wheezy / Debian Slink (Memory leak / Heisenbug)
+- 1.00 Debian Wheezy / Debian Sarge (Memory leak / Heisenbug)
+- 1.00 Debian Wheezy / Debian Potato (Memory leak / Heisenbug)
+- 1.00 Debian Wheezy / Debian Hamm (Memory leak / Heisenbug)
+- 1.00 Debian Wheezy / Debian Etch (Memory leak / Memory leak)
+- 1.00 Debian Trixie / Debian Woody (Race condition / Heisenbug)
+- 1.00 Debian Trixie / Debian Slink (Race condition / Heisenbug)
+- 1.00 Debian Trixie / Debian Sarge (Race condition / Heisenbug)
+- 1.00 Debian Trixie / Debian Potato (Race condition / Heisenbug)
+- 1.00 Debian Trixie / Debian Hamm (Race condition / Heisenbug)
+- 1.00 Debian Squeeze / Debian Woody (Memory leak / Heisenbug)
+- 1.00 Debian Squeeze / Debian Wheezy (Memory leak / Memory leak)
+- 1.00 Debian Squeeze / Debian Trixie (Memory leak / Race condition)
+- 1.00 Debian Squeeze / Debian Slink (Memory leak / Heisenbug)
+- 1.00 Debian Squeeze / Debian Sarge (Memory leak / Heisenbug)
+- 1.00 Debian Squeeze / Debian Potato (Memory leak / Heisenbug)
+- 1.00 Debian Squeeze / Debian Hamm (Memory leak / Heisenbug)
+- 1.00 Debian Squeeze / Debian Etch (Memory leak / Memory leak)
+- 1.00 Debian Slink / Debian Hamm (Heisenbug / Heisenbug)
+- 1.00 Debian Sarge / Debian Slink (Heisenbug / Heisenbug)
+- 1.00 Debian Sarge / Debian Potato (Heisenbug / Heisenbug)
+- 1.00 Debian Sarge / Debian Hamm (Heisenbug / Heisenbug)
+- 1.00 Debian Potato / Debian Slink (Heisenbug / Heisenbug)
+- 1.00 Debian Potato / Debian Hamm (Heisenbug / Heisenbug)
+- 1.00 Debian Live / Debian Slink (Heisenbug / Heisenbug)
+- 1.00 Debian Lenny / Debian Woody (Memory leak / Heisenbug)
+- 1.00 Debian Lenny / Debian Wheezy (Memory leak / Memory leak)
+- 1.00 Debian Lenny / Debian Trixie (Memory leak / Race condition)
+- 1.00 Debian Lenny / Debian Squeeze (Memory leak / Memory leak)
+- 1.00 Debian Lenny / Debian Slink (Memory leak / Heisenbug)
+- 1.00 Debian Lenny / Debian Sarge (Memory leak / Heisenbug)
+- 1.00 Debian Lenny / Debian Potato (Memory leak / Heisenbug)
+- 1.00 Debian Lenny / Debian Hamm (Memory leak / Heisenbug)
+- 1.00 Debian Lenny / Debian Etch (Memory leak / Memory leak)
+- 1.00 Debian Etch / Debian Woody (Memory leak / Heisenbug)
+- 1.00 Debian Etch / Debian Sarge (Memory leak / Heisenbug)
+- 1.00 Debian Etch / Debian Potato (Memory leak / Heisenbug)
+- 1.00 Debian Etch / Debian Hamm (Memory leak / Heisenbug)
+- 1.00 Debian Buster / Debian Woody (Null pointer exception / Heisenbug)
+- 1.00 Debian Buster / Debian Wheezy (Null pointer exception / Memory leak)
+- 1.00 Debian Buster / Debian Trixie (Null pointer exception / Race condition)
+- 1.00 Debian Buster / Debian Squeeze (Null pointer exception / Memory leak)
+- 1.00 Debian Buster / Debian Slink (Null pointer exception / Heisenbug)
+- 1.00 Debian Buster / Debian Sarge (Null pointer exception / Heisenbug)
+- 1.00 Debian Buster / Debian Lenny (Null pointer exception / Memory leak)
+- 1.00 Debian Buster / Debian Hamm (Null pointer exception / Heisenbug)
+- 1.00 Debian Buster / Debian Etch (Null pointer exception / Memory leak)
+- 1.00 Debian Buster / Debian Bullseye (Null pointer exception / Memory leak)
+- 1.00 Debian Buster / Debian 12 "bookworm" (Null pointer exception / Null pointer exception)
+- 1.00 Debian 12 "bookworm" / Debian Woody (Null pointer exception / Heisenbug)
+- 1.00 Debian 12 "bookworm" / Debian Wheezy (Null pointer exception / Memory leak)
+- 1.00 Debian 12 "bookworm" / Debian Trixie (Null pointer exception / Race condition)
+- 1.00 Debian 12 "bookworm" / Debian Squeeze (Null pointer exception / Memory leak)
+- 1.00 Debian 12 "bookworm" / Debian Slink (Null pointer exception / Heisenbug)
+- 1.00 Debian 12 "bookworm" / Debian Sarge (Null pointer exception / Heisenbug)
+- 1.00 Debian 12 "bookworm" / Debian Potato (Null pointer exception / Heisenbug)
+- 1.00 Debian 12 "bookworm" / Debian Lenny (Null pointer exception / Memory leak)
+- 1.00 Debian 12 "bookworm" / Debian Hamm (Null pointer exception / Heisenbug)
+- 1.00 Debian 12 "bookworm" / Debian Etch (Null pointer exception / Memory leak)
+- 1.00 DOS/360 / OS/360 (Heisenbug / Heisenbug)
+- 1.00 CP/M-8000 / CP/M-68K (Heisenbug / Heisenbug)
+- 1.00 CP/M-8000 / CP/M Plus (Heisenbug / Heisenbug)
+- 1.00 CP/M / Concurrent CP/M (Memory leak / Heisenbug)
+- 1.00 CP/M / CP/M-86 (Memory leak / Heisenbug)
+- 1.00 Business Operating System / ICL J (Heisenbug / Heisenbug)
+- 1.00 BlackBerry 10 / BlackBerry OS (Null pointer exception / Race condition)
+- 1.00 BinToo GNU / Linux / Parsix (Heisenbug / Heisenbug)
+- 1.00 BSD / DragonFly BSD (Null pointer exception / Race condition)
+- 1.00 BRLix / Serbian GNU/Linux (Heisenbug / Heisenbug)
+- 1.00 Arch Linux ARM / Arch Linux 32 (Memory leak / Heisenbug)
+- 1.00 Arch Linux / BlackArch Linux (Null pointer exception / Heisenbug)
+- 1.00 Android TV / Android XR (Null pointer exception / Race condition)
+- 1.00 Android TV / Android 16 (Null pointer exception / Memory leak)
+- 1.00 Android TV / Android 14 (Null pointer exception / Memory leak)
+- 1.00 Android TV / Android 13 (Null pointer exception / Memory leak)
+- 1.00 Android TV / Android 12 (Null pointer exception / Memory leak)
+- 1.00 Android TV / Android 11 (Null pointer exception / Memory leak)
+- 1.00 Android TV / Android 10 (Null pointer exception / Memory leak)
+- 1.00 Android Oreo / Android Froyo (Null pointer exception / Memory leak)
+- 1.00 Android Open Source Project / Android Automotive (Null pointer exception / Memory leak)
+- 1.00 Android Nougat / Android Donut (Memory leak / Race condition)
+- 1.00 Android Nougat / Android 10 (Memory leak / Memory leak)
+- 1.00 Android Marshmallow / Android Nougat (Null pointer exception / Memory leak)
+- 1.00 Android Marshmallow / Android Lollipop (Null pointer exception / Null pointer exception)
+- 1.00 Android Marshmallow / Android Froyo (Null pointer exception / Memory leak)
+- 1.00 Android Marshmallow / Android 14 (Null pointer exception / Memory leak)
+- 1.00 Android Marshmallow / Android 13 (Null pointer exception / Memory leak)
+- 1.00 Android Marshmallow / Android 12 (Null pointer exception / Memory leak)
+- 1.00 Android Marshmallow / Android 11 (Null pointer exception / Memory leak)
+- 1.00 Android Marshmallow / Android 10 (Null pointer exception / Memory leak)
+- 1.00 Android Lollipop / Android Nougat (Null pointer exception / Memory leak)
+- 1.00 Android Lollipop / Android Froyo (Null pointer exception / Memory leak)
+- 1.00 Android Lollipop / Android 17 (Null pointer exception / Null pointer exception)
+- 1.00 Android Lollipop / Android 14 (Null pointer exception / Memory leak)
+- 1.00 Android Lollipop / Android 13 (Null pointer exception / Memory leak)
+- 1.00 Android Lollipop / Android 12 (Null pointer exception / Memory leak)
+- 1.00 Android Lollipop / Android 11 (Null pointer exception / Memory leak)
+- 1.00 Android Lollipop / Android 10 (Null pointer exception / Memory leak)
+- 1.00 Android Ice Cream Sandwich / Android 15 (Null pointer exception / Memory leak)
+- 1.00 Android Honeycomb / Android Froyo (Memory leak / Memory leak)
+- 1.00 Android Honeycomb / Android Eclair (Memory leak / Memory leak)
+- 1.00 Android Honeycomb / Android 10 (Memory leak / Memory leak)
+- 1.00 Android Go / Android XR (Null pointer exception / Race condition)
+- 1.00 Android Go / Android TV (Null pointer exception / Null pointer exception)
+- 1.00 Android Go / Android 7.1 (Null pointer exception / Null pointer exception)
+- 1.00 Android Go / Android 17 (Null pointer exception / Null pointer exception)
+- 1.00 Android Go / Android 16 (Null pointer exception / Memory leak)
+- 1.00 Android Go / Android 14 (Null pointer exception / Memory leak)
+- 1.00 Android Go / Android 13 (Null pointer exception / Memory leak)
+- 1.00 Android Go / Android 12 (Null pointer exception / Memory leak)
+- 1.00 Android Go / Android 11 (Null pointer exception / Memory leak)
+- 1.00 Android Go / Android 10 (Null pointer exception / Memory leak)
+- 1.00 Android Gingerbread / Android Honeycomb (Memory leak / Memory leak)
+- 1.00 Android Gingerbread / Android Froyo (Memory leak / Memory leak)
+- 1.00 Android Froyo / Android Nougat (Memory leak / Memory leak)
+- 1.00 Android Froyo / Android Eclair (Memory leak / Memory leak)
+- 1.00 Android Froyo / Android 15 (Memory leak / Memory leak)
+- 1.00 Android Froyo / Android 10 (Memory leak / Memory leak)
+- 1.00 Android Eclair / Android Nougat (Memory leak / Memory leak)
+- 1.00 Android Eclair / Android 15 (Memory leak / Memory leak)
+- 1.00 Android Eclair / Android 10 (Memory leak / Memory leak)
+- 1.00 Android 7.1 / Android TV (Null pointer exception / Null pointer exception)
+- 1.00 Android 7.1 / Android 16 (Null pointer exception / Memory leak)
+- 1.00 Android 7.1 / Android 13 (Null pointer exception / Memory leak)
+- 1.00 Android 7.1 / Android 11 (Null pointer exception / Memory leak)
+- 1.00 Android 7.1 / Android 10 (Null pointer exception / Memory leak)
+- 1.00 Android 14 / Android Nougat (Memory leak / Memory leak)
+- 1.00 Android 14 / Android Froyo (Memory leak / Memory leak)
+- 1.00 Android 13 / Android Froyo (Memory leak / Memory leak)
+- 1.00 Android 12 / Android Froyo (Memory leak / Memory leak)
+- 1.00 Android 11 / Android XR (Memory leak / Race condition)
+- 1.00 Android 11 / Android Eclair (Memory leak / Memory leak)
+- 1.00 Android / Ubuntu for Android (Off-by-one / Heisenbug) *
+- 1.00 Android / Android Things (Off-by-one / Memory leak) *
+- 1.00 Android / Android One S1 (Off-by-one / Heisenbug) *
+- 1.00 Android / Android Auto (Off-by-one / Memory leak) *
+- 1.00 AmigaOS / AmigaDOS (Race condition / Heisenbug)

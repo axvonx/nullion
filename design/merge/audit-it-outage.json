@@ -1,0 +1,95 @@
+{
+ "cid": "it-outage",
+ "prompt": "Name a famous IT outage",
+ "pairs": 61,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 2.0,
+   "a": "AT&T long-distance crash",
+   "b": "1990 AT&T long-distance crash",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ]
+  },
+  {
+   "score": 1.65,
+   "a": "Google Cloud outage (2019)",
+   "b": "Google Cloud Service Control outage",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.51,
+   "a": "Sentry outage (2015)",
+   "b": "2015 Stripe outage",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.47,
+   "a": "2014 Google outage",
+   "b": "Google Cloud Service Control outage",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.31,
+   "a": "Google Cloud outage 2025",
+   "b": "Google Cloud Service Control outage",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.29,
+   "a": "Google outage 2013",
+   "b": "Google Cloud Service Control outage",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Google Cloud outage 2025",
+   "b": "UniSuper Google Cloud outage 2024",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "2021 AWS us-east-1 outage",
+   "b": "AWS DynamoDB DNS outage",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

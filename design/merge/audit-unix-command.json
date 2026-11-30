@@ -1,0 +1,52 @@
+{
+ "cid": "unix-command",
+ "prompt": "Name a Unix command",
+ "pairs": 24,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.06,
+   "a": "login",
+   "b": "logins",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ssh",
+   "b": "ssh-copy-id",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "kill",
+   "b": "killall",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "diff",
+   "b": "diff3",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

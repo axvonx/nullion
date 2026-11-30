@@ -3,28 +3,23 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 > a named RISC-V ISA extension (single-letter or Z/S-prefixed) from the RISC-V specifications.
 
 ## Off-by-one
-- C | Compressed | Compressed Instructions | RVC (auto)
-- C extension (auto)
+- C | Compressed | Compressed Instructions | RVC | C extension (auto)
 
 ## Works on my machine
 - V extension
   note: The Vector extension — the headline RISC-V letter almost everyone names first.
 
 ## Null pointer exception
-- M | Integer Multiplication and Division | RV32M | RV64M (auto)
+- M | Integer Multiplication and Division | RV32M | RV64M | M extension (auto)
 - A | Atomic | Atomic Instructions | RV32A | RV64A (auto)
-- F | Single-Precision Floating-Point | RV32F | RV64F (auto)
-- D | Double-Precision Floating-Point | RV32D | RV64D (auto)
+- F | Single-Precision Floating-Point | RV32F | RV64F | F extension (auto)
+- D | Double-Precision Floating-Point | RV32D | RV64D | D extension (auto)
 - V | Vector | RVV | Vector Extension (auto)
-- B | Bit Manipulation | Bitmanip (auto)
+- B | Bit Manipulation | Bitmanip | B extension (auto)
 - G | General-Purpose | IMAFD (auto)
-- M extension (auto)
-- F extension (auto)
-- D extension (auto)
-- B extension (auto)
 
 ## Memory leak
-- H | Hypervisor (auto)
+- H | Hypervisor | H extension (auto)
 
 ## Heisenbug
 - Zbkb (auto)
@@ -92,9 +87,7 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - Zmmul (auto)
 - Sstc | Supervisor-mode Timer Interrupts (auto)
 - A extension (auto)
-- H extension (auto)
-- Q | Quad-Precision Floating-Point (auto)
-- Q extension (auto)
+- Q | Quad-Precision Floating-Point | Q extension (auto)
 - P extension (auto)
 - Zk | Scalar Cryptography (auto)
 

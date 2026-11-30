@@ -23,7 +23,7 @@ id: bug · domain: languages-tools · status: approved
 - buffer overflow | buffer overrun
 - deadlock
 - stack overflow
-- Out-of-bounds array index | index-out-of-range | array index underflow (auto)
+- Out-of-bounds array index | index-out-of-range | array index underflow | Out-of-bounds access | index out of bounds | array out of bounds (auto)
 - Prompt injection (auto)
 - Uncaught exception (auto)
 - Divide by zero | Division by zero (auto)
@@ -33,7 +33,6 @@ id: bug · domain: languages-tools · status: approved
 - Code injection (auto)
 - Type error | type mismatch (auto)
 - Floating-point precision error | rounding error | floating point error (auto)
-- Out-of-bounds access | index out of bounds | array out of bounds (auto)
 - Livelock (auto)
 - Timezone bug | DST bug | daylight saving bug (auto)
 - Character encoding bug | mojibake | encoding error (auto)
@@ -67,7 +66,7 @@ id: bug · domain: languages-tools · status: approved
 - Bohrbug
 - Billion laughs attack | XML bomb | XEE (auto)
 - Server-side request forgery | SSRF | XSPA (auto)
-- Remote file inclusion | remote file include | RFI | local file inclusion (auto)
+- Remote file inclusion | remote file include | RFI (auto)
 - Command injection | OS command injection | shell injection (auto)
 - NoSQL injection | NoSQLi (auto)
 - Log forging (auto)

@@ -1,0 +1,820 @@
+{
+ "cid": "map-projection",
+ "prompt": "Name a map projection",
+ "pairs": 309,
+ "suspects": [
+  {
+   "score": 0.46,
+   "line": "Goode homolosine projection",
+   "alias": "igh",
+   "auto": true,
+   "vetted": "keep"
+  }
+ ],
+ "dups": [
+  {
+   "score": 2.0,
+   "a": "Van der Grinten",
+   "b": "Van der Grinten projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 2.0,
+   "a": "Eckert IV",
+   "b": "Eckert IV projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 2.0,
+   "a": "Azimuthal equidistant projection",
+   "b": "Azimuthal equidistant",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.99,
+   "a": "Polyconic",
+   "b": "Polyconic projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.99,
+   "a": "Peirce quincuncial projection",
+   "b": "Peirce quincuncial",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.99,
+   "a": "Miller cylindrical",
+   "b": "Miller cylindrical projection",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.99,
+   "a": "Goode homolosine projection",
+   "b": "Goode homolosine",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.99,
+   "a": "Cassini",
+   "b": "Cassini projection",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.98,
+   "a": "Sinusoidal projection",
+   "b": "Sinusoidal",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.94,
+   "a": "Dymaxion map",
+   "b": "Dymaxion",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.81,
+   "a": "Transverse Mercator projection",
+   "b": "Transverse Mercator",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.81,
+   "a": "Foucaut sinusoidal projection",
+   "b": "Sinusoidal",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.71,
+   "a": "Foucaut sinusoidal projection",
+   "b": "Sinusoidal projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.63,
+   "a": "Transverse Mercator projection",
+   "b": "Gauss-Schreiber transverse Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.59,
+   "a": "Bacon globular projection",
+   "b": "Nicolosi globular projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.57,
+   "a": "International Map of the World polyconic projection",
+   "b": "Polyconic",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.55,
+   "a": "Wagner II projection",
+   "b": "Winkel II projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.52,
+   "a": "Compact Miller projection",
+   "b": "Miller cylindrical projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.5,
+   "a": "Transverse Mercator",
+   "b": "Gauss-Schreiber transverse Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.43,
+   "a": "International Map of the World polyconic projection",
+   "b": "Polyconic projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.41,
+   "a": "Miller cylindrical",
+   "b": "Compact Miller projection",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.39,
+   "a": "Rectangular polyconic projection",
+   "b": "Polyconic",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.38,
+   "a": "Urmaev Flat-Polar Sinusoidal projection",
+   "b": "Sinusoidal",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.38,
+   "a": "Central conic projection",
+   "b": "Simple conic projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.34,
+   "a": "Eckert V projection",
+   "b": "Urmaev V projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.33,
+   "a": "McBryde-Thomas flat-polar sinusoidal projection",
+   "b": "Sinusoidal",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.3,
+   "a": "Nell projection",
+   "b": "Nell-Hammer projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.29,
+   "a": "Tobler-Mercator projection",
+   "b": "Oblique Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.28,
+   "a": "Equidistant conic projection",
+   "b": "Simple conic projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.28,
+   "a": "Central cylindrical projection",
+   "b": "Patterson cylindrical projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.26,
+   "a": "Airy projection",
+   "b": "Lagrange projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.22,
+   "a": "Oblique cylindrical equal-area projection",
+   "b": "Oblated equal-area projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.17,
+   "a": "McBryde-Thomas flat-polar sinusoidal projection",
+   "b": "Sinusoidal projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.16,
+   "a": "Urmaev Flat-Polar Sinusoidal projection",
+   "b": "Sinusoidal projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.15,
+   "a": "Swiss Oblique Mercator projection",
+   "b": "Oblique Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.11,
+   "a": "Natural Earth II projection",
+   "b": "Natural Earth projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.1,
+   "a": "Lambert conformal conic projection",
+   "b": "Lambert conformal conic alternative projection",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "Transverse Mercator projection",
+   "b": "Universal Transverse Mercator",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "Rectangular polyconic projection",
+   "b": "Polyconic projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "Transverse Mercator",
+   "b": "Universal Transverse Mercator",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "Central conic projection",
+   "b": "Equidistant conic projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.07,
+   "a": "Van der Grinten IV projection",
+   "b": "Van der Grinten",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.07,
+   "a": "Oblated equal-area projection",
+   "b": "Albers equal-area conic",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "McBryde-Thomas flat-polar sinusoidal projection",
+   "b": "Urmaev Flat-Polar Sinusoidal projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Van der Grinten II projection",
+   "b": "Van der Grinten",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Stereographic projection",
+   "b": "Roussilhe stereographic projection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Stereographic projection",
+   "b": "Modified-Stereographic conformal projection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Mollweide projection",
+   "b": "Interrupted Mollweide projection",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "Stereographic projection",
+   "b": "Oblique Stereographic Alternative projection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "Nell-Hammer projection",
+   "b": "Hammer projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Oblique Mercator projection",
+   "b": "Space Oblique Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Mercator projection",
+   "b": "Web Mercator",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Central cylindrical projection",
+   "b": "Transverse Central Cylindrical projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Van der Grinten IV projection",
+   "b": "Van der Grinten projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Van der Grinten II projection",
+   "b": "Van der Grinten projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Stereographic projection",
+   "b": "Gall stereographic projection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Oblique cylindrical equal-area projection",
+   "b": "Cylindrical equal-area projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Mercator projection",
+   "b": "Gauss-Schreiber transverse Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Winkel I projection",
+   "b": "Winkel II projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Van der Grinten II projection",
+   "b": "Van der Grinten IV projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Transverse Mercator projection",
+   "b": "Oblique Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Mercator projection",
+   "b": "Transverse Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Mercator projection",
+   "b": "Transverse Mercator",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Mercator projection",
+   "b": "Swiss Oblique Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Mercator projection",
+   "b": "Space Oblique Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Mercator projection",
+   "b": "Oblique Mercator projection",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "McBryde-Thomas flat-polar sinusoidal projection",
+   "b": "McBryde-Thomas flat-polar parabolic projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "McBryde-Thomas flat-polar parabolic projection",
+   "b": "McBryde-Thomas flat-polar quartic projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Eckert V projection",
+   "b": "Eckert IV projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Eckert III projection",
+   "b": "Eckert IV projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Eckert II projection",
+   "b": "Eckert IV projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Eckert II projection",
+   "b": "Eckert III projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Eckert I projection",
+   "b": "Eckert II projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Cylindrical equal-area projection",
+   "b": "Transverse Cylindrical Equal Area projection",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

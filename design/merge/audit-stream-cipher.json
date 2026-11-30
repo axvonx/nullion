@@ -1,0 +1,41 @@
+{
+ "cid": "stream-cipher",
+ "prompt": "Name a stream cipher",
+ "pairs": 9,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.1,
+   "a": "Grain",
+   "b": "Grain-128",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "SNOW 2.0",
+   "b": "SNOW 3G",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "SNOW-V",
+   "b": "SNOW 3G",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

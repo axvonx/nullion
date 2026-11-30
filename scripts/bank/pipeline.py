@@ -22,7 +22,7 @@ Stages (see STAGES below for the code):
   filter     two independent passes per batch with scripts/bank/prompts/filter.md: A = Gemini, B = Claude Haiku
   compare    scripts/compare-passes.py
   escalate   disputes via escalate.md (Gemini); "confidence": "low" goes to the Inbox
-  merge      merge-mined.py, score-candidates.py, npm run bank:index
+  merge      merge-mined.py, samename.py (Jev + a Haiku vet: new look-alikes vs each other and the tiers), score-candidates.py, npm run bank:index
   obvious    scripts/bank/obvious-draft/<id>.json (Haiku drafts it when missing; approval moves it to obvious/), apply-obvious.py; gate: all covered
   recall     head-recall probe: Haiku lists answers players would type across the scope's sub-kinds (runs/<id>/probe.json;
              an owner-curated scripts/bank/probes/<id>.json replaces it);
@@ -727,6 +727,15 @@ def stage_merge(run: Run) -> None:
             py(run, "merge", "merge-mined.py", run.cid, str(final), str(run.mined / "agreed"), str(run.mined / "resolved"))
         plan = json.loads((PLANS / f"{run.cid}.json").read_text())
         data = json.loads(final.read_text())
+        if data.get(run.cid) and "_samename" not in data:  # once per merge: Jev, then Haiku on the uncertain band
+            samename = load_module("samename", HERE / "samename.py")
+            vet = lambda p, n: llm.call("haiku", p, lambda d: samename.check_vet(d, n), log=run.log("merge"))  # noqa: E731
+            got = samename.dedupe_candidates(run.cid, data[run.cid], vet)
+            data[run.cid] = got["cands"]
+            data["_samename"] = {k: got[k] for k in ("folded", "joined", "decisions")}
+            write_json(final, data)
+            run.state["samename"] = (f"{len(got['decisions'])} look-alike pairs asked; {len(got['folded'])} lines took new "
+                                     f"aliases, {len(got['joined'])} candidates joined")
         if plan.get("context"):
             data["_context"] = {run.cid: plan["context"]}
             write_json(final, data)

@@ -1,0 +1,85 @@
+{
+ "cid": "network-protocol",
+ "prompt": "Name a network protocol",
+ "pairs": 63,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.04,
+   "a": "HTTP",
+   "b": "HTTP/3",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "HTTP",
+   "b": "HTTP/2",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "GARP Multicast Registration Protocol",
+   "b": "GARP VLAN Registration Protocol",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Ethernet",
+   "b": "Ethernet POWERLINK",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "IP",
+   "b": "IPv6",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "IP",
+   "b": "IPsec",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "BGP",
+   "b": "BMP",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

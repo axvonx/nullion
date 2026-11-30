@@ -1,0 +1,30 @@
+{
+ "cid": "non-cryptographic-hash-function",
+ "prompt": "Name a non-cryptographic hash function",
+ "pairs": 24,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.48,
+   "a": "k-hashv",
+   "b": "khash",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "FNV-1a",
+   "b": "FNV-1",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "cid": "block-cipher",
+ "prompt": "Name a block cipher",
+ "pairs": 22,
+ "suspects": [
+  {
+   "score": 0.47,
+   "line": "GOST 28147-89",
+   "alias": "Magma",
+   "auto": true,
+   "vetted": "keep"
+  }
+ ],
+ "dups": [
+  {
+   "score": 1.54,
+   "a": "XTEA",
+   "b": "XXTEA",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "DES",
+   "b": "DES-X",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "XXTEA",
+   "b": "TEA",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "XTEA",
+   "b": "TEA",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Triple DES",
+   "b": "DES-X",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "DES",
+   "b": "Triple DES",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

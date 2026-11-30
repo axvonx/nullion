@@ -100,7 +100,7 @@ id: text-editor · domain: languages-tools · status: approved
 - Multics Emacs (auto)
 - Wily (auto)
 - Zmacs (auto)
-- SPFPC | computer | computers (auto)
+- SPFPC (auto)
 - Scribes (auto)
 - Editra (auto)
 - SimpleText (auto)

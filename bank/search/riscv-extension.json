@@ -1,6 +1,5 @@
 {
  "C": "RISC-V C extension compressed instructions",
- "C extension": "RISC-V C extension compressed instructions",
  "V extension": "RISC-V V extension vector instructions",
  "M": "RISC-V M extension integer multiplication division",
  "A": "RISC-V A extension atomic instructions",
@@ -9,10 +8,6 @@
  "V": "RISC-V V extension vector instructions",
  "B": "RISC-V B extension bit manipulation",
  "G": "RISC-V G general purpose extensions IMAFD",
- "M extension": "RISC-V M extension integer multiplication division",
- "F extension": "RISC-V F extension single-precision floating-point",
- "D extension": "RISC-V D extension double-precision floating-point",
- "B extension": "RISC-V B extension bit manipulation",
  "H": "RISC-V H extension hypervisor",
  "Zbkb": "RISC-V Zbkb bit manipulation cryptography",
  "Zbkc": "RISC-V Zbkc carry-less multiplication cryptography",
@@ -79,9 +74,7 @@
  "Zmmul": "RISC-V Zmmul integer multiplication subset",
  "Sstc": "RISC-V Sstc supervisor timer compare",
  "A extension": "RISC-V A extension atomic instructions",
- "H extension": "RISC-V H extension hypervisor",
  "Q": "RISC-V Q extension quad-precision floating-point",
- "Q extension": "RISC-V Q extension quad-precision floating-point",
  "P extension": "RISC-V P extension packed SIMD",
  "Zk": "RISC-V Zk scalar cryptography extensions",
  "Zimop": "RISC-V Zimop may-be-operations"

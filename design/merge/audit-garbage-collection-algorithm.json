@@ -1,0 +1,236 @@
+{
+ "cid": "garbage-collection-algorithm",
+ "prompt": "Name a garbage collection algorithm",
+ "pairs": 69,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.99,
+   "a": "Copying garbage collection",
+   "b": "semispace collector",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ]
+  },
+  {
+   "score": 1.98,
+   "a": "copying collector",
+   "b": "Copying garbage collection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ]
+  },
+  {
+   "score": 1.97,
+   "a": "generational garbage collection",
+   "b": "generational",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ]
+  },
+  {
+   "score": 1.78,
+   "a": "Bacon-Rajan cycle collection",
+   "b": "Bacon-Rajan cycle collector",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.6,
+   "a": "Ulterior reference counting",
+   "b": "deferred reference counting",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.43,
+   "a": "incremental garbage collection",
+   "b": "Baker's algorithm",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.43,
+   "a": "Bacon-Rajan cycle collection",
+   "b": "Trial deletion",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.35,
+   "a": "ZGC",
+   "b": "Generational ZGC",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.28,
+   "a": "reference counting",
+   "b": "Ulterior reference counting",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.26,
+   "a": "Immix",
+   "b": "RC Immix",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.24,
+   "a": "Parallel GC",
+   "b": "Mostly Parallel GC",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.23,
+   "a": "Serial GC",
+   "b": "semispace collector",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.22,
+   "a": "weighted reference counting",
+   "b": "deferred reference counting",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "generational garbage collection",
+   "b": "Generational ZGC",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "reference counting",
+   "b": "deferred reference counting",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "generational",
+   "b": "Generational ZGC",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "weighted reference counting",
+   "b": "Ulterior reference counting",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "mark-sweep",
+   "b": "Concurrent Mark Sweep",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "reference counting",
+   "b": "weighted reference counting",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "mark-sweep",
+   "b": "mark-compact",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Concurrent garbage collection",
+   "b": "incremental garbage collection",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

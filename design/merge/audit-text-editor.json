@@ -1,0 +1,199 @@
+{
+ "cid": "text-editor",
+ "prompt": "Name a text editor",
+ "pairs": 64,
+ "suspects": [
+  {
+   "score": 0.06,
+   "line": "SPFPC",
+   "alias": "computers",
+   "auto": true,
+   "vetted": "drop"
+  },
+  {
+   "score": 0.12,
+   "line": "SPFPC",
+   "alias": "computer",
+   "auto": true,
+   "vetted": "drop"
+  }
+ ],
+ "dups": [
+  {
+   "score": 1.4,
+   "a": "micro",
+   "b": "mg",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.4,
+   "a": "jEdit",
+   "b": "Jedit Ω",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.28,
+   "a": "gedit",
+   "b": "GNOME Text Editor",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.19,
+   "a": "Programmer's Notepad",
+   "b": "Programmer's File Editor",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.17,
+   "a": "ee",
+   "b": "ex",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.1,
+   "a": "emacs",
+   "b": "Gosling Emacs",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "Notepad++",
+   "b": "Notepadqq",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "Alphatk",
+   "b": "Alpha",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.07,
+   "a": "emacs",
+   "b": "Multics Emacs",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "vim",
+   "b": "vi",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Off-by-one"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "vi",
+   "b": "ex",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "emacs",
+   "b": "Aquamacs",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "emacs",
+   "b": "JOVE",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "emacs",
+   "b": "XEmacs",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Notepad++",
+   "b": "NotepadNext",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Notepad",
+   "b": "NotepadNext",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

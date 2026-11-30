@@ -16,8 +16,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - L-BFGS | Limited-memory BFGS (auto)
 - Newton's method | Newton-Raphson (auto)
 - RMSProp | Root Mean Square Propagation (auto)
-- Momentum | SGD with momentum | heavy ball (auto)
-- momentum SGD (auto)
+- Momentum | SGD with momentum | heavy ball | momentum SGD (auto)
 - Nesterov accelerated gradient | NAG | Nesterov momentum (auto)
 
 ## Memory leak

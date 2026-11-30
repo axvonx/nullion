@@ -1,0 +1,159 @@
+{
+ "cid": "lossless-compression-algorithm",
+ "prompt": "Name a lossless compression algorithm",
+ "pairs": 30,
+ "suspects": [
+  {
+   "score": 0.38,
+   "line": "Snappy",
+   "alias": "Zippy",
+   "auto": true,
+   "vetted": "keep"
+  }
+ ],
+ "dups": [
+  {
+   "score": 1.72,
+   "a": "Lempel-Ziv",
+   "b": "LZ77",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.68,
+   "a": "Lempel-Ziv",
+   "b": "LZ78",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.31,
+   "a": "Huffman coding",
+   "b": "Canonical Huffman coding",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.15,
+   "a": "Rice coding",
+   "b": "Golomb coding",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.15,
+   "a": "Lempel-Ziv",
+   "b": "LZSS",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.1,
+   "a": "Lempel-Ziv",
+   "b": "LZO",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "arithmetic coding",
+   "b": "CABAC",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "LZW",
+   "b": "Lempel-Ziv",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "Lempel-Ziv",
+   "b": "LZMA",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Huffman coding",
+   "b": "adaptive Huffman coding",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "LZW",
+   "b": "LZ78",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "LZMA",
+   "b": "LZMA2",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "LZW",
+   "b": "LZ77",
+   "auto": false,
+   "tiers": [
+    "Works on my machine",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

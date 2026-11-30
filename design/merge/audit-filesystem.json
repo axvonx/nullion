@@ -1,0 +1,60 @@
+{
+ "cid": "filesystem",
+ "prompt": "Name a filesystem",
+ "pairs": 29,
+ "suspects": [
+  {
+   "score": 0.37,
+   "line": "AFFS",
+   "alias": "adosfs",
+   "auto": true,
+   "vetted": "keep"
+  }
+ ],
+ "dups": [
+  {
+   "score": 1.49,
+   "a": "Ceph",
+   "b": "CephFS",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.21,
+   "a": "NTFS",
+   "b": "ntfs3",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "HAMMER2",
+   "b": "HAMMER",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "HFS",
+   "b": "HFS+",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

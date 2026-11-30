@@ -1,0 +1,719 @@
+{
+ "cid": "lock",
+ "prompt": "Name a type of lock",
+ "pairs": 360,
+ "suspects": [
+  {
+   "score": 0.26,
+   "line": "Anderson lock",
+   "alias": "array lock",
+   "auto": false,
+   "vetted": "keep"
+  },
+  {
+   "score": 0.26,
+   "line": "parking lot lock",
+   "alias": "WTF::Lock",
+   "auto": false,
+   "vetted": "drop"
+  },
+  {
+   "score": 0.33,
+   "line": "update lock",
+   "alias": "U lock",
+   "auto": false,
+   "vetted": "keep"
+  },
+  {
+   "score": 0.43,
+   "line": "Anderson lock",
+   "alias": "array-based queue lock",
+   "auto": false,
+   "vetted": "keep"
+  }
+ ],
+ "dups": [
+  {
+   "score": 1.87,
+   "a": "SIX lock",
+   "b": "sx lock",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.76,
+   "a": "intention lock",
+   "b": "IS lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.73,
+   "a": "queue lock",
+   "b": "qspinlock",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.66,
+   "a": "shared lock",
+   "b": "ACCESS SHARE lock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.62,
+   "a": "hierarchical backoff lock",
+   "b": "HMCS lock",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.58,
+   "a": "ticket lock",
+   "b": "TWA lock",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.54,
+   "a": "next-key lock",
+   "b": "key-range lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.48,
+   "a": "local lock",
+   "b": "lglock",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.44,
+   "a": "intention lock",
+   "b": "SIX lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.44,
+   "a": "exclusive lock",
+   "b": "ACCESS EXCLUSIVE lock",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.41,
+   "a": "intention lock",
+   "b": "IX lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.4,
+   "a": "IS lock",
+   "b": "insert intention lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.27,
+   "a": "intention lock",
+   "b": "insert intention lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.26,
+   "a": "raw spinlock",
+   "b": "interrupt spin lock",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.23,
+   "a": "qspinlock",
+   "b": "in-stack queued spin lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.2,
+   "a": "mutex",
+   "b": "Giant",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.17,
+   "a": "global interpreter lock",
+   "b": "lglock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.14,
+   "a": "mutex",
+   "b": "guarded mutex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.13,
+   "a": "semaphore",
+   "b": "counting semaphore",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.13,
+   "a": "brlock",
+   "b": "rmlock",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.12,
+   "a": "spinlock",
+   "b": "executive spin lock",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.12,
+   "a": "shared lock",
+   "b": "SIX lock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.12,
+   "a": "read-write lock",
+   "b": "rw semaphore",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.11,
+   "a": "spinlock",
+   "b": "BPF spin lock",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.11,
+   "a": "filter lock",
+   "b": "Fair lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.1,
+   "a": "queue lock",
+   "b": "qrwlock",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "futex",
+   "b": "fast mutex",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "SHARE ROW EXCLUSIVE lock",
+   "b": "SHARE UPDATE EXCLUSIVE lock",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "read-write lock",
+   "b": "SRW lock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "queue lock",
+   "b": "Anderson lock",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "Anderson lock",
+   "b": "TWA lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.07,
+   "a": "read-write lock",
+   "b": "brlock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "spinlock",
+   "b": "raw spinlock",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "spinlock",
+   "b": "interrupt spin lock",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "spinlock",
+   "b": "bit spinlock",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "mutex",
+   "b": "ww mutex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "mutex",
+   "b": "sleep mutex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "backoff lock",
+   "b": "hierarchical backoff lock",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "read-write lock",
+   "b": "qrwlock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "mutex",
+   "b": "spin mutex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "mutex",
+   "b": "named mutex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "mutex",
+   "b": "fast mutex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "ticket lock",
+   "b": "partitioned ticket lock",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "spinlock",
+   "b": "in-stack queued spin lock",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "semaphore",
+   "b": "binary semaphore",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "exclusive lock",
+   "b": "sx lock",
+   "auto": false,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "ACCESS SHARE lock",
+   "b": "ROW SHARE lock",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "spinlock",
+   "b": "ticket lock",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "shared lock",
+   "b": "IS lock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "rw semaphore",
+   "b": "percpu rwsem",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "row-level lock",
+   "b": "ROW EXCLUSIVE lock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "mutex",
+   "b": "adaptive mutex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "executive spin lock",
+   "b": "bit spinlock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "spinlock",
+   "b": "qspinlock",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "mutex",
+   "b": "rt mutex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "mutex",
+   "b": "futex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "executive spin lock",
+   "b": "interrupt spin lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "MCS lock",
+   "b": "HMCS lock",
+   "auto": false,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "test-and-set lock",
+   "b": "test-and-test-and-set lock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "shared lock",
+   "b": "sx lock",
+   "auto": false,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "rmlock",
+   "b": "remove lock",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "mutex",
+   "b": "recursive mutex",
+   "auto": false,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "cid": "post-quantum-signature-scheme",
+ "prompt": "Name a post-quantum signature scheme",
+ "pairs": 16,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.38,
+   "a": "SPHINCS",
+   "b": "SLH-DSA",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.34,
+   "a": "Gravity-SPHINCS",
+   "b": "SLH-DSA",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.15,
+   "a": "QR-UOV",
+   "b": "UOV",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.07,
+   "a": "SPHINCS",
+   "b": "Gravity-SPHINCS",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "XMSS",
+   "b": "XMSS-MT",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "XMSS",
+   "b": "Merkle signature scheme",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

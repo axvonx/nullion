@@ -1,0 +1,260 @@
+{
+ "cid": "compiler-optimization",
+ "prompt": "Name a compiler optimization",
+ "pairs": 77,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 1.98,
+   "a": "loop predication",
+   "b": "If-conversion",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ]
+  },
+  {
+   "score": 1.51,
+   "a": "jump threading",
+   "b": "DFA jump threading",
+   "auto": false,
+   "tiers": [
+    "Heisenbug",
+    "Bit Flip"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.49,
+   "a": "loop unrolling",
+   "b": "full unrolling",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.44,
+   "a": "n-ary reassociation",
+   "b": "expression reassociation",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.43,
+   "a": "loop bound splitting",
+   "b": "loop distribution",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.3,
+   "a": "aggressive dead code elimination",
+   "b": "global dead code elimination",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.21,
+   "a": "epilogue vectorization",
+   "b": "superword-level parallelism",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.2,
+   "a": "dead code elimination",
+   "b": "aggressive dead code elimination",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.17,
+   "a": "loop vectorization",
+   "b": "superword-level parallelism",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.16,
+   "a": "GVN hoisting",
+   "b": "global value numbering",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.14,
+   "a": "loop vectorization",
+   "b": "load-store vectorization",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.1,
+   "a": "dead code elimination",
+   "b": "global dead code elimination",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "strength reduction",
+   "b": "straight-line strength reduction",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "loop unrolling",
+   "b": "partial unrolling",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "constant propagation",
+   "b": "sparse conditional constant propagation",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "dead code elimination",
+   "b": "bit-tracking dead code elimination",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "GVN sinking",
+   "b": "global value numbering",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "inlining",
+   "b": "partial inlining",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "bit-tracking dead code elimination",
+   "b": "global dead code elimination",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "aggressive dead code elimination",
+   "b": "bit-tracking dead code elimination",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "full unrolling",
+   "b": "partial unrolling",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "dead store elimination",
+   "b": "dead code elimination",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "constant propagation",
+   "b": "copy propagation",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

@@ -18,7 +18,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - PlayStation Network outage | 2011 PlayStation Network outage | PSN outage | PSN (auto)
 - Cloudflare outage (2019) | Cloudflare | Cloudflare outage | 2019 Cloudflare outage | Cloudflare regex outage | 2019 Cloudflare regex outage | Cloudflare 2019 (auto)
 - Pokémon Go launch | Pokemon Go | Pokemon Go outage | Pokemon Go 2016 (auto)
-- AT&T long-distance crash | AT&T crash | 1990 AT&T crash | AT&T 1990 outage (auto)
+- AT&T long-distance crash | AT&T crash | 1990 AT&T crash | AT&T 1990 outage | 1990 AT&T long-distance crash (auto)
 - Google Cloud outage (2019) | Google Cloud outage | GCP outage | Google Cloud | GCP | Google Cloud outage 2019 (auto)
 - 2012 Azure leap day outage | Azure leap day outage | Azure (2012) | Azure Leap Day outage 2012 | Azure outage | Azure | Microsoft Azure outage (auto)
 - GitLab database deletion | 2017 GitLab database deletion (auto)
@@ -40,7 +40,6 @@ id: it-outage · domain: everyday-computing · status: approved
 - 2014 Google outage | Google outage (2014) (auto)
 - GitHub outage (2018) (auto)
 - Salesforce outage (2016) (auto)
-- 1990 AT&T long-distance crash (auto)
 - Steam outage (auto)
 - Southwest meltdown 2022 (auto)
 - Amazon Prime Day outage 2018 (auto)
@@ -53,7 +52,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - Nasdaq halt 2013 (auto)
 - Leap second outage 2012 (auto)
 - Cloudflare outage 2025 (auto)
-- Google Cloud outage 2025 (auto)
+- Google Cloud outage 2025 | Google Cloud Service Control outage (auto)
 
 ## Heisenbug
 - 2021 Roblox outage | Roblox outage (auto)
@@ -70,7 +69,6 @@ id: it-outage · domain: everyday-computing · status: approved
 - AT&T outage 2024 (auto)
 - AWS Kinesis outage (auto)
 - AWS Elastic Load Balancer outage | AWS ELB outage 2012 | AWS ELB outage (auto)
-- Google Cloud Service Control outage (auto)
 - 2015 Stripe outage | Stripe outage (2015) (auto)
 - 2014 Joyent outage | Joyent outage (2014) (auto)
 - Etsy multicast outage (2012) (auto)
