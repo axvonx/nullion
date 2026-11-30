@@ -1,0 +1,1636 @@
+{
+ "typeface": [
+  {
+   "name": "Noto Sans Syriac",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Syriac (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Syriac Eastern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Syriac Eastern (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Syriac Western",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Syriac Western (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans TC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans TC (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tagalog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tagalog (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tagbanwa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tagbanwa (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tai Le",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tai Le (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tai Tham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tai Tham (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tai Viet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tai Viet (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Takri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Takri (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tamil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Tamil (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tamil Supplement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tamil Supplement (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tangsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tangsa (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Telugu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Telugu (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Thaana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Thaana (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Thai",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Thai (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Thai Looped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Thai Looped (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tifinagh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tifinagh (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Tirhuta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tirhuta (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Ugaritic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Ugaritic (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Vai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Vai (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Vithkuqi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Vithkuqi (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Wancho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Wancho (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Warang Citi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Warang Citi (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Yi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Yi (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Sans Zanabazar Square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Zanabazar Square (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Ahom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Ahom (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Armenian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Armenian (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Balinese",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Balinese (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Bengali",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif Bengali (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Devanagari",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif Devanagari (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif Display (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Dives Akuru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Dives Akuru (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Dogra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Dogra (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Ethiopic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Ethiopic (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Georgian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Georgian (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Grantha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Grantha (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Gujarati",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif Gujarati (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Gurmukhi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif Gurmukhi (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif HK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif HK (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Hebrew (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Hentaigana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Hentaigana (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif JP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif JP (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif KR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif KR (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Kannada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Kannada (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Khitan Small Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Khitan Small Script (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Khmer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Khmer (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Khojki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Khojki (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Lao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Lao (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Makasar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Makasar (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Malayalam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Malayalam (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Myanmar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Myanmar (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif NP Hmong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif NP Hmong (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Old Uyghur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Old Uyghur (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Oriya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Oriya (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Ottoman Siyaq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Ottoman Siyaq (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif SC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif SC (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Sinhala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Sinhala (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif TC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif TC (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Tamil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Tamil (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Tangut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Tangut (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Telugu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Telugu (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Thai (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Tibetan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Tibetan (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Todhri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Todhri (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Toto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Toto (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Vithkuqi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Vithkuqi (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Serif Yezidi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Yezidi (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Traditional Nushu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Traditional Nushu (Google Fonts (family names))"
+  },
+  {
+   "name": "Noto Znamenny Musical Notation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Znamenny Musical Notation (Google Fonts (family names))"
+  },
+  {
+   "name": "Nova Cut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Cut (Google Fonts (family names))"
+  },
+  {
+   "name": "Nova Flat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Flat (Google Fonts (family names))"
+  },
+  {
+   "name": "Nova Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Mono (Google Fonts (family names))"
+  },
+  {
+   "name": "Nova Oval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Oval (Google Fonts (family names))"
+  },
+  {
+   "name": "Nova Round",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Round (Google Fonts (family names))"
+  },
+  {
+   "name": "Nova Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Script (Google Fonts (family names))"
+  },
+  {
+   "name": "Nova Slim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Slim (Google Fonts (family names))"
+  },
+  {
+   "name": "Nova Square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Square (Google Fonts (family names))"
+  },
+  {
+   "name": "Numans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Numans (Google Fonts (family names))"
+  },
+  {
+   "name": "Nunito",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Nunito (Google Fonts (family names))"
+  },
+  {
+   "name": "Nunito Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nunito Sans (Google Fonts (family names))"
+  },
+  {
+   "name": "Nuosu SIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nuosu SIL (Google Fonts (family names))"
+  },
+  {
+   "name": "Odibee Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odibee Sans (Google Fonts (family names))"
+  },
+  {
+   "name": "Odor Mean Chey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odor Mean Chey (Google Fonts (family names))"
+  },
+  {
+   "name": "Offside",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Offside (Google Fonts (family names))"
+  },
+  {
+   "name": "Oi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oi (Google Fonts (family names))"
+  },
+  {
+   "name": "Ojuju",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ojuju (Google Fonts (family names))"
+  },
+  {
+   "name": "Old Standard TT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Old Standard TT (Google Fonts (family names))"
+  },
+  {
+   "name": "Oldenburg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oldenburg (Google Fonts (family names))"
+  },
+  {
+   "name": "Ole",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ole (Google Fonts (family names))"
+  },
+  {
+   "name": "Oleo Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oleo Script (Google Fonts (family names))"
+  },
+  {
+   "name": "Oleo Script Swash Caps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oleo Script Swash Caps (Google Fonts (family names))"
+  },
+  {
+   "name": "Onest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Onest (Google Fonts (family names))"
+  },
+  {
+   "name": "Oooh Baby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oooh Baby (Google Fonts (family names))"
+  },
+  {
+   "name": "Open Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Open Sans (Google Fonts (family names))"
+  },
+  {
+   "name": "Oranienbaum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oranienbaum (Google Fonts (family names))"
+  },
+  {
+   "name": "Orbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orbit (Google Fonts (family names))"
+  },
+  {
+   "name": "Orbitron",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Orbitron (Google Fonts (family names))"
+  },
+  {
+   "name": "Oregano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oregano (Google Fonts (family names))"
+  },
+  {
+   "name": "Orelega One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orelega One (Google Fonts (family names))"
+  },
+  {
+   "name": "Orienta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orienta (Google Fonts (family names))"
+  },
+  {
+   "name": "Original Surfer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Original Surfer (Google Fonts (family names))"
+  },
+  {
+   "name": "Oswald",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Oswald (Google Fonts (family names))"
+  },
+  {
+   "name": "Outfit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Outfit (Google Fonts (family names))"
+  },
+  {
+   "name": "Over the Rainbow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Over the Rainbow (Google Fonts (family names))"
+  },
+  {
+   "name": "Overlock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Overlock (Google Fonts (family names))"
+  },
+  {
+   "name": "Overlock SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Overlock SC (Google Fonts (family names))"
+  },
+  {
+   "name": "Overpass",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Overpass (Google Fonts (family names))"
+  },
+  {
+   "name": "Overpass Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Overpass Mono (Google Fonts (family names))"
+  },
+  {
+   "name": "Ovo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ovo (Google Fonts (family names))"
+  },
+  {
+   "name": "Oxanium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oxanium (Google Fonts (family names))"
+  },
+  {
+   "name": "Oxygen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oxygen (Google Fonts (family names))"
+  },
+  {
+   "name": "Oxygen Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oxygen Mono (Google Fonts (family names))"
+  },
+  {
+   "name": "PT Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PT Mono (Google Fonts (family names))"
+  },
+  {
+   "name": "PT Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PT Sans (Google Fonts (family names))"
+  },
+  {
+   "name": "PT Sans Caption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PT Sans Caption (Google Fonts (family names))"
+  },
+  {
+   "name": "PT Sans Narrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PT Sans Narrow (Google Fonts (family names))"
+  },
+  {
+   "name": "PT Serif",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PT Serif (Google Fonts (family names))"
+  },
+  {
+   "name": "PT Serif Caption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PT Serif Caption (Google Fonts (family names))"
+  },
+  {
+   "name": "Pacifico",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pacifico (Google Fonts (family names))"
+  },
+  {
+   "name": "Padauk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Padauk (Google Fonts (family names))"
+  },
+  {
+   "name": "Padyakke Expanded One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Padyakke Expanded One (Google Fonts (family names))"
+  },
+  {
+   "name": "Palanquin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palanquin (Google Fonts (family names))"
+  },
+  {
+   "name": "Palanquin Dark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palanquin Dark (Google Fonts (family names))"
+  },
+  {
+   "name": "Palette Mosaic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palette Mosaic (Google Fonts (family names))"
+  },
+  {
+   "name": "Pangolin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pangolin (Google Fonts (family names))"
+  },
+  {
+   "name": "Paprika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paprika (Google Fonts (family names))"
+  },
+  {
+   "name": "Parastoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parastoo (Google Fonts (family names))"
+  },
+  {
+   "name": "Parisienne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parisienne (Google Fonts (family names))"
+  },
+  {
+   "name": "Parkinsans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parkinsans (Google Fonts (family names))"
+  },
+  {
+   "name": "Passero One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Passero One (Google Fonts (family names))"
+  },
+  {
+   "name": "Passion One",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Passion One (Google Fonts (family names))"
+  },
+  {
+   "name": "Passions Conflict",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Passions Conflict (Google Fonts (family names))"
+  },
+  {
+   "name": "Pathway Extreme",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pathway Extreme (Google Fonts (family names))"
+  },
+  {
+   "name": "Pathway Gothic One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pathway Gothic One (Google Fonts (family names))"
+  },
+  {
+   "name": "Patrick Hand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Patrick Hand (Google Fonts (family names))"
+  },
+  {
+   "name": "Patrick Hand SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Patrick Hand SC (Google Fonts (family names))"
+  },
+  {
+   "name": "Pattaya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pattaya (Google Fonts (family names))"
+  },
+  {
+   "name": "Patua One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Patua One (Google Fonts (family names))"
+  },
+  {
+   "name": "Pavanam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pavanam (Google Fonts (family names))"
+  },
+  {
+   "name": "Paytone One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paytone One (Google Fonts (family names))"
+  },
+  {
+   "name": "Peddana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Peddana (Google Fonts (family names))"
+  },
+  {
+   "name": "Peralta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Peralta (Google Fonts (family names))"
+  },
+  {
+   "name": "Permanent Marker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Permanent Marker (Google Fonts (family names))"
+  },
+  {
+   "name": "Petemoss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Petemoss (Google Fonts (family names))"
+  },
+  {
+   "name": "Petit Formal Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Petit Formal Script (Google Fonts (family names))"
+  },
+  {
+   "name": "Petrona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Petrona (Google Fonts (family names))"
+  },
+  {
+   "name": "Phetsarath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phetsarath (Google Fonts (family names))"
+  },
+  {
+   "name": "Philosopher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Philosopher (Google Fonts (family names))"
+  },
+  {
+   "name": "Phudu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phudu (Google Fonts (family names))"
+  },
+  {
+   "name": "Piazzolla",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Piazzolla (Google Fonts (family names))"
+  },
+  {
+   "name": "Piedra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Piedra (Google Fonts (family names))"
+  },
+  {
+   "name": "Pinyon Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pinyon Script (Google Fonts (family names))"
+  },
+  {
+   "name": "Pirata One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pirata One (Google Fonts (family names))"
+  },
+  {
+   "name": "Pixelify Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pixelify Sans (Google Fonts (family names))"
+  },
+  {
+   "name": "Plaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plaster (Google Fonts (family names))"
+  },
+  {
+   "name": "Platypi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Platypi (Google Fonts (family names))"
+  },
+  {
+   "name": "Play",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Play (Google Fonts (family names))"
+  },
+  {
+   "name": "Playball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playball (Google Fonts (family names))"
+  },
+  {
+   "name": "Playfair",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Playfair (Google Fonts (family names))"
+  },
+  {
+   "name": "Playfair Display",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Playfair Display (Google Fonts (family names))"
+  },
+  {
+   "name": "Playfair Display SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playfair Display SC (Google Fonts (family names))"
+  },
+  {
+   "name": "Playpen Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans (Google Fonts (family names))"
+  },
+  {
+   "name": "Playpen Sans Arabic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Arabic (Google Fonts (family names))"
+  },
+  {
+   "name": "Playpen Sans Deva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Deva (Google Fonts (family names))"
+  },
+  {
+   "name": "Playpen Sans Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Hebrew (Google Fonts (family names))"
+  },
+  {
+   "name": "Playpen Sans Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Thai (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite AR",
+   "aliases": [
+    "Playwrite AR Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite AR (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite AT",
+   "aliases": [
+    "Playwrite AT Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite AT (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite AU NSW",
+   "aliases": [
+    "Playwrite AU NSW Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite AU NSW (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite AU QLD",
+   "aliases": [
+    "Playwrite AU QLD Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite AU QLD (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite AU SA",
+   "aliases": [
+    "Playwrite AU SA Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite AU SA (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite AU TAS",
+   "aliases": [
+    "Playwrite AU TAS Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite AU TAS (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite AU VIC",
+   "aliases": [
+    "Playwrite AU VIC Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite AU VIC (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite BE VLG",
+   "aliases": [
+    "Playwrite BE VLG Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite BE VLG (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite BE WAL",
+   "aliases": [
+    "Playwrite BE WAL Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite BE WAL (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite BR",
+   "aliases": [
+    "Playwrite BR Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite BR (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite CA",
+   "aliases": [
+    "Playwrite CA Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite CA (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite CL",
+   "aliases": [
+    "Playwrite CL Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite CL (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite CO",
+   "aliases": [
+    "Playwrite CO Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite CO (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite CU",
+   "aliases": [
+    "Playwrite CU Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite CU (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite CZ",
+   "aliases": [
+    "Playwrite CZ Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite CZ (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite DE Grund",
+   "aliases": [
+    "Playwrite DE Grund Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite DE Grund (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite DE LA",
+   "aliases": [
+    "Playwrite DE LA Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite DE LA (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite DE SAS",
+   "aliases": [
+    "Playwrite DE SAS Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite DE SAS (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite DE VA",
+   "aliases": [
+    "Playwrite DE VA Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite DE VA (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite DK Loopet",
+   "aliases": [
+    "Playwrite DK Loopet Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite DK Loopet (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite DK Uloopet",
+   "aliases": [
+    "Playwrite DK Uloopet Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite DK Uloopet (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite ES",
+   "aliases": [
+    "Playwrite ES Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite ES (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite ES Deco",
+   "aliases": [
+    "Playwrite ES Deco Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite ES Deco (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite FR Moderne",
+   "aliases": [
+    "Playwrite FR Moderne Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite FR Moderne (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite FR Trad",
+   "aliases": [
+    "Playwrite FR Trad Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite FR Trad (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite GB J",
+   "aliases": [
+    "Playwrite GB J Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite GB J (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite GB S",
+   "aliases": [
+    "Playwrite GB S Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite GB S (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite HR",
+   "aliases": [
+    "Playwrite HR Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite HR (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite HR Lijeva",
+   "aliases": [
+    "Playwrite HR Lijeva Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite HR Lijeva (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite HU",
+   "aliases": [
+    "Playwrite HU Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite HU (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite ID",
+   "aliases": [
+    "Playwrite ID Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite ID (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite IE",
+   "aliases": [
+    "Playwrite IE Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite IE (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite IN",
+   "aliases": [
+    "Playwrite IN Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite IN (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite IS",
+   "aliases": [
+    "Playwrite IS Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite IS (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite IT Moderna",
+   "aliases": [
+    "Playwrite IT Moderna Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite IT Moderna (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite IT Trad",
+   "aliases": [
+    "Playwrite IT Trad Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite IT Trad (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite MX",
+   "aliases": [
+    "Playwrite MX Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite MX (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite NG Modern",
+   "aliases": [
+    "Playwrite NG Modern Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite NG Modern (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite NL",
+   "aliases": [
+    "Playwrite NL Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite NL (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite NO",
+   "aliases": [
+    "Playwrite NO Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite NO (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite NZ",
+   "aliases": [
+    "Playwrite NZ Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite NZ (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite NZ Basic",
+   "aliases": [
+    "Playwrite NZ Basic Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite NZ Basic (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite PE",
+   "aliases": [
+    "Playwrite PE Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite PE (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite PL",
+   "aliases": [
+    "Playwrite PL Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite PL (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite PT",
+   "aliases": [
+    "Playwrite PT Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite PT (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite RO",
+   "aliases": [
+    "Playwrite RO Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite RO (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite SK",
+   "aliases": [
+    "Playwrite SK Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite SK (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite TZ",
+   "aliases": [
+    "Playwrite TZ Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite TZ (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite US Modern",
+   "aliases": [
+    "Playwrite US Modern Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite US Modern (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite US Trad",
+   "aliases": [
+    "Playwrite US Trad Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite US Trad (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite VN",
+   "aliases": [
+    "Playwrite VN Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite VN (Google Fonts (family names))"
+  },
+  {
+   "name": "Playwrite ZA",
+   "aliases": [
+    "Playwrite ZA Guides"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Playwrite ZA (Google Fonts (family names))"
+  },
+  {
+   "name": "Pliant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pliant (Google Fonts (family names))"
+  },
+  {
+   "name": "Plus Jakarta Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Plus Jakarta Sans (Google Fonts (family names))"
+  },
+  {
+   "name": "Pochaevsk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pochaevsk (Google Fonts (family names))"
+  },
+  {
+   "name": "Podkova",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Podkova (Google Fonts (family names))"
+  },
+  {
+   "name": "Poetsen One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poetsen One (Google Fonts (family names))"
+  },
+  {
+   "name": "Poiret One",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Poiret One (Google Fonts (family names))"
+  },
+  {
+   "name": "Poller One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poller One (Google Fonts (family names))"
+  },
+  {
+   "name": "Poltawski Nowy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poltawski Nowy (Google Fonts (family names))"
+  },
+  {
+   "name": "Poly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poly (Google Fonts (family names))"
+  },
+  {
+   "name": "Pompiere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pompiere (Google Fonts (family names))"
+  },
+  {
+   "name": "Ponnala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ponnala (Google Fonts (family names))"
+  },
+  {
+   "name": "Ponomar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ponomar (Google Fonts (family names))"
+  },
+  {
+   "name": "Pontano Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pontano Sans (Google Fonts (family names))"
+  },
+  {
+   "name": "Poor Story",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poor Story (Google Fonts (family names))"
+  },
+  {
+   "name": "Poppins",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Poppins (Google Fonts (family names))"
+  },
+  {
+   "name": "Port Lligat Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Port Lligat Sans (Google Fonts (family names))"
+  },
+  {
+   "name": "Port Lligat Slab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Port Lligat Slab (Google Fonts (family names))"
+  },
+  {
+   "name": "Potta One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Potta One (Google Fonts (family names))"
+  },
+  {
+   "name": "Pragati Narrow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pragati Narrow (Google Fonts (family names))"
+  },
+  {
+   "name": "Praise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Praise (Google Fonts (family names))"
+  },
+  {
+   "name": "Prata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prata (Google Fonts (family names))"
+  },
+  {
+   "name": "Preahvihear",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Preahvihear (Google Fonts (family names))"
+  },
+  {
+   "name": "Press Start 2P",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Press Start 2P (Google Fonts (family names))"
+  },
+  {
+   "name": "Pridi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pridi (Google Fonts (family names))"
+  },
+  {
+   "name": "Princess Sofia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Princess Sofia (Google Fonts (family names))"
+  },
+  {
+   "name": "Prociono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prociono (Google Fonts (family names))"
+  },
+  {
+   "name": "Prompt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prompt (Google Fonts (family names))"
+  },
+  {
+   "name": "Prosto One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prosto One (Google Fonts (family names))"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Orbitron",
+   "aliases": [],
+   "judge": "npe",
+   "src": true
+  },
+  {
+   "name": "Press Start 2P",
+   "aliases": [],
+   "judge": "leak",
+   "src": true
+  },
+  {
+   "name": "Pacifico",
+   "aliases": [],
+   "judge": "npe",
+   "src": true
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Noto Traditional Nushu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  },
+  {
+   "name": "Odor Mean Chey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  },
+  {
+   "name": "Ponomar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  }
+ ]
+}

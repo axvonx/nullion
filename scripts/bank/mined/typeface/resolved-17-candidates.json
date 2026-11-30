@@ -1,0 +1,238 @@
+{
+ "typeface": [
+  {
+   "name": "Shippori Mincho B1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese Mincho family, Google Fonts"
+  },
+  {
+   "name": "Signika Negative SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Signika variant"
+  },
+  {
+   "name": "Signika SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, small-caps variant"
+  },
+  {
+   "name": "Sixtyfour Convergence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts pixel family"
+  },
+  {
+   "name": "Source Code Pro",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Adobe monospace coding face"
+  },
+  {
+   "name": "Special Gothic Condensed One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Special Gothic Expanded One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Spectral SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts small-caps family"
+  },
+  {
+   "name": "Stack Sans Notch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Stack Sans Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Stick No Bills",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Stint Ultra Expanded",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Syne Tactile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Tiro Devanagari Marathi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts single Devanagari family"
+  },
+  {
+   "name": "Tiro Devanagari Sanskrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts single Devanagari family"
+  },
+  {
+   "name": "SF Mono",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apple system monospace face"
+  },
+  {
+   "name": "Ubuntu Condensed",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ubuntu family, condensed variant"
+  },
+  {
+   "name": "Work Sans",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Yellowtail",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts script family"
+  },
+  {
+   "name": "monofur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Monospace coding family, Homebrew cask"
+  },
+  {
+   "name": "Xiaolai Font Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese monospace family, Homebrew cask"
+  },
+  {
+   "name": "Zen Antique Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts Japanese-Latin family"
+  },
+  {
+   "name": "xkcd-script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "xkcd handwriting family, Homebrew cask"
+  },
+  {
+   "name": "Amiga",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Amiga Workbench-style system face"
+  },
+  {
+   "name": "Atarist",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Atari ST system font family"
+  },
+  {
+   "name": "Atkinson Hyperlegible",
+   "aliases": [],
+   "judge": "race",
+   "why": "Legibility-focused family, Braille Institute"
+  },
+  {
+   "name": "Bebas Neue",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Popular display sans family"
+  },
+  {
+   "name": "Cascadia Code",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Microsoft Windows Terminal monospace face"
+  },
+  {
+   "name": "TW-Kai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese Kai family, CNS 11643"
+  },
+  {
+   "name": "TW-Sung",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese Sung family, CNS 11643"
+  },
+  {
+   "name": "Courier Prime",
+   "aliases": [],
+   "judge": "race",
+   "why": "Courier redesign family"
+  },
+  {
+   "name": "EB Garamond",
+   "aliases": [
+    "Ebgaramond"
+   ],
+   "judge": "race",
+   "why": "Garamond revival, punctuation alias"
+  },
+  {
+   "name": "Fira Code",
+   "aliases": [
+    "Firacode"
+   ],
+   "judge": "npe",
+   "why": "Monospace ligature coding face, case alias"
+  },
+  {
+   "name": "Font Awesome",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Icon symbol font",
+   "confidence": "low"
+  },
+  {
+   "name": "Go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "WGL4 Go project family, name ambiguous",
+   "confidence": "low"
+  },
+  {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Source-code monospace typeface"
+  },
+  {
+   "name": "Inconsolata",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Popular monospace coding face"
+  },
+  {
+   "name": "Inter",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Open-source UI sans family"
+  }
+ ]
+}

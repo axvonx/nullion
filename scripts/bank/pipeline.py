@@ -13,7 +13,9 @@ non-zero exit and a message; nothing is ever swallowed. The category stays `stat
 (or the bank desk's) decision, and the Bit Flip / Works on my machine picks are listed in the report, not made.
 
 A category's scope spec, scripts/bank/scopes/<id>.md (sub-kinds, In/Out rulings, examples per tier), is binding: every
-LLM stage reads it, a new plan must say which source covers each sub-kind, and the recall gate needs it.
+LLM stage reads it, a new plan must say which source covers each sub-kind, and the recall gate needs it. An optional
+"## Main sources" section (3 to 5 '- name: why' lines) names the sources the plan must harvest; the plan's "main"
+object maps each one to plan sources and the plan check fails without it.
 
 Stages (see STAGES below for the code):
   plan       draft scripts/bank/plans/<id>.json with Gemini when missing (an LLM-drafted plan is flagged for review);
@@ -94,6 +96,47 @@ def scope_subkinds(text: str) -> list[str]:
     if len(kinds) < 2 or len(set(kinds)) != len(kinds):
         raise PipelineError(f"scope spec needs at least 2 distinct sub-kinds ('- name: description'), got {kinds}")
     return kinds
+
+
+MIN_MAIN_SOURCES, MAX_MAIN_SOURCES = 3, 5
+
+
+def scope_main_sources(text: str) -> list[str]:
+    """The sources a scope spec names up front ("## Main sources", '- <name>: why it matters'), or [] for a spec
+    without the section (written before it existed: an expected, legacy case). A section must name 3 to 5."""
+    m = re.search(r"^## Main sources\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    if not m:
+        return []
+    names = [l[2:].split(":", 1)[0].strip() for l in m.group(1).splitlines() if l.startswith("- ")]
+    if not MIN_MAIN_SOURCES <= len(names) <= MAX_MAIN_SOURCES or len(set(names)) != len(names) or not all(names):
+        raise PipelineError(f"scope spec '## Main sources' needs {MIN_MAIN_SOURCES} to {MAX_MAIN_SOURCES} distinct "
+                            f"'- name: why' lines, got {names}")
+    return names
+
+
+def plan_source_ids(plan: dict) -> set[str]:
+    """Every source of a plan under the id a plan's "main" mapping (and "covers") may use."""
+    ids = {f"{l['repo']}/{l['path']}" for l in plan.get("listings", []) if isinstance(l, dict) and {"repo", "path"} <= set(l)}
+    ids |= {c for c in plan.get("wiki", []) if isinstance(c, str)}
+    ids |= {f"repology:{r['repo']}/{r['category']}" for r in plan.get("repology", []) if isinstance(r, dict) and {"repo", "category"} <= set(r)}
+    ids |= {f"{e['tree']}/{e['file']}" for e in plan.get("extract", []) if isinstance(e, dict) and {"tree", "file"} <= set(e)}
+    ids |= {t for t in plan.get("trees", []) if isinstance(t, str)}
+    ids |= {k for k in (package_id(s) for s in plan.get("packages", [])) if k}
+    return ids
+
+
+def package_id(spec) -> str | None:
+    if not isinstance(spec, dict):
+        return None
+    return {"google-fonts": "google-fonts"}.get(spec.get("source")) or (
+        f"{spec['source']}:{spec['prefix']}" if spec.get("source") in ("homebrew-cask", "debian") and spec.get("prefix") else None)
+
+
+def main_sources_note(cid: str) -> str:
+    t = scope_text(cid)
+    names = scope_main_sources(t) if t else []
+    return ("" if not names else f"\nMAIN SOURCES: the scope spec names {names}. The plan MUST harvest every one of them and map "
+            f"each in \"main\" (the plan may add more sources); a plan that leaves one out fails.\n")
 
 
 def scope_block(cid: str) -> str:
@@ -278,23 +321,43 @@ PLAN_SCHEMA = """A plan is JSON: {
                                           its package names are candidates; best for software kinds; at least 8 projects
   "wiki":     ["Category:Disk scheduling algorithms"],   Wikipedia categories: their article titles are candidates
                                           (articles in the category and its direct subcategories; each must hold at least 8)
+  "packages": [{"source": "google-fonts"}, {"source": "homebrew-cask", "prefix": "font-"}, {"source": "debian", "prefix": "fonts-"}]
+                                          package registries (local corpora): every Google Fonts family; Homebrew casks / Debian
+                                          packages whose name starts with the prefix (names cleaned to what a player types)
+  "main":     {"<main source>": ["<source>", ...]}   required when the scope spec has a "## Main sources" section: for EVERY
+                                          main source it names, the plan sources (an id as in "covers", "google-fonts",
+                                          "homebrew-cask:font-", "debian:fonts-", "repology:<repo>/<category>") that ARE it; the plan may add more sources
   "covers":   {"<sub-kind>": ["<source>", ...]}   required when the category has a scope spec: for EVERY sub-kind, the
                                           sources above (repo/path, tree, or category title) that name its members
   "context":  ["file system"]             optional: scorer counts must co-occur with one of these phrases (for short proper nouns)
 }
-At least one of heads (with trees), listings, extract or wiki. Source choice is the biggest lever on recall: prefer a listing whose
+At least one of heads (with trees), listings, extract, wiki, repology or packages. Source choice is the biggest lever on recall: prefer a listing whose
 entry NAMES are the kinds themselves (one directory or file per compiler, per DNS record type, per codec...), in the
 canonical project or registry repo. Several listings are fine. Mixed plans (listings + head-noun mining) are fine."""
 
 
 def check_plan(plan, run: Run) -> None:
-    keys = {"sparse", "heads", "trees", "listings", "extract", "wiki", "repology", "covers", "context", "reference"}
+    keys = {"sparse", "heads", "trees", "listings", "extract", "wiki", "repology", "packages", "main", "covers", "context", "reference"}
     if not isinstance(plan, dict) or not set(plan) <= keys:
         raise ValueError(f"plan must be an object with only the keys {sorted(keys)}")
-    if not any(plan.get(k) for k in ("listings", "extract", "wiki", "repology")) and not (plan.get("heads") and plan.get("trees")):
-        raise ValueError("plan needs listings, extract, wiki, repology, or heads together with trees")
+    if not any(plan.get(k) for k in ("listings", "extract", "wiki", "repology", "packages")) and not (plan.get("heads") and plan.get("trees")):
+        raise ValueError("plan needs listings, extract, wiki, repology, packages, or heads together with trees")
     scope = scope_text(run.cid)
     if scope is not None:
+        main = scope_main_sources(scope)
+        if main:
+            have, known = plan.get("main"), plan_source_ids(plan)
+            if not isinstance(have, dict):
+                raise ValueError(f"the scope spec names main sources {main}: the plan needs a main object, one key per main source")
+            missing = [k for k in main if not (isinstance(have.get(k), list) and have[k] and all(isinstance(x, str) for x in have[k]))]
+            if missing:
+                raise ValueError(f"main names no plan source for the scope's main sources {missing}: every main source the scope "
+                                 f"names must be harvested (add the source to the plan and map it in main)")
+            if set(have) - set(main):
+                raise ValueError(f"main has keys the scope spec does not name: {sorted(set(have) - set(main))}")
+            unknown = [x for k in main for x in have[k] if x not in known]
+            if unknown:
+                raise ValueError(f"main maps to ids that are not sources of this plan: {unknown} (plan sources: {sorted(known)})")
         cov = plan.get("covers")
         if not isinstance(cov, dict):
             raise ValueError("this category has a scope spec: the plan needs a covers object, one key per sub-kind")
@@ -302,6 +365,17 @@ def check_plan(plan, run: Run) -> None:
         if missing:
             raise ValueError(f"covers names no source for these scope sub-kinds: {missing}. Add a source that lists them "
                              f"(a listing, a Wikipedia category, head nouns over a tree) and map it in covers")
+    if plan.get("packages"):
+        harvest = load_module("harvest", REPO / "scripts" / "harvest.py")
+        for spec in plan["packages"]:
+            if package_id(spec) is None:
+                raise ValueError(f"packages entries are {{source: google-fonts}} or {{source: homebrew-cask|debian, prefix}}, got {spec!r}")
+            try:
+                n = len(harvest.package_members(spec))
+            except RuntimeError as e:
+                raise ValueError(str(e)) from e
+            if n < 8:
+                raise ValueError(f"packages source {spec} has only {n} names: not a useful source")
     if plan.get("repology"):
         idx = load_module("harvest", REPO / "scripts" / "harvest.py").repology_index()
         for spec in plan["repology"]:
@@ -483,7 +557,7 @@ Category membership is noisy (people, companies, concepts): the filter passes re
 up to {MAX_WIKI_ARTICLES} articles (bigger ones, like every program for a platform, are rejected).
 For SOFTWARE kinds prefer local Repology package categories ("repology"): distros already list them, nothing is guessed.
 Use ONLY entries from this verified local list (any other fails):
-{repology_suggestions(run.cid, b['prompt'])}{scope_block(run.cid)}
+{repology_suggestions(run.cid, b['prompt'])}{scope_block(run.cid)}{main_sources_note(run.cid)}
 {feedback}
 Write ONLY the plan JSON to the file {out.relative_to(REPO)}. Reply with only "done"."""
 
@@ -797,6 +871,28 @@ def drop_promoted_inbox(path: pathlib.Path) -> list[str]:
     return dropped
 
 
+def drop_claimed_aliases(cands: list[dict]) -> list[str]:
+    """No two candidates may claim one key (the game's normalize of a name or alias): a duplicate key within a category
+    is a data bug that fails the bank index. An alias equal to another candidate's NAME goes (the name wins); an alias
+    two candidates both carry stays with the first. Returns what was dropped, as "alias (of X, kept by Y)"."""
+    misses = load_module("misses", HERE / "misses.py")
+    owner: dict[str, str] = {}
+    for c in cands:
+        owner.setdefault(misses.norm(c["name"]), c["name"])
+    dropped = []
+    for c in cands:
+        keep = []
+        for a in c.get("aliases", []):
+            k = misses.norm(a)
+            who = owner.setdefault(k, c["name"])
+            if who == c["name"]:
+                keep.append(a)
+            else:
+                dropped.append(f"{a} (of {c['name']}, kept by {who})")
+        c["aliases"] = keep
+    return dropped
+
+
 def stage_merge(run: Run) -> None:
     final = run.mined / "final.json"
     with global_lock("bank"):
@@ -813,6 +909,10 @@ def stage_merge(run: Run) -> None:
             write_json(final, data)
             run.state["samename"] = (f"{len(got['decisions'])} look-alike pairs asked; {len(got['folded'])} lines took new "
                                      f"aliases, {len(got['joined'])} candidates joined")
+        clash = drop_claimed_aliases(data.get(run.cid, []))
+        if clash:
+            write_json(final, data)
+            run.warn("merge", f"{len(clash)} aliases claimed by two candidates were kept on one only: {'; '.join(clash[:8])}")
         if plan.get("context"):
             data["_context"] = {run.cid: plan["context"]}
             write_json(final, data)

@@ -1,0 +1,222 @@
+{
+ "typeface": [
+  {
+   "name": "Taigi Unicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese open-source serif, Wikipedia-listed"
+  },
+  {
+   "name": "Beton",
+   "aliases": [
+    "Beton (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Slab serif face, Wikipedia-listed"
+  },
+  {
+   "name": "City",
+   "aliases": [
+    "City (typeface)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Slab serif; generic name, unsure"
+  },
+  {
+   "name": "Karnak",
+   "aliases": [
+    "Karnak (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Monotype display face, Wikipedia-listed"
+  },
+  {
+   "name": "Memphis",
+   "aliases": [
+    "Memphis (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Slab serif face, Wikipedia-listed"
+  },
+  {
+   "name": "Agency FB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows-shipped sans family"
+  },
+  {
+   "name": "Akzidenz-Grotesk",
+   "aliases": [],
+   "judge": "race",
+   "why": "Historical grotesque sans family"
+  },
+  {
+   "name": "Avenir",
+   "aliases": [
+    "Avenir (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Widely shipped Apple sans family"
+  },
+  {
+   "name": "Britannic",
+   "aliases": [
+    "Britannic (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Office-shipped display sans face"
+  },
+  {
+   "name": "Eurostile",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Famous geometric sans family"
+  },
+  {
+   "name": "M+",
+   "aliases": [
+    "M+ FONTS"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese open-source sans family"
+  },
+  {
+   "name": "Optima",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Well-known Zapf humanist sans"
+  },
+  {
+   "name": "Univers",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic Frutiger-era sans family"
+  },
+  {
+   "name": "Brush Script",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows-shipped brush script face"
+  },
+  {
+   "name": "Broadway",
+   "aliases": [
+    "Broadway (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Windows-shipped display face"
+  },
+  {
+   "name": "Curlz",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows-shipped display face"
+  },
+  {
+   "name": "Zapf Dingbats",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named symbol face, in scope"
+  },
+  {
+   "name": "Jokerman",
+   "aliases": [
+    "Jokerman (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Windows-shipped display face"
+  },
+  {
+   "name": "Malabar",
+   "aliases": [
+    "Malabar (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Monotype face, Wikipedia-listed"
+  },
+  {
+   "name": "ITC Officina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ITC sans family, Wikipedia-listed"
+  },
+  {
+   "name": "Fixedsys",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows system bitmap monospace face"
+  },
+  {
+   "name": "Consolas",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Windows coding face, in scope"
+  },
+  {
+   "name": "Cascadia Code",
+   "aliases": [
+    "Cascadia"
+   ],
+   "judge": "leak",
+   "why": "Microsoft coding face, evidence-backed"
+  },
+  {
+   "name": "Forte",
+   "aliases": [
+    "Forte (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Office-shipped display face"
+  },
+  {
+   "name": "Nimbus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "URW Nimbus family, Ghostscript-shipped"
+  },
+  {
+   "name": "Andalé",
+   "aliases": [
+    "Andalé Mono"
+   ],
+   "judge": "heisenbug",
+   "why": "Monotype sans family, Wikipedia-listed"
+  },
+  {
+   "name": "Hobo",
+   "aliases": [
+    "Hobo (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Display sans face, Wikipedia-listed"
+  },
+  {
+   "name": "Microsoft JhengHei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows CJK system UI face"
+  },
+  {
+   "name": "Kochi Mincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Japanese serif; no batch line"
+  },
+  {
+   "name": "Adobe Jenson Pro",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Adobe serif family; memory only"
+  },
+  {
+   "name": "Bell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Monotype face; name ambiguous"
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+[
+ {
+  "name": "Life Savers",
+  "a": null,
+  "b": {
+   "name": "Life Savers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Life Savers (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Liga Comic Mono",
+  "a": null,
+  "b": {
+   "name": "Liga Comic Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liga Comic Mono (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Lilita One",
+  "a": null,
+  "b": {
+   "name": "Lilita One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lilita One (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Lily Script One",
+  "a": null,
+  "b": {
+   "name": "Lily Script One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lily Script One (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Linden Hill",
+  "a": null,
+  "b": {
+   "name": "Linden Hill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linden Hill (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Linefont",
+  "a": null,
+  "b": {
+   "name": "Linefont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linefont (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Lisu Bosa",
+  "a": null,
+  "b": {
+   "name": "Lisu Bosa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lisu Bosa (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Liter",
+  "a": null,
+  "b": {
+   "name": "Liter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liter (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Literation Mono",
+  "a": null,
+  "b": {
+   "name": "Literation Mono",
+   "aliases": [
+    "Literation Mono for Powerline"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Literation Mono for Powerline (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Liu Jian Mao Cao",
+  "a": null,
+  "b": {
+   "name": "Liu Jian Mao Cao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liu Jian Mao Cao (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Livvic",
+  "a": null,
+  "b": {
+   "name": "Livvic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Livvic (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Londrina Solid",
+  "a": null,
+  "b": {
+   "name": "Londrina Solid",
+   "aliases": [
+    "Londrina Outline",
+    "Londrina Shadow",
+    "Londrina Sketch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Londrina Outline (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Manufacturing Consent",
+  "a": {
+   "name": "Manufacturing Consent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Manufacturing Consent (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Manufacturing Consent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Manufacturing Consent (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Martel Sans",
+  "a": {
+   "name": "Martel Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Martel Sans (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Masinahikan Dene",
+  "a": {
+   "name": "Masinahikan Dene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Masinahikan Dene (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Merriweather",
+  "a": {
+   "name": "Merriweather",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Merriweather (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Merriweather",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Merriweather (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Miltonian Tattoo",
+  "a": {
+   "name": "Miltonian Tattoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Miltonian Tattoo (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Montserrat Alternates",
+  "a": {
+   "name": "Montserrat Alternates",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Montserrat Alternates (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Montserrat Subrayada",
+  "a": {
+   "name": "Montserrat Subrayada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Montserrat Subrayada (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Montserrat Underline",
+  "a": {
+   "name": "Montserrat Underline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Montserrat Underline (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Moulpali",
+  "a": {
+   "name": "Moulpali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moulpali (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Mukta Mahee",
+  "a": {
+   "name": "Mukta Mahee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mukta Mahee (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Mukta Malar",
+  "a": {
+   "name": "Mukta Malar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mukta Malar (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Mukta Vaani",
+  "a": {
+   "name": "Mukta Vaani",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mukta Vaani (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Nanum Gothic Coding",
+  "a": {
+   "name": "Nanum Gothic Coding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nanum Gothic Coding (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "NanumSquare Neo",
+  "a": {
+   "name": "NanumSquare Neo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NanumSquare Neo (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "NanumSquare Round",
+  "a": {
+   "name": "NanumSquare Round",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NanumSquare Round (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Noto Emoji",
+  "a": {
+   "name": "Noto Emoji",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Emoji (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Noto Mono",
+  "a": {
+   "name": "Noto Mono",
+   "aliases": [
+    "Noto Mono for Powerline"
+   ],
+   "judge": "race",
+   "evidence": "Noto Mono for Powerline (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Lunasima Sans",
+  "a": {
+   "name": "Lunasima Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lunasima (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Meltho",
+  "a": null,
+  "b": {
+   "name": "Meltho",
+   "aliases": [
+    "Meltho Fonts"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Meltho Fonts (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Menlo",
+  "a": null,
+  "b": {
+   "name": "Menlo",
+   "aliases": [
+    "Menlo for Powerline"
+   ],
+   "judge": "race",
+   "evidence": "Menlo for Powerline (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Aptos",
+  "a": null,
+  "b": {
+   "name": "Aptos",
+   "aliases": [
+    "Microsoft Aptos font family"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Aptos font family (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Monda",
+  "a": null,
+  "b": {
+   "name": "Monda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monda (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "N-Gage",
+  "a": null,
+  "b": {
+   "name": "N-Gage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "N-Gage (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "NTR",
+  "a": null,
+  "b": {
+   "name": "NTR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NTR (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Sorts Mill Goudy TT",
+  "a": {
+   "name": "Sorts Mill Goudy TT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OFL Sorts Mill Goudy TT (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Orbitron",
+  "a": {
+   "name": "Orbitron",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Orbitron (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Orbitron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Orbitron (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Oswald",
+  "a": {
+   "name": "Oswald",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Oswald (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Oswald",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oswald (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "PalemonasMUFI",
+  "a": {
+   "name": "PalemonasMUFI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PalemonasMUFI Bold (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-13.txt"
+ }
+]

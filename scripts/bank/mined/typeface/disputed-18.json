@@ -1,0 +1,478 @@
+[
+ {
+  "name": "JetBrains Mono",
+  "a": {
+   "name": "JetBrains Mono",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Jetbrains Mono (free and open-source typeface for developers) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "JetBrains Mono",
+   "aliases": [
+    "Jetbrains Mono"
+   ],
+   "judge": "race",
+   "evidence": "Jetbrains Mono (free and open-source typeface for developers) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Lobster",
+  "a": {
+   "name": "Lobster",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lobster (bold condensed script with many ligatures and alternates) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Lobster",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lobster (bold condensed script with many ligatures and alternates) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Montserrat",
+  "a": {
+   "name": "Montserrat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Montserrat (Font inspired by old urban posters and signs) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Montserrat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Montserrat (Font inspired by old urban posters and signs) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "BIZ UD Gothic",
+  "a": {
+   "name": "BIZ UD Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "BIZ UD Mincho",
+  "a": {
+   "name": "BIZ UD Mincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Source Sans 3",
+  "a": null,
+  "b": {
+   "name": "Source Sans 3",
+   "aliases": [
+    "Adobe Sourcesans3"
+   ],
+   "judge": "race",
+   "evidence": "Adobe Sourcesans3 (Sans serif font family for user interface environments) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "CNS11643 Kai",
+  "a": null,
+  "b": {
+   "name": "CNS11643 Kai",
+   "aliases": [
+    "Cns11643 Kai"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cns11643 Kai (Chinese TrueType font, TW-Kai) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "CNS11643 Sung",
+  "a": null,
+  "b": {
+   "name": "CNS11643 Sung",
+   "aliases": [
+    "Cns11643 Sung"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cns11643 Sung (Chinese TrueType font, TW-Sung) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "cwTeX Kai",
+  "a": null,
+  "b": {
+   "name": "cwTeX Kai",
+   "aliases": [
+    "Cwtex Kai"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cwtex Kai (TrueType Font from cwTeX - Kai) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "cwTeX Ming",
+  "a": null,
+  "b": {
+   "name": "cwTeX Ming",
+   "aliases": [
+    "Cwtex Ming"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cwtex Ming (TrueType Font from cwTeX - Ming) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "cwTeX FangSong",
+  "a": null,
+  "b": {
+   "name": "cwTeX FangSong",
+   "aliases": [
+    "Cwtex Fs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cwtex Fs (TrueType Font from cwTeX - FangSong) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "DDC Uchen",
+  "a": null,
+  "b": {
+   "name": "DDC Uchen",
+   "aliases": [
+    "Ddc Uchen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ddc Uchen (ddc  Dzongkha Development Commission free OpenType Tibetan font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Droid Fallback",
+  "a": null,
+  "b": {
+   "name": "Droid Fallback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Droid Fallback (handheld device font with extensive style and language support (fallback)) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Eeyek",
+  "a": null,
+  "b": {
+   "name": "Eeyek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eeyek (Eeyek TrueType font for Meetei Mayek script) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Lklug",
+  "a": null,
+  "b": {
+   "name": "Lklug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lklug Sinhala (Unicode Sinhala font by Lanka Linux User Group) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Lohit",
+  "a": null,
+  "b": {
+   "name": "Lohit",
+   "aliases": [
+    "Lohit Deva",
+    "Lohit Taml"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lohit Beng Assamese (Lohit TrueType font for Assamese Language) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Manchufont",
+  "a": null,
+  "b": {
+   "name": "Manchufont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Manchufont (Smart OpenType font for Manchu script) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "MMCedar",
+  "a": null,
+  "b": {
+   "name": "MMCedar",
+   "aliases": [
+    "Mmcedar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mmcedar (MMCedar - combined Motoya L Cedar and M+fonts) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Monlam",
+  "a": null,
+  "b": {
+   "name": "Monlam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monlam (Monlam truetype Tibetan fonts) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Morisawa Bizud Gothic",
+  "a": null,
+  "b": {
+   "name": "Morisawa Bizud Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Morisawa Bizud Gothic (Universal Design typeface Gothic fonts) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Morisawa Bizud Mincho",
+  "a": null,
+  "b": {
+   "name": "Morisawa Bizud Mincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Morisawa Bizud Mincho (Universal Design typeface Mincho fonts) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Nafees",
+  "a": null,
+  "b": {
+   "name": "Nafees",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nafees (nafees free OpenType Urdu fonts) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Nakula",
+  "a": null,
+  "b": {
+   "name": "Nakula",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nakula (Free Unicode compliant Devanagari font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Roboto Fontface",
+  "a": {
+   "name": "Roboto Fontface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roboto Fontface (largely geometric, friendly and open curves font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Sil Andikanewbasic",
+  "a": {
+   "name": "Sil Andikanewbasic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sil Andikanewbasic (smart Unicode Latin font family for literacy (more faces, limited charset)) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Anjalioldlipi",
+  "a": {
+   "name": "Smc Anjalioldlipi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Anjalioldlipi (AnjaliOldLipi malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Chilanka",
+  "a": {
+   "name": "Smc Chilanka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Chilanka (Chilanka malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Dyuthi",
+  "a": {
+   "name": "Smc Dyuthi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Dyuthi (Dyuthi malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Gayathri",
+  "a": {
+   "name": "Smc Gayathri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Gayathri (Gayathri Malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Karumbi",
+  "a": {
+   "name": "Smc Karumbi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Karumbi (Karumbi malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Keraleeyam",
+  "a": {
+   "name": "Smc Keraleeyam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Keraleeyam (Keraleeyam malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Manjari",
+  "a": {
+   "name": "Smc Manjari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Manjari (Manjari malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Meera",
+  "a": {
+   "name": "Smc Meera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Meera (Meera malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Rachana",
+  "a": {
+   "name": "Smc Rachana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Rachana (Rachana malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Raghumalayalamsans",
+  "a": {
+   "name": "Smc Raghumalayalamsans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Raghumalayalamsans (RaghuMalayalamSans malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Suruma",
+  "a": {
+   "name": "Smc Suruma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Suruma (Suruma malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Smc Uroob",
+  "a": {
+   "name": "Smc Uroob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Uroob (Uroob malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Taml Tamu",
+  "a": {
+   "name": "Taml Tamu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taml Tamu (TAMu family of non Unicode fonts for Tamil script) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Taml Tscu",
+  "a": {
+   "name": "Taml Tscu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taml Tscu (TSCu family of non Unicode fonts for Tamil script) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "TeX Gyre",
+  "a": {
+   "name": "TeX Gyre",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ }
+]

@@ -1,0 +1,523 @@
+[
+ {
+  "name": "Hind Jalandhar",
+  "a": {
+   "name": "Hind Jalandhar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hind Jalandhar (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Hind Kochi",
+  "a": {
+   "name": "Hind Kochi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hind Kochi (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Hind Madurai",
+  "a": {
+   "name": "Hind Madurai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hind Madurai (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Hind Mysuru",
+  "a": {
+   "name": "Hind Mysuru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hind Mysuru (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Hind Siliguri",
+  "a": {
+   "name": "Hind Siliguri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hind Siliguri (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Hind Vadodara",
+  "a": {
+   "name": "Hind Vadodara",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hind Vadodara (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Homemade Apple",
+  "a": {
+   "name": "Homemade Apple",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Homemade Apple (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Homemade Apple",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Homemade Apple (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Humor Sans",
+  "a": {
+   "name": "Humor Sans",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Humor Sans (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Humor Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Humor Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "IBM Plex Sans",
+  "a": {
+   "name": "IBM Plex Sans",
+   "aliases": [
+    "IBM Plex Sans Arabic",
+    "IBM Plex Sans Condensed",
+    "IBM Plex Sans Devanagari",
+    "IBM Plex Sans Hebrew",
+    "IBM Plex Sans JP",
+    "IBM Plex Sans KR",
+    "IBM Plex Sans SC",
+    "IBM Plex Sans TC",
+    "IBM Plex Sans Thai",
+    "IBM Plex Sans Thai Looped"
+   ],
+   "judge": "race",
+   "evidence": "IBM Plex Sans (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "IBM Plex Sans",
+   "aliases": [
+    "IBM Plex Sans Condensed",
+    "IBM Plex Sans Arabic",
+    "IBM Plex Sans Devanagari",
+    "IBM Plex Sans Hebrew",
+    "IBM Plex Sans JP",
+    "IBM Plex Sans KR",
+    "IBM Plex Sans SC",
+    "IBM Plex Sans TC",
+    "IBM Plex Sans Thai",
+    "IBM Plex Sans Thai Looped"
+   ],
+   "judge": "npe",
+   "evidence": "IBM Plex Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Fira",
+  "a": null,
+  "b": {
+   "name": "Fira",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fira (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "FreeFont",
+  "a": null,
+  "b": {
+   "name": "FreeFont",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FreeFont (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Geo",
+  "a": null,
+  "b": {
+   "name": "Geo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geo (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Go",
+  "a": null,
+  "b": {
+   "name": "Go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FiraGO (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-10.txt"
+ },
+ {
+  "name": "Inter",
+  "a": {
+   "name": "Inter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inter (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Inter",
+   "aliases": [
+    "Inter Tight"
+   ],
+   "judge": "npe",
+   "evidence": "Inter (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Inter Tight",
+  "a": {
+   "name": "Inter Tight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inter Tight (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Inconsolata",
+  "a": {
+   "name": "Inconsolata",
+   "aliases": [
+    "Inconsolata LGC",
+    "Inconsolata for Powerline",
+    "Inconsolata-g for Powerline",
+    "Inconsolata-dz for Powerline",
+    "InconsolataGo"
+   ],
+   "judge": "race",
+   "evidence": "Inconsolata (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Inconsolata",
+   "aliases": [
+    "Inconsolata for Powerline",
+    "Inconsolata LGC",
+    "Inconsolata-dz for Powerline",
+    "Inconsolata-g for Powerline",
+    "InconsolataGo"
+   ],
+   "judge": "npe",
+   "evidence": "Inconsolata (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Indie Flower",
+  "a": {
+   "name": "Indie Flower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Indie Flower (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Indie Flower",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Indie Flower (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Jersey 15",
+  "a": {
+   "name": "Jersey 15",
+   "aliases": [
+    "Jersey 15 Charted"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jersey 15 (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Jersey 20",
+  "a": {
+   "name": "Jersey 20",
+   "aliases": [
+    "Jersey 20 Charted"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jersey 20 (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Jersey 25",
+  "a": {
+   "name": "Jersey 25",
+   "aliases": [
+    "Jersey 25 Charted"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jersey 25 (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "JetBrains Maple Mono",
+  "a": {
+   "name": "JetBrains Maple Mono",
+   "aliases": [
+    "JetBrains Maple Mono NF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JetBrains Maple Mono (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Lato",
+  "a": {
+   "name": "Lato",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lato (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Lato",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lato (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Lexend Deca",
+  "a": {
+   "name": "Lexend Deca",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lexend Deca (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Karla Tamil Upright",
+  "a": {
+   "name": "Karla Tamil Upright",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karla Tamil Upright (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "IPAmjMincho",
+  "a": null,
+  "b": {
+   "name": "IPAmjMincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IPAmjMincho (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Iceberg",
+  "a": null,
+  "b": {
+   "name": "Iceberg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iceberg (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Iceland",
+  "a": null,
+  "b": {
+   "name": "Iceland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iceland (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Idiqlat",
+  "a": null,
+  "b": {
+   "name": "Idiqlat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Idiqlat (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Imbue",
+  "a": null,
+  "b": {
+   "name": "Imbue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imbue (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Inclusive Sans",
+  "a": null,
+  "b": {
+   "name": "Inclusive Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inclusive Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Inder",
+  "a": null,
+  "b": {
+   "name": "Inder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inder (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Infini",
+  "a": null,
+  "b": {
+   "name": "Infini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infini (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Ingrid Darling",
+  "a": null,
+  "b": {
+   "name": "Ingrid Darling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ingrid Darling (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Inika",
+  "a": null,
+  "b": {
+   "name": "Inika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inika (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Inknut Antiqua",
+  "a": null,
+  "b": {
+   "name": "Inknut Antiqua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inknut Antiqua (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Inria",
+  "a": null,
+  "b": {
+   "name": "Inria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inria (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Inspiration",
+  "a": null,
+  "b": {
+   "name": "Inspiration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inspiration (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Ioskeley Mono",
+  "a": null,
+  "b": {
+   "name": "Ioskeley Mono",
+   "aliases": [
+    "Ioskeley Mono Term"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ioskeley Mono (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Iranian Sans",
+  "a": null,
+  "b": {
+   "name": "Iranian Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iranian Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "Iranian Serif",
+  "a": null,
+  "b": {
+   "name": "Iranian Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iranian Serif (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-11.txt"
+ }
+]

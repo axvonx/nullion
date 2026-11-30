@@ -58,7 +58,7 @@
 | string-similarity-measure | Name a string similarity measure | data-graphics-algorithms | draft | 59 | 58 | 2 |
 | texture-compression-format | Name a texture compression format | data-graphics-algorithms | draft | 37 | 36 | 9 |
 | time-series-database | Name a time-series database | data-graphics-algorithms | draft | 58 | 57 | 1 |
-| typeface | Name a font or typeface | data-graphics-algorithms | draft | 686 | 685 | 32 |
+| typeface | Name a font or typeface | data-graphics-algorithms | draft | 2722 | 2720 | 19 |
 | video-codec | Name a video codec | data-graphics-algorithms | draft | 110 | 108 | 0 |
 | it-outage | Name a famous IT outage | everyday-computing | approved | 75 | 73 | 0 |
 | acpi-table | Name an ACPI table | hardware-security-history | draft | 61 | 59 | 1 |

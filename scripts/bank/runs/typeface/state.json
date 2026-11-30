@@ -9,137 +9,183 @@
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-30T02:55:46+00:00",
-   "seconds": 11,
-   "finished": "2026-11-30T02:55:56+00:00"
+   "started": "2026-11-30T04:44:49+00:00",
+   "seconds": 2,
+   "finished": "2026-11-30T04:44:50+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-30T02:55:56+00:00",
-   "seconds": 91,
-   "finished": "2026-11-30T02:57:27+00:00"
+   "started": "2026-11-30T04:44:50+00:00",
+   "seconds": 554,
+   "finished": "2026-11-30T04:54:05+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-30T02:57:27+00:00",
+   "started": "2026-11-30T04:54:05+00:00",
    "seconds": 0,
-   "finished": "2026-11-30T02:57:27+00:00"
+   "finished": "2026-11-30T04:54:05+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-30T03:01:17+00:00",
-   "seconds": 116,
-   "finished": "2026-11-30T03:03:13+00:00"
+   "started": "2026-11-30T04:54:05+00:00",
+   "seconds": 508,
+   "finished": "2026-11-30T05:02:33+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-11-30T03:03:13+00:00",
-   "seconds": 11,
-   "finished": "2026-11-30T03:03:24+00:00"
+   "started": "2026-11-30T05:02:33+00:00",
+   "seconds": 143,
+   "finished": "2026-11-30T05:04:56+00:00"
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T03:03:24+00:00",
-   "seconds": 25,
-   "finished": "2026-11-30T03:03:49+00:00"
+   "started": "2026-11-30T05:04:56+00:00",
+   "seconds": 160,
+   "finished": "2026-11-30T05:07:35+00:00"
   },
   "recall": {
    "status": "done",
-   "started": "2026-11-30T03:04:41+00:00",
-   "seconds": 3,
-   "finished": "2026-11-30T03:04:44+00:00"
+   "started": "2026-11-30T05:07:35+00:00",
+   "seconds": 14,
+   "finished": "2026-11-30T05:07:50+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T03:04:44+00:00",
-   "seconds": 0,
-   "finished": "2026-11-30T03:04:45+00:00"
+   "started": "2026-11-30T05:07:50+00:00",
+   "seconds": 1,
+   "finished": "2026-11-30T05:07:51+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-11-30T03:04:45+00:00",
-   "seconds": 17,
-   "finished": "2026-11-30T03:05:01+00:00"
+   "started": "2026-11-30T05:07:51+00:00",
+   "seconds": 15,
+   "finished": "2026-11-30T05:08:06+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T03:05:01+00:00",
-   "seconds": 81,
-   "finished": "2026-11-30T03:06:22+00:00"
+   "started": "2026-11-30T05:08:06+00:00",
+   "seconds": 65,
+   "finished": "2026-11-30T05:09:11+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-11-30T03:06:22+00:00",
+   "started": "2026-11-30T05:09:11+00:00",
    "seconds": 0,
-   "finished": "2026-11-30T03:06:22+00:00"
+   "finished": "2026-11-30T05:09:11+00:00"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 542, pass B kept 615 of 2369 harvested lines"
+   "detail": "pass A kept 4577, pass B kept 4801 of 6525 harvested lines"
   },
   "obvious coverage": {
    "stage": "recall",
    "level": "pass",
-   "detail": "31/31 obvious answers accepted; skipped: Ubuntu (its names match 2 different answers)"
+   "detail": "31/31 obvious answers accepted; skipped: Garamond (its names match 2 different answers); San Francisco (its names match 2 different answers); Roboto (its names match 2 different answers); Ubuntu (its names match 2 different answers); Courier New (its names match 2 different answers)"
   },
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "67/78 real probe answers playable (86%); 11 Inbox-only, 0 added to the Inbox; misses: Berkeley Mono, Input Mono, Old English Text, Pinyon Script, Great Vibes, Snell Roundhand, Caflisch Script, VGA, Tamsyn, Unscii, Px437 (design/recall/typeface-probe.md)"
+   "detail": "68/78 real probe answers playable (87%); 0 Inbox-only, 10 added to the Inbox; misses: Berkeley Mono, Cooper Black, Old English Text, Snell Roundhand, Caflisch Script, MS Sans Serif, VGA, Tamsyn, Unscii, Px437 (design/recall/typeface-probe.md)"
   },
   "link coverage": {
    "stage": "links",
-   "level": "pass",
-   "detail": "446/686 answers have an article (446 found now) (65%); score.py looks up the rest itself"
+   "level": "warn",
+   "detail": "460/2722 answers have an article (67 found now) (17%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
    "level": "pass",
-   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+   "detail": "20/20 sampled answers are members (100%), 20/20 with acceptable tier"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/typeface.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "1 aliases claimed by two candidates were kept on one only: MPlus (of M PLUS 1, kept by M+)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Adobe Blank; Wingdings): the owner vets them"
   }
  ],
  "plan_origin": "llm-drafted",
  "harvest": {
-  "batches": 2,
-  "lines": 2369,
-  "summary": "typeface: 2347 mined lines from 25 sources -> 2 batches in scripts/bank/mined/typeface"
+  "batches": 20,
+  "lines": 6525,
+  "summary": "typeface: 6486 mined lines from 24 sources -> 20 batches in scripts/bank/mined/typeface"
  },
  "filter": [
-  "batch-00.a: 150 kept (213 batch lines already in the bank)",
-  "batch-00.b: 213 kept (213 batch lines already in the bank)",
-  "batch-01.a: 392 kept (59 batch lines already in the bank)",
-  "batch-01.b: 402 kept (59 batch lines already in the bank)"
+  "batch-00.a: 67 kept",
+  "batch-00.b: 70 kept",
+  "batch-01.a: 300 kept",
+  "batch-01.b: 300 kept",
+  "batch-02.a: 300 kept",
+  "batch-02.b: 300 kept",
+  "batch-03.a: 300 kept",
+  "batch-03.b: 285 kept",
+  "batch-04.a: 300 kept",
+  "batch-04.b: 300 kept",
+  "batch-05.a: 248 kept",
+  "batch-05.b: 175 kept",
+  "batch-06.a: 292 kept",
+  "batch-06.b: 293 kept",
+  "batch-07.a: 159 kept",
+  "batch-07.b: 161 kept",
+  "batch-08.a: 68 kept",
+  "batch-08.b: 247 kept",
+  "batch-09.a: 258 kept",
+  "batch-09.b: 281 kept",
+  "batch-10.a: 249 kept",
+  "batch-10.b: 244 kept",
+  "batch-11.a: 68 kept",
+  "batch-11.b: 209 kept",
+  "batch-12.a: 248 kept",
+  "batch-12.b: 238 kept",
+  "batch-13.a: 252 kept",
+  "batch-13.b: 271 kept",
+  "batch-14.a: 243 kept",
+  "batch-14.b: 231 kept",
+  "batch-15.a: 280 kept",
+  "batch-15.b: 255 kept",
+  "batch-16.a: 137 kept",
+  "batch-16.b: 138 kept",
+  "batch-17.a: 197 kept",
+  "batch-17.b: 207 kept",
+  "batch-18.a: 139 kept",
+  "batch-18.b: 134 kept",
+  "batch-19.a: 472 kept",
+  "batch-19.b: 462 kept"
  ],
- "compare": "typeface: 503 agreed, 145 disputed (22%) across 2 batches",
- "escalate": "145 disputes in 4 calls -> 128 kept (21 low-confidence -> Inbox), 17 dropped",
- "samename": "216 look-alike pairs asked; 1 lines took new aliases, 1 candidates joined",
+ "compare": "typeface: 4170 agreed, 848 disputed (17%) across 20 batches",
+ "escalate": "848 disputes in 22 calls -> 821 kept (17 low-confidence -> Inbox), 27 dropped",
+ "samename": "10889 look-alike pairs asked; 0 lines took new aliases, 46 candidates joined",
  "pins": {
-  "bitflip": "3270",
-  "womm": []
+  "bitflip": "Adobe Blank",
+  "womm": [
+   "Wingdings"
+  ]
  },
- "merge": "205 tiered answers, 513 in the Inbox",
- "aliases": "1 categories: 0 entries got aliases, 1 proposals",
+ "merge": "2720 tiered answers, 9 in the Inbox",
+ "aliases": "1 categories: 33 entries got aliases, 0 proposals",
  "obvious_origin": "existing",
- "obvious": "typeface: 0 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Ubuntu (its names match 2 different answers)",
- "sources": "11 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/typeface.md)",
+ "obvious": "typeface: 20 aliases, 2 new answers, 0 promoted from the Inbox; skipped: Garamond (its names match 2 different answers); San Francisco (its names match 2 different answers); Roboto (its names match 2 different answers); Ubuntu (its names match 2 different answers); Courier New (its names match 2 different answers)",
+ "sources": "10 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/typeface.md)",
  "recall": {
-  "playable": 67,
+  "playable": 68,
   "real": 78,
-  "inbox_only": 11,
-  "added": 0,
+  "inbox_only": 0,
+  "added": 10,
   "not_members": 0,
   "report": "design/recall/typeface-probe.md"
  },
- "links": "446/686 answers have an article (446 found now)",
- "search": "typeface: 686 answers, 686 asked, 0 stale dropped",
+ "links": "460/2722 answers have an article (67 found now)",
+ "search": "typeface: 2722 answers, 426 asked, 251 stale dropped",
  "report": "bank/reports/typeface.md"
 }

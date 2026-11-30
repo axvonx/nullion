@@ -1,0 +1,279 @@
+{
+ "typeface": [
+  {
+   "name": "JetBrains Mono",
+   "aliases": [
+    "Jetbrains Mono"
+   ],
+   "judge": "npe",
+   "why": "Popular developer monospace typeface"
+  },
+  {
+   "name": "Lobster",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Well-known bold display script face"
+  },
+  {
+   "name": "Montserrat",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Widely used geometric sans family"
+  },
+  {
+   "name": "Morisawa Bizud Gothic",
+   "aliases": [
+    "BIZ UD Gothic"
+   ],
+   "judge": "heisenbug",
+   "why": "Universal Design Gothic family, Debian-listed"
+  },
+  {
+   "name": "Morisawa Bizud Mincho",
+   "aliases": [
+    "BIZ UD Mincho"
+   ],
+   "judge": "heisenbug",
+   "why": "Universal Design Mincho family, Debian-listed"
+  },
+  {
+   "name": "Source Sans 3",
+   "aliases": [],
+   "judge": "race",
+   "why": "Adobe open-source sans family, Debian-listed"
+  },
+  {
+   "name": "CNS11643 Kai",
+   "aliases": [
+    "Cns11643 Kai"
+   ],
+   "judge": "heisenbug",
+   "why": "Taiwanese Kai TrueType family, Debian-listed"
+  },
+  {
+   "name": "CNS11643 Sung",
+   "aliases": [
+    "Cns11643 Sung"
+   ],
+   "judge": "heisenbug",
+   "why": "Taiwanese Sung TrueType family, Debian-listed"
+  },
+  {
+   "name": "cwTeX Kai",
+   "aliases": [
+    "Cwtex Kai"
+   ],
+   "judge": "heisenbug",
+   "why": "cwTeX Kai TrueType family, Debian-listed"
+  },
+  {
+   "name": "cwTeX Ming",
+   "aliases": [
+    "Cwtex Ming"
+   ],
+   "judge": "heisenbug",
+   "why": "cwTeX Ming TrueType family, Debian-listed"
+  },
+  {
+   "name": "cwTeX FangSong",
+   "aliases": [
+    "Cwtex Fs"
+   ],
+   "judge": "heisenbug",
+   "why": "cwTeX FangSong TrueType family, Debian-listed"
+  },
+  {
+   "name": "DDC Uchen",
+   "aliases": [
+    "Ddc Uchen"
+   ],
+   "judge": "heisenbug",
+   "why": "Dzongkha Tibetan OpenType family, Debian-listed"
+  },
+  {
+   "name": "Droid Fallback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android fallback family, Debian-listed"
+  },
+  {
+   "name": "Eeyek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Meetei Mayek script TrueType family"
+  },
+  {
+   "name": "Lklug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sinhala Unicode family, Debian-listed"
+  },
+  {
+   "name": "Lohit",
+   "aliases": [
+    "Lohit Deva",
+    "Lohit Taml"
+   ],
+   "judge": "heisenbug",
+   "why": "Indic script family, Debian-listed"
+  },
+  {
+   "name": "Manchufont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Manchu script OpenType family"
+  },
+  {
+   "name": "MMCedar",
+   "aliases": [
+    "Mmcedar"
+   ],
+   "judge": "heisenbug",
+   "why": "Combined Motoya Cedar and M+ family"
+  },
+  {
+   "name": "Monlam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Tibetan TrueType set, may be collection"
+  },
+  {
+   "name": "Nafees",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Urdu OpenType set, may be collection"
+  },
+  {
+   "name": "Nakula",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Devanagari Unicode family, Debian-listed"
+  },
+  {
+   "name": "Roboto Fontface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Roboto-derived web family, Debian-listed"
+  },
+  {
+   "name": "Sil Andikanewbasic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SIL Andika literacy family, Debian-listed"
+  },
+  {
+   "name": "AnjaliOldLipi",
+   "aliases": [
+    "Smc Anjalioldlipi"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Chilanka",
+   "aliases": [
+    "Smc Chilanka"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Dyuthi",
+   "aliases": [
+    "Smc Dyuthi"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Gayathri",
+   "aliases": [
+    "Smc Gayathri"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Karumbi",
+   "aliases": [
+    "Smc Karumbi"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Keraleeyam",
+   "aliases": [
+    "Smc Keraleeyam"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Manjari",
+   "aliases": [
+    "Smc Manjari"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Meera",
+   "aliases": [
+    "Smc Meera"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Rachana",
+   "aliases": [
+    "Smc Rachana"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "RaghuMalayalamSans",
+   "aliases": [
+    "Smc Raghumalayalamsans"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam sans family, Debian-listed"
+  },
+  {
+   "name": "Suruma",
+   "aliases": [
+    "Smc Suruma"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Uroob",
+   "aliases": [
+    "Smc Uroob"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "TAMu",
+   "aliases": [
+    "Taml Tamu"
+   ],
+   "judge": "heisenbug",
+   "why": "Tamil non-Unicode family, Debian-listed"
+  },
+  {
+   "name": "TSCu",
+   "aliases": [
+    "Taml Tscu"
+   ],
+   "judge": "heisenbug",
+   "why": "Tamil non-Unicode family, Debian-listed"
+  }
+ ]
+}

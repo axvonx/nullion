@@ -1,0 +1,507 @@
+[
+ {
+  "name": "Noto Sans",
+  "a": null,
+  "b": {
+   "name": "Noto Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Noto Sans CJK (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Devanagari UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Devanagari UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Devanagari UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Gujarati UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Gujarati UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Gujarati UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Gurmukhi UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Gurmukhi UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Gurmukhi UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Kannada UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Kannada UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Kannada UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Khmer UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Khmer UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Khmer UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Lao Looped",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Lao Looped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Lao Looped (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Lao UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Lao UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Lao UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Malayalam UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Malayalam UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Malayalam UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Myanmar UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Myanmar UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Myanmar UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans NKo Unjoined",
+  "a": null,
+  "b": {
+   "name": "Noto Sans NKo Unjoined",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans NKo Unjoined (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Oriya UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Oriya UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Oriya UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Sinhala UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Sinhala UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Sinhala UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Syriac Eastern",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Syriac Eastern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Syriac Eastern (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Syriac Western",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Syriac Western",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Syriac Western (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Tamil UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Tamil UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tamil UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Telugu UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Telugu UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Telugu UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Thai Looped",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Thai Looped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Thai Looped (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Sans Thai UI",
+  "a": null,
+  "b": {
+   "name": "Noto Sans Thai UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Thai UI (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Noto Serif Nyiakeng Puachue Hmong",
+  "a": null,
+  "b": {
+   "name": "Noto Serif Nyiakeng Puachue Hmong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Nyiakeng Puachue Hmong (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "OFL Sorts Mill Goudy TT",
+  "a": null,
+  "b": {
+   "name": "OFL Sorts Mill Goudy TT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OFL Sorts Mill Goudy TT (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-13.txt"
+ },
+ {
+  "name": "Passion One",
+  "a": {
+   "name": "Passion One",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Passion One (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Passion One",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Passion One (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Pathway Gothic One",
+  "a": {
+   "name": "Pathway Gothic One",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pathway Gothic One (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Pathway Gothic One",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pathway Gothic One (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Patrick Hand",
+  "a": {
+   "name": "Patrick Hand",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Patrick Hand (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Patrick Hand",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Patrick Hand (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Patua One",
+  "a": {
+   "name": "Patua One",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Patua One (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Patua One",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Patua One (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Paytone One",
+  "a": {
+   "name": "Paytone One",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paytone One (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Paytone One",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Paytone One (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Peralta",
+  "a": {
+   "name": "Peralta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Peralta (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Peralta",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Peralta (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Philosopher",
+  "a": {
+   "name": "Philosopher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Philosopher (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Philosopher",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Philosopher (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Pinyon Script",
+  "a": {
+   "name": "Pinyon Script",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pinyon Script (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Pinyon Script",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pinyon Script (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Pirata One",
+  "a": {
+   "name": "Pirata One",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pirata One (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Pirata One",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pirata One (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Pixel Code",
+  "a": {
+   "name": "Pixel Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pixel Code (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Pixel Code",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pixel Code (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Play",
+  "a": {
+   "name": "Play",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Play (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Play",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Play (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Playfair",
+  "a": {
+   "name": "Playfair",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Playfair (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Playfair",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Playfair (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Playpen Sans Arabic",
+  "a": {
+   "name": "Playpen Sans Arabic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Arabic (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Playpen Sans Deva",
+  "a": {
+   "name": "Playpen Sans Deva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Deva (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Playpen Sans Hebrew",
+  "a": {
+   "name": "Playpen Sans Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Hebrew (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Playpen Sans Thai",
+  "a": {
+   "name": "Playpen Sans Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Thai (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "PlemolJP HS",
+  "a": {
+   "name": "PlemolJP HS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PlemolJP HS (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "PlemolJP NF",
+  "a": {
+   "name": "PlemolJP NF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PlemolJP NF (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Plus Jakarta Sans",
+  "a": {
+   "name": "Plus Jakarta Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Plus Jakarta Sans (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Plus Jakarta Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Plus Jakarta Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ }
+]

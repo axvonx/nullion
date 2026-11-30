@@ -6,181 +6,2400 @@ Counts only rows that also mention: font, typeface.
 
 ## typeface
 
-496 candidates; 459 with no evidence.
+2729 candidates; 2611 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| System ⚠ counts said off-by-one | 1 | 59 | 154 | 0.93 | heisenbug | judge (override) | heisenbug | — |
-| Manuale ⚠ counts said npe | 3 | 1 | 54 | 0.85 | heisenbug | judge (override) | heisenbug | — |
+| System ⚠ counts said npe | 1 | 59 | 154 | 0.87 | heisenbug | judge (override) | heisenbug | — |
 | Network ⚠ counts said npe | 0 | 65 | 149 | 0.80 | heisenbug | judge (override) | heisenbug | — |
-| Eras | 0 | 2 | 8 | 0.62 | race | judge | race | — |
-| Signal ⚠ counts said leak | 0 | 1 | 11 | 0.50 | heisenbug | judge (override) | heisenbug | — |
-| Imprint | 0 | 2 | 1 | 0.47 | race | judge | race | — |
-| Matrix | 0 | 1 | 5 | 0.43 | heisenbug | judge | heisenbug | — |
-| Sans Forgetica | 0 | 2 | 0 | 0.40 | race | judge | race | — |
-| Syntax | 2 | 0 | 6 | 0.39 | heisenbug | judge | heisenbug | — |
-| Industria | 1 | 1 | 0 | 0.38 | heisenbug | judge | heisenbug | — |
-| City | 0 | 1 | 2 | 0.36 | heisenbug | judge | heisenbug | — |
-| Terminal | 0 | 1 | 1 | 0.32 | heisenbug | judge | heisenbug | — |
-| Stencil | 0 | 1 | 1 | 0.32 | race | judge | race | — |
-| Fixed | 0 | 0 | 18 | 0.29 | race | counts | heisenbug | — |
-| Computer Modern | 0 | 1 | 0 | 0.25 | leak | judge | leak | — |
-| Hershey | 0 | 1 | 0 | 0.25 | race | judge | race | — |
-| Balloon | 0 | 1 | 0 | 0.25 | heisenbug | judge | heisenbug | — |
-| Domine | 0 | 0 | 10 | 0.24 | race | counts | race | — |
-| Century | 0 | 0 | 10 | 0.24 | race | counts | race | — |
-| OCR-A | 0 | 0 | 8 | 0.22 | race | judge | race | — |
+| Content ⚠ counts said npe | 0 | 26 | 122 | 0.78 | heisenbug | judge (override) | heisenbug | — |
+| Train ⚠ counts said npe | 0 | 13 | 215 | 0.72 | heisenbug | judge (override) | heisenbug | — |
+| Manuale | 3 | 1 | 54 | 0.55 | leak | counts | race | — |
+| Impact | 0 | 7 | 22 | 0.50 | leak | counts | leak | — |
+| Prompt | 0 | 3 | 25 | 0.43 | leak | counts | race | — |
+| Input | 0 | 1 | 70 | 0.42 | leak | counts | race | — |
+| Assistant | 0 | 2 | 19 | 0.37 | leak | counts | leak | — |
+| Share ⚠ counts said leak | 0 | 2 | 18 | 0.37 | heisenbug | judge (override) | heisenbug | — |
+| SEMI | 0 | 4 | 6 | 0.35 | heisenbug | judge | heisenbug | — |
+| Play | 0 | 1 | 27 | 0.35 | leak | counts | leak | — |
+| Inspiration ⚠ counts said leak | 0 | 1 | 21 | 0.33 | heisenbug | judge (override) | heisenbug | — |
+| Eras | 0 | 2 | 8 | 0.31 | heisenbug | judge | heisenbug | — |
+| Spectral | 0 | 5 | 2 | 0.31 | race | judge | race | — |
+| Train One | 0 | 0 | 38 | 0.29 | race | counts | heisenbug | — |
+| Strong | 0 | 0 | 35 | 0.29 | race | counts | heisenbug | — |
+| M+ | 1 | 1 | 4 | 0.28 | race | judge | race | — |
+| Signal | 0 | 1 | 11 | 0.28 | race | counts | heisenbug | — |
+| Cause | 0 | 0 | 29 | 0.27 | race | counts | heisenbug | — |
+| Syntax | 2 | 0 | 6 | 0.27 | heisenbug | judge | heisenbug | — |
+| Basic | 0 | 1 | 9 | 0.27 | heisenbug | judge | heisenbug | — |
+| Average | 0 | 0 | 21 | 0.25 | race | counts | heisenbug | — |
+| Metal | 0 | 2 | 3 | 0.24 | heisenbug | judge | heisenbug | — |
+| Unlock | 0 | 2 | 3 | 0.24 | heisenbug | judge | heisenbug | — |
+| Fixed | 0 | 0 | 18 | 0.24 | race | counts | heisenbug | — |
+| Matrix | 0 | 1 | 5 | 0.23 | heisenbug | judge | heisenbug | — |
+| Khmer | 0 | 2 | 2 | 0.22 | heisenbug | judge | heisenbug | — |
+| Ultra | 0 | 2 | 2 | 0.22 | leak | judge | leak | — |
+| Inter | 0 | 1 | 4 | 0.21 | npe | judge | npe | — |
+| Lora | 0 | 1 | 4 | 0.21 | leak | judge | leak | — |
+| Notable | 0 | 0 | 12 | 0.20 | heisenbug | counts | heisenbug | — |
+| Quando | 6 | 0 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Voces | 27 | 0 | 0 | 0.20 | heisenbug | counts | heisenbug | — |
 | Tempo | 9 | 0 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
-| Forte | 2 | 0 | 0 | 0.20 | race | judge | race | — |
-| Transport | 0 | 0 | 6 | 0.19 | race | judge | race | — |
-| Lexicon | 0 | 0 | 4 | 0.16 | race | judge | race | — |
-| Filosofia | 1 | 0 | 0 | 0.13 | heisenbug | judge | heisenbug | — |
-| Unica | 1 | 0 | 0 | 0.13 | heisenbug | judge | heisenbug | — |
-| DejaVu | 1 | 0 | 0 | 0.13 | leak | judge | leak | — |
-| Noto Sans | 1 | 0 | 0 | 0.13 | npe | judge | npe | — |
-| Droid | 0 | 0 | 2 | 0.11 | race | judge | race | — |
-| Stone | 0 | 0 | 2 | 0.11 | heisenbug | judge | heisenbug | — |
-| Alexa | 0 | 0 | 2 | 0.11 | race | judge | race | — |
-| Mistral | 0 | 0 | 2 | 0.11 | race | judge | race | — |
-| New York | 0 | 0 | 1 | 0.07 | race | judge | race | — |
-| Aster | 0 | 0 | 1 | 0.07 | heisenbug | judge | heisenbug | — |
-| Clarendon | 0 | 0 | 1 | 0.07 | heisenbug | judge | heisenbug | — |
-| Calibri | 0 | 0 | 1 | 0.07 | leak | judge | leak | — |
-| Tahoma | 0 | 0 | 1 | 0.07 | npe | judge | npe | — |
-| Venus | 0 | 0 | 1 | 0.07 | heisenbug | judge | heisenbug | — |
-| Tower | 0 | 0 | 1 | 0.07 | heisenbug | judge | heisenbug | — |
-| Alike | 0 | 0 | 1 | 0.07 | heisenbug | judge | heisenbug | — |
-| Angkor | 0 | 0 | 1 | 0.07 | heisenbug | judge | heisenbug | — |
-| Arial Unicode MS ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Baskerville ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Caslon ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Didot ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Franklin Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Gilbert ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Johnston ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Sabon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Trajan ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Cambria ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Source Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Source Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Source Han Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| IBM Plex ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Bitstream Vera ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Lucida Grande ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Lucida Sans Unicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| OCR-B ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Highway Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Rail Alphabet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ebrima ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Tiresias ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Requiem ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Trafikkalfabetet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Nokia Pure ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Sweden Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Wonton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Font Awesome ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Amaranth ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Anaheim ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Cuprum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Exo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Macondo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mansalva ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Cormorant ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Andika ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Alice ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Antic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Chivo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Archivo Black ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Cabin Condensed ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Courgette ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Gudea ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| League Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Gabarito ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| 0xProto ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Iosevka Term ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Domine | 0 | 0 | 10 | 0.19 | heisenbug | counts | race | — |
+| SUIT | 0 | 0 | 10 | 0.19 | heisenbug | counts | heisenbug | — |
+| SUITE | 0 | 0 | 10 | 0.19 | heisenbug | counts | heisenbug | — |
+| Century | 0 | 0 | 10 | 0.19 | heisenbug | counts | race | — |
+| Imprint | 0 | 2 | 1 | 0.19 | heisenbug | judge | heisenbug | — |
+| OCR-A | 0 | 0 | 8 | 0.18 | leak | judge | leak | — |
+| Comforter | 0 | 1 | 2 | 0.17 | heisenbug | judge | heisenbug | — |
+| Arial | 0 | 1 | 2 | 0.17 | off-by-one | judge | off-by-one | — |
+| City | 0 | 1 | 2 | 0.17 | heisenbug | judge | heisenbug | — |
+| Hack | 2 | 0 | 1 | 0.17 | npe | judge | npe | — |
+| Noto | 2 | 0 | 1 | 0.17 | leak | judge | leak | — |
+| Engagement | 0 | 0 | 7 | 0.17 | heisenbug | judge | heisenbug | — |
+| Satisfy | 0 | 0 | 7 | 0.17 | leak | judge | leak | — |
+| Industria | 1 | 1 | 0 | 0.16 | heisenbug | judge | heisenbug | — |
+| Transport | 0 | 0 | 6 | 0.16 | heisenbug | judge | heisenbug | — |
+| Freeman | 0 | 1 | 1 | 0.14 | heisenbug | judge | heisenbug | — |
+| Snippet | 0 | 1 | 1 | 0.14 | heisenbug | judge | heisenbug | — |
+| Stencil | 0 | 1 | 1 | 0.14 | heisenbug | judge | heisenbug | — |
+| Terminal | 0 | 1 | 1 | 0.14 | heisenbug | judge | heisenbug | — |
+| Sans forgetica | 0 | 2 | 0 | 0.13 | heisenbug | judge | heisenbug | — |
+| Asset | 0 | 0 | 4 | 0.13 | heisenbug | judge | heisenbug | — |
+| Convergence | 0 | 0 | 4 | 0.13 | heisenbug | judge | heisenbug | — |
+| Lexicon | 0 | 0 | 4 | 0.13 | heisenbug | judge | heisenbug | — |
+| Forte | 2 | 0 | 0 | 0.11 | leak | judge | leak | — |
+| Federant | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
+| Monoton | 0 | 0 | 2 | 0.09 | leak | judge | leak | — |
+| Teachers | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
+| Droid | 0 | 0 | 2 | 0.09 | race | judge | race | — |
+| Helvetica | 0 | 0 | 2 | 0.09 | off-by-one | judge | off-by-one | — |
+| Stone | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
+| Alexa | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
+| Mistral | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
+| Go | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
+| Festive | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| Italiana | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| Uchen | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| Computer Modern | 0 | 1 | 0 | 0.08 | npe | judge | npe | — |
+| Sacramento | 0 | 1 | 0 | 0.08 | leak | judge | leak | — |
+| Hershey | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| Balloon | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| Faster One | 1 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Liter | 1 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Noto Sans | 1 | 0 | 0 | 0.07 | npe | judge | npe | — |
+| Noto Sans JP | 1 | 0 | 0 | 0.07 | leak | judge | leak | — |
+| Sono | 1 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| DejaVu Sans | 1 | 0 | 0 | 0.07 | npe | judge | npe | — |
+| DejaVu Sans Mono | 1 | 0 | 0 | 0.07 | npe | judge | npe | — |
+| Sudo | 1 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Noto CJK | 1 | 0 | 0 | 0.07 | race | judge | race | — |
+| Filosofia | 1 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Unica | 1 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| Actor | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Alike | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Angkor | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Anybody | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Battambang | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Bayon | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Bokor | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Chenla | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Dangrek | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Freehand | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Geo | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Moul | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Rationale | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Redaction | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Siemreap | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Stick | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Stoke | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Stylish | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Ubuntu | 0 | 0 | 1 | 0.06 | off-by-one | judge | off-by-one | — |
+| Whisper | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Chapbook | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Charter | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| Comic Sans | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| Liberation | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| Medio | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| New York | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| Tenderness | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Times New Roman | 0 | 0 | 1 | 0.06 | off-by-one | judge | off-by-one | — |
+| Clarendon | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Aster | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Tower | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Calibri | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| Tahoma | 0 | 0 | 1 | 0.06 | off-by-one | judge | off-by-one | — |
+| Venus | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| Fraktur | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| Redacted | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| IBM 3270 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Adwaita Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Annotation Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arimo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Atkinson Hyperlegible Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Aurulent Sans Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Big Blue Terminal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bitstream Vera Sans Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Cascadia Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Code New Roman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Comic Shanns Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Commit Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Cousine ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| D2Coding ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Daddy Time Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Droid Sans Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Envy Code R ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fira Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Go Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gohu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Google Sans Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Heavy Data ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hermit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IBM Plex Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
 | Inconsolata Go ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Inconsolata LGC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Cherry Cream Soda ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Crafty Girls ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Crushed ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Nimbus Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Nimbus Mono L ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Code2000 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Inconsolata ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Intel One Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Iosevka Term ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Lekton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Liberation Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Meslo ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Monofur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monoid ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OpenDyslexic ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Overpass ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ProFont ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ProggyCleanTT ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Space Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Terminus ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Tinos ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ubuntu Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| ABeeZee ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ADLaM Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AR One Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Abel ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Abhaya Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aboreto ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Abyssinica SIL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aclonica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Adamina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Advent Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Afacad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Afacad Flux ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Agbalumo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Agdasima ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Agrave Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Agu Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aguafina Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Akatab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Akaya Kanadaka ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Akaya Telivigala ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Akronim ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Akshar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Akt ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aladin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alan Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alata ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alatsi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Albert Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Aldrich ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alef ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Alegreya ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Alegreya SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alegreya Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Alegreya Sans SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aleo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alex Brush ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Alexandria ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alfa Slab One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Alice ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alien Block ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alike Angular ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alkalami ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alkatra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Allan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Allerta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Allerta Stencil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Allison ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Allkin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Allura ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Almarai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Almendra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Almendra Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Almendra SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alumni Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alumni Sans Collegiate One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alumni Sans Inline One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alumni Sans Pinstripe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alumni Sans SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alyamama ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amarante ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amaranth ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amarna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amatic SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Amethysta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amiko ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amiri ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Amiri Quran ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amita ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anaheim ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ancizar Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ancizar Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Andada Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Andika ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Anek Bangla ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anek Devanagari ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anek Gujarati ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anek Gurmukhi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anek Kannada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anek Latin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anek Malayalam ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anek Odia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anek Tamil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anek Telugu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Annapurna SIL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anonymous Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Anta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Antic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Antic Didone ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Antic Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anton ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Anton SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Antonio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anuphan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aoboshi One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arapey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arbutus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arbutus Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Architects Daughter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Archivo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Archivo Black ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Archivo Narrow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Are You Serious ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aref Ruqaa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aref Ruqaa Ink ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arima ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arizonia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Armata ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arsenal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arsenal SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Artifika ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arvo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Arya ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Asap ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Asar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Asimovian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Asta Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Astloch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Asul ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Athiti ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Atkinson Hyperlegible ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Atkinson Hyperlegible Next ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Atma ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Atomic Age ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aubrey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Audiowide ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Autour One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Average Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Averia Gruesa Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Averia Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Averia Sans Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Averia Serif Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Azeret Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| B612 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| B612 Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BBH Bartle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BBH Bogle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BBH Hegarty ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BIZ UDGothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BIZ UDMincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BIZ UDPMincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BJCree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Babylonica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bacasime Antique ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bad Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Badeen Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bagel Fat One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bahiana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bahianita ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bai Jamjuree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bakbak One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ballet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baloo 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Baloo Bhai 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baloo Bhaina 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baloo Chettan 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baloo Da 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baloo Paaji 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baloo Tamma 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baloo Tammudu 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baloo Thambi 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Balsamiq Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Balthazar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bangers ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Barlow ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Barriecito ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Barrio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baskervville ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baskervville SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baumans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Be Vietnam Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Beau Rivage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Beiruti ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Belanosima ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Belgrano ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bellefair ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Belleza ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bellota ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bellota Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BenchNine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Benne ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bentham ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Berkshire Swash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Besley ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Betania Patmos ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Betania Patmos GDL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Betania Patmos In ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Betania Patmos In GDL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Beth Ellen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bevan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BhuTuka Expanded One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Big Shoulders ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bigelow Rules ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bigshot One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bilbo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bilbo Swash Caps ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BioRhyme ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BioRhyme Expanded ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Birthstone ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Birthstone Bounce ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Biryani ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bitcount ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bitcount Grid Double Ink ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bitcount Grid Single Ink ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bitcount Prop Double Ink ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bitcount Prop Single Ink ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bitcount Single Ink ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bitter ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Black And White Picture ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Black Han Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Black Ops One ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Blaka ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Blaka Hollow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Blaka Ink ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Blinker ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bodoni Moda ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Boldonse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bona Nova ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bonbon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bonheur Royale ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Boogaloo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Borel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bowlby One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bpmf Huninn ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bpmf Iansui ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bpmf Zihi Kai Std ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Braah One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Brawler ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bree Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Bricolage Grotesque ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Bruno Ace ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Brygada 1918 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bubblegum Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bubbler One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Buda ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Buenard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bungee ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Bungee Hairline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bungee Inline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bungee Outline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bungee Shade ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bungee Spice ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bungee Tint ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Butcherman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Butterfly Kids ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bytesized ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Caacupe One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cabin ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Cabin Condensed ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cabin Sketch ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cactus Classical Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Caesar Dressing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cagliostro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cairo ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Cairo Play ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cal Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Caladea ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Calistoga ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Calligraffitti ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cambay ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cambo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Candal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cantarell ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Cantata One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cantora One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Caprasimo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Capriola ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Caramel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Carattere ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cardo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Carlito ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Carme ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Carrois Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Carter One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Castoro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Castoro Titling ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Catamaran ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Caudex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Caveat ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Caveat Brush ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cedarville Cursive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ceviche One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chakra Petch ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Changa ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Changa One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chango ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Charis SIL ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Doulos SIL ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Gentium ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Libertinus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Linux Libertine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Junicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Charm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Charmonman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chathura ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chau Philomene One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chela One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chelsea Market ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cherish ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cherry Bomb One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cherry Cream Soda ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cherry Swash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chewy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chicle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chilanka ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chiron GoRound TC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chiron Hei HK ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chiron Sung HK ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chivo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Chivo Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Chocolate Classical Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chokokutai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chonburi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cinzel ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Cinzel Decorative ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Clarity City ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Clicker Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Climate Crisis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Coda ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Codystar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Coiny ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Combo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Comfortaa ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Comforter Brush ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Comic Neue ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Coming Soon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Comme ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Commissioner ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Concert One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Condiment ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Contrail One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cookie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Copse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Coral Pixels ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Corben ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Corinthia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cormorant ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cormorant Infant ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cormorant SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cormorant Unicase ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cormorant Upright ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cossette Texte ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cossette Titre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Courgette ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Coustard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Covered By Your Grace ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Crafty Girls ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Crete Round ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Crimson Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Crimson Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Croissant One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Crushed ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cuprum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cute Font ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cutive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cutive Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DM Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DM Serif Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DM Serif Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Dai Banna SIL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Damion ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dancing Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Danfo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Darker Grotesque ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Darumadrop One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Datatype ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| David Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Dawning of a New Day ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Days One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dekko ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dela Gothic One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Delicious Handrawn ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Delius ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Delius Swash Caps ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Delius Unicase ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Della Respira ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Denk One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Devonshire ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dhurjati ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Didact Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Diphylleia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Diplomata ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Diplomata SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Do Hyeon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dokdo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Donegal One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dongle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Doppio One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dorsa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dosis ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| DotGothic16 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Doto ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dr Sugiyama ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Duru Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DynaPuff ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dynalight ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EB Garamond ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Eagle Lake ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Eater ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Economica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Eczar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu AU VIC WA NT Arrows ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu AU VIC WA NT Dots ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu AU VIC WA NT Guides ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu AU VIC WA NT Hand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu AU VIC WA NT Pre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu NSW ACT Cursive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu NSW ACT Foundation ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu NSW ACT Hand Pre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu QLD Beginner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu QLD Hand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu SA Beginner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu SA Hand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu TAS Beginner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu VIC WA NT Beginner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu VIC WA NT Hand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edu VIC WA NT Hand Pre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| El Messiri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Electrolize ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Elms Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Elsie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Elsie Swash Caps ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Emblema One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Emilys Candy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Encode Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Englebert ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Enriqueta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ephesis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Epilogue ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Epunda Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Epunda Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Erica One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Esteban ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Estedad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Estonia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Euphoria Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ewert ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Exile ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Exo ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Exo 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Expletus Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Explora ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Faculty Glyphic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fahkwang ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Familjen Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fanwood Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Farro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Farsan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fascinate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fasthand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fauna One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Faustina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Federo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Felipa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fenix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Figtree ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Finger Paint ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Finlandica Headline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fira Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Fira Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Firjar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fjalla One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fjord One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Flamenco ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Flavors ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fleur De Leah ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Flow Block ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Flow Circular ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Flow Rounded ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Foldit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fondamento ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fontdiner Swanky ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Forum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fragment Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Francois One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Frank Ruhl Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Fraunces ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Freckle Face ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fredericka the Great ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fresca ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Frijole ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fruktur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fugaz One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fuggles ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Funnel Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Funnel Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Fustat ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fuzzy Bubbles ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Didot ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Neohellenic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ga Maamli ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gabarito ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gabriela ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gaegu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gafata ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gajraj One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Galada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Galdeano ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Galindo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gamja Flower ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gantari ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gasoek One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gayathri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Geist Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Geist Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Geist Pixel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gelasio ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gemunu Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Genos ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gentium Book Plus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Geologica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Geom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Geomini ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Georama ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Geostar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Germania One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gideon Roman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gidole ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gidugu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gilda Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Girassol ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Give You Glory ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Glass Antiqua ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Glegoo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gloock ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Glory ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gluten ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Goblin One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gochi Hand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Goldman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Golos Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Google Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Google Sans Flex ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gorditas ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gothic A1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gotu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Goudy Bookletter 1911 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gowun Batang ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gowun Dodum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Graduate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Grand Hotel ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Grandiflora One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Grandstander ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Grape Nuts ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gravitas One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Great Vibes ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Grechen Fuemen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Grenze ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Grenze Gotisch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Grey Qo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Griffy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gruppo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gudea ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gugi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gulzar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gupter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gurajada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gveret Levin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gwendolyn ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Habibi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hachi Maru Pop ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hahmlet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Halant ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hammersmith One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hanalei ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Handjet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Handlee ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hanken Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hanuman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Happy Monkey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Harmattan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Headland One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hedvig Letters Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hedvig Letters Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Heebo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Henny Penny ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Hepta Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Herr Von Muellerhoff ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hi Melody ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hibur Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hina Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hind Guntur ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Holtwood One SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Homemade Apple ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Homenaje ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Honk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Host Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hubballi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hubot Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Huninn ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hurricane ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IBM Plex Sans Arabic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Plex Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Plex Sans Devanagari ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Plex Sans Hebrew ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Plex Sans JP ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Plex Sans KR ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Plex Sans Thai ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Plex Sans Thai Looped ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IBM Plex Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IM Fell DW Pica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IM Fell English ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IM Fell French Canon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IM Fell Great Primer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Iansui ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ibarra Real Nova ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Iceberg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Iceland ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Idiqlat ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Imbue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Imperial Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Imprima ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Inclusive Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Inder ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Indie Flower ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Ingrid Darling ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Inika ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Inknut Antiqua ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Inria Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Inria Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Instrument Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Instrument Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Inter Tight ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Irish Grover ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Island Moments ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Isometra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Istok Web ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Italianno ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Itim ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jacquard 12 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jacquard 24 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jacquarda Bastarda 9 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jacques Francois ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jacques Francois Shadow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jaini ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jaini Purva ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jaldi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jaro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jersey 10 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jim Nightshade ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Joan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jockey One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jolly Lodger ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jomhuria ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jomolhari ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Josefin Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Josefin Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Jost ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Joti One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jua ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Judson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Julee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Julius Sans One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Junge ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jura ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Just Another Hand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Just Me Again Down Here ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| K2D ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kablammo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kadwa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kaisei Decol ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kaisei HarunoUmi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kaisei Opti ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kaisei Tokumin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kalam ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Kalnia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kalnia Glaze ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kameron ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kanchenjunga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kanit ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kantumruy Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kapakana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Karantina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Karla Tamil Inclined ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Karla Tamil Upright ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Karma ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Katibeh ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kaushan Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kavivanar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kavoon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kay Pho Du ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kdam Thmor Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Keania One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kedebideri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kelly Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kenia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Khand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Khula ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kings ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kirang Haerang ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kite One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kiwi Maru ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Klee One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| KoHo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kodchasan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kode Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Koh Santepheap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kolker Brush ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Konkhmer Sleokchher ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kosugi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kosugi Maru ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kotta One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Koulen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kranky ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kreon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kripa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kristi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Krona One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Krub ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kufam ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kulim Park ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kumar One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kumar One Outline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kumbh Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kurale ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LINE Seed JP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LXGW Marker Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LXGW WenKai Mono TC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LXGW WenKai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| La Belle Aurore ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Labrada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lacquer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Laila ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lakki Reddy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lalezar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lancelot ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Langar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lateef ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lato ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Lavishly Yours ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| League Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| League Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| League Spartan ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Leckerli One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ledger ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lemon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lemonada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lexend ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Libertinus Keyboard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Libertinus Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Libertinus Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Libre Barcode 128 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Libre Barcode 39 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Libre Bodoni ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Libre Caslon Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Libre Caslon Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Libre Franklin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Licorice ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Life Savers ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lilex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lilita One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lily Script One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Linden Hill ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Linefont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lisu Bosa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Literata ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Liu Jian Mao Cao ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Livvic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lobster ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Londrina Outline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Londrina Shadow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Londrina Sketch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Londrina Solid ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Long Cang ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Love Light ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Love Ya Like A Sister ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Loved by the King ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lovers Quarrel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Luckiest Guy ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Lugrasimo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lumanosimo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lunasima ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lusitana ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Lustria ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Luxurious Roman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| M PLUS 1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| M PLUS 1 Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| M PLUS 1p ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| M PLUS 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| M PLUS Code Latin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| M PLUS Rounded 1c ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| M PLUS U ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ma Shan Zheng ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Macondo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mada ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Madimi One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Magra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Maiden Orange ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Maitree ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Major Mono Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mako ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mali ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mallanna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Maname ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mandali ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Manjari ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Manrope ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Mansalva ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Manufacturing Consent ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Marcellus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Marck Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Margarine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Marhey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Markazi Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Marko One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Marmelad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Martel ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Martian Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Marvel ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Matangi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mate ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Matemasie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Maven Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| McLaren ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mea Culpa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Meddon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MedievalSharp ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Medula One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Meera Inimai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Megrim ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Meie Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Menbere ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Meow Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Merienda ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Merriweather ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Merriweather Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Metal Mania ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Metamorphous ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Metrophobic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Michroma ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Micro 5 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Milonga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Miltonian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mina ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mingzat ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Miniver ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Miranda Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Miriam Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mirza ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Miss Fajardose ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mitr ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mochiy Pop One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Modak ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Modern Antiqua ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Moderustic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mogra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mohave ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Moirai One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Molengo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Molle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Momo Signature ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Momo Trust Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Momo Trust Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mona Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Monda ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Monofett ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monomakh ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monomaniac One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monsieur La Doulaise ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Montaga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Montagu Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MonteCarlo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Montenegrin Gothic One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Montez ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Montserrat ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Moo Lah Lah ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mooli ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Moon Dance ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mountains of Christmas ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mouse Memoirs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mozilla Headline ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Mozilla Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Mr Bedfort ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mr Dafoe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mr De Haviland ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mrs Saint Delafield ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mrs Sheppards ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ms Madi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mukta ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mulish ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Murecho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MuseoModerno ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| My Soul ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mynerve ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mystery Quest ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NTR ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nabla ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Namdhinggo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nanum Brush Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nanum Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Nanum Myeongjo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nanum Pen Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Narnoor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nata Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| National Park ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Neonderthaw ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nerko One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Neucha ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Neuton ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| New Amsterdam ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| New Rocker ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| New Tegomin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| News Cycle ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Newsreader ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Niconne ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Niramit ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nixie One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nobile ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nokora ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Norican ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nosifer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nothing You Could Do ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noticia Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Color Emoji ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Noto Kufi Arabic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Music ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Naskh Arabic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Nastaliq Urdu ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Rashi Hebrew ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Adlam ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Anatolian Hieroglyphs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Arabic ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Noto Sans Armenian ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Avestan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Balinese ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Bamum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Bassa Vah ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Batak ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Bengali ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Noto Sans Bhaiksuki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Brahmi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Buginese ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Buhid ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Canadian Aboriginal ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Carian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Caucasian Albanian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Chakma ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Cham ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Cherokee ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Chorasmian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Coptic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Cuneiform ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Cypriot ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Cypro Minoan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Deseret ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Devanagari ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Noto Sans Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Duployan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Egyptian Hieroglyphs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Elbasan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Elymaic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Ethiopic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Georgian ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Glagolitic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Grantha ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Gujarati ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Gunjala Gondi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Gurmukhi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Hanifi Rohingya ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Hanunoo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Hatran ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Hebrew ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Noto Sans Imperial Aramaic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Indic Siyaq Numbers ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Inscriptional Pahlavi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Inscriptional Parthian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Javanese ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Kaithi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Kannada ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Kawi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Kayah Li ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Kharoshthi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Khmer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Khojki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Khudawadi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Lao ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Lepcha ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Limbu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Linear A ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Linear B ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Lisu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Lycian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Lydian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Mahajani ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Malayalam ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Mandaic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Manichaean ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Marchen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Masaram Gondi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Mayan Numerals ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Medefaidrin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Meetei Mayek ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Mende Kikakui ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Meroitic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Miao ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Modi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Mongolian ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Noto Sans Multani ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Myanmar ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans NKo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Nabataean ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Nag Mundari ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Nandinagari ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans New Tai Lue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Newa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Nushu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Ogham ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Ol Chiki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Old Hungarian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Old Italic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Old North Arabian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Old Permic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Old Persian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Old Sogdian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Old South Arabian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Old Turkic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Oriya ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Osage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Osmanya ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Pahawh Hmong ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Palmyrene ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Pau Cin Hau ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans PhagsPa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Phoenician ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Psalter Pahlavi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Rejang ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Runic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Samaritan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Saurashtra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Sharada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Shavian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Siddham ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans SignWriting ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Sinhala ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Sogdian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Sora Sompeng ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Soyombo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Sundanese ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Sunuwar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Syloti Nagri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Symbols ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Symbols 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Noto Serif Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nova Cut ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nova Flat ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nova Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nova Oval ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nova Round ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nova Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nova Slim ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nova Square ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Numans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nunito ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Nunito Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Nuosu SIL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Odibee Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Odor Mean Chey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Offside ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Oi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ojuju ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Old Standard ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Oldenburg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ole ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Oleo Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Oleo Script Swash Caps ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Onest ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Oooh Baby ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Open Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Oranienbaum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Orbit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Orbitron ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Oregano ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Orelega One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Orienta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Original Surfer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Oswald ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Outfit ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Over the Rainbow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Overlock ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Overlock SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Overpass Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ovo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Oxanium ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Oxygen ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Oxygen Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PT Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PT Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| PT Sans Caption ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PT Sans Narrow ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PT Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| PT Serif Caption ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pacifico ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Padauk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Padyakke Expanded One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Palanquin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Palanquin Dark ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Palette Mosaic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pangolin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Paprika ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Parastoo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Parisienne ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Parkinsans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Passero One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Passion One ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Passions Conflict ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pathway Extreme ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Pathway Gothic One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Patrick Hand ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Patrick Hand SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Pattaya ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Patua One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Pavanam ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Paytone One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Peddana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Peralta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Permanent Marker ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Petemoss ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Petit Formal Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Petrona ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Phetsarath ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Philosopher ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Phudu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Piazzolla ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Piedra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pinyon Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Pirata One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Pixelify Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Plaster ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Platypi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Playball ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Playfair ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Playfair Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Playfair Display SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Playpen Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Playwrite AR ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite AT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite AU NSW ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite AU QLD ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite AU SA ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite AU TAS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite AU VIC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite BE VLG ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite BE WAL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite BR ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite CA ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite CL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite CO ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite CU ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite CZ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite DE Grund ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite DE LA ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite DE SAS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite DE VA ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite DK Loopet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite DK Uloopet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite ES ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite ES Deco ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite FR Moderne ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite FR Trad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite GB J ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite GB S ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite HR ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite HR Lijeva ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite HU ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite ID ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite IE ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite IN ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite IS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite IT Moderna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite IT Trad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite MX ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite NG Modern ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite NL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite NO ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite NZ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite NZ Basic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite PE ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite PL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite PT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite RO ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite SK ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite TZ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite US Modern ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite US Trad ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite VN ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Playwrite ZA ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pliant ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Plus Jakarta Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Pochaevsk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Podkova ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Poetsen One ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Poiret One ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Poller One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Poltawski Nowy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Poly ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pompiere ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ponnala ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ponomar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pontano Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Poor Story ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Poppins ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Port Lligat Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Port Lligat Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Potta One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Pragati Narrow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Praise ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Prata ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Preahvihear ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Press Start 2P ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Pridi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Princess Sofia ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Prociono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Prosto One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Protest Guerrilla ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Protest Revolution ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Protest Riot ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Protest Strike ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Proza Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Public Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Puppies Play ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Puritan ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Purple Purse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Qahiri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Quantico ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Quattrocento ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Quattrocento Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Questrial ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Quicksand ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Quintessential ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Qwigley ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Qwitcher Grypen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| REM ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Racing Sans One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Radio Canada ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Radio Canada Big ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Radley ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rajdhani ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rakkas ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Raleway ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Raleway Dots ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ramabhadra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ramaraja ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rambla ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rammetto One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rampart One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ramsina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ranchers ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rancho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ranga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rasa ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ravi Prakash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Readex Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Recursive ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Red Hat Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Red Hat Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Red Rose ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Redacted Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Reddit Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Reddit Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Reddit Sans Condensed ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Redressed ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Reem Kufi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Reem Kufi Fun ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Reem Kufi Ink ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Reggae One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rethink Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Revalia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rhodium Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ribeye ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ribeye Marrow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Righteous ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Risque ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Road Rage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Roboto ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Roboto Condensed ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Roboto Flex ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Roboto Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Roboto Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rochester ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rock 3D ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| RocknRoll One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rokkitt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Romanesco ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ropa Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rosario ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rosarivo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rouge Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rowdies ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rozha One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik 80s Fade ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Beastly ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Broken Fax ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Bubbles ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Burned ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Dirt ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Distressed ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Doodle Shadow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Doodle Triangles ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Gemstones ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Glitch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Iso ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Lines ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Maps ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Marker Hatch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Maze ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Microbe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Mono One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rubik Moonrocks ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Pixels ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Puddles ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Scribble ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Spray Paint ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Storm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Vinyl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik Wet Paint ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ruda ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rufina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ruge Boogie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ruluko ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rum Raisin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ruslan Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Russo One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ruthie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ruwudu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rye ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SN Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| STIX Two Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SUSE ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sahitya ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sail ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Saira ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Saira Stencil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Salsa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sanchez ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sancreek ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sankofa Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sansation ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sansita ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sarabun ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sarala ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sarina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sarpanch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sassy Frass ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Savate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sawarabi Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sawarabi Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Scada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Scheherazade New ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Arno ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Cartier ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Clearview ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Esseltub ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Miller ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| News Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Neutraface ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| New Gulim ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Bell Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Bell Centennial ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Schibsted Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Schoolbell ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Science Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Scope One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Scoutie Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Seaweed Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Secular One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sedan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sedgwick Ave ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sekuya ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Send Flowers ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sevillana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Seymour One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shadows Into Light Two ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Shafarik ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shalimar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shantell Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shanti ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Share Tech ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Shippori Antique ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shippori Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shizuru ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shojumaru ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Short Stack ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sigmar ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Signika ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Signika Negative ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Silkscreen ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Simonetta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Single Day ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sintony ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sirin Stencil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sirivennela ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Six Caps ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Skranji ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Slabo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Slackey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Slackside One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Smokum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Smooch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Smooch Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Smythe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Snowburst One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sofadi One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sofia ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sofia Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Solitreo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Solway ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sometype Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Song Myung ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sonsie One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sora ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sorts Mill Goudy ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sour Gummy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Source Code Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Source Sans 3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Space Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Special Elite ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Special Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Spicy Rice ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Spinnaker ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Spirax ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Splash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Spline Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Spline Sans Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Squada One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Square Peg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sree Krushnadevaraya ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sriracha ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Srisakdi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Staatliches ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stack Sans Headline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stalemate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stalinist One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stardos Stencil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stint Ultra Condensed ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Story Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Strait ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Strichpunkt Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Style Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sue Ellen Francisco ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Suez One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sulphur Point ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sumana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sunflower ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sunshiney ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Supermercado One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sura ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Suranna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Suravaram ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Suwannaphum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Swanky and Moo Moo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Syncopate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Syne ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Syne Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TASA Explorer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TASA Orbiter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tac One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tagesschrift ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tai Heritage Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tajawal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tangerine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tapestry ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Taprom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tauri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Teko ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Tektur ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tenali Ramakrishna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tenor Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Text Me One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Texturina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Thasadith ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| The Girl Next Door ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| The Nautigal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tienne ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TikTok Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tillana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tilt Neon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tilt Prism ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tilt Warp ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Timmana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tiny5 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tiro Bangla ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tiro Devanagari Hindi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tiro Gurmukhi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tiro Kannada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tiro Tamil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tiro Telugu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tirra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Titan One ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Titillium Web ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Tomorrow ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Tourney ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Trade Winds ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Triodion ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Trirong ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Trispace ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Trocchi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Trochut ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Truculenta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Trykker ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tsukimi Rounded ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tuffy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tulpen One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Turret Road ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Twinkle Star ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Unbounded ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Uncial Antiqua ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Underdog ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Unica One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| UnifrakturCook ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| UnifrakturMaguntia ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Unkempt ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Unna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| UoqMunThenKhung ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Updock ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Urbanist ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| VT323 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Valley Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vampiro One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Varela Round ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Varta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vast Shadow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vazirmatn ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Vend Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vesper Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Viaoda Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vibes ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vibur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Victor Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Vidaloka ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Viga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vina Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Volkhov ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Vollkorn ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Voltaire ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vujahday Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WDXL Lubrifont JP N ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Waiting for the Sunrise ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wallpoet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Walter Turncoat ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Warnes ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Water Brush ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Waterfall ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wavefont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wellfleet ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Wendy One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WindSong ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Winky Rough ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Winky Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wire One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wittgenstein ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wix Madefor Display ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Wix Madefor Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Workbench ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Xanh Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Xmind ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yaldevi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yanone Kaffeesatz ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yantramanav ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yarndings 12 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yarndings 20 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yatra One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yellowtail ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Yeon Sung ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yeseva One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yesteryear ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Yomogi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Young Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yrsa ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ysabeau ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yuji Boku ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yuji Hentaigana Akari ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yuji Hentaigana Akebono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yuji Mai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yuji Syuku ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yusei Magic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yuyu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ZCOOL KuaiLe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ZCOOL QingKe HuangYou ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ZCOOL XiaoWei ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zain ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zalando Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Zen Antique ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zen Dots ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Zen Kaku Gothic Antique ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zen Kaku Gothic New ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zen Kurenaido ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zen Loop ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zen Maru Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zen Old Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zen Tokyo Zoo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zeyada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zhi Mang Xing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zilla Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| 0xProto ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 42dot Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Abril Fatface ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Ac437 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Acme ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Adobe Blank | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Agave ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Anka/Coder ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Andale Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Arial Black ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Ark Pixel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Batang ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bebas Neue ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Annie Use Your Telescope ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aboriginal Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amstelvar Alpha ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Adwaita ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Blackout ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bonum Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Brass Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bravura ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Briem Hand ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BukyVede ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CamingoCode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chenyuluoyan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ChiaYiCityFont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chomsky ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ChunkFive ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cochineal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Code2002 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Coelacanth ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Comic Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Comic Relief ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Conakry ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Constructium ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cooper Hewitt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Courier New ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Courier Prime ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Courier Prime Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Courier Prime Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cozette ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cubic 11 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DINish ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DM Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| David CLM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Decovar Alpha ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Delugia Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Departure Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dhyana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Digital Numbers ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Digohweli Old DO ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dotum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DotumChe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Doulos ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Dream Han Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EBH ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ET Book ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edlo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Edwin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Elice Digital Baeum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ElstobD ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Escumasia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Everson Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ezra SIL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FORM UDPGothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fairfax ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fandol ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fantasque Sans Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Faune ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FiraGO ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Firge ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Foundry Sterling ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Fredoka ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| FreeMonoTengwar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GD-HighwayGothicJA ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GNU Unifont ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Gandhi Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gen Jyuu Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gen Shin Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GenKiGothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GenRyuMin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GenSenRounded ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GenWanMin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GenYoGothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GenYoMin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Georgia ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Ghana Chocolate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gilbert ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gmarket Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Greybeard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| goorm Sans Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gulim ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| GulimChe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gungsuh ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GungsuhChe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HAN NOM A ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HackGen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HanaMin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hannari ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Harano Aji ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HarmonyOS Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hasklig ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hermeneus One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hundar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hyppolit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| I.Ming ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IBM Plex Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| JetBrains Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| JuliaMono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Junicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kawkab Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Karla ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kikai Chokoku JIS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Latin Modern ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Last Resort ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ligature Symbols ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Libre Baskerville ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Linux Libertine ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Linux Biolinum ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Lohit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Limelight ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Luciole ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Luculent ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Luxurious Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Madhuban ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Makinas 4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mamelon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Maple Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Masinahikan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Melete ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mengshen Pinyin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Merge One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mervale Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Metropolis ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Miama ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MiaoUnicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Selawik ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MigMix 1M ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MigMix 1P ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MigMix 2M ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MigMix 2P ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Migu 1C ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Migu 1M ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Migu 1P ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Migu 2M ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Miracode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Miriam Mono CLM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monaspace ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Monocraft ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monoisome ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mononoki ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Moralerspace ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mukti Narrow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Museo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Myanmar Sans Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Myna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Myrica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nacelle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NanumSquare ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nebula Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nevermind ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| New Computer Modern ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nico Moji ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nikukyu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nimbus Sans L ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nordwand Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NEXON Bazzi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NEXON Football Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NEXON Kart Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NEXON Lv.1 Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NEXON Lv.2 Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NEXON Maplestory ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NATS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Mono CJK ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Syriac ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Tagalog ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Tagbanwa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Tai Le ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Tai Tham ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Tai Viet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Takri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Tamil ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Tamil Supplement ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Tangsa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Telugu ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Thaana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Thai ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Sans Tifinagh ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Tirhuta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Ugaritic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Vai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Vithkuqi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Wancho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Warang Citi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Yi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Sans Zanabazar Square ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Ahom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Armenian ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Balinese ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Bengali ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif CJK ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Devanagari ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Dives Akuru ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Dogra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Ethiopic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Georgian ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Grantha ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Gujarati ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Gurmukhi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Hebrew ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Hentaigana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Kannada ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Khitan Small Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Khmer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Khojki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Lao ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Makasar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Malayalam ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Myanmar ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif NP Hmong ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Old Uyghur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Oriya ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Ottoman Siyaq ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Sinhala ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Tamil ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Tangut ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Telugu ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Thai ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Tibetan ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Noto Serif Todhri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Toto ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Vithkuqi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Serif Yezidi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Traditional Nushu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Noto Znamenny Musical Notation ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OPPO Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Open Sans Hebrew ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Open Sans Hebrew Condensed ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Optician Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ostrich Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Otomanopee One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Overused Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PT Astra Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PT Astra Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PT Root UI ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Pagella Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Paper Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Paperlogy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pennstander ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Photonico Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pigmo 00 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pigmo 01 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Plangothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PlemolJP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PopRumCute ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Porter Sans Block ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pretendard ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ProFontX ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pushster ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pyeojin Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Red Hat ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Red Hat Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Reenie Beanie ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Ricty Diminished ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rock Salt ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Ronde ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Routed Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubik ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Rubik One ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| STIX ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Saira Stencil One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| San Francisco Compact ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Sarasa Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Satoshi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Schola Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Scientifica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Server Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Share Tech Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Shrikhand ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Sitara ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Smiley Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sniglet ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Souliyo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Source Han Code JP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Source Han Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Source Han Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Source Serif 4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Spleen ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| TT2020 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TakaoEx ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tamzen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Taviraj ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TeX Gyre Adventor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TeX Gyre Bonum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TeX Gyre Chorus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TeX Gyre Cursor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TeX Gyre Heros ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TeX Gyre Pagella ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TeX Gyre Schola ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TeX Gyre Termes ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Telex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tengwar Formal CSUR ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tengwar Telcontar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Termes Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Thabit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tharlon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tiejili SC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Times Newer Roman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Togalite ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Trebuchet MS ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Twilio Sans Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Twitter Color Emoji ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Typographer Woodcut Initials One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| UDEV Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ubuntu Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Ubuntu Sans Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Varela ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Verdana ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| WAPTIA ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Webdings ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| WenJin Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Xiaolai Font ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yinmar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zed Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Zed Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Zhudou Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zhuque Fangsong ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zpix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zx Gamut ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| eldur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| goorm Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| iA Writer ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| psudoFont Liga Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| sketchybar-app-font ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xkcd ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Accanthis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baskervald ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Berenis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gillius ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ikarius ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Irianis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Libris ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mekanus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Oldania ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Romande ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Solothurn ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Switzera ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tribun ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Universalis ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Verana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aenigma ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aksharyogini ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Alee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aoyagi Kouzan T ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aoyagi Soseki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Apropal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AR PL KaitiM Big5 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AR PL Mingti2L Big5 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AR PL SungtiL GB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AR PL KaitiM GB ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arundina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Atarismall ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Averia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Averia Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BabelStone Han ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BabelStone Modern ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baekmuk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bajaderka ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Beteckna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Blankenburg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BPG Georgian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Breip ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Campania ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Century Catalogue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Clear Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Compagnon ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Creep ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Culmus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dejima Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DKG Handwriting ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DSEG ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ecolier Court ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Elstob ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Engadget ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Essays 1743 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Eurofurence ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| F500 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fantasma ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fantasque Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Femkeklaver ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ferrite Core ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FreeFont ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gargi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Artemisia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Baskerville ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Bodoni Classic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Complutum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Didot Classic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Gazis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Olga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Porson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Solomos ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GFS Theokritos ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Glasstty ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GNU Typewriter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gotico Antiqua ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Goudy Bookletter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gubbi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hanazono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Havana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Horai Umefont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hosny Amiri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Humor Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IPA Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IPA Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IPAex Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IPAex Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IPAmj Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Isabella ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Johnsmith Induni ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Joscelyn ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Junction ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| KACST One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kalapi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Karmilla ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| KhmerOS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kiloji ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Klaudia Berenika ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Komatuna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Konatu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kouzan Mouhitsu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Le Murmure ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| League Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Levien Museum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Levien Typo Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lexi Gulim ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lexi Saebom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Liberation Sans Narrow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Linex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Millimetre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Misaki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mona ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monapo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Motoya L Cedar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Motoya L Maruberi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MPH 2B Damase ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nanum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nanum Eco ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Navilu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OCR-B ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Asana Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Euterpe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Okolaks ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Open DIN ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| OpenSymbol ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Oradano Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Osifont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ottilie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pagul ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Proggy ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Radisnoir ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Reggae ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rit Sundar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Roboto Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Rufscript ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sahadeva ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sahel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sambhota Tsugring ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sambhota Yigchung ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Samyak Deva ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Samyak Gujr ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Samyak Mlym ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Samyak Orya ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Samyak Taml ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sarai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Schraubenkiste ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Seto ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Abyssinica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Annapurna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Awami Nastaliq ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Ezra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Galatia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Gentium ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sil Gentium Basic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Gentiumplus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Mondulkiri ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Nuosusil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Scheherazade ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sil Shimenkan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Sophia Nubian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Tagmukay ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Taiheritagepro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Zaghawa Beria ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Solide Mirage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Staypuft ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Summersby ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Symbola ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tagbanwa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Takao Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Takao Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Teluguvijayam ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Garuda ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Kinnari ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Laksaman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Loma ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Norasi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Purisa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Sawasdee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Typewriter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Typist ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Typo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Umpush ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tlwg Waree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tibetan Machine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tiresias ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tomsontalks ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Triod Postnaja ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ubuntu Title ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ukij Uyghur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Unikurdweb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Uniol ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vlgothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Woowa Bm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wqy Microhei ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Wqy Zenhei ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yozfont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Yrsa Rasa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Adobe Jenson ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Alphabetum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Antykwa Półtawskiego ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Arial Unicode MS ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Arno ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aurora ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Austria ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Baskerville ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Bell Centennial ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bell Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Benton Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Bookerly ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Bitstream Cyberbit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bodoni ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Bookerly ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Breeze Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Brusseline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bulmer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cambria ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Cartier ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Chalipa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Clearview ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Code2000 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DIN 1451 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Dubai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| E-Ukraine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EasyReading ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ebrima ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Esseltub ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FE-Schrift ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FF Meta ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| FS Me ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Font Awesome ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Franklin Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Freestyle Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Futura ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Futuracha Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Garamond ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Gorton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Guardian Egyptian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Highway Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hoefler Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Plex ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ITC Anna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ITC Avant Garde ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Ilica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Johnston ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Kiran ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Kochi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LLM Lettering ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lithos ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lucida Grande ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Lucida Sans Unicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
 | Mandatory ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Michelangelus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Nyala ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Miller ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Minion ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| NPS Rawlinson Roadway ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NR Brunel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Neutraface ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| New Gulim ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| News Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Nimbus Mono L ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nimbus Roman No. 9 L ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nimbus Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nokia Pure ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nyala ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PT Fonts ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Parisine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PragmataPro ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Product Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Rail Alphabet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Requiem ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Reqā' ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Retina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SNV ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SST ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sabon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Segoe ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Simplified Arabic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Solare ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stempel Schneidler ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stroudley ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Surveyor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sweden Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Toronto Subway ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Trafikkalfabetet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Tratex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Tuladha Jejeg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| VAG Rounded ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| WenQuanYi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ubuntu Titling ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ugly Gerry ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Utopia ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| VAG Rounded ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vercetti ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Walbaum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wonton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| XITS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Yale ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Zilla Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Walbaum ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Adobe Jenson ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Austria ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Alphabetum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Aurora ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bulmer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Dubai ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| EasyReading ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Futuracha Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Guardian Egyptian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ITC Anna ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| ITC Avant Garde ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Hoefler Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Alexandria ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Algerian ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
 | Allegro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| American Typewriter ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| American Typewriter ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
 | Artcraft ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Athelas ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Athelas ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Athens ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Auriol ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bell ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Bernhard Modern ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bitstream Charter ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Bookman ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Caledonia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Calisto MT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Caslon Antique ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Catull ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Centaur ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Cheltenham ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Centaur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cheltenham ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Cholla Slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Clearface ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Cloister ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Cochin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cochin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Concrete Roman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Constantia ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Copperplate Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Courier ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
 | Dante ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Deepdene ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Egyptienne ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
@@ -192,58 +2411,45 @@ Counts only rows that also mention: font, typeface.
 | Fairfield ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Footlight ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Fournier MT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Friz Quadrata ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Galliard ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Galliard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Golden Type ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Goudy Old Style ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Granjon ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Goudy Old Style ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Granjon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Hess Old Style ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Hightower Text ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ITC Benguiat ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Iowan Old Style ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Janson ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Janson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Joanna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jomolhari ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Kennerley Old Style ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Koch-Antiqua ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Korinna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Literaturnaya ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Minion ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Monticello ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Mrs Eaves ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Méridien ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| NPS Rawlinson Roadway ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Nilland ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Nimbus Roman No. 9 L ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Perpetua ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Perpetua ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Plantin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rockwell ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
 | Romain du Roi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Scotch Roman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Serifa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Skeleton Antique ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Solus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Source Han Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Stempel Schneidler ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Trinité ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Triplex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Trump Mediaeval ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Utopia ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Veronese ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Warnock ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bembo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Agency FB ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Akzidenz-Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Andalé Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Andalé Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Monticello ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Archer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Andalé Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Antique Olive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Aptos ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Aptos ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
 | Architype Albers ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Architype Bayer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Architype Renner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Architype Schwitters ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Architype Van Doesburg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Architype van der Leck ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Avenir ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Bank Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Bauhaus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Bernhard Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
@@ -251,362 +2457,336 @@ Counts only rows that also mention: font, typeface.
 | Bliss ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Braggadocio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Brandon Grotesque ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Britannic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Candara ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Caractères ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Candara ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Carter Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Caslon Egyptian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Century Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Charcoal ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Charcoal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Charlotte Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Chicago ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Chicago ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
 | Compacta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Coolvetica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Corbel ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| DIN 1451 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Corbel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Dyslexie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| E-Ukraine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Eagle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Ecofont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Eagle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Erbar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Espy Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Euphemia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Eurocrat ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Eurostile ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Everson Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| FE-Schrift ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | FF DIN ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | FF Dax ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | FF Kievit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FF Meta ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| FF Scala Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| FS Me ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Fira ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| FF Scala Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Folio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Frutiger ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Gautami ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Geneva ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Gautami ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Geneva ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Gill Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
 | Gotham ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Goudy Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Goudy Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Granby ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Graphik ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Graphik ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Gridnik ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Haettenschweiler ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
 | Handel Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Hobo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | HyperFont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | ITC Kahana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Interstate ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Interstate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Kabel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Klavika ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Letter Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Lithos ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Lucida ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Klavika ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Letter Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lucida ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
 | Luxi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Lydian ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Malgun Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Lydian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Malgun Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Manoptica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Meiryo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Meiryo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Menlo ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
 | Metro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Microgramma ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Microsoft Sans Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Microsoft YaHei ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Microsoft Sans Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Microsoft YaHei ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monaco ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
 | Monotype Grotesque ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Montserrat ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Motorway ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Myriad ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| NR Brunel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| National Trust ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Myriad ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
 | Neo Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Neuzeit S ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Nirmala UI ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Neuzeit S ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nirmala UI ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Nobel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Nordstern ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Normal-Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Optima ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Panno ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Parisine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Passata ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Permanent Headline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Podium Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| PragmataPro ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Prestige Elite ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Prison Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Radiant ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Red Circle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Rotis ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| SNV ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SST ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Rotis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Seravek ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Skia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Semplicità ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Seravek ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Skia ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Spartan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Stereofidelic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Stroudley ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Tasse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Template Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Tern ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Thesis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Toronto Subway ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Trade Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Trebuchet MS ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
 | Twentieth Century ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | URW Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ubuntu Titling ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Umbra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Univers ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Vercetti Regular ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Verdana ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
-| Whitney ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Fixedsys ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Fodor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| New Alphabet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| AMS Euler ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Whitney ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Andreas ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Andy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ashley Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Choco Cooky ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Coronet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cézanne ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dom Casual ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FIG Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ITC Kristen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ITC Zapf Chancery ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kaufmann ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kuenstler Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ondine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| POP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Poetica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sarir Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vaybertaytsh ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wiesbaden Swing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zapfino ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| AMS Euler ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Ad Lib ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Albertus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Albertus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Amelia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Andreas ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Arnold Böcklin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Astur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Banco ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Brush Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Choc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Choco Cooky ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Civilité ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Cooper Black ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Coronet ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Curlz ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Cézanne ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Belwe Roman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Civilité ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Dead History ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Delphian ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Dom Casual ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Exocet ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| FIG Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Fette Fraktur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Fletcher ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Freestyle Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Gabriola ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Exocet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Gabriola ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Gravura ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Grecs du roi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Harlow ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| ITC Kristen ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| ITC Zapf Chancery ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Jokerman ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Kaufmann ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Kuenstler Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Harlow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jim Crow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Lo-Type ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Neuland ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Ondine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Peignot ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Poetica ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Sarir Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Neuland ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Papyrus ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Peignot ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Solidaryca ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ugly Gerry ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Vaybertaytsh ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Wiesbaden Swing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Westminster ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Willow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Windsor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Zapfino ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Zapf Dingbats ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Windsor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Bastard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Breitkopf Fraktur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fette Fraktur ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fletcher ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Schwabacher ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Tannenberg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Wallau ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Westminster ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Compatil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Diotima ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Generis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Memphis ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Beton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Archer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Karnak ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Souvenir ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 | Slate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Simplified Arabic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Traditional Arabic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Malabar ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Sylfaen ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Microsoft JhengHei ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| MS Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Gruppo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Martel ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Cairo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Glegoo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Hanalei ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| iA Writer Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| FreeFont ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Antykwa Półtawskiego ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Asana-Math ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bitstream Cyberbit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Gorton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ISO 2033 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Liberation Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| XITS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Zawgyi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| ABeeZee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Abel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Abhaya Libre ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Aboreto ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Adamina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Advent Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Agbalumo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Almendra ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Antonio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Arbutus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Arsenal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ASAP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Baloo 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Barlow Condensed ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Big Shoulders ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Black Ops One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Calistoga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Caprasimo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Caveat Brush ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Chakra Petch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Cinzel Decorative ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Delius ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Dosis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Doto ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Dynalight ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Eater ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Economica ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Electrolize ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Epilogue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Faculty Glyphic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Fjalla One ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Gluten ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Graduate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Handlee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Hennypenny ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Indie Flower ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Italianno ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jua ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Kumbh Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Lemonada ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| McLaren ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Megrim ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Merienda ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Metamorphous ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Milonga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Miniver ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bungee Shade ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Annotation Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| iA Writer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Belwe ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| ITC Officina ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Universal Typeface Experiment ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Souvenir ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Traditional Arabic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Apple Symbols ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fodor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| New Alphabet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Prestige Elite ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 | Marlett ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Apple Symbols ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| PT Fonts ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MS Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sylfaen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Wingdings | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| Chandas ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Cormorant Garamond ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Creepster ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Gloria Hallelujah ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Knewave ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Work Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Adinatha Tamil Brahmi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| African Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| African Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ahuramzda ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aileron ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aksara Bali Galang ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Albertella ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Andagii ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Andron Scriptor Web ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Anonymice Powerline ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Antinoou ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Aporetic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Average Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Azonix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BIZTER ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BLOKK Neue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| BatangChe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bhavuka ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bungee Color ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Consolas ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Creepster Caps ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Geist Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Infini ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Inria ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ioskeley Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Iranian Sans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Iranian Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jaapokki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jeju Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jeju Hallasan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jeju Myeongjo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Jetendard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Juisee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kaiso ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Khyay ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kimberella ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ko Pub Batang ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kokoro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kreative Square ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LXGW Bright ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LXGW Neo ZhiSong ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LXGW NeoXiHei ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LXGW SimXiHei ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LXGW SimZhiSong ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Langdon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LanguageGeek Aboriginal Sans Serif ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Leland ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lexica Ultralegible ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Libron ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Liga Comic Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Literation Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Meltho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| N-Gage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sorts Mill Goudy TT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PalemonasMUFI ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Pixel Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SF Mono ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Amiga ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Atarist ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| TW-Kai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TW-Sung ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CNS11643 Kai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CNS11643 Sung ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| cwTeX Kai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| cwTeX Ming ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| cwTeX FangSong ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Droid Fallback ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Eeyek ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Lklug ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Manchufont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MMCedar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monlam ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nafees ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nakula ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sil Andikanewbasic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AnjaliOldLipi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dyuthi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Karumbi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Keraleeyam ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Meera ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rachana ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| RaghuMalayalamSans ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Suruma ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Uroob ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TAMu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TSCu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Topaz Unicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Umeplus ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Umeplus Cl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PakType ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Caslon ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Didot ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| National Trust ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Trajan ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| University of California Old Style ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WenQuanYi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Zawgyi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Bembo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bookman ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Catull ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Constantia ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Copperplate Gothic ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Friz Quadrata ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ITC Benguiat ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Palatino ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
 | Taigi Unicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Broadway ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Jim Crow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Andy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ashley Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| POP ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Etaoin shrdlu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Beton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Karnak ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Memphis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Agency FB ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Akzidenz-Grotesk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Avenir ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Britannic ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Eurostile ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Optima ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Univers ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Brush Script ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Broadway ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Curlz ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Zapf Dingbats ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Jokerman ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Malabar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ITC Officina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fixedsys ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Hobo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Microsoft JhengHei ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kochi Mincho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Adobe Jenson Pro ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Bell ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Universal Typeface Experiment ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Network (counts said npe, now heisenbug), Manuale (counts said npe, now heisenbug), System (counts said off-by-one, now heisenbug), Signal (counts said leak, now heisenbug)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Content (counts said npe, now heisenbug), Inspiration (counts said leak, now heisenbug), Share (counts said leak, now heisenbug), Train (counts said npe, now heisenbug), Network (counts said npe, now heisenbug), System (counts said npe, now heisenbug)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: 3270, abril fatface, aclonica, adwaita mono, agave, alegreya, alegreya sans, alfa slab one, amatic sc, amiri, anonymous pro, anton, apple color emoji, archivo, arial, arimo, arvo, atkinson hyperlegible, atkinson hyperlegible mono, audiowide, aurulent sans mono, azeret mono, bangers, barlow, batang, bebas neue, big blue terminal, bitter, bodoni, bodoni moda, boogaloo, bungee, cabin, caladea, calligraffitti, cantarell, cardo, carlito, cascadia code, caveat, chewy, chivo mono, cinzel, code new roman, comfortaa, comic neue, comic sans, comic shanns mono, coming soon, commit mono, consolas, cormorant garamond, courier new, courier prime, cousine, creepster, crimson pro, cutive mono, d2coding, daddy time mono, dancing script, dejavu sans, dejavu sans mono, departure mono, dm mono, dm sans, dm serif display, dotum, droid sans mono, eb garamond, envy code r, exo 2, fantasque sans mono, fira code, fira mono, fira sans, fontdiner swanky, fragment mono, fraktur, frank ruhl libre, fraunces, fredoka, futura, geist, geist mono, gelasio, gentium plus, georgia, gfs didot, gill sans, go mono, gohu, google sans, google sans code, gothic a1, gulim, hack, hanken grotesk, hanuman, hasklig, heavy data, heebo, helvetica, hermit, hind, homemade apple, ibarra real nova, ibm plex mono, ibm plex sans, ibm plex serif, impact, inconsolata, instrument sans, instrument serif, intel one mono, inter, inter tight, iosevka, irish grover, jetbrains mono, josefin sans, jost, just another hand, kalam, kanit, karla, kode mono, kosugi, kosugi maru, kranky, lato, ledger, lekton, lemon, lexend, liberation mono, libre baskerville, libre franklin, lilex, literata, lobster, lora, luckiest guy, lusitana, m plus, maiden orange, manrope, marcellus, martian mono, menlo, merriweather, meslo, metal, michroma, monaco, monaspace, monofur, monoid, mononoki, montez, mountains of christmas, open dyslexic, open sans, overpass, palatino, papyrus, permanent marker, profont, proggyclean, rancho, recursive, redressed, roboto, roboto mono, roboto slab, rochester, rock salt, rockwell, san francisco, satisfy, schoolbell, segoe ui, share tech mono, slackey, smokum, source code pro, space mono, special elite, sunshiney, symbol, syncopate, terminus, times new roman, tinos, ubuntu, ubuntu mono, ubuntu sans, ultra, unkempt, victor mono, walter turncoat, webdings, wingdings, yellowtail, zed mono
+In the bank file but not scored: none
 
-## typeface
-_Name a font or typeface_
-
-Works on my machine:
-- [ ] other: 
-
-Bit Flip:
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 34 |
-| harvest | done | 11 |
-| filter | done | 91 |
-| compare | done | 0 |
-| escalate | done | 116 |
-| merge | done | 11 |
-| aliases | done | 25 |
-| recall | failed | 4 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
-
-## typeface
-_Name a font or typeface_
-
-Works on my machine:
-- [ ] other: 
-
-Bit Flip:
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 34 |
-| harvest | done | 11 |
-| filter | done | 91 |
-| compare | done | 0 |
-| escalate | done | 116 |
-| merge | done | 11 |
-| aliases | done | 25 |
-| recall | failed | 3 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
 
 ## Precision sample
 
-20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-30 03:06 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-30 05:09 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/typeface.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- 1 aliases claimed by two candidates were kept on one only: MPlus (of M PLUS 1, kept by M+)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Adobe Blank; Wingdings): the owner vets them
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
-| filter kept | PASS | pass A kept 542, pass B kept 615 of 2369 harvested lines |
-| obvious coverage | PASS | 31/31 obvious answers accepted; skipped: Ubuntu (its names match 2 different answers) |
-| head recall | PASS | 67/78 real probe answers playable (86%); 11 Inbox-only, 0 added to the Inbox; misses: Berkeley Mono, Input Mono, Old English Text, Pinyon Script, Great Vibes, Snell Roundhand, Caflisch Script, VGA, Tamsyn, Unscii, Px437 (design/recall/typeface-probe.md) |
-| link coverage | PASS | 446/686 answers have an article (446 found now) (65%); score.py looks up the rest itself |
-| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
-| answer count | PASS | 686 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| filter kept | PASS | pass A kept 4577, pass B kept 4801 of 6525 harvested lines |
+| obvious coverage | PASS | 31/31 obvious answers accepted; skipped: Garamond (its names match 2 different answers); San Francisco (its names match 2 different answers); Roboto (its names match 2 different answers); Ubuntu (its names match 2 different answers); Courier New (its names match 2 different answers) |
+| head recall | PASS | 68/78 real probe answers playable (87%); 0 Inbox-only, 10 added to the Inbox; misses: Berkeley Mono, Cooper Black, Old English Text, Snell Roundhand, Caflisch Script, MS Sans Serif, VGA, Tamsyn, Unscii, Px437 (design/recall/typeface-probe.md) |
+| link coverage | WARN | 460/2722 answers have an article (67 found now) (17%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
+| answer count | PASS | 2722 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 10 | 10 |
-| Works on my machine | 0 | 0 |
-| Null pointer exception | 33 | 33 |
-| Memory leak | 35 | 35 |
-| Race condition | 267 | 267 |
-| Heisenbug | 340 | 340 |
+| Off-by-one | 17 | 17 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 74 | 74 |
+| Memory leak | 139 | 139 |
+| Race condition | 432 | 432 |
+| Heisenbug | 2058 | 2058 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 32.
+Inbox (never accepted in play): 19.
 
-Source gaps (report only, adopting a source is the owner's call): 11 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/typeface.md).
+Source gaps (report only, adopting a source is the owner's call): 10 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/typeface.md).
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -617,9 +2797,177 @@ Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose
 _Name a font or typeface_
 
 Works on my machine:
+- [ ] Proggy Clean
+- [ ] Terminus
+- [ ] Iosevka
+- [ ] ProFont
+- [ ] Are You Serious
+- [ ] Annie Use Your Telescope
+- [ ] Anonymous Pro
+- [ ] Atkinson Hyperlegible
+- [ ] Cantarell
+- [ ] Diplomata
+- [ ] Glass Antiqua
+- [ ] Cormorant Unicase
+- [ ] Fira Code
+- [ ] Cinzel
+- [ ] Cascadia Code
+- [ ] Inconsolata
+- [ ] JetBrains Mono
+- [ ] Libre Baskerville
+- [ ] Lobster
+- [ ] Indie Flower
+- [ ] Monoton
+- [ ] Nosifer
+- [ ] MedievalSharp
+- [ ] Noto Sans Cuneiform
+- [ ] Nothing You Could Do
+- [ ] Noto Sans Runic
+- [ ] Orbitron
+- [ ] Press Start 2P
+- [ ] Pacifico
+- [ ] Permanent Marker
+- [ ] Silkscreen
+- [ ] Special Elite
+- [ ] Redacted
+- [ ] VT323
+- [ ] Victor Mono
+- [ ] Wittgenstein
+- [ ] Andale Mono
+- [ ] Bitstream Vera Sans Mono
+- [ ] Computer Modern
+- [ ] Comic Neue
+- [ ] Departure Mono
+- [ ] Cutive Mono
+- [ ] Hack
+- [ ] Gentium
+- [ ] Everson Mono
+- [ ] Last Resort
+- [ ] Ligature Symbols
+- [ ] Libertinus Serif
+- [ ] Linux Libertine
+- [ ] Manufacturing Consent
+- [ ] Luckiest Guy
+- [ ] Nixie One
+- [ ] Mononoki
+- [ ] Ostrich Sans
+- [ ] Over the Rainbow
+- [ ] Original Surfer
+- [ ] OpenDyslexic
+- [ ] Rock Salt
+- [ ] Playfair Display
+- [ ] Roboto Mono
+- [ ] Times Newer Roman
+- [ ] Webdings
+- [ ] xkcd
+- [ ] OCR-B
+- [ ] OCR-A
+- [ ] Atarist
+- [ ] Glasstty
+- [ ] Unifont
+- [ ] Proggy
+- [ ] Fraktur
+- [ ] Zapfino
+- [ ] Sabon
+- [ ] Wingdings
+- [ ] Papyrus
 - [ ] other: 
 
 Bit Flip:
+- [ ] IBM 3270
+- [ ] Big Blue Terminal
+- [ ] Gohu
+- [ ] Daddy Time Mono
+- [ ] Heavy Data
+- [ ] Abyssinica SIL
+- [ ] Annapurna SIL
+- [ ] Betania Patmos GDL
+- [ ] Caladea
+- [ ] Alkatra
+- [ ] Coral Pixels
+- [ ] DotGothic16
+- [ ] Dokdo
+- [ ] Diplomata
+- [ ] Fondamento
+- [ ] Gideon Roman
+- [ ] IM Fell English
+- [ ] Jacquarda Bastarda 9
+- [ ] Libre Barcode 39
+- [ ] Luxurious Roman
+- [ ] Herr Von Muellerhoff
+- [ ] Goudy Bookletter 1911
+- [ ] Micro 5
+- [ ] Mouse Memoirs
+- [ ] Nothing You Could Do
+- [ ] Micro 5 Charted
+- [ ] Major Mono Display
+- [ ] Nixie One
+- [ ] Noto Traditional Nushu
+- [ ] Odor Mean Chey
+- [ ] Ponomar
+- [ ] Passions Conflict
+- [ ] Palette Mosaic
+- [ ] Rum Raisin
+- [ ] Swanky and Moo Moo
+- [ ] Sixtyfour Convergence
+- [ ] Sonsie One
+- [ ] Yarndings 20
+- [ ] Yuji Hentaigana Akebono
+- [ ] Trochut
+- [ ] Walter Turncoat
+- [ ] Yarndings 12
+- [ ] Vast Shadow
+- [ ] Adobe Blank
+- [ ] Ac437
+- [ ] Aboriginal Serif
+- [ ] Cozette
+- [ ] Digohweli Old DO
+- [ ] Chokokutai
+- [ ] Bytesized
+- [ ] Digital Numbers
+- [ ] GNU Unifont
+- [ ] Envy Code R
+- [ ] FreeMonoTengwar
+- [ ] Ezra SIL
+- [ ] Junicode
+- [ ] Kikai Chokoku JIS
+- [ ] Kaisei HarunoUmi
+- [ ] Last Resort
+- [ ] Lexica Ultralegible
+- [ ] Mozilla Headline
+- [ ] Miltonian Tattoo
+- [ ] Mountains of Christmas
+- [ ] Mr Dafoe
+- [ ] Nebula Sans
+- [ ] Nacelle
+- [ ] Nuosu SIL
+- [ ] Otomanopee One
+- [ ] Oranienbaum
+- [ ] ProggyCleanTT
+- [ ] Pigmo 00
+- [ ] Redacted Script
+- [ ] Ricty Diminished
+- [ ] Tengwar Telcontar
+- [ ] Spleen
+- [ ] Tamzen
+- [ ] Sorts Mill Goudy
+- [ ] Typographer Woodcut Initials One
+- [ ] sketchybar-app-font
+- [ ] Zx Gamut
+- [ ] DSEG
+- [ ] Atarist
+- [ ] Atarismall
+- [ ] Creep
+- [ ] Schraubenkiste
+- [ ] Sixtyfour
+- [ ] Tomsontalks
+- [ ] Topaz Unicode
+- [ ] Vaybertaytsh
+- [ ] Wiesbaden Swing
+- [ ] Dead History
+- [ ] Etaoin shrdlu
+- [ ] Sans forgetica
+- [ ] Chicago
 - [ ] other: 
 
 ```
@@ -629,14 +2977,14 @@ Bit Flip:
 | stage | status | seconds |
 |---|---|---|
 | plan | done | 34 |
-| harvest | done | 11 |
-| filter | done | 91 |
+| harvest | done | 2 |
+| filter | done | 554 |
 | compare | done | 0 |
-| escalate | done | 116 |
-| merge | done | 11 |
-| aliases | done | 25 |
-| recall | done | 3 |
-| links | done | 0 |
-| precision | done | 17 |
-| search | done | 81 |
+| escalate | done | 508 |
+| merge | done | 143 |
+| aliases | done | 160 |
+| recall | done | 14 |
+| links | done | 1 |
+| precision | done | 15 |
+| search | done | 65 |
 | report | running |  |

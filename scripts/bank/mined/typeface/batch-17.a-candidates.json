@@ -1,0 +1,1220 @@
+{
+ "typeface": [
+  {
+   "name": "3270",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3270 (monospaced font based on IBM 3270 terminals) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Accanthis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Accanthis (Accanthis font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Baskervald",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Baskervald (Baskervald font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Berenis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Berenis (Berenis font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Gillius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Gillius (Gillius font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Ikarius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Ikarius (Ikarius font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Irianis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Irianis (Irianis font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Libris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Libris (Libris font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Mekanus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Mekanus (Mekanus font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Oldania",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Oldania (Oldania font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Romande",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Romande (Romande font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Solothurn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Solothurn (Solothurn font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Switzera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Switzera (Switzera font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Tribun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Tribun (Tribun font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Universalis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Universalis (Universalis font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Verana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adf Verana (Verana font of the Arkandis Digital Foundry) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Source Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Aenigma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aenigma (465 free TrueType fonts by Brian Kent) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Agave",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Agave (monospaces programming font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Aksharyogini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Alee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alee (free Hangul TrueType fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Allerta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Allerta (Signage font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Amiga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amiga (vector font similar to ROM font of Amiga Workbench) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Anonymous Pro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Anonymous Pro (fixed width font designed for coders) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Aoyagi Kouzan T",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aoyagi Kouzan T (Brush-style Japanese font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Aoyagi Soseki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aoyagi Soseki (Brush-style Japanese font, Aoyagi-Soseki) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Apropal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apropal (Sans-serif font for decorative signs, one of the Warsaw Types) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "AR PL KaitiM Big5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arphic Bkai00mp (\"AR PL KaitiM Big5\" Chinese TrueType font by Arphic Technology) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "AR PL Mingti2L Big5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arphic Bsmi00lp (\"AR PL Mingti2L Big5\" Chinese TrueType font by Arphic Technology) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "AR PL SungtiL GB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arphic Gbsn00lp (\"AR PL SungtiL GB\" Chinese TrueType font by Arphic Technology) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "AR PL KaitiM GB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arphic Gkai00mp (\"AR PL KaitiM GB\" Chinese TrueType font by Arphic Technology) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Arundina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arundina (Thai DejaVu-compatible fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Atarismall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atarismall (Very small 4 x 8 font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Atarist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atarist (Atari ST monochrome system font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Atkinson Hyperlegible",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Atkinson Hyperlegible (Font focused on legibility and readability (OTF)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Averia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Averia Gwf (Avería GWF font family) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Averia Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Averia Sans Gwf (Avería Sans GWF font family) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Averia Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Averia Serif Gwf (Avería Serif GWF font family) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "B612",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "B612 (legible font designed to be used on aircraft cockpit screens) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "BabelStone Han",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Babelstone Han (BabelStone Fonts for Han) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "BabelStone Modern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Babelstone Modern (BabelStone latin modern font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Baekmuk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baekmuk (Baekmuk series Korean fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Bajaderka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bajaderka (Warsaw's sign painters styled font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Bebas Neue",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bebas Neue (Flat, rounded style font designed by Ryoichi Tsunekawa) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Beteckna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beteckna (geometric Futura-like sans-serif TrueType font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Blankenburg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blankenburg (Modern blackletter font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "BPG Georgian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bpg Georgian (BPG Georgian fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Breip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Breip (informal handwriting font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Cabin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cabin (humanist sans serif font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Cabin Sketch",
+   "aliases": [
+    "Cabinsketch"
+   ],
+   "judge": "race",
+   "evidence": "Cabinsketch (playful sister of the Cabin font family) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Campania",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Campania (font for Roman numeral analysis (music theory)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Cantarell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cantarell (sans serif font family designed for on-screen readability) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Cardo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cardo (font for scholarly use in classical and medieval languages) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Cascadia Code",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cascadia Code (monospaced font designed to enhance appearance of Windows Terminal) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Century Catalogue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Century Catalogue (century-style font revival) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Cherrybomb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cherrybomb (Bubbly title font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Chomsky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chomsky (New York Times masthead, reimagined as a full font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Clear Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clear Sans (sharp on-screen sans-serif font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Computer Modern",
+   "aliases": [
+    "Cmu"
+   ],
+   "judge": "leak",
+   "evidence": "Cmu (sets the computer modern unicode fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "TW-Kai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cns11643 Kai (Chinese TrueType font, TW-Kai) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "TW-Sung",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cns11643 Sung (Chinese TrueType font, TW-Sung) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Comfortaa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Comfortaa (stylish, modern true type font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Comic Neue",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Comic Neue (less horrible remake of Comic Sans) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Compagnon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Compagnon (typeface family composed of five distinctive styles) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Courier Prime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Courier Prime (redesign of the Courier font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Creep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Caladea",
+   "aliases": [
+    "Crosextra Caladea"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Crosextra Caladea (Serif font metric-compatible with the Cambria font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Carlito",
+   "aliases": [
+    "Crosextra Carlito"
+   ],
+   "judge": "race",
+   "evidence": "Crosextra Carlito (Sans-serif font metric-compatible with Calibri font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Culmus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Culmus (OpenType and TrueType Hebrew fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Dancing Script",
+   "aliases": [
+    "Dancingscript"
+   ],
+   "judge": "race",
+   "evidence": "Dancingscript (lively casual script with bouncing letters and size changes) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "DejaVu",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Arundina (Thai DejaVu-compatible fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Dejima Mincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dejima Mincho (antique-looking Japanese TrueType Mincho font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "DKG Handwriting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dkg Handwriting (font that imitates Daniel Kahn Gillmor's handwriting) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Dosis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dosis (very simple, rounded, sans serif font family) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "DotGothic16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dotgothic16 (TrueType font based on the old 16x16 Gothic bitmap) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Droid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Droid Fallback (handheld device font with extensive style and language support (fallback)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "DSEG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dseg (Original 7-segment and 14-segment fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "EB Garamond",
+   "aliases": [
+    "Ebgaramond"
+   ],
+   "judge": "npe",
+   "evidence": "Ebgaramond (EB Garamond OpenType fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Ecolier Court",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ecolier Court (cursive roman font with small descenders) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Elstob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elstob (font for medievalists) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Engadget",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Engadget (Modern font from John Stracke) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Essays 1743",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Essays1743 (Essays 1743 TrueType font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Eurofurence",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eurofurence (family of geometric rounded sans serif fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Conakry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evertype Conakry (smart Graphite font for N'Ko) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "F500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F500 (Wipeout 3 Font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Fantasma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fantasma (font with a bit roundly-shaped and spiky/edgy-ended letters) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Fantasque Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fantasque Sans (monospaced font variant for programmers) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Fanwood",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fanwood (font similar to the Fairfield font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Femkeklaver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Femkeklaver (simple handwriting font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Ferrite Core",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ferrite Core (geometric shaped font lending it a futurist look) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Fira Code",
+   "aliases": [
+    "Firacode"
+   ],
+   "judge": "npe",
+   "evidence": "Firacode (Monospaced font with programming ligatures) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Font Awesome",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Font Awesome (iconic font designed for use with Twitter Bootstrap) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "FreeFont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Freefont Otf (Freefont Serif, Sans and Mono OpenType fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Gamaliel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gamaliel (black letter face) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Gargi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gargi (OpenType Devanagari font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Gemunu Libre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gemunu Libre (new interpretation to FM Gamunu font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Artemisia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Artemisia (Greek font (Times Greek-like)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Baskerville",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Baskerville (ancient Greek font revival) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Bodoni Classic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Bodoni Classic (smart greek typeface revival) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Complutum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Complutum (ancient Greek font revival from the University of Alcalá, Spain) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Didot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Didot (greek font family (Didot revival)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Didot Classic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Didot Classic (greek font family (Classic Didot revival)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Gazis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Gazis (ancient Greek font (Byzantine cursive hand style)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Neohellenic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Neohellenic (modern Greek font family with matching Latin) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Olga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Olga (ancient Greek oblique font revival (companion to GFS Didot)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Porson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Porson (Greek font (Porson revival)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Solomos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Solomos (ancient Greek oblique font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GFS Theokritos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gfs Theokritos (decorative Greek font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Glasstty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Glasstty (VT220 terminal font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "GNU Typewriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Go (high-quality WGL4 TrueType fonts for Go project) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Gotico Antiqua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gotico Antiqua (15th century types between gothic and roman) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Goudy Bookletter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Gubbi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gubbi (Gubbi free font for Kannada script) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hack (Typeface designed for source code) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Hanazono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hanazono (Japanese TrueType mincho font by KAGE system and FontForge) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Havana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Havana (Old communism style script font from Poland) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Hermit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hermit (Monospace Hermit Font for programming) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Horai Umefont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Horai Umefont (Japanese TrueType font, Ume-font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Hosny Amiri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hosny Amiri (Arabic Naskh style typographically oriented font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Hosny Thabit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hosny Thabit (fixed width OpenType Arabic fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Humor Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Humor Sans (Font that looks like handwritten text) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Inconsolata",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Inconsolata (monospace font for pretty code listings and for the terminal) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Inter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Inter (Inter font family) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "IPA Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ipafont Gothic (Japanese OpenType font set, IPA Gothic and IPA P Gothic Fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "IPA Mincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ipafont Mincho (Japanese OpenType font set, IPA Mincho and IPA P Mincho Fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "IPAex Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ipaexfont Gothic (Japanese OpenType font, IPAex Gothic Font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "IPAex Mincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ipaexfont Mincho (Japanese OpenType font, IPAex Mincho Font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "IPAmj Mincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ipamj Mincho (Japanese OpenType font, IPAmj Mincho Font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Isabella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Isabella (Isabella free TrueType font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "JetBrains Mono",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Jetbrains Mono (free and open-source typeface for developers) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Johnsmith Induni",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Johnsmith Induni (OTF fonts with exhaustive set of Roman characters) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Joscelyn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joscelyn (authentic secretary hand font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Junction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Junction (humanist sans-serif typeface) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Junicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Junicode (Unicode font for medievalists (Latin, IPA and Runic)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Jura",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jura (typewrite like sans-serif font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "KACST One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kacst One (TrueType font designed for Arabic language) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Kalapi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kalapi (Kalapi Gujarati Unicode font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Karla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Karla (Grotesque Sans Serif Latin typeface) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Karmilla",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karmilla (Grotesque Sans Serif Latin typeface, extended) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Kaushan Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "KhmerOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Khmeros (KhmerOS Unicode fonts for the Khmer language of Cambodia) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Kiloji",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kiloji (Japanese Truetype font like longhand made by \"kilo\") (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Klaudia Berenika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Klaudia Berenika (font family based on Celtic inscriptions) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Klee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Klee (script font handwritten by pencil or pen) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Kode Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kode Mono (Developer mono typeface) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Komatuna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Komatuna (modified Konatu and M+ fonts, Komatuna) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Konatu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Komatuna (modified Konatu and M+ fonts, Komatuna) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Kouzan Mouhitsu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kouzan Mouhitsu (Brush-style Japanese font, Kouzan-Mouhitsu) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Kristi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kristi (casual cursive script typeface with a \"felt-tip pen\" feel) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Lato",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lato (sans-serif typeface family font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Le Murmure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Le Murmure (titling font with many variated glyphs) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "League Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "League Mono (monospace typeface inspired by other mono fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "League Spartan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "League Spartan (Bold, modern, geometric sans-serif font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Leckerli One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leckerli One (fat display typeface with a handwritten feeling) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Lemonada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lemonada (modern Arabic and Latin typeface family) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Levien Museum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Levien Museum (metal Centaur fonts revival family) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Levien Typo Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Lexi Gulim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lexi Gulim (Lexi Gulim Korean font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Lexi Saebom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lexi Saebom (Lexi Saebom Korean font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Liberation Sans",
+   "aliases": [
+    "Liberation"
+   ],
+   "judge": "leak",
+   "evidence": "Liberation (fonts with the same metrics as Times, Arial and Courier) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Liberation Sans Narrow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liberation Sans Narrow (Sans-serif Narrow fonts to replace commonly used Arial Narrow) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Lindenhill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lindenhill (Regular and italic serif font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Linex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linex (Fonts suitable for education and institutional use) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Linux Libertine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Linuxlibertine (Linux Libertine family of fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Latin Modern",
+   "aliases": [
+    "Lmodern"
+   ],
+   "judge": "race",
+   "evidence": "Babelstone Modern (BabelStone latin modern font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Lobster",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lobster (bold condensed script with many ligatures and alternates) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Lobster Two",
+   "aliases": [
+    "Lobstertwo"
+   ],
+   "judge": "race",
+   "evidence": "Lobstertwo (updated and improved family version of the Lobster font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "LXGW WenKai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lxgw Wenkai (Chinese font \"LXGW WenKai\"(also known as \"xia wu wen kai\", \"xwwk\")) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Manrope",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Manrope (modern geometric sans-serif) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Meera Inimai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meera Inimai (free font for Tamil script) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Migmix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Migmix (High quality Japanese font based on M+ fonts and IPA fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Millimetre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Millimetre (geometric, constructed sans serif font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Misaki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Misaki (Japanese Gothic and Mincho font from \"Misaki\" bitmap font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Mona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mona (Japanese TrueType font for 2ch ASCII art) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Monapo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monapo (Japanese TrueType font, Monapo) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Monofur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monofur (terminal font with rounded shapes) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Monoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monoid (open source coding font with bitmap-like sharpness (normal tracking)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Mononoki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mononoki (font for programming and code review) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Montserrat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Montserrat (Font inspired by old urban posters and signs) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "BIZ UD Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "BIZ UD Mincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Motoya L Cedar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mmcedar (MMCedar - combined Motoya L Cedar and M+fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Motoya L Maruberi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motoya L Maruberi (Japanese Truetype font, Motoya L Maruberi) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "MPH 2B Damase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mph 2b Damase (font with character ranges from Unicode 4.1) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "M+",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arphic Bkai00mp (\"AR PL KaitiM Big5\" Chinese TrueType font by Arphic Technology) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Nanum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nanum (Nanum Korean fonts) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Nanum Eco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nanum Eco (Nanum Eco Korean font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "National Park",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "National Park (Typeface designed to mimic the US National Park service signs) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "D2Coding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Naver D2coding (D2Coding fixed-width Korean font) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Navilu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Navilu (Handwriting font for Kannada) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Noto Color Emoji",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Noto Color Emoji (color emoji font from Google) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Noto CJK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Cjk (\"No Tofu\" font families with large Unicode coverage (CJK regular and bold)) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Noto Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Mono (\"No Tofu\" monospaced font family with large Unicode coverage) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "OCR-A",
+   "aliases": [
+    "Ocr A"
+   ],
+   "judge": "leak",
+   "evidence": "Ocr A (ANSI font readable by the computers of the 1960s) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "OCR-B",
+   "aliases": [
+    "Ocr B"
+   ],
+   "judge": "leak",
+   "evidence": "Ocr B (machine-readable typeface as used in passports) (Debian fonts-* packages (family names))"
+  },
+  {
+   "name": "Asana Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oflb Asana Math (extended smart Unicode Math font) (Debian fonts-* packages (family names))"
+  }
+ ],
+ "womm_candidates": [
+  "Computer Modern",
+  "OCR-B",
+  "Comic Neue"
+ ],
+ "bitflip_candidates": [
+  "DSEG",
+  "Atarist",
+  "DotGothic16"
+ ]
+}

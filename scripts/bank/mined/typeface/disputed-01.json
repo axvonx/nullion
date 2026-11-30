@@ -1,478 +1,502 @@
 [
  {
-  "name": "Lithos",
-  "a": null,
-  "b": {
-   "name": "Lithos",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Lithos (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Minion",
-  "a": null,
-  "b": {
-   "name": "Minion",
-   "aliases": [
-    "Minion (typeface)"
-   ],
-   "judge": "race",
-   "evidence": "Minion (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Nimbus Roman No. 9 L",
-  "a": null,
-  "b": {
-   "name": "Nimbus Roman No. 9 L",
+  "name": "IBM Plex Mono",
+  "a": {
+   "name": "IBM Plex Mono",
    "aliases": [],
    "judge": "race",
-   "evidence": "Nimbus Roman No. 9 L (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "IBM Plex Mono (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Noto Sans",
-  "a": null,
   "b": {
-   "name": "Noto Sans",
-   "aliases": [
-    "Noto fonts"
-   ],
-   "judge": "race",
-   "evidence": "Noto fonts (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Overpass",
-  "a": null,
-  "b": {
-   "name": "Overpass",
-   "aliases": [
-    "Overpass (typeface)"
-   ],
-   "judge": "race",
-   "evidence": "Overpass (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Parisine",
-  "a": null,
-  "b": {
-   "name": "Parisine",
+   "name": "IBM Plex Mono",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Parisine (Wikipedia Category:Typefaces (article titles))"
+   "judge": "npe",
+   "evidence": "IBM Plex Mono (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "batch": "batch-03.txt"
  },
  {
-  "name": "PragmataPro",
-  "a": null,
-  "b": {
-   "name": "PragmataPro",
+  "name": "IBM Plex Sans",
+  "a": {
+   "name": "IBM Plex Sans",
    "aliases": [],
    "judge": "race",
-   "evidence": "PragmataPro (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "IBM Plex Sans (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": {
+   "name": "IBM Plex Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IBM Plex Sans (Google Fonts (family names))"
+  },
+  "batch": "batch-03.txt"
  },
  {
-  "name": "Simplified Arabic",
-  "a": null,
-  "b": {
-   "name": "Simplified Arabic",
+  "name": "IM Fell DW Pica SC",
+  "a": {
+   "name": "IM Fell DW Pica SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IM Fell DW Pica SC (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "IM Fell Double Pica SC",
+  "a": {
+   "name": "IM Fell Double Pica SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IM Fell Double Pica SC (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "IM Fell English SC",
+  "a": {
+   "name": "IM Fell English SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IM Fell English SC (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "IM Fell French Canon SC",
+  "a": {
+   "name": "IM Fell French Canon SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IM Fell French Canon SC (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "IM Fell Great Primer SC",
+  "a": {
+   "name": "IM Fell Great Primer SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IM Fell Great Primer SC (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Inconsolata",
+  "a": {
+   "name": "Inconsolata",
    "aliases": [],
    "judge": "race",
-   "evidence": "Simplified Arabic (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "Inconsolata (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": {
+   "name": "Inconsolata",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Inconsolata (Google Fonts (family names))"
+  },
+  "batch": "batch-03.txt"
  },
  {
-  "name": "Source Han Serif",
-  "a": null,
-  "b": {
-   "name": "Source Han Serif",
+  "name": "Jacquard 12 Charted",
+  "a": {
+   "name": "Jacquard 12 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jacquard 12 Charted (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Jacquard 24 Charted",
+  "a": {
+   "name": "Jacquard 24 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jacquard 24 Charted (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Jacquarda Bastarda 9 Charted",
+  "a": {
+   "name": "Jacquarda Bastarda 9 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jacquarda Bastarda 9 Charted (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Jersey 10 Charted",
+  "a": {
+   "name": "Jersey 10 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jersey 10 Charted (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Jersey 15 Charted",
+  "a": {
+   "name": "Jersey 15 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jersey 15 Charted (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Jersey 20 Charted",
+  "a": {
+   "name": "Jersey 20 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jersey 20 Charted (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Jersey 25 Charted",
+  "a": {
+   "name": "Jersey 25 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jersey 25 Charted (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "JetBrains Mono",
+  "a": {
+   "name": "JetBrains Mono",
    "aliases": [],
    "judge": "race",
-   "evidence": "Source Han Serif (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "JetBrains Mono (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Stempel Schneidler",
-  "a": null,
   "b": {
-   "name": "Stempel Schneidler",
+   "name": "JetBrains Mono",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Stempel Schneidler (Wikipedia Category:Typefaces (article titles))"
+   "judge": "npe",
+   "evidence": "JetBrains Mono (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "batch": "batch-03.txt"
  },
  {
-  "name": "Stroudley",
-  "a": null,
-  "b": {
-   "name": "Stroudley",
-   "aliases": [
-    "Stroudley (typeface)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Stroudley (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Toronto Subway",
-  "a": null,
-  "b": {
-   "name": "Toronto Subway",
-   "aliases": [
-    "Toronto Subway (typeface)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Toronto Subway (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Ubuntu Titling",
-  "a": null,
-  "b": {
-   "name": "Ubuntu Titling",
+  "name": "Karla",
+  "a": {
+   "name": "Karla",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Ubuntu Titling (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Ugly Gerry",
-  "a": null,
-  "b": {
-   "name": "Ugly Gerry",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Ugly Gerry (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Utopia",
-  "a": null,
-  "b": {
-   "name": "Utopia",
-   "aliases": [
-    "Utopia (typeface)"
-   ],
    "judge": "race",
-   "evidence": "Utopia (typeface) (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "Karla (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": {
+   "name": "Karla",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Karla (Google Fonts (family names))"
+  },
+  "batch": "batch-03.txt"
  },
  {
-  "name": "XITS",
-  "a": null,
+  "name": "Knewave",
+  "a": {
+   "name": "Knewave",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Knewave (Google Fonts (family names))"
+  },
   "b": {
-   "name": "XITS",
-   "aliases": [
-    "XITS font project"
-   ],
+   "name": "Knewave",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "XITS font project (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "Knewave (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "batch": "batch-03.txt"
  },
  {
-  "name": "Zawgyi",
-  "a": null,
-  "b": {
-   "name": "Zawgyi",
-   "aliases": [
-    "Zawgyi font"
-   ],
+  "name": "Libre Barcode 128 Text",
+  "a": {
+   "name": "Libre Barcode 128 Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Libre Barcode 128 Text (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Libre Barcode 39 Extended Text",
+  "a": {
+   "name": "Libre Barcode 39 Extended Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Libre Barcode 39 Extended Text (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Libre Barcode 39 Text",
+  "a": {
+   "name": "Libre Barcode 39 Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Libre Barcode 39 Text (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Libre Baskerville",
+  "a": {
+   "name": "Libre Baskerville",
+   "aliases": [],
    "judge": "race",
-   "evidence": "Zawgyi font (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "Libre Baskerville (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": {
+   "name": "Libre Baskerville",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Libre Baskerville (Google Fonts (family names))"
+  },
+  "batch": "batch-03.txt"
  },
  {
-  "name": "ABeeZee",
-  "a": null,
-  "b": {
-   "name": "ABeeZee",
-   "aliases": [
-    "abeezee"
-   ],
-   "judge": "heisenbug",
-   "evidence": "abeezee (google/fonts/ofl (dir names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Abel",
-  "a": null,
-  "b": {
-   "name": "Abel",
+  "name": "Limelight",
+  "a": {
+   "name": "Limelight",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "abel (google/fonts/ofl (dir names))"
+   "evidence": "Limelight (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": {
+   "name": "Limelight",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Limelight (Google Fonts (family names))"
+  },
+  "batch": "batch-03.txt"
  },
  {
-  "name": "Abhaya Libre",
-  "a": null,
-  "b": {
-   "name": "Abhaya Libre",
-   "aliases": [
-    "abhayalibre"
-   ],
-   "judge": "heisenbug",
-   "evidence": "abhayalibre (google/fonts/ofl (dir names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Aboreto",
-  "a": null,
-  "b": {
-   "name": "Aboreto",
+  "name": "Lobster Two",
+  "a": {
+   "name": "Lobster Two",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "aboreto (google/fonts/ofl (dir names))"
+   "evidence": "Lobster Two (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": {
+   "name": "Lobster Two",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lobster Two (Google Fonts (family names))"
+  },
+  "batch": "batch-03.txt"
  },
  {
-  "name": "Adamina",
-  "a": null,
+  "name": "Lora",
+  "a": {
+   "name": "Lora",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lora (Google Fonts (family names))"
+  },
   "b": {
-   "name": "Adamina",
+   "name": "Lora",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lora (Google Fonts (family names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Luxurious Script",
+  "a": {
+   "name": "Luxurious Script",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Luxurious Script (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Luxurious Script",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "adamina (google/fonts/ofl (dir names))"
+   "evidence": "Luxurious Script (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "batch": "batch-04.txt"
  },
  {
-  "name": "Advent Pro",
-  "a": null,
-  "b": {
-   "name": "Advent Pro",
-   "aliases": [
-    "adventpro"
-   ],
-   "judge": "heisenbug",
-   "evidence": "adventpro (google/fonts/ofl (dir names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Agbalumo",
-  "a": null,
-  "b": {
-   "name": "Agbalumo",
+  "name": "Noto Emoji",
+  "a": {
+   "name": "Noto Emoji",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "agbalumo (google/fonts/ofl (dir names))"
+   "evidence": "Noto Emoji (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": {
+   "name": "Noto Emoji",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Noto Emoji (Google Fonts (family names))"
+  },
+  "batch": "batch-04.txt"
  },
  {
-  "name": "Alike",
-  "a": null,
-  "b": {
-   "name": "Alike",
+  "name": "Noto Sans Syriac",
+  "a": {
+   "name": "Noto Sans Syriac",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Syriac (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Sans Syriac Eastern",
+  "a": {
+   "name": "Noto Sans Syriac Eastern",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "alike (google/fonts/ofl (dir names))"
+   "evidence": "Noto Sans Syriac Eastern (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Almendra",
-  "a": null,
-  "b": {
-   "name": "Almendra",
+  "name": "Noto Sans Syriac Western",
+  "a": {
+   "name": "Noto Sans Syriac Western",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "almendra (google/fonts/ofl (dir names))"
+   "evidence": "Noto Sans Syriac Western (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Angkor",
-  "a": null,
-  "b": {
-   "name": "Angkor",
+  "name": "Noto Sans TC",
+  "a": {
+   "name": "Noto Sans TC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans TC (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Sans Tagalog",
+  "a": {
+   "name": "Noto Sans Tagalog",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "angkor (google/fonts/ofl (dir names))"
+   "evidence": "Noto Sans Tagalog (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Antonio",
-  "a": null,
-  "b": {
-   "name": "Antonio",
+  "name": "Noto Sans Tagbanwa",
+  "a": {
+   "name": "Noto Sans Tagbanwa",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "antonio (google/fonts/ofl (dir names))"
+   "evidence": "Noto Sans Tagbanwa (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Arbutus",
-  "a": null,
-  "b": {
-   "name": "Arbutus",
+  "name": "Noto Sans Tai Le",
+  "a": {
+   "name": "Noto Sans Tai Le",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "arbutus (google/fonts/ofl (dir names))"
+   "evidence": "Noto Sans Tai Le (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Arsenal",
-  "a": null,
-  "b": {
-   "name": "Arsenal",
+  "name": "Noto Sans Tai Tham",
+  "a": {
+   "name": "Noto Sans Tai Tham",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "arsenal (google/fonts/ofl (dir names))"
+   "evidence": "Noto Sans Tai Tham (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "ASAP",
-  "a": null,
-  "b": {
-   "name": "ASAP",
-   "aliases": [
-    "asap"
-   ],
-   "judge": "heisenbug",
-   "evidence": "asap (google/fonts/ofl (dir names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Baloo 2",
-  "a": null,
-  "b": {
-   "name": "Baloo 2",
-   "aliases": [
-    "baloo2"
-   ],
-   "judge": "heisenbug",
-   "evidence": "baloo2 (google/fonts/ofl (dir names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Barlow Condensed",
-  "a": null,
-  "b": {
-   "name": "Barlow Condensed",
-   "aliases": [
-    "barlowcondensed"
-   ],
-   "judge": "heisenbug",
-   "evidence": "barlowcondensed (google/fonts/ofl (dir names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Big Shoulders",
-  "a": null,
-  "b": {
-   "name": "Big Shoulders",
-   "aliases": [
-    "bigshoulders"
-   ],
-   "judge": "heisenbug",
-   "evidence": "bigshoulders (google/fonts/ofl (dir names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Black Ops One",
-  "a": null,
-  "b": {
-   "name": "Black Ops One",
-   "aliases": [
-    "blackopsone"
-   ],
-   "judge": "heisenbug",
-   "evidence": "blackopsone (google/fonts/ofl (dir names))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Bungee",
-  "a": null,
-  "b": {
-   "name": "Bungee",
+  "name": "Noto Sans Tai Viet",
+  "a": {
+   "name": "Noto Sans Tai Viet",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "Noto Sans Tai Viet (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Calistoga",
-  "a": null,
-  "b": {
-   "name": "Calistoga",
+  "name": "Noto Sans Takri",
+  "a": {
+   "name": "Noto Sans Takri",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "calistoga (google/fonts/ofl (dir names))"
+   "evidence": "Noto Sans Takri (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Caprasimo",
-  "a": null,
-  "b": {
-   "name": "Caprasimo",
+  "name": "Noto Sans Tamil",
+  "a": {
+   "name": "Noto Sans Tamil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Tamil (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Sans Tamil Supplement",
+  "a": {
+   "name": "Noto Sans Tamil Supplement",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "caprasimo (google/fonts/ofl (dir names))"
+   "evidence": "Noto Sans Tamil Supplement (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Caveat Brush",
-  "a": null,
-  "b": {
-   "name": "Caveat Brush",
-   "aliases": [
-    "caveatbrush"
-   ],
+  "name": "Noto Sans Tangsa",
+  "a": {
+   "name": "Noto Sans Tangsa",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "caveatbrush (google/fonts/ofl (dir names))"
+   "evidence": "Noto Sans Tangsa (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Chakra Petch",
-  "a": null,
-  "b": {
-   "name": "Chakra Petch",
-   "aliases": [
-    "chakrapetch"
-   ],
-   "judge": "heisenbug",
-   "evidence": "chakrapetch (google/fonts/ofl (dir names))"
-  },
-  "batch": "batch-00.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  }
 ]

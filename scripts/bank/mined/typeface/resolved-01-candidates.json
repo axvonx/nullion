@@ -1,268 +1,244 @@
 {
  "typeface": [
   {
-   "name": "Lithos",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Adobe display face, deep cut"
-  },
-  {
-   "name": "Minion",
-   "aliases": [
-    "Minion (typeface)"
-   ],
-   "judge": "race",
-   "why": "Adobe text serif, specialist-known"
-  },
-  {
-   "name": "Nimbus Roman No. 9 L",
-   "aliases": [],
-   "judge": "race",
-   "why": "URW base-35 Times clone"
-  },
-  {
-   "name": "Noto Sans",
+   "name": "IBM Plex Mono",
    "aliases": [],
    "judge": "npe",
-   "why": "Google system UI family"
+   "why": "Google Fonts family, monospace coding face"
   },
   {
-   "name": "Overpass",
-   "aliases": [
-    "Overpass (typeface)"
-   ],
-   "judge": "race",
-   "why": "Red Hat open-source sans"
-  },
-  {
-   "name": "Parisine",
-   "aliases": [],
-   "confidence": "low",
-   "judge": "heisenbug",
-   "why": "Real typeface, unsure of membership"
-  },
-  {
-   "name": "PragmataPro",
+   "name": "IBM Plex Sans",
    "aliases": [],
    "judge": "race",
-   "why": "Commercial coding monospace face"
+   "why": "Google Fonts family, sans-serif"
   },
   {
-   "name": "Simplified Arabic",
+   "name": "IM Fell DW Pica SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "IM Fell Double Pica SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "IM Fell English SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "IM Fell French Canon SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "IM Fell Great Primer SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "Inconsolata",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google Fonts family, monospace coding face"
+  },
+  {
+   "name": "Jacquard 12 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, decorative face"
+  },
+  {
+   "name": "Jacquard 24 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, decorative face"
+  },
+  {
+   "name": "Jacquarda Bastarda 9 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, blackletter-style face"
+  },
+  {
+   "name": "Jersey 10 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, pixel-style face"
+  },
+  {
+   "name": "Jersey 15 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, pixel-style face"
+  },
+  {
+   "name": "Jersey 20 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, pixel-style face"
+  },
+  {
+   "name": "Jersey 25 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, pixel-style face"
+  },
+  {
+   "name": "JetBrains Mono",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google Fonts family, monospace coding face"
+  },
+  {
+   "name": "Karla",
    "aliases": [],
    "judge": "race",
-   "why": "Windows Arabic system face"
+   "why": "Google Fonts family, sans-serif"
   },
   {
-   "name": "Source Han Serif",
+   "name": "Knewave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, display brush face"
+  },
+  {
+   "name": "Libre Barcode 128 Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, barcode symbol face"
+  },
+  {
+   "name": "Libre Barcode 39 Extended Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, barcode symbol face"
+  },
+  {
+   "name": "Libre Barcode 39 Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, barcode symbol face"
+  },
+  {
+   "name": "Libre Baskerville",
    "aliases": [],
    "judge": "race",
-   "why": "Adobe-Google CJK serif family"
+   "why": "Google Fonts family, serif"
   },
   {
-   "name": "Stempel Schneidler",
+   "name": "Limelight",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Stempel metal-type revival face"
+   "why": "Google Fonts family, display face"
   },
   {
-   "name": "Stroudley",
-   "aliases": [
-    "Stroudley (typeface)"
-   ],
-   "confidence": "low",
-   "judge": "heisenbug",
-   "why": "Named typeface, membership uncertain"
-  },
-  {
-   "name": "Toronto Subway",
-   "aliases": [
-    "Toronto Subway (typeface)"
-   ],
-   "judge": "heisenbug",
-   "why": "Transit signage typeface, named"
-  },
-  {
-   "name": "Ugly Gerry",
+   "name": "Lobster Two",
    "aliases": [],
-   "confidence": "low",
    "judge": "heisenbug",
-   "why": "Decorative face, membership uncertain"
+   "why": "Google Fonts family, script display face"
   },
   {
-   "name": "Utopia",
-   "aliases": [
-    "Utopia (typeface)"
-   ],
+   "name": "Lora",
+   "aliases": [],
    "judge": "race",
-   "why": "Adobe Utopia text serif"
+   "why": "Google Fonts family, serif"
   },
   {
-   "name": "XITS",
+   "name": "Luxurious Script",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Open math and text font project"
+   "why": "Google Fonts family, script face"
   },
   {
-   "name": "Zawgyi",
-   "aliases": [
-    "Zawgyi font"
-   ],
+   "name": "Noto Emoji",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts family, emoji symbol face"
+  },
+  {
+   "name": "Noto Sans Syriac",
+   "aliases": [],
    "judge": "race",
-   "why": "Burmese font family, widely used"
+   "why": "Google Fonts family, Syriac script face"
   },
   {
-   "name": "ABeeZee",
-   "aliases": [
-    "abeezee"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts sans family"
-  },
-  {
-   "name": "Abel",
+   "name": "Noto Sans Syriac Eastern",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Google Fonts sans family"
+   "why": "Google Fonts family, Syriac script face"
   },
   {
-   "name": "Abhaya Libre",
-   "aliases": [
-    "abhayalibre"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts Sinhala-Latin serif"
-  },
-  {
-   "name": "Aboreto",
+   "name": "Noto Sans Syriac Western",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Google Fonts display face"
+   "why": "Google Fonts family, Syriac script face"
   },
   {
-   "name": "Adamina",
+   "name": "Noto Sans TC",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts serif family"
-  },
-  {
-   "name": "Advent Pro",
-   "aliases": [
-    "adventpro"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts geometric sans"
-  },
-  {
-   "name": "Agbalumo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display face"
-  },
-  {
-   "name": "Alike",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts serif family"
-  },
-  {
-   "name": "Almendra",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts serif family"
-  },
-  {
-   "name": "Angkor",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display face"
-  },
-  {
-   "name": "Antonio",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts condensed sans"
-  },
-  {
-   "name": "Arbutus",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display face"
-  },
-  {
-   "name": "Arsenal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts sans family"
-  },
-  {
-   "name": "ASAP",
-   "aliases": [
-    "asap"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts sans family"
-  },
-  {
-   "name": "Baloo 2",
-   "aliases": [
-    "baloo2"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts Indic-Latin family"
-  },
-  {
-   "name": "Barlow Condensed",
-   "aliases": [
-    "barlowcondensed"
-   ],
-   "confidence": "low",
    "judge": "race",
-   "why": "Condensed Barlow, possibly a style"
+   "why": "Google Fonts family, CJK sans face"
   },
   {
-   "name": "Big Shoulders",
-   "aliases": [
-    "bigshoulders"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts display sans"
-  },
-  {
-   "name": "Black Ops One",
-   "aliases": [
-    "blackopsone"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts stencil display face"
-  },
-  {
-   "name": "Calistoga",
+   "name": "Noto Sans Tagalog",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Google Fonts display face"
+   "why": "Google Fonts family, Tagalog script face"
   },
   {
-   "name": "Caprasimo",
+   "name": "Noto Sans Tagbanwa",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Google Fonts display serif"
+   "why": "Google Fonts family, Tagbanwa script face"
   },
   {
-   "name": "Caveat Brush",
-   "aliases": [
-    "caveatbrush"
-   ],
+   "name": "Noto Sans Tai Le",
+   "aliases": [],
    "judge": "heisenbug",
-   "why": "Google Fonts handwriting face"
+   "why": "Google Fonts family, Tai Le script face"
   },
   {
-   "name": "Chakra Petch",
-   "aliases": [
-    "chakrapetch"
-   ],
+   "name": "Noto Sans Tai Tham",
+   "aliases": [],
    "judge": "heisenbug",
-   "why": "Google Fonts Thai-Latin sans"
+   "why": "Google Fonts family, Tai Tham script face"
+  },
+  {
+   "name": "Noto Sans Tai Viet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tai Viet script face"
+  },
+  {
+   "name": "Noto Sans Takri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Takri script face"
+  },
+  {
+   "name": "Noto Sans Tamil",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, Tamil script face"
+  },
+  {
+   "name": "Noto Sans Tamil Supplement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tamil script face"
+  },
+  {
+   "name": "Noto Sans Tangsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tangsa script face"
   }
  ]
 }

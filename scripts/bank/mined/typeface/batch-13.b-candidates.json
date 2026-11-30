@@ -1,0 +1,1667 @@
+{
+ "typeface": [
+  {
+   "name": "Noto Sans CJK",
+   "aliases": [
+    "Noto Sans CJK JP",
+    "Noto Sans CJK KR",
+    "Noto Sans CJK SC",
+    "Noto Sans CJK TC",
+    "Noto Sans CJK HK",
+    "Noto Sans JP",
+    "Noto Sans KR",
+    "Noto Sans SC",
+    "Noto Sans TC",
+    "Noto Sans HK"
+   ],
+   "judge": "leak",
+   "evidence": "Noto Sans CJK (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Noto Sans CJK (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Display (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Mono CJK JP",
+   "aliases": [
+    "Noto Sans Mono CJK HK",
+    "Noto Sans Mono CJK KR",
+    "Noto Sans Mono CJK SC",
+    "Noto Sans Mono CJK TC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Mono CJK HK (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Math (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Symbols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Symbols (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Symbols 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Symbols 2 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Canadian Aboriginal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Canadian Aboriginal (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Carian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Carian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Caucasian Albanian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Caucasian Albanian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Chakma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Chakma (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Cham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Cham (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Cherokee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Cherokee (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Chorasmian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Chorasmian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Coptic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Coptic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Cuneiform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Cuneiform (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Cypriot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Cypriot (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Cypro Minoan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Cypro Minoan (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Deseret",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Deseret (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Devanagari",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Devanagari (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Devanagari UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Devanagari UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Duployan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Duployan (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Egyptian Hieroglyphs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Egyptian Hieroglyphs (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Elbasan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Elbasan (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Elymaic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Elymaic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Ethiopic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Ethiopic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Georgian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Georgian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Glagolitic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Glagolitic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Gothic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Grantha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Grantha (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Gujarati",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Gujarati (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Gujarati UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Gujarati UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Gunjala Gondi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Gunjala Gondi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Gurmukhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Gurmukhi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Gurmukhi UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Gurmukhi UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Hanifi Rohingya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Hanifi Rohingya (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Hanunoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Hanunoo (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Hatran",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Hatran (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Hebrew",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Sans Hebrew (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Imperial Aramaic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Imperial Aramaic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Indic Siyaq Numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Indic Siyaq Numbers (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Inscriptional Pahlavi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Inscriptional Pahlavi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Inscriptional Parthian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Inscriptional Parthian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Javanese",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Javanese (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Kaithi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Kaithi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Kannada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Kannada (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Kannada UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Kannada UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Kawi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Kawi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Kayah Li",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Kayah Li (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Kharoshthi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Kharoshthi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Khmer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Khmer (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Khmer UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Khmer UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Khojki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Khojki (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Khudawadi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Khudawadi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Lao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Lao (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Lao Looped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Lao Looped (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Lao UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Lao UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Lepcha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Lepcha (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Limbu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Limbu (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Linear A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Linear A (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Linear B",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Linear B (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Lisu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Lisu (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Lycian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Lycian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Lydian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Lydian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Mahajani",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Mahajani (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Malayalam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Malayalam (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Malayalam UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Malayalam UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Mandaic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Mandaic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Manichaean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Manichaean (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Marchen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Marchen (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Masaram Gondi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Masaram Gondi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Mayan Numerals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Mayan Numerals (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Medefaidrin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Medefaidrin (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Meetei Mayek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Meetei Mayek (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Mende Kikakui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Mende Kikakui (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Meroitic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Meroitic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Miao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Miao (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Modi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Modi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Mongolian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Mongolian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Mro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Mro (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Multani",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Multani (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Myanmar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Myanmar (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Myanmar UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Myanmar UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans NKo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans NKo (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans NKo Unjoined",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans NKo Unjoined (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Nabataean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Nabataean (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Nag Mundari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Nag Mundari (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Nandinagari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Nandinagari (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans New Tai Lue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans New Tai Lue (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Newa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Newa (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Nushu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Nushu (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Ogham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Ogham (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Ol Chiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Ol Chiki (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Old Hungarian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Old Hungarian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Old Italic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Old Italic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Old North Arabian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Old North Arabian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Old Permic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Old Permic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Old Persian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Old Persian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Old Sogdian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Old Sogdian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Old South Arabian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Old South Arabian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Old Turkic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Old Turkic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Oriya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Oriya (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Oriya UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Oriya UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Osage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Osage (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Osmanya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Osmanya (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Pahawh Hmong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Pahawh Hmong (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Palmyrene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Palmyrene (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Pau Cin Hau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Pau Cin Hau (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans PhagsPa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans PhagsPa (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Phoenician",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Phoenician (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Psalter Pahlavi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Psalter Pahlavi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Rejang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Rejang (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Runic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Runic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Samaritan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Samaritan (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Saurashtra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Saurashtra (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Sharada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Sharada (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Shavian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Shavian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Siddham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Siddham (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans SignWriting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans SignWriting (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Sinhala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Sinhala (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Sinhala UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Sinhala UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Sogdian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Sogdian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Sora Sompeng",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Sora Sompeng (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Soyombo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Soyombo (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Sundanese",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Sundanese (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Sunuwar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Sunuwar (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Syloti Nagri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Syloti Nagri (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Syriac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Syriac (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Syriac Eastern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Syriac Eastern (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Syriac Western",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Syriac Western (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tagalog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tagalog (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tagbanwa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tagbanwa (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tai Le",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tai Le (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tai Tham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tai Tham (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tai Viet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tai Viet (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Takri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Takri (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tamil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tamil (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tamil Supplement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tamil Supplement (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tamil UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tamil UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tangsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tangsa (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Telugu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Telugu (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Telugu UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Telugu UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Thaana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Thaana (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Thai (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Thai Looped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Thai Looped (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Thai UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Thai UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tifinagh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tifinagh (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Tirhuta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Tirhuta (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Ugaritic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Ugaritic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Vai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Vai (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Vithkuqi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Vithkuqi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Wancho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Wancho (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Warang Citi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Warang Citi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Yi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Yi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Sans Zanabazar Square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans Zanabazar Square (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Noto Serif (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif CJK",
+   "aliases": [
+    "Noto Serif CJK JP",
+    "Noto Serif CJK KR",
+    "Noto Serif CJK SC",
+    "Noto Serif CJK TC",
+    "Noto Serif CJK HK",
+    "Noto Serif JP",
+    "Noto Serif KR",
+    "Noto Serif SC",
+    "Noto Serif TC",
+    "Noto Serif HK"
+   ],
+   "judge": "race",
+   "evidence": "Noto Serif CJK (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Noto Serif Display (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Ahom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Ahom (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Armenian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Armenian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Balinese",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Balinese (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Bengali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Bengali (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Devanagari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Devanagari (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Dives Akuru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Dives Akuru (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Dogra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Dogra (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Ethiopic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Ethiopic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Georgian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Georgian (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Grantha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Grantha (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Gujarati",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Gujarati (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Gurmukhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Gurmukhi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Hebrew (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Hentaigana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Hentaigana (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Kannada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Kannada (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Khitan Small Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Khitan Small Script (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Khmer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Khmer (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Khojki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Khojki (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Lao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Lao (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Makasar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Makasar (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Malayalam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Malayalam (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Myanmar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Myanmar (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif NP Hmong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif NP Hmong (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Nyiakeng Puachue Hmong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Nyiakeng Puachue Hmong (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Old Uyghur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Old Uyghur (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Oriya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Oriya (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Ottoman Siyaq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Ottoman Siyaq (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Sinhala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Sinhala (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Tamil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Tamil (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Tangut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Tangut (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Telugu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Telugu (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Thai (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Tibetan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Tibetan (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Todhri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Todhri (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Toto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Toto (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Vithkuqi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Vithkuqi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Serif Yezidi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Yezidi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Traditional Nushu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Traditional Nushu (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Noto Znamenny Musical Notation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Znamenny Musical Notation (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nova Cut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Cut (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nova Flat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Flat (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nova Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nova Oval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Oval (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nova Round",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Round (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nova Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Script (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nova Slim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Slim (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nova Square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nova Square (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Numans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Numans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nunito",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nunito (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nunito Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nunito Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Nuosu SIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nuosu SIL (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "OFL Sorts Mill Goudy TT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OFL Sorts Mill Goudy TT (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "OPPO Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OPPO Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Odibee Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odibee Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Odor Mean Chey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odor Mean Chey (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Offside",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Offside (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ojuju",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ojuju (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Old Standard TT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Old Standard TT (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oldenburg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oldenburg (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ole",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ole (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oleo Script",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oleo Script (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oleo Script Swash Caps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oleo Script Swash Caps (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Onest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Onest (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oooh Baby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oooh Baby (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Open Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Open Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Open Sans Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Sans Hebrew (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Open Sans Hebrew Condensed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Sans Hebrew Condensed (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "OpenDyslexic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenDyslexic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Optician Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Optician Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oranienbaum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oranienbaum (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Orbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orbit (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Orbitron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Orbitron (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oregano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oregano (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Orelega One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orelega One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Orienta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orienta (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Original Surfer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Original Surfer (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ostrich Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ostrich Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oswald",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oswald (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Otomanopee One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Otomanopee One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Outfit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Outfit (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Over the Rainbow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Over the Rainbow (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Overlock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Overlock (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Overlock SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Overlock SC (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Overpass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Overpass (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Overpass Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Overpass Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Overused Grotesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Overused Grotesk (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ovo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ovo (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oxanium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oxanium (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oxygen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oxygen (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Oxygen Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oxygen Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "PT Astra Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PT Astra Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "PT Astra Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PT Astra Serif (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "PT Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PT Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "PT Root UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PT Root UI (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "PT Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PT Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "PT Sans Caption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PT Sans Caption (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "PT Sans Narrow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PT Sans Narrow (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "PT Serif",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PT Serif (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "PT Serif Caption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PT Serif Caption (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Pacifico",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pacifico (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Padauk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Padauk (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Padyakke Expanded One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Padyakke Expanded One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Pagella Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pagella Math (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Palanquin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palanquin (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Palanquin Dark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palanquin Dark (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Palette Mosaic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palette Mosaic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Pangolin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pangolin (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Paper Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paper Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Paperlogy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paperlogy (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Paprika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paprika (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Parastoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parastoo (Homebrew casks font-* (family names))"
+  }
+ ],
+ "womm_candidates": [
+  "OpenDyslexic",
+  "Pacifico",
+  "Orbitron"
+ ],
+ "bitflip_candidates": [
+  "Odor Mean Chey",
+  "Oranienbaum",
+  "Palette Mosaic"
+ ]
+}

@@ -1,287 +1,539 @@
 [
  {
-  "name": "Times New Roman",
+  "name": "Noto Serif Oriya",
   "a": {
-   "name": "Times New Roman",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Helvetica",
-  "a": {
-   "name": "Helvetica",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Courier New",
-  "a": {
-   "name": "Courier New",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Marlett",
-  "a": {
-   "name": "Marlett",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Marlett (Wikipedia Category:Microsoft typefaces (article titles))"
-  },
-  "b": {
-   "name": "Marlett",
+   "name": "Noto Serif Oriya",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Marlett (Wikipedia Category:Microsoft typefaces (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Apple Symbols",
-  "a": {
-   "name": "Apple Symbols",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Apple Symbols (Wikipedia Category:Apple Inc. typefaces (article titles))"
-  },
-  "b": {
-   "name": "Apple Symbols",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Apple Symbols (Wikipedia Category:Apple Inc. typefaces (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Wingdings",
-  "a": {
-   "name": "Wingdings",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "Noto Serif Oriya (Google Fonts (family names))"
   },
   "b": null,
-  "batch": "batch-01.txt"
+  "batch": "batch-05.txt"
  },
  {
-  "name": "PT Fonts",
-  "a": null,
-  "b": {
-   "name": "PT Fonts",
+  "name": "Noto Serif Ottoman Siyaq",
+  "a": {
+   "name": "Noto Serif Ottoman Siyaq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Ottoman Siyaq (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Serif SC",
+  "a": {
+   "name": "Noto Serif SC",
    "aliases": [],
    "judge": "race",
-   "evidence": "PT Fonts (Wikipedia Category:Serif typefaces (article titles))"
+   "evidence": "Noto Serif SC (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Taigi Unicode",
-  "a": null,
-  "b": {
-   "name": "Taigi Unicode",
+  "name": "Noto Serif Sinhala",
+  "a": {
+   "name": "Noto Serif Sinhala",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Taigi Unicode (Wikipedia Category:Serif typefaces (article titles))"
+   "evidence": "Noto Serif Sinhala (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "LLM Lettering",
-  "a": null,
-  "b": {
-   "name": "LLM Lettering",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "LLM Lettering (Wikipedia Category:Sans-serif typefaces (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "System",
-  "a": null,
-  "b": {
-   "name": "System",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "System (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Ilica Sans",
-  "a": null,
-  "b": {
-   "name": "Ilica Sans",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Fixed",
-  "a": null,
-  "b": {
-   "name": "Fixed",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Fixed (typeface) (Wikipedia Category:Monospaced typefaces (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Terminal",
-  "a": null,
-  "b": {
-   "name": "Terminal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Terminal (typeface) (Wikipedia Category:Monospaced typefaces (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Belwe Roman",
-  "a": null,
-  "b": {
-   "name": "Belwe Roman",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Belwe Roman (Wikipedia Category:Display typefaces (article titles))"
-  },
-  "batch": "batch-01.txt"
- },
- {
-  "name": "Broadway",
-  "a": null,
-  "b": {
-   "name": "Broadway",
+  "name": "Noto Serif TC",
+  "a": {
+   "name": "Noto Serif TC",
    "aliases": [],
    "judge": "race",
-   "evidence": "Broadway (typeface) (Wikipedia Category:Display typefaces (article titles))"
+   "evidence": "Noto Serif TC (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Jim Crow",
-  "a": null,
-  "b": {
-   "name": "Jim Crow",
+  "name": "Noto Serif Tamil",
+  "a": {
+   "name": "Noto Serif Tamil",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Jim Crow (typeface) (Wikipedia Category:Display typefaces (article titles))"
+   "evidence": "Noto Serif Tamil (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Signal",
-  "a": null,
-  "b": {
-   "name": "Signal",
+  "name": "Noto Serif Tangut",
+  "a": {
+   "name": "Noto Serif Tangut",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Signal (typeface) (Wikipedia Category:Display typefaces (article titles))"
+   "evidence": "Noto Serif Tangut (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "b": null,
+  "batch": "batch-05.txt"
  },
  {
-  "name": "Stencil",
-  "a": null,
-  "b": {
-   "name": "Stencil",
+  "name": "Noto Serif Telugu",
+  "a": {
+   "name": "Noto Serif Telugu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Telugu (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Serif Thai",
+  "a": {
+   "name": "Noto Serif Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Thai (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Serif Tibetan",
+  "a": {
+   "name": "Noto Serif Tibetan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Tibetan (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Serif Todhri",
+  "a": {
+   "name": "Noto Serif Todhri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Todhri (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Serif Toto",
+  "a": {
+   "name": "Noto Serif Toto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Toto (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Serif Vithkuqi",
+  "a": {
+   "name": "Noto Serif Vithkuqi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Vithkuqi (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Serif Yezidi",
+  "a": {
+   "name": "Noto Serif Yezidi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif Yezidi (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Traditional Nushu",
+  "a": {
+   "name": "Noto Traditional Nushu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Traditional Nushu (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Noto Znamenny Musical Notation",
+  "a": {
+   "name": "Noto Znamenny Musical Notation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noto Znamenny Musical Notation (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Playpen Sans Arabic",
+  "a": {
+   "name": "Playpen Sans Arabic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Arabic (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Playpen Sans Deva",
+  "a": {
+   "name": "Playpen Sans Deva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Deva (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Playpen Sans Hebrew",
+  "a": {
+   "name": "Playpen Sans Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Hebrew (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Playpen Sans Thai",
+  "a": {
+   "name": "Playpen Sans Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playpen Sans Thai (Google Fonts (family names))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Red Hat Mono",
+  "a": {
+   "name": "Red Hat Mono",
    "aliases": [],
    "judge": "race",
-   "evidence": "Stencil (typeface) (Wikipedia Category:Display typefaces (article titles))"
+   "evidence": "Red Hat Mono (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "b": {
+   "name": "Red Hat Mono",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Red Hat Mono (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
  },
  {
-  "name": "Andy",
-  "a": null,
-  "b": {
-   "name": "Andy",
+  "name": "Redacted",
+  "a": {
+   "name": "Redacted",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Andy (typeface) (Wikipedia Category:Script typefaces (article titles))"
+   "evidence": "Redacted (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "b": {
+   "name": "Redacted",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Redacted (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
  },
  {
-  "name": "Ashley Script",
-  "a": null,
+  "name": "Reenie Beanie",
+  "a": {
+   "name": "Reenie Beanie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Reenie Beanie (Google Fonts (family names))"
+  },
   "b": {
-   "name": "Ashley Script",
+   "name": "Reenie Beanie",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Ashley Script (Wikipedia Category:Script typefaces (article titles))"
+   "evidence": "Reenie Beanie (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "batch": "batch-06.txt"
  },
  {
-  "name": "Balloon",
-  "a": null,
-  "b": {
-   "name": "Balloon",
+  "name": "Roboto Slab",
+  "a": {
+   "name": "Roboto Slab",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Balloon (typeface) (Wikipedia Category:Script typefaces (article titles))"
+   "judge": "race",
+   "evidence": "Roboto Slab (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "b": {
+   "name": "Roboto Slab",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Roboto Slab (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
  },
  {
-  "name": "POP",
-  "a": null,
+  "name": "Rock Salt",
+  "a": {
+   "name": "Rock Salt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rock Salt (Google Fonts (family names))"
+  },
   "b": {
-   "name": "POP",
+   "name": "Rock Salt",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "POP (typeface) (Wikipedia Category:Script typefaces (article titles))"
+   "evidence": "Rock Salt (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "batch": "batch-06.txt"
  },
  {
-  "name": "Etaoin shrdlu",
-  "a": null,
-  "b": {
-   "name": "Etaoin shrdlu",
+  "name": "Rubik",
+  "a": {
+   "name": "Rubik",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Etaoin shrdlu (Wikipedia Category:Monotype typefaces (article titles))"
+   "judge": "race",
+   "evidence": "Rubik (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "b": {
+   "name": "Rubik",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rubik (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
  },
  {
-  "name": "City",
-  "a": null,
+  "name": "Sacramento",
+  "a": {
+   "name": "Sacramento",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sacramento (Google Fonts (family names))"
+  },
   "b": {
-   "name": "City",
+   "name": "Sacramento",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "City (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+   "evidence": "Sacramento (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "batch": "batch-06.txt"
  },
  {
-  "name": "Source Han Sans Serif",
-  "a": null,
+  "name": "Satisfy",
+  "a": {
+   "name": "Satisfy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Satisfy (Google Fonts (family names))"
+  },
   "b": {
-   "name": "Source Han Sans Serif",
+   "name": "Satisfy",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "memory (no source)"
+   "evidence": "Satisfy (Google Fonts (family names))"
   },
-  "batch": "batch-01.txt"
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Shadows Into Light",
+  "a": {
+   "name": "Shadows Into Light",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shadows Into Light (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Shadows Into Light",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Shadows Into Light (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Share Tech Mono",
+  "a": {
+   "name": "Share Tech Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Share Tech Mono (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Share Tech Mono",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Share Tech Mono (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Shrikhand",
+  "a": {
+   "name": "Shrikhand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shrikhand (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Shrikhand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shrikhand (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Sniglet",
+  "a": {
+   "name": "Sniglet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sniglet (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Sniglet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sniglet (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Source Serif 4",
+  "a": {
+   "name": "Source Serif 4",
+   "aliases": [
+    "Source Serif"
+   ],
+   "judge": "race",
+   "evidence": "Source Serif 4 (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Source Serif 4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Source Serif 4 (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Taviraj",
+  "a": null,
+  "b": {
+   "name": "Taviraj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taviraj (Google Fonts (family names))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Telex",
+  "a": {
+   "name": "Telex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Telex (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Telex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telex (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Tinos",
+  "a": {
+   "name": "Tinos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tinos (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Tinos",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tinos (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Ubuntu Condensed",
+  "a": {
+   "name": "Ubuntu Condensed",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ubuntu Condensed (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Ubuntu Condensed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ubuntu Condensed (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Ubuntu Mono",
+  "a": {
+   "name": "Ubuntu Mono",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ubuntu Mono (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Ubuntu Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ubuntu Mono (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Ubuntu Sans",
+  "a": {
+   "name": "Ubuntu Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ubuntu Sans (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Ubuntu Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ubuntu Sans (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Ubuntu Sans Mono",
+  "a": {
+   "name": "Ubuntu Sans Mono",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ubuntu Sans Mono (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Ubuntu Sans Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ubuntu Sans Mono (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
  }
 ]

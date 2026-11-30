@@ -1,102 +1,102 @@
 {
- "Artcraft": {
+ "Unkempt": {
   "member": true,
   "tier_ok": true,
-  "why": "Wikipedia serif and display typeface categories list Artcraft (typeface); a real named family."
+  "why": "Google Fonts and Homebrew font-* family name; obscure display face, so Heisenbug fits."
  },
- "Overpass": {
+ "Marck Script": {
   "member": true,
   "tier_ok": true,
-  "why": "Named family in the nerd-fonts patched-fonts dirs and Wikipedia Typefaces category; a specialist-known open-source face fits race."
+  "why": "Google Fonts and Homebrew family name; a niche script face that specialists would know."
  },
- "DejaVu Sans Mono": {
+ "Linux Libertine": {
   "member": true,
   "tier_ok": true,
-  "why": "Default Linux monospace family in the nerd-fonts dirs; Bitstream Vera Sans Mono and Vera Sans Mono are its historical names, so they are aliases. Memory leak fits common knowledge."
+  "why": "Homebrew cask, Debian fonts-* package and Wikipedia article; a real serif family that Linux and typesetting people know."
  },
- "Amaranth": {
+ "Arizonia": {
   "member": true,
   "tier_ok": true,
-  "why": "Google Fonts OFL directory lists amaranth; a real named family."
+  "why": "Google Fonts and Homebrew family name; a script face, deep-cut knowledge."
  },
- "Eras": {
+ "Flavors": {
   "member": true,
   "tier_ok": true,
-  "why": "Wikipedia sans-serif and humanist sans categories list Eras (typeface); a real family."
+  "why": "Google Fonts and Homebrew family name; the Flavor disambiguation page is only a namesake, but the registry lines are enough."
  },
- "ITC Anna": {
+ "Chau Philomene One": {
   "member": true,
   "tier_ok": true,
-  "why": "Wikipedia Typefaces and Display typefaces categories list ITC Anna; a real ITC family."
+  "why": "Google Fonts and Homebrew family name; an obscure display face."
  },
- "0xProto": {
+ "BBH Hegarty": {
   "member": true,
   "tier_ok": true,
-  "why": "Named monospace family in the nerd-fonts patched-fonts dirs; specialist-level knowledge fits race."
+  "why": "Google Fonts and Homebrew family name, named after an agency founder; a specialist face."
  },
- "Electra": {
+ "Ac437": {
   "member": true,
   "tier_ok": true,
-  "why": "Wikipedia serif and transitional serif categories list Electra (typeface); a real Linotype family, comparable to Sabon in obscurity."
+  "why": "Homebrew font-* family name; a bitmap face, deep-internals knowledge."
  },
- "Heavy Data": {
+ "Nata Sans": {
   "member": true,
   "tier_ok": true,
-  "why": "Named font in the nerd-fonts patched-fonts dirs (HeavyData); deep-cut knowledge fits heisenbug."
+  "why": "Google Fonts and Homebrew family name; obscure."
  },
- "ASAP": {
+ "Peignot": {
   "member": true,
   "tier_ok": true,
-  "why": "Google Fonts OFL directory lists asap (Omnibus-Type); a real named family."
+  "why": "Wikipedia Category:Display typefaces lists the article Peignot (typeface); a historical face that typographers know. The alias is the same name with a disambiguator."
  },
- "Liberation Mono": {
+ "OCR-B": {
   "member": true,
   "tier_ok": true,
-  "why": "Named family in the nerd-fonts patched-fonts dirs; the common Courier New substitute on Linux, which fits memory leak."
+  "why": "Debian fonts-* family (Ocr B), and Wikipedia Category:Typefaces lists OCR-B; the passport and OCR face is known to some systems people."
  },
- "Whitney": {
+ "Inspiration": {
   "member": true,
   "tier_ok": true,
-  "why": "Wikipedia sans-serif and humanist sans categories list Whitney (typeface); a real Hoefler & Frere-Jones family."
+  "why": "Google Fonts and Homebrew family name; the word is ordinary, but as a typeface name it is a registry family."
  },
- "Prestige Elite": {
+ "Hubballi": {
   "member": true,
   "tier_ok": true,
-  "why": "Wikipedia Monospaced typefaces category lists Prestige Elite; a real IBM typewriter face."
+  "why": "Google Fonts and Homebrew family name; obscure."
  },
- "Gilbert": {
+ "Rubik Glitch": {
   "member": true,
   "tier_ok": true,
-  "why": "Wikipedia Typefaces category lists Gilbert (typeface); the bare name is an alias of that entry and the family is real."
+  "why": "Google Fonts family name; Rubik Glitch Pop is a separate listed family, not a spelling variant of this one."
  },
- "Mountains of Christmas": {
-  "member": true,
-  "tier_ok": false,
-  "why": "No source line, but I am confident it is a real Google Fonts display face. It is more widely used by web designers than heisenbug suggests."
- },
- "Tannenberg": {
+ "Playwrite NL": {
   "member": true,
   "tier_ok": true,
-  "why": "Wikipedia Blackletter typefaces category lists Tannenberg (typeface); a real family, plausibly deep-cut."
+  "why": "Google Fonts family name; Playwrite NL Guides is a separate listed family."
  },
- "Kosugi": {
+ "Architype Van Doesburg": {
   "member": true,
   "tier_ok": true,
-  "why": "Google Fonts apache directory lists kosugi; a real Japanese-script sans family, fitting heisenbug."
+  "why": "Wikipedia Category:Sans-serif and Geometric sans-serif typefaces list it; a specialist revival face."
  },
- "Arno": {
+ "Noto Sans Elymaic": {
   "member": true,
   "tier_ok": true,
-  "why": "Wikipedia Typefaces and Serif typefaces categories list Arno (typeface); the bare name is an alias of that entry and the family is real."
+  "why": "Google Fonts and Homebrew family name; a single Noto family for one script, not a bundle. Obscure."
  },
- "IBM Plex Sans": {
+ "Bigshot One": {
   "member": true,
   "tier_ok": true,
-  "why": "Real IBM family, widely used by developers; Plex Sans is a short form of the same family name. Memory leak fits."
+  "why": "Google Fonts and Homebrew family name; an obscure display face."
  },
- "Chivo Mono": {
+ "Sacramento": {
   "member": true,
   "tier_ok": true,
-  "why": "Real Google Fonts monospace family by Omnibus-Type, though little known; heisenbug fits."
+  "why": "Google Fonts and Homebrew family name; a well-known script family, so a systems person may know it."
+ },
+ "Noto Sans Newa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Google Fonts and Homebrew family name; a single Noto family for one script, not a bundle. Obscure."
  }
 }

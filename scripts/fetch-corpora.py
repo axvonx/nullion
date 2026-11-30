@@ -18,6 +18,7 @@ Sources:
                  threads) plus registry headers and every Kconfig* (KERNEL_SRC_PATTERNS). kernel/linux-src/
   freebsd-daemons sparse clone of freebsd-src: libexec/rc/rc.d and the usr.sbin/libexec section-8 pages.
                  src/freebsd-daemons/
+  google-fonts   Google Fonts' public family list (fonts.google.com/metadata/fonts), every family. google-fonts/
   macos          this Mac's /System/Library/LaunchDaemons and LaunchAgents: label and program per plist.
                  macos/
 
@@ -93,6 +94,18 @@ def fetch_homebrew() -> None:
     download(f"{api}/cask.json", d / "cask.json")
     download(f"{api}/analytics/install/365d.json", d / "analytics-formula-install-365d.json")
     download(f"{api}/analytics/cask-install/365d.json", d / "analytics-cask-install-365d.json")
+
+
+def fetch_google_fonts() -> None:
+    """Google's own public family list (every family, no listing cap: GitHub's contents API stops at 1,000 entries,
+    which truncated google/fonts/ofl)."""
+    dest = CORPORA / "google-fonts" / "metadata.json"
+    if download("https://fonts.google.com/metadata/fonts", dest):
+        n = len(json.loads(dest.read_text()).get("familyMetadataList", []))
+        if n < 1500:
+            dest.unlink()
+            dest.with_name(dest.name + ".source.json").unlink(missing_ok=True)
+            raise RuntimeError(f"google-fonts: the family list has {n} families (expected over 1,500): not kept")
 
 
 class QuotaExhausted(RuntimeError):
@@ -496,7 +509,7 @@ def fetch_wikipedia() -> None:
 
 SOURCES = {"wikipedia": fetch_wikipedia, "debian": fetch_debian, "homebrew": fetch_homebrew, "stackexchange": fetch_stackexchange,
            "repology": fetch_repology, "wikidata": fetch_wikidata, "kernel-src": fetch_kernel_src,
-           "freebsd-daemons": fetch_freebsd_daemons, "macos": fetch_macos}
+           "freebsd-daemons": fetch_freebsd_daemons, "macos": fetch_macos, "google-fonts": fetch_google_fonts}
 
 
 def main() -> int:

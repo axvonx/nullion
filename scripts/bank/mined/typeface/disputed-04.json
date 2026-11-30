@@ -1,0 +1,452 @@
+[
+ {
+  "name": "Varela",
+  "a": {
+   "name": "Varela",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Varela (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Varela",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Varela (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Work Sans",
+  "a": {
+   "name": "Work Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Work Sans (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Work Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Work Sans (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Yarndings 12 Charted",
+  "a": null,
+  "b": {
+   "name": "Yarndings 12 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yarndings 12 Charted (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Yarndings 20 Charted",
+  "a": null,
+  "b": {
+   "name": "Yarndings 20 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yarndings 20 Charted (Google Fonts (family names))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Bitstream Vera Sans Mono",
+  "a": {
+   "name": "Bitstream Vera Sans Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bitstream Vera Sans Mono (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "AR One Sans",
+  "a": null,
+  "b": {
+   "name": "AR One Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AR One Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Aboreto",
+  "a": null,
+  "b": {
+   "name": "Aboreto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aboreto (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Actor",
+  "a": null,
+  "b": {
+   "name": "Actor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Actor (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Adamina",
+  "a": null,
+  "b": {
+   "name": "Adamina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adamina (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Adinatha Tamil Brahmi",
+  "a": null,
+  "b": {
+   "name": "Adinatha Tamil Brahmi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adinatha Tamil Brahmi (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Afacad",
+  "a": null,
+  "b": {
+   "name": "Afacad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Afacad (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Afacad Flux",
+  "a": null,
+  "b": {
+   "name": "Afacad Flux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Afacad Flux (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "African Sans",
+  "a": null,
+  "b": {
+   "name": "African Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "African Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "African Serif",
+  "a": null,
+  "b": {
+   "name": "African Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "African Serif (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Agbalumo",
+  "a": null,
+  "b": {
+   "name": "Agbalumo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agbalumo (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Agdasima",
+  "a": null,
+  "b": {
+   "name": "Agdasima",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agdasima (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Agrave Pro",
+  "a": null,
+  "b": {
+   "name": "Agrave Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agrave Pro (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Agu Display",
+  "a": null,
+  "b": {
+   "name": "Agu Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agu Display (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Aguafina Script",
+  "a": null,
+  "b": {
+   "name": "Aguafina Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aguafina Script (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Ahuramzda",
+  "a": null,
+  "b": {
+   "name": "Ahuramzda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ahuramzda (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Aileron",
+  "a": null,
+  "b": {
+   "name": "Aileron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aileron (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Akatab",
+  "a": null,
+  "b": {
+   "name": "Akatab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akatab (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Akaya Kanadaka",
+  "a": null,
+  "b": {
+   "name": "Akaya Kanadaka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akaya Kanadaka (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Akaya Telivigala",
+  "a": null,
+  "b": {
+   "name": "Akaya Telivigala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akaya Telivigala (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Akronim",
+  "a": null,
+  "b": {
+   "name": "Akronim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akronim (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Aksara Bali Galang",
+  "a": null,
+  "b": {
+   "name": "Aksara Bali Galang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aksara Bali Galang (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Akshar",
+  "a": null,
+  "b": {
+   "name": "Akshar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akshar (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Akt",
+  "a": null,
+  "b": {
+   "name": "Akt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akt (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Aladin",
+  "a": null,
+  "b": {
+   "name": "Aladin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aladin (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alan Sans",
+  "a": null,
+  "b": {
+   "name": "Alan Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alan Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alata",
+  "a": null,
+  "b": {
+   "name": "Alata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alata (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alatsi",
+  "a": null,
+  "b": {
+   "name": "Alatsi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alatsi (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Albertella",
+  "a": null,
+  "b": {
+   "name": "Albertella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Albertella (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alef",
+  "a": null,
+  "b": {
+   "name": "Alef",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alef (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alegreya SC",
+  "a": null,
+  "b": {
+   "name": "Alegreya SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alegreya SC (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alegreya Sans SC",
+  "a": null,
+  "b": {
+   "name": "Alegreya Sans SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alegreya Sans SC (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alexandria",
+  "a": null,
+  "b": {
+   "name": "Alexandria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alexandria (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alice",
+  "a": null,
+  "b": {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alice (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alien Block",
+  "a": null,
+  "b": {
+   "name": "Alien Block",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alien Block (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Alike",
+  "a": null,
+  "b": {
+   "name": "Alike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alike (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-08.txt"
+ }
+]

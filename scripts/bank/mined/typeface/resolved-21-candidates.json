@@ -1,0 +1,27 @@
+{
+ "typeface": [
+  {
+   "name": "Bookerly",
+   "aliases": [
+    "Bookerly Serif"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kindle serif; batch evidence unverified"
+  },
+  {
+   "name": "Literata",
+   "aliases": [
+    "Literata Serif"
+   ],
+   "judge": "race",
+   "why": "Google Fonts family; name is Literata"
+  },
+  {
+   "name": "Universal Typeface Experiment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wikipedia-listed typeface, batch-sourced"
+  }
+ ]
+}

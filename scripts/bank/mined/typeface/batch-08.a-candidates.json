@@ -1,0 +1,456 @@
+{
+ "typeface": [
+  {
+   "name": "0xProto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "0xProto (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "42dot Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "42dot Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "ABeeZee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ABeeZee (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "ADLaM Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ADLaM Display (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Abel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Abel (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Abhaya Libre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Abhaya Libre (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Abril Fatface",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Abril Fatface (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ac437",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ac437 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Aclonica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aclonica (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Acme",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acme (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Adobe Blank",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adobe Blank (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Adwaita Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adwaita Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Advent Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Advent Pro (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Agave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agave (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Alegreya",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alegreya (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Alegreya Sans",
+   "aliases": [
+    "Alegreya-Sans"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alegreya Sans SC (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Alex Brush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alex Brush (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Alfa Slab One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alfa Slab One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Almendra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Almendra (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Alumni Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alumni Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Amatic SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amatic SC (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Amiri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amiri (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Anka/Coder",
+   "aliases": [
+    "Anka Coder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Anka/Coder (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Andale Mono",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Andale Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Anonymous Pro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Anonymous Pro (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Anton",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Anton (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Anybody",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anybody (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Arial",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Arial (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Arial Black",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Arial Black (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Arimo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arimo (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ark Pixel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ark Pixel 10px Monospaced (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Arsenal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arsenal (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Asap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Asap (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Atkinson Hyperlegible",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atkinson Hyperlegible (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Atkinson Hyperlegible Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atkinson Hyperlegible Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Audiowide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Audiowide (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Aurulent Sans Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aurulent Sans Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Azeret Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Azeret Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "B612",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "B612 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Bangers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bangers (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Barlow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Barlow (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Baskervville",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baskervville (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Batang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Batang (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Be Vietnam Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Be Vietnam Pro (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Bebas Neue",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bebas Neue (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Bitstream Vera",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bitstream Vera (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Bitstream Vera Sans Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bitstream Vera Sans Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Bitcount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bitcount (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "BIZ UDGothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIZ UDGothic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Balsamiq Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Balsamiq Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Baloo 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baloo 2 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Big Shoulders Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Big Shoulders Display (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Anek Latin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anek Latin (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Albert Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Albert Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Aldrich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aldrich (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Allura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Allura (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Archivo Black",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Archivo Black (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Aleo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aleo (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Amaranth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amaranth (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Architects Daughter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Architects Daughter (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Arbutus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arbutus (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Aref Ruqaa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aref Ruqaa (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Annie Use Your Telescope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Annie Use Your Telescope (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Aboriginal Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aboriginal Serif (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Abyssinica SIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Abyssinica SIL (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Annapurna SIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Annapurna SIL (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Amstelvar Alpha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amstelvar Alpha (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Adwaita",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adwaita (Homebrew casks font-* (family names))"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Anonymous Pro",
+   "aliases": [],
+   "judge": "race",
+   "src": true
+  },
+  {
+   "name": "Andale Mono",
+   "aliases": [],
+   "judge": "npe",
+   "src": true
+  },
+  {
+   "name": "Bitstream Vera Sans Mono",
+   "aliases": [],
+   "judge": "race",
+   "src": true
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Adobe Blank",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  },
+  {
+   "name": "Ac437",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  },
+  {
+   "name": "Aboriginal Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "src": true
+  }
+ ]
+}

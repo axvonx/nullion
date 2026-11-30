@@ -1,39 +1,66 @@
 {
  "listings": [
   {
-   "repo": "google/fonts",
-   "path": "ofl",
-   "type": "dir"
-  },
-  {
-   "repo": "google/fonts",
-   "path": "apache",
-   "type": "dir"
-  },
-  {
    "repo": "ryanoasis/nerd-fonts",
    "path": "patched-fonts",
    "type": "dir"
   }
  ],
- "heads": [
-  "font",
-  "typeface"
- ],
- "trees": [
-  "kernel",
-  "src/linux",
-  "src/freebsd",
-  "src/xnu"
+ "packages": [
+  {
+   "source": "google-fonts"
+  },
+  {
+   "source": "homebrew-cask",
+   "prefix": "font-"
+  },
+  {
+   "source": "debian",
+   "prefix": "fonts-"
+  }
  ],
  "context": [
   "font",
   "typeface"
  ],
+ "main": {
+  "Google Fonts": [
+   "google-fonts"
+  ],
+  "Homebrew font casks": [
+   "homebrew-cask:font-"
+  ],
+  "Debian fonts-* packages": [
+   "debian:fonts-"
+  ],
+  "Wikipedia typeface categories": [
+   "Category:Typefaces",
+   "Category:Serif typefaces",
+   "Category:Old style serif typefaces",
+   "Category:Transitional serif typefaces",
+   "Category:Slab serif typefaces",
+   "Category:Sans-serif typefaces",
+   "Category:Humanist sans-serif typefaces",
+   "Category:Geometric sans-serif typefaces",
+   "Category:Grotesque sans-serif typefaces",
+   "Category:Monospaced typefaces",
+   "Category:Display typefaces",
+   "Category:Script typefaces",
+   "Category:Blackletter typefaces",
+   "Category:Monotype typefaces",
+   "Category:Linotype typefaces",
+   "Category:Adobe typefaces",
+   "Category:Microsoft typefaces",
+   "Category:Apple Inc. typefaces",
+   "Category:Open-source typefaces",
+   "Category:Unicode typefaces"
+  ]
+ },
  "covers": {
   "text serif and sans-serif families": [
-   "google/fonts/ofl",
-   "google/fonts/apache",
+   "google-fonts",
+   "homebrew-cask:font-",
+   "debian:fonts-",
    "Category:Serif typefaces",
    "Category:Old style serif typefaces",
    "Category:Transitional serif typefaces",
@@ -44,39 +71,42 @@
    "Category:Grotesque sans-serif typefaces"
   ],
   "system UI faces": [
-   "src/xnu",
-   "src/linux",
-   "src/freebsd",
    "Category:Microsoft typefaces",
-   "Category:Apple Inc. typefaces"
+   "Category:Apple Inc. typefaces",
+   "Category:Unicode typefaces",
+   "debian:fonts-"
   ],
   "open-source families": [
-   "google/fonts/ofl",
-   "google/fonts/apache"
+   "google-fonts",
+   "debian:fonts-",
+   "Category:Open-source typefaces",
+   "homebrew-cask:font-"
   ],
   "monospace and coding faces": [
    "ryanoasis/nerd-fonts/patched-fonts",
-   "google/fonts/ofl",
+   "google-fonts",
+   "homebrew-cask:font-",
    "Category:Monospaced typefaces"
   ],
   "display and decorative faces": [
-   "google/fonts/ofl",
-   "google/fonts/apache",
-   "Category:Display typefaces"
+   "google-fonts",
+   "Category:Display typefaces",
+   "homebrew-cask:font-"
   ],
   "blackletter and script faces": [
-   "google/fonts/ofl",
+   "google-fonts",
    "Category:Script typefaces",
    "Category:Blackletter typefaces"
   ],
   "symbol and dingbat faces": [
    "ryanoasis/nerd-fonts/patched-fonts",
-   "src/xnu"
+   "debian:fonts-",
+   "Category:Unicode typefaces"
   ],
   "bitmap and pixel faces": [
-   "kernel",
-   "src/linux",
-   "src/freebsd"
+   "google-fonts",
+   "debian:fonts-",
+   "homebrew-cask:font-"
   ]
  },
  "wiki": [
@@ -97,6 +127,8 @@
   "Category:Linotype typefaces",
   "Category:Adobe typefaces",
   "Category:Microsoft typefaces",
-  "Category:Apple Inc. typefaces"
+  "Category:Apple Inc. typefaces",
+  "Category:Open-source typefaces",
+  "Category:Unicode typefaces"
  ]
 }

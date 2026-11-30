@@ -1,0 +1,544 @@
+[
+ {
+  "name": "TeX Gyre Math",
+  "a": {
+   "name": "TeX Gyre Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Topaz Unicode",
+  "a": {
+   "name": "Topaz Unicode",
+   "aliases": [
+    "Topaz"
+   ],
+   "judge": "leak",
+   "evidence": "Topaz Unicode (Amiga 500 \"Topaz\" font updated for the 21st century) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Topaz Unicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Topaz Unicode (Amiga 500 \"Topaz\" font updated for the 21st century) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Umeplus",
+  "a": {
+   "name": "Umeplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Umeplus (Japanese TrueType gothic fonts, based on Umefont and M+Font) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Umeplus Cl",
+  "a": {
+   "name": "Umeplus Cl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Umeplus Cl (Japanese TrueType font, based on Ume Gothic Classic and M+ fonts) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "PakType",
+  "a": null,
+  "b": {
+   "name": "PakType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paktype (PakType free OpenType Urdu fonts) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "AnjaliOldLipi",
+  "a": null,
+  "b": {
+   "name": "AnjaliOldLipi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Anjalioldlipi (AnjaliOldLipi malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Chilanka",
+  "a": null,
+  "b": {
+   "name": "Chilanka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Chilanka (Chilanka malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Dyuthi",
+  "a": null,
+  "b": {
+   "name": "Dyuthi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Dyuthi (Dyuthi malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Gayathri",
+  "a": null,
+  "b": {
+   "name": "Gayathri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Gayathri (Gayathri Malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Karumbi",
+  "a": null,
+  "b": {
+   "name": "Karumbi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Karumbi (Karumbi malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Keraleeyam",
+  "a": null,
+  "b": {
+   "name": "Keraleeyam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Keraleeyam (Keraleeyam malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Manjari",
+  "a": null,
+  "b": {
+   "name": "Manjari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Manjari (Manjari malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Meera",
+  "a": null,
+  "b": {
+   "name": "Meera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Meera (Meera malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Rachana",
+  "a": null,
+  "b": {
+   "name": "Rachana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Rachana (Rachana malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "RaghuMalayalamSans",
+  "a": null,
+  "b": {
+   "name": "RaghuMalayalamSans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Raghumalayalamsans (RaghuMalayalamSans malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Suruma",
+  "a": null,
+  "b": {
+   "name": "Suruma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Suruma (Suruma malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Uroob",
+  "a": null,
+  "b": {
+   "name": "Uroob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smc Uroob (Uroob malayalam font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "TAMu",
+  "a": null,
+  "b": {
+   "name": "TAMu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taml Tamu (TAMu family of non Unicode fonts for Tamil script) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "TSCu",
+  "a": null,
+  "b": {
+   "name": "TSCu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taml Tscu (TSCu family of non Unicode fonts for Tamil script) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-18.txt"
+ },
+ {
+  "name": "Caslon",
+  "a": {
+   "name": "Caslon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caslon (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": {
+   "name": "Caslon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Caslon (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Croscore",
+  "a": {
+   "name": "Croscore",
+   "aliases": [
+    "Croscore fonts"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Croscore fonts (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "DejaVu",
+  "a": {
+   "name": "DejaVu",
+   "aliases": [
+    "DejaVu fonts"
+   ],
+   "judge": "npe",
+   "evidence": "DejaVu fonts (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": {
+   "name": "DejaVu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DejaVu fonts (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Didot",
+  "a": {
+   "name": "Didot",
+   "aliases": [
+    "Didot (typeface)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Didot (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": {
+   "name": "Didot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Didot (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "National Trust",
+  "a": {
+   "name": "National Trust",
+   "aliases": [
+    "National Trust (typeface)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "National Trust (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Noto",
+  "a": {
+   "name": "Noto",
+   "aliases": [
+    "Noto fonts"
+   ],
+   "judge": "leak",
+   "evidence": "Noto fonts (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "SEMI",
+  "a": {
+   "name": "SEMI",
+   "aliases": [
+    "SEMI font"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SEMI font (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "STIX",
+  "a": {
+   "name": "STIX",
+   "aliases": [
+    "STIX Fonts project"
+   ],
+   "judge": "race",
+   "evidence": "STIX Fonts project (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "San Francisco",
+  "a": {
+   "name": "San Francisco",
+   "aliases": [
+    "San Francisco (sans-serif typeface)",
+    "San Francisco (decorative typeface)"
+   ],
+   "judge": "npe",
+   "evidence": "San Francisco (sans-serif typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": {
+   "name": "San Francisco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "San Francisco (sans-serif typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Trajan",
+  "a": {
+   "name": "Trajan",
+   "aliases": [
+    "Trajan (typeface)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Trajan (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": {
+   "name": "Trajan",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Trajan (typeface) (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "University of California Old Style",
+  "a": {
+   "name": "University of California Old Style",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "University of California Old Style (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "WenQuanYi",
+  "a": {
+   "name": "WenQuanYi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WenQuanYi (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": {
+   "name": "WenQuanYi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WenQuanYi (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Zawgyi",
+  "a": {
+   "name": "Zawgyi",
+   "aliases": [
+    "Zawgyi font"
+   ],
+   "judge": "leak",
+   "evidence": "Zawgyi font (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": {
+   "name": "Zawgyi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zawgyi font (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Bembo",
+  "a": {
+   "name": "Bembo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bembo (Wikipedia Category:Old style serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Bembo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bembo (Wikipedia Category:Old style serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Bookman",
+  "a": {
+   "name": "Bookman",
+   "aliases": [
+    "Bookman (typeface)"
+   ],
+   "judge": "leak",
+   "evidence": "Bookman (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Bookman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bookman (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Catull",
+  "a": {
+   "name": "Catull",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Catull (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Constantia",
+  "a": {
+   "name": "Constantia",
+   "aliases": [
+    "Constantia (typeface)"
+   ],
+   "judge": "leak",
+   "evidence": "Constantia (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Constantia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Constantia (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Copperplate Gothic",
+  "a": {
+   "name": "Copperplate Gothic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Copperplate Gothic (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Copperplate Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Copperplate Gothic (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Friz Quadrata",
+  "a": {
+   "name": "Friz Quadrata",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Friz Quadrata (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Friz Quadrata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Friz Quadrata (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "ITC Benguiat",
+  "a": {
+   "name": "ITC Benguiat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ITC Benguiat (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "ITC Benguiat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ITC Benguiat (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Palatino",
+  "a": {
+   "name": "Palatino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palatino (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Palatino",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Palatino (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ }
+]

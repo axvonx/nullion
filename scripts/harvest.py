@@ -14,10 +14,15 @@ Reads scripts/bank/plans/<id>.json:
                                               subcategories, via scripts/bank/recall.py's members())
     "repology": [{"repo": "gentoo", "category": "x11-terms"}],  a distro's package category in the local Repology
                                               extract: its package names are candidates
+    "packages": [{"source": "google-fonts"}, {"source": "homebrew-cask", "prefix": "font-"},
+                 {"source": "debian", "prefix": "fonts-"}]   package registries in ~/nullion-corpora (scripts/fetch-corpora.py
+                                              google-fonts homebrew debian): every Google Fonts family (Google's public list, no
+                                              1,000-entry cap), Homebrew casks / Debian packages by name prefix, cleaned to names
+    "main":     {"<main source>": ["<source>"]}   the scope's "## Main sources" mapped to plan sources (pipeline check)
     "covers":   {"<scope sub-kind>": ["<source>"]}   which source covers each sub-kind of the scope (pipeline check)
     "context":  ["file system"]               optional: counts must co-occur with one of these (scorer)
   }
-At least one of heads, listings, extract or wiki. Writes scripts/bank/mined/<id>/batch-NN.txt, at most BATCH lines each
+At least one of heads, listings, extract, wiki, repology or packages. Writes scripts/bank/mined/<id>/batch-NN.txt, at most BATCH lines each
 (one `## source:` header per source), and prints the next steps. Clones and listings that fail raise.
 """
 import json
@@ -30,6 +35,9 @@ import sys
 REPO = pathlib.Path(__file__).resolve().parent.parent
 CORPORA = pathlib.Path("~/nullion-corpora").expanduser()
 BATCH = 1400
+# Registry lines (package names) go to the filter in smaller batches: on a 500-line batch both Haiku passes silently
+# dropped Le Murmure (fonts-le-murmure) and a third of Debian's fonts, while a 30-line batch kept it (2026-11-29).
+PACKAGE_BATCH = 300
 
 
 def repology_index() -> dict[str, list[str]]:
@@ -65,6 +73,61 @@ def repology_members(spec: dict) -> list[str]:
     if key not in idx:
         raise RuntimeError(f"Repology has no category {spec['category']!r} in repo {spec['repo']!r}")
     return idx[key]
+
+
+NERD_SUFFIX = re.compile(r"\s+Nerd Font(?:\s+(?:Mono|Propo))?$", re.I)
+
+
+def package_members(spec: dict) -> list[str]:
+    """Names from a package registry, cleaned to family names a player would type. Homebrew: the cask's own name
+    ("Fira Code"), a patched "Nerd Font" cask folded into its base family ("AdwaitaMono Nerd Font (Adwaita Mono)" ->
+    "Adwaita Mono"). Debian: the package name without the prefix, hyphens as spaces, words capitalised, then the package's one-line
+    description in parentheses ("Le Murmure (titling font with many variated glyphs)")."""
+    import lzma
+    src = spec.get("source")
+    out: set[str] = set()
+    if src == "google-fonts":
+        f = CORPORA / "google-fonts" / "metadata.json"
+        if not f.is_file():
+            raise RuntimeError("no Google Fonts list: python3 -I scripts/fetch-corpora.py google-fonts")
+        out = {x["family"] for x in json.loads(f.read_text())["familyMetadataList"]}
+    elif src == "homebrew-cask":
+        f = CORPORA / "homebrew" / "cask.json"
+        if not f.is_file():
+            raise RuntimeError("no Homebrew cask list: python3 -I scripts/fetch-corpora.py homebrew")
+        for c in json.loads(f.read_text()):
+            if not c["token"].startswith(spec["prefix"]):
+                continue
+            if not c.get("name"):
+                raise RuntimeError(f"cask {c['token']} has no name")
+            name = c["name"][0]
+            m = re.search(r"\(([^)]+)\)\s*$", name)
+            name = m.group(1) if m and "nerd font" in name.lower() else NERD_SUFFIX.sub("", re.sub(r"\s*\([^)]*\)\s*$", "", name))
+            if name.strip():
+                out.add(name.strip())
+    elif src == "debian":
+        f = CORPORA / "debian" / "Packages.xz"
+        if not f.is_file():
+            raise RuntimeError("no Debian Packages index: python3 -I scripts/fetch-corpora.py debian")
+        for block in lzma.open(f, "rt", errors="replace").read().split("\n\n"):
+            m = re.match(r"Package: (\S+)", block)
+            if m and m.group(1).startswith(spec["prefix"]):
+                rest = m.group(1)[len(spec["prefix"]):]
+                d = re.search(r"^Description: (.+)$", block, re.M)
+                if rest:
+                    # Debian names are cryptic (fonts-le-murmure): the one-line description rides along in
+                    # parentheses so the filter can tell a family from a bundle; it is never part of the name.
+                    name = " ".join(w[:1].upper() + w[1:] for w in rest.split("-"))
+                    out.add(f"{name} ({d.group(1).strip()})" if d else name)
+    else:
+        raise RuntimeError(f"unknown packages source {src!r}")
+    return sorted(out)
+
+
+def package_heading(spec: dict) -> str:
+    return {"google-fonts": "Google Fonts (family names)",
+            "homebrew-cask": f"Homebrew casks {spec.get('prefix')}* (family names)",
+            "debian": f"Debian {spec.get('prefix')}* packages (family names)"}[spec["source"]]
 
 
 def wiki_members(category: str) -> list[str]:
@@ -171,8 +234,8 @@ def main() -> None:
     cid = sys.argv[1]
     plan_path = REPO / "scripts" / "bank" / "plans" / f"{cid}.json"
     plan = json.loads(plan_path.read_text())
-    if not any(plan.get(k) for k in ("heads", "listings", "extract", "wiki", "repology")):
-        raise RuntimeError(f"{plan_path}: needs heads (with trees), listings, extract, wiki or repology")
+    if not any(plan.get(k) for k in ("heads", "listings", "extract", "wiki", "repology", "packages")):
+        raise RuntimeError(f"{plan_path}: needs heads (with trees), listings, extract, wiki, repology or packages")
     bank = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name != "reports"]
     if len(bank) != 1:
         raise RuntimeError(f"{cid}: expected one bank file, found {len(bank)}")
@@ -180,21 +243,26 @@ def main() -> None:
     for spec in plan.get("sparse", []):
         ensure_sparse(spec)
 
-    sections: list[tuple[str, list[str]]] = []
+    sections: list[tuple[str, list[str], int]] = []
     for spec in plan.get("listings", []):
-        sections.append((f"{spec['repo']}/{spec['path']} ({spec.get('type', 'dir')} names)", listing(spec)))
+        sections.append((f"{spec['repo']}/{spec['path']} ({spec.get('type', 'dir')} names)", listing(spec), BATCH))
     for spec in plan.get("repology", []):
         names = repology_members(spec)
         if len(names) < 8:
             raise RuntimeError(f"Repology {spec} has only {len(names)} projects: not a useful source")
-        sections.append((f"Repology {spec['repo']} category {spec['category']} (package names)", names))
+        sections.append((f"Repology {spec['repo']} category {spec['category']} (package names)", names, BATCH))
+    for spec in plan.get("packages", []):
+        names = package_members(spec)
+        if len(names) < 8:
+            raise RuntimeError(f"packages source {spec} has only {len(names)} names: not a useful source")
+        sections.append((package_heading(spec), names, PACKAGE_BATCH))
     for cat in plan.get("wiki", []):
         names = wiki_members(cat)
         if len(names) < 8:
             raise RuntimeError(f"wiki source {cat!r} has only {len(names)} articles: not a useful source")
-        sections.append((f"Wikipedia {cat} (article titles)", names))
+        sections.append((f"Wikipedia {cat} (article titles)", names, BATCH))
     for spec in plan.get("extract", []):  # a registry file in a local tree: one candidate per regex match
-        sections.append((f"{spec['tree']}/{spec['file']} (registry lines)", extract(spec)))
+        sections.append((f"{spec['tree']}/{spec['file']} (registry lines)", extract(spec), BATCH))
     if plan.get("heads"):
         for tree in plan.get("trees", []):
             path = CORPORA / tree
@@ -202,25 +270,29 @@ def main() -> None:
                 raise RuntimeError(f"tree {path} does not exist (add it to sparse, or fix the path)")
             out = run(sys.executable, "-I", str(REPO / "scripts" / "mine-heads.py"), str(bank[0]),
                       ",".join(plan["heads"]), str(path))
-            sections.append((f"{tree} (head nouns: {', '.join(plan['heads'])})", out.rstrip("\n").split("\n")))
+            sections.append((f"{tree} (head nouns: {', '.join(plan['heads'])})", out.rstrip("\n").split("\n"), BATCH))
 
     out_dir = REPO / "scripts" / "bank" / "mined" / cid
     out_dir.mkdir(parents=True, exist_ok=True)
     for old in out_dir.glob("batch-*.txt"):
         old.unlink()
     batches: list[list[str]] = [[]]
-    for title, lines in sections:
+    last_limit = None
+    for title, lines, limit in sections:
         lines = [l for l in lines if l.strip()]
-        for i in range(0, max(1, len(lines)), BATCH):
-            chunk = lines[i : i + BATCH]
-            if len(batches[-1]) + len(chunk) + 1 > BATCH and batches[-1]:
+        if last_limit not in (None, limit) and batches[-1]:  # a small-batch source never shares a batch with a big one
+            batches.append([])
+        last_limit = limit
+        for i in range(0, max(1, len(lines)), limit):
+            chunk = lines[i : i + limit]
+            if len(batches[-1]) + len(chunk) + 1 > limit and batches[-1]:
                 batches.append([])
             batches[-1] += [f"## source: {title}", *chunk]
     if len(batches) > 99:  # the filter reads batch-NN.txt only (two digits): more would be silently skipped
         raise RuntimeError(f"{cid}: {len(batches)} batches (over 99): the plan's sources are far too broad")
     for n, b in enumerate(batches):
         (out_dir / f"batch-{n:02d}.txt").write_text("\n".join(b) + "\n")
-    total = sum(len(l) for _, l in sections)
+    total = sum(len(l) for _, l, _ in sections)
     print(f"{cid}: {total} mined lines from {len(sections)} sources -> {len(batches)} batches in {out_dir.relative_to(REPO)}")
     print("next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py")
 

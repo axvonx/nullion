@@ -1,0 +1,527 @@
+[
+ {
+  "name": "Taigi Unicode",
+  "a": {
+   "name": "Taigi Unicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taigi Unicode (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Beton",
+  "a": {
+   "name": "Beton",
+   "aliases": [
+    "Beton (typeface)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beton (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "City",
+  "a": {
+   "name": "City",
+   "aliases": [
+    "City (typeface)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "City (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Karnak",
+  "a": {
+   "name": "Karnak",
+   "aliases": [
+    "Karnak (typeface)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Karnak (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Memphis",
+  "a": {
+   "name": "Memphis",
+   "aliases": [
+    "Memphis (typeface)"
+   ],
+   "judge": "leak",
+   "evidence": "Memphis (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Memphis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Memphis (typeface) (Wikipedia Category:Slab serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Agency FB",
+  "a": {
+   "name": "Agency FB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Agency FB (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Akzidenz-Grotesk",
+  "a": {
+   "name": "Akzidenz-Grotesk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Akzidenz-Grotesk (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Avenir",
+  "a": {
+   "name": "Avenir",
+   "aliases": [
+    "Avenir (typeface)"
+   ],
+   "judge": "race",
+   "evidence": "Avenir (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Avenir",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Avenir (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Britannic",
+  "a": {
+   "name": "Britannic",
+   "aliases": [
+    "Britannic (typeface)"
+   ],
+   "judge": "leak",
+   "evidence": "Britannic (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Britannic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Britannic (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Eurostile",
+  "a": {
+   "name": "Eurostile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eurostile (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Eurostile",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Eurostile (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "M+ FONTS",
+  "a": {
+   "name": "M+ FONTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M+ FONTS (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Optima",
+  "a": {
+   "name": "Optima",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Optima (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "b": {
+   "name": "Optima",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Optima (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Univers",
+  "a": {
+   "name": "Univers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Univers (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Brush Script",
+  "a": {
+   "name": "Brush Script",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brush Script (Wikipedia Category:Script typefaces (article titles))"
+  },
+  "b": {
+   "name": "Brush Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brush Script (Wikipedia Category:Script typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Broadway",
+  "a": {
+   "name": "Broadway",
+   "aliases": [
+    "Broadway (typeface)"
+   ],
+   "judge": "leak",
+   "evidence": "Broadway (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "b": {
+   "name": "Broadway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Broadway (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Curlz",
+  "a": {
+   "name": "Curlz",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Curlz (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "b": {
+   "name": "Curlz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Curlz (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Zapf Dingbats",
+  "a": {
+   "name": "Zapf Dingbats",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zapf Dingbats (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  "b": {
+   "name": "Zapf Dingbats",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zapf Dingbats (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Jokerman",
+  "a": {
+   "name": "Jokerman",
+   "aliases": [
+    "Jokerman (typeface)"
+   ],
+   "judge": "leak",
+   "evidence": "Jokerman (typeface) (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  "b": {
+   "name": "Jokerman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jokerman (typeface) (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Malabar",
+  "a": {
+   "name": "Malabar",
+   "aliases": [
+    "Malabar (typeface)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Malabar (typeface) (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "ITC Officina",
+  "a": {
+   "name": "ITC Officina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ITC Officina (Wikipedia Category:Monotype typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Fixedsys",
+  "a": {
+   "name": "Fixedsys",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fixedsys (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  "b": {
+   "name": "Fixedsys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fixedsys (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Consolas",
+  "a": {
+   "name": "Consolas",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Consolas (Wikipedia Category:Monospaced typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Cascadia",
+  "a": {
+   "name": "Cascadia",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cascadia Code (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": {
+   "name": "Cascadia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Forte",
+  "a": {
+   "name": "Forte",
+   "aliases": [
+    "Forte (typeface)"
+   ],
+   "judge": "leak",
+   "evidence": "Forte (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "b": {
+   "name": "Forte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forte (typeface) (Wikipedia Category:Display typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Jomolhari Sans",
+  "a": {
+   "name": "Jomolhari Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Greek Font Society",
+  "a": {
+   "name": "Greek Font Society",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Greek Font Society (Wikipedia Category:Open-source typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Kochi Mincho",
+  "a": {
+   "name": "Kochi Mincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Nimbus",
+  "a": {
+   "name": "Nimbus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nimbus Mono L (Wikipedia Category:Typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Andalé",
+  "a": {
+   "name": "Andalé",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Andalé Mono (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Cartier Sans",
+  "a": {
+   "name": "Cartier Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Dubai Sans",
+  "a": {
+   "name": "Dubai Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Ebrima Sans",
+  "a": {
+   "name": "Ebrima Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Faux Cyrillic",
+  "a": null,
+  "b": {
+   "name": "Faux Cyrillic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Polish road signs typeface",
+  "a": null,
+  "b": {
+   "name": "Polish road signs typeface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polish road signs typeface (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Adobe Originals",
+  "a": null,
+  "b": {
+   "name": "Adobe Originals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Hobo",
+  "a": null,
+  "b": {
+   "name": "Hobo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hobo (typeface) (Wikipedia Category:Sans-serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "M+",
+  "a": null,
+  "b": {
+   "name": "M+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Méridien (typeface) (Wikipedia Category:Serif typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Microsoft JhengHei",
+  "a": null,
+  "b": {
+   "name": "Microsoft JhengHei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft JhengHei (Wikipedia Category:Microsoft typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Adobe Jenson Pro",
+  "a": null,
+  "b": {
+   "name": "Adobe Jenson Pro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-19.txt"
+ },
+ {
+  "name": "Bell",
+  "a": null,
+  "b": {
+   "name": "Bell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bell Centennial (Wikipedia Category:Typefaces (article titles))"
+  },
+  "batch": "batch-19.txt"
+ }
+]

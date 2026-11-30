@@ -13,9 +13,16 @@ A named typeface or font family, by the design name people actually say, on any 
 - symbol and dingbat faces: Wingdings, Webdings, Symbol, Zapf Dingbats
 - bitmap and pixel faces: Chicago, Geneva, Terminus, VGA, Monaco (classic Mac bitmap)
 
+## Main sources
+- Google Fonts: Google's full public family list, nearly 2,000 families (no directory-listing cap)
+- Homebrew font casks: every font-* cask, the families people install on a Mac
+- Debian fonts-* packages: the families Linux distributions ship
+- Wikipedia typeface categories: the historical, commercial and system faces no package registry lists
+
 ## In
 - Font families and typefaces named by their design or family name, whether commercial, open-source, historical or current.
 - Symbol, emoji and dingbat fonts that are named as fonts (Wingdings, Apple Color Emoji).
+- Every family listed by a font registry named under Main sources (Google Fonts, Homebrew font casks, Debian fonts-* packages) is a typeface, however obscure or new (Le Murmure, a Velvetyne titling face): keep it. A Debian line is the package's name with its description in parentheses; the description is evidence, never part of the answer's name. Drop only a registry line that is not a single family: a script- or language-support bundle (fonts-indic), a metapackage or a font collection, a symbol-only utility set, or a bare weight or style.
 - Faces named by the family they belong to when people refer to them that way (Helvetica for Helvetica Neue).
 
 ## Out

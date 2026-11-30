@@ -1,0 +1,1358 @@
+{
+ "typeface": [
+  {
+   "name": "IPAmjMincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IPAmjMincho (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ibarra Real Nova",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ibarra Real Nova (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Iceberg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iceberg (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Iceland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iceland (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Idiqlat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Idiqlat (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Imbue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imbue (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Impact",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Impact (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Imperial Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imperial Script (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Imprima",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imprima (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inclusive Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inclusive Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inconsolata",
+   "aliases": [
+    "Inconsolata for Powerline",
+    "Inconsolata LGC",
+    "Inconsolata-dz for Powerline",
+    "Inconsolata-g for Powerline",
+    "InconsolataGo"
+   ],
+   "judge": "npe",
+   "evidence": "Inconsolata (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inder (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Indie Flower",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Indie Flower (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Infini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infini (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ingrid Darling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ingrid Darling (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inika (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inknut Antiqua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inknut Antiqua (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Input",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Input (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inria (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inria Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inria Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inria Serif",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inria Serif (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inspiration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inspiration (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Instrument Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Instrument Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Instrument Serif",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Instrument Serif (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Intel One Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Intel One Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Inter",
+   "aliases": [
+    "Inter Tight"
+   ],
+   "judge": "npe",
+   "evidence": "Inter (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Iosevka",
+   "aliases": [
+    "Iosevka Aile",
+    "Iosevka Charon",
+    "Iosevka Charon Mono",
+    "Iosevka Curly",
+    "Iosevka Curly Slab",
+    "Iosevka Etoile",
+    "Iosevka Slab",
+    "Iosevka Term",
+    "Iosevka Term Slab",
+    "Iosevka-Comfy"
+   ],
+   "judge": "race",
+   "evidence": "Iosevka (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ioskeley Mono",
+   "aliases": [
+    "Ioskeley Mono Term"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ioskeley Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Iranian Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iranian Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Iranian Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iranian Serif (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Irish Grover",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Irish Grover (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Island Moments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Island Moments (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Isometra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Isometra (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Istok Web",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Istok Web (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Italiana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Italiana (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Italianno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Italianno (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Itim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Itim (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jaapokki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jaapokki (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jacquard 12",
+   "aliases": [
+    "Jacquard 12 Charted"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jacquard 12 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jacquard 24",
+   "aliases": [
+    "Jacquard 24 Charted"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jacquard 24 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jacquarda Bastarda 9",
+   "aliases": [
+    "Jacquarda Bastarda 9 Charted"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jacquarda Bastarda 9 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jacques Francois",
+   "aliases": [
+    "Jacques Francois Shadow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jacques Francois (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jaini",
+   "aliases": [
+    "Jaini Purva"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jaini (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jaldi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jaldi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jaro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jaro (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jeju Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jeju Gothic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jeju Hallasan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jeju Hallasan (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jeju Myeongjo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jeju Myeongjo (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jersey 10",
+   "aliases": [
+    "Jersey 10 Charted",
+    "Jersey 15",
+    "Jersey 15 Charted",
+    "Jersey 20",
+    "Jersey 20 Charted",
+    "Jersey 25",
+    "Jersey 25 Charted"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jersey 10 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "JetBrains Mono",
+   "aliases": [
+    "JetBrains Maple Mono",
+    "JetBrains Maple Mono NF"
+   ],
+   "judge": "race",
+   "evidence": "JetBrains Maple Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jetendard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jetendard (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jim Nightshade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jim Nightshade (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Joan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joan (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jockey One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jockey One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jolly Lodger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jolly Lodger (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jomhuria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jomhuria (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jomolhari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jomolhari (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Joscelyn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joscelyn (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Josefin Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Josefin Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Josefin Slab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Josefin Slab (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jost",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jost (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Joti One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joti One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jua (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Judson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Judson (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Juisee",
+   "aliases": [
+    "Juisee NF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Juisee (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Julee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Julee (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "JuliaMono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JuliaMono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Julius Sans One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Julius Sans One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Junction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Junction (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Junge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Junge (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Junicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Junicode (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Jura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jura (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Just Another Hand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Just Another Hand (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Just Me Again Down Here",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Just Me Again Down Here (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "K2D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "K2D (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kablammo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kablammo (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kadwa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kadwa (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kaisei Decol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaisei Decol (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kaisei HarunoUmi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaisei HarunoUmi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kaisei Opti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaisei Opti (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kaisei Tokumin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaisei Tokumin (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kaiso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaiso (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kalam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kalam (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kalnia",
+   "aliases": [
+    "Kalnia Glaze"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kalnia (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kameron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kameron (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kanchenjunga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kanchenjunga (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kanit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kanit (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kantumruy Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kantumruy Pro (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kapakana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kapakana (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Karantina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karantina (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Karla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Karla (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Karma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karma (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Katibeh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Katibeh (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kaushan Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaushan Script (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kavivanar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kavivanar (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kavoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kavoon (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kawkab Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kawkab Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kay Pho Du",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kay Pho Du (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kdam Thmor Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kdam Thmor Pro (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Keania One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keania One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kedebideri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kedebideri (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kelly Slab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kelly Slab (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kenia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kenia (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Khand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Khand (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Khula",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Khula (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Khyay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Khyay (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kikai Chokoku JIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kikai Chokoku JIS (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kimberella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kimberella (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kings",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kings (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kirang Haerang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kirang Haerang (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kite One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kite One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kiwi Maru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kiwi Maru (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Klee One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Klee One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Knewave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Knewave (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ko Pub Batang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ko Pub Batang (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "KoHo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KoHo (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kodchasan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kodchasan (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kode Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kode Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Koh Santepheap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Koh Santepheap (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kokoro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kokoro (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kolker Brush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kolker Brush (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Konkhmer Sleokchher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Konkhmer Sleokchher (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kosugi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kosugi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kosugi Maru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kosugi Maru (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kotta One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kotta One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Koulen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Koulen (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kranky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kranky (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kreative Square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kreative Square (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kreon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kreon (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kripa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kripa (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kristi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kristi (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Krona One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krona One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Krub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krub (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kufam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kufam (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kulim Park",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kulim Park (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kumar One",
+   "aliases": [
+    "Kumar One Outline"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kumar One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kumbh Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kumbh Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Kurale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kurale (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LINE Seed JP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LINE Seed JP (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LXGW Bright",
+   "aliases": [
+    "LXGW Bright GB",
+    "LXGW Bright TC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LXGW Bright (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LXGW Marker Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LXGW Marker Gothic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LXGW Neo ZhiSong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LXGW Neo ZhiSong (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LXGW NeoXiHei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LXGW NeoXiHei (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LXGW SimXiHei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LXGW SimXiHei (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LXGW SimZhiSong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LXGW SimZhiSong (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LXGW WenKai",
+   "aliases": [
+    "LXGW WenKai GB",
+    "LXGW WenKai GB Lite",
+    "LXGW WenKai Lite",
+    "LXGW WenKai TC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LXGW WenKai (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LXGW WenKai Mono TC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LXGW WenKai Mono TC (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "La Belle Aurore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "La Belle Aurore (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Labrada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Labrada (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lacquer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lacquer (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Laila",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Laila (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lakki Reddy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lakki Reddy (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lalezar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lalezar (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lancelot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lancelot (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Langar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Langar (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Langdon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Langdon (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "LanguageGeek Aboriginal Sans Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LanguageGeek Aboriginal Sans Serif (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Last Resort",
+   "aliases": [
+    "Last Resort High-Efficiency"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Last Resort (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lateef",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lateef (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Latin Modern",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Latin Modern (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lato",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lato (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lavishly Yours",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lavishly Yours (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "League Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "League Gothic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "League Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "League Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "League Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "League Script (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "League Spartan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "League Spartan (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Leckerli One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leckerli One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ledger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ledger (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lekton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lekton (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Leland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leland (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lemon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lemon (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lemonada",
+   "aliases": [
+    "Lemonada VF Beta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lemonada (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lexend",
+   "aliases": [
+    "Lexend Deca",
+    "Lexend Exa",
+    "Lexend Giga",
+    "Lexend Mega",
+    "Lexend Peta",
+    "Lexend Tera",
+    "Lexend Zetta"
+   ],
+   "judge": "race",
+   "evidence": "Lexend (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lexica Ultralegible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lexica Ultralegible (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Liberation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Liberation (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Liberation Mono",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Liberation Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libertinus Keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Libertinus Keyboard (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libertinus Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Libertinus Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libertinus Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Libertinus Sans (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libertinus Serif",
+   "aliases": [
+    "Libertinus Serif Display"
+   ],
+   "judge": "race",
+   "evidence": "Libertinus Serif (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libre Barcode 128",
+   "aliases": [
+    "Libre Barcode 128 Text"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Libre Barcode 128 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libre Barcode 39",
+   "aliases": [
+    "Libre Barcode 39 Extended",
+    "Libre Barcode 39 Extended Text",
+    "Libre Barcode 39 Text",
+    "Libre Barcode EAN13 Text"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Libre Barcode 39 (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libre Baskerville",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Libre Baskerville (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libre Bodoni",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Libre Bodoni (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libre Caslon Text",
+   "aliases": [
+    "Libre Caslon Condensed"
+   ],
+   "judge": "race",
+   "evidence": "Libre Caslon Condensed (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libre Caslon Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Libre Caslon Display (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libre Franklin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Libre Franklin (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Libron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Libron (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Licorice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Licorice (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Life Savers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Life Savers (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Liga Comic Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liga Comic Mono (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Ligature Symbols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ligature Symbols (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lilex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lilex (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lilita One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lilita One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lily Script One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lily Script One (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Limelight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Limelight (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Linden Hill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linden Hill (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Linefont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linefont (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Linux Biolinum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linux Biolinum (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Linux Libertine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linux Libertine (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lisu Bosa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lisu Bosa (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Liter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liter (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Literata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Literata (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Literation Mono",
+   "aliases": [
+    "Literation Mono for Powerline"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Literation Mono for Powerline (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Liu Jian Mao Cao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liu Jian Mao Cao (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Livvic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Livvic (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lobster",
+   "aliases": [
+    "Lobster Two"
+   ],
+   "judge": "leak",
+   "evidence": "Lobster (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Lohit",
+   "aliases": [
+    "Lohit Bengali",
+    "Lohit Tamil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lohit (Homebrew casks font-* (family names))"
+  },
+  {
+   "name": "Londrina Solid",
+   "aliases": [
+    "Londrina Outline",
+    "Londrina Shadow",
+    "Londrina Sketch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Londrina Outline (Homebrew casks font-* (family names))"
+  }
+ ],
+ "womm_candidates": [
+  "Iosevka",
+  "Libertinus Serif",
+  "Linux Libertine"
+ ],
+ "bitflip_candidates": [
+  "Junicode",
+  "Last Resort",
+  "Lexica Ultralegible"
+ ]
+}

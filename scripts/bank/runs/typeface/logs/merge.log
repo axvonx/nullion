@@ -76,3 +76,1699 @@ $ npm run bank:index  [1s, exit 0]
    Duration  258ms (transform 63%, tests 20%, import 16%, worker 1%)
 
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py typeface /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion/scripts/bank/mined/typeface/agreed /Users/axvon/nullion/scripts/bank/mined/typeface/resolved  [0s, exit 0]
+note: Fira Mono: batches disagree (race vs npe); keeping the shallower
+note: JetBrains Mono: batches disagree (race vs npe); keeping the shallower
+note: Cascadia Code: batches disagree (race vs leak); keeping the shallower
+note: Inconsolata: batches disagree (race vs npe); keeping the shallower
+note: Anonymous Pro: batches disagree (race vs leak); keeping the shallower
+note: Martian Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Share Tech Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Space Mono: batches disagree (race vs npe); keeping the shallower
+note: Tinos: batches disagree (race vs leak); keeping the shallower
+note: Victor Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Hack: batches disagree (race vs leak); keeping the shallower
+note: Iosevka: batches disagree (race vs leak); keeping the shallower
+note: Atkinson Hyperlegible: batches disagree (leak vs race); keeping the shallower
+note: Monoid: batches disagree (heisenbug vs race); keeping the shallower
+note: Droid Sans Mono: batches disagree (race vs leak); keeping the shallower
+note: Lato: batches disagree (off-by-one vs npe); keeping the shallower
+note: Montserrat: batches disagree (off-by-one vs npe); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Ubuntu: batches disagree (race vs npe); keeping the shallower
+note: Tinos: batches disagree (leak vs race); keeping the shallower
+note: Silkscreen: batches disagree (leak vs race); keeping the shallower
+note: Terminus: batches disagree (heisenbug vs race); keeping the shallower
+note: Recursive: batches disagree (heisenbug vs race); keeping the shallower
+note: UnifrakturMaguntia: batches disagree (heisenbug vs race); keeping the shallower
+note: Courier Prime: batches disagree (npe vs race); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: DejaVu Sans: batches disagree (leak vs npe); keeping the shallower
+note: Trebuchet MS: batches disagree (off-by-one vs leak); keeping the shallower
+note: Anonymous Pro: batches disagree (leak vs race); keeping the shallower
+note: Monofur: batches disagree (heisenbug vs race); keeping the shallower
+note: Mononoki: batches disagree (heisenbug vs race); keeping the shallower
+note: EB Garamond: batches disagree (npe vs race); keeping the shallower
+note: Linux Libertine: batches disagree (leak vs race); keeping the shallower
+note: Computer Modern: batches disagree (leak vs race); keeping the shallower
+note: Comic Neue: batches disagree (leak vs race); keeping the shallower
+note: Dancing Script: batches disagree (off-by-one vs race); keeping the shallower
+note: Bebas Neue: batches disagree (npe vs race); keeping the shallower
+note: Lobster: batches disagree (npe vs race); keeping the shallower
+note: Quicksand: batches disagree (npe vs race); keeping the shallower
+note: Atkinson Hyperlegible: batches disagree (leak vs race); keeping the shallower
+note: Spleen: batches disagree (heisenbug vs race); keeping the shallower
+note: Nimbus Sans: batches disagree (heisenbug vs race); keeping the shallower
+note: Inter: batches disagree (npe vs race); keeping the shallower
+note: Mrs Eaves: batches disagree (race vs heisenbug); keeping the shallower
+note: San Francisco: batches disagree (npe vs race); keeping the shallower
+note: Transport: batches disagree (race vs heisenbug); keeping the shallower
+note: Comic Neue: batches disagree (leak vs race); keeping the shallower
+note: Bell Gothic: batches disagree (race vs heisenbug); keeping the shallower
+note: Stempel Schneidler: batches disagree (race vs heisenbug); keeping the shallower
+note: Walbaum: batches disagree (race vs heisenbug); keeping the shallower
+note: Cascadia Code: batches disagree (leak vs race); keeping the shallower
+note: Charis SIL: batches disagree (race vs heisenbug); keeping the shallower
+note: Computer Modern: batches disagree (leak vs race); keeping the shallower
+note: DejaVu Sans: batches disagree (npe vs race); keeping the shallower
+note: EB Garamond: batches disagree (npe vs race); keeping the shallower
+note: Unifont: batches disagree (race vs heisenbug); keeping the shallower
+note: Inconsolata: batches disagree (npe vs race); keeping the shallower
+note: Junicode: batches disagree (race vs heisenbug); keeping the shallower
+note: Lato: batches disagree (off-by-one vs race); keeping the shallower
+note: Libertinus: batches disagree (race vs heisenbug); keeping the shallower
+note: Linux Libertine: batches disagree (leak vs race); keeping the shallower
+note: Lucida Sans Unicode: batches disagree (race vs leak); keeping the shallower
+note: Merriweather: batches disagree (npe vs race); keeping the shallower
+note: Nimbus Roman No. 9 L: batches disagree (race vs heisenbug); keeping the shallower
+note: Nimbus Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans: batches disagree (npe vs race); keeping the shallower
+note: OCR-B: batches disagree (race vs heisenbug); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs race); keeping the shallower
+note: OpenDyslexic: batches disagree (race vs heisenbug); keeping the shallower
+note: Overpass: batches disagree (race vs heisenbug); keeping the shallower
+note: Roboto: batches disagree (npe vs race); keeping the shallower
+note: Ubuntu: batches disagree (npe vs race); keeping the shallower
+note: Ubuntu Titling: batches disagree (race vs heisenbug); keeping the shallower
+note: Zilla Slab: batches disagree (race vs heisenbug); keeping the shallower
+note: DejaVu Sans: batches disagree (npe vs race); keeping the shallower
+note: PragmataPro: batches disagree (race vs heisenbug); keeping the shallower
+note: Arial Unicode MS: batches disagree (npe vs leak); keeping the shallower
+note: Candara: batches disagree (race vs heisenbug); keeping the shallower
+note: Constantia: batches disagree (race vs heisenbug); keeping the shallower
+note: Corbel: batches disagree (race vs heisenbug); keeping the shallower
+note: Microsoft YaHei: batches disagree (race vs heisenbug); keeping the shallower
+note: Nirmala UI: batches disagree (race vs heisenbug); keeping the shallower
+note: Segoe: batches disagree (npe vs race); keeping the shallower
+note: Tahoma: batches disagree (leak vs race); keeping the shallower
+note: Chicago: batches disagree (leak vs race); keeping the shallower
+note: Menlo: batches disagree (npe vs race); keeping the shallower
+note: Monaco: batches disagree (leak vs race); keeping the shallower
+note: New York: batches disagree (race vs heisenbug); keeping the shallower
+note: Inconsolata: batches disagree (npe vs heisenbug); keeping the shallower
+note: Inconsolata: batches disagree (npe vs heisenbug); keeping the shallower
+note: Noto Sans: batches disagree (npe vs race); keeping the shallower
+note: Nosifer: batches disagree (leak vs race); keeping the shallower
+note: GFS Neohellenic: batches disagree (race vs heisenbug); keeping the shallower
+note: Permanent Marker: batches disagree (race vs leak); keeping the shallower
+note: IBM Plex Mono: batches disagree (race vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (leak vs race); keeping the shallower
+note: Google Sans Code: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Color Emoji: batches disagree (leak vs race); keeping the shallower
+note: Noto Sans: batches disagree (npe vs race); keeping the shallower
+note: Atkinson Hyperlegible Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Intel One Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Raleway: batches disagree (npe vs leak); keeping the shallower
+note: Roboto: batches disagree (npe vs race); keeping the shallower
+note: Roboto: batches disagree (npe vs race); keeping the shallower
+note: Roboto Mono: batches disagree (race vs npe); keeping the shallower
+note: Share Tech: batches disagree (race vs heisenbug); keeping the shallower
+note: Source Code Pro: batches disagree (race vs npe); keeping the shallower
+note: Tomorrow: batches disagree (race vs heisenbug); keeping the shallower
+note: Ubuntu: batches disagree (npe vs leak); keeping the shallower
+note: Ubuntu: batches disagree (npe vs race); keeping the shallower
+note: Ubuntu: batches disagree (npe vs race); keeping the shallower
+note: VT323: batches disagree (race vs leak); keeping the shallower
+note: Cormorant Garamond: batches disagree (leak vs race); keeping the shallower
+note: Liberation Mono: batches disagree (race vs npe); keeping the shallower
+note: Consolas: batches disagree (npe vs leak); keeping the shallower
+note: Comic Neue: batches disagree (leak vs race); keeping the shallower
+note: Fira Mono: batches disagree (npe vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (leak vs race); keeping the shallower
+note: Liberation: batches disagree (race vs leak); keeping the shallower
+note: DejaVu Sans: batches disagree (npe vs race); keeping the shallower
+note: Commit Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Departure Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Fantasque Sans Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Hasklig: batches disagree (heisenbug vs race); keeping the shallower
+note: Envy Code R: batches disagree (heisenbug vs race); keeping the shallower
+note: D2Coding: batches disagree (heisenbug vs race); keeping the shallower
+note: Meslo: batches disagree (heisenbug vs race); keeping the shallower
+note: Doulos SIL: batches disagree (heisenbug vs race); keeping the shallower
+note: Cantarell: batches disagree (race vs leak); keeping the shallower
+note: Josefin Sans: batches disagree (race vs leak); keeping the shallower
+note: Dancing Script: batches disagree (off-by-one vs npe); keeping the shallower
+note: Bungee: batches disagree (race vs leak); keeping the shallower
+note: Lexend: batches disagree (race vs leak); keeping the shallower
+note: Google Sans: batches disagree (race vs leak); keeping the shallower
+note: IBM Plex Mono: batches disagree (leak vs race); keeping the shallower
+note: Bitcount: batches disagree (race vs heisenbug); keeping the shallower
+note: Dotum: batches disagree (race vs leak); keeping the shallower
+note: Lohit: batches disagree (heisenbug vs race); keeping the shallower
+note: Junicode: batches disagree (race vs heisenbug); keeping the shallower
+note: Caladea: batches disagree (heisenbug vs race); keeping the shallower
+note: Merriweather: batches disagree (npe vs leak); keeping the shallower
+note: Fruktur: batches disagree (race vs heisenbug); keeping the shallower
+note: Anton: batches disagree (npe vs race); keeping the shallower
+note: Creepster: batches disagree (leak vs race); keeping the shallower
+note: Monoton: batches disagree (leak vs race); keeping the shallower
+note: DejaVu Sans Mono: batches disagree (race vs leak); keeping the shallower
+note: Roboto Mono: batches disagree (npe vs race); keeping the shallower
+note: New York: batches disagree (race vs leak); keeping the shallower
+note: STIX: batches disagree (heisenbug vs race); keeping the shallower
+note: Pacifico: batches disagree (off-by-one vs npe); keeping the shallower
+note: Oswald: batches disagree (off-by-one vs npe); keeping the shallower
+note: Zilla Slab: batches disagree (race vs heisenbug); keeping the shallower
+note: Rubik: batches disagree (npe vs race); keeping the shallower
+note: Work Sans: batches disagree (leak vs race); keeping the shallower
+note: PT Serif: batches disagree (leak vs race); keeping the shallower
+note: Poppins: batches disagree (npe vs race); keeping the shallower
+note: Quicksand: batches disagree (npe vs race); keeping the shallower
+note: Yanone Kaffeesatz: batches disagree (race vs heisenbug); keeping the shallower
+note: Vollkorn: batches disagree (race vs heisenbug); keeping the shallower
+note: Sofia Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Radio Canada: batches disagree (heisenbug vs race); keeping the shallower
+note: Space Mono: batches disagree (npe vs race); keeping the shallower
+note: Georgia: batches disagree (off-by-one vs npe); keeping the shallower
+note: Lato: batches disagree (off-by-one vs npe); keeping the shallower
+note: Montserrat: batches disagree (off-by-one vs npe); keeping the shallower
+note: Source Code Pro: batches disagree (npe vs race); keeping the shallower
+note: DejaVu Sans: batches disagree (npe vs race); keeping the shallower
+note: Liberation: batches disagree (leak vs npe); keeping the shallower
+note: Hack: batches disagree (leak vs race); keeping the shallower
+note: Inconsolata: batches disagree (npe vs race); keeping the shallower
+note: Cascadia Code: batches disagree (leak vs npe); keeping the shallower
+note: Charcoal: batches disagree (heisenbug vs race); keeping the shallower
+note: Caslon Antique: batches disagree (heisenbug vs race); keeping the shallower
+note: Century Gothic: batches disagree (leak vs npe); keeping the shallower
+note: Yanone Kaffeesatz: batches disagree (race vs heisenbug); keeping the shallower
+note: M+: batches disagree (heisenbug vs race); keeping the shallower
+note: DotGothic16: batches disagree (race vs heisenbug); keeping the shallower
+note: Rail Alphabet: batches disagree (heisenbug vs race); keeping the shallower
+note: Bell Centennial: batches disagree (heisenbug vs race); keeping the shallower
+note: Simplified Arabic: batches disagree (heisenbug vs race); keeping the shallower
+note: Microsoft Sans Serif: batches disagree (race vs leak); keeping the shallower
+note: Perpetua: batches disagree (heisenbug vs race); keeping the shallower
+note: Caledonia: batches disagree (heisenbug vs race); keeping the shallower
+note: Calisto MT: batches disagree (heisenbug vs race); keeping the shallower
+note: Warnock: batches disagree (heisenbug vs race); keeping the shallower
+note: Imprint: batches disagree (heisenbug vs race); keeping the shallower
+note: Algerian: batches disagree (leak vs race); keeping the shallower
+note: Clearface: batches disagree (heisenbug vs race); keeping the shallower
+note: Joanna: batches disagree (heisenbug vs race); keeping the shallower
+note: Eras: batches disagree (heisenbug vs race); keeping the shallower
+note: Gautami: batches disagree (heisenbug vs race); keeping the shallower
+note: Fixedsys: batches disagree (race vs leak); keeping the shallower
+note: Cabin: batches disagree (leak vs race); keeping the shallower
+note: Latin Modern: batches disagree (leak vs race); keeping the shallower
+note: FreeFont: batches disagree (heisenbug vs race); keeping the shallower
+note: Monoid: batches disagree (race vs heisenbug); keeping the shallower
+note: WenQuanYi: batches disagree (heisenbug vs race); keeping the shallower
+note: Haettenschweiler: batches disagree (leak vs race); keeping the shallower
+note: Merriweather: batches disagree (npe vs race); keeping the shallower
+note: Cochin: batches disagree (leak vs race); keeping the shallower
+note: Rockwell: batches disagree (race vs npe); keeping the shallower
+note: Optima: batches disagree (race vs npe); keeping the shallower
+note: OCR-A: batches disagree (race vs heisenbug); keeping the shallower
+note: Cambria: batches disagree (race vs leak); keeping the shallower
+note: Georgia: batches disagree (off-by-one vs npe); keeping the shallower
+note: Trebuchet MS: batches disagree (off-by-one vs npe); keeping the shallower
+note: /Users/axvon/nullion/scripts/bank/mined/typeface/resolved: alias target 'Martian Mono' is not in the bank file; skipped
+note: /Users/axvon/nullion/scripts/bank/mined/typeface/resolved: alias target 'D2 Coding' is not in the bank file; skipped
+typeface: 1108 new candidates -> /Users/axvon/nullion/scripts/bank/mined/typeface/final.json; 0 aliases added to bank/data-graphics-algorithms/typeface.md
+
+--- haiku call, 11s, exit 0, prompt 2715 chars, stdout 1095 chars
+{"0": "same", "1": "same", "2": "same", "3": "same", "4": "different", "5": "different", "6": "same", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "same", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "same", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2758 in, 2716 out
+--- haiku call, 9s, exit 0, prompt 2871 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2838 in, 1962 out
+--- haiku call, 8s, exit 0, prompt 2881 chars, stdout 1125 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "same", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2884 in, 1903 out
+--- haiku call, 4s, exit 0, prompt 2694 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2806 in, 765 out
+--- haiku call, 7s, exit 0, prompt 3603 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3261 in, 1698 out
+--- haiku call, 3s, exit 0, prompt 1937 chars, stdout 750 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different"}
+stderr: usage: 2309 in, 532 out
+--- haiku call, 5s, exit 0, prompt 21107 chars, stdout 45 chars
+{"bitflip": "Atarist", "womm": ["Wingdings"]}
+stderr: usage: 13472 in, 804 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion-corpora  [2s, exit 0]
+typeface: filled 1100 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  21:55:56
+   Duration  249ms (transform 61%, tests 22%, import 16%, worker 1%)
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py typeface /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion/scripts/bank/mined/typeface/agreed /Users/axvon/nullion/scripts/bank/mined/typeface/resolved  [0s, exit 0]
+note: Cascadia Code: batches disagree (npe vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs leak); keeping the shallower
+note: Fira Code: batches disagree (npe vs off-by-one); keeping the shallower
+note: Fira Mono: batches disagree (race vs leak); keeping the shallower
+note: Intel One Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Lekton: batches disagree (heisenbug vs race); keeping the shallower
+note: Lilex: batches disagree (heisenbug vs race); keeping the shallower
+note: Tinos: batches disagree (race vs leak); keeping the shallower
+note: Fira Code: batches disagree (off-by-one vs npe); keeping the shallower
+note: Inter: batches disagree (off-by-one vs npe); keeping the shallower
+note: Bebas Neue: batches disagree (leak vs npe); keeping the shallower
+note: Lobster: batches disagree (leak vs npe); keeping the shallower
+note: Hack: batches disagree (npe vs race); keeping the shallower
+note: Monaspace: batches disagree (leak vs race); keeping the shallower
+note: Droid Sans Mono: batches disagree (race vs leak); keeping the shallower
+note: Liberation Mono: batches disagree (race vs npe); keeping the shallower
+note: Gentium Plus: batches disagree (heisenbug vs race); keeping the shallower
+note: Charis SIL: batches disagree (heisenbug vs race); keeping the shallower
+note: Caveat: batches disagree (leak vs race); keeping the shallower
+note: Bungee: batches disagree (leak vs race); keeping the shallower
+note: Audiowide: batches disagree (leak vs race); keeping the shallower
+note: Google Sans: batches disagree (race vs leak); keeping the shallower
+note: Departure Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Envy Code R: batches disagree (heisenbug vs race); keeping the shallower
+note: Carlito: batches disagree (race vs leak); keeping the shallower
+note: Caladea: batches disagree (race vs leak); keeping the shallower
+note: Cousine: batches disagree (race vs leak); keeping the shallower
+note: Arimo: batches disagree (race vs leak); keeping the shallower
+note: Bitcount: batches disagree (heisenbug vs race); keeping the shallower
+note: Jersey 10: batches disagree (heisenbug vs race); keeping the shallower
+note: Monoton: batches disagree (leak vs race); keeping the shallower
+note: Comic Neue: batches disagree (leak vs race); keeping the shallower
+note: Roboto: batches disagree (off-by-one vs npe); keeping the shallower
+note: Ubuntu: batches disagree (off-by-one vs npe); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Noto Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Noto Serif: batches disagree (race vs npe); keeping the shallower
+note: Noto Color Emoji: batches disagree (leak vs npe); keeping the shallower
+note: Noto Sans: batches disagree (off-by-one vs race); keeping the shallower
+note: Pacifico: batches disagree (leak vs npe); keeping the shallower
+note: Poppins: batches disagree (off-by-one vs npe); keeping the shallower
+note: Permanent Marker: batches disagree (leak vs npe); keeping the shallower
+note: Sedgwick Ave: batches disagree (heisenbug vs leak); keeping the shallower
+note: Tinos: batches disagree (leak vs race); keeping the shallower
+note: Press Start 2P: batches disagree (npe vs leak); keeping the shallower
+note: ProFont: batches disagree (heisenbug vs race); keeping the shallower
+note: Trebuchet MS: batches disagree (off-by-one vs npe); keeping the shallower
+note: San Francisco Pro: batches disagree (leak vs npe); keeping the shallower
+note: Roboto: batches disagree (off-by-one vs npe); keeping the shallower
+note: Ubuntu: batches disagree (off-by-one vs npe); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Inter: batches disagree (off-by-one vs npe); keeping the shallower
+note: Lato: batches disagree (npe vs leak); keeping the shallower
+note: Liberation Mono: batches disagree (npe vs leak); keeping the shallower
+note: DejaVu Sans: batches disagree (off-by-one vs leak); keeping the shallower
+note: Inconsolata: batches disagree (npe vs leak); keeping the shallower
+note: JetBrains Mono: batches disagree (npe vs race); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs race); keeping the shallower
+note: Hack: batches disagree (npe vs race); keeping the shallower
+note: Terminus: batches disagree (leak vs race); keeping the shallower
+note: Linux Libertine: batches disagree (leak vs race); keeping the shallower
+note: Merriweather: batches disagree (npe vs race); keeping the shallower
+note: Computer Modern: batches disagree (leak vs race); keeping the shallower
+note: Comic Neue: batches disagree (leak vs race); keeping the shallower
+note: Bebas Neue: batches disagree (npe vs race); keeping the shallower
+note: Dancing Script: batches disagree (npe vs race); keeping the shallower
+note: Lobster: batches disagree (npe vs race); keeping the shallower
+note: Montserrat: batches disagree (npe vs race); keeping the shallower
+note: Georgia: batches disagree (off-by-one vs npe); keeping the shallower
+note: Inter: batches disagree (off-by-one vs race); keeping the shallower
+note: Trajan: batches disagree (race vs npe); keeping the shallower
+note: Comic Neue: batches disagree (leak vs race); keeping the shallower
+note: Libre Caslon Text: batches disagree (race vs npe); keeping the shallower
+note: Hoefler Text: batches disagree (race vs npe); keeping the shallower
+note: Myriad: batches disagree (race vs npe); keeping the shallower
+note: Source Code Pro: batches disagree (npe vs race); keeping the shallower
+note: Noto Sans: batches disagree (off-by-one vs race); keeping the shallower
+note: Segoe: batches disagree (leak vs npe); keeping the shallower
+note: Tahoma: batches disagree (npe vs off-by-one); keeping the shallower
+note: Trebuchet MS: batches disagree (off-by-one vs npe); keeping the shallower
+note: Chicago: batches disagree (leak vs npe); keeping the shallower
+note: Geneva: batches disagree (leak vs npe); keeping the shallower
+note: Lucida Grande: batches disagree (race vs npe); keeping the shallower
+note: Computer Modern: batches disagree (leak vs race); keeping the shallower
+note: Junicode: batches disagree (race vs heisenbug); keeping the shallower
+note: Lato: batches disagree (npe vs race); keeping the shallower
+note: Linux Libertine: batches disagree (leak vs race); keeping the shallower
+note: Merriweather: batches disagree (npe vs race); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Roboto: batches disagree (off-by-one vs npe); keeping the shallower
+note: Ubuntu: batches disagree (off-by-one vs npe); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs race); keeping the shallower
+note: EB Garamond: batches disagree (race vs npe); keeping the shallower
+note: Inconsolata: batches disagree (npe vs leak); keeping the shallower
+note: Noto Sans: batches disagree (off-by-one vs heisenbug); keeping the shallower
+note: Noto Sans: batches disagree (off-by-one vs leak); keeping the shallower
+note: Noto Sans: batches disagree (off-by-one vs leak); keeping the shallower
+note: Noto Sans: batches disagree (off-by-one vs race); keeping the shallower
+note: Bungee: batches disagree (leak vs race); keeping the shallower
+note: Bungee: batches disagree (leak vs race); keeping the shallower
+note: Bungee: batches disagree (leak vs race); keeping the shallower
+note: Bungee: batches disagree (leak vs race); keeping the shallower
+note: Bungee: batches disagree (leak vs race); keeping the shallower
+note: Bungee: batches disagree (leak vs race); keeping the shallower
+note: Quicksand: batches disagree (race vs npe); keeping the shallower
+note: Ubuntu Mono: batches disagree (race vs npe); keeping the shallower
+note: Work Sans: batches disagree (race vs npe); keeping the shallower
+note: Great Vibes: batches disagree (leak vs npe); keeping the shallower
+note: Abril Fatface: batches disagree (leak vs race); keeping the shallower
+note: Bitstream Vera Sans Mono: batches disagree (race vs leak); keeping the shallower
+note: Cantarell: batches disagree (race vs leak); keeping the shallower
+note: Fruktur: batches disagree (heisenbug vs race); keeping the shallower
+note: Anton: batches disagree (leak vs race); keeping the shallower
+note: Libre Baskerville: batches disagree (race vs npe); keeping the shallower
+note: Hasklig: batches disagree (race vs heisenbug); keeping the shallower
+note: DejaVu Sans Mono: batches disagree (npe vs leak); keeping the shallower
+note: Fira Mono: batches disagree (leak vs race); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs race); keeping the shallower
+note: Monoid: batches disagree (heisenbug vs race); keeping the shallower
+note: Source Code Pro: batches disagree (npe vs race); keeping the shallower
+note: Ubuntu Mono: batches disagree (npe vs race); keeping the shallower
+note: Noto Sans: batches disagree (off-by-one vs race); keeping the shallower
+note: Roboto: batches disagree (off-by-one vs npe); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Cormorant: batches disagree (race vs heisenbug); keeping the shallower
+note: Libre Bodoni: batches disagree (race vs npe); keeping the shallower
+note: Lora: batches disagree (race vs npe); keeping the shallower
+note: Frank Ruhl Libre: batches disagree (heisenbug vs race); keeping the shallower
+note: Sorts Mill Goudy: batches disagree (race vs heisenbug); keeping the shallower
+note: Goudy Bookletter 1911: batches disagree (race vs heisenbug); keeping the shallower
+note: Brygada 1918: batches disagree (race vs heisenbug); keeping the shallower
+note: Lusitana: batches disagree (race vs heisenbug); keeping the shallower
+note: Gideon Roman: batches disagree (race vs heisenbug); keeping the shallower
+note: Bentham: batches disagree (race vs heisenbug); keeping the shallower
+note: Trajan: batches disagree (npe vs leak); keeping the shallower
+note: Oswald: batches disagree (npe vs race); keeping the shallower
+note: Work Sans: batches disagree (npe vs race); keeping the shallower
+note: Hubot Sans: batches disagree (heisenbug vs race); keeping the shallower
+note: Chicago: batches disagree (npe vs leak); keeping the shallower
+note: Geneva: batches disagree (npe vs leak); keeping the shallower
+note: Monaco: batches disagree (npe vs leak); keeping the shallower
+note: Terminus: batches disagree (leak vs race); keeping the shallower
+note: Noto Color Emoji: batches disagree (npe vs leak); keeping the shallower
+note: Creepster: batches disagree (leak vs race); keeping the shallower
+note: VT323: batches disagree (npe vs heisenbug); keeping the shallower
+note: Silkscreen: batches disagree (race vs heisenbug); keeping the shallower
+note: Press Start 2P: batches disagree (npe vs race); keeping the shallower
+note: Terminus: batches disagree (leak vs heisenbug); keeping the shallower
+note: Fuggles: batches disagree (race vs heisenbug); keeping the shallower
+note: Zapf Dingbats: batches disagree (npe vs heisenbug); keeping the shallower
+note: Gentium Book Plus: batches disagree (heisenbug vs race); keeping the shallower
+note: Noto Naskh Arabic: batches disagree (heisenbug vs race); keeping the shallower
+note: Dotum: batches disagree (heisenbug vs race); keeping the shallower
+note: BIZ UDGothic: batches disagree (heisenbug vs race); keeping the shallower
+note: M PLUS 1: batches disagree (heisenbug vs race); keeping the shallower
+note: Mochiy Pop One: batches disagree (heisenbug vs race); keeping the shallower
+note: Hanuman: batches disagree (heisenbug vs race); keeping the shallower
+note: Kanit: batches disagree (race vs npe); keeping the shallower
+note: Prompt: batches disagree (race vs npe); keeping the shallower
+note: Kantumruy Pro: batches disagree (heisenbug vs race); keeping the shallower
+note: Comfortaa: batches disagree (npe vs race); keeping the shallower
+note: Quicksand: batches disagree (npe vs race); keeping the shallower
+note: Poppins: batches disagree (off-by-one vs npe); keeping the shallower
+note: Orbitron: batches disagree (leak vs race); keeping the shallower
+note: Black Ops One: batches disagree (leak vs race); keeping the shallower
+note: Bangers: batches disagree (leak vs race); keeping the shallower
+note: Permanent Marker: batches disagree (npe vs race); keeping the shallower
+note: Macondo: batches disagree (race vs heisenbug); keeping the shallower
+note: Uncial Antiqua: batches disagree (heisenbug vs race); keeping the shallower
+note: Titan One: batches disagree (heisenbug vs race); keeping the shallower
+note: Pirata One: batches disagree (race vs heisenbug); keeping the shallower
+note: Shrikhand: batches disagree (heisenbug vs race); keeping the shallower
+note: Rubik: batches disagree (leak vs npe); keeping the shallower
+note: Syne: batches disagree (heisenbug vs race); keeping the shallower
+note: Space Grotesk: batches disagree (race vs npe); keeping the shallower
+note: Candara: batches disagree (race vs leak); keeping the shallower
+note: Constantia: batches disagree (race vs leak); keeping the shallower
+note: Corbel: batches disagree (race vs leak); keeping the shallower
+note: Segoe: batches disagree (npe vs leak); keeping the shallower
+note: Lucida Grande: batches disagree (npe vs leak); keeping the shallower
+note: Lancelot: batches disagree (race vs heisenbug); keeping the shallower
+note: Fanwood Text: batches disagree (race vs heisenbug); keeping the shallower
+note: Lekton: batches disagree (race vs heisenbug); keeping the shallower
+note: Rye: batches disagree (heisenbug vs leak); keeping the shallower
+note: Redacted: batches disagree (heisenbug vs race); keeping the shallower
+note: OpenDyslexic: batches disagree (race vs leak); keeping the shallower
+note: Roboto Serif: batches disagree (race vs leak); keeping the shallower
+note: Noto Emoji: batches disagree (heisenbug vs leak); keeping the shallower
+note: Noto Nastaliq Urdu: batches disagree (heisenbug vs race); keeping the shallower
+note: Nunito Sans: batches disagree (race vs leak); keeping the shallower
+note: Space Grotesk: batches disagree (npe vs leak); keeping the shallower
+note: Space Mono: batches disagree (race vs leak); keeping the shallower
+note: Quicksand: batches disagree (npe vs leak); keeping the shallower
+note: Playfair Display: batches disagree (npe vs race); keeping the shallower
+note: VT323: batches disagree (npe vs race); keeping the shallower
+note: Share Tech Mono: batches disagree (race vs leak); keeping the shallower
+note: Redaction: batches disagree (heisenbug vs race); keeping the shallower
+note: Staatliches: batches disagree (heisenbug vs leak); keeping the shallower
+note: Oldenburg: batches disagree (race vs heisenbug); keeping the shallower
+note: Ribeye: batches disagree (heisenbug vs race); keeping the shallower
+note: Stint Ultra Expanded: batches disagree (heisenbug vs leak); keeping the shallower
+note: Schoolbell: batches disagree (heisenbug vs race); keeping the shallower
+note: Shadows Into Light: batches disagree (race vs leak); keeping the shallower
+note: Yesteryear: batches disagree (heisenbug vs leak); keeping the shallower
+note: Ysabeau: batches disagree (heisenbug vs race); keeping the shallower
+note: Titan One: batches disagree (race vs heisenbug); keeping the shallower
+note: Pontano Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Overpass Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Reddit Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Reddit Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Rethink Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Zen Maru Gothic: batches disagree (heisenbug vs race); keeping the shallower
+note: Shippori Mincho: batches disagree (heisenbug vs race); keeping the shallower
+note: Nanum Gothic: batches disagree (heisenbug vs race); keeping the shallower
+note: Nanum Myeongjo: batches disagree (heisenbug vs race); keeping the shallower
+note: Nanum Brush Script: batches disagree (heisenbug vs race); keeping the shallower
+note: Nanum Pen Script: batches disagree (heisenbug vs race); keeping the shallower
+note: Sawarabi Gothic: batches disagree (heisenbug vs race); keeping the shallower
+note: Sawarabi Mincho: batches disagree (heisenbug vs race); keeping the shallower
+note: Zen Kaku Gothic New: batches disagree (heisenbug vs race); keeping the shallower
+note: Mukta: batches disagree (heisenbug vs race); keeping the shallower
+note: Nosifer: batches disagree (race vs leak); keeping the shallower
+note: Sigmar One: batches disagree (heisenbug vs race); keeping the shallower
+note: Ysabeau Office: batches disagree (heisenbug vs race); keeping the shallower
+note: Mrs Sheppards: batches disagree (race vs heisenbug); keeping the shallower
+note: Mynerve: batches disagree (race vs heisenbug); keeping the shallower
+note: Nerko One: batches disagree (race vs heisenbug); keeping the shallower
+note: Neucha: batches disagree (race vs heisenbug); keeping the shallower
+note: Nobile: batches disagree (race vs heisenbug); keeping the shallower
+note: Norican: batches disagree (race vs heisenbug); keeping the shallower
+note: Fira Code: batches disagree (off-by-one vs npe); keeping the shallower
+note: GFS Didot: batches disagree (race vs npe); keeping the shallower
+note: Junicode: batches disagree (race vs heisenbug); keeping the shallower
+note: Comfortaa: batches disagree (npe vs race); keeping the shallower
+note: Leckerli One: batches disagree (race vs heisenbug); keeping the shallower
+note: Cardo: batches disagree (race vs heisenbug); keeping the shallower
+note: Adobe Jenson: batches disagree (heisenbug vs race); keeping the shallower
+note: Cambria: batches disagree (leak vs npe); keeping the shallower
+note: Haettenschweiler: batches disagree (leak vs race); keeping the shallower
+note: Cochin: batches disagree (race vs heisenbug); keeping the shallower
+note: GFS Didot: batches disagree (npe vs heisenbug); keeping the shallower
+note: Caladea: batches disagree (leak vs race); keeping the shallower
+note: Carlito: batches disagree (leak vs race); keeping the shallower
+note: Cabin: batches disagree (npe vs race); keeping the shallower
+note: Noto Sans: batches disagree (off-by-one vs race); keeping the shallower
+note: Charis SIL: batches disagree (race vs heisenbug); keeping the shallower
+note: Doulos SIL: batches disagree (race vs heisenbug); keeping the shallower
+note: Joanna: batches disagree (heisenbug vs race); keeping the shallower
+note: Transport: batches disagree (race vs heisenbug); keeping the shallower
+note: Rockwell: batches disagree (race vs npe); keeping the shallower
+note: Zapfino: batches disagree (heisenbug vs race); keeping the shallower
+note: Fraktur: batches disagree (heisenbug vs npe); keeping the shallower
+note: Avenir: batches disagree (race vs npe); keeping the shallower
+note: Bookman: batches disagree (heisenbug vs leak); keeping the shallower
+note: ITC Avant Garde: batches disagree (race vs npe); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs race); keeping the shallower
+note: DejaVu Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Inconsolata: batches disagree (npe vs race); keeping the shallower
+note: Cambria: batches disagree (npe vs race); keeping the shallower
+note: /Users/axvon/nullion/scripts/bank/mined/typeface/resolved: alias target 'Source Han Serif' is not in the bank file; skipped
+typeface: 2336 new candidates -> /Users/axvon/nullion/scripts/bank/mined/typeface/final.json; 0 aliases added to bank/data-graphics-algorithms/typeface.md
+
+--- haiku call, 10s, exit 0, prompt 2884 chars, stdout 1070 chars
+{"0": "same", "1": "same", "2": "same", "3": "same", "4": "same", "5": "same", "6": "same", "7": "same", "8": "different", "9": "same", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "same", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "same", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "same", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2917 in, 2677 out
+--- haiku call, 13s, exit 0, prompt 3040 chars, stdout 1115 chars
+{"0": "same", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "same", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "same", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2974 in, 3175 out
+--- haiku call, 10s, exit 0, prompt 3523 chars, stdout 1120 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "same", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "same", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3193 in, 2592 out
+--- haiku call, 7s, exit 0, prompt 3348 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3075 in, 1714 out
+--- haiku call, 9s, exit 0, prompt 3751 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3267 in, 2219 out
+--- haiku call, 7s, exit 0, prompt 3894 chars, stdout 1125 chars
+{"0": "different", "1": "same", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3338 in, 1764 out
+--- haiku call, 6s, exit 0, prompt 2844 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2873 in, 1183 out
+--- haiku call, 5s, exit 0, prompt 5026 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3899 in, 1150 out
+--- haiku call, 4s, exit 0, prompt 2492 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2772 in, 765 out
+--- haiku call, 5s, exit 0, prompt 3346 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3159 in, 970 out
+--- haiku call, 4s, exit 0, prompt 6305 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 4712 in, 724 out
+--- haiku call, 3s, exit 0, prompt 5305 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3921 in, 612 out
+--- haiku call, 4s, exit 0, prompt 2537 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2787 in, 865 out
+--- haiku call, 5s, exit 0, prompt 2673 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2840 in, 890 out
+--- haiku call, 4s, exit 0, prompt 3478 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3240 in, 975 out
+--- haiku call, 4s, exit 0, prompt 5033 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 4015 in, 865 out
+--- haiku call, 4s, exit 0, prompt 6008 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 4424 in, 723 out
+--- haiku call, 4s, exit 0, prompt 4447 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3571 in, 658 out
+--- haiku call, 3s, exit 0, prompt 2852 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2974 in, 556 out
+--- haiku call, 3s, exit 0, prompt 788 chars, stdout 144 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different"}
+stderr: usage: 1523 in, 226 out
+--- haiku call, 9s, exit 0, prompt 40897 chars, stdout 67 chars
+{"bitflip": "Universal Typeface Experiment", "womm": ["Wingdings"]}
+stderr: usage: 25883 in, 1656 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion-corpora  [3s, exit 0]
+typeface: filled 2318 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 1]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+ ❯ src/data/bank-index.test.ts (1 test | 1 failed) 10ms
+   ❯ bank index (1)
+     × bank/index.md is up to date (run `npm run bank:index` after editing a category) 9ms
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  22:14:29
+   Duration  227ms (transform 74%, import 18%, tests 7%, worker 1%)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/data/bank-index.test.ts > bank index > bank/index.md is up to date (run `npm run bank:index` after editing a category)
+Error: invariant violated: bank/data-graphics-algorithms/typeface.md:972: "Noto Serif CJK" already appears at bank/data-graphics-algorithms/typeface.md:52
+ ❯ enforce src/core/enforce.ts:3:20
+      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…
+      2| export function enforce(cond: unknown, msg: string): asserts cond {
+      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);
+       |                    ^
+      4| }
+      5|
+ ❯ claim src/data/bank-format.ts:124:5
+ ❯ parseBankFile src/data/bank-format.ts:159:49
+ ❯ src/data/bank-index.test.ts:12:46
+ ❯ src/data/bank-index.test.ts:12:27
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion-corpora  [3s, exit 0]
+typeface: filled 2318 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  22:15:04
+   Duration  306ms (transform 49%, tests 38%, import 12%, worker 1%)
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py typeface /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion/scripts/bank/mined/typeface/agreed /Users/axvon/nullion/scripts/bank/mined/typeface/resolved  [0s, exit 0]
+note: Arimo: batches disagree (race vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (leak vs npe); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs race); keeping the shallower
+note: Cousine: batches disagree (race vs leak); keeping the shallower
+note: IBM Plex Mono: batches disagree (race vs leak); keeping the shallower
+note: Lekton: batches disagree (heisenbug vs race); keeping the shallower
+note: Roboto Mono: batches disagree (leak vs off-by-one); keeping the shallower
+note: Tinos: batches disagree (race vs npe); keeping the shallower
+note: Ubuntu: batches disagree (npe vs off-by-one); keeping the shallower
+note: Ubuntu Mono: batches disagree (race vs npe); keeping the shallower
+note: Montserrat: batches disagree (off-by-one vs npe); keeping the shallower
+note: Lato: batches disagree (off-by-one vs npe); keeping the shallower
+note: Hack: batches disagree (race vs leak); keeping the shallower
+note: Fira Mono: batches disagree (race vs leak); keeping the shallower
+note: JetBrains Mono: batches disagree (npe vs leak); keeping the shallower
+note: Iosevka: batches disagree (race vs leak); keeping the shallower
+note: Liberation Mono: batches disagree (leak vs npe); keeping the shallower
+note: Cousine: batches disagree (leak vs race); keeping the shallower
+note: Arimo: batches disagree (leak vs race); keeping the shallower
+note: Courier Prime: batches disagree (npe vs leak); keeping the shallower
+note: Anonymous Pro: batches disagree (race vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs leak); keeping the shallower
+note: Commit Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: 3270: batches disagree (heisenbug vs leak); keeping the shallower
+note: Monoid: batches disagree (heisenbug vs race); keeping the shallower
+note: Mononoki: batches disagree (heisenbug vs race); keeping the shallower
+note: Departure Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Cormorant Garamond: batches disagree (leak vs race); keeping the shallower
+note: Bodoni Moda: batches disagree (leak vs race); keeping the shallower
+note: Lora: batches disagree (race vs leak); keeping the shallower
+note: Merriweather: batches disagree (npe vs leak); keeping the shallower
+note: Fraunces: batches disagree (leak vs race); keeping the shallower
+note: Atkinson Hyperlegible: batches disagree (leak vs race); keeping the shallower
+note: Manrope: batches disagree (leak vs race); keeping the shallower
+note: Cabin: batches disagree (race vs leak); keeping the shallower
+note: Bitcount: batches disagree (heisenbug vs race); keeping the shallower
+note: Gothic A1: batches disagree (heisenbug vs race); keeping the shallower
+note: Crimson Pro: batches disagree (leak vs race); keeping the shallower
+note: Charis SIL: batches disagree (heisenbug vs race); keeping the shallower
+note: Mukta: batches disagree (heisenbug vs race); keeping the shallower
+note: Nabla: batches disagree (race vs heisenbug); keeping the shallower
+note: Nanum Myeongjo: batches disagree (heisenbug vs race); keeping the shallower
+note: Neonderthaw: batches disagree (race vs heisenbug); keeping the shallower
+note: Nerko One: batches disagree (race vs heisenbug); keeping the shallower
+note: Neucha: batches disagree (race vs heisenbug); keeping the shallower
+note: Neuton: batches disagree (race vs heisenbug); keeping the shallower
+note: Nixie One: batches disagree (race vs heisenbug); keeping the shallower
+note: Nobile: batches disagree (race vs heisenbug); keeping the shallower
+note: Norican: batches disagree (race vs heisenbug); keeping the shallower
+note: Notable: batches disagree (race vs heisenbug); keeping the shallower
+note: Noticia Text: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans: batches disagree (npe vs off-by-one); keeping the shallower
+note: Noto Serif: batches disagree (leak vs npe); keeping the shallower
+note: Sorts Mill Goudy: batches disagree (race vs heisenbug); keeping the shallower
+note: Onest: batches disagree (race vs heisenbug); keeping the shallower
+note: Oregano: batches disagree (race vs heisenbug); keeping the shallower
+note: Original Surfer: batches disagree (race vs heisenbug); keeping the shallower
+note: Outfit: batches disagree (race vs heisenbug); keeping the shallower
+note: Oxanium: batches disagree (race vs heisenbug); keeping the shallower
+note: Palanquin: batches disagree (heisenbug vs race); keeping the shallower
+note: Pangolin: batches disagree (race vs heisenbug); keeping the shallower
+note: Parisienne: batches disagree (race vs heisenbug); keeping the shallower
+note: Patrick Hand: batches disagree (race vs heisenbug); keeping the shallower
+note: Patua One: batches disagree (race vs heisenbug); keeping the shallower
+note: Permanent Marker: batches disagree (npe vs leak); keeping the shallower
+note: Petit Formal Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Petrona: batches disagree (race vs heisenbug); keeping the shallower
+note: Philosopher: batches disagree (race vs heisenbug); keeping the shallower
+note: Piedra: batches disagree (race vs heisenbug); keeping the shallower
+note: Pinyon Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Pirata One: batches disagree (race vs heisenbug); keeping the shallower
+note: Pixelify Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Poppins: batches disagree (off-by-one vs npe); keeping the shallower
+note: Protest Revolution: batches disagree (race vs heisenbug); keeping the shallower
+note: Public Sans: batches disagree (leak vs race); keeping the shallower
+note: Quattrocento: batches disagree (race vs heisenbug); keeping the shallower
+note: Recursive: batches disagree (race vs heisenbug); keeping the shallower
+note: Rubik Glitch: batches disagree (race vs heisenbug); keeping the shallower
+note: Rye: batches disagree (race vs heisenbug); keeping the shallower
+note: STIX Two Text: batches disagree (race vs heisenbug); keeping the shallower
+note: Scheherazade New: batches disagree (race vs heisenbug); keeping the shallower
+note: Share Tech Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Silkscreen: batches disagree (leak vs race); keeping the shallower
+note: Source Sans 3: batches disagree (leak vs race); keeping the shallower
+note: Strait: batches disagree (race vs heisenbug); keeping the shallower
+note: Syne: batches disagree (race vs heisenbug); keeping the shallower
+note: Tangerine: batches disagree (race vs heisenbug); keeping the shallower
+note: Tinos: batches disagree (npe vs race); keeping the shallower
+note: Uncial Antiqua: batches disagree (race vs heisenbug); keeping the shallower
+note: UnifrakturMaguntia: batches disagree (race vs heisenbug); keeping the shallower
+note: VT323: batches disagree (npe vs race); keeping the shallower
+note: Varela Round: batches disagree (race vs heisenbug); keeping the shallower
+note: Vollkorn: batches disagree (race vs heisenbug); keeping the shallower
+note: Wellfleet: batches disagree (race vs heisenbug); keeping the shallower
+note: Whisper: batches disagree (race vs heisenbug); keeping the shallower
+note: Work Sans: batches disagree (npe vs race); keeping the shallower
+note: Xanh Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Yellowtail: batches disagree (race vs heisenbug); keeping the shallower
+note: Yesteryear: batches disagree (race vs heisenbug); keeping the shallower
+note: EB Garamond: batches disagree (npe vs race); keeping the shallower
+note: Georgia: batches disagree (off-by-one vs npe); keeping the shallower
+note: Trebuchet MS: batches disagree (off-by-one vs npe); keeping the shallower
+note: Source Sans 3: batches disagree (leak vs race); keeping the shallower
+note: Fira Sans: batches disagree (race vs leak); keeping the shallower
+note: Roboto: batches disagree (off-by-one vs npe); keeping the shallower
+note: Ubuntu: batches disagree (off-by-one vs npe); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Montserrat: batches disagree (off-by-one vs race); keeping the shallower
+note: Quicksand: batches disagree (off-by-one vs race); keeping the shallower
+note: Manrope: batches disagree (leak vs race); keeping the shallower
+note: Bitstream Vera Sans Mono: batches disagree (leak vs race); keeping the shallower
+note: Cantarell: batches disagree (leak vs race); keeping the shallower
+note: Bebas Neue: batches disagree (npe vs race); keeping the shallower
+note: Lobster: batches disagree (npe vs race); keeping the shallower
+note: Cabin: batches disagree (leak vs race); keeping the shallower
+note: Anonymous Pro: batches disagree (leak vs race); keeping the shallower
+note: Hack: batches disagree (leak vs race); keeping the shallower
+note: Inconsolata: batches disagree (npe vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs race); keeping the shallower
+note: JetBrains Mono: batches disagree (npe vs race); keeping the shallower
+note: Terminus: batches disagree (leak vs race); keeping the shallower
+note: Monoid: batches disagree (race vs heisenbug); keeping the shallower
+note: Mononoki: batches disagree (race vs heisenbug); keeping the shallower
+note: Kode Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Sixtyfour: batches disagree (race vs heisenbug); keeping the shallower
+note: Atkinson Hyperlegible: batches disagree (leak vs race); keeping the shallower
+note: Merriweather: batches disagree (npe vs race); keeping the shallower
+note: Menlo: batches disagree (npe vs off-by-one); keeping the shallower
+note: Monaco: batches disagree (npe vs off-by-one); keeping the shallower
+note: Consolas: batches disagree (npe vs off-by-one); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Lato: batches disagree (off-by-one vs npe); keeping the shallower
+note: Lucida Grande: batches disagree (leak vs npe); keeping the shallower
+note: Optima: batches disagree (race vs npe); keeping the shallower
+note: Segoe UI: batches disagree (leak vs npe); keeping the shallower
+note: Source Sans 3: batches disagree (leak vs race); keeping the shallower
+note: Fira Sans: batches disagree (leak vs race); keeping the shallower
+note: Source Code Pro: batches disagree (npe vs race); keeping the shallower
+note: Inconsolata: batches disagree (npe vs race); keeping the shallower
+note: Cantarell: batches disagree (leak vs race); keeping the shallower
+note: OCR-A: batches disagree (leak vs race); keeping the shallower
+note: Bitstream Vera Sans Mono: batches disagree (leak vs race); keeping the shallower
+note: Clarendon: batches disagree (race vs heisenbug); keeping the shallower
+note: Bell Gothic: batches disagree (race vs heisenbug); keeping the shallower
+note: Caladea: batches disagree (race vs leak); keeping the shallower
+note: Geist Mono: batches disagree (race vs leak); keeping the shallower
+note: Literata: batches disagree (race vs leak); keeping the shallower
+note: Questrial: batches disagree (heisenbug vs leak); keeping the shallower
+note: Red Hat Display: batches disagree (race vs heisenbug); keeping the shallower
+note: Roboto Serif: batches disagree (race vs heisenbug); keeping the shallower
+note: Roboto Slab: batches disagree (race vs leak); keeping the shallower
+note: Shrikhand: batches disagree (race vs heisenbug); keeping the shallower
+note: Space Grotesk: batches disagree (race vs npe); keeping the shallower
+note: Space Mono: batches disagree (race vs npe); keeping the shallower
+note: Ubuntu Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Ubuntu Sans Mono: batches disagree (race vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs race); keeping the shallower
+note: Hasklig: batches disagree (heisenbug vs race); keeping the shallower
+note: Go Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Frank Ruhl Libre: batches disagree (race vs heisenbug); keeping the shallower
+note: Cantarell: batches disagree (leak vs race); keeping the shallower
+note: Caveat: batches disagree (npe vs race); keeping the shallower
+note: Modern Antiqua: batches disagree (race vs heisenbug); keeping the shallower
+note: Didact Gothic: batches disagree (heisenbug vs race); keeping the shallower
+note: Dotum: batches disagree (heisenbug vs race); keeping the shallower
+note: Hina Mincho: batches disagree (heisenbug vs race); keeping the shallower
+note: Kosugi: batches disagree (heisenbug vs race); keeping the shallower
+note: M PLUS 1: batches disagree (heisenbug vs race); keeping the shallower
+note: Freeman: batches disagree (race vs heisenbug); keeping the shallower
+note: Gentium Book Plus: batches disagree (race vs heisenbug); keeping the shallower
+note: Anton: batches disagree (npe vs leak); keeping the shallower
+note: Geist Pixel: batches disagree (race vs heisenbug); keeping the shallower
+note: IBM Plex Serif: batches disagree (leak vs race); keeping the shallower
+note: Libre Barcode 128: batches disagree (race vs heisenbug); keeping the shallower
+note: Gideon Roman: batches disagree (race vs heisenbug); keeping the shallower
+note: Hind: batches disagree (race vs heisenbug); keeping the shallower
+note: Crimson Text: batches disagree (leak vs race); keeping the shallower
+note: Lusitana: batches disagree (race vs heisenbug); keeping the shallower
+note: Bungee: batches disagree (leak vs race); keeping the shallower
+note: Metal Mania: batches disagree (race vs heisenbug); keeping the shallower
+note: Chango: batches disagree (race vs heisenbug); keeping the shallower
+note: Gochi Hand: batches disagree (race vs heisenbug); keeping the shallower
+note: Great Vibes: batches disagree (leak vs race); keeping the shallower
+note: Amatic SC: batches disagree (leak vs race); keeping the shallower
+note: Gloock: batches disagree (race vs heisenbug); keeping the shallower
+note: Electrolize: batches disagree (race vs heisenbug); keeping the shallower
+note: Audiowide: batches disagree (leak vs race); keeping the shallower
+note: Megrim: batches disagree (race vs heisenbug); keeping the shallower
+note: Butcherman: batches disagree (race vs heisenbug); keeping the shallower
+note: Frijole: batches disagree (race vs heisenbug); keeping the shallower
+note: Foldit: batches disagree (race vs heisenbug); keeping the shallower
+note: Hanuman: batches disagree (heisenbug vs race); keeping the shallower
+note: Hedvig Letters Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Kodchasan: batches disagree (heisenbug vs race); keeping the shallower
+note: D2Coding: batches disagree (race vs heisenbug); keeping the shallower
+note: Iosevka: batches disagree (leak vs race); keeping the shallower
+note: Mrs Saint Delafield: batches disagree (race vs heisenbug); keeping the shallower
+note: Mrs Sheppards: batches disagree (race vs heisenbug); keeping the shallower
+note: Ms Madi: batches disagree (race vs heisenbug); keeping the shallower
+note: MuseoModerno: batches disagree (race vs heisenbug); keeping the shallower
+note: My Soul: batches disagree (race vs heisenbug); keeping the shallower
+note: Mynerve: batches disagree (race vs heisenbug); keeping the shallower
+note: Mystery Quest: batches disagree (race vs heisenbug); keeping the shallower
+note: Nanum Gothic: batches disagree (heisenbug vs npe); keeping the shallower
+note: National Park: batches disagree (race vs heisenbug); keeping the shallower
+note: New Amsterdam: batches disagree (race vs heisenbug); keeping the shallower
+note: New Rocker: batches disagree (race vs heisenbug); keeping the shallower
+note: News Cycle: batches disagree (race vs heisenbug); keeping the shallower
+note: Niconne: batches disagree (race vs heisenbug); keeping the shallower
+note: Nosifer: batches disagree (race vs leak); keeping the shallower
+note: Nothing You Could Do: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Emoji: batches disagree (leak vs heisenbug); keeping the shallower
+note: Noto Sans Mono: batches disagree (leak vs race); keeping the shallower
+note: Noto Sans Display: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Display: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Cut: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Flat: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Oval: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Round: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Slim: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Square: batches disagree (race vs heisenbug); keeping the shallower
+note: Numans: batches disagree (race vs heisenbug); keeping the shallower
+note: Nunito: batches disagree (npe vs race); keeping the shallower
+note: Odibee Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Offside: batches disagree (race vs heisenbug); keeping the shallower
+note: Old Standard TT: batches disagree (race vs heisenbug); keeping the shallower
+note: Oldenburg: batches disagree (race vs heisenbug); keeping the shallower
+note: Oleo Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Oooh Baby: batches disagree (race vs heisenbug); keeping the shallower
+note: Oranienbaum: batches disagree (race vs heisenbug); keeping the shallower
+note: Orelega One: batches disagree (race vs heisenbug); keeping the shallower
+note: Orienta: batches disagree (race vs heisenbug); keeping the shallower
+note: Over the Rainbow: batches disagree (race vs heisenbug); keeping the shallower
+note: Overlock: batches disagree (race vs heisenbug); keeping the shallower
+note: Overpass Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Ovo: batches disagree (race vs heisenbug); keeping the shallower
+note: Oxygen Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: PT Sans: batches disagree (race vs npe); keeping the shallower
+note: PT Sans Narrow: batches disagree (race vs heisenbug); keeping the shallower
+note: PT Serif: batches disagree (race vs npe); keeping the shallower
+note: Paprika: batches disagree (race vs heisenbug); keeping the shallower
+note: Passero One: batches disagree (race vs heisenbug); keeping the shallower
+note: Pathway Gothic One: batches disagree (race vs heisenbug); keeping the shallower
+note: Piazzolla: batches disagree (race vs heisenbug); keeping the shallower
+note: Plaster: batches disagree (race vs heisenbug); keeping the shallower
+note: Playball: batches disagree (race vs heisenbug); keeping the shallower
+note: Playfair Display SC: batches disagree (race vs heisenbug); keeping the shallower
+note: Playpen Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Poetsen One: batches disagree (race vs heisenbug); keeping the shallower
+note: Poiret One: batches disagree (leak vs heisenbug); keeping the shallower
+note: Poller One: batches disagree (race vs heisenbug); keeping the shallower
+note: Poltawski Nowy: batches disagree (race vs heisenbug); keeping the shallower
+note: Pompiere: batches disagree (race vs heisenbug); keeping the shallower
+note: Ponomar: batches disagree (race vs heisenbug); keeping the shallower
+note: Poor Story: batches disagree (race vs heisenbug); keeping the shallower
+note: Port Lligat Slab: batches disagree (race vs heisenbug); keeping the shallower
+note: Prata: batches disagree (race vs heisenbug); keeping the shallower
+note: Princess Sofia: batches disagree (race vs heisenbug); keeping the shallower
+note: Prociono: batches disagree (race vs heisenbug); keeping the shallower
+note: Prompt: batches disagree (leak vs heisenbug); keeping the shallower
+note: Puritan: batches disagree (race vs heisenbug); keeping the shallower
+note: Quicksand: batches disagree (off-by-one vs npe); keeping the shallower
+note: Quintessential: batches disagree (race vs heisenbug); keeping the shallower
+note: Qwigley: batches disagree (race vs heisenbug); keeping the shallower
+note: Racing Sans One: batches disagree (race vs heisenbug); keeping the shallower
+note: Radley: batches disagree (race vs heisenbug); keeping the shallower
+note: Rajdhani: batches disagree (leak vs heisenbug); keeping the shallower
+note: Raleway: batches disagree (off-by-one vs npe); keeping the shallower
+note: Rambla: batches disagree (race vs heisenbug); keeping the shallower
+note: Redacted Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Reenie Beanie: batches disagree (race vs heisenbug); keeping the shallower
+note: Rethink Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Ribeye: batches disagree (race vs heisenbug); keeping the shallower
+note: Righteous: batches disagree (leak vs heisenbug); keeping the shallower
+note: Roboto Mono: batches disagree (off-by-one vs race); keeping the shallower
+note: Roboto Slab: batches disagree (leak vs race); keeping the shallower
+note: Rubik: batches disagree (leak vs race); keeping the shallower
+note: Ruda: batches disagree (race vs heisenbug); keeping the shallower
+note: SUSE Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Sansation: batches disagree (race vs heisenbug); keeping the shallower
+note: Sarabun: batches disagree (race vs heisenbug); keeping the shallower
+note: Sawarabi Gothic: batches disagree (race vs heisenbug); keeping the shallower
+note: Schibsted Grotesk: batches disagree (race vs heisenbug); keeping the shallower
+note: Sedgwick Ave: batches disagree (race vs heisenbug); keeping the shallower
+note: Signika: batches disagree (race vs heisenbug); keeping the shallower
+note: Simonetta: batches disagree (race vs heisenbug); keeping the shallower
+note: Sofia Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Stardos Stencil: batches disagree (race vs heisenbug); keeping the shallower
+note: Tajawal: batches disagree (race vs heisenbug); keeping the shallower
+note: Terminus: batches disagree (leak vs race); keeping the shallower
+note: Tiny5: batches disagree (race vs heisenbug); keeping the shallower
+note: Titillium Web: batches disagree (npe vs race); keeping the shallower
+note: Trispace: batches disagree (race vs heisenbug); keeping the shallower
+note: Trochut: batches disagree (race vs heisenbug); keeping the shallower
+note: Tuffy: batches disagree (race vs heisenbug); keeping the shallower
+note: Wallpoet: batches disagree (race vs heisenbug); keeping the shallower
+note: Waterfall: batches disagree (race vs heisenbug); keeping the shallower
+note: Yanone Kaffeesatz: batches disagree (race vs heisenbug); keeping the shallower
+note: Young Serif: batches disagree (race vs heisenbug); keeping the shallower
+note: Yrsa: batches disagree (race vs heisenbug); keeping the shallower
+note: Zen Antique: batches disagree (race vs heisenbug); keeping the shallower
+note: Zen Maru Gothic: batches disagree (race vs heisenbug); keeping the shallower
+note: Zilla Slab: batches disagree (race vs npe); keeping the shallower
+note: Red Hat Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Red Hat Text: batches disagree (heisenbug vs race); keeping the shallower
+note: Titan One: batches disagree (race vs heisenbug); keeping the shallower
+note: Stalinist One: batches disagree (race vs heisenbug); keeping the shallower
+note: Squada One: batches disagree (race vs heisenbug); keeping the shallower
+note: Wittgenstein: batches disagree (race vs heisenbug); keeping the shallower
+note: Voltaire: batches disagree (race vs heisenbug); keeping the shallower
+note: Redacted: batches disagree (leak vs heisenbug); keeping the shallower
+note: Sen: batches disagree (race vs heisenbug); keeping the shallower
+note: Truculenta: batches disagree (race vs heisenbug); keeping the shallower
+note: Unna: batches disagree (race vs heisenbug); keeping the shallower
+note: Varela: batches disagree (race vs heisenbug); keeping the shallower
+note: Snippet: batches disagree (race vs heisenbug); keeping the shallower
+note: Peralta: batches disagree (race vs heisenbug); keeping the shallower
+note: Tapestry: batches disagree (race vs heisenbug); keeping the shallower
+note: Wendy One: batches disagree (race vs heisenbug); keeping the shallower
+note: WindSong: batches disagree (race vs heisenbug); keeping the shallower
+note: Winky Rough: batches disagree (race vs heisenbug); keeping the shallower
+note: Yuji Mai: batches disagree (race vs heisenbug); keeping the shallower
+note: Yusei Magic: batches disagree (race vs heisenbug); keeping the shallower
+note: Caladea: batches disagree (leak vs race); keeping the shallower
+note: Carlito: batches disagree (leak vs race); keeping the shallower
+note: Adobe Jenson: batches disagree (heisenbug vs race); keeping the shallower
+note: Source Code Pro: batches disagree (npe vs race); keeping the shallower
+note: Lato: batches disagree (off-by-one vs race); keeping the shallower
+note: DejaVu Sans Mono: batches disagree (leak vs race); keeping the shallower
+note: Lobster Two: batches disagree (race vs heisenbug); keeping the shallower
+note: Cabin Sketch: batches disagree (race vs heisenbug); keeping the shallower
+note: Courier Prime: batches disagree (npe vs race); keeping the shallower
+note: D2Coding: batches disagree (race vs heisenbug); keeping the shallower
+note: ProFont: batches disagree (heisenbug vs race); keeping the shallower
+note: Andika: batches disagree (race vs heisenbug); keeping the shallower
+note: Scheherazade New: batches disagree (race vs heisenbug); keeping the shallower
+note: Computer Modern: batches disagree (npe vs leak); keeping the shallower
+note: GFS Didot: batches disagree (race vs heisenbug); keeping the shallower
+note: GFS Neohellenic: batches disagree (race vs heisenbug); keeping the shallower
+note: Electra: batches disagree (heisenbug vs race); keeping the shallower
+note: Joanna: batches disagree (heisenbug vs race); keeping the shallower
+note: Galliard: batches disagree (heisenbug vs race); keeping the shallower
+note: Ehrhardt: batches disagree (heisenbug vs race); keeping the shallower
+note: Perpetua: batches disagree (heisenbug vs race); keeping the shallower
+note: Stempel Schneidler: batches disagree (heisenbug vs race); keeping the shallower
+note: Imprint: batches disagree (heisenbug vs race); keeping the shallower
+note: Memphis: batches disagree (heisenbug vs race); keeping the shallower
+note: Bell Centennial: batches disagree (heisenbug vs race); keeping the shallower
+note: Microgramma: batches disagree (heisenbug vs leak); keeping the shallower
+note: Rail Alphabet: batches disagree (heisenbug vs race); keeping the shallower
+note: Transport: batches disagree (heisenbug vs race); keeping the shallower
+note: Whitney: batches disagree (race vs leak); keeping the shallower
+note: Syntax: batches disagree (heisenbug vs race); keeping the shallower
+note: Twentieth Century: batches disagree (heisenbug vs race); keeping the shallower
+note: Lydian: batches disagree (heisenbug vs race); keeping the shallower
+note: Ecofont: batches disagree (heisenbug vs race); keeping the shallower
+note: Eras: batches disagree (heisenbug vs race); keeping the shallower
+note: Industria: batches disagree (heisenbug vs race); keeping the shallower
+note: Comic Neue: batches disagree (leak vs race); keeping the shallower
+note: Dancing Script: batches disagree (npe vs race); keeping the shallower
+note: Jura: batches disagree (race vs heisenbug); keeping the shallower
+note: Kristi: batches disagree (race vs heisenbug); keeping the shallower
+note: Lemonada: batches disagree (heisenbug vs race); keeping the shallower
+note: Linden Hill: batches disagree (race vs heisenbug); keeping the shallower
+note: Prociono: batches disagree (race vs heisenbug); keeping the shallower
+note: SN Pro: batches disagree (race vs heisenbug); keeping the shallower
+note: Sora: batches disagree (race vs heisenbug); keeping the shallower
+note: Stick: batches disagree (race vs heisenbug); keeping the shallower
+note: Tuffy: batches disagree (race vs heisenbug); keeping the shallower
+note: GNU Unifont: batches disagree (heisenbug vs race); keeping the shallower
+note: WenQuanYi: batches disagree (race vs heisenbug); keeping the shallower
+note: Sawarabi Gothic: batches disagree (race vs heisenbug); keeping the shallower
+note: Sawarabi Mincho: batches disagree (race vs heisenbug); keeping the shallower
+note: 3270: batches disagree (leak vs heisenbug); keeping the shallower
+note: Iosevka: batches disagree (leak vs race); keeping the shallower
+note: Lucida Grande: batches disagree (npe vs race); keeping the shallower
+note: Freestyle Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Utopia: batches disagree (heisenbug vs race); keeping the shallower
+note: Bembo: batches disagree (npe vs heisenbug); keeping the shallower
+note: Trump Mediaeval: batches disagree (heisenbug vs race); keeping the shallower
+note: Alexandria: batches disagree (race vs heisenbug); keeping the shallower
+note: Bernhard Modern: batches disagree (heisenbug vs race); keeping the shallower
+note: Centaur: batches disagree (heisenbug vs race); keeping the shallower
+note: Footlight: batches disagree (heisenbug vs race); keeping the shallower
+note: Granjon: batches disagree (heisenbug vs race); keeping the shallower
+note: Dubai: batches disagree (heisenbug vs race); keeping the shallower
+note: Bauhaus: batches disagree (leak vs heisenbug); keeping the shallower
+note: Inter: batches disagree (npe vs race); keeping the shallower
+note: New York: batches disagree (race vs leak); keeping the shallower
+note: Haettenschweiler: batches disagree (heisenbug vs leak); keeping the shallower
+note: Trebuchet MS: batches disagree (off-by-one vs npe); keeping the shallower
+note: Merriweather: batches disagree (npe vs race); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs race); keeping the shallower
+note: Franklin Gothic: batches disagree (leak vs npe); keeping the shallower
+note: Avenir: batches disagree (race vs npe); keeping the shallower
+note: Eurostile: batches disagree (race vs npe); keeping the shallower
+note: Myriad: batches disagree (race vs npe); keeping the shallower
+note: Lucida Sans Unicode: batches disagree (leak vs npe); keeping the shallower
+note: Century Gothic: batches disagree (leak vs npe); keeping the shallower
+note: Constantia: batches disagree (race vs npe); keeping the shallower
+note: Cambria: batches disagree (leak vs npe); keeping the shallower
+note: Aptos: batches disagree (race vs leak); keeping the shallower
+note: OCR-B: batches disagree (leak vs race); keeping the shallower
+note: Hobo: batches disagree (race vs heisenbug); keeping the shallower
+note: Cochin: batches disagree (race vs leak); keeping the shallower
+note: Rockwell: batches disagree (leak vs npe); keeping the shallower
+note: Product Sans: batches disagree (leak vs race); keeping the shallower
+note: American Typewriter: batches disagree (race vs leak); keeping the shallower
+note: Archer: batches disagree (race vs heisenbug); keeping the shallower
+note: Bookman: batches disagree (race vs leak); keeping the shallower
+note: Bulmer: batches disagree (race vs heisenbug); keeping the shallower
+note: Janson: batches disagree (race vs heisenbug); keeping the shallower
+note: Trump Mediaeval: batches disagree (race vs heisenbug); keeping the shallower
+note: Arno: batches disagree (race vs heisenbug); keeping the shallower
+note: Microsoft Sans Serif: batches disagree (race vs npe); keeping the shallower
+note: Charcoal: batches disagree (heisenbug vs leak); keeping the shallower
+note: Charis SIL: batches disagree (race vs heisenbug); keeping the shallower
+note: Doulos SIL: batches disagree (race vs heisenbug); keeping the shallower
+note: EB Garamond: batches disagree (npe vs race); keeping the shallower
+note: GNU Unifont: batches disagree (race vs heisenbug); keeping the shallower
+note: Libertinus: batches disagree (race vs heisenbug); keeping the shallower
+note: Literata: batches disagree (leak vs race); keeping the shallower
+note: Nimbus Mono L: batches disagree (race vs leak); keeping the shallower
+note: Nimbus Roman: batches disagree (race vs leak); keeping the shallower
+note: Nimbus Sans: batches disagree (race vs leak); keeping the shallower
+note: Overpass: batches disagree (race vs leak); keeping the shallower
+note: /Users/axvon/nullion/scripts/bank/mined/typeface/resolved: alias target 'Koch-Antiqua' is not in the bank file; skipped
+typeface: 2606 new candidates -> /Users/axvon/nullion/scripts/bank/mined/typeface/final.json; 0 aliases added to bank/data-graphics-algorithms/typeface.md
+
+--- haiku call, 17s, exit 0, prompt 3062 chars, stdout 1010 chars
+{"0": "same", "1": "same", "2": "different", "3": "same", "4": "same", "5": "different", "6": "same", "7": "different", "8": "same", "9": "different", "10": "different", "11": "same", "12": "same", "13": "same", "14": "different", "15": "different", "16": "same", "17": "different", "18": "different", "19": "different", "20": "same", "21": "different", "22": "same", "23": "different", "24": "different", "25": "same", "26": "different", "27": "different", "28": "same", "29": "different", "30": "different", "31": "same", "32": "same", "33": "same", "34": "different", "35": "different", "36": "same", "37": "different", "38": "different", "39": "same", "40": "different", "41": "same", "42": "same", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "same", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "same", "57": "different", "58": "same", "59": "different"}
+stderr: usage: 3020 in, 4132 out
+--- haiku call, 11s, exit 0, prompt 3072 chars, stdout 1105 chars
+{"0": "same", "1": "same", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "same", "11": "different", "12": "same", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "same", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3032 in, 2725 out
+--- haiku call, 9s, exit 0, prompt 2893 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2914 in, 2151 out
+--- haiku call, 8s, exit 0, prompt 3413 chars, stdout 1105 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "same", "8": "same", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "same", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "same", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "same", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3149 in, 2278 out
+--- haiku call, 9s, exit 0, prompt 3059 chars, stdout 1120 chars
+{"0": "different", "1": "same", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "same", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2971 in, 2346 out
+--- haiku call, 7s, exit 0, prompt 3423 chars, stdout 1125 chars
+{"0": "different", "1": "same", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3113 in, 1588 out
+--- haiku call, 10s, exit 0, prompt 3395 chars, stdout 1125 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "same", "58": "different", "59": "different"}
+stderr: usage: 3139 in, 2525 out
+--- haiku call, 6s, exit 0, prompt 2912 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2935 in, 1496 out
+--- haiku call, 6s, exit 0, prompt 3363 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3070 in, 1330 out
+--- haiku call, 4s, exit 0, prompt 2539 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2797 in, 871 out
+--- haiku call, 6s, exit 0, prompt 4019 chars, stdout 1125 chars
+{"0": "same", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3379 in, 1319 out
+--- haiku call, 6s, exit 0, prompt 2835 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2903 in, 1392 out
+--- haiku call, 4s, exit 0, prompt 2766 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2921 in, 728 out
+--- haiku call, 3s, exit 0, prompt 2444 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2741 in, 579 out
+--- haiku call, 5s, exit 0, prompt 2647 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2836 in, 895 out
+--- haiku call, 4s, exit 0, prompt 5129 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3826 in, 787 out
+--- haiku call, 6s, exit 0, prompt 3182 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3087 in, 1578 out
+--- haiku call, 4s, exit 0, prompt 2915 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2999 in, 742 out
+--- haiku call, 4s, exit 0, prompt 2821 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 2952 in, 585 out
+--- haiku call, 3s, exit 0, prompt 2980 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3034 in, 527 out
+--- haiku call, 5s, exit 0, prompt 3272 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3095 in, 951 out
+--- haiku call, 4s, exit 0, prompt 4898 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3738 in, 765 out
+--- haiku call, 2s, exit 0, prompt 1210 chars, stdout 313 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different"}
+stderr: usage: 1789 in, 240 out
+--- haiku call, 6s, exit 0, prompt 45130 chars, stdout 51 chars
+{"bitflip": "Etaoin shrdlu", "womm": ["Wingdings"]}
+stderr: usage: 28535 in, 833 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion-corpora  [3s, exit 0]
+typeface: filled 2570 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  22:39:42
+   Duration  238ms (transform 60%, tests 23%, import 15%, worker 1%)
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py typeface /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion/scripts/bank/mined/typeface/agreed /Users/axvon/nullion/scripts/bank/mined/typeface/resolved  [0s, exit 0]
+note: Atkinson Hyperlegible Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs race); keeping the shallower
+note: Cousine: batches disagree (race vs leak); keeping the shallower
+note: Fira Mono: batches disagree (leak vs race); keeping the shallower
+note: Intel One Mono: batches disagree (leak vs race); keeping the shallower
+note: Space Mono: batches disagree (leak vs npe); keeping the shallower
+note: ABeeZee: batches disagree (race vs heisenbug); keeping the shallower
+note: Abel: batches disagree (heisenbug vs race); keeping the shallower
+note: Adwaita Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Alex Brush: batches disagree (race vs heisenbug); keeping the shallower
+note: Amatic SC: batches disagree (race vs heisenbug); keeping the shallower
+note: Arimo: batches disagree (race vs heisenbug); keeping the shallower
+note: Asap: batches disagree (heisenbug vs race); keeping the shallower
+note: Atkinson Hyperlegible: batches disagree (race vs leak); keeping the shallower
+note: Audiowide: batches disagree (race vs heisenbug); keeping the shallower
+note: Bangers: batches disagree (npe vs leak); keeping the shallower
+note: Albert Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Allura: batches disagree (race vs heisenbug); keeping the shallower
+note: Bree Serif: batches disagree (heisenbug vs leak); keeping the shallower
+note: Cabin: batches disagree (race vs npe); keeping the shallower
+note: Cairo: batches disagree (heisenbug vs leak); keeping the shallower
+note: Cantarell: batches disagree (leak vs npe); keeping the shallower
+note: Cardo: batches disagree (race vs heisenbug); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs leak); keeping the shallower
+note: Caveat: batches disagree (npe vs leak); keeping the shallower
+note: Caveat Brush: batches disagree (race vs heisenbug); keeping the shallower
+note: Changa: batches disagree (race vs heisenbug); keeping the shallower
+note: Cinzel Decorative: batches disagree (heisenbug vs race); keeping the shallower
+note: Coda: batches disagree (heisenbug vs race); keeping the shallower
+note: Comfortaa: batches disagree (npe vs leak); keeping the shallower
+note: Comic Neue: batches disagree (npe vs heisenbug); keeping the shallower
+note: Commit Mono: batches disagree (leak vs race); keeping the shallower
+note: Cormorant Infant: batches disagree (race vs heisenbug); keeping the shallower
+note: Cousine: batches disagree (leak vs race); keeping the shallower
+note: Cutive Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: D2Coding: batches disagree (leak vs heisenbug); keeping the shallower
+note: DM Serif Display: batches disagree (race vs heisenbug); keeping the shallower
+note: DM Serif Text: batches disagree (race vs heisenbug); keeping the shallower
+note: David Libre: batches disagree (race vs heisenbug); keeping the shallower
+note: Didact Gothic: batches disagree (race vs heisenbug); keeping the shallower
+note: Domine: batches disagree (race vs heisenbug); keeping the shallower
+note: Dosis: batches disagree (leak vs race); keeping the shallower
+note: Encode Sans: batches disagree (race vs leak); keeping the shallower
+note: Fanwood Text: batches disagree (heisenbug vs race); keeping the shallower
+note: Figtree: batches disagree (leak vs race); keeping the shallower
+note: Fragment Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Funnel Display: batches disagree (heisenbug vs race); keeping the shallower
+note: Funnel Sans: batches disagree (heisenbug vs race); keeping the shallower
+note: Geist Mono: batches disagree (race vs leak); keeping the shallower
+note: Gentium Book Plus: batches disagree (heisenbug vs race); keeping the shallower
+note: Go Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Google Sans Code: batches disagree (leak vs race); keeping the shallower
+note: Gothic A1: batches disagree (race vs heisenbug); keeping the shallower
+note: Gowun Batang: batches disagree (heisenbug vs race); keeping the shallower
+note: Great Vibes: batches disagree (leak vs npe); keeping the shallower
+note: Heebo: batches disagree (race vs heisenbug); keeping the shallower
+note: Hind Guntur: batches disagree (heisenbug vs race); keeping the shallower
+note: Holtwood One SC: batches disagree (race vs heisenbug); keeping the shallower
+note: Host Grotesk: batches disagree (race vs heisenbug); keeping the shallower
+note: IBM 3270: batches disagree (race vs leak); keeping the shallower
+note: IBM Plex Mono: batches disagree (leak vs npe); keeping the shallower
+note: Intel One Mono: batches disagree (leak vs race); keeping the shallower
+note: Istok Web: batches disagree (heisenbug vs race); keeping the shallower
+note: Kalam: batches disagree (leak vs race); keeping the shallower
+note: Kaushan Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Kode Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Kranky: batches disagree (race vs heisenbug); keeping the shallower
+note: Lobster: batches disagree (npe vs leak); keeping the shallower
+note: Lusitana: batches disagree (heisenbug vs race); keeping the shallower
+note: Ma Shan Zheng: batches disagree (leak vs race); keeping the shallower
+note: Maitree: batches disagree (race vs heisenbug); keeping the shallower
+note: Manjari: batches disagree (race vs heisenbug); keeping the shallower
+note: Manrope: batches disagree (npe vs race); keeping the shallower
+note: Mansalva: batches disagree (race vs heisenbug); keeping the shallower
+note: Marck Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Marvel: batches disagree (race vs heisenbug); keeping the shallower
+note: Mate: batches disagree (race vs heisenbug); keeping the shallower
+note: Maven Pro: batches disagree (leak vs race); keeping the shallower
+note: McLaren: batches disagree (race vs heisenbug); keeping the shallower
+note: MedievalSharp: batches disagree (leak vs race); keeping the shallower
+note: Merienda: batches disagree (race vs heisenbug); keeping the shallower
+note: Merriweather Sans: batches disagree (leak vs race); keeping the shallower
+note: Meslo: batches disagree (leak vs race); keeping the shallower
+note: Metamorphous: batches disagree (race vs heisenbug); keeping the shallower
+note: Michroma: batches disagree (race vs heisenbug); keeping the shallower
+note: Mina: batches disagree (race vs heisenbug); keeping the shallower
+note: Miranda Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Miriam Libre: batches disagree (race vs heisenbug); keeping the shallower
+note: Mirza: batches disagree (race vs heisenbug); keeping the shallower
+note: Modak: batches disagree (race vs heisenbug); keeping the shallower
+note: Mohave: batches disagree (race vs heisenbug); keeping the shallower
+note: Molengo: batches disagree (race vs heisenbug); keeping the shallower
+note: Mona Sans: batches disagree (leak vs race); keeping the shallower
+note: Monoton: batches disagree (race vs leak); keeping the shallower
+note: Mooli: batches disagree (race vs heisenbug); keeping the shallower
+note: Mozilla Headline: batches disagree (leak vs race); keeping the shallower
+note: Mozilla Text: batches disagree (leak vs race); keeping the shallower
+note: Mulish: batches disagree (leak vs race); keeping the shallower
+note: MuseoModerno: batches disagree (race vs heisenbug); keeping the shallower
+note: M PLUS 1p: batches disagree (race vs heisenbug); keeping the shallower
+note: M PLUS 2: batches disagree (race vs heisenbug); keeping the shallower
+note: M PLUS Code Latin: batches disagree (race vs heisenbug); keeping the shallower
+note: M PLUS Rounded 1c: batches disagree (race vs heisenbug); keeping the shallower
+note: Nanum Brush Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Nanum Gothic: batches disagree (leak vs race); keeping the shallower
+note: Neucha: batches disagree (race vs heisenbug); keeping the shallower
+note: Neuton: batches disagree (race vs heisenbug); keeping the shallower
+note: News Cycle: batches disagree (race vs heisenbug); keeping the shallower
+note: Niramit: batches disagree (race vs heisenbug); keeping the shallower
+note: Nobile: batches disagree (race vs heisenbug); keeping the shallower
+note: Norican: batches disagree (race vs heisenbug); keeping the shallower
+note: Noticia Text: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Color Emoji: batches disagree (npe vs leak); keeping the shallower
+note: Noto Kufi Arabic: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Naskh Arabic: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Nastaliq Urdu: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Arabic: batches disagree (leak vs race); keeping the shallower
+note: Noto Sans Armenian: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Bengali: batches disagree (leak vs race); keeping the shallower
+note: Noto Sans Canadian Aboriginal: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Devanagari: batches disagree (leak vs race); keeping the shallower
+note: Noto Sans Hebrew: batches disagree (leak vs race); keeping the shallower
+note: Noto Sans Javanese: batches disagree (heisenbug vs race); keeping the shallower
+note: Noto Sans Mono: batches disagree (leak vs race); keeping the shallower
+note: Noto Sans Oriya: batches disagree (heisenbug vs race); keeping the shallower
+note: Noto Serif: batches disagree (leak vs npe); keeping the shallower
+note: Nova Cut: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Flat: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Oval: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Round: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Slim: batches disagree (race vs heisenbug); keeping the shallower
+note: Nova Square: batches disagree (race vs heisenbug); keeping the shallower
+note: Nunito Sans: batches disagree (leak vs race); keeping the shallower
+note: Open Sans: batches disagree (npe vs off-by-one); keeping the shallower
+note: Orelega One: batches disagree (heisenbug vs race); keeping the shallower
+note: Original Surfer: batches disagree (race vs heisenbug); keeping the shallower
+note: Overlock: batches disagree (heisenbug vs race); keeping the shallower
+note: Oxanium: batches disagree (heisenbug vs race); keeping the shallower
+note: Oxygen: batches disagree (race vs leak); keeping the shallower
+note: Oxygen Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: PT Serif: batches disagree (leak vs race); keeping the shallower
+note: Pangolin: batches disagree (heisenbug vs race); keeping the shallower
+note: Parisienne: batches disagree (race vs leak); keeping the shallower
+note: Parkinsans: batches disagree (heisenbug vs race); keeping the shallower
+note: Passero One: batches disagree (heisenbug vs race); keeping the shallower
+note: Pathway Extreme: batches disagree (heisenbug vs race); keeping the shallower
+note: Patrick Hand SC: batches disagree (heisenbug vs race); keeping the shallower
+note: Pattaya: batches disagree (heisenbug vs race); keeping the shallower
+note: Permanent Marker: batches disagree (npe vs off-by-one); keeping the shallower
+note: Petit Formal Script: batches disagree (heisenbug vs leak); keeping the shallower
+note: Petrona: batches disagree (heisenbug vs race); keeping the shallower
+note: Platypi: batches disagree (heisenbug vs race); keeping the shallower
+note: Playball: batches disagree (heisenbug vs leak); keeping the shallower
+note: Playfair Display: batches disagree (npe vs off-by-one); keeping the shallower
+note: Playfair Display SC: batches disagree (heisenbug vs race); keeping the shallower
+note: Playpen Sans: batches disagree (heisenbug vs leak); keeping the shallower
+note: Poetsen One: batches disagree (heisenbug vs leak); keeping the shallower
+note: Poller One: batches disagree (heisenbug vs race); keeping the shallower
+note: Pontano Sans: batches disagree (heisenbug vs race); keeping the shallower
+note: Poor Story: batches disagree (heisenbug vs race); keeping the shallower
+note: Poppins: batches disagree (npe vs off-by-one); keeping the shallower
+note: Potta One: batches disagree (heisenbug vs race); keeping the shallower
+note: Pridi: batches disagree (heisenbug vs race); keeping the shallower
+note: Princess Sofia: batches disagree (heisenbug vs leak); keeping the shallower
+note: Proza Libre: batches disagree (heisenbug vs race); keeping the shallower
+note: Puritan: batches disagree (heisenbug vs race); keeping the shallower
+note: Quantico: batches disagree (heisenbug vs race); keeping the shallower
+note: Quicksand: batches disagree (npe vs off-by-one); keeping the shallower
+note: REM: batches disagree (heisenbug vs race); keeping the shallower
+note: Radio Canada: batches disagree (heisenbug vs race); keeping the shallower
+note: Rambla: batches disagree (heisenbug vs race); keeping the shallower
+note: Rasa: batches disagree (race vs heisenbug); keeping the shallower
+note: Readex Pro: batches disagree (heisenbug vs race); keeping the shallower
+note: Reem Kufi: batches disagree (heisenbug vs race); keeping the shallower
+note: Rokkitt: batches disagree (race vs heisenbug); keeping the shallower
+note: Rowdies: batches disagree (heisenbug vs race); keeping the shallower
+note: Rubik Mono One: batches disagree (heisenbug vs race); keeping the shallower
+note: SN Pro: batches disagree (race vs heisenbug); keeping the shallower
+note: SUSE: batches disagree (race vs heisenbug); keeping the shallower
+note: Schibsted Grotesk: batches disagree (race vs heisenbug); keeping the shallower
+note: Shadows Into Light Two: batches disagree (heisenbug vs race); keeping the shallower
+note: Sigmar: batches disagree (heisenbug vs race); keeping the shallower
+note: Silkscreen: batches disagree (npe vs race); keeping the shallower
+note: Sofia: batches disagree (heisenbug vs race); keeping the shallower
+note: Sora: batches disagree (heisenbug vs race); keeping the shallower
+note: Sorts Mill Goudy: batches disagree (heisenbug vs race); keeping the shallower
+note: Space Grotesk: batches disagree (npe vs race); keeping the shallower
+note: Space Mono: batches disagree (npe vs leak); keeping the shallower
+note: Spline Sans Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Syne: batches disagree (race vs heisenbug); keeping the shallower
+note: Tangerine: batches disagree (heisenbug vs race); keeping the shallower
+note: Teko: batches disagree (leak vs heisenbug); keeping the shallower
+note: Tektur: batches disagree (race vs heisenbug); keeping the shallower
+note: Terminus: batches disagree (leak vs race); keeping the shallower
+note: The Girl Next Door: batches disagree (race vs heisenbug); keeping the shallower
+note: TikTok Sans: batches disagree (race vs heisenbug); keeping the shallower
+note: Tiny5: batches disagree (heisenbug vs race); keeping the shallower
+note: Titan One: batches disagree (leak vs heisenbug); keeping the shallower
+note: Titillium Web: batches disagree (leak vs race); keeping the shallower
+note: Tomorrow: batches disagree (leak vs race); keeping the shallower
+note: Ubuntu: batches disagree (off-by-one vs npe); keeping the shallower
+note: Ubuntu Sans: batches disagree (leak vs race); keeping the shallower
+note: Ultra: batches disagree (leak vs heisenbug); keeping the shallower
+note: Uncial Antiqua: batches disagree (leak vs race); keeping the shallower
+note: Unica One: batches disagree (heisenbug vs race); keeping the shallower
+note: UnifrakturCook: batches disagree (heisenbug vs race); keeping the shallower
+note: UnifrakturMaguntia: batches disagree (heisenbug vs race); keeping the shallower
+note: Vidaloka: batches disagree (heisenbug vs race); keeping the shallower
+note: Volkhov: batches disagree (heisenbug vs race); keeping the shallower
+note: Wellfleet: batches disagree (race vs heisenbug); keeping the shallower
+note: Yeseva One: batches disagree (heisenbug vs race); keeping the shallower
+note: Yesteryear: batches disagree (leak vs heisenbug); keeping the shallower
+note: Young Serif: batches disagree (heisenbug vs race); keeping the shallower
+note: Yrsa: batches disagree (heisenbug vs race); keeping the shallower
+note: Zen Dots: batches disagree (leak vs race); keeping the shallower
+note: Agave: batches disagree (heisenbug vs race); keeping the shallower
+note: B612: batches disagree (heisenbug vs race); keeping the shallower
+note: Cabin: batches disagree (npe vs race); keeping the shallower
+note: Cabin Sketch: batches disagree (heisenbug vs race); keeping the shallower
+note: Cantarell: batches disagree (npe vs race); keeping the shallower
+note: Computer Modern: batches disagree (npe vs leak); keeping the shallower
+note: Comfortaa: batches disagree (npe vs race); keeping the shallower
+note: Comic Neue: batches disagree (npe vs leak); keeping the shallower
+note: Caladea: batches disagree (heisenbug vs race); keeping the shallower
+note: Dancing Script: batches disagree (npe vs race); keeping the shallower
+note: Dosis: batches disagree (leak vs race); keeping the shallower
+note: Jura: batches disagree (heisenbug vs race); keeping the shallower
+note: Kaushan Script: batches disagree (race vs heisenbug); keeping the shallower
+note: Kode Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Liberation: batches disagree (race vs leak); keeping the shallower
+note: Linux Libertine: batches disagree (race vs leak); keeping the shallower
+note: Lobster: batches disagree (npe vs race); keeping the shallower
+note: Manrope: batches disagree (npe vs race); keeping the shallower
+note: Mononoki: batches disagree (heisenbug vs race); keeping the shallower
+note: D2Coding: batches disagree (leak vs heisenbug); keeping the shallower
+note: Noto Color Emoji: batches disagree (npe vs leak); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: Play: batches disagree (race vs leak); keeping the shallower
+note: Quicksand: batches disagree (off-by-one vs leak); keeping the shallower
+note: Ricty Diminished: batches disagree (heisenbug vs race); keeping the shallower
+note: Roboto: batches disagree (off-by-one vs npe); keeping the shallower
+note: Sawarabi Gothic: batches disagree (heisenbug vs race); keeping the shallower
+note: Sawarabi Mincho: batches disagree (heisenbug vs race); keeping the shallower
+note: SN Pro: batches disagree (race vs heisenbug); keeping the shallower
+note: Sora: batches disagree (race vs heisenbug); keeping the shallower
+note: Spleen: batches disagree (heisenbug vs race); keeping the shallower
+note: Terminus: batches disagree (leak vs race); keeping the shallower
+note: Amiri: batches disagree (race vs heisenbug); keeping the shallower
+note: Andika: batches disagree (race vs heisenbug); keeping the shallower
+note: Bitstream Vera Sans Mono: batches disagree (leak vs race); keeping the shallower
+note: Cantarell: batches disagree (npe vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs leak); keeping the shallower
+note: Computer Modern: batches disagree (npe vs leak); keeping the shallower
+note: EB Garamond: batches disagree (npe vs race); keeping the shallower
+note: Everson Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Inter: batches disagree (npe vs race); keeping the shallower
+note: Lato: batches disagree (npe vs race); keeping the shallower
+note: Libertinus Serif: batches disagree (race vs heisenbug); keeping the shallower
+note: Linux Libertine: batches disagree (leak vs race); keeping the shallower
+note: Literata: batches disagree (race vs heisenbug); keeping the shallower
+note: Merriweather: batches disagree (npe vs race); keeping the shallower
+note: New York: batches disagree (leak vs race); keeping the shallower
+note: OCR-A: batches disagree (leak vs race); keeping the shallower
+note: OCR-B: batches disagree (leak vs race); keeping the shallower
+note: Open Sans: batches disagree (off-by-one vs npe); keeping the shallower
+note: OpenDyslexic: batches disagree (leak vs race); keeping the shallower
+note: Overpass: batches disagree (race vs heisenbug); keeping the shallower
+note: Roboto: batches disagree (off-by-one vs npe); keeping the shallower
+note: Scheherazade New: batches disagree (race vs heisenbug); keeping the shallower
+note: Source Code Pro: batches disagree (npe vs race); keeping the shallower
+note: Source Han Sans: batches disagree (race vs leak); keeping the shallower
+note: Tiresias: batches disagree (race vs heisenbug); keeping the shallower
+note: Ubuntu: batches disagree (off-by-one vs npe); keeping the shallower
+note: Atkinson Hyperlegible: batches disagree (leak vs race); keeping the shallower
+note: Montserrat: batches disagree (npe vs race); keeping the shallower
+note: Trebuchet MS: batches disagree (npe vs off-by-one); keeping the shallower
+note: Comic Neue: batches disagree (npe vs heisenbug); keeping the shallower
+note: GNU Unifont: batches disagree (leak vs heisenbug); keeping the shallower
+note: Instrument Serif: batches disagree (race vs heisenbug); keeping the shallower
+note: DejaVu Sans Mono: batches disagree (leak vs npe); keeping the shallower
+note: Fantasque Sans Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Hasklig: batches disagree (race vs heisenbug); keeping the shallower
+note: Inconsolata: batches disagree (leak vs race); keeping the shallower
+note: JetBrains Mono: batches disagree (race vs npe); keeping the shallower
+note: Martian Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Monaspace: batches disagree (race vs leak); keeping the shallower
+note: Mononoki: batches disagree (race vs heisenbug); keeping the shallower
+note: Recursive: batches disagree (race vs heisenbug); keeping the shallower
+note: Share Tech Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Ubuntu: batches disagree (off-by-one vs npe); keeping the shallower
+note: Ubuntu Mono: batches disagree (leak vs npe); keeping the shallower
+note: Victor Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: Zed Mono: batches disagree (race vs heisenbug); keeping the shallower
+note: iA Writer: batches disagree (race vs leak); keeping the shallower
+note: Agave: batches disagree (race vs leak); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs leak); keeping the shallower
+note: Abril Fatface: batches disagree (leak vs race); keeping the shallower
+note: Acme: batches disagree (heisenbug vs leak); keeping the shallower
+note: Fredoka: batches disagree (race vs leak); keeping the shallower
+note: Inconsolata: batches disagree (leak vs npe); keeping the shallower
+note: Lobster: batches disagree (npe vs heisenbug); keeping the shallower
+note: Lora: batches disagree (leak vs race); keeping the shallower
+note: Noto Color Emoji: batches disagree (npe vs leak); keeping the shallower
+note: Noto Sans Syriac: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Syriac: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans JP: batches disagree (leak vs race); keeping the shallower
+note: Noto Sans Thai: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Armenian: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Ethiopic: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Georgian: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif CJK: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Hebrew: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Kannada: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Khmer: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Lao: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Malayalam: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Myanmar: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Oriya: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Sinhala: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Tamil: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Telugu: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Thai: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Serif Tibetan: batches disagree (race vs heisenbug); keeping the shallower
+note: Playpen Sans: batches disagree (leak vs heisenbug); keeping the shallower
+note: Playpen Sans: batches disagree (leak vs heisenbug); keeping the shallower
+note: Playpen Sans: batches disagree (leak vs heisenbug); keeping the shallower
+note: Playpen Sans: batches disagree (leak vs heisenbug); keeping the shallower
+note: Reenie Beanie: batches disagree (leak vs heisenbug); keeping the shallower
+note: Roboto Slab: batches disagree (race vs npe); keeping the shallower
+note: Rock Salt: batches disagree (npe vs leak); keeping the shallower
+note: Satisfy: batches disagree (race vs leak); keeping the shallower
+note: Shadows Into Light Two: batches disagree (race vs npe); keeping the shallower
+note: Shrikhand: batches disagree (race vs leak); keeping the shallower
+note: Sniglet: batches disagree (race vs leak); keeping the shallower
+note: Ubuntu: batches disagree (off-by-one vs race); keeping the shallower
+note: Ubuntu Sans: batches disagree (leak vs race); keeping the shallower
+note: Bitstream Vera Sans Mono: batches disagree (leak vs race); keeping the shallower
+note: Alef: batches disagree (race vs heisenbug); keeping the shallower
+note: Andika: batches disagree (race vs heisenbug); keeping the shallower
+note: Arvo: batches disagree (race vs heisenbug); keeping the shallower
+note: Assistant: batches disagree (heisenbug vs leak); keeping the shallower
+note: Atkinson Hyperlegible Next: batches disagree (heisenbug vs race); keeping the shallower
+note: Bitter: batches disagree (race vs heisenbug); keeping the shallower
+note: Black Ops One: batches disagree (race vs leak); keeping the shallower
+note: Bungee: batches disagree (race vs leak); keeping the shallower
+note: Calistoga: batches disagree (heisenbug vs leak); keeping the shallower
+note: Creepster: batches disagree (heisenbug vs leak); keeping the shallower
+note: Cormorant SC: batches disagree (race vs heisenbug); keeping the shallower
+note: Cormorant Unicase: batches disagree (race vs heisenbug); keeping the shallower
+note: Cormorant Upright: batches disagree (race vs heisenbug); keeping the shallower
+note: Fira Mono: batches disagree (leak vs race); keeping the shallower
+note: Grand Hotel: batches disagree (leak vs heisenbug); keeping the shallower
+note: Hack: batches disagree (npe vs race); keeping the shallower
+note: Handlee: batches disagree (race vs heisenbug); keeping the shallower
+note: Henny Penny: batches disagree (leak vs heisenbug); keeping the shallower
+note: Hind Guntur: batches disagree (race vs heisenbug); keeping the shallower
+note: Hind Guntur: batches disagree (race vs heisenbug); keeping the shallower
+note: Hind Guntur: batches disagree (race vs heisenbug); keeping the shallower
+note: Hind Guntur: batches disagree (race vs heisenbug); keeping the shallower
+note: Hind Guntur: batches disagree (race vs heisenbug); keeping the shallower
+note: Hind Guntur: batches disagree (race vs heisenbug); keeping the shallower
+note: Hind Guntur: batches disagree (race vs heisenbug); keeping the shallower
+note: Hind Guntur: batches disagree (race vs heisenbug); keeping the shallower
+note: FreeFont: batches disagree (heisenbug vs race); keeping the shallower
+note: Inter Tight: batches disagree (race vs heisenbug); keeping the shallower
+note: Inconsolata: batches disagree (npe vs race); keeping the shallower
+note: JetBrains Mono: batches disagree (npe vs heisenbug); keeping the shallower
+note: Lexend: batches disagree (race vs heisenbug); keeping the shallower
+note: Jura: batches disagree (race vs heisenbug); keeping the shallower
+note: League Mono: batches disagree (heisenbug vs race); keeping the shallower
+note: Leckerli One: batches disagree (heisenbug vs race); keeping the shallower
+note: Libertinus Serif: batches disagree (race vs heisenbug); keeping the shallower
+note: Libertinus Serif: batches disagree (race vs heisenbug); keeping the shallower
+note: Libre Bodoni: batches disagree (heisenbug vs race); keeping the shallower
+note: Libre Caslon Text: batches disagree (heisenbug vs race); keeping the shallower
+note: Martel: batches disagree (race vs heisenbug); keeping the shallower
+note: Merriweather: batches disagree (npe vs leak); keeping the shallower
+note: Montserrat: batches disagree (npe vs race); keeping the shallower
+note: Montserrat: batches disagree (npe vs heisenbug); keeping the shallower
+note: Montserrat: batches disagree (npe vs heisenbug); keeping the shallower
+note: Mukta: batches disagree (race vs heisenbug); keeping the shallower
+note: Mukta: batches disagree (race vs heisenbug); keeping the shallower
+note: Mukta: batches disagree (race vs heisenbug); keeping the shallower
+note: Nanum Gothic: batches disagree (leak vs race); keeping the shallower
+note: NanumSquare: batches disagree (race vs heisenbug); keeping the shallower
+note: NanumSquare: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Color Emoji: batches disagree (npe vs race); keeping the shallower
+note: Monda: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Devanagari: batches disagree (leak vs heisenbug); keeping the shallower
+note: Noto Sans Gujarati: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Gurmukhi: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Kannada: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Khmer: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Lao: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Lao: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Malayalam: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Myanmar: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Oriya: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Sinhala: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Syriac: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Syriac: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Tamil: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Telugu: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Thai: batches disagree (race vs heisenbug); keeping the shallower
+note: Noto Sans Thai: batches disagree (race vs heisenbug); keeping the shallower
+note: Passion One: batches disagree (leak vs race); keeping the shallower
+note: Pirata One: batches disagree (heisenbug vs race); keeping the shallower
+note: Play: batches disagree (leak vs race); keeping the shallower
+note: Playpen Sans: batches disagree (leak vs heisenbug); keeping the shallower
+note: Playpen Sans: batches disagree (leak vs heisenbug); keeping the shallower
+note: Playpen Sans: batches disagree (leak vs heisenbug); keeping the shallower
+note: Playpen Sans: batches disagree (leak vs heisenbug); keeping the shallower
+note: Plus Jakarta Sans: batches disagree (leak vs race); keeping the shallower
+note: Poiret One: batches disagree (leak vs race); keeping the shallower
+note: Prata: batches disagree (heisenbug vs race); keeping the shallower
+note: Press Start 2P: batches disagree (npe vs leak); keeping the shallower
+note: Pretendard: batches disagree (race vs heisenbug); keeping the shallower
+note: Pretendard: batches disagree (race vs heisenbug); keeping the shallower
+note: Pretendard: batches disagree (race vs heisenbug); keeping the shallower
+note: ProFont: batches disagree (heisenbug vs race); keeping the shallower
+note: Public Sans: batches disagree (leak vs race); keeping the shallower
+note: Radley: batches disagree (heisenbug vs race); keeping the shallower
+note: Redacted: batches disagree (leak vs heisenbug); keeping the shallower
+note: Righteous: batches disagree (npe vs race); keeping the shallower
+note: Roboto Slab: batches disagree (npe vs race); keeping the shallower
+note: Rye: batches disagree (heisenbug vs leak); keeping the shallower
+note: SUSE: batches disagree (race vs heisenbug); keeping the shallower
+note: San Francisco Compact: batches disagree (leak vs race); keeping the shallower
+note: Scheherazade New: batches disagree (race vs heisenbug); keeping the shallower
+note: Shadows Into Light Two: batches disagree (npe vs heisenbug); keeping the shallower
+note: Signika: batches disagree (race vs heisenbug); keeping the shallower
+note: Spectral: batches disagree (race vs heisenbug); keeping the shallower
+note: Syne: batches disagree (race vs heisenbug); keeping the shallower
+note: Ubuntu: batches disagree (off-by-one vs race); keeping the shallower
+note: Work Sans: batches disagree (npe vs race); keeping the shallower
+note: Yellowtail: batches disagree (leak vs race); keeping the shallower
+note: Xiaolai Font: batches disagree (race vs heisenbug); keeping the shallower
+note: xkcd: batches disagree (npe vs heisenbug); keeping the shallower
+note: Atkinson Hyperlegible: batches disagree (leak vs race); keeping the shallower
+note: EB Garamond: batches disagree (npe vs race); keeping the shallower
+note: Font Awesome: batches disagree (leak vs npe); keeping the shallower
+note: Manjari: batches disagree (race vs heisenbug); keeping the shallower
+note: Manjari: batches disagree (race vs heisenbug); keeping the shallower
+note: San Francisco Compact: batches disagree (leak vs npe); keeping the shallower
+note: M+: batches disagree (race vs heisenbug); keeping the shallower
+note: Cascadia Code: batches disagree (npe vs leak); keeping the shallower
+note: /Users/axvon/nullion/scripts/bank/mined/typeface/resolved: alias target 'Recursive' is not in the bank file; skipped
+note: /Users/axvon/nullion/scripts/bank/mined/typeface/resolved: alias target 'Roboto Mono' is not in the bank file; skipped
+typeface: 2775 new candidates -> /Users/axvon/nullion/scripts/bank/mined/typeface/final.json; 0 aliases added to bank/data-graphics-algorithms/typeface.md
+
+--- haiku call, 2s, exit 0, prompt 3084 chars, stdout 985 chars
+{"0": "same", "1": "same", "2": "same", "3": "different", "4": "same", "5": "different", "6": "same", "7": "same", "8": "same", "9": "different", "10": "same", "11": "same", "12": "different", "13": "same", "14": "same", "15": "same", "16": "different", "17": "same", "18": "different", "19": "same", "20": "different", "21": "different", "22": "same", "23": "same", "24": "same", "25": "different", "26": "same", "27": "different", "28": "different", "29": "same", "30": "same", "31": "same", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "same", "41": "same", "42": "same", "43": "same", "44": "same", "45": "different", "46": "different", "47": "different", "48": "same", "49": "same", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "same", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3025 in, 364 out
+--- haiku call, 16s, exit 0, prompt 3509 chars, stdout 1065 chars
+{"0": "different", "1": "same", "2": "same", "3": "different", "4": "different", "5": "different", "6": "different", "7": "same", "8": "different", "9": "same", "10": "different", "11": "different", "12": "same", "13": "same", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "same", "23": "different", "24": "same", "25": "different", "26": "same", "27": "same", "28": "same", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "same", "47": "different", "48": "same", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3122 in, 4046 out
+--- haiku call, 9s, exit 0, prompt 3246 chars, stdout 1100 chars
+{"0": "same", "1": "same", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "same", "8": "different", "9": "different", "10": "different", "11": "different", "12": "same", "13": "different", "14": "different", "15": "different", "16": "same", "17": "different", "18": "different", "19": "different", "20": "different", "21": "same", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3062 in, 2318 out
+--- haiku call, 10s, exit 0, prompt 3730 chars, stdout 1125 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "same", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3287 in, 2716 out
+--- haiku call, 11s, exit 0, prompt 3720 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3261 in, 2945 out
+--- haiku call, 7s, exit 0, prompt 3752 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3274 in, 1695 out
+--- haiku call, 7s, exit 0, prompt 4679 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3679 in, 1713 out
+--- haiku call, 4s, exit 0, prompt 3727 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3292 in, 883 out
+--- haiku call, 5s, exit 0, prompt 4456 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3580 in, 990 out
+--- haiku call, 5s, exit 0, prompt 4366 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3512 in, 1223 out
+--- haiku call, 5s, exit 0, prompt 3141 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3102 in, 1024 out
+--- haiku call, 4s, exit 0, prompt 3548 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3219 in, 823 out
+--- haiku call, 5s, exit 0, prompt 4679 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3652 in, 938 out
+--- haiku call, 4s, exit 0, prompt 4326 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3503 in, 745 out
+--- haiku call, 5s, exit 0, prompt 3839 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3442 in, 1203 out
+--- haiku call, 4s, exit 0, prompt 3057 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3049 in, 816 out
+--- haiku call, 4s, exit 0, prompt 5370 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 4198 in, 768 out
+--- haiku call, 6s, exit 0, prompt 5109 chars, stdout 1130 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different", "44": "different", "45": "different", "46": "different", "47": "different", "48": "different", "49": "different", "50": "different", "51": "different", "52": "different", "53": "different", "54": "different", "55": "different", "56": "different", "57": "different", "58": "different", "59": "different"}
+stderr: usage: 3836 in, 1073 out
+--- haiku call, 5s, exit 0, prompt 2799 chars, stdout 826 chars
+{"0": "different", "1": "different", "2": "different", "3": "different", "4": "different", "5": "different", "6": "different", "7": "different", "8": "different", "9": "different", "10": "different", "11": "different", "12": "different", "13": "different", "14": "different", "15": "different", "16": "different", "17": "different", "18": "different", "19": "different", "20": "different", "21": "different", "22": "different", "23": "different", "24": "different", "25": "different", "26": "different", "27": "different", "28": "different", "29": "different", "30": "different", "31": "different", "32": "different", "33": "different", "34": "different", "35": "different", "36": "different", "37": "different", "38": "different", "39": "different", "40": "different", "41": "different", "42": "different", "43": "different"}
+stderr: usage: 2773 in, 1266 out
+--- haiku call, 9s, exit 0, prompt 48106 chars, stdout 53 chars
+{"bitflip": "Adobe Blank", "womm": ["Etaoin shrdlu"]}
+stderr: usage: 30606 in, 1434 out
+!!! attempt 1 rejected: ValueError: need {bitflip: <candidate name>, womm: [0-2 other candidate names]}
+--- haiku call, 5s, exit 0, prompt 48276 chars, stdout 49 chars
+{"bitflip": "Adobe Blank", "womm": ["Wingdings"]}
+stderr: usage: 30683 in, 626 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/typeface/final.json /Users/axvon/nullion-corpora  [4s, exit 0]
+typeface: filled 2729 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  23:04:55
+   Duration  255ms (transform 61%, tests 24%, import 15%, worker 1%)
+
+

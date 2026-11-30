@@ -18,3 +18,175 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/b
 typeface: {'cid': 'typeface', 'applied': 0, 'proposed': 1, 'dropped': 0}
 1 categories: 0 entries got aliases, 1 proposals
 
+--- haiku call, 15s, exit 0, prompt 6092 chars, stdout 186 chars
+{"aliases": {"Times New Roman": ["TNR"], "Comic Sans": ["Comic Sans MS"], "ITC Avant Garde": ["Avant Garde"], "Microsoft Sans Serif": ["MS Sans Serif"], "Google Sans": ["Product Sans"]}}
+stderr: usage: 3948 in, 3631 out
+--- haiku call, 15s, exit 0, prompt 5936 chars, stdout 203 chars
+{"aliases": {"Microsoft YaHei": ["微软雅黑"], "Meiryo": ["メイリオ"], "Malgun Gothic": ["맑은 고딕"], "Mulish": ["Muli"], "Gulim": ["굴림"], "Nanum Gothic": ["나눔고딕"], "Nanum Myeongjo": ["나눔명조"], "WenQuanYi": ["文泉驿"]}}
+stderr: usage: 3915 in, 3766 out
+--- haiku call, 13s, exit 0, prompt 6264 chars, stdout 138 chars
+{"aliases": {"FF Kievit": ["Kievit"], "Bitstream Cyberbit": ["Cyberbit"], "Adobe Jenson": ["Jenson"], "Microsoft JhengHei": ["JhengHei"]}}
+stderr: usage: 4046 in, 3097 out
+--- haiku call, 6s, exit 0, prompt 5942 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 3886 in, 1070 out
+--- haiku call, 9s, exit 0, prompt 5943 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 3910 in, 2220 out
+--- haiku call, 8s, exit 0, prompt 5016 chars, stdout 45 chars
+{"aliases": {"ITC Kristen": ["Kristen ITC"]}}
+stderr: usage: 3354 in, 1603 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py typeface --bare-only  [66s, exit 0]
+typeface: {'cid': 'typeface', 'applied': 16, 'proposed': 0, 'dropped': 2}
+1 categories: 16 entries got aliases, 0 proposals
+
+--- haiku call, 17s, exit 0, prompt 6381 chars, stdout 46 chars
+{"aliases": {"Google Sans": ["Product Sans"]}}
+stderr: usage: 4026 in, 3757 out
+--- haiku call, 9s, exit 0, prompt 6281 chars, stdout 41 chars
+{"aliases": {"Arima": ["Arima Madurai"]}}
+stderr: usage: 3989 in, 2224 out
+--- haiku call, 8s, exit 0, prompt 6362 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 3965 in, 2139 out
+--- haiku call, 10s, exit 0, prompt 6329 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4004 in, 2538 out
+--- haiku call, 8s, exit 0, prompt 6433 chars, stdout 33 chars
+{"aliases": {"Mulish": ["Muli"]}}
+stderr: usage: 4037 in, 1658 out
+--- haiku call, 10s, exit 0, prompt 6431 chars, stdout 48 chars
+{"aliases": {"San Francisco Mono": ["SF Mono"]}}
+stderr: usage: 4083 in, 2639 out
+--- haiku call, 17s, exit 0, prompt 6546 chars, stdout 587 chars
+{"aliases": {"ITC Benguiat": ["Benguiat"], "Akzidenz-Grotesk": ["Akzidenz"], "FF Meta": ["Meta"], "FF Scala": ["Scala"], "FF Scala Sans": ["Scala Sans"], "Neuzeit S": ["Neuzeit"], "Adobe Jenson": ["Jenson"], "Arial Unicode MS": ["Arial Unicode"], "Microsoft Sans Serif": ["MS Sans Serif"], "Microsoft YaHei": ["YaHei"], "Font Awesome": ["FA"], "IBM Plex": ["Plex"], "WenQuanYi": ["WQY"], "Titillium Web": ["Titillium"], "Big Shoulders Display": ["Big Shoulders"], "Gentium Book": ["Gentium"], "Brush Script": ["Brush Script MT"], "GNU FreeFont": ["FreeFont"], "ProggyClean": ["Proggy"]}}
+stderr: usage: 4152 in, 4186 out
+--- haiku call, 6s, exit 0, prompt 6542 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4208 in, 1176 out
+--- haiku call, 7s, exit 0, prompt 6546 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4204 in, 1310 out
+--- haiku call, 6s, exit 0, prompt 6511 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4150 in, 891 out
+--- haiku call, 5s, exit 0, prompt 6418 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4053 in, 878 out
+--- haiku call, 11s, exit 0, prompt 6306 chars, stdout 103 chars
+{"aliases": {"Arnold Böcklin": ["Arnold Bocklin"], "Cézanne": ["Cezanne"], "Korinna": ["ITC Korinna"]}}
+stderr: usage: 4070 in, 2758 out
+--- haiku call, 17s, exit 0, prompt 6747 chars, stdout 620 chars
+{"aliases": {"Kuenstler Script": ["Künstler Script"], "Bell": ["Bell MT"], "Bulmer": ["Bulmer MT"], "Calisto MT": ["Calisto"], "Centaur": ["Centaur MT"], "Dante": ["Dante MT"], "Ehrhardt": ["Ehrhardt MT"], "Fournier MT": ["Fournier"], "ITC Kristen": ["Kristen ITC"], "Imprint": ["Imprint MT"], "Kennerley Old Style": ["Kennerley"], "Méridien": ["Meridien"], "Twentieth Century": ["20th Century"], "Walbaum": ["Walbaum MT"], "Antykwa Półtawskiego": ["Antykwa Poltawskiego"], "Nimbus Mono L": ["Nimbus Mono"], "Nimbus Roman No. 9 L": ["Nimbus Roman"], "Bitstream Cyberbit": ["Cyberbit"], "Francois One": ["François One"]}}
+stderr: usage: 4306 in, 4131 out
+--- haiku call, 6s, exit 0, prompt 7601 chars, stdout 93 chars
+{"aliases": {"Noto Sans SC": ["Source Han Sans SC"], "Noto Sans TC": ["Source Han Sans TC"]}}
+stderr: usage: 4819 in, 1083 out
+--- haiku call, 10s, exit 0, prompt 5102 chars, stdout 131 chars
+{"aliases": {"Snell Roundhand": ["Snell"], "ProggyCleanTT": ["Proggy Clean"], "Xiaolai Font": ["Xiaolai"], "AMS Euler": ["Euler"]}}
+stderr: usage: 3269 in, 2115 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py typeface --bare-only  [149s, exit 0]
+typeface: {'cid': 'typeface', 'applied': 32, 'proposed': 0, 'dropped': 19}
+1 categories: 32 entries got aliases, 0 proposals
+
+--- haiku call, 14s, exit 0, prompt 6389 chars, stdout 203 chars
+{"aliases": {"Source Code Pro": ["Adobe Source Code Pro"], "Palatino": ["Palatino Linotype"], "Microsoft Sans Serif": ["MS Sans Serif"], "Google Sans": ["Product Sans"], "Comic Sans": ["Comic Sans MS"]}}
+stderr: usage: 4006 in, 3447 out
+--- haiku call, 12s, exit 0, prompt 6497 chars, stdout 155 chars
+{"aliases": {"Product Sans": ["Google Sans"], "Brush Script": ["Brush Script MT"], "ITC Avant Garde": ["Avant Garde"], "Microsoft JhengHei": ["JhengHei"]}}
+stderr: usage: 4065 in, 2840 out
+--- haiku call, 4s, exit 0, prompt 6577 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4066 in, 693 out
+--- haiku call, 8s, exit 0, prompt 6522 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4041 in, 1754 out
+--- haiku call, 6s, exit 0, prompt 6678 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4135 in, 1109 out
+--- haiku call, 6s, exit 0, prompt 6566 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4061 in, 1306 out
+--- haiku call, 6s, exit 0, prompt 6603 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4126 in, 1139 out
+--- haiku call, 9s, exit 0, prompt 6637 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4119 in, 1674 out
+--- haiku call, 7s, exit 0, prompt 6550 chars, stdout 43 chars
+{"aliases": {"Maple Mono": ["Maple Font"]}}
+stderr: usage: 4177 in, 1623 out
+--- haiku call, 16s, exit 0, prompt 6495 chars, stdout 677 chars
+{"aliases": {"Linux Libertine": ["Libertine"], "New Computer Modern": ["NewCM"], "Nimbus Sans L": ["Nimbus Sans"], "Trajan": ["Trajan Pro"], "Zapf Dingbats": ["ITC Zapf Dingbats"], "Minion": ["Minion Pro"], "Malgun Gothic": ["맑은 고딕"], "Meiryo": ["メイリオ"], "Microsoft YaHei": ["微软雅黑"], "Arial Unicode MS": ["Arial Unicode"], "ITC Kristen": ["Kristen ITC"], "FF Meta": ["Meta"], "Adobe Jenson": ["Jenson"], "Dotum": ["돋움"], "FF Kievit": ["Kievit"], "FF Dax": ["Dax"], "Microsoft Selawik": ["Selawik"], "Gulim": ["굴림"], "Batang": ["바탕"], "Arno": ["Arno Pro"], "Goudy Old Style": ["Goudy"], "Iowan Old Style": ["Iowan"], "ITC Benguiat": ["Benguiat"], "Euphemia": ["Euphemia UCAS"]}}
+stderr: usage: 4076 in, 3904 out
+--- haiku call, 7s, exit 0, prompt 6675 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4304 in, 1541 out
+--- haiku call, 7s, exit 0, prompt 7011 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4474 in, 1499 out
+--- haiku call, 7s, exit 0, prompt 7653 chars, stdout 385 chars
+{"aliases": {"Noto Sans SC": ["Noto Sans CJK SC", "Source Han Sans SC"], "Noto Sans TC": ["Noto Sans CJK TC", "Source Han Sans TC"], "Noto Serif JP": ["Noto Serif CJK JP", "Source Han Serif JP"], "Noto Serif KR": ["Noto Serif CJK KR", "Source Han Serif KR"], "Noto Serif SC": ["Noto Serif CJK SC", "Source Han Serif SC"], "Noto Serif TC": ["Noto Serif CJK TC", "Source Han Serif TC"]}}
+stderr: usage: 4814 in, 1577 out
+--- haiku call, 13s, exit 0, prompt 6588 chars, stdout 73 chars
+{"aliases": {"Source Han Sans VF": ["Source Han Sans", "Noto Sans CJK"]}}
+stderr: usage: 4147 in, 3199 out
+--- haiku call, 11s, exit 0, prompt 6905 chars, stdout 77 chars
+{"aliases": {"LXGW WenKai": ["霞鹜文楷"], "Arnold Böcklin": ["Arnold Boecklin"]}}
+stderr: usage: 4310 in, 2240 out
+--- haiku call, 13s, exit 0, prompt 6250 chars, stdout 203 chars
+{"aliases": {"Morisawa Bizud Gothic": ["BIZ UDGothic"], "Morisawa Bizud Mincho": ["BIZ UDMincho"], "AMS Euler": ["Euler"], "Antykwa Półtawskiego": ["Antykwa Poltawskiego"], "GNU FreeFont": ["FreeFont"]}}
+stderr: usage: 3952 in, 3212 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py typeface --bare-only  [148s, exit 0]
+typeface: {'cid': 'typeface', 'applied': 30, 'proposed': 0, 'dropped': 25}
+1 categories: 30 entries got aliases, 0 proposals
+
+--- haiku call, 15s, exit 0, prompt 6462 chars, stdout 220 chars
+{"aliases": {"Times New Roman": ["TNR"], "Google Sans": ["Product Sans"], "Product Sans": ["Google Sans"], "Comic Sans": ["Comic Sans MS"], "Segoe": ["Segoe UI"], "SF Mono": ["San Francisco Mono"], "WenQuanYi": ["WQY"]}}
+stderr: usage: 4028 in, 3335 out
+--- haiku call, 11s, exit 0, prompt 6641 chars, stdout 150 chars
+{"aliases": {"Brush Script": ["Brush Script MT"], "Curlz": ["Curlz MT"], "Nanum Myeongjo": ["Nanum Myungjo"], "Zapf Dingbats": ["ITC Zapf Dingbats"]}}
+stderr: usage: 4169 in, 2687 out
+--- haiku call, 15s, exit 0, prompt 6707 chars, stdout 30 chars
+{"aliases": {"Gulim": ["굴림"]}}
+stderr: usage: 4180 in, 3381 out
+--- haiku call, 15s, exit 0, prompt 6530 chars, stdout 426 chars
+{"aliases": {"Sarasa Gothic": ["更纱黑体"], "Noto CJK": ["Noto Sans CJK", "Source Han Sans"], "Sil Gentium": ["Gentium"], "Sil Scheherazade": ["Scheherazade"], "Adobe Jenson": ["Jenson"], "FF Meta": ["Meta"], "ITC Avant Garde": ["Avant Garde", "Avant Garde Gothic"], "FF Scala": ["Scala"], "Brandon Grotesque": ["Brandon"], "Akzidenz-Grotesk": ["Akzidenz"], "Big Blue Terminal": ["BigBlueTerm"], "Abyssinica SIL": ["Abyssinica"]}}
+stderr: usage: 4117 in, 3501 out
+--- haiku call, 7s, exit 0, prompt 6615 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4141 in, 1282 out
+--- haiku call, 6s, exit 0, prompt 6595 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4112 in, 1016 out
+--- haiku call, 8s, exit 0, prompt 6428 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4067 in, 2168 out
+--- haiku call, 7s, exit 0, prompt 6525 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4075 in, 1274 out
+--- haiku call, 6s, exit 0, prompt 7411 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4666 in, 988 out
+--- haiku call, 7s, exit 0, prompt 6506 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4091 in, 1526 out
+--- haiku call, 11s, exit 0, prompt 6521 chars, stdout 69 chars
+{"aliases": {"Batang": ["바탕"], "Dotum": ["돋움"], "DotumChe": ["돋움체"]}}
+stderr: usage: 4134 in, 2656 out
+--- haiku call, 12s, exit 0, prompt 6835 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 4342 in, 2695 out
+--- haiku call, 9s, exit 0, prompt 6630 chars, stdout 59 chars
+{"aliases": {"Zhuque Fangsong": ["朱雀仿宋"], "Zpix": ["最像素"]}}
+stderr: usage: 4212 in, 2205 out
+--- haiku call, 18s, exit 0, prompt 6703 chars, stdout 168 chars
+{"aliases": {"Bitstream Cyberbit": ["Cyberbit"], "Malgun Gothic": ["맑은 고딕"], "Meiryo": ["メイリオ"], "Microsoft YaHei": ["微软雅黑", "YaHei"], "FF Scala Sans": ["Scala Sans"]}}
+stderr: usage: 4220 in, 4247 out
+--- haiku call, 12s, exit 0, prompt 6024 chars, stdout 405 chars
+{"aliases": {"ITC Zapf Chancery": ["Zapf Chancery"], "Kuenstler Script": ["Künstler Script"], "AMS Euler": ["Euler"], "Belwe Roman": ["Belwe"], "MS Serif": ["Microsoft Serif"], "Andron Scriptor Web": ["Andron Scriptor"], "Droid Fallback": ["Droid Sans Fallback"], "ITC Benguiat": ["Benguiat"], "ITC Officina": ["Officina"], "Microsoft JhengHei": ["MS JhengHei"], "Universal Typeface Experiment": ["UTX"]}}
+stderr: usage: 3793 in, 2802 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py typeface --bare-only  [160s, exit 0]
+typeface: {'cid': 'typeface', 'applied': 33, 'proposed': 0, 'dropped': 13}
+1 categories: 33 entries got aliases, 0 proposals
+

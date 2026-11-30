@@ -1,0 +1,528 @@
+[
+ {
+  "name": "Shippori Mincho B1",
+  "a": {
+   "name": "Shippori Mincho B1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shippori Mincho B1 (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Signika Negative SC",
+  "a": {
+   "name": "Signika Negative SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Signika Negative SC (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Signika SC",
+  "a": {
+   "name": "Signika SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Signika SC (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Sixtyfour Convergence",
+  "a": {
+   "name": "Sixtyfour Convergence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sixtyfour Convergence (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Source Code Pro",
+  "a": {
+   "name": "Source Code Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Source Code Pro (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Source Code Pro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Source Code Pro (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Special Gothic Condensed One",
+  "a": {
+   "name": "Special Gothic Condensed One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Special Gothic Condensed One (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Special Gothic Expanded One",
+  "a": {
+   "name": "Special Gothic Expanded One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Special Gothic Expanded One (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Spectral SC",
+  "a": {
+   "name": "Spectral SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spectral SC (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Stack Sans Notch",
+  "a": {
+   "name": "Stack Sans Notch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stack Sans Notch (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Stack Sans Text",
+  "a": {
+   "name": "Stack Sans Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stack Sans Text (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Stick No Bills",
+  "a": {
+   "name": "Stick No Bills",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stick No Bills (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Stint Ultra Expanded",
+  "a": {
+   "name": "Stint Ultra Expanded",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stint Ultra Expanded (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Syne Tactile",
+  "a": {
+   "name": "Syne Tactile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Syne Tactile (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Tiro Devanagari Marathi",
+  "a": {
+   "name": "Tiro Devanagari Marathi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tiro Devanagari Marathi (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Tiro Devanagari Sanskrit",
+  "a": {
+   "name": "Tiro Devanagari Sanskrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tiro Devanagari Sanskrit (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "SF Mono",
+  "a": null,
+  "b": {
+   "name": "SF Mono",
+   "aliases": [
+    "SF Mono Nerd Font Ligaturized",
+    "SF Mono for Powerline"
+   ],
+   "judge": "race",
+   "evidence": "SF Mono Nerd Font Ligaturized (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Ubuntu Condensed",
+  "a": {
+   "name": "Ubuntu Condensed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ubuntu Condensed (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-16.txt"
+ },
+ {
+  "name": "Work Sans",
+  "a": {
+   "name": "Work Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Work Sans (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Work Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Work Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-16.txt"
+ },
+ {
+  "name": "Yellowtail",
+  "a": {
+   "name": "Yellowtail",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Yellowtail (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Yellowtail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yellowtail (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-16.txt"
+ },
+ {
+  "name": "monofur",
+  "a": {
+   "name": "monofur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "monofur for Powerline (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-16.txt"
+ },
+ {
+  "name": "Xiaolai Font Mono",
+  "a": null,
+  "b": {
+   "name": "Xiaolai Font Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xiaolai Font Mono (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-16.txt"
+ },
+ {
+  "name": "Zen Antique Soft",
+  "a": null,
+  "b": {
+   "name": "Zen Antique Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zen Antique Soft (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-16.txt"
+ },
+ {
+  "name": "xkcd-script",
+  "a": null,
+  "b": {
+   "name": "xkcd-script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xkcd-script (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-16.txt"
+ },
+ {
+  "name": "Source Sans",
+  "a": {
+   "name": "Source Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Amiga",
+  "a": {
+   "name": "Amiga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amiga (vector font similar to ROM font of Amiga Workbench) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Amiga",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amiga (vector font similar to ROM font of Amiga Workbench) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Atarist",
+  "a": {
+   "name": "Atarist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atarist (Atari ST monochrome system font) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Atarist",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Atarist (Atari ST monochrome system font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Atkinson Hyperlegible",
+  "a": {
+   "name": "Atkinson Hyperlegible",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Atkinson Hyperlegible (Font focused on legibility and readability (OTF)) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Atkinson Hyperlegible",
+   "aliases": [
+    "Atkinson Hyperlegible Ttf",
+    "Atkinson Hyperlegible Web"
+   ],
+   "judge": "race",
+   "evidence": "Atkinson Hyperlegible (Font focused on legibility and readability (OTF)) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Bebas Neue",
+  "a": {
+   "name": "Bebas Neue",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bebas Neue (Flat, rounded style font designed by Ryoichi Tsunekawa) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Bebas Neue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bebas Neue (Flat, rounded style font designed by Ryoichi Tsunekawa) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Cascadia Code",
+  "a": {
+   "name": "Cascadia Code",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cascadia Code (monospaced font designed to enhance appearance of Windows Terminal) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Cascadia Code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cascadia Code (monospaced font designed to enhance appearance of Windows Terminal) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "TW-Kai",
+  "a": {
+   "name": "TW-Kai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cns11643 Kai (Chinese TrueType font, TW-Kai) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "TW-Sung",
+  "a": {
+   "name": "TW-Sung",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cns11643 Sung (Chinese TrueType font, TW-Sung) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Courier Prime",
+  "a": {
+   "name": "Courier Prime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Courier Prime (redesign of the Courier font) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Courier Prime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Courier Prime (redesign of the Courier font) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Droid",
+  "a": {
+   "name": "Droid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Droid Fallback (handheld device font with extensive style and language support (fallback)) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "EB Garamond",
+  "a": {
+   "name": "EB Garamond",
+   "aliases": [
+    "Ebgaramond"
+   ],
+   "judge": "npe",
+   "evidence": "Ebgaramond (EB Garamond OpenType fonts) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "EB Garamond",
+   "aliases": [
+    "Ebgaramond"
+   ],
+   "judge": "race",
+   "evidence": "Ebgaramond (EB Garamond OpenType fonts) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Fira Code",
+  "a": {
+   "name": "Fira Code",
+   "aliases": [
+    "Firacode"
+   ],
+   "judge": "npe",
+   "evidence": "Firacode (Monospaced font with programming ligatures) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Fira Code",
+   "aliases": [
+    "Firacode"
+   ],
+   "judge": "race",
+   "evidence": "Firacode (Monospaced font with programming ligatures) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Font Awesome",
+  "a": {
+   "name": "Font Awesome",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Font Awesome (iconic font designed for use with Twitter Bootstrap) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Go",
+  "a": {
+   "name": "Go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Go (high-quality WGL4 TrueType fonts for Go project) (Debian fonts-* packages (family names))"
+  },
+  "b": null,
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Hack",
+  "a": {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hack (Typeface designed for source code) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hack (Typeface designed for source code) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Inconsolata",
+  "a": {
+   "name": "Inconsolata",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Inconsolata (monospace font for pretty code listings and for the terminal) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Inconsolata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inconsolata (monospace font for pretty code listings and for the terminal) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ },
+ {
+  "name": "Inter",
+  "a": {
+   "name": "Inter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Inter (Inter font family) (Debian fonts-* packages (family names))"
+  },
+  "b": {
+   "name": "Inter",
+   "aliases": [
+    "Inter Variable"
+   ],
+   "judge": "race",
+   "evidence": "Inter (Inter font family) (Debian fonts-* packages (family names))"
+  },
+  "batch": "batch-17.txt"
+ }
+]

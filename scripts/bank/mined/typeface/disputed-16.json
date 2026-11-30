@@ -1,0 +1,560 @@
+[
+ {
+  "name": "Poiret One",
+  "a": {
+   "name": "Poiret One",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Poiret One (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Poiret One",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Poiret One (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Prata",
+  "a": {
+   "name": "Prata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prata (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Prata",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Prata (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Press Start 2P",
+  "a": {
+   "name": "Press Start 2P",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Press Start 2P (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Press Start 2P",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Press Start 2P (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Pretendard GOV",
+  "a": {
+   "name": "Pretendard GOV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pretendard GOV (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Pretendard JP",
+  "a": {
+   "name": "Pretendard JP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pretendard JP (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Pretendard Std",
+  "a": {
+   "name": "Pretendard Std",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pretendard Std (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "ProFont",
+  "a": {
+   "name": "ProFont",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ProFont (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "ProFont",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ProFont (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "ProggyCleanTT",
+  "a": {
+   "name": "ProggyCleanTT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProggyCleanTT (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "ProggyCleanTT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ProggyCleanTT (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Prompt",
+  "a": {
+   "name": "Prompt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prompt (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Prompt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Prompt (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Public Sans",
+  "a": {
+   "name": "Public Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Public Sans (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Public Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Public Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Quattrocento",
+  "a": {
+   "name": "Quattrocento",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quattrocento (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Quattrocento",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Quattrocento (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Questrial",
+  "a": {
+   "name": "Questrial",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Questrial (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Questrial",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Questrial (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Qwigley",
+  "a": {
+   "name": "Qwigley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qwigley (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Qwigley",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Qwigley (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Radley",
+  "a": {
+   "name": "Radley",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radley (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Radley",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Radley (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Rajdhani",
+  "a": {
+   "name": "Rajdhani",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rajdhani (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Rajdhani",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rajdhani (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Recursive",
+  "a": {
+   "name": "Recursive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Recursive (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Recursive",
+   "aliases": [
+    "Recursive Code",
+    "Recursive Desktop",
+    "Recursive Mono"
+   ],
+   "judge": "npe",
+   "evidence": "Recursive (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Recursive Code",
+  "a": {
+   "name": "Recursive Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Recursive Code (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Recursive Desktop",
+  "a": {
+   "name": "Recursive Desktop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Recursive Desktop (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Recursive Mono",
+  "a": {
+   "name": "Recursive Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Recursive Mono (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Redacted",
+  "a": {
+   "name": "Redacted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Redacted (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Redacted",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Redacted (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Reddit Sans",
+  "a": {
+   "name": "Reddit Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reddit Sans (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Reddit Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Reddit Sans (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Redressed",
+  "a": {
+   "name": "Redressed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Redressed (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Redressed",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Redressed (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Ribeye",
+  "a": {
+   "name": "Ribeye",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ribeye (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Ribeye",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ribeye (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Righteous",
+  "a": {
+   "name": "Righteous",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Righteous (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Righteous",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Righteous (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Roboto Condensed",
+  "a": {
+   "name": "Roboto Condensed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Roboto Condensed (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Roboto Condensed",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Roboto Condensed (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Roboto Mono",
+  "a": {
+   "name": "Roboto Mono",
+   "aliases": [
+    "Roboto Mono for Powerline"
+   ],
+   "judge": "race",
+   "evidence": "Roboto Mono (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Roboto Mono",
+   "aliases": [
+    "Roboto Mono for Powerline"
+   ],
+   "judge": "npe",
+   "evidence": "Roboto Mono (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Roboto Slab",
+  "a": {
+   "name": "Roboto Slab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Roboto Slab (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Roboto Slab",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Roboto Slab (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-14.txt"
+ },
+ {
+  "name": "Rubik Glitch Pop",
+  "a": {
+   "name": "Rubik Glitch Pop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rubik Glitch Pop (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Rye",
+  "a": {
+   "name": "Rye",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rye (Homebrew casks font-* (family names))"
+  },
+  "b": {
+   "name": "Rye",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rye (Homebrew casks font-* (family names))"
+  },
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "STIX Two Text",
+  "a": {
+   "name": "STIX Two Text",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "STIX Two Text (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "SUSE Mono",
+  "a": {
+   "name": "SUSE Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SUSE Mono (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "San Francisco Mono",
+  "a": {
+   "name": "San Francisco Mono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "San Francisco Mono (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "San Francisco Pro",
+  "a": {
+   "name": "San Francisco Pro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "San Francisco Pro (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Sansita One",
+  "a": {
+   "name": "Sansita One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sansita One (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Sansita Swashed",
+  "a": {
+   "name": "Sansita Swashed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sansita Swashed (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Scheherazade New",
+  "a": {
+   "name": "Scheherazade New",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scheherazade New (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Sedan SC",
+  "a": {
+   "name": "Sedan SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sedan SC (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Sedgwick Ave Display",
+  "a": {
+   "name": "Sedgwick Ave Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sedgwick Ave Display (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Shadows Into Light Two",
+  "a": {
+   "name": "Shadows Into Light Two",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shadows Into Light Two (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ },
+ {
+  "name": "Shippori Antique B1",
+  "a": {
+   "name": "Shippori Antique B1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shippori Antique B1 (Homebrew casks font-* (family names))"
+  },
+  "b": null,
+  "batch": "batch-15.txt"
+ }
+]

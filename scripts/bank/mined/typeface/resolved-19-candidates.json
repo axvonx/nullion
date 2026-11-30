@@ -1,0 +1,253 @@
+{
+ "typeface": [
+  {
+   "name": "Topaz Unicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian family, Amiga Topaz lineage"
+  },
+  {
+   "name": "Umeplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Japanese gothic family"
+  },
+  {
+   "name": "Umeplus Cl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Japanese gothic family"
+  },
+  {
+   "name": "PakType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Urdu family"
+  },
+  {
+   "name": "AnjaliOldLipi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Chilanka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Dyuthi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Gayathri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Karumbi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Keraleeyam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Manjari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Meera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Rachana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "RaghuMalayalamSans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Suruma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Uroob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "TAMu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian non-Unicode Tamil family"
+  },
+  {
+   "name": "TSCu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian non-Unicode Tamil family"
+  },
+  {
+   "name": "Caslon",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historical serif typeface, widely known"
+  },
+  {
+   "name": "DejaVu",
+   "aliases": [
+    "DejaVu fonts"
+   ],
+   "judge": "npe",
+   "why": "Open-source family, common on Linux"
+  },
+  {
+   "name": "Didot",
+   "aliases": [
+    "Didot (typeface)"
+   ],
+   "judge": "npe",
+   "why": "Classic Didone typeface"
+  },
+  {
+   "name": "National Trust",
+   "aliases": [
+    "National Trust (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Obscure commercial typeface, Wikipedia-listed"
+  },
+  {
+   "name": "Noto",
+   "aliases": [
+    "Noto fonts"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Umbrella family name, not single"
+  },
+  {
+   "name": "SEMI",
+   "aliases": [
+    "SEMI font"
+   ],
+   "judge": "heisenbug",
+   "why": "Standards typeface, Wikipedia-listed"
+  },
+  {
+   "name": "STIX",
+   "aliases": [
+    "STIX Fonts project"
+   ],
+   "judge": "race",
+   "why": "Scientific font family, specialist-known"
+  },
+  {
+   "name": "San Francisco",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Apple system UI typeface"
+  },
+  {
+   "name": "Trajan",
+   "aliases": [
+    "Trajan (typeface)"
+   ],
+   "judge": "npe",
+   "why": "Well-known Roman capitals typeface"
+  },
+  {
+   "name": "University of California Old Style",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure historical typeface, Wikipedia-listed"
+  },
+  {
+   "name": "WenQuanYi",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Open-source CJK font family"
+  },
+  {
+   "name": "Zawgyi",
+   "aliases": [
+    "Zawgyi font"
+   ],
+   "judge": "leak",
+   "why": "Burmese font family, widely used"
+  },
+  {
+   "name": "Bembo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Old style serif, deep-cut typeface"
+  },
+  {
+   "name": "Bookman",
+   "aliases": [
+    "Bookman (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Serif typeface, Windows-era known"
+  },
+  {
+   "name": "Catull",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure serif typeface, Wikipedia-listed"
+  },
+  {
+   "name": "Constantia",
+   "aliases": [
+    "Constantia (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Windows ClearType serif family"
+  },
+  {
+   "name": "Copperplate Gothic",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Known display and engraving typeface"
+  },
+  {
+   "name": "Friz Quadrata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Decorative typeface, specialist-known"
+  },
+  {
+   "name": "ITC Benguiat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Commercial serif typeface, specialist-known"
+  },
+  {
+   "name": "Palatino",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Common serif typeface, widely known"
+  }
+ ]
+}

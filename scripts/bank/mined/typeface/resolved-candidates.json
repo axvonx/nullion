@@ -1,857 +1,5132 @@
 {
  "typeface": [
   {
-   "name": "DejaVu",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Open-source family, Linux default"
-  },
-  {
-   "name": "Vercetti",
+   "name": "0xProto",
    "aliases": [],
    "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Named typeface; verify family"
+   "why": "Niche coding monospace face"
   },
   {
-   "name": "Gruppo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display family"
-  },
-  {
-   "name": "Martel",
-   "aliases": [],
-   "judge": "race",
-   "why": "Google Fonts serif family"
-  },
-  {
-   "name": "Cairo",
-   "aliases": [],
-   "judge": "race",
-   "why": "Google Fonts sans family"
-  },
-  {
-   "name": "Glegoo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display family"
-  },
-  {
-   "name": "Hanalei",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display family"
-  },
-  {
-   "name": "Manuale",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts serif family"
-  },
-  {
-   "name": "iA Writer Mono",
-   "aliases": [],
-   "judge": "race",
-   "why": "Monospace writing family, nerd-fonts patched"
-  },
-  {
-   "name": "Nimbus Roman",
-   "aliases": [],
-   "judge": "race",
-   "why": "URW Times-clone family"
-  },
-  {
-   "name": "Freestyle Script",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Mac-shipped script face"
-  },
-  {
-   "name": "National Trust",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Named typeface; generic phrase"
-  },
-  {
-   "name": "NR Brunel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Named typeface family"
-  },
-  {
-   "name": "SNV",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Swiss standard typeface"
-  },
-  {
-   "name": "SST",
-   "aliases": [],
-   "judge": "race",
-   "why": "Named sans typeface family"
-  },
-  {
-   "name": "FreeFont",
+   "name": "Anonymous Pro",
    "aliases": [
-    "GNU FreeFont"
+    "AnonymousPro"
    ],
    "judge": "race",
-   "why": "GNU open-source family"
+   "why": "Known open-source monospace family"
   },
   {
-   "name": "DIN 1451",
-   "aliases": [],
-   "judge": "race",
-   "why": "German engineering typeface family"
-  },
-  {
-   "name": "Antykwa Półtawskiego",
-   "aliases": [],
-   "judge": "race",
-   "why": "Polish named typeface family"
-  },
-  {
-   "name": "Asana-Math",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Math typeface family"
-  },
-  {
-   "name": "Bitstream Cyberbit",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Bitstream Unicode typeface"
-  },
-  {
-   "name": "Cantarell",
+   "name": "DejaVu Sans Mono",
    "aliases": [
-    "Cantarell (typeface)"
+    "DejaVuSansMono"
    ],
-   "judge": "race",
-   "why": "GNOME UI typeface family"
+   "judge": "npe",
+   "why": "Shipped with Linux distributions"
   },
   {
-   "name": "Century",
-   "aliases": [],
-   "judge": "race",
-   "why": "Century Schoolbook family"
-  },
-  {
-   "name": "Clarendon",
+   "name": "Departure Mono",
    "aliases": [
-    "Clarendon (typeface)"
+    "DepartureMono"
    ],
    "judge": "heisenbug",
-   "why": "Named serif typeface family"
+   "why": "Niche pixel-style monospace family"
   },
   {
-   "name": "E-Ukraine",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Ukrainian standard typeface"
-  },
-  {
-   "name": "Everson Mono",
-   "aliases": [],
-   "judge": "race",
-   "why": "Unicode monospace typeface"
-  },
-  {
-   "name": "FE-Schrift",
-   "aliases": [],
-   "judge": "race",
-   "why": "German standard typeface"
-  },
-  {
-   "name": "FF Meta",
-   "aliases": [],
-   "judge": "race",
-   "why": "FontFont sans family"
-  },
-  {
-   "name": "FS Me",
-   "aliases": [],
-   "judge": "race",
-   "why": "FontShop sans family"
-  },
-  {
-   "name": "Fira",
+   "name": "Fantasque Sans Mono",
    "aliases": [
-    "Fira (typeface)"
-   ],
-   "judge": "race",
-   "why": "Fira superfamily, Sans and Mono"
-  },
-  {
-   "name": "Gorton",
-   "aliases": [
-    "Gorton (typeface)"
+    "FantasqueSansMono"
    ],
    "judge": "heisenbug",
-   "why": "Named typeface family"
+   "why": "Niche coding monospace family"
   },
   {
-   "name": "ISO 2033",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "ISO handwriting standard typeface"
-  },
-  {
-   "name": "Liberation Sans",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Metric-compatible Arial family"
-  },
-  {
-   "name": "Lithos",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Adobe display face, deep cut"
-  },
-  {
-   "name": "Minion",
+   "name": "Fira Code",
    "aliases": [
-    "Minion (typeface)"
+    "FiraCode"
    ],
-   "judge": "race",
-   "why": "Adobe text serif, specialist-known"
+   "judge": "npe",
+   "why": "Widely used coding ligature font"
   },
   {
-   "name": "Nimbus Roman No. 9 L",
-   "aliases": [],
-   "judge": "race",
-   "why": "URW base-35 Times clone"
-  },
-  {
-   "name": "Noto Sans",
+   "name": "Hack",
    "aliases": [],
    "judge": "npe",
-   "why": "Google system UI family"
+   "why": "Common coding font family"
   },
   {
-   "name": "Overpass",
-   "aliases": [
-    "Overpass (typeface)"
-   ],
-   "judge": "race",
-   "why": "Red Hat open-source sans"
-  },
-  {
-   "name": "Parisine",
+   "name": "Hasklig",
    "aliases": [],
-   "confidence": "low",
    "judge": "heisenbug",
-   "why": "Real typeface, unsure of membership"
+   "why": "Niche Fira Mono ligature variant"
   },
   {
-   "name": "PragmataPro",
+   "name": "Inconsolata",
    "aliases": [],
    "judge": "race",
-   "why": "Commercial coding monospace face"
+   "why": "Known open-source coding family"
   },
   {
-   "name": "Simplified Arabic",
+   "name": "Iosevka",
    "aliases": [],
    "judge": "race",
-   "why": "Windows Arabic system face"
+   "why": "Known customizable coding family"
   },
   {
-   "name": "Source Han Serif",
-   "aliases": [],
-   "judge": "race",
-   "why": "Adobe-Google CJK serif family"
-  },
-  {
-   "name": "Stempel Schneidler",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Stempel metal-type revival face"
-  },
-  {
-   "name": "Stroudley",
+   "name": "JetBrains Mono",
    "aliases": [
-    "Stroudley (typeface)"
+    "JetBrainsMono"
    ],
-   "confidence": "low",
-   "judge": "heisenbug",
-   "why": "Named typeface, membership uncertain"
+   "judge": "npe",
+   "why": "Popular IDE coding font"
   },
   {
-   "name": "Toronto Subway",
+   "name": "Lilex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Niche coding monospace family"
+  },
+  {
+   "name": "Martian Mono",
    "aliases": [
-    "Toronto Subway (typeface)"
+    "MartianMono"
    ],
    "judge": "heisenbug",
-   "why": "Transit signage typeface, named"
+   "why": "Niche Google monospace family"
   },
   {
-   "name": "Ugly Gerry",
+   "name": "Monaspace",
    "aliases": [],
-   "confidence": "low",
-   "judge": "heisenbug",
-   "why": "Decorative face, membership uncertain"
+   "judge": "leak",
+   "why": "GitHub's monospace superfamily"
   },
   {
-   "name": "Utopia",
-   "aliases": [
-    "Utopia (typeface)"
-   ],
-   "judge": "race",
-   "why": "Adobe Utopia text serif"
-  },
-  {
-   "name": "XITS",
+   "name": "Mononoki",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Open math and text font project"
+   "why": "Niche coding monospace family"
   },
   {
-   "name": "Zawgyi",
+   "name": "Recursive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Variable sans and mono family"
+  },
+  {
+   "name": "Roboto Mono",
    "aliases": [
-    "Zawgyi font"
+    "RobotoMono"
    ],
-   "judge": "race",
-   "why": "Burmese font family, widely used"
+   "judge": "npe",
+   "why": "Google monospace from Roboto"
   },
   {
-   "name": "ABeeZee",
+   "name": "Share Tech Mono",
    "aliases": [
-    "abeezee"
+    "ShareTechMono"
    ],
    "judge": "heisenbug",
-   "why": "Google Fonts sans family"
+   "why": "Google monospace family"
   },
   {
-   "name": "Abel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts sans family"
-  },
-  {
-   "name": "Abhaya Libre",
+   "name": "Source Code Pro",
    "aliases": [
-    "abhayalibre"
+    "SourceCodePro"
+   ],
+   "judge": "npe",
+   "why": "Adobe open-source coding family"
+  },
+  {
+   "name": "Ubuntu",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Ubuntu system UI family"
+  },
+  {
+   "name": "Ubuntu Mono",
+   "aliases": [
+    "UbuntuMono"
+   ],
+   "judge": "npe",
+   "why": "Ubuntu monospace family"
+  },
+  {
+   "name": "Victor Mono",
+   "aliases": [
+    "VictorMono"
    ],
    "judge": "heisenbug",
-   "why": "Google Fonts Sinhala-Latin serif"
+   "why": "Niche cursive-style coding family"
   },
   {
-   "name": "Aboreto",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display face"
-  },
-  {
-   "name": "Adamina",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts serif family"
-  },
-  {
-   "name": "Advent Pro",
+   "name": "Zed Mono",
    "aliases": [
-    "adventpro"
+    "ZedMono"
    ],
    "judge": "heisenbug",
-   "why": "Google Fonts geometric sans"
-  },
-  {
-   "name": "Agbalumo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display face"
-  },
-  {
-   "name": "Alike",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts serif family"
-  },
-  {
-   "name": "Almendra",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts serif family"
-  },
-  {
-   "name": "Angkor",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display face"
-  },
-  {
-   "name": "Antonio",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts condensed sans"
-  },
-  {
-   "name": "Arbutus",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display face"
-  },
-  {
-   "name": "Arsenal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts sans family"
-  },
-  {
-   "name": "ASAP",
-   "aliases": [
-    "asap"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts sans family"
-  },
-  {
-   "name": "Baloo 2",
-   "aliases": [
-    "baloo2"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts Indic-Latin family"
-  },
-  {
-   "name": "Barlow Condensed",
-   "aliases": [
-    "barlowcondensed"
-   ],
-   "confidence": "low",
-   "judge": "race",
-   "why": "Condensed Barlow, possibly a style"
-  },
-  {
-   "name": "Big Shoulders",
-   "aliases": [
-    "bigshoulders"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts display sans"
-  },
-  {
-   "name": "Black Ops One",
-   "aliases": [
-    "blackopsone"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts stencil display face"
-  },
-  {
-   "name": "Calistoga",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display face"
-  },
-  {
-   "name": "Caprasimo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts display serif"
-  },
-  {
-   "name": "Caveat Brush",
-   "aliases": [
-    "caveatbrush"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts handwriting face"
-  },
-  {
-   "name": "Chakra Petch",
-   "aliases": [
-    "chakrapetch"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts Thai-Latin sans"
-  },
-  {
-   "name": "Cinzel Decorative",
-   "aliases": [
-    "cinzeldecorative"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts decorative Cinzel family"
-  },
-  {
-   "name": "Delius",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts open-source rounded sans"
-  },
-  {
-   "name": "Dosis",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts open-source sans family"
-  },
-  {
-   "name": "Doto",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts dot-matrix display face"
-  },
-  {
-   "name": "Dynalight",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts script display face"
-  },
-  {
-   "name": "Eater",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts decorative display face"
-  },
-  {
-   "name": "Economica",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts condensed sans family"
-  },
-  {
-   "name": "Electrolize",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts techno sans family"
-  },
-  {
-   "name": "Epilogue",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts open-source sans family"
-  },
-  {
-   "name": "Faculty Glyphic",
-   "aliases": [
-    "facultyglyphic"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts glyphic serif family"
-  },
-  {
-   "name": "Fjalla One",
-   "aliases": [
-    "fjallaone"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts condensed display sans"
-  },
-  {
-   "name": "Gluten",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts casual display face"
-  },
-  {
-   "name": "Graduate",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts engraved display face"
-  },
-  {
-   "name": "Handlee",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts handwriting script face"
-  },
-  {
-   "name": "Hennypenny",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts quirky handwriting face"
-  },
-  {
-   "name": "Indie Flower",
-   "aliases": [
-    "indieflower"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts handwriting script face"
-  },
-  {
-   "name": "Italianno",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts formal script face"
-  },
-  {
-   "name": "Jua",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts rounded display face"
-  },
-  {
-   "name": "Kumbh Sans",
-   "aliases": [
-    "kumbhsans"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts geometric sans family"
-  },
-  {
-   "name": "Lemonada",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts multi-script display face"
-  },
-  {
-   "name": "McLaren",
-   "aliases": [
-    "mclaren"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts comic-style display face"
-  },
-  {
-   "name": "Megrim",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts thin display face"
-  },
-  {
-   "name": "Merienda",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts handwriting display face"
-  },
-  {
-   "name": "Metamorphous",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts decorative display face"
-  },
-  {
-   "name": "Milonga",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts tango-style display face"
-  },
-  {
-   "name": "Miniver",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Google Fonts serif display face"
-  },
-  {
-   "name": "Bungee Shade",
-   "aliases": [
-    "bungeeshade"
-   ],
-   "judge": "heisenbug",
-   "why": "Google Fonts shaded display face"
-  },
-  {
-   "name": "Annotation Mono",
-   "aliases": [
-    "AnnotationMono"
-   ],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Nerd Fonts patched coding face"
+   "why": "Niche editor monospace family"
   },
   {
    "name": "iA Writer",
    "aliases": [
     "iA-Writer"
    ],
-   "judge": "race",
-   "why": "iA writing monospace family"
+   "judge": "leak",
+   "why": "Writing app's monospace typeface family"
   },
   {
-   "name": "Adobe Jenson",
+   "name": "Agave",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Known coding monospace family"
+  },
+  {
+   "name": "Cascadia Mono",
    "aliases": [
-    "Jenson"
+    "CascadiaMono"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Variant of Cascadia family"
+  },
+  {
+   "name": "Geist Mono",
+   "aliases": [
+    "GeistMono"
+   ],
+   "judge": "leak",
+   "why": "Vercel monospace family"
+  },
+  {
+   "name": "Abril Fatface",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google display serif family"
+  },
+  {
+   "name": "Acme",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google display family"
+  },
+  {
+   "name": "Annie Use Your Telescope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Niche Google handwriting family"
+  },
+  {
+   "name": "Bebas Neue",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Widely used display sans family"
+  },
+  {
+   "name": "Comic Relief",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Niche Google comic-style family"
+  },
+  {
+   "name": "Cormorant Garamond",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Garamond revival family"
+  },
+  {
+   "name": "Courier Prime",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Courier-style family"
+  },
+  {
+   "name": "Creepster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Niche Google display family"
+  },
+  {
+   "name": "DM Sans",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google geometric sans family"
+  },
+  {
+   "name": "Fredoka",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google rounded sans family"
+  },
+  {
+   "name": "Gloria Hallelujah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Niche Google handwriting family"
+  },
+  {
+   "name": "Google Sans Code",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google coding font family"
+  },
+  {
+   "name": "Hind",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Devanagari and Latin family"
+  },
+  {
+   "name": "IBM Plex Mono",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google Fonts family, monospace coding face"
+  },
+  {
+   "name": "IBM Plex Sans",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, sans-serif"
+  },
+  {
+   "name": "IM Fell DW Pica SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "IM Fell Double Pica SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "IM Fell English SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "IM Fell French Canon SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "IM Fell Great Primer SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, historical revival"
+  },
+  {
+   "name": "Inconsolata",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google Fonts family, monospace coding face"
+  },
+  {
+   "name": "Jacquard 12 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, decorative face"
+  },
+  {
+   "name": "Jacquard 24 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, decorative face"
+  },
+  {
+   "name": "Jacquarda Bastarda 9 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, blackletter-style face"
+  },
+  {
+   "name": "Jersey 10 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, pixel-style face"
+  },
+  {
+   "name": "Jersey 15 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, pixel-style face"
+  },
+  {
+   "name": "Jersey 20 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, pixel-style face"
+  },
+  {
+   "name": "Jersey 25 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, pixel-style face"
+  },
+  {
+   "name": "JetBrains Mono",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google Fonts family, monospace coding face"
+  },
+  {
+   "name": "Karla",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, sans-serif"
+  },
+  {
+   "name": "Knewave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, display brush face"
+  },
+  {
+   "name": "Libre Barcode 128 Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, barcode symbol face"
+  },
+  {
+   "name": "Libre Barcode 39 Extended Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, barcode symbol face"
+  },
+  {
+   "name": "Libre Barcode 39 Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, barcode symbol face"
+  },
+  {
+   "name": "Libre Baskerville",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, serif"
+  },
+  {
+   "name": "Limelight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, display face"
+  },
+  {
+   "name": "Lobster Two",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script display face"
+  },
+  {
+   "name": "Lora",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, serif"
+  },
+  {
+   "name": "Luxurious Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script face"
+  },
+  {
+   "name": "Noto Emoji",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts family, emoji symbol face"
+  },
+  {
+   "name": "Noto Sans Syriac",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, Syriac script face"
+  },
+  {
+   "name": "Noto Sans Syriac Eastern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Syriac script face"
+  },
+  {
+   "name": "Noto Sans Syriac Western",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Syriac script face"
+  },
+  {
+   "name": "Noto Sans TC",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, CJK sans face"
+  },
+  {
+   "name": "Noto Sans Tagalog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tagalog script face"
+  },
+  {
+   "name": "Noto Sans Tagbanwa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tagbanwa script face"
+  },
+  {
+   "name": "Noto Sans Tai Le",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tai Le script face"
+  },
+  {
+   "name": "Noto Sans Tai Tham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tai Tham script face"
+  },
+  {
+   "name": "Noto Sans Tai Viet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tai Viet script face"
+  },
+  {
+   "name": "Noto Sans Takri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Takri script face"
+  },
+  {
+   "name": "Noto Sans Tamil",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, Tamil script face"
+  },
+  {
+   "name": "Noto Sans Tamil Supplement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tamil script face"
+  },
+  {
+   "name": "Noto Sans Tangsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Tangsa script face"
+  },
+  {
+   "name": "Noto Sans Telugu",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Sans Thaana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Sans Thai",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Sans Thai Looped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche variant"
+  },
+  {
+   "name": "Noto Sans Tifinagh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Sans Tirhuta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Sans Ugaritic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, ancient script"
+  },
+  {
+   "name": "Noto Sans Vai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Sans Vithkuqi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Sans Wancho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Sans Warang Citi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Sans Yi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Sans Zanabazar Square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Ahom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Armenian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Balinese",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Bengali",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Devanagari",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Dives Akuru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Dogra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Ethiopic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Georgian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Grantha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Gujarati",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Gurmukhi",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif HK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, regional variant"
+  },
+  {
+   "name": "Noto Serif Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Hentaigana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif JP",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, CJK regional"
+  },
+  {
+   "name": "Noto Serif KR",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts family, CJK regional"
+  },
+  {
+   "name": "Noto Serif Kannada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Khitan Small Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Khmer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Khojki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Lao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Makasar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Malayalam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif Myanmar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, script-specific"
+  },
+  {
+   "name": "Noto Serif NP Hmong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Old Uyghur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, niche script"
+  },
+  {
+   "name": "Noto Serif Oriya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Ottoman Siyaq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif SC",
+   "aliases": [],
+   "judge": "race",
+   "why": "Noto Simplified Chinese serif family"
+  },
+  {
+   "name": "Noto Serif Sinhala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif TC",
+   "aliases": [],
+   "judge": "race",
+   "why": "Noto Traditional Chinese serif family"
+  },
+  {
+   "name": "Noto Serif Tamil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Tangut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Telugu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Tibetan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Todhri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Toto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Vithkuqi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Yezidi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Traditional Nushu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Znamenny Musical Notation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Playpen Sans Arabic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Playpen Sans script variant; Google Fonts"
+  },
+  {
+   "name": "Playpen Sans Deva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Playpen Sans script variant; Google Fonts"
+  },
+  {
+   "name": "Playpen Sans Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Playpen Sans script variant; Google Fonts"
+  },
+  {
+   "name": "Playpen Sans Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Playpen Sans script variant; Google Fonts"
+  },
+  {
+   "name": "Red Hat Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Red Hat open-source monospace family; Google Fonts"
+  },
+  {
+   "name": "Redacted",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts family; redaction-style display face"
+  },
+  {
+   "name": "Reenie Beanie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts handwriting family"
+  },
+  {
+   "name": "Roboto Slab",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Roboto slab-serif family; Google Fonts"
+  },
+  {
+   "name": "Rock Salt",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts handwriting family"
+  },
+  {
+   "name": "Rubik",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Rounded sans family; Google Fonts"
+  },
+  {
+   "name": "Sacramento",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts script family"
+  },
+  {
+   "name": "Satisfy",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts script family"
+  },
+  {
+   "name": "Shadows Into Light",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google Fonts handwriting family"
+  },
+  {
+   "name": "Share Tech Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts monospace family"
+  },
+  {
+   "name": "Shrikhand",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts display script family"
+  },
+  {
+   "name": "Sniglet",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts rounded display family"
+  },
+  {
+   "name": "Source Serif 4",
+   "aliases": [
+    "Source Serif"
    ],
    "judge": "race",
-   "why": "Digital revival of Jenson's metal type"
+   "why": "Adobe open-source serif family; Google Fonts"
+  },
+  {
+   "name": "Taviraj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts Thai-Latin serif family"
+  },
+  {
+   "name": "Telex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Tinos",
+   "aliases": [],
+   "judge": "race",
+   "why": "Metric-compatible Times New Roman clone"
+  },
+  {
+   "name": "Ubuntu Condensed",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ubuntu family variant; Google Fonts"
+  },
+  {
+   "name": "Ubuntu Mono",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Ubuntu monospace family; Google Fonts"
+  },
+  {
+   "name": "Ubuntu Sans",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ubuntu sans family; Google Fonts"
+  },
+  {
+   "name": "Ubuntu Sans Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ubuntu sans monospace family; Google Fonts"
+  },
+  {
+   "name": "Varela",
+   "aliases": [],
+   "judge": "race",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Work Sans",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Yarndings 12 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Yarndings 20 Charted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Bitstream Vera Sans Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Registry monospace family name"
+  },
+  {
+   "name": "AR One Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Aboreto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Actor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Adamina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Adinatha Tamil Brahmi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry script font family"
+  },
+  {
+   "name": "Afacad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Afacad Flux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "African Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "African Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Agbalumo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Agdasima",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Agrave Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Agu Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Aguafina Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry script font family"
+  },
+  {
+   "name": "Ahuramzda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Aileron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Akatab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Akaya Kanadaka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Akaya Telivigala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Akronim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Aksara Bali Galang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Akshar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Akt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Aladin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alan Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alatsi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Albertella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alef",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alegreya SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alegreya Sans SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alexandria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alien Block",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family name"
+  },
+  {
+   "name": "Alike Angular",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Alkalami",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Alkatra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Allan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Allerta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Allerta Stencil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Allison",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Allkin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Almarai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Almendra Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Almendra SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Alumni Sans Collegiate One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Alumni Sans Inline One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Alumni Sans Pinstripe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Alyamama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Amarante",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Amarna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Amethysta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Amiko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Amiri Quran",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Amita",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anaheim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Ancizar Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Ancizar Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Andada Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Andagii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Andika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Andron Scriptor Web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anek Bangla",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anek Devanagari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anek Gujarati",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anek Gurmukhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anek Kannada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anek Malayalam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anek Odia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anek Tamil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anek Telugu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Angkor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Annotation Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anonymice Powerline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font-* family; registry-listed."
+  },
+  {
+   "name": "Anta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Antic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Antic Didone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Antic Slab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Antinoou",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Anton SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Antonio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Anuphan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Aoboshi One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Aporetic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Arapey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Arbutus Slab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Architype Renner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Archivo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Are You Serious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Aref Ruqaa Ink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Arima",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Arizonia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Armata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Arsenal SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Artifika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Arvo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Arya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Asar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Asimovian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Asset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Assistant",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Asta Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Astloch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Asul",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Athiti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Atkinson Hyperlegible Next",
+   "aliases": [],
+   "judge": "race",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Atma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Atomic Age",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Aubrey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Autour One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Average",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Average Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Average Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Averia Gruesa Libre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Averia Libre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Averia Sans Libre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Averia Serif Libre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Azonix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "B612 Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "BBH Bartle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "BBH Bogle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "BBH Hegarty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "BIZ UDMincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "BIZTER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "BJCree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "BLOKK Neue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Babylonica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Bacasime Antique",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Bad Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Badeen Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Bagel Fat One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Bahiana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Bahianita",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Bai Jamjuree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Bakbak One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Ballet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baloo Bhai 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baloo Bhaijaan 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baloo Bhaina 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baloo Chettan 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baloo Da 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baloo Paaji 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baloo Tamma 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baloo Tammudu 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baloo Thambi 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Balthazar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Barriecito",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Barrio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Basic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baskervville SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "BatangChe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Battambang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Baumans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Bayon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font family, typeface"
+  },
+  {
+   "name": "Beau Rivage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Beiruti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Belanosima",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Belgrano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bellefair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Belleza",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bellota",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "BenchNine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Benne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bentham",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Berkshire Swash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Besley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Betania Patmos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Beth Ellen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bevan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bhavuka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "BhuTuka Expanded One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "BigBlue Terminal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bigelow Rules",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bigshot One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bilbo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "BioRhyme",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Birthstone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Biryani",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bitter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Black And White Picture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Black Han Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Black Ops One",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Known display face, registry family"
+  },
+  {
+   "name": "Bodoni Moda",
+   "aliases": [
+    "Bodoni Moda SC"
+   ],
+   "judge": "race",
+   "why": "Bodoni variant, specialist-known family"
+  },
+  {
+   "name": "Boogaloo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Bungee",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Known display face, registry family"
+  },
+  {
+   "name": "Cal Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Calistoga",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Known display face, registry family"
+  },
+  {
+   "name": "Calligraffitti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, obscure"
+  },
+  {
+   "name": "Cormorant",
+   "aliases": [],
+   "judge": "race",
+   "why": "Garamond-style family, specialist-known"
+  },
+  {
+   "name": "Cormorant Garamond",
+   "aliases": [],
+   "judge": "race",
+   "why": "Garamond-style family, specialist-known"
+  },
+  {
+   "name": "Creepster",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Known display face, registry family"
+  },
+  {
+   "name": "Crimson Pro",
+   "aliases": [],
+   "judge": "race",
+   "why": "Text serif family, specialist-known"
+  },
+  {
+   "name": "Crimson Text",
+   "aliases": [],
+   "judge": "race",
+   "why": "Text serif family, specialist-known"
+  },
+  {
+   "name": "Bona Nova SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Bowlby One SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Bruno Ace SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Bungee Color",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Separate registry family, not a style."
+  },
+  {
+   "name": "Bungee Hairline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Separate registry family, not a style."
+  },
+  {
+   "name": "Bungee Inline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Separate registry family, not a style."
+  },
+  {
+   "name": "Bungee Outline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Separate registry family, not a style."
+  },
+  {
+   "name": "Bungee Shade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Separate registry family, not a style."
+  },
+  {
+   "name": "Bungee Spice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Separate registry family, not a style."
+  },
+  {
+   "name": "Bungee Tint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Separate registry family, not a style."
+  },
+  {
+   "name": "Cabin Condensed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Carrois Gothic SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Consolas",
+   "aliases": [
+    "Consolas for Powerline"
+   ],
+   "judge": "npe",
+   "why": "Monospace coding face, widely known."
+  },
+  {
+   "name": "Cormorant SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Cormorant Unicase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Cormorant Upright",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Creepster Caps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Danfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Delius Swash Caps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Delius Unicase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Diplomata SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Elsie Swash Caps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Engagement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Fascinate",
+   "aliases": [
+    "Fascinate Inline"
+   ],
+   "judge": "heisenbug",
+   "why": "Registry display face, per scope."
+  },
+  {
+   "name": "Finger Paint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Fira Mono",
+   "aliases": [
+    "Fira Mono for Powerline"
+   ],
+   "judge": "race",
+   "why": "Open-source coding family, known to specialists."
+  },
+  {
+   "name": "Fontdiner Swanky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Freckle Face",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Fuzzy Bubbles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Geist Pixel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Geist Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Give You Glory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Gloria Hallelujah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Golos UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Grand Hotel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "race",
+   "why": "Coding face, specialists know it."
+  },
+  {
+   "name": "Handlee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Henny Penny",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Hind Colombo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Hind Guntur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry font family, per scope."
+  },
+  {
+   "name": "Hind Jalandhar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Indic script variant"
+  },
+  {
+   "name": "Hind Kochi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Indic script variant"
+  },
+  {
+   "name": "Hind Madurai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Indic script variant"
+  },
+  {
+   "name": "Hind Mysuru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Indic script variant"
+  },
+  {
+   "name": "Hind Siliguri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Indic script variant"
+  },
+  {
+   "name": "Hind Vadodara",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Indic script variant"
+  },
+  {
+   "name": "Homemade Apple",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Handwriting script face, widely used"
+  },
+  {
+   "name": "Humor Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, casual sans"
+  },
+  {
+   "name": "IBM Plex Sans",
+   "aliases": [
+    "IBM Plex Sans Condensed"
+   ],
+   "judge": "race",
+   "why": "Widely used open-source sans family"
+  },
+  {
+   "name": "Fira",
+   "aliases": [],
+   "judge": "race",
+   "why": "Fira family registry name"
+  },
+  {
+   "name": "FreeFont",
+   "aliases": [],
+   "judge": "race",
+   "why": "GNU free font family"
+  },
+  {
+   "name": "Geo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, display face"
+  },
+  {
+   "name": "Inter",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Widely used open-source UI face"
+  },
+  {
+   "name": "Inter Tight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tight-spaced Inter family"
+  },
+  {
+   "name": "Inconsolata",
+   "aliases": [
+    "Inconsolata LGC"
+   ],
+   "judge": "race",
+   "why": "Popular open-source monospace family"
+  },
+  {
+   "name": "Indie Flower",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Handwriting display face, widely known"
+  },
+  {
+   "name": "Jersey 15",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, numbered display face"
+  },
+  {
+   "name": "Jersey 20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, numbered display face"
+  },
+  {
+   "name": "Jersey 25",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, numbered display face"
+  },
+  {
+   "name": "JetBrains Maple Mono",
+   "aliases": [
+    "JetBrains Maple Mono NF"
+   ],
+   "judge": "heisenbug",
+   "why": "Registry monospace coding family"
+  },
+  {
+   "name": "Lato",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Widely used open-source sans"
+  },
+  {
+   "name": "Lexend Deca",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, open-source sans"
+  },
+  {
+   "name": "Karla Tamil Upright",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Tamil script variant"
+  },
+  {
+   "name": "IPAmjMincho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Japanese mincho face"
+  },
+  {
+   "name": "Iceberg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, open-source face"
+  },
+  {
+   "name": "Iceland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, display face"
+  },
+  {
+   "name": "Idiqlat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, open-source face"
+  },
+  {
+   "name": "Imbue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, display face"
+  },
+  {
+   "name": "Inclusive Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, open-source sans"
+  },
+  {
+   "name": "Inder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, open-source face"
+  },
+  {
+   "name": "Infini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, open-source face"
+  },
+  {
+   "name": "Ingrid Darling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, display face"
+  },
+  {
+   "name": "Inika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, open-source face"
+  },
+  {
+   "name": "Inknut Antiqua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, antiqua serif"
+  },
+  {
+   "name": "Inria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, open-source face"
+  },
+  {
+   "name": "Inspiration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, display face"
+  },
+  {
+   "name": "Ioskeley Mono",
+   "aliases": [
+    "Ioskeley Mono Term"
+   ],
+   "judge": "heisenbug",
+   "why": "Registry monospace coding family"
+  },
+  {
+   "name": "Iranian Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Persian sans"
+  },
+  {
+   "name": "Iranian Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family, Persian serif"
+  },
+  {
+   "name": "Irish Grover",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Island Moments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Isometra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Italianno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Itim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jaapokki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jacques Francois",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jaini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jaldi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jaro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jeju Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jeju Hallasan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jeju Myeongjo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jetendard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jim Nightshade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Joan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jockey One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jolly Lodger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jomhuria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jomolhari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Joscelyn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Joti One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Judson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Juisee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Julee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Julius Sans One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Junction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Junge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Jura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Just Another Hand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Just Me Again Down Here",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "K2D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Kablammo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Kadwa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Kaiso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Kalnia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Kameron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Kanchenjunga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Kantumruy Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family, registry-listed"
+  },
+  {
+   "name": "Kapakana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Karantina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Katibeh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kavivanar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kavoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kay Pho Du",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kdam Thmor Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Keania One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kedebideri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kelly Slab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kenia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Khand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Khula",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Khyay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kimberella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kings",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kirang Haerang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kite One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kiwi Maru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Klee One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Knewave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Ko Pub Batang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "KoHo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kodchasan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Koh Santepheap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kokoro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kolker Brush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Konkhmer Sleokchher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kosugi Maru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kotta One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Koulen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kreative Square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kripa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kristi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Krona One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Krub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kufam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kulim Park",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kumar One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kumbh Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family; registry typeface"
+  },
+  {
+   "name": "Kurale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LINE Seed JP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LXGW Bright",
+   "aliases": [
+    "LXGW Bright GB",
+    "LXGW Bright TC"
+   ],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LXGW Marker Gothic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LXGW Neo ZhiSong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LXGW NeoXiHei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LXGW SimXiHei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LXGW SimZhiSong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LXGW WenKai",
+   "aliases": [
+    "LXGW WenKai GB",
+    "LXGW WenKai GB Lite",
+    "LXGW WenKai Lite",
+    "LXGW WenKai TC"
+   ],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LXGW WenKai Mono TC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "La Belle Aurore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Labrada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Lacquer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Laila",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Lakki Reddy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Lalezar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Langar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Langdon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "LanguageGeek Aboriginal Sans Serif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Single font family, Homebrew cask"
+  },
+  {
+   "name": "Lateef",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Lavishly Yours",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "League Gothic",
+   "aliases": [],
+   "judge": "race",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "League Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "League Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "League Spartan",
+   "aliases": [],
+   "judge": "race",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Leckerli One",
+   "aliases": [],
+   "judge": "race",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Ledger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Lekton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Leland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Lemonada",
+   "aliases": [
+    "Lemonada VF Beta"
+   ],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Lexica Ultralegible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Libertinus Keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Libertinus Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Libertinus Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Libre Barcode 128",
+   "aliases": [
+    "Libre Barcode 128 Text"
+   ],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Libre Bodoni",
+   "aliases": [],
+   "judge": "race",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Libre Caslon Text",
+   "aliases": [
+    "Libre Caslon Condensed"
+   ],
+   "judge": "race",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Libre Caslon Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Libron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Licorice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Homebrew font cask family"
+  },
+  {
+   "name": "Life Savers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cask display family, obscure"
+  },
+  {
+   "name": "Liga Comic Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cask coding family, obscure"
+  },
+  {
+   "name": "Lilita One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google display family, cask"
+  },
+  {
+   "name": "Lily Script One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Script family, cask"
+  },
+  {
+   "name": "Linden Hill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical serif revival, cask"
+  },
+  {
+   "name": "Linefont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Line-style display family, cask"
+  },
+  {
+   "name": "Lisu Bosa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lisu-script family, cask"
+  },
+  {
+   "name": "Liter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cask family, plain name"
+  },
+  {
+   "name": "Literation Mono",
+   "aliases": [
+    "Literation Mono for Powerline"
+   ],
+   "judge": "heisenbug",
+   "why": "Monospace family, Powerline variant"
+  },
+  {
+   "name": "Liu Jian Mao Cao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese calligraphy family, cask"
+  },
+  {
+   "name": "Livvic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google display family, cask"
+  },
+  {
+   "name": "Londrina Solid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Display family, cask"
+  },
+  {
+   "name": "Manufacturing Consent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Display family, cask"
+  },
+  {
+   "name": "Martel Sans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google serif-sans family"
+  },
+  {
+   "name": "Masinahikan Dene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dene-script family, cask"
+  },
+  {
+   "name": "Merriweather",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Widely used web serif"
+  },
+  {
+   "name": "Miltonian Tattoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Display family, cask"
+  },
+  {
+   "name": "Montserrat Alternates",
+   "aliases": [],
+   "judge": "race",
+   "why": "Montserrat alternate-glyph family"
+  },
+  {
+   "name": "Montserrat Subrayada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Decorative Montserrat variant family"
+  },
+  {
+   "name": "Montserrat Underline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Decorative Montserrat variant family"
+  },
+  {
+   "name": "Moulpali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indic-script Latin family, cask"
+  },
+  {
+   "name": "Mukta Mahee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indic-script Latin family, Google"
+  },
+  {
+   "name": "Mukta Malar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indic-script Latin family, Google"
+  },
+  {
+   "name": "Mukta Vaani",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indic-script Latin family, Google"
+  },
+  {
+   "name": "Nanum Gothic Coding",
+   "aliases": [],
+   "judge": "race",
+   "why": "Korean coding family, Naver"
+  },
+  {
+   "name": "NanumSquare Neo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean sans family, Naver"
+  },
+  {
+   "name": "NanumSquare Round",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean rounded sans family"
+  },
+  {
+   "name": "Noto Emoji",
+   "aliases": [],
+   "judge": "race",
+   "why": "Emoji font named as font"
+  },
+  {
+   "name": "Noto Mono",
+   "aliases": [
+    "Noto Mono for Powerline"
+   ],
+   "judge": "race",
+   "why": "Noto monospace family"
+  },
+  {
+   "name": "Meltho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Greek-script family, cask"
+  },
+  {
+   "name": "Menlo",
+   "aliases": [
+    "Menlo for Powerline"
+   ],
+   "judge": "npe",
+   "why": "macOS monospace, widely used"
+  },
+  {
+   "name": "Aptos",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Microsoft Office default family"
+  },
+  {
+   "name": "Monda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cask family, Google sans"
+  },
+  {
+   "name": "N-Gage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Name clashes with Nokia handset"
+  },
+  {
+   "name": "NTR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cask family, short name"
+  },
+  {
+   "name": "Sorts Mill Goudy TT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Goudy revival family, OFL"
+  },
+  {
+   "name": "Orbitron",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Sci-fi display family, Google"
+  },
+  {
+   "name": "Oswald",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Popular condensed Google sans"
+  },
+  {
+   "name": "PalemonasMUFI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unicode-oriented family, cask"
+  },
+  {
+   "name": "Noto Sans",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Noto Sans family; system UI face"
+  },
+  {
+   "name": "Noto Sans Devanagari UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Gujarati UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Gurmukhi UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Kannada UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Khmer UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Lao Looped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; looped Noto design"
+  },
+  {
+   "name": "Noto Sans Lao UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Malayalam UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Myanmar UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans NKo Unjoined",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Oriya UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Sinhala UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Syriac Eastern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Syriac Western",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Tamil UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Telugu UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Sans Thai Looped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; looped Noto design"
+  },
+  {
+   "name": "Noto Sans Thai UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Noto Serif Nyiakeng Puachue Hmong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Noto script variant"
+  },
+  {
+   "name": "Mill Goudy TT",
+   "aliases": [
+    "OFL Sorts Mill Goudy TT"
+   ],
+   "judge": "heisenbug",
+   "why": "Registry family; OFL prefix is packaging"
+  },
+  {
+   "name": "Passion One",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Pathway Gothic One",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts condensed sans family"
+  },
+  {
+   "name": "Patrick Hand",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts handwriting family"
+  },
+  {
+   "name": "Patua One",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Paytone One",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Peralta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Philosopher",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Pinyon Script",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts copperplate script family"
+  },
+  {
+   "name": "Pirata One",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts blackletter-style family"
+  },
+  {
+   "name": "Pixel Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry coding family; obscure"
+  },
+  {
+   "name": "Play",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Playfair",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts transitional serif family"
+  },
+  {
+   "name": "Playpen Sans Arabic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Playpen script variant"
+  },
+  {
+   "name": "Playpen Sans Deva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Playpen script variant"
+  },
+  {
+   "name": "Playpen Sans Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Playpen script variant"
+  },
+  {
+   "name": "Playpen Sans Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Registry family; Playpen script variant"
+  },
+  {
+   "name": "PlemolJP HS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Coding family build; may be PlemolJP"
+  },
+  {
+   "name": "PlemolJP NF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Coding family build; may be PlemolJP"
+  },
+  {
+   "name": "Plus Jakarta Sans",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Poiret One",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named cask family, art-deco display"
+  },
+  {
+   "name": "Prata",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named cask family, display serif"
+  },
+  {
+   "name": "Press Start 2P",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Pixel face, widely used in games"
+  },
+  {
+   "name": "Pretendard GOV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Government variant of Pretendard family"
+  },
+  {
+   "name": "Pretendard JP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Japanese-set variant of Pretendard"
+  },
+  {
+   "name": "Pretendard Std",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Standard variant of Pretendard family"
+  },
+  {
+   "name": "ProFont",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named programming monospace family"
+  },
+  {
+   "name": "ProggyCleanTT",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named programming monospace family"
+  },
+  {
+   "name": "Prompt",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named Google sans family"
+  },
+  {
+   "name": "Public Sans",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named open-source sans family"
+  },
+  {
+   "name": "Quattrocento",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named Google serif family"
+  },
+  {
+   "name": "Questrial",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named geometric sans family"
+  },
+  {
+   "name": "Qwigley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named script family"
+  },
+  {
+   "name": "Radley",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named serif family"
+  },
+  {
+   "name": "Rajdhani",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named squared sans family"
+  },
+  {
+   "name": "Recursive",
+   "aliases": [
+    "Recursive Code",
+    "Recursive Desktop",
+    "Recursive Mono"
+   ],
+   "judge": "race",
+   "why": "Named variable mono and sans family"
+  },
+  {
+   "name": "Redacted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named monospace family"
+  },
+  {
+   "name": "Reddit Sans",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named system sans family"
+  },
+  {
+   "name": "Redressed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named decorative display family"
+  },
+  {
+   "name": "Ribeye",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named slab display family"
+  },
+  {
+   "name": "Righteous",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named display family"
+  },
+  {
+   "name": "Roboto Condensed",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named Roboto width family"
+  },
+  {
+   "name": "Roboto Mono",
+   "aliases": [
+    "Roboto Mono for Powerline"
+   ],
+   "judge": "npe",
+   "why": "Named monospace family, Powerline alias"
+  },
+  {
+   "name": "Roboto Slab",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named slab serif family"
+  },
+  {
+   "name": "Rubik Glitch Pop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Rubik style display family"
+  },
+  {
+   "name": "Rye",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named Western display family"
+  },
+  {
+   "name": "STIX Two Text",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named scholarly text serif family"
+  },
+  {
+   "name": "SUSE Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named monospace family from SUSE"
+  },
+  {
+   "name": "San Francisco Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple system monospace face"
+  },
+  {
+   "name": "San Francisco Pro",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apple system UI face"
+  },
+  {
+   "name": "Sansita One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named display family"
+  },
+  {
+   "name": "Sansita Swashed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named swash display family"
+  },
+  {
+   "name": "Scheherazade New",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Arabic-script serif family"
+  },
+  {
+   "name": "Sedan SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named small-caps serif family"
+  },
+  {
+   "name": "Sedgwick Ave Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named graffiti-style display family"
+  },
+  {
+   "name": "Shadows Into Light Two",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named handwriting script family"
+  },
+  {
+   "name": "Shippori Antique B1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Japanese gothic family"
+  },
+  {
+   "name": "Shippori Mincho B1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese Mincho family, Google Fonts"
+  },
+  {
+   "name": "Signika Negative SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, Signika variant"
+  },
+  {
+   "name": "Signika SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts family, small-caps variant"
+  },
+  {
+   "name": "Sixtyfour Convergence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts pixel family"
+  },
+  {
+   "name": "Source Code Pro",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Adobe monospace coding face"
+  },
+  {
+   "name": "Special Gothic Condensed One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Special Gothic Expanded One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Spectral SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts small-caps family"
+  },
+  {
+   "name": "Stack Sans Notch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Stack Sans Text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Stick No Bills",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Stint Ultra Expanded",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Syne Tactile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts display family"
+  },
+  {
+   "name": "Tiro Devanagari Marathi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts single Devanagari family"
+  },
+  {
+   "name": "Tiro Devanagari Sanskrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts single Devanagari family"
+  },
+  {
+   "name": "SF Mono",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apple system monospace face"
+  },
+  {
+   "name": "Ubuntu Condensed",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ubuntu family, condensed variant"
+  },
+  {
+   "name": "Work Sans",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts sans family"
+  },
+  {
+   "name": "Yellowtail",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google Fonts script family"
+  },
+  {
+   "name": "monofur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Monospace coding family, Homebrew cask"
+  },
+  {
+   "name": "Xiaolai Font Mono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese monospace family, Homebrew cask"
+  },
+  {
+   "name": "Zen Antique Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts Japanese-Latin family"
+  },
+  {
+   "name": "xkcd-script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "xkcd handwriting family, Homebrew cask"
+  },
+  {
+   "name": "Amiga",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Amiga Workbench-style system face"
+  },
+  {
+   "name": "Atarist",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Atari ST system font family"
+  },
+  {
+   "name": "Atkinson Hyperlegible",
+   "aliases": [],
+   "judge": "race",
+   "why": "Legibility-focused family, Braille Institute"
+  },
+  {
+   "name": "Bebas Neue",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Popular display sans family"
+  },
+  {
+   "name": "Cascadia Code",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Microsoft Windows Terminal monospace face"
+  },
+  {
+   "name": "TW-Kai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese Kai family, CNS 11643"
+  },
+  {
+   "name": "TW-Sung",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese Sung family, CNS 11643"
+  },
+  {
+   "name": "Courier Prime",
+   "aliases": [],
+   "judge": "race",
+   "why": "Courier redesign family"
+  },
+  {
+   "name": "EB Garamond",
+   "aliases": [
+    "Ebgaramond"
+   ],
+   "judge": "race",
+   "why": "Garamond revival, punctuation alias"
+  },
+  {
+   "name": "Fira Code",
+   "aliases": [
+    "Firacode"
+   ],
+   "judge": "npe",
+   "why": "Monospace ligature coding face, case alias"
+  },
+  {
+   "name": "Font Awesome",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Icon symbol font",
+   "confidence": "low"
+  },
+  {
+   "name": "Go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "WGL4 Go project family, name ambiguous",
+   "confidence": "low"
+  },
+  {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Source-code monospace typeface"
+  },
+  {
+   "name": "Inconsolata",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Popular monospace coding face"
+  },
+  {
+   "name": "Inter",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Open-source UI sans family"
+  },
+  {
+   "name": "JetBrains Mono",
+   "aliases": [
+    "Jetbrains Mono"
+   ],
+   "judge": "npe",
+   "why": "Popular developer monospace typeface"
+  },
+  {
+   "name": "Lobster",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Well-known bold display script face"
+  },
+  {
+   "name": "Montserrat",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Widely used geometric sans family"
+  },
+  {
+   "name": "Morisawa Bizud Gothic",
+   "aliases": [
+    "BIZ UD Gothic"
+   ],
+   "judge": "heisenbug",
+   "why": "Universal Design Gothic family, Debian-listed"
+  },
+  {
+   "name": "Morisawa Bizud Mincho",
+   "aliases": [
+    "BIZ UD Mincho"
+   ],
+   "judge": "heisenbug",
+   "why": "Universal Design Mincho family, Debian-listed"
+  },
+  {
+   "name": "Source Sans 3",
+   "aliases": [],
+   "judge": "race",
+   "why": "Adobe open-source sans family, Debian-listed"
+  },
+  {
+   "name": "CNS11643 Kai",
+   "aliases": [
+    "Cns11643 Kai"
+   ],
+   "judge": "heisenbug",
+   "why": "Taiwanese Kai TrueType family, Debian-listed"
+  },
+  {
+   "name": "CNS11643 Sung",
+   "aliases": [
+    "Cns11643 Sung"
+   ],
+   "judge": "heisenbug",
+   "why": "Taiwanese Sung TrueType family, Debian-listed"
+  },
+  {
+   "name": "cwTeX Kai",
+   "aliases": [
+    "Cwtex Kai"
+   ],
+   "judge": "heisenbug",
+   "why": "cwTeX Kai TrueType family, Debian-listed"
+  },
+  {
+   "name": "cwTeX Ming",
+   "aliases": [
+    "Cwtex Ming"
+   ],
+   "judge": "heisenbug",
+   "why": "cwTeX Ming TrueType family, Debian-listed"
+  },
+  {
+   "name": "cwTeX FangSong",
+   "aliases": [
+    "Cwtex Fs"
+   ],
+   "judge": "heisenbug",
+   "why": "cwTeX FangSong TrueType family, Debian-listed"
+  },
+  {
+   "name": "DDC Uchen",
+   "aliases": [
+    "Ddc Uchen"
+   ],
+   "judge": "heisenbug",
+   "why": "Dzongkha Tibetan OpenType family, Debian-listed"
+  },
+  {
+   "name": "Droid Fallback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android fallback family, Debian-listed"
+  },
+  {
+   "name": "Eeyek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Meetei Mayek script TrueType family"
+  },
+  {
+   "name": "Lklug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sinhala Unicode family, Debian-listed"
+  },
+  {
+   "name": "Lohit",
+   "aliases": [
+    "Lohit Deva",
+    "Lohit Taml"
+   ],
+   "judge": "heisenbug",
+   "why": "Indic script family, Debian-listed"
+  },
+  {
+   "name": "Manchufont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Manchu script OpenType family"
+  },
+  {
+   "name": "MMCedar",
+   "aliases": [
+    "Mmcedar"
+   ],
+   "judge": "heisenbug",
+   "why": "Combined Motoya Cedar and M+ family"
+  },
+  {
+   "name": "Monlam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Tibetan TrueType set, may be collection"
+  },
+  {
+   "name": "Nafees",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Urdu OpenType set, may be collection"
+  },
+  {
+   "name": "Nakula",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Devanagari Unicode family, Debian-listed"
+  },
+  {
+   "name": "Roboto Fontface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Roboto-derived web family, Debian-listed"
+  },
+  {
+   "name": "Sil Andikanewbasic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SIL Andika literacy family, Debian-listed"
+  },
+  {
+   "name": "AnjaliOldLipi",
+   "aliases": [
+    "Smc Anjalioldlipi"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Chilanka",
+   "aliases": [
+    "Smc Chilanka"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Dyuthi",
+   "aliases": [
+    "Smc Dyuthi"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Gayathri",
+   "aliases": [
+    "Smc Gayathri"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Karumbi",
+   "aliases": [
+    "Smc Karumbi"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Keraleeyam",
+   "aliases": [
+    "Smc Keraleeyam"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Manjari",
+   "aliases": [
+    "Smc Manjari"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Meera",
+   "aliases": [
+    "Smc Meera"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Rachana",
+   "aliases": [
+    "Smc Rachana"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "RaghuMalayalamSans",
+   "aliases": [
+    "Smc Raghumalayalamsans"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam sans family, Debian-listed"
+  },
+  {
+   "name": "Suruma",
+   "aliases": [
+    "Smc Suruma"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "Uroob",
+   "aliases": [
+    "Smc Uroob"
+   ],
+   "judge": "heisenbug",
+   "why": "Malayalam family, Debian-listed"
+  },
+  {
+   "name": "TAMu",
+   "aliases": [
+    "Taml Tamu"
+   ],
+   "judge": "heisenbug",
+   "why": "Tamil non-Unicode family, Debian-listed"
+  },
+  {
+   "name": "TSCu",
+   "aliases": [
+    "Taml Tscu"
+   ],
+   "judge": "heisenbug",
+   "why": "Tamil non-Unicode family, Debian-listed"
+  },
+  {
+   "name": "Topaz Unicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian family, Amiga Topaz lineage"
+  },
+  {
+   "name": "Umeplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Japanese gothic family"
+  },
+  {
+   "name": "Umeplus Cl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Japanese gothic family"
+  },
+  {
+   "name": "PakType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Urdu family"
+  },
+  {
+   "name": "AnjaliOldLipi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Chilanka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Dyuthi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Gayathri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Karumbi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Keraleeyam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Manjari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Meera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Rachana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "RaghuMalayalamSans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Suruma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "Uroob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian Malayalam family"
+  },
+  {
+   "name": "TAMu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian non-Unicode Tamil family"
+  },
+  {
+   "name": "TSCu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Debian non-Unicode Tamil family"
   },
   {
    "name": "Caslon",
    "aliases": [],
-   "judge": "npe",
-   "why": "Classic Caslon old-style serif family"
+   "judge": "leak",
+   "why": "Historical serif typeface, widely known"
   },
   {
-   "name": "Franklin Gothic",
-   "aliases": [],
-   "judge": "npe",
-   "why": "American grotesque sans family"
-  },
-  {
-   "name": "Belwe",
+   "name": "DejaVu",
    "aliases": [
-    "Belwe Roman"
+    "DejaVu fonts"
    ],
-   "judge": "race",
-   "why": "Monotype display serif family"
+   "judge": "npe",
+   "why": "Open-source family, common on Linux"
   },
   {
-   "name": "ITC Officina",
-   "aliases": [],
-   "judge": "race",
-   "why": "Monotype ITC sans family"
+   "name": "Didot",
+   "aliases": [
+    "Didot (typeface)"
+   ],
+   "judge": "npe",
+   "why": "Classic Didone typeface"
   },
   {
-   "name": "Universal Typeface Experiment",
-   "aliases": [],
+   "name": "National Trust",
+   "aliases": [
+    "National Trust (typeface)"
+   ],
    "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Experimental Wikipedia-listed script typeface"
+   "why": "Obscure commercial typeface, Wikipedia-listed"
   },
   {
-   "name": "Arial",
-   "aliases": [],
-   "judge": "off-by-one",
-   "why": "Ubiquitous Microsoft sans family"
-  },
-  {
-   "name": "Times New Roman",
-   "aliases": [],
-   "judge": "off-by-one",
-   "confidence": "low",
-   "why": "Microsoft serif face; batch line unverified"
-  },
-  {
-   "name": "Helvetica",
-   "aliases": [],
-   "judge": "off-by-one",
-   "confidence": "low",
-   "why": "Classic sans-serif; batch line unverified"
-  },
-  {
-   "name": "Courier New",
-   "aliases": [],
-   "judge": "off-by-one",
-   "confidence": "low",
-   "why": "Monospace face; batch line unverified"
-  },
-  {
-   "name": "Marlett",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Windows symbol font; Wikipedia-confirmed"
-  },
-  {
-   "name": "Apple Symbols",
-   "aliases": [],
-   "judge": "race",
-   "why": "Apple system symbol face; Wikipedia-confirmed"
-  },
-  {
-   "name": "Wingdings",
-   "aliases": [],
+   "name": "Noto",
+   "aliases": [
+    "Noto fonts"
+   ],
    "judge": "leak",
    "confidence": "low",
-   "why": "Symbol dingbat face; batch line unverified"
+   "why": "Umbrella family name, not single"
   },
   {
-   "name": "PT Fonts",
-   "aliases": [],
+   "name": "SEMI",
+   "aliases": [
+    "SEMI font"
+   ],
+   "judge": "heisenbug",
+   "why": "Standards typeface, Wikipedia-listed"
+  },
+  {
+   "name": "STIX",
+   "aliases": [
+    "STIX Fonts project"
+   ],
    "judge": "race",
-   "why": "ParaType serif family; Wikipedia-confirmed"
+   "why": "Scientific font family, specialist-known"
+  },
+  {
+   "name": "San Francisco",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Apple system UI typeface"
+  },
+  {
+   "name": "Trajan",
+   "aliases": [
+    "Trajan (typeface)"
+   ],
+   "judge": "npe",
+   "why": "Well-known Roman capitals typeface"
+  },
+  {
+   "name": "University of California Old Style",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure historical typeface, Wikipedia-listed"
+  },
+  {
+   "name": "WenQuanYi",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Open-source CJK font family"
+  },
+  {
+   "name": "Zawgyi",
+   "aliases": [
+    "Zawgyi font"
+   ],
+   "judge": "leak",
+   "why": "Burmese font family, widely used"
+  },
+  {
+   "name": "Bembo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Old style serif, deep-cut typeface"
+  },
+  {
+   "name": "Bookman",
+   "aliases": [
+    "Bookman (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Serif typeface, Windows-era known"
+  },
+  {
+   "name": "Catull",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure serif typeface, Wikipedia-listed"
+  },
+  {
+   "name": "Constantia",
+   "aliases": [
+    "Constantia (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Windows ClearType serif family"
+  },
+  {
+   "name": "Copperplate Gothic",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Known display and engraving typeface"
+  },
+  {
+   "name": "Friz Quadrata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Decorative typeface, specialist-known"
+  },
+  {
+   "name": "ITC Benguiat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Commercial serif typeface, specialist-known"
+  },
+  {
+   "name": "Palatino",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Common serif typeface, widely known"
   },
   {
    "name": "Taigi Unicode",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Taiwanese Unicode serif face; Wikipedia-confirmed"
+   "why": "Taiwanese open-source serif, Wikipedia-listed"
   },
   {
-   "name": "System",
-   "aliases": [],
+   "name": "Beton",
+   "aliases": [
+    "Beton (typeface)"
+   ],
    "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; real typeface, ambiguous"
-  },
-  {
-   "name": "Fixed",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; X11 bitmap family"
-  },
-  {
-   "name": "Terminal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; Windows bitmap face"
-  },
-  {
-   "name": "Belwe Roman",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Style name of Belwe; check family"
-  },
-  {
-   "name": "Broadway",
-   "aliases": [],
-   "judge": "race",
-   "why": "Display face; Wikipedia-confirmed"
-  },
-  {
-   "name": "Jim Crow",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Real display face; offensive name, review"
-  },
-  {
-   "name": "Signal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; real display face"
-  },
-  {
-   "name": "Stencil",
-   "aliases": [],
-   "judge": "race",
-   "why": "Display face; Wikipedia-confirmed"
-  },
-  {
-   "name": "Andy",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; real script face"
-  },
-  {
-   "name": "Ashley Script",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Script face; Wikipedia-confirmed"
-  },
-  {
-   "name": "Balloon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Script/display face; Wikipedia-confirmed"
-  },
-  {
-   "name": "POP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Real display face; very generic name"
-  },
-  {
-   "name": "Etaoin shrdlu",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Monotype face; Wikipedia-confirmed"
+   "why": "Slab serif face, Wikipedia-listed"
   },
   {
    "name": "City",
+   "aliases": [
+    "City (typeface)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Slab serif; generic name, unsure"
+  },
+  {
+   "name": "Karnak",
+   "aliases": [
+    "Karnak (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Monotype display face, Wikipedia-listed"
+  },
+  {
+   "name": "Memphis",
+   "aliases": [
+    "Memphis (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Slab serif face, Wikipedia-listed"
+  },
+  {
+   "name": "Agency FB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows-shipped sans family"
+  },
+  {
+   "name": "Akzidenz-Grotesk",
+   "aliases": [],
+   "judge": "race",
+   "why": "Historical grotesque sans family"
+  },
+  {
+   "name": "Avenir",
+   "aliases": [
+    "Avenir (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Widely shipped Apple sans family"
+  },
+  {
+   "name": "Britannic",
+   "aliases": [
+    "Britannic (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Office-shipped display sans face"
+  },
+  {
+   "name": "Eurostile",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Famous geometric sans family"
+  },
+  {
+   "name": "M+",
+   "aliases": [
+    "M+ FONTS"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese open-source sans family"
+  },
+  {
+   "name": "Optima",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Well-known Zapf humanist sans"
+  },
+  {
+   "name": "Univers",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic Frutiger-era sans family"
+  },
+  {
+   "name": "Brush Script",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows-shipped brush script face"
+  },
+  {
+   "name": "Broadway",
+   "aliases": [
+    "Broadway (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Windows-shipped display face"
+  },
+  {
+   "name": "Curlz",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows-shipped display face"
+  },
+  {
+   "name": "Zapf Dingbats",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named symbol face, in scope"
+  },
+  {
+   "name": "Jokerman",
+   "aliases": [
+    "Jokerman (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Windows-shipped display face"
+  },
+  {
+   "name": "Malabar",
+   "aliases": [
+    "Malabar (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Monotype face, Wikipedia-listed"
+  },
+  {
+   "name": "ITC Officina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ITC sans family, Wikipedia-listed"
+  },
+  {
+   "name": "Fixedsys",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows system bitmap monospace face"
+  },
+  {
+   "name": "Consolas",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Windows coding face, in scope"
+  },
+  {
+   "name": "Cascadia Code",
+   "aliases": [
+    "Cascadia"
+   ],
+   "judge": "leak",
+   "why": "Microsoft coding face, evidence-backed"
+  },
+  {
+   "name": "Forte",
+   "aliases": [
+    "Forte (typeface)"
+   ],
+   "judge": "leak",
+   "why": "Office-shipped display face"
+  },
+  {
+   "name": "Nimbus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "URW Nimbus family, Ghostscript-shipped"
+  },
+  {
+   "name": "Andalé",
+   "aliases": [
+    "Andalé Mono"
+   ],
+   "judge": "heisenbug",
+   "why": "Monotype sans family, Wikipedia-listed"
+  },
+  {
+   "name": "Hobo",
+   "aliases": [
+    "Hobo (typeface)"
+   ],
+   "judge": "heisenbug",
+   "why": "Display sans face, Wikipedia-listed"
+  },
+  {
+   "name": "Microsoft JhengHei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows CJK system UI face"
+  },
+  {
+   "name": "Kochi Mincho",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Generic name; real slab serif"
+   "why": "Japanese serif; no batch line"
+  },
+  {
+   "name": "Adobe Jenson Pro",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Adobe serif family; memory only"
+  },
+  {
+   "name": "Bell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Monotype face; name ambiguous"
+  },
+  {
+   "name": "Bookerly",
+   "aliases": [
+    "Bookerly Serif"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kindle serif; batch evidence unverified"
+  },
+  {
+   "name": "Literata",
+   "aliases": [
+    "Literata Serif"
+   ],
+   "judge": "race",
+   "why": "Google Fonts family; name is Literata"
+  },
+  {
+   "name": "Universal Typeface Experiment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wikipedia-listed typeface, batch-sourced"
   }
  ]
 }

@@ -1,149 +1,246 @@
 {
  "typeface": [
   {
-   "name": "Times New Roman",
-   "aliases": [],
-   "judge": "off-by-one",
-   "confidence": "low",
-   "why": "Microsoft serif face; batch line unverified"
-  },
-  {
-   "name": "Helvetica",
-   "aliases": [],
-   "judge": "off-by-one",
-   "confidence": "low",
-   "why": "Classic sans-serif; batch line unverified"
-  },
-  {
-   "name": "Courier New",
-   "aliases": [],
-   "judge": "off-by-one",
-   "confidence": "low",
-   "why": "Monospace face; batch line unverified"
-  },
-  {
-   "name": "Marlett",
+   "name": "Noto Serif Oriya",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Windows symbol font; Wikipedia-confirmed"
+   "why": "Noto script variant; Google Fonts family"
   },
   {
-   "name": "Apple Symbols",
+   "name": "Noto Serif Ottoman Siyaq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif SC",
    "aliases": [],
    "judge": "race",
-   "why": "Apple system symbol face; Wikipedia-confirmed"
+   "why": "Noto Simplified Chinese serif family"
   },
   {
-   "name": "Wingdings",
+   "name": "Noto Serif Sinhala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif TC",
+   "aliases": [],
+   "judge": "race",
+   "why": "Noto Traditional Chinese serif family"
+  },
+  {
+   "name": "Noto Serif Tamil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Tangut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Telugu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Tibetan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Todhri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Toto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Vithkuqi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Serif Yezidi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Traditional Nushu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Noto Znamenny Musical Notation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Noto script variant; Google Fonts family"
+  },
+  {
+   "name": "Playpen Sans Arabic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Playpen Sans script variant; Google Fonts"
+  },
+  {
+   "name": "Playpen Sans Deva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Playpen Sans script variant; Google Fonts"
+  },
+  {
+   "name": "Playpen Sans Hebrew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Playpen Sans script variant; Google Fonts"
+  },
+  {
+   "name": "Playpen Sans Thai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Playpen Sans script variant; Google Fonts"
+  },
+  {
+   "name": "Red Hat Mono",
+   "aliases": [],
+   "judge": "race",
+   "why": "Red Hat open-source monospace family; Google Fonts"
+  },
+  {
+   "name": "Redacted",
    "aliases": [],
    "judge": "leak",
-   "confidence": "low",
-   "why": "Symbol dingbat face; batch line unverified"
+   "why": "Google Fonts family; redaction-style display face"
   },
   {
-   "name": "PT Fonts",
+   "name": "Reenie Beanie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Google Fonts handwriting family"
+  },
+  {
+   "name": "Roboto Slab",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Roboto slab-serif family; Google Fonts"
+  },
+  {
+   "name": "Rock Salt",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts handwriting family"
+  },
+  {
+   "name": "Rubik",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Rounded sans family; Google Fonts"
+  },
+  {
+   "name": "Sacramento",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts script family"
+  },
+  {
+   "name": "Satisfy",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts script family"
+  },
+  {
+   "name": "Shadows Into Light",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google Fonts handwriting family"
+  },
+  {
+   "name": "Share Tech Mono",
    "aliases": [],
    "judge": "race",
-   "why": "ParaType serif family; Wikipedia-confirmed"
+   "why": "Google Fonts monospace family"
   },
   {
-   "name": "Taigi Unicode",
+   "name": "Shrikhand",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts display script family"
+  },
+  {
+   "name": "Sniglet",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Google Fonts rounded display family"
+  },
+  {
+   "name": "Source Serif 4",
+   "aliases": [
+    "Source Serif"
+   ],
+   "judge": "race",
+   "why": "Adobe open-source serif family; Google Fonts"
+  },
+  {
+   "name": "Taviraj",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Taiwanese Unicode serif face; Wikipedia-confirmed"
+   "why": "Google Fonts Thai-Latin serif family"
   },
   {
-   "name": "System",
+   "name": "Telex",
    "aliases": [],
    "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; real typeface, ambiguous"
+   "why": "Google Fonts sans family"
   },
   {
-   "name": "Fixed",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; X11 bitmap family"
-  },
-  {
-   "name": "Terminal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; Windows bitmap face"
-  },
-  {
-   "name": "Belwe Roman",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Style name of Belwe; check family"
-  },
-  {
-   "name": "Broadway",
+   "name": "Tinos",
    "aliases": [],
    "judge": "race",
-   "why": "Display face; Wikipedia-confirmed"
+   "why": "Metric-compatible Times New Roman clone"
   },
   {
-   "name": "Jim Crow",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Real display face; offensive name, review"
-  },
-  {
-   "name": "Signal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; real display face"
-  },
-  {
-   "name": "Stencil",
+   "name": "Ubuntu Condensed",
    "aliases": [],
    "judge": "race",
-   "why": "Display face; Wikipedia-confirmed"
+   "why": "Ubuntu family variant; Google Fonts"
   },
   {
-   "name": "Andy",
+   "name": "Ubuntu Mono",
    "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; real script face"
+   "judge": "npe",
+   "why": "Ubuntu monospace family; Google Fonts"
   },
   {
-   "name": "Ashley Script",
+   "name": "Ubuntu Sans",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "Script face; Wikipedia-confirmed"
+   "judge": "race",
+   "why": "Ubuntu sans family; Google Fonts"
   },
   {
-   "name": "Balloon",
+   "name": "Ubuntu Sans Mono",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "Script/display face; Wikipedia-confirmed"
-  },
-  {
-   "name": "POP",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Real display face; very generic name"
-  },
-  {
-   "name": "Etaoin shrdlu",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Monotype face; Wikipedia-confirmed"
-  },
-  {
-   "name": "City",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Generic name; real slab serif"
+   "judge": "race",
+   "why": "Ubuntu sans monospace family; Google Fonts"
   }
  ]
 }

@@ -1,459 +1,687 @@
 [
  {
-  "name": "DejaVu",
+  "name": "0xProto",
   "a": {
-   "name": "DejaVu",
+   "name": "0xProto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "0xProto (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "0xProto",
    "aliases": [],
    "judge": "leak",
-   "evidence": "DejaVu fonts (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "0xProto (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Liberation",
+  "name": "Anonymous Pro",
   "a": {
-   "name": "Liberation",
+   "name": "Anonymous Pro",
+   "aliases": [
+    "AnonymousPro"
+   ],
+   "judge": "race",
+   "evidence": "AnonymousPro (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Anonymous Pro",
+   "aliases": [
+    "AnonymousPro"
+   ],
+   "judge": "npe",
+   "evidence": "AnonymousPro (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DejaVu Sans Mono",
+  "a": {
+   "name": "DejaVu Sans Mono",
+   "aliases": [
+    "DejaVuSansMono"
+   ],
+   "judge": "race",
+   "evidence": "DejaVuSansMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "DejaVu Sans Mono",
+   "aliases": [
+    "DejaVuSansMono"
+   ],
+   "judge": "npe",
+   "evidence": "DejaVuSansMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Departure Mono",
+  "a": {
+   "name": "Departure Mono",
+   "aliases": [
+    "DepartureMono"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DepartureMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Departure Mono",
+   "aliases": [
+    "DepartureMono"
+   ],
+   "judge": "leak",
+   "evidence": "DepartureMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fantasque Sans Mono",
+  "a": {
+   "name": "Fantasque Sans Mono",
+   "aliases": [
+    "FantasqueSansMono"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FantasqueSansMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Fantasque Sans Mono",
+   "aliases": [
+    "FantasqueSansMono"
+   ],
+   "judge": "leak",
+   "evidence": "FantasqueSansMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fira Code",
+  "a": {
+   "name": "Fira Code",
+   "aliases": [
+    "FiraCode"
+   ],
+   "judge": "race",
+   "evidence": "FiraCode (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Fira Code",
+   "aliases": [
+    "FiraCode"
+   ],
+   "judge": "npe",
+   "evidence": "FiraCode (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hack",
+  "a": {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hack (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Hack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hack (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hasklig",
+  "a": {
+   "name": "Hasklig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hasklig (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Hasklig",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Liberation fonts (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "Hasklig (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Vercetti",
+  "name": "Inconsolata",
   "a": {
-   "name": "Vercetti",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Vercetti Regular (Wikipedia Category:Typefaces (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Google Sans Flex",
-  "a": {
-   "name": "Google Sans Flex",
+   "name": "Inconsolata",
    "aliases": [],
    "judge": "race",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "Inconsolata (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
+  "b": {
+   "name": "Inconsolata",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Inconsolata (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Fira Sans",
+  "name": "Iosevka",
   "a": {
-   "name": "Fira Sans",
+   "name": "Iosevka",
    "aliases": [],
    "judge": "race",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "Iosevka (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
+  "b": {
+   "name": "Iosevka",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Iosevka (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Gruppo",
+  "name": "JetBrains Mono",
   "a": {
-   "name": "Gruppo",
+   "name": "JetBrains Mono",
+   "aliases": [
+    "JetBrainsMono"
+   ],
+   "judge": "race",
+   "evidence": "JetBrainsMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "JetBrains Mono",
+   "aliases": [
+    "JetBrainsMono"
+   ],
+   "judge": "npe",
+   "evidence": "JetBrainsMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lilex",
+  "a": {
+   "name": "Lilex",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "gruppo (google/fonts/ofl (dir names))"
+   "evidence": "Lilex (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
+  "b": {
+   "name": "Lilex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lilex (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Lobster Two",
+  "name": "Martian Mono",
   "a": {
-   "name": "Lobster Two",
+   "name": "Martian Mono",
+   "aliases": [
+    "MartianMono"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MartianMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Martian Mono",
+   "aliases": [
+    "MartianMono"
+   ],
+   "judge": "leak",
+   "evidence": "MartianMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Monaspace",
+  "a": {
+   "name": "Monaspace",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "Monaspace (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
+  "b": {
+   "name": "Monaspace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Monaspace (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Martel",
+  "name": "Mononoki",
   "a": {
-   "name": "Martel",
+   "name": "Mononoki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mononoki (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Mononoki",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mononoki (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Recursive",
+  "a": {
+   "name": "Recursive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Recursive (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Recursive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Recursive (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Roboto Mono",
+  "a": {
+   "name": "Roboto Mono",
+   "aliases": [
+    "RobotoMono"
+   ],
+   "judge": "race",
+   "evidence": "RobotoMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Roboto Mono",
+   "aliases": [
+    "RobotoMono"
+   ],
+   "judge": "npe",
+   "evidence": "RobotoMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Share Tech Mono",
+  "a": {
+   "name": "Share Tech Mono",
+   "aliases": [
+    "ShareTechMono"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ShareTechMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Share Tech Mono",
+   "aliases": [
+    "ShareTechMono"
+   ],
+   "judge": "leak",
+   "evidence": "ShareTechMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Source Code Pro",
+  "a": {
+   "name": "Source Code Pro",
+   "aliases": [
+    "SourceCodePro"
+   ],
+   "judge": "race",
+   "evidence": "SourceCodePro (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "b": {
+   "name": "Source Code Pro",
+   "aliases": [
+    "SourceCodePro"
+   ],
+   "judge": "npe",
+   "evidence": "SourceCodePro (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ubuntu",
+  "a": {
+   "name": "Ubuntu",
    "aliases": [],
    "judge": "race",
-   "evidence": "martel (google/fonts/ofl (dir names))"
+   "evidence": "Ubuntu (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
+  "b": {
+   "name": "Ubuntu",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Ubuntu (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Cairo",
+  "name": "Ubuntu Mono",
   "a": {
-   "name": "Cairo",
-   "aliases": [],
+   "name": "Ubuntu Mono",
+   "aliases": [
+    "UbuntuMono"
+   ],
    "judge": "race",
-   "evidence": "cairo (google/fonts/ofl (dir names))"
+   "evidence": "UbuntuMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
+  "b": {
+   "name": "Ubuntu Mono",
+   "aliases": [
+    "UbuntuMono"
+   ],
+   "judge": "npe",
+   "evidence": "UbuntuMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Didact Gothic",
+  "name": "Victor Mono",
   "a": {
-   "name": "Didact Gothic",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Carrois Gothic",
-  "a": {
-   "name": "Carrois Gothic",
-   "aliases": [],
+   "name": "Victor Mono",
+   "aliases": [
+    "VictorMono"
+   ],
    "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
+   "evidence": "VictorMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
+  "b": {
+   "name": "Victor Mono",
+   "aliases": [
+    "VictorMono"
+   ],
+   "judge": "npe",
+   "evidence": "VictorMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Glegoo",
+  "name": "Zed Mono",
   "a": {
-   "name": "Glegoo",
-   "aliases": [],
+   "name": "Zed Mono",
+   "aliases": [
+    "ZedMono"
+   ],
    "judge": "heisenbug",
-   "evidence": "glegoo (google/fonts/ofl (dir names))"
+   "evidence": "ZedMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
+  "b": {
+   "name": "Zed Mono",
+   "aliases": [
+    "ZedMono"
+   ],
+   "judge": "leak",
+   "evidence": "ZedMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Hanalei",
+  "name": "iA Writer",
   "a": {
-   "name": "Hanalei",
-   "aliases": [],
+   "name": "iA Writer",
+   "aliases": [
+    "iA-Writer"
+   ],
    "judge": "heisenbug",
-   "evidence": "hanalei (google/fonts/ofl (dir names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Manuale",
-  "a": {
-   "name": "Manuale",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "manuale (google/fonts/ofl (dir names))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Jersey 10",
-  "a": {
-   "name": "Jersey 10",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "iA Writer Mono",
-  "a": {
-   "name": "iA Writer Mono",
-   "aliases": [],
-   "judge": "race",
    "evidence": "iA-Writer (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Nimbus Roman",
-  "a": {
-   "name": "Nimbus Roman",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Nimbus Roman No. 9 L (Wikipedia Category:Typefaces (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Freestyle Script",
-  "a": {
-   "name": "Freestyle Script",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Freestyle Script (Wikipedia Category:Typefaces (article titles))"
-  },
   "b": {
-   "name": "Freestyle Script",
+   "name": "iA Writer",
+   "aliases": [
+    "iA-Writer"
+   ],
+   "judge": "leak",
+   "evidence": "iA-Writer (ryanoasis/nerd-fonts/patched-fonts (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Agave",
+  "a": null,
+  "b": {
+   "name": "Agave",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Freestyle Script (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "Agave (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Network",
-  "a": {
-   "name": "Network",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Network (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "National Trust",
-  "a": {
-   "name": "National Trust",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "National Trust (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "NR Brunel",
-  "a": {
-   "name": "NR Brunel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "NR Brunel (Wikipedia Category:Typefaces (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SNV",
-  "a": {
-   "name": "SNV",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SNV (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "SST",
-  "a": {
-   "name": "SST",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "SST (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FreeFont",
-  "a": {
-   "name": "FreeFont",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "GNU FreeFont (Wikipedia Category:Typefaces (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "DIN 1451",
-  "a": {
-   "name": "DIN 1451",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "DIN 1451 (Wikipedia Category:Typefaces (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Antykwa Półtawskiego",
+  "name": "Cascadia Mono",
   "a": null,
   "b": {
-   "name": "Antykwa Półtawskiego",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Antykwa Półtawskiego (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Asana-Math",
-  "a": null,
-  "b": {
-   "name": "Asana-Math",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Asana-Math (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Bitstream Cyberbit",
-  "a": null,
-  "b": {
-   "name": "Bitstream Cyberbit",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Bitstream Cyberbit (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Cantarell",
-  "a": null,
-  "b": {
-   "name": "Cantarell",
+   "name": "Cascadia Mono",
    "aliases": [
-    "Cantarell (typeface)"
+    "CascadiaMono"
    ],
-   "judge": "race",
-   "evidence": "Cantarell (typeface) (Wikipedia Category:Typefaces (article titles))"
+   "judge": "leak",
+   "evidence": "CascadiaMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Century",
+  "name": "Geist Mono",
   "a": null,
   "b": {
-   "name": "Century",
+   "name": "Geist Mono",
    "aliases": [
-    "Century type family"
+    "GeistMono"
    ],
-   "judge": "race",
-   "evidence": "Century type family (Wikipedia Category:Typefaces (article titles))"
+   "judge": "leak",
+   "evidence": "GeistMono (ryanoasis/nerd-fonts/patched-fonts (dir names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Clarendon",
-  "a": null,
-  "b": {
-   "name": "Clarendon",
-   "aliases": [
-    "Clarendon (typeface)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Clarendon (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "E-Ukraine",
-  "a": null,
-  "b": {
-   "name": "E-Ukraine",
+  "name": "Abril Fatface",
+  "a": {
+   "name": "Abril Fatface",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "E-Ukraine (Wikipedia Category:Typefaces (article titles))"
+   "judge": "npe",
+   "evidence": "Abril Fatface (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Everson Mono",
-  "a": null,
   "b": {
-   "name": "Everson Mono",
+   "name": "Abril Fatface",
    "aliases": [],
    "judge": "race",
-   "evidence": "Everson Mono (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "Abril Fatface (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "batch": "batch-01.txt"
  },
  {
-  "name": "FE-Schrift",
-  "a": null,
-  "b": {
-   "name": "FE-Schrift",
+  "name": "Acme",
+  "a": {
+   "name": "Acme",
    "aliases": [],
-   "judge": "race",
-   "evidence": "FE-Schrift (Wikipedia Category:Typefaces (article titles))"
+   "judge": "leak",
+   "evidence": "Acme (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FF Meta",
-  "a": null,
   "b": {
-   "name": "FF Meta",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "FF Meta (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FS Me",
-  "a": null,
-  "b": {
-   "name": "FS Me",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "FS Me (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Fira",
-  "a": null,
-  "b": {
-   "name": "Fira",
-   "aliases": [
-    "Fira (typeface)"
-   ],
-   "judge": "race",
-   "evidence": "Fira (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Gorton",
-  "a": null,
-  "b": {
-   "name": "Gorton",
-   "aliases": [
-    "Gorton (typeface)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Gorton (typeface) (Wikipedia Category:Typefaces (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ISO 2033",
-  "a": null,
-  "b": {
-   "name": "ISO 2033",
+   "name": "Acme",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "ISO 2033 (Wikipedia Category:Typefaces (article titles))"
+   "evidence": "Acme (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "batch": "batch-01.txt"
  },
  {
-  "name": "Liberation Sans",
-  "a": null,
-  "b": {
-   "name": "Liberation Sans",
-   "aliases": [
-    "Liberation fonts"
-   ],
-   "judge": "race",
-   "evidence": "Liberation fonts (Wikipedia Category:Typefaces (article titles))"
+  "name": "Annie Use Your Telescope",
+  "a": {
+   "name": "Annie Use Your Telescope",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Annie Use Your Telescope (Google Fonts (family names))"
   },
-  "batch": "batch-00.txt"
+  "b": {
+   "name": "Annie Use Your Telescope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Annie Use Your Telescope (Google Fonts (family names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bebas Neue",
+  "a": {
+   "name": "Bebas Neue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bebas Neue (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Bebas Neue",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bebas Neue (Google Fonts (family names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Comic Relief",
+  "a": {
+   "name": "Comic Relief",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Comic Relief (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Comic Relief",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Comic Relief (Google Fonts (family names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Cormorant Garamond",
+  "a": {
+   "name": "Cormorant Garamond",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cormorant Garamond (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Cormorant Garamond",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cormorant Garamond (Google Fonts (family names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Courier Prime",
+  "a": {
+   "name": "Courier Prime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Courier Prime (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Courier Prime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Courier Prime (Google Fonts (family names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Creepster",
+  "a": {
+   "name": "Creepster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Creepster (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Creepster",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Creepster (Google Fonts (family names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "DM Sans",
+  "a": {
+   "name": "DM Sans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DM Sans (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "DM Sans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DM Sans (Google Fonts (family names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Fredoka",
+  "a": {
+   "name": "Fredoka",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fredoka (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Fredoka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fredoka (Google Fonts (family names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Gloria Hallelujah",
+  "a": {
+   "name": "Gloria Hallelujah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gloria Hallelujah (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Gloria Hallelujah",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gloria Hallelujah (Google Fonts (family names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Google Sans Code",
+  "a": {
+   "name": "Google Sans Code",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Sans Code (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Google Sans Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Sans Code (Google Fonts (family names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Hind",
+  "a": {
+   "name": "Hind",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hind (Google Fonts (family names))"
+  },
+  "b": {
+   "name": "Hind",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hind (Google Fonts (family names))"
+  },
+  "batch": "batch-03.txt"
  }
 ]
