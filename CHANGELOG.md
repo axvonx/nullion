@@ -9,6 +9,7 @@ or data bugs and phones verified; 1.0 at ~150 categories, a schedule kept 30+ da
 
 ## Unreleased (next patch)
 
+- **Import boundaries are tested:** `src/architecture.test.ts` runs dependency-cruiser over `src/` against `.dependency-cruiser.cjs` (core innermost, game free of presentation and DOM code, no test code shipped, no runtime cycles). The quip controller's DOM and storage half moved out of `game/quip-engine.ts` into `ui/dynamic-quips.ts`.
 - **Fixes (UI pass review):** tactile click sounds now reach the Field Manual binder's page and close buttons (the delegate was mounted on `#app`, the binder lives on `body`); the debug build's narrow-screen rail clearance now applies to the unified modals (it still targeted the retired `.title-how`).
 
 ## 0.3.0-alpha — 2026-11-27

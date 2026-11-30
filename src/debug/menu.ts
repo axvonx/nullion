@@ -1,6 +1,6 @@
 import type { AnswerSetSource } from '../core/answers';
 import type { Game } from '../game/game';
-import type { DynamicQuipsController } from '../game/quip-engine';
+import type { DynamicQuipsController } from '../ui/dynamic-quips';
 import { looks } from '../looks';
 import type { Scene } from '../render/scene';
 import type { Hud } from '../ui/hud';

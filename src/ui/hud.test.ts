@@ -6,7 +6,7 @@ import { TIERS, TIER_IDS } from '../core/tiers';
 import { bankTestSet, bankTestTerms, TEST_QUESTIONS } from '../test-support/bank-set';
 import { ANSWER_MS } from '../core/modes';
 import { Game, READ_MS } from '../game/game';
-import { mountDynamicQuips } from '../game/quip-engine';
+import { mountDynamicQuips } from './dynamic-quips';
 import { storageKey } from '../keys';
 import { looks } from '../looks';
 import { prefs } from '../prefs';

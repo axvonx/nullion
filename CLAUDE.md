@@ -76,6 +76,8 @@ The owner's open review queue (content approvals, naming, writing, feel checks) 
 
 ## Rules that bite without reading the docs
 
+- **Import boundaries:** `src/architecture.test.ts` enforces `.dependency-cruiser.cjs`: `src/core` imports only itself; `src/game` doesn't import ui/render/audio/layers/debug and uses no DOM globals (DOM bindings live in `src/ui`, e.g. `ui/dynamic-quips.ts` drives the pure `game/quip-engine.ts`); shipped code never imports tests; no runtime import cycles. Fix the import, or add an exception with its reason in the config, never a silent one.
+
 - **Answer bank:** `bank/<domain>/<id>.md` is the source of truth (strict grammar in `src/data/bank-format.ts`); `npm run bank:index` regenerates `bank/index.md`, and `npm test` fails if it is stale. `(auto)` marks an unconfirmed line; the Inbox is never played; scripts never move or delete a confirmed line ("your edits win"); Bit Flip and Works on my machine are the owner's picks. Duplicate keys within a category throw at load.
 - **Canonical answers:** only an entry's name exactly as written (case and leading spaces count) submits at once; every other accepted guess (alias, other spelling, typo) is shown corrected and waits for Enter (`isNonCanonical` in `src/core/match.ts`).
 - **Scripted Claude calls run lean** (`scripts/bank/llm.py`: `--setting-sources ""`, a short `--system-prompt`, no tools): the defaults load this file and Claude Code's prompt into every call (~40x the tokens).

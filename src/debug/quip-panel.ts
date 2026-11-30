@@ -1,5 +1,6 @@
 import { TIERS } from '../core/tiers';
-import type { DynamicQuipsController, QuipDecision, QuipKind, QuipTier } from '../game/quip-engine';
+import type { QuipDecision, QuipKind, QuipTier } from '../game/quip-engine';
+import type { DynamicQuipsController } from '../ui/dynamic-quips';
 import type { DebugHooks } from './menu';
 
 const KIND_LABELS: Record<QuipKind, string> = {

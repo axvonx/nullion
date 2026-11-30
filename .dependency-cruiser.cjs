@@ -1,0 +1,55 @@
+// Import boundaries, checked by src/architecture.test.ts (so `npm test` and the deploy fail on a new
+// violation). Run by hand with `npx depcruise src`.
+//
+// Every exception below is a known, accepted import with a reason. Add one only on purpose: the
+// point of this file is that drift fails red instead of accumulating unseen.
+const TEST = '(\\.test\\.ts$|^src/test-support/)';
+
+module.exports = {
+  forbidden: [
+    {
+      name: 'core-is-innermost',
+      comment: 'src/core holds the game rules everything else builds on; it imports only itself.',
+      severity: 'error',
+      from: { path: '^src/core/', pathNot: TEST },
+      to: {
+        path: '^src/(?!core/)',
+        // modes.ts reads its mode names and blurbs from the writing files (src/text.ts is DOM-free).
+        pathNot: '^src/text\\.ts$',
+      },
+    },
+    {
+      name: 'game-no-presentation',
+      comment: 'src/game is rules and state, free of DOM code; it must not reach into UI, rendering, audio or debug.',
+      severity: 'error',
+      from: {
+        path: '^src/game/',
+        // The Field Manual's entries are defined by the art: which critters, libraries and topic
+        // props exist, and each layer's family. Moving that data out of the art modules is a
+        // possible future refactor, not drift.
+        pathNot: [TEST, '^src/game/manual\\.ts$', '^src/game/manual-registry\\.ts$'],
+      },
+      to: { path: '^src/(ui|render|debug|audio|layers)/|^src/main\\.ts$' },
+    },
+    {
+      name: 'prod-no-test-code',
+      comment: 'Shipped code never imports tests or test support.',
+      severity: 'error',
+      from: { pathNot: TEST },
+      to: { path: TEST },
+    },
+    {
+      name: 'no-runtime-cycles',
+      comment: 'Import cycles through runtime imports (type-only cycles are erased at compile time and allowed).',
+      severity: 'error',
+      from: {},
+      to: { circular: true, viaOnly: { dependencyTypesNot: ['type-only'] } },
+    },
+  ],
+  options: {
+    // TypeScript 7 lacks the compiler API dependency-cruiser needs, so it parses with swc.
+    parser: 'swc',
+    doNotFollow: { path: 'node_modules' },
+    exclude: { path: '\\.(css|md|png|wav|svg)$|^src/.*\\.d\\.ts$' },
+  },
+};

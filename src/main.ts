@@ -11,7 +11,7 @@ import { layerAt, rulesFor } from './core/modes';
 import { BANK_QUESTIONS, loadBankTerms, scheduledQuestions } from './data/bank';
 import { browserStorage, canPersistDaily, clearDaily, loadDaily, saveDaily, type SaveStorage } from './game/daily-save';
 import { Game } from './game/game';
-import { mountDynamicQuips } from './game/quip-engine';
+import { mountDynamicQuips } from './ui/dynamic-quips';
 import { finishDaily } from './game/stats';
 import { canPersistRun, clearRun, hasRun, loadBest, loadRun, newRunSeed, savedRunSeed, saveRun } from './game/endless-save';
 import { LOOK_SLOTS, looks, type LookSlot } from './looks';

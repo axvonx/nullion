@@ -18,6 +18,8 @@
     "bank:build": "python3 -I scripts/bank/build.py"
   },
   "devDependencies": {
+    "@swc/core": "^1.16.22",
+    "dependency-cruiser": "^18.9.0",
     "happy-dom": "^21.0.4",
     "typescript": "^7.0.2",
     "vite": "^8.4.0",
