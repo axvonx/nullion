@@ -8,7 +8,6 @@ when: the dive lands on an answer of this tier; the lines take turns, one per re
 max: 60
 status: draft
 
-- Right at the top of the list.
 - Right answer. Most people said this one too.
 - A classic. Nearly everyone gets here.
 - Safe and solid. You’re in good company.

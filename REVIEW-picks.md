@@ -1,1 +1,0 @@
-/tmp/nullion-review/picks.md
