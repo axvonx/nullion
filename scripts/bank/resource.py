@@ -38,6 +38,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline as P  # noqa: E402
 
 STEPS = ["baseline", "scope", "memory", "sources", "pipeline", "promote", "names", "recall", "precision", "report"]
@@ -341,33 +342,16 @@ class Resource:
         return sample, verdicts
 
     def to_inbox(self, names: list[str]) -> list[str]:
-        """Move these added (auto) tier lines to the Inbox (suggested: their tier) for the owner, and drop their keys
-        from the links and search files (keyed to the tiered answers). Returns the names it moved."""
-        pi = P.load_module("promote_inbox", HERE / "promote-inbox.py")
-        want, moved, out, back, section = set(names), [], [], [], None
-        with P.global_lock("bank"):
-            for line in self.run.bank.read_text().split("\n"):
-                if line.startswith("## "):
-                    section = line[3:]
-                m = pi.AUTO.match(line)
-                if m and section in pi.TIER_KEY and m.group(1).split(" | ")[0].strip() in want:
-                    back.append(f"- {m.group(1)} (suggested: {pi.TIER_KEY[section]})")
-                    moved.append(m.group(1).split(" | ")[0].strip())
-                    continue
-                out.append(line)
-            if set(moved) != want:  # a reviewed name that is not an added (auto) line: the sample and the bank disagree
-                raise ResourceError(f"{self.cid}: flagged names not found as added tier lines: {sorted(want - set(moved))}")
-            text = "\n".join(out).rstrip("\n") + "\n"
-            text = text + ("" if "\n## Inbox\n" in "\n" + text else "\n## Inbox\n") + "\n".join(back) + "\n"
-            self.run.bank.write_text(text)
-            for live, _ in self.keyed():
-                if live.exists():
-                    j = json.loads(live.read_text())
-                    d = j["answers"] if isinstance(j.get("answers"), dict) else j
-                    for n in moved:
-                        d.pop(n, None)
-                    P.write_json(live, j)
-            bank_index()
+        """Move these added (auto) tier lines to the Inbox (suggested: their tier) for the owner. bankedit drops their
+        keys from bank/links and bank/search and refuses anything but an added (auto) line. Returns the names moved."""
+        def move(bank):
+            for n in names:
+                bank.to_inbox(n)
+            return list(names)
+        try:
+            moved, _ = BE.edit(self.cid, move)
+        except BE.BankEditError as e:
+            raise ResourceError(f"{self.cid}: flagged names could not go to the Inbox: {e}") from e
         # Saved now: a later failure (the second review) must not lose which names the owner has to look at.
         self.st["inboxed_so_far"] = [*self.st.get("inboxed_so_far", []), *moved]
         self.save()

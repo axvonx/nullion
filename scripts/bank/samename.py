@@ -35,6 +35,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 JEV_URL = "https://api.typesafe.ai/v1/systemone"
 JEV_BATCH = 25
@@ -293,15 +294,18 @@ def dedupe_candidates(cid: str, cands: list[dict], vet: Callable[[str, int], dic
                 head["aliases"] = list(dict.fromkeys([*head.get("aliases", []), c["name"], *c.get("aliases", [])]))
                 joined.append(f"{head['name']} ← {c['name']}")
         out.append(head)
-    if folded:
-        lines = text.split("\n")
-        for i, l in enumerate(lines):
-            if l.startswith("- ") and (names := [n.strip() for n in AUTO.sub("", l[2:]).split(" | ")])[0] in folded:
-                have = {misses.norm(n) for n in names}
-                add = [n for n in dict.fromkeys(folded[names[0]]) if misses.norm(n) not in have]
-                m = AUTO.search(l)
-                lines[i] = (l[:m.start()] if m else l) + "".join(f" | {n}" for n in add) + (l[m.start():] if m else "")
-        path.write_text("\n".join(lines))
+    if folded:  # through bankedit (inside stage_merge's bank lock); the owner's picks are reported, not added to
+        bank = BE.Bank(path, text)
+        for line, names in list(folded.items()):
+            s, e = bank.find(line, "tiers")
+            if s in BE.OWNER:
+                print(f"note: {', '.join(names)}: same as the owner's pick {line!r}; not added (add by hand if right)")
+                folded.pop(line)
+                continue
+            have = {misses.norm(n) for n in e.names}
+            bank.add_aliases(line, [n for n in dict.fromkeys(names) if misses.norm(n) not in have])
+        if bank.render() != text:
+            BE.write(path, text, bank.render(), index=False, held=True)
     return {"cands": out, "folded": {k: v for k, v in folded.items()}, "joined": joined,
             "decisions": [{"a": r["a"][0], "b": r["b"][0], "score": round(r["score"], 2), "vetted": r.get("vetted"),
                            "same": r["same"]} for r in rows]}
@@ -390,7 +394,7 @@ def apply_audit(rec: dict) -> dict:
     Bit Flip and Works on my machine lines are the owner's and never merged. Keys of merged-away answers leave
     bank/search and bank/links. Returns what was done and what needs the owner (confirmed lines)."""
     path = misses.bank_file(rec["cid"])
-    lines: list[str | None] = list(path.read_text().split("\n"))
+    lines = path.read_text().split("\n")
     info, sec = {}, None
     for i, l in enumerate(lines):
         if l and l.startswith("## "):
@@ -426,32 +430,22 @@ def apply_audit(rec: dict) -> dict:
     clusters: dict[str, list[str]] = {}
     for k in info:
         clusters.setdefault(find(k), []).append(k)
+    bank = BE.Bank(path)
     gone, merged = set(), []
     for members in clusters.values():
         if len(members) < 2:
             continue
         keep = min(members, key=lambda k: (TIERS.index(info[k]["tier"]), -len(info[k]["names"]), info[k]["i"]))
-        names = list(info[keep]["names"])
         for k in members:
             if k != keep:
-                names += [n for n in info[k]["names"] if misses.norm(n) not in {misses.norm(x) for x in names}]
+                bank.merge(keep, k)  # bankedit: (auto) lines only; their names become aliases of `keep`
                 gone.add(k)
-        info[keep]["names"] = names
         merged.append(f"{keep} ← {', '.join(k for k in members if k != keep)}")
     for k, als in drops.items():
-        if k in info and k not in gone:
-            info[k]["names"] = [n for n in info[k]["names"] if n not in als]
-    for k, v in info.items():
-        lines[v["i"]] = None if k in gone else ("- " + " | ".join(v["names"]) + (" (auto)" if v["auto"] else ""))
-    path.write_text("\n".join(l for l in lines if l is not None))
-    for sub in ("search", "links"):
-        f = REPO / "bank" / sub / f"{rec['cid']}.json"
-        if f.exists() and gone:
-            d = json.loads(f.read_text())
-            tbl = d["answers"] if sub == "links" else d
-            for k in gone:
-                tbl.pop(k, None)
-            f.write_text(json.dumps(d, indent=1, ensure_ascii=(sub == "links")) + "\n")  # each file keeps its own style
+        if k not in gone:
+            bank.drop_aliases(k, als)
+    if bank.render() != bank.text:  # bankedit drops merged-away keys from bank/search and bank/links
+        BE.write(path, bank.text, bank.render(), index=False)
     return {"merged": merged, "dropped": {k: sorted(v) for k, v in drops.items()}, "owner": owner}
 
 
@@ -498,6 +492,7 @@ def main() -> int:
             print(f"{r['cid']}: {len(done['merged'])} merges, {sum(map(len, done['dropped'].values()))} aliases dropped, "
                   f"{len(done['owner'])} for the owner", flush=True)
         (OUT / "applied.md").write_text("\n".join(md) + "\n")
+        BE.reindex()  # the index counts answers per tier: a merge changes them
     return 0
 
 

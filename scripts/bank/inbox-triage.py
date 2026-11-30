@@ -28,6 +28,7 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline as P  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 PI = P.load_module("promote_inbox", HERE / "promote-inbox.py")
@@ -56,17 +57,11 @@ def inbox(path: pathlib.Path) -> list[dict]:
     return out
 
 
-def alias_targets(text: str) -> dict[str, int]:
-    """Normalized name -> line index of every tier line an alias may be appended to: never the owner's picks."""
-    line_of: dict[str, int] = {}
-    sec = None
-    for i, l in enumerate(text.split("\n")):
-        if l.startswith("## "):
-            sec = l[3:].strip()
-        elif l.startswith("- ") and sec in P.TIER_HEADINGS and sec not in OWNER_TIERS:
-            for n in PI.AUTO.sub(r"- \1", l)[2:].split(" | "):
-                line_of[misses.norm(n.strip())] = i
-    return line_of
+def alias_targets(text: str) -> dict[str, str]:
+    """Normalized name -> the answer (first name) of every tier line an alias may be appended to: never the owner's
+    picks. By name, not line number: an edit between judging and writing cannot redirect it."""
+    bank = BE.Bank(pathlib.Path("bank.md"), text)
+    return {misses.norm(n): e.name for s, e in bank.tiered() if s not in OWNER_TIERS for n in e.names}
 
 
 def spread(pool: list[dict]) -> list[dict]:
@@ -77,19 +72,6 @@ def spread(pool: list[dict]) -> list[dict]:
 def second_pool(acc: list[dict], seen: set[str]) -> list[dict]:
     """The second precision sample draws only from accepted rows the first never reviewed (as resource.py does)."""
     return [r for r in acc if r["names"][0] not in seen]
-
-
-def into_tier(out: list[str], head: str, new: list[str]) -> None:
-    """Insert lines after the last line of the `## head` tier section (its notes included). An empty tier has no
-    section yet: it is added before the next tier in TIER_HEADINGS order (or the Inbox, or the end)."""
-    if f"## {head}" not in out:
-        later = P.TIER_HEADINGS[P.TIER_HEADINGS.index(head) + 1:] + ["Inbox"]
-        nxt_h = next((out.index(f"## {h}") for h in later if f"## {h}" in out), len(out))
-        out[nxt_h:nxt_h] = [f"## {head}", ""]
-    at = out.index(f"## {head}")
-    nxt = next((j for j in range(at + 1, len(out)) if out[j].startswith("## ")), len(out))
-    last = max([j for j in range(at, nxt) if out[j].strip()], default=at)
-    out[last + 1:last + 1] = new
 
 
 def judge(run: P.Run, b: dict, rows: list[dict]) -> dict[int, dict]:
@@ -153,7 +135,7 @@ def triage(cid: str, dry: bool) -> str:
             by["alias"].remove(r)
             by["unsure"].append(r)
         else:
-            r["target"], r["target_line"] = t, run.bank.read_text().split("\n")[t]
+            r["target"] = t
 
     # Precision guard on what would become playable, the re-source's two-stage gate: a first sample below 90% sends
     # its flagged names back to the Inbox and a second sample of the rest decides; a second fail accepts nothing.
@@ -195,48 +177,40 @@ def triage(cid: str, dry: bool) -> str:
         return (f"{cid}: {len(rows)} Inbox -> accept {len(acc)}, alias {len(by['alias'])}, reject {len(by['reject'])}, unsure {len(by['unsure'])}, "
                 f"owner-named {len(owner_names)} (dry run); {note}")
 
-    with P.global_lock("bank"):
-        lines = run.bank.read_text().split("\n")
-        stale = [r["line"] for r in rows if r["i"] >= len(lines) or lines[r["i"]] != r["line"]]
-        stale += [r["target_line"] for r in by["alias"] if lines[r["target"]] != r["target_line"]]
-        if stale:  # the file changed during the calls: line numbers no longer point at what was judged
-            raise TriageError(f"{cid}: the bank file changed during triage ({stale[:3]}): rerun")
-        taken = misses.playable_keys(run.bank.read_text())
-        moved, clashed = {h: [] for h in PI.HEADINGS.values()}, []
-        drop = set()
+    if by["reject"]:  # kept before the bank edit removes them: a failure in between loses nothing
+        REJECTED.mkdir(parents=True, exist_ok=True)
+        rf = REJECTED / f"{cid}.md"
+        head = rf.read_text() if rf.exists() else (f"# Rejected from the {cid} Inbox\n\nLines inbox-triage.py judged not answers "
+                                                  f"(Sonnet). Move one back to the bank's Inbox to rescue it.\n")
+        stamp = f"{datetime.now(timezone.utc):%Y-%m-%d}"
+        rf.write_text(head.rstrip("\n") + "\n\n" + f"## {stamp}\n\n"
+                      + "\n".join(f"{r['line']} — {verdicts[r['i']]['why']}" for r in by["reject"]) + "\n")
+
+    clashed: list[dict] = []
+    aliased: list[str] = []
+
+    def apply(bank):
+        """On the bank as it is now (bankedit refuses the write if it changed again before writing)."""
+        taken = {misses.norm(n) for _, e in bank.tiered() for n in e.names}  # the game's looser key, as in play
         for r in acc:
             if {misses.norm(n) for n in r["names"]} & taken:
                 clashed.append(r)
                 continue
-            moved[PI.HEADINGS[r["tier"]]].append(f"- {' | '.join(r['names'])} (auto)")
+            bank.promote(r["names"][0])
             taken |= {misses.norm(n) for n in r["names"]}  # a second row (or an alias below) must not reuse these keys
-            drop.add(r["i"])
-        drop |= {r["i"] for r in by["reject"]}
-        aliased = []
-        for r in by["alias"]:  # appended to the target's names, before an (auto) suffix; never another line's key
+        for r in by["alias"]:
+            bank.remove(r["names"][0])  # the Inbox line goes first, so its names are free to become aliases
             new = [n for n in r["names"] if misses.norm(n) not in taken]
-            if new:
-                t = lines[r["target"]]
-                m = re.search(r"\s+\(auto\)$", t)
-                head, tail = (t[:m.start()], t[m.start():]) if m else (t, "")
-                lines[r["target"]] = head + " | " + " | ".join(new) + tail
-                taken |= {misses.norm(n) for n in new}
-            aliased.append(f"{r['names'][0]} -> {verdicts[r['i']]['of']}")
-            drop.add(r["i"])
-        out = [l for i, l in enumerate(lines) if i not in drop]
-        for head, new in moved.items():
-            if new:
-                into_tier(out, head, new)
-        text = "\n".join(out)
-        run.bank.write_text(text.rstrip("\n") + "\n")
-        if by["reject"]:
-            REJECTED.mkdir(parents=True, exist_ok=True)
-            rf = REJECTED / f"{cid}.md"
-            head = rf.read_text() if rf.exists() else (f"# Rejected from the {cid} Inbox\n\nLines inbox-triage.py judged not answers "
-                                                      f"(Sonnet). Move one back to the bank's Inbox to rescue it.\n")
-            stamp = f"{datetime.now(timezone.utc):%Y-%m-%d}"
-            rf.write_text(head.rstrip("\n") + "\n\n" + f"## {stamp}\n\n"
-                          + "\n".join(f"{r['line']} — {verdicts[r['i']]['why']}" for r in by["reject"]) + "\n")
+            bank.add_aliases(r["target"], new)
+            taken |= {misses.norm(n) for n in new}
+            aliased.append(f"{r['names'][0]} -> {r['target']}")
+        for r in by["reject"]:
+            bank.remove(r["names"][0])
+
+    try:
+        BE.edit(cid, apply, index=False)  # one index rebuild at the end of the whole run
+    except BE.BankEditError as e:
+        raise TriageError(f"{cid}: {e}") from e
     report = REPO / "bank" / "reports" / f"{cid}.md"
     text = report.read_text() if report.exists() else f"# Scoring report\n\nNo scoring report was written for {cid}.\n"
     acc_names = [r["names"][0] for r in acc if r not in clashed]
@@ -301,10 +275,7 @@ def main() -> None:
                 fails.append(futs[f])
                 print(f"{futs[f]}: FAILED: {type(e).__name__}: {e}", flush=True)
     if not dry:
-        import subprocess  # noqa: PLC0415
-        r = subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, capture_output=True, text=True)
-        if r.returncode:
-            raise SystemExit(f"npm run bank:index failed:\n{(r.stdout + r.stderr)[-3000:]}")
+        BE.reindex()
     if fails:
         raise SystemExit(f"FAILED: {', '.join(fails)}")
 

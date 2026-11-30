@@ -18,6 +18,8 @@ import sys
 import importlib.util
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts" / "bank"))
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the one way to edit a bank file)
 _spec = importlib.util.spec_from_file_location("wm", REPO / "scripts" / "wikidata-merge.py")
 assert _spec is not None and _spec.loader is not None
 wm = importlib.util.module_from_spec(_spec)
@@ -37,7 +39,8 @@ def apply(cid: str) -> None:
     if not listed:
         raise RuntimeError(f"{cid}: no obvious list in scripts/bank/obvious/ or obvious-draft/")
     groups = json.loads((REPO / "scripts" / "bank" / listed[0] / f"{cid}.json").read_text())
-    lines = path.read_text().rstrip("\n").split("\n")
+    before = path.read_text()
+    lines = before.rstrip("\n").split("\n")
 
     owner: dict[str, int] = {}  # key -> line index of the answer that owns it (tiered sections only)
     inbox: dict[str, int] = {}  # key -> Inbox line index; an obvious answer found there is promoted
@@ -118,7 +121,7 @@ def apply(cid: str) -> None:
         while j < len(lines) and (lines[j].startswith("- ") or lines[j].startswith("  note:")):
             j += 1
         lines[j:j] = ls
-    path.write_text("\n".join(lines) + "\n")
+    BE.write(path, before, "\n".join(lines) + "\n", index=False)
     print(f"{cid}: {sum(map(len, appended.values()))} aliases, {sum(map(len, new.values()))} new answers, {len(promoted)} promoted from the Inbox"
           + (f"; skipped: {'; '.join(skipped)}" if skipped else ""))
 

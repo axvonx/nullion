@@ -18,6 +18,8 @@ import re
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts" / "bank"))
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the one way to edit a bank file)
 LADDER = ["off-by-one", "npe", "leak", "race", "heisenbug"]
 SUGGESTED = re.compile(r"\s+\(suggested: [a-z-]+\)$")
 AUTO = re.compile(r"\s+\(auto\)$")
@@ -154,12 +156,18 @@ def main() -> None:
         if k in merged:  # not when it matched an existing line (then it only added an alias)
             merged[k]["confidence"] = "low"
 
+    # New spellings of existing answers, through bankedit (aliases are the one edit allowed on a confirmed line; the
+    # owner's Bit Flip and Works on my machine picks are not added to: those spellings are reported instead).
+    bank = BE.Bank(path, "\n".join(lines))
+    owner_lines = {e.name for s, e in bank.tiered() if s in BE.OWNER}
     for i, als in alias_adds.items():
-        # Tiered lines may end in "(auto)"; aliases go before that suffix.
-        m = AUTO.search(lines[i])
-        head, tail = (lines[i][: m.start()], lines[i][m.start():]) if m else (lines[i], "")
-        lines[i] = head + " | " + " | ".join(als) + tail
-    path.write_text("\n".join(lines))
+        name = AUTO.sub("", lines[i][2:].strip()).split(" | ")[0].strip()
+        if name in owner_lines:
+            print(f"note: {', '.join(als)}: spellings of the owner's pick {name!r}; not added (add by hand if right)")
+            continue
+        bank.add_aliases(name, als)
+    if bank.render() != bank.text:
+        BE.write(path, bank.text, bank.render(), index=False)  # the merge stage rebuilds the index after
     unique = list({id(m): m for m in merged.values()}.values())
     out.write_text(json.dumps({tag: unique}, indent=1, ensure_ascii=False) + "\n")
     print(f"{tag}: {len(unique)} new candidates -> {out}; {sum(map(len, alias_adds.values()))} aliases added to {path.relative_to(REPO)}")

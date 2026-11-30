@@ -25,6 +25,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the one way to edit a bank file)
 
 # The game's normalization, as the content scripts share it (src/core/normalize-scripts.test.ts keeps it in step).
 _spec = importlib.util.spec_from_file_location("bank_dupes", REPO / "scripts" / "bank-dupes.py")
@@ -143,6 +144,7 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
     verdicts = []
     for i in range(0, len(fresh), JUDGE_CHUNK):
         verdicts += judge(prompt, accepts_line(text), [g for g, _ in fresh[i:i + JUDGE_CHUNK]], log, scope)
+    bank = BE.Bank(path, text)
     lines, aliased = [], 0
     for (g, n), v in zip(fresh, verdicts):
         if not v["member"]:
@@ -156,13 +158,13 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
             report.append(f"- {g} (×{n}): the model's name {v['name']!r} is **in the Inbox only: still rejected in play**: {v['why']}")
             continue
         names = [v["name"]] + ([g] if norm(g) != norm(v["name"]) else [])
-        lines.append(f"- {' | '.join(names)} (suggested: {v['tier']})")
+        if not bank.add_inbox(names, v["tier"]):
+            raise RuntimeError(f"{cid}: {names} passed the loose key check but clashes in the bank file")
+        lines.append(names[0])
         known |= {norm(x) for x in names}
         report.append(f"- {g} (×{n}): **to the Inbox** as {v['name']} ({v['tier']}): {v['why']}")
     if lines:
-        if "\n## Inbox" not in text:
-            text = text.rstrip("\n") + "\n\n## Inbox\n"
-        path.write_text(text.rstrip("\n") + "\n" + "\n".join(lines) + "\n")
+        BE.write(path, text, bank.render(), index=False)  # main() rebuilds the index once
     return report, len(lines), aliased
 
 

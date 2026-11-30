@@ -24,7 +24,6 @@ Prints what moved and what stayed, then regenerates bank/index.md. Never deletes
 import json
 import pathlib
 import re
-import subprocess
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -32,11 +31,10 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]  (norm = the game's normalize)
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]  (sourced)
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the one way to edit a bank file)
 
 HEADINGS = {"off-by-one": "Off-by-one", "npe": "Null pointer exception", "leak": "Memory leak",
             "race": "Race condition", "heisenbug": "Heisenbug"}
-ORDER = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition", "Heisenbug",
-         "Bit Flip"]
 SUGGESTED = re.compile(r"^- (.*?)\s+\(suggested: ([a-z-]+)\)$")
 
 
@@ -50,71 +48,38 @@ def filter_kept(cid: str) -> set[str]:
 
 
 def promote(path: pathlib.Path, dry: bool, any_source: bool = False, kept_only: bool = False) -> tuple[int, list[str]]:
-    lines = path.read_text().split("\n")
     kept_names = filter_kept(path.stem) if kept_only else set()
-    inbox_at = lines.index("## Inbox") if "## Inbox" in lines else None
-    if inbox_at is None:
-        return 0, []
-    head, inbox = lines[:inbox_at], lines[inbox_at + 1:]
-    taken = misses.playable_keys("\n".join(head))
-    moved: dict[str, list[str]] = {}
-    kept, notes = [], []
-    for line in inbox:
-        if not line.startswith("- "):
-            kept.append(line)
-            continue
-        m = SUGGESTED.match(line)
-        if not m:
-            kept.append(line)
+    bank = BE.Bank(path)
+    taken = {misses.norm(n) for _, e in bank.tiered() for n in e.names}  # the game's looser key, as in play
+    notes, n = [], 0
+    for e in list(bank.inbox()):
+        line = e.line("Inbox")
+        if not e.suggested:
             notes.append(f"stays (no suggested tier): {line}")
             continue
-        body, tier = m.group(1), m.group(2)
-        if tier not in HEADINGS:
-            kept.append(line)
-            notes.append(f"stays ({tier} is hand-picked, never auto): {line}")
+        if e.suggested not in HEADINGS:
+            notes.append(f"stays ({e.suggested} is hand-picked, never auto): {line}")
             continue
-        keys = {misses.norm(p.strip()) for p in body.split("|") if p.strip()}
-        clash = keys & taken
-        if clash:
-            kept.append(line)
-            notes.append(f"stays (already in the bank as {sorted(clash)}: merge by hand): {line}")
+        keys = {misses.norm(x) for x in e.names}
+        if keys & taken:
+            notes.append(f"stays (already in the bank as {sorted(keys & taken)}: merge by hand): {line}")
             continue
-        names = [x.strip() for x in body.split("|") if x.strip()]
-        if TITLED.match(names[0]):  # merge-mined sent it here: its bare name is taken, so the owner names it
-            kept.append(line)
+        if TITLED.match(e.name):  # merge-mined sent it here: its bare name is taken, so the owner names it
             notes.append(f"stays (a disambiguated title whose bare name is taken: name it by hand): {line}")
             continue
         if kept_only and not keys & kept_names:
-            kept.append(line)
             notes.append(f"stays (the filter did not keep it): {line}")
             continue
-        if not any_source and not pipeline.sourced(path.stem, names):
-            kept.append(line)
+        if not any_source and not pipeline.sourced(path.stem, e.names):
             notes.append(f"stays (no source names it): {line}")
             continue
         taken |= keys
-        moved.setdefault(HEADINGS[tier], []).append(f"- {body} (auto)")
-    if not moved:
-        return 0, notes
-    out = list(head)
-    for heading, new in moved.items():
-        if f"## {heading}" not in out:  # a tier with no answers yet: add its section in tier order
-            later = [h for h in ORDER[ORDER.index(heading) + 1:] if f"## {h}" in out]
-            at = out.index(f"## {later[0]}") if later else len(out)
-            while at > 0 and out[at - 1] == "":
-                at -= 1
-            out[at:at] = ["", f"## {heading}"]
-        i = out.index(f"## {heading}") + 1
-        while i < len(out) and not out[i].startswith("## "):
-            i += 1
-        while out[i - 1] == "":  # insert after the section's last line, before its trailing blank lines
-            i -= 1
-        out[i:i] = new
-    rest = [l for l in kept if l.strip()]
-    text = "\n".join(out).rstrip("\n") + "\n" + ("\n## Inbox\n" + "\n".join(rest) + "\n" if rest else "")
-    if not dry:
-        path.write_text(text)
-    return sum(map(len, moved.values())), notes
+        bank.promote(e.name)
+        n += 1
+    if n and not dry:
+        need = BE.write(path, bank.text, bank.render(), index=False)
+        notes.append(f"new answers need the names stages (links, search): {', '.join(need)}")
+    return n, notes
 
 
 AUTO = re.compile(r"^- (.*?)\s+\(auto\)$")
@@ -128,24 +93,15 @@ def demote(path: pathlib.Path, dry: bool) -> tuple[int, list[str]]:
     if not final.exists():
         raise SystemExit(f"{cid}: no {final.relative_to(REPO)}: cannot tell promoted lines from filter-kept ones")
     filtered = {misses.norm(n) for e in json.loads(final.read_text()).get(cid, []) for n in [e["name"], *e.get("aliases", [])]}
-    lines = path.read_text().split("\n")
-    out, back, section = [], [], None
-    for line in lines:
-        if line.startswith("## "):
-            section = line[3:]
-        m = AUTO.match(line)
-        if m and section in TIER_KEY:
-            names = [x.strip() for x in m.group(1).split("|") if x.strip()]
-            if not {misses.norm(n) for n in names} & filtered and not pipeline.sourced(cid, names):
-                back.append(f"- {m.group(1)} (suggested: {TIER_KEY[section]})")
-                continue
-        out.append(line)
-    if not back:
-        return 0, []
-    text = "\n".join(out).rstrip("\n") + "\n"
-    text = text + ("" if "\n## Inbox\n" in "\n" + text else "\n## Inbox\n") + "\n".join(back) + "\n"
-    if not dry:
-        path.write_text(text)
+    bank = BE.Bank(path)
+    back = []
+    for s, e in bank.tiered():
+        if e.auto and s in TIER_KEY and not {misses.norm(n) for n in e.names} & filtered and not pipeline.sourced(cid, e.names):
+            back.append(e.name)
+    for name in back:
+        bank.to_inbox(name)
+    if back and not dry:
+        BE.write(path, bank.text, bank.render(), index=False)
     return len(back), [f"back to the Inbox (no source names it): {b}" for b in back]
 
 
@@ -161,8 +117,7 @@ def main() -> None:
         ids = args
     else:
         raise SystemExit(__doc__)
-    with pipeline.global_lock("bank"):  # parallel re-sources write other bank files and rebuild the index
-        total = run_all(ids, dry, do_demote, any_source, kept_only)
+    total = run_all(ids, dry, do_demote, any_source, kept_only)  # bankedit.write holds the bank lock per file
     print(f"{total} lines {'demoted' if do_demote else 'promoted'}{' (dry run: nothing written)' if dry else ''}")
 
 
@@ -181,9 +136,7 @@ def run_all(ids: list[str], dry: bool, do_demote: bool, any_source: bool, kept_o
             for x in notes:
                 print(f"  {x}")
     if not dry and total:
-        r = subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, capture_output=True, text=True)
-        if r.returncode:
-            raise SystemExit(f"npm run bank:index failed (exit {r.returncode}):\n{(r.stdout + r.stderr)[-3000:]}")
+        BE.reindex()
     return total
 
 

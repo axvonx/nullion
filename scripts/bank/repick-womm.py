@@ -23,6 +23,7 @@ sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 OUT = REPO / "design" / "womm" / "repick.json"
 OWNER_SET = {"memory-technology"}  # picks the owner set by hand (2026-11-29): never re-picked
@@ -62,7 +63,8 @@ Reply with ONLY JSON: {{"womm": [] or ["<name>"] or ["<name>", "<name>"], "why":
 def apply(path: pathlib.Path, chosen: list[str]) -> list[str]:
     """Move the chosen lines into ## Works on my machine and the unchosen old picks to NPE as (auto). Returns the old
     picks that left."""
-    lines = path.read_text().split("\n")
+    before = path.read_text()
+    lines = before.split("\n")
     sec, keep, moved_in, moved_out = None, [], {}, []
     for line in lines:
         if line.startswith("## "):
@@ -98,7 +100,7 @@ def apply(path: pathlib.Path, chosen: list[str]) -> list[str]:
             keep[j:j] = ["", "## Null pointer exception"]
         at = section_end("Null pointer exception")
         keep[at:at] = [f"- {b} (auto)" for b in moved_out]
-    path.write_text("\n".join(keep))
+    BE.write(path, before, "\n".join(keep), owner=True, index=False)  # the owner's re-pick rule: an owner-asked edit
     return [b.split(" | ")[0] for b in moved_out]
 
 

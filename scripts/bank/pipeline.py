@@ -62,6 +62,7 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))  # python -I drops the script dir from sys.path
 import wikilocal  # noqa: E402  # pyright: ignore[reportMissingImports]  (local Wikipedia category index)
 import llm  # noqa: E402
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the bank lock and the one way to edit a bank file)
 
 CORPORA = pathlib.Path("~/nullion-corpora").expanduser()
 RUNS = HERE / "runs"
@@ -249,7 +250,13 @@ class Run:
 
 @contextlib.contextmanager
 def global_lock(name: str):
-    """Serialises the steps that write shared files (bank files + index, the link cache) across parallel runs."""
+    """Serialises the steps that write shared files (bank files + index, the link cache) across parallel runs.
+    The bank lock is bankedit's: it hands it to the scripts a stage runs while holding it (merge-mined, alias-pass,
+    apply-obvious), which would otherwise wait on their own parent."""
+    if name == "bank":
+        with BE.bank_lock():
+            yield
+        return
     RUNS.mkdir(parents=True, exist_ok=True)
     with open(RUNS / f".{name}.lock", "w") as f:
         fcntl.flock(f, fcntl.LOCK_EX)
@@ -902,14 +909,12 @@ def drop_promoted_inbox(path: pathlib.Path) -> list[str]:
     if not sep:
         return []
     tiered = misses_mod.known_keys(head)
-    keep, dropped = [], []
-    for line in inbox.split("\n"):
-        if line.startswith("- ") and misses_mod.known_keys(line) & tiered:
-            dropped.append(line[2:])
-            continue
-        keep.append(line)
-    if dropped:
-        path.write_text(head + sep + "\n".join(keep))
+    bank = BE.Bank(path, text)
+    dropped = [e.line("Inbox")[2:] for e in bank.inbox() if misses_mod.known_keys(e.line("Inbox")) & tiered]
+    for d in dropped:
+        bank.remove(BE.split(BE.SUGGESTED.sub(r"\1", d) if BE.SUGGESTED.match(d) else d)[0])
+    if dropped:  # called inside stage_merge's bank lock
+        BE.write(path, text, bank.render(), index=False, held=True)
     return dropped
 
 
@@ -1072,7 +1077,8 @@ Reply with ONLY JSON: {{"pick": <its number>}}"""
         if not (isinstance(o, dict) and isinstance(o.get("pick"), int) and 1 <= o["pick"] <= len(pool)):
             raise ValueError(f"need {{pick: <a number from 1 to {len(pool)}>}}")
     new = pool[llm.call("haiku", prompt, validate, log=run.log("recall"))["pick"] - 1]
-    lines = run.bank.read_text().split("\n")
+    before = run.bank.read_text()
+    lines = before.split("\n")
 
     def take(name: str) -> list[str]:
         for i, l in enumerate(lines):
@@ -1094,7 +1100,7 @@ Reply with ONLY JSON: {{"pick": <its number>}}"""
         raise PipelineError(f"repin: {run.bank.name} has no ## Null pointer exception section for the old pin")
     at = lines.index("## Null pointer exception") + 1
     lines[at:at] = old_block
-    run.bank.write_text("\n".join(lines))
+    BE.write(run.bank, before, "\n".join(lines), owner=True)  # the Bit Flip gate's own repin: an owner-rule edit
     run.state["repinned"] = {"from": old, "to": new}
     run.state.setdefault("pins", {})["bitflip"] = new
     run.warn("recall", f"Bit Flip '{old}' was obvious: RE-PINNED BY AN LLM to '{new}' (the owner vets it)")

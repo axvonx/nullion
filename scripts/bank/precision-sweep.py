@@ -17,7 +17,6 @@ so it mostly measures that reviewer's consistency; the sweep report is the thing
 import concurrent.futures
 import json
 import pathlib
-import subprocess
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -25,7 +24,8 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
-import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
+import pipeline  # noqa: E402
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 OUT = REPO / "design" / "sweeps"
 CHUNK = 20
@@ -66,14 +66,11 @@ def sweep(cid: str, dry: bool) -> dict:
         verdicts |= pipeline.review_answers(run, [{"name": x["name"], "aliases": x["aliases"], "tier": x["tier"]}
                                                   for x in chunk], "sweep")
     out_items = [x for x in items if not verdicts[x["name"]]["member"]]
-    drop = {x["line"] for x in out_items}
-    kept = [l for i, l in enumerate(lines) if i not in drop]
-    text = "\n".join(kept).rstrip("\n") + "\n"
-    if out_items:
-        moved = "\n".join(f"- {x['body']} (suggested: {SWEPT[x['tier']]})" for x in out_items)
-        text = text + ("" if "\n## Inbox\n" in "\n" + text else "\n## Inbox\n") + moved + "\n"
-    if out_items and not dry:
-        path.write_text(text)
+    if out_items and not dry:  # bankedit moves them (suggested: their tier) and drops their links/search keys
+        bank = BE.Bank(path, "\n".join(lines))
+        for x in out_items:
+            bank.to_inbox(x["name"])
+        BE.write(path, bank.text, bank.render(), index=False)
         stale(cid)
     md = [f"# Precision sweep: {cid}", "",
           f"{len(items)} unconfirmed answers judged; {len(out_items)} moved to the Inbox"
@@ -105,7 +102,7 @@ def main() -> int:
                 failed.append(f"{futs[f]}: {e}")
                 print(f"{futs[f]}: FAILED: {e}", file=sys.stderr, flush=True)
     if not dry:
-        subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, check=True, capture_output=True)
+        BE.reindex()  # bankedit: its output is the error, not swallowed
     if failed:
         print(f"FAILED: {failed}", file=sys.stderr)
     return 1 if failed else 0

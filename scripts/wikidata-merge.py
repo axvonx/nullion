@@ -22,6 +22,8 @@ import sys
 import unicodedata
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts" / "bank"))
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the one way to edit a bank file)
 SITELINK_TIERS = [(100, "off-by-one"), (50, "npe"), (25, "leak"), (8, "race"), (0, "heisenbug")]
 HEADINGS = {"off-by-one": "Off-by-one", "npe": "Null pointer exception", "leak": "Memory leak",
             "race": "Race condition", "heisenbug": "Heisenbug"}
@@ -72,7 +74,8 @@ def main() -> None:
     if len(hits) != 1:
         raise RuntimeError(f"{cid}: expected one bank file, found {len(hits)}")
     path = hits[0]
-    lines = path.read_text().rstrip("\n").split("\n")
+    before = path.read_text()
+    lines = before.rstrip("\n").split("\n")
     taken = set()
     for l in lines:
         if l.startswith("- "):
@@ -122,7 +125,7 @@ def main() -> None:
         while j < len(lines) and (lines[j].startswith("- ") or lines[j].startswith("  note:")):
             j += 1
         lines[j:j] = new
-    path.write_text("\n".join(lines) + "\n")
+    BE.write(path, before, "\n".join(lines) + "\n", index=False)
     if short:
         print(f"{cid}: skipped {len(short)} one-character names (--allow-short keeps them): {', '.join(sorted(short))}")
     print(f"{cid}: added {sum(map(len, added.values()))} ({', '.join(f'{t} {len(v)}' for t, v in added.items())})")

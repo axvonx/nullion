@@ -28,7 +28,6 @@ import gzip
 import json
 import pathlib
 import re
-import subprocess
 import sys
 import urllib.parse
 
@@ -40,6 +39,7 @@ import familiarity as F  # noqa: E402  # pyright: ignore[reportMissingImports]
 import github_stars  # noqa: E402  # pyright: ignore[reportMissingImports]
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 CORPORA = pathlib.Path("~/nullion-corpora").expanduser()
 ROUTE_BELOW = 0.40
@@ -357,61 +357,16 @@ def report(cid: str, prompt: str, rows: list[dict]) -> str:
 
 
 def apply(cid: str, rows: list[dict]) -> int:
-    """Move (auto) lines (with any indented note lines under them) to their new tier's section."""
+    """Move (auto) lines (with any indented note lines under them) to their new tier's section, through bankedit
+    (it creates a missing tier section in order and drops one the moves emptied)."""
     path = pipeline.bank_path(cid)
-    lines = path.read_text().split("\n")
     target = {r["name"]: r["tier"] for r in rows if r["auto"] and r["tier"] != r["bank"]}
     if not target:
         return 0
-    moving: dict[str, list[str]] = {t: [] for t in TIERS}
-    keep: list[str] = []
-    i = 0
-    while i < len(lines):
-        line = lines[i]
-        m = re.match(r"^- (.+?)(?: \|.*)? \(auto\)$", line)
-        block = [line]
-        while i + 1 < len(lines) and lines[i + 1].startswith("  "):
-            i += 1
-            block.append(lines[i])
-        if m and m.group(1) in target:
-            moving[target[m.group(1)]] += block
-        else:
-            keep += block
-        i += 1
-    for t in TIERS:
-        if not moving[t]:
-            continue
-        h = f"## {HEADINGS[t]}"
-        if h not in keep:
-            order = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition", "Heisenbug", "Bit Flip"]
-            later = [x for x in order[order.index(HEADINGS[t]) + 1:] if f"## {x}" in keep]
-            at = keep.index(f"## {later[0]}") if later else len(keep)
-            while at > 0 and keep[at - 1] == "":
-                at -= 1
-            keep[at:at] = ["", h]
-        j = keep.index(h) + 1
-        while j < len(keep) and not keep[j].startswith("## "):
-            j += 1
-        while keep[j - 1] == "":
-            j -= 1
-        keep[j:j] = moving[t]
-    # A tier section left empty by the moves is removed (the grammar allows absent tiers, not empty ones).
-    out, k = [], 0
-    while k < len(keep):
-        if keep[k].startswith("## ") and keep[k][3:] in HEADING_TIER:
-            nxt = k + 1
-            while nxt < len(keep) and keep[nxt] == "":
-                nxt += 1
-            if nxt >= len(keep) or keep[nxt].startswith("## "):
-                while out and out[-1] == "":
-                    out.pop()
-                k = nxt
-                if out and k < len(keep):
-                    out.append("")
-                continue
-        out.append(keep[k])
-        k += 1
-    path.write_text("\n".join(out))
+    bank = BE.Bank(path)
+    for name, t in target.items():
+        bank.set_tier(name, HEADINGS[t])
+    BE.write(path, bank.text, bank.render(), index=False)
     return len(target)
 
 
@@ -458,7 +413,7 @@ def main() -> int:
     summary += ["", "All: " + ", ".join(f"{t} {totals[t]} ({totals[t] / tot:.0%})" for t in TIERS), ""]
     (REPO / "design" / "scoring" / "summary.md").write_text("\n".join(summary) + "\n")
     if a.apply:
-        subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, check=True, capture_output=True)
+        BE.reindex()  # bankedit: its output is the error, not swallowed
     print("All: " + ", ".join(f"{t} {totals[t]} ({totals[t] / tot:.0%})" for t in TIERS))
     return 0
 

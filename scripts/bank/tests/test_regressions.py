@@ -6,6 +6,7 @@ state point the module's path globals at a temporary directory. Run: python3 -I 
 """
 import importlib.util
 import json
+import os
 import pathlib
 import sys
 import tempfile
@@ -27,6 +28,7 @@ def load(name: str, rel: str):
 MM = load("merge_mined", "scripts/merge-mined.py")
 HV = load("harvest", "scripts/harvest.py")
 PI = load("promote_inbox", "scripts/bank/promote-inbox.py")
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 TR = load("inbox_triage", "scripts/bank/inbox-triage.py")
 RS = load("resource", "scripts/bank/resource.py")
 
@@ -65,7 +67,9 @@ class Sandbox:
         self.patches = [mock.patch.object(P, "REPO", self.root), mock.patch.object(P, "RUNS", self.root / "runs"),
                         mock.patch.object(P, "PLANS", self.root / "plans"), mock.patch.object(P, "MINED", self.root / "mined"),
                         mock.patch.object(P, "SCOPES", self.root / "scopes"), mock.patch.object(RS, "REPO", self.root),
-                        mock.patch.object(RS, "bank_index", lambda: None), mock.patch.object(P, "git_commit", lambda: "test")]
+                        mock.patch.object(RS, "bank_index", lambda: None), mock.patch.object(P, "git_commit", lambda: "test"),
+                        mock.patch.object(BE, "REPO", self.root), mock.patch.object(BE, "RUNS", self.root / "runs"),
+                        mock.patch.object(BE, "reindex", lambda: None)]
 
     def __enter__(self):
         for p in self.patches:
@@ -93,8 +97,8 @@ class MergeTitles(unittest.TestCase):
             (root / "b-candidates.json").write_text(json.dumps({"x": [{"aliases": [], "judge": "heisenbug", **c} for c in cands]}))
             (root / "b-aliases.json").write_text("{}")
             out = root / "out.json"
-            with mock.patch.object(MM, "REPO", root), mock.patch.object(sys, "argv", ["merge-mined", "x", str(out), str(root / "b")]), \
-                    mock.patch("builtins.print"):
+            with mock.patch.object(MM, "REPO", root), mock.patch.object(BE, "REPO", root), mock.patch.object(BE, "RUNS", root), \
+                    mock.patch.object(sys, "argv", ["merge-mined", "x", str(out), str(root / "b")]), mock.patch("builtins.print"):
                 MM.main()
             return json.loads(out.read_text())["x"]
 
@@ -305,23 +309,110 @@ class TriageReview(unittest.TestCase):
         self.assertNotIn(TR.misses.norm("picked-alias"), targets)
 
 
-class TriageTiers(unittest.TestCase):
-    def test_into_existing_tier_after_notes(self):
-        out = BANK.format(cid="x").split("\n")
-        TR.into_tier(out, "Heisenbug", ["- New (auto)"])
-        text = "\n".join(out)
-        self.assertIn("  note: a note line stays with its entry\n- New (auto)\n\n## Inbox", text)
-
-    def test_missing_tier_section_is_created_in_order(self):  # stopped the whole run before
-        out = BANK.format(cid="x").split("\n")
-        TR.into_tier(out, "Race condition", ["- New (auto)"])
-        heads = [l for l in out if l.startswith("## ")]
-        self.assertEqual(heads, ["## Off-by-one", "## Race condition", "## Heisenbug", "## Inbox"])
-        self.assertEqual(out[out.index("## Race condition") + 1], "- New (auto)")
-
+class TriageFailures(unittest.TestCase):
     def test_category_failure_is_not_system_exit(self):  # SystemExit ended every category's run silently
         self.assertTrue(issubclass(TR.TriageError, Exception))
         self.assertFalse(issubclass(TR.TriageError, SystemExit))
+
+
+class BankEdit(unittest.TestCase):
+    """scripts/bank/bankedit.py: the one gate for bank file edits (2026-11-30). Every writer used to hand-roll the
+    links/search update; five of them got it wrong once."""
+
+    def bank(self, text=None) -> "BE.Bank":
+        return BE.Bank(pathlib.Path("thing.md"), text or BANK.format(cid="thing"))
+
+    def test_round_trip(self):
+        t = BANK.format(cid="thing")
+        self.assertEqual(self.bank(t).render(), t)
+        draft = t.replace("## Heisenbug", "## Works on my machine\n\n## Heisenbug")  # a draft's empty placeholder stays
+        self.assertEqual(self.bank(draft).render(), draft)
+
+    def test_promote_into_a_missing_tier_in_order(self):  # stopped the whole triage run before
+        b = self.bank()
+        b.promote("Zeta")
+        out = b.render()
+        self.assertEqual([l for l in out.split("\n") if l.startswith("## ")], ["## Off-by-one", "## Race condition", "## Heisenbug"])
+        self.assertIn("## Race condition\n- Zeta (auto)\n", out)
+
+    def test_after_notes_and_emptied_tier_dropped(self):
+        b = self.bank()
+        b.to_inbox("Echo-ish")
+        out = b.render()
+        self.assertNotIn("## Heisenbug", out)
+        self.assertIn("- Echo-ish (suggested: heisenbug)", out)
+
+    def test_refuses_confirmed_and_owner_lines(self):
+        b = self.bank()
+        for op in (lambda: b.to_inbox("Alpha"), lambda: b.remove("Alpha"), lambda: b.rename("Alpha", "A"),
+                   lambda: b.merge("Swift", "Alpha")):
+            with self.assertRaises(BE.BankEditError):
+                op()
+        owned = self.bank(BANK.format(cid="thing").replace("## Inbox", "## Bit Flip\n- Pick\n\n## Inbox"))
+        with self.assertRaises(BE.BankEditError):
+            owned.add_aliases("Pick", ["p"])
+
+    def test_check_catches_what_ops_would_refuse(self):  # hand-rolled writers go through check() too
+        t, p = BANK.format(cid="thing"), pathlib.Path("thing.md")
+        for after in (t.replace("- Alpha | alpha-alias\n", ""),  # confirmed line deleted
+                      t.replace("- Alpha | alpha-alias", "- Alpha (auto)"),  # confirmed line edited
+                      t.replace("- Zeta (suggested: race)", "- Zeta | swift (suggested: race)"),  # duplicate key
+                      t.replace("## Off-by-one", "## Inbox\n- x\n\n## Off-by-one", 1)):  # out of order / twice
+            with self.assertRaises(BE.BankEditError):
+                BE.check(t, after, p)
+        BE.check(t, t.replace("- Alpha | alpha-alias", "- Alpha | alpha-alias | alpha2"), p)  # appended alias: fine
+
+    def test_write_keeps_links_and_search_in_step(self):
+        with Sandbox() as sb:
+            links, search = sb.root / "bank/links/thing.json", sb.root / "bank/search/thing.json"
+            links.write_text(json.dumps({"prompt": "u", "answers": {"Alpha": "a", "Swift": "s", "Echo-ish": "e"}}))
+            search.write_text(json.dumps({"Alpha": "qa", "Swift": "qs", "Echo-ish": "qe"}))
+
+            def ops(b):
+                b.to_inbox("Swift")
+                b.rename("Echo-ish", "Echo")
+                b.promote("Zeta")
+            _, need = BE.edit("thing", ops)
+            self.assertEqual(json.loads(links.read_text())["answers"], {"Alpha": "a", "Echo": "e"})
+            self.assertEqual(json.loads(search.read_text()), {"Alpha": "qa", "Echo": "qe"})
+            self.assertEqual(need, ["Zeta"])  # new to the tiers: the caller runs the names stages
+
+    def test_lock_passes_to_child_processes_and_refuses_nesting(self):  # stages run bank writers under the lock
+        import subprocess
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(BE, "RUNS", pathlib.Path(t)):
+            child = ("import sys, pathlib; sys.path.insert(0, %r); import bankedit as BE; BE.RUNS = pathlib.Path(%r)\n"
+                     "with BE.bank_lock(): print('ran')" % (str(ROOT / "scripts" / "bank"), t))
+            with BE.bank_lock():
+                r = subprocess.run([sys.executable, "-I", "-c", child], capture_output=True, text=True, timeout=20)
+                self.assertEqual(r.stdout.strip(), "ran", r.stderr)  # the child ran under its parent's lock
+                with self.assertRaisesRegex(BE.BankEditError, "already held by this thread"):
+                    with BE.bank_lock():
+                        pass
+            self.assertIsNone(os.environ.get(BE.HOLDER))  # released: later children take the lock themselves
+
+    def test_merge_mined_reports_spellings_of_an_owner_pick(self):  # aliases never land on Bit Flip / WOMM
+        bank = BANK.format(cid="x").replace("## Inbox", "## Bit Flip\n- Pick\n\n## Inbox")
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            (root / "bank" / "test").mkdir(parents=True)
+            (root / "bank" / "test" / "x.md").write_text(bank)
+            (root / "b-candidates.json").write_text(json.dumps({"x": [
+                {"name": "pick", "aliases": ["The Pick"], "judge": "race"},
+                {"name": "alpha", "aliases": ["Alpha Prime"], "judge": "race"}]}))
+            (root / "b-aliases.json").write_text("{}")
+            with mock.patch.object(MM, "REPO", root), mock.patch.object(BE, "REPO", root), mock.patch.object(BE, "RUNS", root), \
+                    mock.patch.object(sys, "argv", ["merge-mined", "x", str(root / "o.json"), str(root / "b")]), mock.patch("builtins.print"):
+                MM.main()
+            text = (root / "bank" / "test" / "x.md").read_text()
+            self.assertIn("- Pick\n", text)  # the owner's line is untouched
+            self.assertIn("- Alpha | alpha-alias | Alpha Prime\n", text)  # a confirmed line only gains aliases
+
+    def test_write_refuses_a_stale_edit(self):
+        with Sandbox() as sb:
+            before = sb.bank.read_text()
+            sb.bank.write_text(before + "- Late (suggested: npe)\n")
+            with self.assertRaisesRegex(BE.BankEditError, "changed since it was read"):
+                BE.write(sb.bank, before, before.replace("- Swift (auto)\n", ""))
 
 
 if __name__ == "__main__":

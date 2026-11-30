@@ -38,6 +38,8 @@ import sqlite3
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts" / "bank"))
+import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the one way to edit a bank file)
 TABLES = ["kernel", "dblp", "arxiv"]
 WEIGHTS = {"kernel": 0.5, "dblp": 1.0, "arxiv": 1.0}
 # Minimum score per tier, most common first; anything below the last is heisenbug. Fitted to pilot judgements.
@@ -211,6 +213,7 @@ def main() -> None:
                     r["flag"] = "no evidence"
 
         path = bank_file(tag)
+        before = path.read_text()
         bank = read_bank(path)
         theirs = bank["tiers"]
         ours = {r["e"]["name"].lower() for r in rows}
@@ -249,16 +252,16 @@ def main() -> None:
             keep += [f"{entry_line(r['e'])} (suggested: {r['tier']})" for r in low]
             if keep:
                 out += ["", "## Inbox", *keep]
-            path.write_text("\n".join(out) + "\n")
+            BE.write(path, before, "\n".join(out) + "\n", index=False, owner=True)  # a fresh draft: no picks or confirmed lines yet
             merged[tag] = f"filled {len(rows)} answers"
         else:
             new = [r for r in rows if not ({n.lower() for n in [r["e"]["name"], *r["e"].get("aliases", [])]} & bank["keys"])]
             if new:
-                text = path.read_text().rstrip("\n")
+                text = before.rstrip("\n")
                 if not bank["inbox"] and "\n## Inbox" not in text:
                     text += "\n\n## Inbox"
                 text += "\n" + "\n".join(f"{entry_line(r['e'])} (suggested: {r['tier']})" for r in new)
-                path.write_text(text + "\n")
+                BE.write(path, before, text + "\n", index=False)
             merged[tag] = f"{len(new)} new candidates to the Inbox"
         reports[tag] = report
 
