@@ -144,7 +144,7 @@
 | python-stdlib-module | Name a Python standard library module | languages-tools | approved | 271 | 269 | 57 |
 | refactoring | Name a refactoring | languages-tools | draft | 71 | 69 | 8 |
 | rust-crate | Name a Rust crate | languages-tools | draft | 876 | 874 | 3 |
-| software-license | Name a software license | languages-tools | approved | 431 | 429 | 117 |
+| software-license | Name a software license | languages-tools | approved | 441 | 439 | 107 |
 | software-metric | Name a software metric | languages-tools | draft | 75 | 74 | 0 |
 | state-management-library | Name a state management library | languages-tools | draft | 61 | 60 | 1 |
 | static-analysis-tool | Name a static analysis tool | languages-tools | draft | 112 | 111 | 1 |
@@ -187,7 +187,7 @@
 | memory-allocator | Name a memory allocator | os-systems | approved | 54 | 52 | 0 |
 | memory-consistency-model | Name a memory consistency model | os-systems | draft | 61 | 60 | 0 |
 | monitoring-system | Name a monitoring system | os-systems | draft | 67 | 66 | 0 |
-| network-protocol | Name a network protocol | os-systems | approved | 156 | 152 | 95 |
+| network-protocol | Name a network protocol | os-systems | approved | 184 | 180 | 67 |
 | nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 2226 | 2205 | 33 |
 | routing-protocol | Name a routing protocol | os-systems | draft | 76 | 74 | 1 |

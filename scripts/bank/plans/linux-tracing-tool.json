@@ -3,7 +3,8 @@
   {
    "repo": "iovisor/bcc",
    "path": "tools",
-   "type": "file"
+   "type": "file",
+   "exclude": "_example$"
   },
   {
    "repo": "bpftrace/bpftrace",

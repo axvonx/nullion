@@ -1,52 +1,52 @@
 {
- "HPND-Fenneberg-Livingston": {
+ "BSD-3-Clause-Open-MPI": {
   "member": true,
   "tier_ok": true,
-  "why": "SPDX identifier for a standalone permissive license (source line in spdx license-list-data); obscure enough for heisenbug."
+  "why": "Standalone SPDX identifier (spdx/license-list-data details source line). Obscure variant, so heisenbug fits."
  },
- "Intel Open Source License": {
+ "BSD-3-Clause-Tso": {
   "member": true,
   "tier_ok": true,
-  "why": "Standalone published license named by its full title; Wikipedia list source line and article exist; obscure, so heisenbug fits."
+  "why": "Standalone SPDX identifier (spdx/license-list-data details source line). Obscure variant, so heisenbug fits."
  },
- "HPND-Intel": {
+ "BSD-3-Clause-No-Nuclear-Warranty": {
   "member": true,
   "tier_ok": true,
-  "why": "SPDX identifier for a distinct standalone license (source line in spdx license-list-data); not a spelling variant of another entry; heisenbug fits."
+  "why": "Standalone SPDX identifier (spdx/license-list-data details source line). The Wikipedia hit is a BSD-licenses namesake only. Obscure variant, so heisenbug fits."
  },
- "BSD-2-Clause-first-lines": {
+ "BSD-3-Clause-No-Nuclear-License": {
   "member": true,
   "tier_ok": true,
-  "why": "Distinct standalone SPDX license identifier (source line in spdx license-list-data), not pinned to a project; heisenbug fits."
+  "why": "Standalone SPDX identifier (spdx/license-list-data details source line). Obscure variant, so heisenbug fits."
  },
- "MIT-STK": {
+ "BSD": {
   "member": true,
   "tier_ok": true,
-  "why": "Standalone SPDX license identifier (source line in spdx license-list-data); obscure, so heisenbug fits."
+  "why": "Established name for the BSD license family, supported by the 0BSD and BSD-1-Clause source lines and the Berkeley Software Distribution article. Family-level name, so the answer is not a duplicate of the specific BSD-3-Clause entries. Everyone names it first, so off-by-one fits."
  },
- "CC-BY-3.0-US": {
+ "BSD-3-Clause-flex": {
   "member": true,
   "tier_ok": true,
-  "why": "SPDX identifier for the standalone Creative Commons Attribution 3.0 US license (source line in spdx license-list-data), not the CC organisation; niche, so race fits."
+  "why": "Standalone SPDX identifier (spdx/license-list-data details source line). Obscure variant, so heisenbug fits."
  },
- "OLDAP-2.2": {
+ "BSD-3-Clause-No-Nuclear-License-2014": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Dated version variant of BSD-3-Clause-No-Nuclear-License, which is already an entry, so it counts as a version variant and is out. Its evidence line is a real SPDX identifier, so the tier is not the issue."
+ },
+ "BSD-3-Clause-Modification": {
   "member": true,
   "tier_ok": true,
-  "why": "SPDX identifier for the standalone OpenLDAP Public License 2.2 (source lines in spdx license-list-data); versions are separate entries as with GPL-2.0 and GPL-3.0; heisenbug fits."
+  "why": "Standalone SPDX identifier (spdx/license-list-data details source line). Obscure variant, so heisenbug fits."
  },
  "BSD-3-Clause-acpica": {
-  "member": false,
-  "tier_ok": true,
-  "why": "A BSD variant written for the ACPICA project; this is a license version pinned to a particular project, which the scope excludes, even though the SPDX source line exists."
- },
- "HPND-MIT-disclaimer": {
   "member": true,
   "tier_ok": true,
-  "why": "Standalone SPDX license identifier (source line in spdx license-list-data), not project-pinned; heisenbug fits."
+  "why": "Standalone SPDX identifier (spdx/license-list-data details source line). Obscure variant, so heisenbug fits."
  },
- "BSD-3-Clause-OpenWebUI": {
-  "member": false,
+ "BSD-3-Clause-No-Military-License": {
+  "member": true,
   "tier_ok": true,
-  "why": "A BSD-3-Clause variant written for the Open WebUI project; this is a license version pinned to a particular project, which the scope excludes, even though the SPDX source line exists."
+  "why": "Standalone SPDX identifier (spdx/license-list-data details source line). Obscure variant, so heisenbug fits."
  }
 }

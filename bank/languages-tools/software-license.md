@@ -32,6 +32,7 @@ id: software-license · domain: languages-tools · status: approved
 - Vim License | Vim (auto)
 - ImageMagick (auto)
 - InnoSetup (auto)
+- BSD (auto)
 
 ## Memory leak
 - BitTorrent Open Source License | BitTorrent-1.0 | BitTorrent-1.1 | BitTorrent (auto)
@@ -444,6 +445,15 @@ id: software-license · domain: languages-tools · status: approved
 - SL (auto)
 - IBM Public License | IPL-1.0 | IPL (auto)
 - Reciprocal Public License | RPL-1.1 | RPL-1.5 | RPL (auto)
+- BSD-3-Clause-acpica | BSD 3-Clause acpica variant (auto)
+- BSD-3-Clause-flex | BSD 3-Clause Flex variant (auto)
+- BSD-3-Clause-Modification (auto)
+- BSD-3-Clause-No-Military-License (auto)
+- BSD-3-Clause-No-Nuclear-License (auto)
+- BSD-3-Clause-No-Nuclear-License-2014 (auto)
+- BSD-3-Clause-No-Nuclear-Warranty (auto)
+- BSD-3-Clause-Open-MPI | BSD 3-Clause Open MPI variant (auto)
+- BSD-3-Clause-Tso | BSD 3-Clause Tso variant (auto)
 
 ## Bit Flip
 - GLWTPL | Good Luck With That Public License
@@ -497,19 +507,9 @@ id: software-license · domain: languages-tools · status: approved
 - BSD-2-Clause pkgconf disclaimer variant (suggested: heisenbug)
 - BSD 2-Clause with views sentence (suggested: heisenbug)
 - BSD 3-Clause "New" or "Revised" License (suggested: npe)
-- BSD-3-Clause-acpica | BSD 3-Clause acpica variant (suggested: heisenbug)
 - BSD 3-Clause Clear License (suggested: race)
-- BSD-3-Clause-flex | BSD 3-Clause Flex variant (suggested: heisenbug)
-- BSD-3-Clause-Modification (suggested: heisenbug)
-- BSD-3-Clause-No-Military-License (suggested: heisenbug)
-- BSD-3-Clause-No-Nuclear-License (suggested: heisenbug)
-- BSD-3-Clause-No-Nuclear-License-2014 (suggested: heisenbug)
-- BSD-3-Clause-No-Nuclear-Warranty (suggested: heisenbug)
-- BSD-3-Clause-Open-MPI | BSD 3-Clause Open MPI variant (suggested: heisenbug)
-- BSD-3-Clause-Tso | BSD 3-Clause Tso variant (suggested: heisenbug)
 - BSD 4-Clause "Original" or "Old" License (suggested: race)
 - BSD Advertising Acknowledgement License (suggested: race)
-- BSD (suggested: off-by-one)
 - BSD Mark Modifications License (suggested: race)
 - Boost Software License 1.0 (suggested: npe)
 - Business Source License 1.1 (suggested: leak)

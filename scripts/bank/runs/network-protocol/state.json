@@ -61,27 +61,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T16:08:26+00:00",
-   "seconds": 150,
+   "started": "2026-11-30T16:39:01+00:00",
+   "seconds": 99,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T16:10:57+00:00"
+   "commit": "e78b6c1+dirty",
+   "finished": "2026-11-30T16:40:40+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T16:10:57+00:00",
-   "seconds": 1,
+   "started": "2026-11-30T16:40:40+00:00",
+   "seconds": 0,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T16:10:57+00:00"
+   "commit": "e78b6c1+dirty",
+   "finished": "2026-11-30T16:40:40+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T16:10:57+00:00",
+   "started": "2026-11-30T16:40:40+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "567a81a",
-   "finished": "2026-11-30T16:10:58+00:00"
+   "commit": "e78b6c1+dirty",
+   "finished": "2026-11-30T16:40:40+00:00"
   }
  },
  "gates": {
@@ -103,17 +103,17 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "448/543 answers have an article (314 found now) (83%); score.py looks up the rest itself"
+   "detail": "161/184 answers have an article (27 found now) (88%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
    "level": "pass",
-   "detail": "33/56 -> 49/56 probe answers playable; misses: SPX, NNTP, WebSocket, SLIP, HDLC, RIP, NetBEUI"
+   "detail": "33/56 -> 42/56 probe answers playable; misses: SPX, NNTP, TFTP, Kerberos, RADIUS, WebSocket, PPPoE, SLIP, HDLC, Frame Relay, RIP, SNA"
   },
   "precision (added answers)": {
    "stage": "precision",
-   "level": "fail",
-   "detail": "8/10 sampled additions are members; below 90%: the bank file was restored from the snapshot. Not members: IEEE 1722 (The name is a standard document number, which is out of scope. The protocol is Audio Video Transport Protocol (AVTP), and the article found is for the broader Audio Video Bridging namesake.); WebTorrent (Primarily the name of a JavaScript client library and implementation, which is out of scope. It appears in the Network protocols category, but the protocol it implements is BitTorrent over WebRTC.)"
+   "level": "pass",
+   "detail": "10/10 sampled additions are members"
   }
  },
  "warnings": [
@@ -154,9 +154,9 @@
  "dupes": [
   "network-protocol: 'HTTPS' duplicates 'HTTP'"
  ],
- "links": "448/543 answers have an article (314 found now)",
+ "links": "161/184 answers have an article (27 found now)",
  "report": "bank/reports/network-protocol.md",
  "samename": "312 look-alike pairs asked; 1 lines took new aliases, 1 candidates joined",
- "aliases": "1 categories: 0 entries got aliases, 75 proposals",
- "search": "network-protocol: 543 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 51 proposals",
+ "search": "network-protocol: 184 answers, 0 asked, 0 stale dropped"
 }

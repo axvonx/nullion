@@ -8,18 +8,21 @@
   "pipeline",
   "promote",
   "names",
-  "recall"
+  "recall",
+  "precision",
+  "report"
  ],
  "times": {
   "baseline": 0.027584075927734375,
   "scope": 0.0021257400512695312,
   "memory": 47.034508228302,
   "sources": 11.811457872390747,
-  "pipeline": 77.52026700973511,
-  "promote": 0.49604201316833496,
-  "names": 23.23899817466736,
-  "recall": 0.0034177303314208984,
-  "precision": 22.271416902542114
+  "pipeline": 77.52027297019958,
+  "promote": 0.5474569797515869,
+  "names": 42.725903272628784,
+  "recall": 0.007251739501953125,
+  "precision": 22.271419525146484,
+  "report": 0.0030448436737060547
  },
  "before": [
   "strace",
@@ -272,7 +275,9 @@
    "torvalds/linux/kernel/trace",
    "torvalds/linux/tools/perf"
   ],
-  "notes": [],
+  "notes": [
+   "owner fix after a failed precision gate: bcc tools listing excludes *_example files"
+  ],
   "yield": {
    "torvalds/linux/tools/perf": 42,
    "torvalds/linux/Documentation/trace": 21,
@@ -292,10 +297,7 @@
   "subkind_gaps": []
  },
  "pipeline_reset": true,
- "added": [
-  "cthreads",
-  "hisi-ptt"
- ],
+ "added": [],
  "recall_after": {
   "hit": 55,
   "of": 58,
@@ -305,17 +307,7 @@
    "Hotspot"
   ]
  },
- "precision": {
-  "members": 1,
-  "of": 2,
-  "flagged": [
-   "cthreads (cthreads_example is a bcc example file, not a tool, and cthreads names a C threads library rather than a tracing tool or facility. Out of scope.)"
-  ],
-  "tier_off": []
- },
- "restored": true,
- "failed": {
-  "step": "precision",
-  "error": "GATE FAILED: precision (added answers): 1/2 sampled additions are members; below 90%: the bank file was restored from the snapshot. Not members: cthreads (cthreads_example is a bcc example file, not a tool, and cthreads names a C threads library rather than a tracing tool or facility. Out of scope.)"
- }
+ "precision": "nothing added",
+ "summary": "205 -> 205 answers; recall 55->55/58; precision nothing added; 10 calls, 44k in / 49k out; 202s",
+ "finished": "2026-11-30T16:39:20+00:00"
 }

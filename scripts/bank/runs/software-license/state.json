@@ -43,27 +43,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T16:31:26+00:00",
-   "seconds": 81,
+   "started": "2026-11-30T16:39:01+00:00",
+   "seconds": 68,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:32:47+00:00"
+   "commit": "e78b6c1+dirty",
+   "finished": "2026-11-30T16:40:09+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T16:32:47+00:00",
+   "started": "2026-11-30T16:40:09+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:32:47+00:00"
+   "commit": "e78b6c1+dirty",
+   "finished": "2026-11-30T16:40:09+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T16:32:47+00:00",
+   "started": "2026-11-30T16:40:09+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:32:47+00:00"
+   "commit": "e78b6c1+dirty",
+   "finished": "2026-11-30T16:40:09+00:00"
   }
  },
  "gates": {
@@ -75,7 +75,7 @@
   "link coverage": {
    "stage": "links",
    "level": "warn",
-   "detail": "95/535 answers have an article (16 found now) (18%); score.py looks up the rest itself"
+   "detail": "93/441 answers have an article (14 found now) (21%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -84,8 +84,8 @@
   },
   "precision (added answers)": {
    "stage": "precision",
-   "level": "fail",
-   "detail": "8/10 sampled additions are members; below 90%: the bank file was restored from the snapshot. Not members: BSD-3-Clause-acpica (A BSD variant written for the ACPICA project; this is a license version pinned to a particular project, which the scope excludes, even though the SPDX source line exists.); BSD-3-Clause-OpenWebUI (A BSD-3-Clause variant written for the Open WebUI project; this is a license version pinned to a particular project, which the scope excludes, even though the SPDX source line exists.)"
+   "level": "pass",
+   "detail": "9/10 sampled additions are members"
   }
  },
  "warnings": [],
@@ -102,7 +102,7 @@
  "escalate": "60 disputes in 2 calls -> 60 kept (10 low-confidence -> Inbox), 0 dropped",
  "samename": "464 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
  "merge": "431 tiered answers, 211 in the Inbox",
- "aliases": "1 categories: 0 entries got aliases, 52 proposals",
- "links": "95/535 answers have an article (16 found now)",
- "search": "software-license: 535 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 43 proposals",
+ "links": "93/441 answers have an article (14 found now)",
+ "search": "software-license: 441 answers, 0 asked, 0 stale dropped"
 }

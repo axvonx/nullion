@@ -9,6 +9,7 @@ Reads scripts/bank/plans/<id>.json:
     "heads":    ["lock", "mutex"],            head-noun mining over "trees" (see scripts/mine-heads.py)
     "trees":    ["kernel", "src/freebsd"],    relative to ~/nullion-corpora
     "listings": [{"repo": "torvalds/linux", "path": "fs", "type": "dir"}],  GitHub API directory listings
+                                          (optional "exclude": a regex; entry names it matches are dropped)
                                               (type "dir" or "file"; file names lose their extension)
     "wiki":     ["Category:Scheduling algorithms"],  Wikipedia category members (articles in it and its direct
                                               subcategories, via scripts/bank/recall.py's members())
@@ -172,6 +173,12 @@ def listing(spec: dict) -> list[str]:
     names = [n for n in out.split("\n") if n]
     if kind == "file":
         names = [n.rsplit(".", 1)[0] for n in names]
+    if spec.get("exclude"):  # entries the listing holds that are not the kind (bcc's *_example files, SPDX's pinned variants)
+        rx = re.compile(spec["exclude"])
+        kept = [n for n in names if not rx.search(n)]
+        if len(kept) == len(names):
+            raise RuntimeError(f"listing {spec['repo']}/{spec['path']}: exclude {spec['exclude']!r} matches nothing: drop or fix it")
+        names = kept
     return sorted(set(names))
 
 

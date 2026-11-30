@@ -336,7 +336,8 @@ PLAN_SCHEMA = """A plan is JSON: {
   "heads":    ["lock", "mutex"],          head-noun mining over "trees": phrases/identifiers that END in one of these
   "trees":    ["kernel", "src/freebsd"],  directories relative to ~/nullion-corpora (see the list below)
   "listings": [{"repo": "torvalds/linux", "path": "fs", "type": "dir"}],   GitHub API directory listings: the NAMES of the entries are the candidates
-                                          (type "dir" lists subdirectories; type "file" lists files, extension dropped)
+                                          (type "dir" lists subdirectories; type "file" lists files, extension dropped;
+                                          optional "exclude": a regex, entry names it matches are dropped)
   "extract":  [{"tree": "src/complexity-zoology", "file": "data/classes.txt", "regex": "^(\\\\S+) : (.+?) :"}],
                                           a registry FILE in a local tree: one candidate per line matching the regex (groups joined with " - ")
   "repology": [{"repo": "gentoo", "category": "x11-terms"}],   a distro's package category (local Repology extract):
@@ -433,8 +434,14 @@ def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[s
             raise ValueError(f"wiki category {cat!r} has {n} articles: too broad (at most {MAX_WIKI_ARTICLES}; "
                              "\"Windows software\" lists every program for Windows): pick a narrower one")
     for l in plan.get("listings", []):
-        if not (isinstance(l, dict) and {"repo", "path"} <= set(l) and l.get("type", "dir") in ("dir", "file")):
-            raise ValueError(f"bad listing {l!r}: need repo, path, type dir|file")
+        if not (isinstance(l, dict) and {"repo", "path"} <= set(l) <= {"repo", "path", "type", "exclude"}
+                and l.get("type", "dir") in ("dir", "file")):
+            raise ValueError(f"bad listing {l!r}: need repo, path, type dir|file, optional exclude (a regex)")
+        if "exclude" in l:
+            try:
+                re.compile(l["exclude"])
+            except re.error as e:
+                raise ValueError(f"listing {l['repo']}/{l['path']}: exclude is not a regex: {e}") from e
     sparse_dirs = {f"src/{s['dir']}" for s in plan.get("sparse", [])}
     for e in plan.get("extract", []):
         if not (isinstance(e, dict) and {"tree", "file", "regex"} <= set(e)):

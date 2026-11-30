@@ -10,11 +10,6 @@ A named set of rules for communication between networked endpoints, specified in
 - routing protocols: BGP, OSPF, RIP, IS-IS
 - historic and vendor protocols: Chaosnet, AppleTalk, IPX, SNA, XNS
 
-## Main sources
-- Network protocols: broad category of network protocol articles, for historic and vendor members (777 names new to the bank)
-- Routing protocols: enumerates routing protocol articles (83 names new to the bank)
-- Lists of network protocols: curated list of network protocols by layer (24 names new to the bank)
-
 ## In
 - Any protocol named in an RFC, IEEE, ITU or vendor standard, current or historical.
 - A protocol by its acronym or its full name, whichever is how people say it (Gopher, Chaosnet).

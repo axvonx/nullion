@@ -1,36 +1,47 @@
 [
  {
-  "name": "HPND-Fenneberg-Livingston",
+  "name": "BSD-3-Clause-Open-MPI",
+  "aliases": [
+   "BSD 3-Clause Open MPI variant"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BSD-3-Clause-Tso",
+  "aliases": [
+   "BSD 3-Clause Tso variant"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BSD-3-Clause-No-Nuclear-Warranty",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Intel Open Source License",
+  "name": "BSD-3-Clause-No-Nuclear-License",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "HPND-Intel",
+  "name": "BSD",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "BSD-3-Clause-flex",
+  "aliases": [
+   "BSD 3-Clause Flex variant"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BSD-3-Clause-No-Nuclear-License-2014",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "BSD-2-Clause-first-lines",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "MIT-STK",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "CC-BY-3.0-US",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "OLDAP-2.2",
+  "name": "BSD-3-Clause-Modification",
   "aliases": [],
   "tier": "Heisenbug"
  },
@@ -42,12 +53,7 @@
   "tier": "Heisenbug"
  },
  {
-  "name": "HPND-MIT-disclaimer",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "BSD-3-Clause-OpenWebUI",
+  "name": "BSD-3-Clause-No-Military-License",
   "aliases": [],
   "tier": "Heisenbug"
  }

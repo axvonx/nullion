@@ -61,27 +61,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T16:27:11+00:00",
-   "seconds": 23,
+   "started": "2026-11-30T16:39:00+00:00",
+   "seconds": 19,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:27:34+00:00"
+   "commit": "e78b6c1+dirty",
+   "finished": "2026-11-30T16:39:19+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T16:27:34+00:00",
+   "started": "2026-11-30T16:39:19+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:27:34+00:00"
+   "commit": "e78b6c1+dirty",
+   "finished": "2026-11-30T16:39:19+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T16:27:34+00:00",
+   "started": "2026-11-30T16:39:19+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "32f8b51+dirty",
-   "finished": "2026-11-30T16:27:35+00:00"
+   "commit": "e78b6c1+dirty",
+   "finished": "2026-11-30T16:39:20+00:00"
   }
  },
  "gates": {
@@ -103,7 +103,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "180/207 answers have an article (1 found now) (87%); score.py looks up the rest itself"
+   "detail": "180/205 answers have an article (1 found now) (88%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -144,9 +144,9 @@
   "linux-tracing-tool: 'kprobes' duplicates 'kprobe'",
   "linux-tracing-tool: 'uprobes' duplicates 'uprobe'"
  ],
- "links": "180/207 answers have an article (1 found now)",
+ "links": "180/205 answers have an article (1 found now)",
  "report": "bank/reports/linux-tracing-tool.md",
  "samename": "5 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
  "aliases": "1 categories: 0 entries got aliases, 5 proposals",
- "search": "linux-tracing-tool: 207 answers, 0 asked, 0 stale dropped"
+ "search": "linux-tracing-tool: 205 answers, 0 asked, 0 stale dropped"
 }

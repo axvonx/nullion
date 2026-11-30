@@ -3,7 +3,8 @@
   {
    "repo": "spdx/license-list-data",
    "path": "json/details",
-   "type": "file"
+   "type": "file",
+   "exclude": "^(HPND|OLDAP|MIT|BSD)-(?!0$|[1234]-Clause$)|^CC-[A-Z-]+-\\d\\.\\d-[A-Z]{2,3}$|-(no-)?RFN$"
   }
  ],
  "context": [

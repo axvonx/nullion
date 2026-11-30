@@ -4,7 +4,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 
 ## Off-by-one
 - strace (auto)
-- perf | perf_events (auto)
 - tcpdump (auto)
 
 ## Works on my machine
@@ -32,6 +31,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - Valgrind | callgrind (auto)
 - auditd | Linux Audit (auto)
 - gprof (auto)
+- perf | perf_events (auto)
 
 ## Memory leak
 - OProfile (auto)
@@ -54,6 +54,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - timerlat | timerlat-tracer
 - hwlat | hwlat_detector
 - irqsoff
+- uprobes | uprobe | uprobetracer (auto)
 
 ## Heisenbug
 - biolatpcts (auto)
@@ -112,7 +113,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - virtiostat (auto)
 - wqlat (auto)
 - writeback (auto)
-- uprobes | uprobe | uprobetracer (auto)
 - ktap (auto)
 - retsnoop (auto)
 - tracepoints | kernel tracepoints (auto)

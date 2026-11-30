@@ -606,5 +606,117 @@
  "HyperSCSI": {
   "score": 0.44,
   "confidence": 0.79
+ },
+ "NetBIOS": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ "RTP": {
+  "score": 2.14,
+  "confidence": 0.64
+ },
+ "SOCKS": {
+  "score": 2.62,
+  "confidence": 0.64
+ },
+ "IPX": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "PPP": {
+  "score": 2.21,
+  "confidence": 0.52
+ },
+ "Bluetooth": {
+  "score": 3.95,
+  "confidence": 0.32
+ },
+ "X.25": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "LocalTalk": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "MPLS": {
+  "score": 1.78,
+  "confidence": 0.56
+ },
+ "IPX/SPX": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "NETCONF": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "IS-IS": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "L2TP": {
+  "score": 1.78,
+  "confidence": 0.57
+ },
+ "ISDN": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "CHAP": {
+  "score": 1.69,
+  "confidence": 0.58
+ },
+ "PAgP": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "VTP": {
+  "score": 0.97,
+  "confidence": 0.76
+ },
+ "WireGuard": {
+  "score": 2.54,
+  "confidence": 0.6
+ },
+ "VXLAN": {
+  "score": 1.42,
+  "confidence": 0.64
+ },
+ "NetWare Core Protocol": {
+  "score": 0.71,
+  "confidence": 0.71
+ },
+ "TCAP": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "TransferJet": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "L2F": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "VRRP": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "DECnet": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "Xerox Network Systems (XNS)": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "TIPC": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "IL": {
+  "score": 0.29,
+  "confidence": 0.88
  }
 }

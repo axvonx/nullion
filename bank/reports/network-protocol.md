@@ -414,3 +414,19 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 
 In the bank file but not scored: 6lowpan, 9p, afp, agentx, ajp, amqp, aodv, appletalk, arcnet, arp, art-net, asterix, ata over ethernet, atm, ax.25, ayiya, b.a.t.m.a.n., babel, bacnet, banana, beep, bfd, bgp, bier, bitcoin protocol, bittorrent, bjnp, bmp, bpsec, bundle protocol version 7, canopen, capwap, carp, ccsds file delivery protocol, cdp, chaosnet, chargen, clnp, cmip, coap, common industrial protocol, cops, data center bridging exchange, daytime, dccp, dhcp, diameter, discard, dnp3, dns, docsis, doip, dtls, dvmrp, dynamic trunking protocol, eap, eapol, ecpri, edonkey, eigrp, es-is, etherip, ethernet, ethernet powerlink, ethernet/ip, fcip, fcoe, fddi, fibre channel protocol, finger, fix, flexray, flip, fmtp, ftam, ftp, fuse protocol, garp multicast registration protocol, garp vlan registration protocol, gelf, generic framing procedure, geneve, giop, glbp, gnutella, goose, gopher, gquic, gre, grpc, gtp, h.323, hart-ip, high-availability seamless redundancy, high-speed secs message service, hip, hislip, hl7, hpfeeds, hsrp, http, http/2, http/3, hyperscsi, i2c, iax2, icap, icmp, iec 60870-5-104, ieee 802.11, ieee 802.15.4, ifcp, igmp, imap, inter-access point protocol, inter-domain routing protocol, internet cache protocol, ip, ipsec, ipv6, irc, isobus, l2cap, ldap, mqtt, mrp, nc-si, netlink, nfs, ntp, ospf, pop3, prp, ptp, quic, rdp, rfb, rxrpc, sctp, sip, smb, smbus, smtp, snmp, spi, ssh, tcp, telnet, tls, totem single ring protocol, udp, usb/ip, witness protocol, xmpp, xtp, zmodem
 
+## Re-source report
+
+2026-11-30 16:40 UTC, scripts/bank/resource.py (pipeline v1, 567a81a). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 156 -> 184 (28 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 56): 33 -> 42 playable. Still missed (no source names them; add by hand if they belong): SPX, NNTP, TFTP, Kerberos, RADIUS, WebSocket, PPPoE, SLIP, HDLC, Frame Relay, RIP, SNA, NetBEUI, VINES.
+- Precision on added answers: 10/10 members; tier questionable: IPX/SPX.
+- Sources added to the plan: Category:Routing protocols, refs/wikipedia-lists/Lists_of_network_protocols.links.txt. Note: owner fix after a failed precision gate: dropped Category:Network protocols (too broad) and the Main sources it anchored.
+- Cost: 21 calls, 165,277 tokens in, 300,693 out; 863 s wall (scope 17s, memory 31s, sources 2s, pipeline 536s, promote 3s, names 251s, precision 23s).
+
+### Added, by tier
+
+- **Null pointer exception** (10): NetBIOS, RTP, SOCKS, IPX, PPP, Bluetooth, X.25, LocalTalk, MPLS, IPX/SPX
+- **Memory leak** (11): NETCONF, IS-IS, L2TP, ISDN, CHAP, PAgP, VTP, WireGuard, VXLAN, NetWare Core Protocol, TCAP
+- **Race condition** (5): TransferJet, L2F, VRRP, DECnet, Xerox Network Systems (XNS)
+- **Heisenbug** (2): TIPC, IL
