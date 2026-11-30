@@ -118,7 +118,7 @@ def promote(path: pathlib.Path, dry: bool, any_source: bool = False, kept_only: 
 
 
 AUTO = re.compile(r"^- (.*?)\s+\(auto\)$")
-TITLED = re.compile(r"^(.+?) \(([^()]+)\)$")  # "Name (disambiguator)": merge-mined's PAREN
+TITLED = pipeline.load_module("merge_mined", REPO / "scripts" / "merge-mined.py").PAREN  # "Name (disambiguator)"
 TIER_KEY = {v: k for k, v in HEADINGS.items()}
 
 

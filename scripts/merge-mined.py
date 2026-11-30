@@ -21,7 +21,22 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 LADDER = ["off-by-one", "npe", "leak", "race", "heisenbug"]
 SUGGESTED = re.compile(r"\s+\(suggested: [a-z-]+\)$")
 AUTO = re.compile(r"\s+\(auto\)$")
-PAREN = re.compile(r"^(.+?) \(([^()]+)\)$")  # "Name (disambiguator)", a Wikipedia title
+_TITLE = re.compile(r"^(.+?) \(([^()]+)\)$")
+
+
+class _Paren:
+    """Matches "Name (disambiguator)", a Wikipedia title. Not a year or number ("Cloudflare outage (2019)": the date
+    is the name) and not an acronym ("Xerox Network Systems (XNS)"): those brackets are part of what players type."""
+
+    @staticmethod
+    def match(n: str):
+        m = _TITLE.match(n)
+        if m and not re.fullmatch(r"\d+s?|[A-Z][A-Za-z0-9./+-]{0,11}", m.group(2)):
+            return m
+        return None
+
+
+PAREN = _Paren()
 
 
 def key(s: str) -> str:
