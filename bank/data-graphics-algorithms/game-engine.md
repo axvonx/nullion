@@ -99,7 +99,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 
 ## Heisenbug
 - Groovie (auto)
-- Z-Vision (auto)
+- Z-Vision | Vision Engine | Vision (auto)
 - qdEngine (auto)
 - Mohawk (auto)
 - MADE (auto)
@@ -131,7 +131,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Virtual Theatre (auto)
 - HeroEngine (auto)
 - Leadwerks (auto)
-- Vision Engine | Vision (auto)
 - Pixel Game Maker MV (auto)
 - Stratagus (auto)
 - dim3 (auto)

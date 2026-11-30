@@ -5,9 +5,9 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 ## Off-by-one
 - array | dynamic array | vector | FBVector | ArrayList | std::vector | Vec | growable array | resizable array | arrays | Array (data structure) | Array (data type) | Array data structure
 - list | lists | List (abstract data type)
-- hash table | hash map | hashmap | map | dictionary | dict | associative array | StringMap | unordered_map | concurrent_hash_map | HashSet
+- hash table | hash map | hashmap | map | dictionary | dict | associative array | StringMap | unordered_map | concurrent_hash_map | HashSet | Concurrent hash table
 - set | Set (abstract data type)
-- tree | trees | Tree (abstract data type) | Tree (data structure) | Tree structure
+- tree | trees | Tree (abstract data type) | Tree (data structure) | Tree structure | red-black tree | rb tree | rbtree | TreeMap | TreeSet | RBT | radix tree | patricia tree | patricia trie | compact prefix tree | rax | rax tree
 - stack | call stack | LifoQueue | LIFO | Stack (abstract data type)
 - queue | fifo queue | ConcurrentLinkedQueue | LinkedBlockingQueue | ArrayBlockingQueue | SimpleQueue | FIFO | Queue (abstract data type)
 - graph | DirectedGraph | graphs | Graph (abstract data type) | Graph (data structure)
@@ -18,14 +18,14 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
   note: The probabilistic set everyone reaches for to sound clever — which is why everyone says it.
 
 ## Null pointer exception
-- linked list | singly linked list | single-linked list
-- binary tree | BT
+- linked list | singly linked list | single-linked list | Non-blocking linked list
+- binary tree | BT | Left-child right-sibling binary tree
 - heap | binary heap | heap queue | Heap (data structure)
 - priority queue | PriorityBlockingQueue | PQ
 - trie | prefix tree
 - B-tree | btree | b-tree index | btree_map | btree_set
 - B+ tree | b+tree | bplus tree
-- bit array | bitmap | bitset | bit vector
+- bit array | bitmap | bitset | bit vector | write-intent bitmap
 - Merkle tree | hash tree | Hash tree (persistent data structure)
 - page table | translation table
 - symbol table
@@ -35,7 +35,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - call graph
 - control flow graph | flow graph
 - abstract syntax tree | syntax tree
-- directed acyclic graph | DAG
+- directed acyclic graph | DAG | Propositional directed acyclic graph
 - Matrix | 2D array (auto)
 - Sorted array (auto)
 - Parse tree (auto)
@@ -51,14 +51,12 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 ## Memory leak
 - doubly linked list | double linked list | list_head | IntrusiveList | DLL
 - deque | double-ended queue | ArrayDeque | VecDeque | LinkedBlockingDeque | ConcurrentLinkedDeque
-- binary search tree | bst
+- binary search tree | bst | Optimal binary search tree
 - adjacency list
 - adjacency matrix
-- red-black tree | rb tree | rbtree | TreeMap | TreeSet | RBT
 - AVL tree | ImutAVLTree | AVL
 - skip list | skiplist
 - segment tree | segtree
-- radix tree | patricia tree | patricia trie | compact prefix tree
 - suffix tree
 - suffix array
 - splay tree
@@ -143,7 +141,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - concurrent skip list | ConcurrentSkipListMap | ConcurrentSkipListSet
 - bounded MPMC queue | MPMCQueue
 - intrusive heap
-- rax | rax tree
 - listpack
 - quicklist
 - Treiber stack
@@ -196,7 +193,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - fib_trie
 - e820 table | e820 map | e820 memory map
 - PRD table
-- write-intent bitmap
 - block translation table
 - visibility map
 - free space map
@@ -257,7 +253,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Graph-structured stack (auto)
 - Zero-suppressed decision diagram (auto)
 - And-inverter graph (auto)
-- Propositional directed acyclic graph (auto)
 - Winged edge (auto)
 - Quad-edge (auto)
 - E-graph (auto)
@@ -313,7 +308,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Generalized suffix tree | Generalised suffix tree (auto)
 - R*-tree (auto)
 - Game tree (auto)
-- Concurrent hash table (auto)
 - Hopscotch hashing (auto)
 - Linear hashing (auto)
 - Double-ended priority queue (auto)
@@ -322,9 +316,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Extendible hashing (auto)
 - Addressable heap (auto)
 - Mergeable heap (auto)
-- Optimal binary search tree (auto)
 - Doubly connected edge list | Doubly connected edge list also known as half-edge (auto)
-- Left-child right-sibling binary tree (auto)
 - Randomized binary search tree (auto)
 - Threaded binary tree (auto)
 - Weight-balanced tree (auto)
@@ -341,7 +333,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Metric tree (auto)
 - Bounding interval hierarchy (auto)
 - Multigraph (auto)
-- Non-blocking linked list (auto)
 - Ball tree (auto)
 - Priority search tree (auto)
 - Stern–Brocot tree (auto)

@@ -627,7 +627,7 @@ Write ONLY the plan JSON to the file {out.relative_to(REPO)}. Reply with only "d
 
 # ---------------------------------------------------------------- stage: harvest
 
-DERIVED = ("*.in.txt", "*.a-*.json", "*.b-*.json", "agreed-*.json", "disputed*.json", "resolved-*.json", "picks.json", "final.json",
+DERIVED = ("*.in.txt", "*.a-*.json", "*.b-*.json", "agreed-*.json", "disputed*.json", "resolved-*.json", "picks.json", "pins.json", "final.json",
            "sample*.json")
 
 
@@ -869,34 +869,72 @@ WOMM_MAX = 2
 
 
 def choose_pins(run: Run, data: dict) -> None:
-    """Fresh draft: pick exactly one Bit Flip and 1-2 Works on my machine (WOMM_RULE) from the two passes' proposals (a Haiku
-    judgement, flagged for the owner). The shortlists stay in the report either way."""
+    """Fresh draft: preliminary picks WITH REASONS for the owner to confirm or swap (owner, 2026-11-30): exactly one
+    Bit Flip (always), 0-2 Works on my machine (WOMM_RULE; none, with the reason, when nothing is a real clever pick),
+    and 2-3 contenders for each, each with a one-line reason. Haiku, from the two passes' proposals; written to
+    mined/<id>/pins.json and the report, pinned in the bank file, flagged for the owner."""
     picks = json.loads((run.mined / "picks.json").read_text()) if (run.mined / "picks.json").exists() else {}
     names = {e["name"] for e in data[run.cid]}
     b = parse_bank(run.bank)
     prompt = f"""Prompt of a computing-trivia category: "{b['prompt']}". Accepted: {b['accepts'] or 'every named kind'}.
-Two reviewers proposed rarity picks among these accepted answers.
-  Bit Flip = the one answer that is truly exotic yet real and verifiable: nearly nobody would type it, one per question.
+Two reviewers proposed rarity picks among these accepted answers. Make preliminary picks for the owner, who confirms or swaps them.
+  Bit Flip = the one answer that is truly exotic yet real and verifiable: nearly nobody would type it, one per question. Always pick one.
 {WOMM_RULE}
 Proposed Bit Flip: {picks.get('bitflip_candidates', [])}
 Proposed Works on my machine: {picks.get('womm_candidates', [])}
 All candidate names: {sorted(names)}
-Choose exactly ONE bitflip and 0 to 2 womm (usually 1; [] when nothing is a real clever pick), all spelled exactly as in the candidate names, no overlap.{scope_block(run.cid)}
-Reply with ONLY JSON: {{"bitflip": "<name>", "womm": ["<name>", ...]}}"""
+Choose exactly ONE bitflip and 0 to 2 womm (usually 1; none when nothing is a real clever pick, and then say why in
+womm_none), plus 2-3 contenders for each role: the runners-up the owner should weigh. Every name spelled exactly as in
+the candidate names; a name in at most one place. Each "why" is one short sentence on what makes it special for that
+role (the story, the oddity, why players would or would not reach for it).{scope_block(run.cid)}
+Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [{{"name": "<name>", "why": "..."}}, ...],
+"womm_none": "<why, only when womm is empty>", "contenders": {{"bitflip": [{{"name": "...", "why": "..."}}, ...], "womm": [{{"name": "...", "why": "..."}}, ...]}}}}"""
+
+    def pick(x) -> bool:
+        return isinstance(x, dict) and x.get("name") in names and isinstance(x.get("why"), str) and x["why"].strip() != ""
 
     def validate(o):
-        if not (isinstance(o, dict) and o.get("bitflip") in names and isinstance(o.get("womm"), list)
-                and len(o["womm"]) <= WOMM_MAX and all(w in names and w != o["bitflip"] for w in o["womm"])):
-            raise ValueError(f"need {{bitflip: <candidate name>, womm: [0-{WOMM_MAX} other candidate names]}}")
+        if not isinstance(o, dict) or not pick(o.get("bitflip")):
+            raise ValueError('need "bitflip": {name: <candidate name>, why: <reason>}')
+        womm, con = o.get("womm"), o.get("contenders")
+        if not (isinstance(womm, list) and len(womm) <= WOMM_MAX and all(pick(w) for w in womm)):
+            raise ValueError(f'"womm" must be 0-{WOMM_MAX} {{name, why}} with candidate names')
+        if not womm and not (isinstance(o.get("womm_none"), str) and o["womm_none"].strip()):
+            raise ValueError('no womm pick: say why in "womm_none"')
+        if not (isinstance(con, dict) and all(isinstance(con.get(k), list) and 2 <= len(con[k]) <= 3 and all(pick(c) for c in con[k])
+                                              for k in ("bitflip", "womm"))):
+            raise ValueError('"contenders" needs bitflip and womm lists of 2-3 {name, why} each')
+        used = [o["bitflip"]["name"], *[w["name"] for w in womm], *[c["name"] for k in ("bitflip", "womm") for c in con[k]]]
+        if len(used) != len(set(used)):
+            raise ValueError("a name may appear in only one place (pick or contender)")
 
     o = llm.call("haiku", prompt, validate, log=run.log("merge"))
+    write_json(run.mined / "pins.json", o)
     for e in data[run.cid]:
-        if e["name"] == o["bitflip"]:
+        if e["name"] == o["bitflip"]["name"]:
             e["pin"] = "bitflip"
-        elif e["name"] in o["womm"]:
+        elif e["name"] in {w["name"] for w in o["womm"]}:
             e["pin"] = "womm"
-    run.state["pins"] = o
-    run.warn("merge", f"Bit Flip / Works on my machine PINNED BY AN LLM ({o['bitflip']}; {', '.join(o['womm'])}): the owner vets them")
+    run.state["pins"] = {"bitflip": o["bitflip"]["name"], "womm": [w["name"] for w in o["womm"]]}
+    run.warn("merge", f"Bit Flip / Works on my machine are PRELIMINARY ({o['bitflip']['name']}; "
+                      f"{', '.join(w['name'] for w in o['womm']) or 'no Works on my machine'}): the owner confirms or swaps "
+                      f"them (reasons and contenders in the report)")
+
+
+def pins_block(run: Run) -> list[str]:
+    """The report's view of mined/<id>/pins.json: the preliminary picks and contenders, each with its reason."""
+    f = run.mined / "pins.json"
+    if not f.exists():
+        return []
+    o = json.loads(f.read_text())
+    out = ["### Preliminary picks (confirm or swap)", "",
+           f"- **Bit Flip: {o['bitflip']['name']}**: {o['bitflip']['why']}",
+           *[f"- **Works on my machine: {w['name']}**: {w['why']}" for w in o["womm"]],
+           *([f"- **Works on my machine: none**: {o['womm_none']}"] if not o["womm"] else []), "",
+           "Contenders:", "",
+           *[f"- Bit Flip: {c['name']}: {c['why']}" for c in o["contenders"]["bitflip"]],
+           *[f"- Works on my machine: {c['name']}: {c['why']}" for c in o["contenders"]["womm"]], ""]
+    return out
 
 
 def drop_promoted_inbox(path: pathlib.Path) -> list[str]:
@@ -913,8 +951,8 @@ def drop_promoted_inbox(path: pathlib.Path) -> list[str]:
     dropped = [e.line("Inbox")[2:] for e in bank.inbox() if misses_mod.known_keys(e.line("Inbox")) & tiered]
     for d in dropped:
         bank.remove(BE.split(BE.SUGGESTED.sub(r"\1", d) if BE.SUGGESTED.match(d) else d)[0])
-    if dropped:  # called inside stage_merge's bank lock
-        BE.write(path, text, bank.render(), index=False, held=True)
+    if dropped:
+        BE.write(path, text, bank.render(), index=False)
     return dropped
 
 
@@ -941,50 +979,51 @@ def drop_claimed_aliases(cands: list[dict]) -> list[str]:
 
 
 def stage_merge(run: Run) -> None:
+    # No stage-wide bank lock: each bank write takes it in bankedit.write (and refuses a stale edit), so the LLM work
+    # in here (the same-answer vet, the pins) does not hold up every other category's writes.
     final = run.mined / "final.json"
-    with global_lock("bank"):
-        if not final.exists():  # merge-mined edits the bank file's aliases once; a finished merge is not repeated
-            py(run, "merge", "merge-mined.py", run.cid, str(final), str(run.mined / "agreed"), str(run.mined / "resolved"))
-        plan = json.loads((PLANS / f"{run.cid}.json").read_text())
-        data = json.loads(final.read_text())
-        if data.get(run.cid) and "_samename" not in data:  # once per merge: Jev, then Haiku on the uncertain band
-            samename = load_module("samename", HERE / "samename.py")
-            vet = lambda p, n: llm.call("haiku", p, lambda d: samename.check_vet(d, n), log=run.log("merge"))  # noqa: E731
-            got = samename.dedupe_candidates(run.cid, data[run.cid], vet)
-            data[run.cid] = got["cands"]
-            data["_samename"] = {k: got[k] for k in ("folded", "joined", "decisions")}
+    if not final.exists():  # merge-mined edits the bank file's aliases once; a finished merge is not repeated
+        py(run, "merge", "merge-mined.py", run.cid, str(final), str(run.mined / "agreed"), str(run.mined / "resolved"))
+    plan = json.loads((PLANS / f"{run.cid}.json").read_text())
+    data = json.loads(final.read_text())
+    if data.get(run.cid) and "_samename" not in data:  # once per merge: Jev, then Haiku on the uncertain band
+        samename = load_module("samename", HERE / "samename.py")
+        vet = lambda p, n: llm.call("haiku", p, lambda d: samename.check_vet(d, n), log=run.log("merge"))  # noqa: E731
+        got = samename.dedupe_candidates(run.cid, data[run.cid], vet)
+        data[run.cid] = got["cands"]
+        data["_samename"] = {k: got[k] for k in ("folded", "joined", "decisions")}
+        write_json(final, data)
+        run.state["samename"] = (f"{len(got['decisions'])} look-alike pairs asked; {len(got['folded'])} lines took new "
+                                 f"aliases, {len(got['joined'])} candidates joined")
+    clash = drop_claimed_aliases(data.get(run.cid, []))
+    if clash:
+        write_json(final, data)
+        run.warn("merge", f"{len(clash)} aliases claimed by two candidates were kept on one only: {'; '.join(clash[:8])}")
+    if plan.get("context"):
+        data["_context"] = {run.cid: plan["context"]}
+        write_json(final, data)
+    if not data.get(run.cid) or not any(e.get("pin") for e in data[run.cid]):
+        if not parse_bank(run.bank)["tiers"]:  # a fresh draft needs its Bit Flip and Works on my machine pinned
+            n = len(data.get(run.cid, []))
+            if n < MIN_FRESH_CANDIDATES:
+                raise PipelineError(f"{run.cid}: only {n} candidates survived the filter and escalation (a fresh "
+                                    f"draft needs {MIN_FRESH_CANDIDATES}): the plan's sources are too thin; "
+                                    f"fix the plan, then rerun with --from harvest")
+            choose_pins(run, data)
             write_json(final, data)
-            run.state["samename"] = (f"{len(got['decisions'])} look-alike pairs asked; {len(got['folded'])} lines took new "
-                                     f"aliases, {len(got['joined'])} candidates joined")
-        clash = drop_claimed_aliases(data.get(run.cid, []))
-        if clash:
-            write_json(final, data)
-            run.warn("merge", f"{len(clash)} aliases claimed by two candidates were kept on one only: {'; '.join(clash[:8])}")
-        if plan.get("context"):
-            data["_context"] = {run.cid: plan["context"]}
-            write_json(final, data)
-        if not data.get(run.cid) or not any(e.get("pin") for e in data[run.cid]):
-            if not parse_bank(run.bank)["tiers"]:  # a fresh draft needs its Bit Flip and Works on my machine pinned
-                n = len(data.get(run.cid, []))
-                if n < MIN_FRESH_CANDIDATES:
-                    raise PipelineError(f"{run.cid}: only {n} candidates survived the filter and escalation (a fresh "
-                                        f"draft needs {MIN_FRESH_CANDIDATES}): the plan's sources are too thin; "
-                                        f"fix the plan, then rerun with --from harvest")
-                choose_pins(run, data)
-                write_json(final, data)
-        if parse_bank(run.bank)["tiers"] and any(e.get("pin") for e in data.get(run.cid, [])):
-            # The bank file's picks win once it has tiers (the owner may have re-pinned by hand): drop stale pins.
-            for e in data[run.cid]:
-                e.pop("pin", None)
-            write_json(final, data)
-        if data.get(run.cid):
-            py(run, "merge", "score-candidates.py", str(final), str(CORPORA))
-        else:  # a rerun that found nothing beyond what the bank holds (the filter-kept gate warned): nothing to score
-            run.warn("merge", "no new candidates to merge: later stages check the answers already in the bank")
-        dropped = drop_promoted_inbox(run.bank)
-        if dropped:
-            run.state["inbox_dropped"] = dropped
-        sh(run, "merge", ["npm", "run", "bank:index"], timeout=600)
+    if parse_bank(run.bank)["tiers"] and any(e.get("pin") for e in data.get(run.cid, [])):
+        # The bank file's picks win once it has tiers (the owner may have re-pinned by hand): drop stale pins.
+        for e in data[run.cid]:
+            e.pop("pin", None)
+        write_json(final, data)
+    if data.get(run.cid):
+        py(run, "merge", "score-candidates.py", str(final), str(CORPORA))
+    else:  # a rerun that found nothing beyond what the bank holds (the filter-kept gate warned): nothing to score
+        run.warn("merge", "no new candidates to merge: later stages check the answers already in the bank")
+    dropped = drop_promoted_inbox(run.bank)
+    if dropped:
+        run.state["inbox_dropped"] = dropped
+    BE.reindex()
     b = parse_bank(run.bank)
     n = answers_total(b)
     if n == 0:
@@ -1027,8 +1066,7 @@ def obvious_path(cid: str) -> pathlib.Path:
 
 def apply_obvious(run: Run, path: pathlib.Path) -> None:
     """Put every obvious answer in a tier (apply-obvious.py), then gate: all of them playable, and the Bit Flip not one."""
-    with global_lock("bank"):
-        out = py(run, "recall", "apply-obvious.py", run.cid)
+    out = py(run, "recall", "apply-obvious.py", run.cid)  # its write locks itself (bankedit)
     run.state["obvious"] = out.strip().splitlines()[-1]
     wm = load_module("wm", REPO / "scripts" / "wikidata-merge.py")
     b = parse_bank(run.bank)
@@ -1283,8 +1321,7 @@ def stage_recall(run: Run) -> None:
     report, added, aliased = misses.triage(run.cid, b["prompt"], [(x["name"], 1) for x in unknown], False,
                                            run.log("recall"), scope)
     if added:
-        with global_lock("bank"):
-            misses.bank_index()
+        BE.reindex()
     not_members = sum(1 for l in report if ": not an answer:" in l)
     real = len(covered) + aliased + len(inbox_only) + added
     share = (len(covered) + aliased) / real if real else 0.0
@@ -1390,8 +1427,7 @@ def stage_links(run: Run) -> None:
 def stage_aliases(run: Run) -> None:
     """alias-pass.py on this draft: other names players type, for entries that came out of the filter with none, and in
     the same calls each answer's web-search query (bank/search/<id>.json), so the search stage only fills later lines."""
-    with global_lock("bank"):
-        out = py(run, "aliases", "bank/alias-pass.py", run.cid, "--bare-only", "--with-search")
+    out = py(run, "aliases", "bank/alias-pass.py", run.cid, "--bare-only", "--with-search")  # its writes lock themselves
     run.state["aliases"] = out.strip().splitlines()[-1]
 
 
@@ -1590,6 +1626,7 @@ def stage_report(run: Run, partial: str | None = None) -> None:
     lines += ["", f"Inbox (never accepted in play): {len(b['inbox'])}.", ""]
     if st.get("sources"):
         lines += [f"Source gaps (report only, adopting a source is the owner's call): {st['sources']}.", ""]
+    lines += pins_block(run)
     picks_file = run.mined / "picks.json"
     if picks_file.exists():
         ps = load_module("picks_sheet", REPO / "scripts" / "picks-sheet.py")

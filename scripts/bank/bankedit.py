@@ -193,18 +193,20 @@ class Bank:
         e.names += new
         return new
 
-    def merge(self, keep: str, gone: str) -> None:
-        """Fold (auto) line `gone` into tier line `keep`: its names become aliases, its line goes."""
+    def merge(self, keep: str, gone: str, approved: bool = False) -> None:
+        """Fold tier line `gone` into tier line `keep`: its names become aliases, its line goes. `gone` must be (auto),
+        or a confirmed line the owner approved merging (write(approved=...) must name it); never an owner pick."""
         sg, eg = self.find(gone, "tiers")
-        if not eg.auto or sg in OWNER:
+        if (not eg.auto and not approved) or sg in OWNER:
             raise BankEditError(f"{self.path.name}: {gone!r} is a confirmed or owner line; only (auto) lines merge away")
         self.sections[sg].remove(eg)
         self.add_aliases(keep, eg.names)
 
-    def drop_aliases(self, name: str, aliases: set[str]) -> None:
-        """Remove wrong aliases from an (auto) tier line (never its name; never a confirmed or owner line)."""
+    def drop_aliases(self, name: str, aliases: set[str], approved: bool = False) -> None:
+        """Remove wrong aliases from an (auto) tier line (never its name; a confirmed line only when the owner approved
+        this edit: write(approved=...) must name it; never an owner pick)."""
         s, e = self.find(name, "tiers")
-        if not e.auto or s in OWNER:
+        if (not e.auto and not approved) or s in OWNER:
             raise BankEditError(f"{self.path.name}: {name!r} is a confirmed or owner line; scripts only append to those")
         if e.name in aliases:
             raise BankEditError(f"{self.path.name}: {name!r}: an answer's name is not an alias to drop")
@@ -253,14 +255,15 @@ def split(body: str) -> list[str]:
 # -------------------------------------------------------------------- the gate
 
 
-def check(before: str, after: str, path: pathlib.Path, owner: bool = False) -> None:
+def check(before: str, after: str, path: pathlib.Path, owner: bool = False, approved: frozenset[str] = frozenset()) -> None:
     """The invariants write() enforces (raises BankEditError). Exposed for tests and dry runs.
 
     Every confirmed line (tier line without " (auto)"; the owner's picks are confirmed lines) keeps its names, in
     order, and its notes; it may only gain aliases. It stays in its section and stays confirmed, and nothing joins or
     leaves the Bit Flip and Works on my machine sections, unless `owner=True` (an owner-asked edit: the repin, the
     Works on my machine re-pick, a fresh draft's fill), which lets lines move INTO or OUT OF those two sections and
-    nothing more: a confirmed line elsewhere is still held to the rule."""
+    nothing more: a confirmed line elsewhere is still held to the rule. `approved`: confirmed answers (by name, never
+    a pick) the owner ticked for exactly this edit (a merge sheet): those may be merged away or lose an alias."""
     b, a = Bank(path, before), Bank(path, after)
     if [l for l in b.head if l.strip()] != [l for l in a.head if l.strip()]:
         raise BankEditError(f"{path.name}: the title, id line or accepts changed")
@@ -269,7 +272,7 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False) -> N
         raise BankEditError(f"{path.name}: sections out of order: {order}")
     after_by_name = {e.name: (s, e) for s, e in a.tiered()}
     for s, e in b.tiered():
-        if e.auto:
+        if e.auto or (e.name in approved and s not in OWNER):  # approved: confirmed lines the owner ticked for this edit
             continue
         got = after_by_name.get(e.name)
         if got is None:
@@ -365,7 +368,7 @@ def bank_lock():
 
 
 def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str] | None = None,
-          owner: bool = False, index: bool = True, held: bool = False) -> list[str]:
+          owner: bool = False, index: bool = True, held: bool = False, approved: frozenset[str] = frozenset()) -> list[str]:
     """Check and write one bank file edit, then keep bank/links and bank/search keyed to its tiers. `before` is the
     text the edit was made from (a different file on disk is a stale edit). Returns the tiered answers new to the
     file: they need the names stages. `held`: the caller already holds the bank lock in this thread (checked)."""
@@ -375,7 +378,7 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
     with (contextlib.nullcontext() if held else bank_lock()):
         if path.read_text() != before:
             raise BankEditError(f"{path.name}: the file changed since it was read: redo the edit on the new file")
-        check(before, after, path, owner)
+        check(before, after, path, owner, approved)
         old = {e.name for _, e in Bank(path, before).tiered()}
         new = {e.name for _, e in Bank(path, after).tiered()}
         for o, n in renames.items():

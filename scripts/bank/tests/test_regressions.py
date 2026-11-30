@@ -279,6 +279,46 @@ class ResourceReview(unittest.TestCase):
             self.assertEqual(json.loads((sb.root / "runs/thing/resource.json").read_text())["inboxed_so_far"], ["Swift"])
 
 
+class Pins(unittest.TestCase):
+    """Preliminary picks carry reasons and contenders (owner, 2026-11-30); a Bit Flip always, Works on my machine only
+    when one fits, and then a reason why not."""
+
+    def run_pins(self, reply: dict) -> tuple[dict, list[str]]:
+        cands = [{"name": n} for n in ["A", "B", "C", "D", "E", "F", "G"]]
+        data = {"thing": cands}
+
+        def fake_call(model, prompt, validate, log=None):
+            validate(reply)
+            return reply
+        with Sandbox() as sb, mock.patch.object(P.llm, "call", fake_call), mock.patch.object(P, "scope_block", lambda cid: ""):
+            (sb.root / "mined" / "thing").mkdir(parents=True)
+            run = P.Run("thing")
+            P.choose_pins(run, data)
+            return json.loads((sb.root / "mined/thing/pins.json").read_text()), P.pins_block(run)
+
+    GOOD = {"bitflip": {"name": "A", "why": "exotic"}, "womm": [{"name": "B", "why": "the clever pick"}],
+            "contenders": {"bitflip": [{"name": "C", "why": "c"}, {"name": "D", "why": "d"}],
+                           "womm": [{"name": "E", "why": "e"}, {"name": "F", "why": "f"}]}}
+
+    def test_reasons_reach_the_report(self):
+        pins, block = self.run_pins(self.GOOD)
+        self.assertEqual(pins["bitflip"]["name"], "A")
+        self.assertIn("- **Bit Flip: A**: exotic", block)
+        self.assertIn("- Works on my machine: E: e", block)
+
+    def test_no_womm_needs_a_reason(self):
+        with self.assertRaisesRegex(ValueError, "womm_none"):
+            self.run_pins({**self.GOOD, "womm": []})
+        pins, block = self.run_pins({**self.GOOD, "womm": [], "womm_none": "nothing is a real clever pick"})
+        self.assertIn("- **Works on my machine: none**: nothing is a real clever pick", block)
+
+    def test_a_name_in_one_place_only(self):
+        bad = json.loads(json.dumps(self.GOOD))
+        bad["contenders"]["bitflip"][0]["name"] = "A"
+        with self.assertRaisesRegex(ValueError, "only one place"):
+            self.run_pins(bad)
+
+
 class ResourceUnharvested(unittest.TestCase):
     def test_hand_added_plan_source_counts_as_new(self):  # hand-added sources were never harvested
         with Sandbox() as sb:
@@ -374,6 +414,16 @@ class BankEdit(unittest.TestCase):
         retiered = t.replace("- Alpha | alpha-alias\n", "").replace("- Plain (auto)", "- Plain (auto)\n- Alpha | alpha-alias")
         with self.assertRaisesRegex(BE.BankEditError, "moved"):
             BE.check(t, retiered, p, owner=True)
+
+    def test_approved_exempts_exactly_the_named_confirmed_lines(self):  # the owner's greenlit merge sheet
+        t, p = BANK.format(cid="thing"), pathlib.Path("thing.md")
+        b = self.bank(t)
+        b.merge("Swift", "Alpha", approved=True)
+        with self.assertRaisesRegex(BE.BankEditError, "is gone"):
+            BE.check(t, b.render(), p)  # not named: refused
+        BE.check(t, b.render(), p, approved=frozenset({"Alpha"}))
+        with self.assertRaises(BE.BankEditError):  # a pick is never merged away, approved or not
+            self.bank(t).merge("Swift", "Flip", approved=True)
 
     def test_parser_matches_the_loader_grammar(self):
         t = BANK.format(cid="thing")

@@ -294,14 +294,14 @@ def dedupe_candidates(cid: str, cands: list[dict], vet: Callable[[str, int], dic
                 head["aliases"] = list(dict.fromkeys([*head.get("aliases", []), c["name"], *c.get("aliases", [])]))
                 joined.append(f"{head['name']} ← {c['name']}")
         out.append(head)
-    if folded:  # through bankedit (inside stage_merge's bank lock): aliases, the owner's picks included
+    if folded:  # through bankedit (it takes the bank lock): aliases, the owner's picks included
         bank = BE.Bank(path, text)
         for line, names in folded.items():
             _, e = bank.find(line, "tiers")
             have = {misses.norm(n) for n in e.names}
             bank.add_aliases(line, [n for n in dict.fromkeys(names) if misses.norm(n) not in have])
         if bank.render() != text:
-            BE.write(path, text, bank.render(), index=False, held=True)
+            BE.write(path, text, bank.render(), index=False)
     return {"cands": out, "folded": {k: v for k, v in folded.items()}, "joined": joined,
             "decisions": [{"a": r["a"][0], "b": r["b"][0], "score": round(r["score"], 2), "vetted": r.get("vetted"),
                            "same": r["same"]} for r in rows]}
