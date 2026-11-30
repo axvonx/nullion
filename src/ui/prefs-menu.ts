@@ -5,6 +5,7 @@ import { normalizeVolume, sound, type VolumeLevel } from '../audio/sound';
 import { clearMisses, loadMisses, missesMarkdown } from '../game/misses';
 import { browserStorage } from '../game/daily-save';
 import { createModal } from './modal';
+import { SEARCH_ENGINES, SEARCH_ENGINE_IDS, engineOf } from '../search';
 
 /**
  * Player settings (docs/ui-style.md §5–§6): a stacked `⚙` icon key in the top-right header that opens a unified
@@ -255,6 +256,43 @@ function buildVolumeRow(): HTMLElement {
   return row;
 }
 
+/**
+ * Search engine for answer links (src/search.ts). A native select: four options do not fit the 2-3 stop switch.
+ * Browsers give web pages no access to their default engine, so the choice lives here.
+ */
+function buildSearchRow(): HTMLElement {
+  const row = document.createElement('div');
+  row.className = 'settings-row';
+  const info = document.createElement('div');
+  info.className = 'settings-info';
+  const title = document.createElement('div');
+  title.className = 'settings-name';
+  title.textContent = 'Search engine';
+  const desc = document.createElement('p');
+  desc.className = 'settings-desc';
+  desc.textContent = 'Answers on the end card open a search here.';
+  info.append(title, desc);
+
+  const sel = document.createElement('select');
+  sel.className = 'ui-key ui-key--secondary prefs-select';
+  sel.dataset.pref = 'searchEngine';
+  sel.setAttribute('aria-label', 'Search engine');
+  for (const id of SEARCH_ENGINE_IDS) {
+    const o = document.createElement('option');
+    o.value = id;
+    o.textContent = SEARCH_ENGINES[id].label;
+    sel.append(o);
+  }
+  sel.addEventListener('change', () => prefs.set({ searchEngine: engineOf(sel.value) }));
+  const sync = () => {
+    sel.value = engineOf(prefs.get().searchEngine);
+  };
+  sync();
+  prefs.subscribe(sync);
+  row.append(info, sel);
+  return row;
+}
+
 /** Mount the top-right Settings `⚙` icon key and its unified Windowed Modal. */
 export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
   const btn = document.createElement('button');
@@ -288,6 +326,7 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
     buildVolumeRow(),
     buildSwitchRow(AUTOCORRECT_SWITCH),
     buildSwitchRow(MOTION_SWITCH),
+    buildSearchRow(),
   );
 
   // Compact Missed Guesses utility row (src/game/misses.ts)

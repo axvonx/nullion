@@ -47,28 +47,12 @@ export function answerSheet(entries: readonly CategoryEntry[], puzzle: number, q
 }
 
 /**
- * Reference links on the answer sheet: each answer searches Wikipedia in the sense the prompt means, so "mutex"
- * under "Name a type of lock" lands on concurrency, not on door hardware. Search (not a guessed article title) is
- * the honest choice: it never 404s, and Wikipedia jumps straight to an article when the query is an exact title.
+ * The search for what a prompt means in computing: its subject, and a one-word subject ("lock", "bug") is ambiguous,
+ * so it asks for the computing sense. (Answers carry their own queries, bank/search/<id>.json.)
  */
-const WIKI = 'https://en.wikipedia.org/w/index.php';
-
-
-const search = (q: string) => `${WIKI}?${new URLSearchParams({ search: q, title: 'Special:Search' })}`;
-
-/** The answer plus whichever subject words it doesn't already say ("fissile lock" stays as is; "mutex" gets "lock"). */
-export function answerUrl(answer: string, prompt: string, checked?: string): string {
-  if (checked) return checked;
-  const has = new Set(answer.toLowerCase().split(/[^\p{L}\p{N}]+/u));
-  const extra = promptSubject(prompt).split(/\s+/).filter((w) => !has.has(w.toLowerCase()));
-  return search([answer, ...extra].join(' '));
-}
-
-/** The prompt's own subject. A one-word subject ("lock", "bug") is ambiguous, so it asks for the computing sense. */
-export function questionUrl(prompt: string, checked?: string): string {
-  if (checked) return checked;
+export function questionQuery(prompt: string): string {
   const s = promptSubject(prompt);
-  return search(/\s/.test(s) ? s : `${s} (computer science)`);
+  return /\s/.test(s) ? s : `${s} (computer science)`;
 }
 
 export { promptSubject };

@@ -11,10 +11,12 @@ import type { Game } from '../game/game';
 import { manualStore } from '../game/manual';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from '../game/share';
 import type { StatsOutcome } from '../game/stats';
-import { answerSheet, answerUrl, questionUrl, type SheetGroup } from './answer-sheet';
+import { answerSheet, questionQuery, type SheetGroup } from './answer-sheet';
+import { prefs } from '../prefs';
+import { searchUrl } from '../search';
 import { elementsOf, framesLabel, refLink, replay, setLineWithStackFrames, setSqText, sqSep } from './dom';
 import { LAYER_ART } from '../layers';
-import { bankLink } from '../data/bank';
+import { bankSearchQuery } from '../data/bank';
 import { missedAnswerUrl, suggestQuestionUrl } from './issues';
 import { manualBookIcon } from './manual-icon';
 import { tierIcon } from './tier-icons';
@@ -431,7 +433,7 @@ export class EndCard {
       const head = document.createElement('div');
       head.className = 'bt-head';
       head.append(row);
-      const ref = prompt && r.question ? this.questionLink(i, prompt, r.question) : undefined;
+      const ref = prompt && r.question ? this.questionLink(i, prompt) : undefined;
       if (ref) head.append(ref);
       const sheetBtn = this.answerSheetFor(li, i, r, puzzle, answerSet);
       if (sheetBtn) head.append(sheetBtn.toggle);
@@ -608,11 +610,11 @@ export class EndCard {
     this.els.wordmark!.setAttribute('aria-label', `nullion ${chip}`);
   }
 
-  /** The row's small link-out icon: what the question means in computing (the checked link where the bank has one). */
-  private questionLink(i: number, prompt: string, qid: string): HTMLAnchorElement {
+  /** The row's small link-out icon: a web search for what the question means in computing. */
+  private questionLink(i: number, prompt: string): HTMLAnchorElement {
     const ref = document.createElement('a');
     ref.className = 'bt-ref';
-    ref.href = questionUrl(prompt, bankLink(qid));
+    ref.href = searchUrl(questionQuery(prompt), prefs.get().searchEngine);
     ref.target = '_blank';
     ref.rel = 'noopener noreferrer';
     ref.textContent = '↗';
@@ -658,7 +660,7 @@ export class EndCard {
         head.className = 'sheet-q';
         head.textContent = text('end-card.sheet.others');
         const others = set.entries(qid).filter((e) => e.name !== r.name);
-        panel.replaceChildren(head, ...this.sheetNodes(answerSheet(others, puzzle, qid), prompt, qid));
+        panel.replaceChildren(head, ...this.sheetNodes(answerSheet(others, puzzle, qid), qid));
       }
       toggle.setAttribute('aria-expanded', String(open));
       panel.hidden = !open;
@@ -667,7 +669,7 @@ export class EndCard {
     return { toggle, panel };
   }
 
-  private sheetNodes(groups: SheetGroup[], prompt: string, qid: string): HTMLElement[] {
+  private sheetNodes(groups: SheetGroup[], qid: string): HTMLElement[] {
     return groups.map((g) => {
       const box = document.createElement('section');
       box.className = 'sheet-group';
@@ -679,7 +681,7 @@ export class EndCard {
       head.append(name, sqSep(), String(g.total));
       const list = document.createElement('ul');
       list.className = 'sheet-list';
-      const fill = (entries: readonly CategoryEntry[]) => list.replaceChildren(...entries.map((e) => this.sheetItem(e, prompt, qid)));
+      const fill = (entries: readonly CategoryEntry[]) => list.replaceChildren(...entries.map((e) => this.sheetItem(e, qid)));
       box.append(head, list);
       fill(g.shown);
       if (g.total > g.shown.length) {
@@ -701,17 +703,17 @@ export class EndCard {
     });
   }
 
-  private sheetItem(e: CategoryEntry, prompt: string, qid: string): HTMLElement {
+  private sheetItem(e: CategoryEntry, qid: string): HTMLElement {
     const li = document.createElement('li');
-    // Each answer looks itself up in the sense the prompt means ("spinlock" + "lock"), in a new tab.
+    // Each answer is a web search for its bank/search query ("spinlock" -> "spinlock busy waiting ..."), in a new tab.
     const a = document.createElement('a');
     a.className = 'sheet-a';
-    const checked = bankLink(qid, e.name);
-    a.href = answerUrl(e.name, prompt, checked);
+    const query = bankSearchQuery(qid, e.name);
+    a.href = searchUrl(query, prefs.get().searchEngine);
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
     a.textContent = e.name;
-    a.title = `${e.note ? `${e.note}\n` : ''}${checked ? `About “${e.name}”: ${new URL(checked).hostname}` : `Look up “${e.name}” on Wikipedia`}`;
+    a.title = `${e.note ? `${e.note}\n` : ''}Search: ${query}`;
     li.append(a);
     if (e.note && (e.tier === 'bitflip' || e.tier === 'womm')) {
       const note = document.createElement('span');

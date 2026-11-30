@@ -10,6 +10,7 @@ import { mountDynamicQuips } from '../game/quip-engine';
 import { storageKey } from '../keys';
 import { looks } from '../looks';
 import { prefs } from '../prefs';
+import { registerSearchQueries } from '../data/bank';
 import type { Scene } from '../render/scene';
 import { Hud } from './hud';
 
@@ -130,7 +131,7 @@ function setup(opts: Partial<{ unlimited: boolean; autocorrect: 'confirm' | 'aut
 
 beforeEach(() => {
   looks.set({ motion: 'full' });
-  prefs.set({ autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system' });
+  prefs.set({ autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: 'google' });
 });
 
 describe('HUD flow', () => {
@@ -473,6 +474,14 @@ describe('typo correction', () => {
     h.$<HTMLButtonElement>('.ui-switch[data-pref="sound"] .ks-stop[data-value="sfx"]').click();
     expect(prefs.get().sound).toBe('sfx');
     expect(volMeter.classList.contains('is-muted')).toBe(false);
+
+    // Search engine select
+    const sel = h.$<HTMLSelectElement>('select[data-pref="searchEngine"]');
+    expect(sel.value).toBe('google');
+    sel.value = 'kagi';
+    sel.dispatchEvent(new Event('change'));
+    expect(prefs.get().searchEngine).toBe('kagi');
+    prefs.set({ searchEngine: 'google' });
 
     // 4-bar stepped hardware volume meter
     h.$<HTMLButtonElement>('.ui-vol-meter .vol-bar[data-lvl="4"]').click();
@@ -1042,6 +1051,7 @@ describe('end card answer sheet', () => {
   function sheetSetup(puzzle = 1) {
     const tag = TEST_QUESTIONS[0]!.tag;
     const extra = Array.from({ length: 30 }, (_, i) => ({ name: `filler ${String(i).padStart(2, '0')}`, tags: { [tag]: 'off-by-one' as const } }));
+    registerSearchQueries(tag, Object.fromEntries(extra.map((e) => [e.name, e.name])));
     const set = buildAnswerSet('sheet', 'sheet', [...BANK_TERMS, ...extra], TEST_QUESTIONS);
     document.body.innerHTML = '<div id="app"></div>';
     const mount = document.getElementById('app')!;
@@ -1060,21 +1070,21 @@ describe('end card answer sheet', () => {
   }
   const shownNames = (panel: HTMLElement) => [...panel.querySelectorAll('.sheet-list li')].map((li) => li.firstChild!.textContent);
 
-  it('names the question in the row, links it out from the collapsed row, and links every other answer to Wikipedia in the prompt\'s sense', () => {
+  it('names the question in the row, links it out from the collapsed row, and links every other answer to a web search for its bank query', () => {
     const h = sheetSetup();
     expect(h.mount.querySelector('.bt-row .bt-q')!.textContent).toBe(h.q.prompt);
     const ref = h.mount.querySelector<HTMLAnchorElement>('a.bt-ref')!;
     expect(ref.getAttribute('aria-label')).toContain(h.q.prompt);
     expect(ref.target).toBe('_blank');
     expect(ref.rel).toContain('noopener');
-    expect(new URL(ref.href).hostname).toBe('en.wikipedia.org');
+    expect(new URL(ref.href).hostname).toBe('www.google.com');
     h.toggle.click();
     expect(h.panel.querySelector('.sheet-q')!.textContent).toBe('Other answers');
     expect(h.panel.querySelector('a.sheet-ref')).toBeNull();
     const other = h.panel.querySelector<HTMLAnchorElement>('a.sheet-a')!;
     const url = new URL(other.href);
-    expect(url.hostname).toBe('en.wikipedia.org');
-    expect(url.searchParams.get('search')).toContain(other.textContent!);
+    expect(url.hostname).toBe('www.google.com');
+    expect(url.searchParams.get('q')!.length).toBeGreaterThan(0);
     expect(other.target).toBe('_blank');
     expect(other.rel).toContain('noopener');
   });

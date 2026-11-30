@@ -148,3 +148,29 @@ describe('bank file grammar', () => {
     expect(() => parse('## Works on my machine\n- w\n## Bit Flip\n- b\n- c\n', 'approved')).toThrow(/exactly one Bit Flip/);
   });
 });
+
+describe('search queries (bank/search, scripts/bank/search-names.py)', () => {
+  const files = import.meta.glob('../../bank/search/*.json', { eager: true, import: 'default' }) as Record<string, Record<string, string>>;
+  it('every approved category has a search file whose keys are exactly its answers and whose queries are plain, non-empty, never URLs', async () => {
+    for (const q of BANK_QUESTIONS) {
+      const f = files[`../../bank/search/${q.id}.json`];
+      expect(f, `bank/search/${q.id}.json missing: run python3 -I scripts/bank/search-names.py ${q.id}`).toBeDefined();
+      const names = (await loadBankCategory(q.id)).entries.map((e) => e.name);
+      expect(Object.keys(f!).sort(), `bank/search/${q.id}.json keys differ from the answers: rerun scripts/bank/search-names.py ${q.id}`).toEqual([...names].sort());
+      for (const [name, query] of Object.entries(f!)) {
+        expect(query.trim().length, `${q.id}: '${name}' has an empty query`).toBeGreaterThan(0);
+        expect(query, `${q.id}: '${name}' query is a URL`).not.toMatch(/https?:|www\.|:\/\//i);
+        expect(query.includes('\n'), `${q.id}: '${name}' query spans lines`).toBe(false);
+      }
+    }
+  });
+
+  it('a draft category that has a search file keeps it in step with its answers too', async () => {
+    for (const r of BANK_INDEX.filter((x) => x.status === 'draft')) {
+      const f = files[`../../bank/search/${r.id}.json`];
+      if (!f) continue; // expected: a draft is only searched once it has answers and a generator run
+      const names = new Set((await loadBankCategory(r.id)).entries.map((e) => e.name));
+      for (const name of Object.keys(f)) expect(names.has(name), `bank/search/${r.id}.json: '${name}' is not an answer`).toBe(true);
+    }
+  });
+});

@@ -1,5 +1,6 @@
 import { storageKey } from './keys';
 import { persisted } from './store';
+import { DEFAULT_SEARCH_ENGINE, type SearchEngineId } from './search';
 import { normalizeVolume, type SoundMode, type VolumeLevel } from './audio/sound';
 
 export type MotionPref = 'system' | 'full' | 'reduced';
@@ -14,9 +15,11 @@ export interface Prefs {
   volume: VolumeLevel;
   /** Reduced motion preference (production-accessible). */
   motion: MotionPref;
+  /** Where answer links on the end card search (src/search.ts). An unknown stored value reads as the default. */
+  searchEngine: SearchEngineId;
 }
 
-export const DEFAULT_PREFS: Prefs = { autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system' };
+export const DEFAULT_PREFS: Prefs = { autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: DEFAULT_SEARCH_ENGINE };
 
 export const prefs = persisted<Prefs>(storageKey('prefs'), DEFAULT_PREFS);
 

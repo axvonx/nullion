@@ -13,13 +13,12 @@ import { parseSchedule } from './schedule';
 
 const FILES = import.meta.glob(['../../bank/*/*.md', '!../../bank/reports/*.md'], { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>;
 
-/** Checked reference links per category (scripts/verify-links.py): the end card's answer sheet links to these. */
-const LINK_FILES = import.meta.glob('../../bank/links/*.json', { import: 'default' }) as Record<string, () => Promise<CategoryLinks>>;
-export interface CategoryLinks {
-  prompt: string | null;
-  answers: Record<string, string>;
-}
-const LINKS_BY_ID = new Map<string, CategoryLinks>();
+/**
+ * Search queries per category (bank/search/<id>.json, scripts/bank/search-names.py): canonical answer name -> the web
+ * search the end card's answer sheet opens. Every approved category has a file (bank.test.ts).
+ */
+const SEARCH_FILES = import.meta.glob('../../bank/search/*.json', { import: 'default' }) as Record<string, () => Promise<Record<string, string>>>;
+const SEARCH_BY_ID = new Map<string, Record<string, string>>();
 
 interface FileRef {
   path: string;
@@ -89,14 +88,21 @@ export function bankAcceptsFor(id: string): string | undefined {
 }
 
 /**
- * A loaded category's checked reference link for an answer (or, with no answer, for the prompt's subject).
- * Undefined when none was found: the sheet then falls back to a Wikipedia search. Every approved category has a
- * links file (bank.test.ts), so a missing one at runtime only means a category approved since the last link run.
+ * The search query for a loaded category's answer (canonical name). Only approved categories load (loadBankTerms),
+ * and each has a complete search file (bank.test.ts), so a missing file or entry is a bug: new answer without
+ * `python3 -I scripts/bank/search-names.py <id>`. There is no fallback.
  */
-export function bankLink(id: string, answer?: string): string | undefined {
-  const l = LINKS_BY_ID.get(id);
-  if (!l) return undefined;
-  return (answer === undefined ? l.prompt : l.answers[answer]) ?? undefined;
+export function bankSearchQuery(id: string, answer: string): string {
+  const f = SEARCH_BY_ID.get(id);
+  enforce(f, `bank/search/${id}.json is not loaded (run python3 -I scripts/bank/search-names.py ${id})`);
+  const q = f[answer];
+  enforce(q, `bank/search/${id}.json has no query for '${answer}' (run python3 -I scripts/bank/search-names.py ${id})`);
+  return q;
+}
+
+/** Adds queries for answers that are not in the bank (a test's synthetic fillers); the bank's own come from its file. */
+export function registerSearchQueries(id: string, queries: Record<string, string>): void {
+  SEARCH_BY_ID.set(id, { ...SEARCH_BY_ID.get(id), ...queries });
 }
 
 export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
@@ -108,8 +114,9 @@ export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
   }
   await Promise.all(
     unique.map(async (id) => {
-      const load = LINK_FILES[`../../bank/links/${id}.json`];
-      if (load) LINKS_BY_ID.set(id, await load());
+      const load = SEARCH_FILES[`../../bank/search/${id}.json`];
+      enforce(load, `bank/search/${id}.json missing (run python3 -I scripts/bank/search-names.py ${id})`);
+      SEARCH_BY_ID.set(id, await load());
     }),
   );
   return cats.flatMap(categoryTerms);
