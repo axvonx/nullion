@@ -292,6 +292,8 @@ def sources_of_heading(h: str) -> list[tuple[str, str]]:
     """The player-facing source(s) behind a `## source:` heading. Raises on a heading no table knows."""
     if h in EXACT_HEADINGS:
         return EXACT_HEADINGS[h]
+    if h in TREES:  # the hand-run data-structure mining names a bare tree ("abseil", "kernel")
+        return [TREES[h]]
     if h in FONT_HEADINGS:
         return [FONT_HEADINGS[h]]
     if h.startswith("Wikipedia Category:"):
@@ -394,6 +396,9 @@ def category_lines(p, cid: str) -> list[tuple[str, str]]:
         lines += p.source_lines(d)
     for f in LEGACY_LINES.get(cid, []):
         lines += read_lines(MINED / f)
+    if cid == "data-structure":  # hand-run 2026-11-26 (commit 0dd4da7): 11 source trees mined into mined/ds/*.txt
+        for f in sorted((MINED / "ds").glob("*.txt")):
+            lines += read_lines(f)
     if cid == "bug":  # hand-run: MITRE's CWE list (bug-cwe.json: names + aliases), which the bank lines were filtered from
         cwe = json.loads((MINED / "bug-cwe.json").read_text())
         lines += [("MITRE CWE (weakness names)", n) for e in cwe for n in [e["name"], *e.get("aliases", [])]]
@@ -476,8 +481,29 @@ def attribute(p, cid: str) -> tuple[dict[tuple[str, str], int], int]:
     return counts, len(answers)
 
 
+# Categories whose provenance was never recorded in a file the generator can read (hand-built before the pipeline).
+# Used INSTEAD of attribution, and raising if attribution could handle the category (an override never masks a real one).
+# Each entry cites its evidence.
+OVERRIDES: dict[str, list[tuple[str, str]]] = {
+    # commit d90ba3b "Repair today's 5 placeholder categories: Wikidata (languages, OSes, sorting)": the lists were
+    # hand-written, then extended from Wikidata (scripts/wikidata-merge.py).
+    "sorting-algorithm": [WIKIDATA],
+    "programming-language": [WIKIDATA],
+    # no build record names a source (commits a1f76e5, d7fc934; its mined batches were deleted); 66 of 101 tiered
+    # answers (65%) resolve to an English Wikipedia article in the local index (wikilocal.resolve on name or alias).
+    "filesystem": [WIKIPEDIA],
+    # plan source riscv/riscv-isa-manual (design/source-audit/riscv-extension.md); the extensions are defined by the
+    # RISC-V specifications. The filter kept the names from memory, so no line-level evidence exists.
+    "riscv-extension": [S("RISC-V specifications", "https://riscv.org/specifications/")],
+}
+
+
 def build(p, cid: str) -> dict:
     counts, total = attribute(p, cid)
+    if cid in OVERRIDES:
+        if counts:
+            raise SourceError(f"{cid}: OVERRIDES entry, but attribution now finds {sorted(n for n, _ in counts)}: delete the override")
+        return {"sources": [{"name": n, "url": u} for n, u in OVERRIDES[cid]]}, [(s, total) for s in OVERRIDES[cid]], total
     if not counts:
         raise Unattributed(f"{cid}: none of its {total} tiered answers can be attributed to a source")
     ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0][0]))[:MAX_SOURCES]
