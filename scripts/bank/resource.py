@@ -42,6 +42,7 @@ STEPS = ["baseline", "scope", "memory", "sources", "pipeline", "promote", "names
 PIPELINE_STAGES = ["harvest", "filter", "compare", "escalate", "merge"]
 NAME_STAGES = ["aliases", "links", "search"]
 PRECISION_SAMPLE = 10
+MIN_SOURCE_NAMES = 8  # check_plan's floor for a wiki category or a listing
 CALL_HEAD = re.compile(r"^--- (\S+)(?: via \S+)?(?: text)? call, (\d+)s, exit (\d+)", re.M)
 USAGE = re.compile(r"usage: (\d+) in, (\d+) out")
 
@@ -156,8 +157,14 @@ class Resource:
                 if not (c.get("exists") and c.get("relevant") and c.get("yield", 0) > 0):
                     rejected.append(f"{kind} {ref} {s.get('path', '')}".strip() + f" ({c.get('note') or ('shared ' + str(c.get('shared')))})")
                     continue
+                size = c.get("size", 0)
+                if size < MIN_SOURCE_NAMES or (kind == "wiki" and size > P.MAX_WIKI_ARTICLES):
+                    # The plan's own limits (check_plan): a relevant but tiny listing (4 articles) or an everything-on-
+                    # a-platform category would fail the whole plan, so it is left out here, by name.
+                    rejected.append(f"{kind} {ref} {s.get('path', '')}".strip() + f" ({size} names: outside the plan's limits)")
+                    continue
                 if kind == "wiki":
-                    sid = ref if ref.startswith("Category:") else f"Category:{ref}"
+                    sid = (ref if ref.startswith("Category:") else f"Category:{ref}").replace("_", " ")
                     if sid not in plan.setdefault("wiki", []):
                         plan["wiki"].append(sid)
                 elif kind == "github" and s.get("path"):
@@ -178,6 +185,7 @@ class Resource:
         if scope is None:
             raise ResourceError(f"{self.cid}: no scope spec after the scope step")
         top = sorted(chosen.items(), key=lambda kv: -kv[1]["yield"])[:P.MAX_MAIN_SOURCES]
+        new_scope = None
         if not P.scope_main_sources(scope) and len(top) >= P.MIN_MAIN_SOURCES:
             label = {sid: sid.removeprefix("Category:") if sid.startswith("Category:") else
                      sid.removeprefix("refs/wikipedia-lists/").removesuffix(".links.txt").replace("_", " ") if sid.startswith("refs/") else sid
@@ -188,8 +196,7 @@ class Resource:
             block = "## Main sources\n" + "".join(f"- {label[sid]}: {e['why'] or 'verified listing'} ({e['yield']} names new to the bank)\n"
                                                   for sid, e in top) + "\n"
             at = text.find("\n## ", text.find("\n## ") + 1)  # after the first section (Sub-kinds)
-            scope_f.write_text(text[:at + 1] + block + text[at + 1:] if at > 0 else text + "\n" + block)
-            self.st["main_written"] = list(plan["main"])
+            new_scope = text[:at + 1] + block + text[at + 1:] if at > 0 else text + "\n" + block
         subs = P.scope_subkinds(P.scope_text(self.cid) or "")
         cov = plan.get("covers") if isinstance(plan.get("covers"), dict) else {}
         old = sorted(before)
@@ -197,21 +204,44 @@ class Resource:
             mine = [sid for sid, e in chosen.items() if any(k.lower()[:12] in s.lower() or s.lower()[:12] in k.lower() for s in e["subkinds"])]
             cov[k] = sorted(set(mine) | set(cov.get(k) or [])) or old
         plan["covers"] = {k: cov[k] for k in subs}
-        P.check_plan(plan, self.run)  # loud: a source the harvest can't read fails here, before any filter call
+        try:
+            notes: list[str] = []
+            P.check_plan(plan, self.run, frozenset(before), notes)  # loud: a source the harvest can't read fails here
+        except ValueError as e:
+            raise ResourceError(f"{self.cid}: the extended plan fails its check: {e}") from e
+        if new_scope is not None:  # written only once the plan that maps them passed its check
+            (P.SCOPES / f"{self.cid}.md").write_text(new_scope)
+            self.st["main_written"] = list(plan["main"])
         plan_f.write_text(json.dumps(plan, indent=1, ensure_ascii=False) + "\n")
-        self.st["sources"] = {"added": sorted(set(P.plan_source_ids(plan)) - before),
+        self.st["sources"] = {"added": sorted(set(P.plan_source_ids(plan)) - before), "notes": notes,
                               "yield": {sid: e["yield"] for sid, e in chosen.items()}, "rejected": rejected[:20],
                               "gaps": sum(len(r["missing"]) for r in rec["rows"])}
 
+    def unchanged(self) -> str | None:
+        """Why this re-source adds nothing (then pipeline..precision are no-ops and the bank file is untouched)."""
+        return self.st.get("unchanged")
+
     def pipeline(self) -> None:
+        if not self.st["sources"]["added"]:
+            # The same plan again would only re-find names its filter already judged: no calls, nothing to add.
+            self.st["unchanged"] = "no proposed source verified (the source-gap report lists what was proposed)"
+            return
         if not self.st.get("pipeline_reset"):
             self.run.reset_from("harvest")
             self.run.save()
             self.st["pipeline_reset"] = True
             self.save()
-        P.run_stages(self.run, PIPELINE_STAGES, False, True)
+        try:
+            P.run_stages(self.run, PIPELINE_STAGES, False, True)
+        except P.PipelineError as e:
+            if "the plan's sources are too thin" not in str(e):
+                raise
+            self.st["unchanged"] = f"harvest too thin to filter ({e})"
 
     def promote(self) -> None:
+        if self.unchanged():
+            self.st["added"] = []
+            return
         r = subprocess.run([sys.executable, "-I", str(HERE / "promote-inbox.py"), self.cid, "--kept-only"],
                            cwd=REPO, capture_output=True, text=True)
         with self.run.log("promote").open("a") as f:
@@ -223,6 +253,8 @@ class Resource:
         self.st["added"] = [n for n in tier_names(self.run.bank) if n not in before]
 
     def names(self) -> None:
+        if self.unchanged():
+            return
         for s in NAME_STAGES:
             self.run.state["stages"].pop(s, None)
         P.run_stages(self.run, NAME_STAGES, False, True)
@@ -241,7 +273,7 @@ class Resource:
     def precision(self) -> None:
         added = self.st.get("added", [])
         if not added:
-            self.st["precision"] = "nothing added"
+            self.st["precision"] = "nothing added" + (f": {self.unchanged()}" if self.unchanged() else "")
             return
         names_f = self.run.dir / "resource-added.json"
         P.write_json(names_f, added)
@@ -284,7 +316,8 @@ class Resource:
                  f"- Precision on added answers: " + (f"{pr['members']}/{pr['of']} members" + (f"; tier questionable: {', '.join(pr['tier_off'])}" if pr["tier_off"] else "")
                                                       if isinstance(pr, dict) else pr) + ".",
                  f"- Sources added to the plan: {', '.join(st['sources']['added']) or 'none'}"
-                 + (f"; scope Main sources written: {', '.join(st['main_written'])}" if st.get("main_written") else "") + ".",
+                 + (f"; scope Main sources written: {', '.join(st['main_written'])}" if st.get("main_written") else "") + "."
+                 + "".join(f" Note: {n}." for n in st["sources"].get("notes", [])),
                  f"- Cost: {calls} calls, {tin:,} tokens in, {tout:,} out; {wall:.0f} s wall "
                  f"({', '.join(f'{k} {v:.0f}s' for k, v in st['times'].items() if v >= 1)}).", ""]
         if isinstance(pr, dict) and pr["flagged"]:

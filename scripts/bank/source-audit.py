@@ -113,7 +113,7 @@ def check_source(s: dict, keys: set[str], missing: list[str], tier: set[str] | N
     note = ""
     try:
         if kind == "wiki":
-            title = ref if ref.startswith("Category:") else f"Category:{ref}"
+            title = (ref if ref.startswith("Category:") else f"Category:{ref}").replace("_", " ")  # the index uses spaces
             if wikilocal.article_count(title) == 0 and not wikilocal.members(title)[1]:
                 return {"exists": False, "note": "no such category in the local index"}
             names = wikilocal.members(title)[0]

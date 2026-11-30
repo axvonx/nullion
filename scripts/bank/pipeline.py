@@ -358,7 +358,10 @@ entry NAMES are the kinds themselves (one directory or file per compiler, per DN
 canonical project or registry repo. Several listings are fine. Mixed plans (listings + head-noun mining) are fine."""
 
 
-def check_plan(plan, run: Run) -> None:
+def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[str] | None = None) -> None:
+    """Raise ValueError on a plan the harvest can't use. `kept`: source ids a re-source carries over from the plan it
+    extends; one that shrank upstream below the 8-name floor (openjdk's gc dir, 7) still counts while it resolves,
+    noted in `notes` instead of failing (the floor screens new sources)."""
     keys = {"sparse", "heads", "trees", "listings", "extract", "wiki", "repology", "packages", "main", "covers", "context", "reference"}
     if not isinstance(plan, dict) or not set(plan) <= keys:
         raise ValueError(f"plan must be an object with only the keys {sorted(keys)}")
@@ -417,8 +420,10 @@ def check_plan(plan, run: Run) -> None:
         # Exactly what harvest will list (articles here and in direct subcategories, no redirects or lists), from
         # the local index: the raw category count includes redirects, and let "ICL workstations" (4) pass as 8+.
         n = len(wikilocal.members(cat)[0])
-        if n < 8:
+        if n < 8 and not (cat in kept and n > 0):
             raise ValueError(f"wiki category {cat!r} has {n} articles (needs 8; check the exact title on Wikipedia)")
+        if n < 8 and notes is not None:
+            notes.append(f"kept plan source {cat} has {n} articles now (below the floor of 8 for a new source)")
         if n > MAX_WIKI_ARTICLES:
             raise ValueError(f"wiki category {cat!r} has {n} articles: too broad (at most {MAX_WIKI_ARTICLES}; "
                              "\"Windows software\" lists every program for Windows): pick a narrower one")
@@ -443,8 +448,11 @@ def check_plan(plan, run: Run) -> None:
             names = harvest.listing(l)
         except RuntimeError as e:
             raise ValueError(f"listing {l} does not resolve on GitHub: {e}") from e
-        if len(names) < 8:
+        lid = f"{l['repo']}/{l['path']}"
+        if len(names) < 8 and not (lid in kept and names):
             raise ValueError(f"listing {l} has only {len(names)} entries: not a useful source")
+        if len(names) < 8 and notes is not None:
+            notes.append(f"kept plan source {lid} lists {len(names)} entries now (below the floor of 8 for a new source)")
 
 
 # Wikipedia's own bookkeeping categories (found by the category search, never a kind of anything).
