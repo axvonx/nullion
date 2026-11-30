@@ -1,0 +1,125 @@
+{
+ "software-license": [
+  {
+   "name": "HPND-sell-variant-MIT-disclaimer-rev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone license"
+  },
+  {
+   "name": "HPND-sell-variant-critical-systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone license"
+  },
+  {
+   "name": "MIT-Click",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "MIT-Festival",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "MIT-Khronos-old",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "MIT-STK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "MIT-Wu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "MIT-advertising",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "MIT-enna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "MIT-feh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "MIT-kdevelop-ideal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "MIT-testregex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone MIT variant"
+  },
+  {
+   "name": "Ruby-pty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SPDX identifier, standalone license"
+  },
+  {
+   "name": "Intel Open Source License",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Established published license, not SPDX"
+  },
+  {
+   "name": "GPL-2.0",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "SPDX identifier; or-later alias dropped"
+  },
+  {
+   "name": "GPL-3.0",
+   "aliases": [],
+   "judge": "npe",
+   "why": "SPDX identifier; or-later alias dropped"
+  },
+  {
+   "name": "LGPL-2.1",
+   "aliases": [],
+   "judge": "npe",
+   "why": "SPDX identifier; or-later alias dropped"
+  },
+  {
+   "name": "LGPL-3.0",
+   "aliases": [],
+   "judge": "leak",
+   "why": "SPDX identifier; or-later alias dropped"
+  },
+  {
+   "name": "BSD-Source-Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Evidence names BSD-Source-Code-no-disclaimer"
+  },
+  {
+   "name": "Sleepycat",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Established license named in registry"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+[
+ {
+  "name": "preemptoff",
+  "a": {
+   "name": "preemptoff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "preemptirqsoff",
+  "a": {
+   "name": "preemptirqsoff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wakeup_rt",
+  "a": {
+   "name": "wakeup_rt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "trace_example",
+  "a": {
+   "name": "trace_example",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tcpcong",
+  "a": {
+   "name": "tcpcong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcpcong_example (iovisor/bcc/tools (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sslsniff",
+  "a": {
+   "name": "sslsniff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sslsniff_example (iovisor/bcc/tools (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pidpersec",
+  "a": {
+   "name": "pidpersec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pidpersec_example (iovisor/bcc/tools (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "criticalstat",
+  "a": {
+   "name": "criticalstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "criticalstat_example (iovisor/bcc/tools (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cpudist",
+  "a": {
+   "name": "cpudist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cpudist_example (iovisor/bcc/tools (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "perf",
+  "a": null,
+  "b": {
+   "name": "perf",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "perf-archive (torvalds/linux/tools/perf (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "perf kmem",
+  "a": null,
+  "b": {
+   "name": "perf kmem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "perf timechart",
+  "a": null,
+  "b": {
+   "name": "perf timechart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "perf ftrace",
+  "a": null,
+  "b": {
+   "name": "perf ftrace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "perf kwork",
+  "a": null,
+  "b": {
+   "name": "perf kwork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bpftrace",
+  "a": null,
+  "b": {
+   "name": "bpftrace",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BCC",
+  "a": null,
+  "b": {
+   "name": "BCC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hisi-ptt",
+  "a": null,
+  "b": {
+   "name": "hisi-ptt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hisi-ptt (torvalds/linux/Documentation/trace (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vfsstat",
+  "a": null,
+  "b": {
+   "name": "vfsstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vfsstat_example (iovisor/bcc/tools (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -110,6 +110,7 @@
  "tkinter.messagebox": "Python tkinter.messagebox module",
  "tokenize": "Python tokenize module",
  "concurrent": "Python concurrent package",
+ "cProfile": "Python cProfile module deterministic profiler",
  "numbers": "Python numbers module",
  "__main__": "Python __main__ module",
  "_thread": "Python _thread low-level threading module",
@@ -265,5 +266,8 @@
  "bdb": "Python bdb debugger framework module",
  "nis": "Python nis Sun NIS YP module",
  "dbm": "Python dbm interface module",
+ "opcode": "Python opcode module bytecode instructions",
+ "posixpath": "Python posixpath module POSIX path manipulation",
+ "ntpath": "Python ntpath module Windows path manipulation",
  "tabnanny": "Python tabnanny indentation checker module"
 }

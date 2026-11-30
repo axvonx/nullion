@@ -12,6 +12,13 @@ A Linux tracing tool is a named program, kernel facility or tracer whose documen
 - trace viewers and formats people name: KernelShark, Trace Compass, Perfetto UI, CTF (Common Trace Format)
 - hardware tracing exposed on Linux: Intel PT, CoreSight, Intel Trace Hub
 
+## Main sources
+- iovisor/bcc/tools: bcc tool scripts (138 names new to the bank)
+- torvalds/linux/kernel/trace: kernel probe and event code (59 names new to the bank)
+- torvalds/linux/tools/perf: perf source tree lives here (42 names new to the bank)
+- torvalds/linux/Documentation/trace: ftrace tracer documentation (21 names new to the bank)
+- bpftrace/bpftrace/tools: bpftrace tool scripts (1 names new to the bank)
+
 ## In
 - Any named tool, tracer or facility above, current or historical (DTrace for Linux, OProfile's tracing mode).
 - Each ftrace tracer is its own answer under its `current_tracer` name (mmiotrace, function_graph).

@@ -1,108 +1,12 @@
 [
  {
-  "name": "kprobes",
-  "aliases": [
-   "kprobetrace"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "tpoint",
+  "name": "cthreads",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "rdmaucma",
+  "name": "hisi-ptt",
   "aliases": [],
   "tier": "Heisenbug"
- },
- {
-  "name": "ext4dist",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "btrfsdist",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "fileslower",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "tcpcong",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "strace",
-  "aliases": [],
-  "tier": "Off-by-one"
- },
- {
-  "name": "tclobjnew",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "dcstat",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "bindsnoop",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "rubycalls",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "solisten",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "pidpersec",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "biolatpcts",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "kprobe",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "uprobes",
-  "aliases": [
-   "uprobetracer"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "BCC",
-  "aliases": [
-   "BPF Compiler Collection"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "tclflow",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "trace-cmd",
-  "aliases": [],
-  "tier": "Null pointer exception"
  }
 ]

@@ -1,0 +1,14 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py unix-command /Users/axvon/nullion/scripts/bank/mined/unix-command/final.json /Users/axvon/nullion/scripts/bank/mined/unix-command/agreed /Users/axvon/nullion/scripts/bank/mined/unix-command/resolved  [0s, exit 0]
+unix-command: 0 new candidates -> /Users/axvon/nullion/scripts/bank/mined/unix-command/final.json; 0 aliases added to bank/os-systems/unix-command.md
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  10:30:13
+   Duration  229ms (transform 54%, tests 28%, import 17%, worker 1%)
+
+

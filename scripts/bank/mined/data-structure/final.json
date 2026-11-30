@@ -1,0 +1,3740 @@
+{
+ "data-structure": [
+  {
+   "name": "Association list",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Dancing links",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Non-blocking linked list",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Self-organizing list",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Concurrent hash table",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Count sketch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Counting Bloom filter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ctrie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hopscotch hashing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Linear hashing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MinHash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimHash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2–3 heap",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AA tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ball tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Beap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Expression tree",
+   "aliases": [
+    "Binary expression tree"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Binary space partitioning",
+   "aliases": [
+    "BSP tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cardinal tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cover tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compressed cover tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Double-ended priority queue",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Enfilade (Xanadu)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exponential tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Finger search tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Generalized suffix tree",
+   "aliases": [
+    "Generalised suffix tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hilbert R-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iacono's working set structure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K-D heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kinetic heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Left-leaning red–black tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Leftist tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K-ary tree",
+   "aliases": [
+    "M-ary tree"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Metric tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Min/max kd-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ordinal tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PH-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PQ tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palindrome tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parent pointer tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parse tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Priority R-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Priority search tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Queap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R*-tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "R+ tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Random binary tree",
+   "aliases": [
+    "Randomized binary search tree"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Range tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Relaxed k-d tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rose tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPQR tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Search tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Self-balancing binary search tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Simplex tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skew binomial heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stern–Brocot tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strict Fibonacci heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tango tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ternary heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UB-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WAVL tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weak heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weight-balanced tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-fast trie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Y-fast trie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zip tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Winged edge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Doubly connected edge list",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quad-edge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Algebraic decision diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Binary decision diagram",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Binary moment diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zero-suppressed decision diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sentential decision diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deterministic acyclic finite state automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E-graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Edge list",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GADDAG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Graph-structured stack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Incidence matrix",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Propositional directed acyclic graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scene graph",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Skip graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Term graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Approximate membership query filter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "B*-tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bitboard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bx-tree Moving Object Index",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dancing tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dope vector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FM-index",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hashed array tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iliffe vector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compressed suffix array",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sparse matrix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Multimap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pagoda",
+   "aliases": [
+    "Pagoda (data structure)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parallel array",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Prefix hash tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sorted array",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Spaghetti stack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Difference list",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Linked data structure",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Coalesced hashing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dynamic perfect hashing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extendible hashing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AF-heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adaptive k-d tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Addressable heap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "B-heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bounding interval hierarchy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bounding volume hierarchy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HAT-trie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hash trie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Implicit k-d tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K-D-B-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kinetic hanger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Kinetic heater",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Left-child right-sibling binary tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Linear octree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mergeable heap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Optimal binary search tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ternary search tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ternary tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Threaded binary tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vantage-point tree",
+   "aliases": [
+    "VP-tree"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multiset",
+   "aliases": [
+    "Multiset (abstract data type)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Variable-length array",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "And-inverter graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hash calendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Spiral hashing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anatree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Conc-tree list",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Doubly logarithmic tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Program structure tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shadow heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Combinatorial map",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multigraph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "(a,b)-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Hypergraph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Retrieval Data Structure",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {
+   "B-epsilon tree": [
+    "Fractal tree index"
+   ]
+  },
+  "joined": [
+   "Random binary tree ← Randomized binary search tree"
+  ],
+  "decisions": [
+   {
+    "a": "array",
+    "b": "Dope vector",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "array",
+    "b": "Hashed array tree",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "array",
+    "b": "Iliffe vector",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "array",
+    "b": "Compressed suffix array",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "array",
+    "b": "Parallel array",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "array",
+    "b": "Sorted array",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "array",
+    "b": "Variable-length array",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "Association list",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "Non-blocking linked list",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "Self-organizing list",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "Doubly connected edge list",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "Edge list",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "Difference list",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "Multiset",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "Conc-tree list",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "hash table",
+    "b": "Concurrent hash table",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "hash table",
+    "b": "Combinatorial map",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "set",
+    "b": "Iacono's working set structure",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "set",
+    "b": "Multiset",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "AA tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Ball tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Expression tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Binary space partitioning",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Cardinal tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Cover tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Compressed cover tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Exponential tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Finger search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Fractal tree index",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Generalized suffix tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Hilbert R-tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Left-leaning red–black tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Leftist tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "M-tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "K-ary tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Metric tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Min/max kd-tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Ordinal tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "PH-tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "PQ tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Palindrome tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Parent pointer tree",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Parse tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Priority R-tree",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Priority search tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "R*-tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "R+ tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Random binary tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Randomized binary search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Range tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Relaxed k-d tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Rose tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "SPQR tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Search tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Self-balancing binary search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Simplex tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Stern–Brocot tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "T-tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Tango tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "UB-tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "WAVL tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Weight-balanced tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "X-tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Zip tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "B*-tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Bx-tree Moving Object Index",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Dancing tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Hashed array tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Pagoda",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Prefix hash tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Linked data structure",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Adaptive k-d tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Implicit k-d tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "K-D-B-tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Left-child right-sibling binary tree",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Optimal binary search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Ternary search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Ternary tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Threaded binary tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Vantage-point tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Multiset",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Conc-tree list",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Doubly logarithmic tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Program structure tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "(a,b)-tree",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Game tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree",
+    "b": "Retrieval Data Structure",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "stack",
+    "b": "Graph-structured stack",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "stack",
+    "b": "Spaghetti stack",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "queue",
+    "b": "Double-ended priority queue",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "graph",
+    "b": "E-graph",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "graph",
+    "b": "Graph-structured stack",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "graph",
+    "b": "Propositional directed acyclic graph",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "graph",
+    "b": "Scene graph",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "graph",
+    "b": "Skip graph",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "graph",
+    "b": "Term graph",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "graph",
+    "b": "Multiset",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "graph",
+    "b": "And-inverter graph",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bloom filter",
+    "b": "Counting Bloom filter",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "linked list",
+    "b": "Non-blocking linked list",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Ball tree",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Expression tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Binary space partitioning",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "K-ary tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Random binary tree",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Randomized binary search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Self-balancing binary search tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "B*-tree",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Left-child right-sibling binary tree",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Optimal binary search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Ternary tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "Threaded binary tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary tree",
+    "b": "(a,b)-tree",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "2–3 heap",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "K-D heap",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Kinetic heap",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Skew binomial heap",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Strict Fibonacci heap",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Ternary heap",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Weak heap",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Pagoda",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Linked data structure",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "AF-heap",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Addressable heap",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "B-heap",
+    "score": 1.48,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Mergeable heap",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Shadow heap",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heap",
+    "b": "Retrieval Data Structure",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "priority queue",
+    "b": "Double-ended priority queue",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "priority queue",
+    "b": "PQ tree",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "priority queue",
+    "b": "Priority R-tree",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trie",
+    "b": "X-fast trie",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "trie",
+    "b": "Y-fast trie",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "trie",
+    "b": "X-tree",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trie",
+    "b": "Prefix hash tree",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "trie",
+    "b": "HAT-trie",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "trie",
+    "b": "Hash trie",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "Ball tree",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "Binary space partitioning",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "Fractal tree index",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "M-tree",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "R*-tree",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "R+ tree",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "T-tree",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "UB-tree",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "X-tree",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "B*-tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "K-D-B-tree",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-tree",
+    "b": "(a,b)-tree",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "Ball tree",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "Binary space partitioning",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "M-tree",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "R*-tree",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "R+ tree",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "T-tree",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "UB-tree",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "X-tree",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "B*-tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "K-D-B-tree",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B+ tree",
+    "b": "(a,b)-tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Merkle tree",
+    "b": "Prefix hash tree",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Merkle tree",
+    "b": "Hash trie",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "max-heap",
+    "b": "AF-heap",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "abstract syntax tree",
+    "b": "X-tree",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "directed acyclic graph",
+    "b": "Propositional directed acyclic graph",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Matrix",
+    "b": "Incidence matrix",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Matrix",
+    "b": "Sparse matrix",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "deque",
+    "b": "Double-ended priority queue",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Expression tree",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Finger search tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Priority search tree",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Random binary tree",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Randomized binary search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Search tree",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Self-balancing binary search tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Optimal binary search tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Ternary search tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary search tree",
+    "b": "Threaded binary tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "Binary space partitioning",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "Left-leaning red–black tree",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "R*-tree",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "R+ tree",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "UB-tree",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "B*-tree",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "K-D-B-tree",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "red-black tree",
+    "b": "(a,b)-tree",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AVL tree",
+    "b": "AA tree",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AVL tree",
+    "b": "Ball tree",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AVL tree",
+    "b": "WAVL tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AVL tree",
+    "b": "Vantage-point tree",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AVL tree",
+    "b": "(a,b)-tree",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "segment tree",
+    "b": "Parse tree",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "segment tree",
+    "b": "Rose tree",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "segment tree",
+    "b": "T-tree",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "radix tree",
+    "b": "X-tree",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "radix tree",
+    "b": "Prefix hash tree",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "suffix tree",
+    "b": "Generalized suffix tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "suffix tree",
+    "b": "X-tree",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "suffix array",
+    "b": "Compressed suffix array",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "splay tree",
+    "b": "Binary space partitioning",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-d tree",
+    "b": "K-D heap",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-d tree",
+    "b": "K-ary tree",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "k-d tree",
+    "b": "Min/max kd-tree",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "k-d tree",
+    "b": "Relaxed k-d tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "k-d tree",
+    "b": "Adaptive k-d tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "k-d tree",
+    "b": "Implicit k-d tree",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "k-d tree",
+    "b": "K-D-B-tree",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "quadtree",
+    "b": "Quad-edge",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "octree",
+    "b": "Linear octree",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "Cover tree",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "Compressed cover tree",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "Fractal tree index",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "Hilbert R-tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "M-tree",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "K-ary tree",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "Parent pointer tree",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "Priority R-tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "R*-tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "R+ tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "Rose tree",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "SPQR tree",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "T-tree",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "X-tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R-tree",
+    "b": "B*-tree",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LSM tree",
+    "b": "M-tree",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cuckoo hash table",
+    "b": "Concurrent hash table",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "count-min sketch",
+    "b": "Count sketch",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DAWG",
+    "b": "Propositional directed acyclic graph",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "free list",
+    "b": "Edge list",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dominator tree",
+    "b": "R*-tree",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dominator tree",
+    "b": "R+ tree",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dominator tree",
+    "b": "Random binary tree",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fenwick tree",
+    "b": "Expression tree",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fenwick tree",
+    "b": "Random binary tree",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fenwick tree",
+    "b": "Threaded binary tree",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rope",
+    "b": "Pagoda",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rope",
+    "b": "Linked data structure",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rope",
+    "b": "Retrieval Data Structure",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fibonacci heap",
+    "b": "Strict Fibonacci heap",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binomial heap",
+    "b": "Skew binomial heap",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "d-ary heap",
+    "b": "K-D heap",
+    "score": 1.33,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "hash array mapped trie",
+    "b": "Hash trie",
+    "score": 1.72,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "zipper",
+    "b": "Pagoda",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "zipper",
+    "b": "Linked data structure",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "zipper",
+    "b": "Retrieval Data Structure",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "finger tree",
+    "b": "Finger search tree",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "finger tree",
+    "b": "R*-tree",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "finger tree",
+    "b": "R+ tree",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2-3 tree",
+    "b": "2–3 heap",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "Ball tree",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "Expression tree",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "Binary space partitioning",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "Fractal tree index",
+    "score": 1.88,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "M-tree",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "R*-tree",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "R+ tree",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "T-tree",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "UB-tree",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "X-tree",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "B*-tree",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "K-D-B-tree",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B-epsilon tree",
+    "b": "(a,b)-tree",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "top tree",
+    "b": "PH-tree",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "top tree",
+    "b": "PQ tree",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "top tree",
+    "b": "T-tree",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "top tree",
+    "b": "Tango tree",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "top tree",
+    "b": "Vantage-point tree",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized search tree",
+    "b": "Finger search tree",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized search tree",
+    "b": "Generalized suffix tree",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized search tree",
+    "b": "Priority search tree",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized search tree",
+    "b": "Search tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "generalized search tree",
+    "b": "Ternary search tree",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rax",
+    "b": "AA tree",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rax",
+    "b": "R*-tree",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rax",
+    "b": "R+ tree",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rax",
+    "b": "Range tree",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rax",
+    "b": "X-tree",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rax",
+    "b": "(a,b)-tree",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "skew heap",
+    "b": "Skew binomial heap",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CHAMP",
+    "b": "X-tree",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CHAMP",
+    "b": "Prefix hash tree",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RRB vector",
+    "b": "R*-tree",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RRB vector",
+    "b": "R+ tree",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RRB vector",
+    "b": "UB-tree",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RRB vector",
+    "b": "B*-tree",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RRB vector",
+    "b": "(a,b)-tree",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "van Emde Boas tree",
+    "b": "Cover tree",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "van Emde Boas tree",
+    "b": "UB-tree",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "van Emde Boas tree",
+    "b": "B*-tree",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "van Emde Boas tree",
+    "b": "Vantage-point tree",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "van Emde Boas tree",
+    "b": "(a,b)-tree",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "maple tree",
+    "b": "Simplex tree",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "scapegoat tree",
+    "b": "T-tree",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "adaptive radix tree",
+    "b": "Binary space partitioning",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "adaptive radix tree",
+    "b": "X-tree",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "adaptive radix tree",
+    "b": "Adaptive k-d tree",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bw-tree",
+    "b": "Binary space partitioning",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bw-tree",
+    "b": "UB-tree",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bw-tree",
+    "b": "B*-tree",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bw-tree",
+    "b": "K-D-B-tree",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bw-tree",
+    "b": "(a,b)-tree",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "wavelet tree",
+    "b": "T-tree",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "wavelet tree",
+    "b": "WAVL tree",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BK-tree",
+    "b": "Binary space partitioning",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BK-tree",
+    "b": "UB-tree",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BK-tree",
+    "b": "B*-tree",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BK-tree",
+    "b": "K-D-B-tree",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BK-tree",
+    "b": "(a,b)-tree",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "link-cut tree",
+    "b": "T-tree",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Euler tour tree",
+    "b": "R*-tree",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Euler tour tree",
+    "b": "R+ tree",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generic radix tree",
+    "b": "X-tree",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SLIST",
+    "b": "Non-blocking linked list",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "F14 hash table",
+    "b": "Concurrent hash table",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AA tree",
+    "b": "(a,b)-tree",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ball tree",
+    "b": "WAVL tree",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ball tree",
+    "b": "B*-tree",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Expression tree",
+    "b": "Random binary tree",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Expression tree",
+    "b": "Threaded binary tree",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binary space partitioning",
+    "b": "PH-tree",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binary space partitioning",
+    "b": "PQ tree",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binary space partitioning",
+    "b": "SPQR tree",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binary space partitioning",
+    "b": "UB-tree",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binary space partitioning",
+    "b": "B*-tree",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binary space partitioning",
+    "b": "Vantage-point tree",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binary space partitioning",
+    "b": "(a,b)-tree",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cardinal tree",
+    "b": "Ordinal tree",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Cover tree",
+    "b": "Compressed cover tree",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Cover tree",
+    "b": "R*-tree",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cover tree",
+    "b": "R+ tree",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Compressed cover tree",
+    "b": "R*-tree",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Compressed cover tree",
+    "b": "R+ tree",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Finger search tree",
+    "b": "Priority search tree",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Finger search tree",
+    "b": "Search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Finger search tree",
+    "b": "Ternary search tree",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Generalized suffix tree",
+    "b": "X-tree",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hilbert R-tree",
+    "b": "Priority R-tree",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hilbert R-tree",
+    "b": "R*-tree",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hilbert R-tree",
+    "b": "R+ tree",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetic heap",
+    "b": "Kinetic hanger",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetic heap",
+    "b": "Kinetic heater",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leftist tree",
+    "b": "T-tree",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-tree",
+    "b": "K-ary tree",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-tree",
+    "b": "R*-tree",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-tree",
+    "b": "R+ tree",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-tree",
+    "b": "T-tree",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-tree",
+    "b": "X-tree",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-tree",
+    "b": "B*-tree",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-tree",
+    "b": "Game tree",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K-ary tree",
+    "b": "R*-tree",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K-ary tree",
+    "b": "R+ tree",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PH-tree",
+    "b": "PQ tree",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PH-tree",
+    "b": "Zip tree",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PH-tree",
+    "b": "Vantage-point tree",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PQ tree",
+    "b": "SPQR tree",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PQ tree",
+    "b": "Zip tree",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PQ tree",
+    "b": "Vantage-point tree",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parent pointer tree",
+    "b": "R*-tree",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parent pointer tree",
+    "b": "R+ tree",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parse tree",
+    "b": "Rose tree",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Priority R-tree",
+    "b": "Priority search tree",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Priority R-tree",
+    "b": "R*-tree",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Priority R-tree",
+    "b": "R+ tree",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Priority search tree",
+    "b": "Search tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Priority search tree",
+    "b": "Ternary search tree",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R*-tree",
+    "b": "R+ tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R*-tree",
+    "b": "Rose tree",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R*-tree",
+    "b": "SPQR tree",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R*-tree",
+    "b": "T-tree",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R*-tree",
+    "b": "X-tree",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R*-tree",
+    "b": "B*-tree",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R+ tree",
+    "b": "Rose tree",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R+ tree",
+    "b": "SPQR tree",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R+ tree",
+    "b": "T-tree",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "R+ tree",
+    "b": "X-tree",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "R+ tree",
+    "b": "B*-tree",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Random binary tree",
+    "b": "Randomized binary search tree",
+    "score": 1.3,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Random binary tree",
+    "b": "Threaded binary tree",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Randomized binary search tree",
+    "b": "Search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Randomized binary search tree",
+    "b": "Self-balancing binary search tree",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Randomized binary search tree",
+    "b": "Optimal binary search tree",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Range tree",
+    "b": "Tango tree",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Relaxed k-d tree",
+    "b": "Adaptive k-d tree",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Relaxed k-d tree",
+    "b": "Implicit k-d tree",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Relaxed k-d tree",
+    "b": "K-D-B-tree",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Search tree",
+    "b": "Self-balancing binary search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Search tree",
+    "b": "Optimal binary search tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Search tree",
+    "b": "Ternary search tree",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Self-balancing binary search tree",
+    "b": "Optimal binary search tree",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Simplex tree",
+    "b": "X-tree",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stern–Brocot tree",
+    "b": "T-tree",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "T-tree",
+    "b": "X-tree",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "T-tree",
+    "b": "B*-tree",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "T-tree",
+    "b": "Vantage-point tree",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UB-tree",
+    "b": "B*-tree",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UB-tree",
+    "b": "K-D-B-tree",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UB-tree",
+    "b": "(a,b)-tree",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X-fast trie",
+    "b": "Y-fast trie",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "X-fast trie",
+    "b": "HAT-trie",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Y-fast trie",
+    "b": "HAT-trie",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X-tree",
+    "b": "B*-tree",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X-tree",
+    "b": "Bx-tree Moving Object Index",
+    "score": 1.33,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Zip tree",
+    "b": "Vantage-point tree",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doubly connected edge list",
+    "b": "Edge list",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Algebraic decision diagram",
+    "b": "Binary decision diagram",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Algebraic decision diagram",
+    "b": "Sentential decision diagram",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Binary decision diagram",
+    "b": "Binary moment diagram",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Binary decision diagram",
+    "b": "Sentential decision diagram",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "E-graph",
+    "b": "Scene graph",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E-graph",
+    "b": "Term graph",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "B*-tree",
+    "b": "K-D-B-tree",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B*-tree",
+    "b": "(a,b)-tree",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Multimap",
+    "b": "Multigraph",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pagoda",
+    "b": "Linked data structure",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pagoda",
+    "b": "Retrieval Data Structure",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Linked data structure",
+    "b": "Retrieval Data Structure",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adaptive k-d tree",
+    "b": "Implicit k-d tree",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Adaptive k-d tree",
+    "b": "K-D-B-tree",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bounding interval hierarchy",
+    "b": "Bounding volume hierarchy",
+    "score": 1.76,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HAT-trie",
+    "b": "Hash trie",
+    "score": 1.56,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Implicit k-d tree",
+    "b": "K-D-B-tree",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K-D-B-tree",
+    "b": "(a,b)-tree",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinetic hanger",
+    "b": "Kinetic heater",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Optimal binary search tree",
+    "b": "Ternary search tree",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ternary search tree",
+    "b": "Ternary tree",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ }
+}

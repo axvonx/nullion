@@ -9,7 +9,8 @@ Steps (resumable: runs/<id>/resource.json records each one; a rerun continues wh
   memory     one Haiku call (runs/<id>/memory.json): per sub-kind, answers players type and sources that list them.
              It feeds the source check, the recall probe and the source-gap report (the full pipeline asks again)
   sources    verify the proposed sources by script (they exist, and share >= 3 answers and >= 5% of their names with
-             the tiers: source-audit.check_source), add the verified ones to the plan and its covers; 3+ verified and
+             the tiers: source-audit.check_source), add the verified ones to the plan and its covers (a sub-kind no source
+             covers is a gap in the report and the summary line, not a failure); 3+ verified and
              no "## Main sources" yet -> write that section
   pipeline   pipeline.py stages harvest, filter, compare, escalate, merge (new names only reach the filter)
   promote    promote-inbox.py --kept-only: Inbox lines the filter kept and a source names, into their suggested tiers
@@ -196,7 +197,7 @@ class Resource:
                 e["subkinds"].add(row["name"])
         if not chosen:  # nothing to extend the plan with: pipeline.. end unchanged, and the plan is left as it was
             self.st["sources"] = {"added": [], "notes": [], "yield": {}, "rejected": rejected[:20],
-                                  "gaps": sum(len(r["missing"]) for r in rec["rows"])}
+                                  "gaps": sum(len(r["missing"]) for r in rec["rows"]), "subkind_gaps": gaps}
             return
         scope = P.scope_text(self.cid)
         if scope is None:
@@ -220,10 +221,11 @@ class Resource:
         for k in subs:
             mine = [sid for sid, e in chosen.items() if any(k.lower()[:12] in s.lower() or s.lower()[:12] in k.lower() for s in e["subkinds"])]
             cov[k] = sorted(set(mine) | set(cov.get(k) or [])) or old
-        plan["covers"] = {k: cov[k] for k in subs}
+        plan["covers"] = {k: cov[k] for k in subs if cov[k]}  # an uncovered sub-kind is a reported gap, not an empty list
+        gaps: list[str] = []
         try:
             notes: list[str] = []
-            P.check_plan(plan, self.run, frozenset(before), notes)  # loud: a source the harvest can't read fails here
+            P.check_plan(plan, self.run, frozenset(before), notes, gaps)  # loud: a source the harvest can't read fails here
         except ValueError as e:
             raise ResourceError(f"{self.cid}: the extended plan fails its check: {e}") from e
         if new_scope is not None:  # written only once the plan that maps them passed its check
@@ -232,7 +234,7 @@ class Resource:
         plan_f.write_text(json.dumps(plan, indent=1, ensure_ascii=False) + "\n")
         self.st["sources"] = {"added": sorted(set(P.plan_source_ids(plan)) - before), "notes": notes,
                               "yield": {sid: e["yield"] for sid, e in chosen.items()}, "rejected": rejected[:20],
-                              "gaps": sum(len(r["missing"]) for r in rec["rows"])}
+                              "gaps": sum(len(r["missing"]) for r in rec["rows"]), "subkind_gaps": gaps}
 
     def unchanged(self) -> str | None:
         """Why this re-source adds nothing (then pipeline..precision are no-ops and the bank file is untouched)."""
@@ -335,6 +337,9 @@ class Resource:
                  f"- Sources added to the plan: {', '.join(st['sources']['added']) or 'none'}"
                  + (f"; scope Main sources written: {', '.join(st['main_written'])}" if st.get("main_written") else "") + "."
                  + "".join(f" Note: {n}." for n in st["sources"].get("notes", [])),
+                 *([f"- **Sub-kinds with no source** (nothing harvested for them; name a listing for each, or edit "
+                    f"scripts/bank/scopes/{self.cid}.md if the sub-kind is wrong): {', '.join(st['sources']['subkind_gaps'])}."]
+                   if st["sources"].get("subkind_gaps") else []),
                  f"- Cost: {calls} calls, {tin:,} tokens in, {tout:,} out; {wall:.0f} s wall "
                  f"({', '.join(f'{k} {v:.0f}s' for k, v in st['times'].items() if v >= 1)}).", ""]
         if isinstance(pr, dict) and pr["flagged"]:
@@ -350,7 +355,8 @@ class Resource:
         rp.write_text(text + "\n\n" + "\n".join(lines))
         prec = f"{pr['members']}/{pr['of']}" if isinstance(pr, dict) else pr
         st["summary"] = (f"{len(st['before'])} -> {len(st['before']) + len(added)} answers; recall {rb['hit']}->{ra['hit']}/{ra['of']}; "
-                         f"precision {prec}; {calls} calls, {tin // 1000}k in / {tout // 1000}k out; {wall:.0f}s")
+                         f"precision {prec}; {calls} calls, {tin // 1000}k in / {tout // 1000}k out; {wall:.0f}s"
+                         + (f"; NO SOURCE for sub-kinds: {', '.join(st['sources']['subkind_gaps'])}" if st["sources"].get("subkind_gaps") else ""))
         st["finished"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     # ------------------------------------------------------------ driver

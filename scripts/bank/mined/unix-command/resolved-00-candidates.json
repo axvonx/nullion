@@ -1,0 +1,238 @@
+{
+ "unix-command": [
+  {
+   "name": "ls",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Core file lister, universally known."
+  },
+  {
+   "name": "false",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Standard coreutils false command."
+  },
+  {
+   "name": "true",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Standard coreutils true command."
+  },
+  {
+   "name": "test",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Shell builtin shipped standalone."
+  },
+  {
+   "name": "wc",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Standard text counting utility."
+  },
+  {
+   "name": "uname",
+   "aliases": [],
+   "judge": "npe",
+   "why": "System information tool."
+  },
+  {
+   "name": "date",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Standard date and time command."
+  },
+  {
+   "name": "md5sum",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Coreutils checksum command."
+  },
+  {
+   "name": "sha1sum",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Coreutils checksum command."
+  },
+  {
+   "name": "sha224sum",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Coreutils checksum command."
+  },
+  {
+   "name": "sha256sum",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Coreutils checksum command."
+  },
+  {
+   "name": "sha384sum",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Coreutils checksum command."
+  },
+  {
+   "name": "sha512sum",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Coreutils checksum command."
+  },
+  {
+   "name": "cksum",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Coreutils CRC checksum command."
+  },
+  {
+   "name": "chown",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Changes file ownership."
+  },
+  {
+   "name": "chgrp",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Changes file group."
+  },
+  {
+   "name": "tac",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Reverses cat output, coreutils."
+  },
+  {
+   "name": "expand",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Converts tabs to spaces."
+  },
+  {
+   "name": "dir",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Coreutils directory lister."
+  },
+  {
+   "name": "vdir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Verbose ls variant, coreutils."
+  },
+  {
+   "name": "arch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Coreutils machine architecture."
+  },
+  {
+   "name": "mcookie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "util-linux random cookie generator."
+  },
+  {
+   "name": "uuidparse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "util-linux UUID decoder."
+  },
+  {
+   "name": "col",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Filters reverse line feeds."
+  },
+  {
+   "name": "colcrt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Text filter for CRT terminals."
+  },
+  {
+   "name": "colrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Removes columns from text."
+  },
+  {
+   "name": "pg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical Unix pager."
+  },
+  {
+   "name": "ul",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Underline text filter."
+  },
+  {
+   "name": "fincore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "util-linux page cache inspector."
+  },
+  {
+   "name": "lsns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "util-linux namespace lister."
+  },
+  {
+   "name": "lsipc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "util-linux IPC lister."
+  },
+  {
+   "name": "namei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Follows path components, util-linux."
+  },
+  {
+   "name": "prlimit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Gets or sets resource limits."
+  },
+  {
+   "name": "setarch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Changes execution personality, util-linux."
+  },
+  {
+   "name": "ctrlaltdel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sets Ctrl-Alt-Del reboot action."
+  },
+  {
+   "name": "ipcmk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Creates SysV IPC objects."
+  },
+  {
+   "name": "ipcrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Removes SysV IPC objects."
+  },
+  {
+   "name": "pivot_root",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Changes the root filesystem."
+  },
+  {
+   "name": "switch_root",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "initramfs root switch tool."
+  }
+ ]
+}

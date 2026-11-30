@@ -1,138 +1,53 @@
 [
  {
-  "name": "MMPL-1.0.1",
+  "name": "HPND-Fenneberg-Livingston",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "psutils",
+  "name": "Intel Open Source License",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "McPhee-slideshow",
+  "name": "HPND-Intel",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "GD",
+  "name": "BSD-2-Clause-first-lines",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "bcrypt-Solar-Designer",
+  "name": "MIT-STK",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "CC BY-NC-ND",
-  "aliases": [
-   "CC-BY-NC-ND-1.0",
-   "CC-BY-NC-ND-2.0",
-   "CC-BY-NC-ND-2.5",
-   "CC-BY-NC-ND-3.0",
-   "CC-BY-NC-ND-4.0"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "CAPEC-tou",
+  "name": "CC-BY-3.0-US",
   "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Zlib",
-  "aliases": [
-   "zlib License",
-   "zlib-acknowledgement"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "CC BY",
-  "aliases": [
-   "CC-BY-1.0",
-   "CC-BY-2.0",
-   "CC-BY-2.5",
-   "CC-BY-3.0",
-   "CC-BY-4.0"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "ssh-keyscan",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "NGPL",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "HP-1989",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "DRL",
-  "aliases": [
-   "DRL-1.0",
-   "DRL-1.1"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "BSD Source Code Attribution",
-  "aliases": [
-   "BSD-Source-Code"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "FSFAP",
-  "aliases": [
-   "FSFAP-no-warranty-disclaimer"
-  ],
   "tier": "Race condition"
  },
  {
-  "name": "FDK-MPEG-H",
+  "name": "OLDAP-2.2",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Boost Software License",
+  "name": "BSD-3-Clause-acpica",
   "aliases": [
-   "BSL",
-   "BSL-1.0"
+   "BSD 3-Clause acpica variant"
   ],
-  "tier": "Memory leak"
+  "tier": "Heisenbug"
  },
  {
-  "name": "OpenSSL License",
-  "aliases": [
-   "OpenSSL",
-   "OpenSSL-standalone"
-  ],
-  "tier": "Memory leak"
+  "name": "HPND-MIT-disclaimer",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
-  "name": "GPL",
-  "aliases": [
-   "GNU General Public License",
-   "GPL-1.0",
-   "GPL-2.0",
-   "GPL-3.0",
-   "GPL-2.0-only",
-   "GPL-2.0-or-later",
-   "GPL-3.0-only",
-   "GPL-3.0-or-later"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "cve-tou",
+  "name": "BSD-3-Clause-OpenWebUI",
   "aliases": [],
   "tier": "Heisenbug"
  }

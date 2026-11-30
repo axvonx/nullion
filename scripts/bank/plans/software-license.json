@@ -8,5 +8,31 @@
  ],
  "context": [
   "license"
- ]
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "covers": {
+  "permissive": [
+   "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt",
+   "spdx/license-list-data/json/details"
+  ],
+  "copyleft": [
+   "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt",
+   "spdx/license-list-data/json/details"
+  ],
+  "public-domain dedications and do-what-you-want": [
+   "spdx/license-list-data/json/details"
+  ],
+  "source-available and network-restricted": [
+   "spdx/license-list-data/json/details"
+  ],
+  "academic, historical and joke": [
+   "spdx/license-list-data/json/details"
+  ]
+ }
 }

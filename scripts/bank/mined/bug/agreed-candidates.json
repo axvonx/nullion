@@ -1,0 +1,31 @@
+{
+ "bug": [
+  {
+   "name": "Deadlock",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Handle leak",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Stale pointer bug",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Year 2000 problem",
+   "aliases": [
+    "Y2K"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lapsed listener problem",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}

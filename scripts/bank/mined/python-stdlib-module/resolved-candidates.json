@@ -1,57 +1,108 @@
 {
  "python-stdlib-module": [
   {
-   "name": "copyreg",
-   "aliases": [],
+   "name": "bisect",
+   "aliases": [
+    "_bisectmodule"
+   ],
+   "judge": "npe",
+   "why": "Documented stdlib module, C accelerator"
+  },
+  {
+   "name": "dbm",
+   "aliases": [
+    "_dbmmodule"
+   ],
    "judge": "leak",
-   "why": "pickle registration",
-   "evidence": "copyreg"
+   "why": "Documented stdlib package, DB interface"
   },
   {
-   "name": "email.contentmanager",
-   "aliases": [],
+   "name": "concurrent.interpreters",
+   "aliases": [
+    "_interpretersmodule"
+   ],
    "judge": "heisenbug",
-   "why": "MIME content management",
-   "evidence": "email.contentmanager"
+   "why": "Documented stdlib module, new in 3.14"
   },
   {
-   "name": "tkinter.dnd",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "drag and drop",
-   "evidence": "tkinter.dnd"
+   "name": "atexit",
+   "aliases": [
+    "atexitmodule"
+   ],
+   "judge": "npe",
+   "why": "Documented C-implemented stdlib module"
   },
   {
-   "name": "concurrent",
-   "aliases": [],
+   "name": "cmath",
+   "aliases": [
+    "cmathmodule"
+   ],
+   "judge": "npe",
+   "why": "Documented complex-math C module"
+  },
+  {
+   "name": "grp",
+   "aliases": [
+    "grpmodule"
+   ],
    "judge": "leak",
-   "confidence": "low",
-   "why": "namespace package, not documented as module",
-   "evidence": "concurrent"
+   "why": "Documented Unix group database module"
   },
   {
-   "name": "math.integer",
+   "name": "os",
+   "aliases": [
+    "posixmodule"
+   ],
+   "judge": "off-by-one",
+   "why": "Documented core module, posixmodule source"
+  },
+  {
+   "name": "pwd",
+   "aliases": [
+    "pwdmodule"
+   ],
+   "judge": "leak",
+   "why": "Documented Unix password database module"
+  },
+  {
+   "name": "syslog",
+   "aliases": [
+    "syslogmodule"
+   ],
+   "judge": "leak",
+   "why": "Documented Unix syslog interface module"
+  },
+  {
+   "name": "cProfile",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Documented profiler module, Lib file"
+  },
+  {
+   "name": "io",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Documented core I/O module"
+  },
+  {
+   "name": "decimal",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Documented arbitrary-precision decimal module"
+  },
+  {
+   "name": "posixpath",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "new integer math module; unsure",
-   "evidence": "math.integer"
+   "why": "Named in os.path docs, not own entry"
   },
   {
-   "name": "tkinter.fontchooser",
+   "name": "ntpath",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "unsure it is in docs",
-   "evidence": "tkinter.fontchooser"
-  },
-  {
-   "name": "tkinter.systray",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "unsure it is in docs",
-   "evidence": "tkinter.systray"
+   "why": "Named in os.path docs, not own entry"
   }
  ]
 }

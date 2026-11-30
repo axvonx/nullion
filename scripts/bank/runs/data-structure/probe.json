@@ -1,0 +1,571 @@
+[
+ {
+  "name": "array",
+  "aliases": [
+   "arr",
+   "dynamic array",
+   "vector"
+  ],
+  "sub_kind": "linear",
+  "depth": "common"
+ },
+ {
+  "name": "linked list",
+  "aliases": [
+   "linkedlist",
+   "singly linked list",
+   "doubly linked list"
+  ],
+  "sub_kind": "linear",
+  "depth": "common"
+ },
+ {
+  "name": "stack",
+  "aliases": [
+   "LIFO"
+  ],
+  "sub_kind": "linear",
+  "depth": "common"
+ },
+ {
+  "name": "queue",
+  "aliases": [
+   "FIFO"
+  ],
+  "sub_kind": "linear",
+  "depth": "common"
+ },
+ {
+  "name": "deque",
+  "aliases": [
+   "double-ended queue",
+   "double ended queue"
+  ],
+  "sub_kind": "linear",
+  "depth": "mid"
+ },
+ {
+  "name": "ring buffer",
+  "aliases": [
+   "circular buffer",
+   "circular queue"
+  ],
+  "sub_kind": "linear",
+  "depth": "mid"
+ },
+ {
+  "name": "skip list",
+  "aliases": [
+   "skiplist"
+  ],
+  "sub_kind": "linear",
+  "depth": "mid"
+ },
+ {
+  "name": "gap buffer",
+  "aliases": [
+   "gap-buffer"
+  ],
+  "sub_kind": "linear",
+  "depth": "deep"
+ },
+ {
+  "name": "rope",
+  "aliases": [
+   "cord"
+  ],
+  "sub_kind": "linear",
+  "depth": "deep"
+ },
+ {
+  "name": "piece table",
+  "aliases": [
+   "piece-table"
+  ],
+  "sub_kind": "linear",
+  "depth": "deep"
+ },
+ {
+  "name": "hash table",
+  "aliases": [
+   "hash map",
+   "hashtable",
+   "hashmap"
+  ],
+  "sub_kind": "hash-based",
+  "depth": "common"
+ },
+ {
+  "name": "bloom filter",
+  "aliases": [
+   "Bloom filter",
+   "bloomfilter"
+  ],
+  "sub_kind": "hash-based",
+  "depth": "common"
+ },
+ {
+  "name": "LinkedHashMap",
+  "aliases": [
+   "linked hash map",
+   "linkedhashmap"
+  ],
+  "sub_kind": "hash-based",
+  "depth": "mid"
+ },
+ {
+  "name": "cuckoo hash table",
+  "aliases": [
+   "cuckoo hashing",
+   "cuckoo hash"
+  ],
+  "sub_kind": "hash-based",
+  "depth": "deep"
+ },
+ {
+  "name": "hash array mapped trie",
+  "aliases": [
+   "HAMT",
+   "hash array mapped tries"
+  ],
+  "sub_kind": "hash-based",
+  "depth": "deep"
+ },
+ {
+  "name": "cuckoo filter",
+  "aliases": [
+   "cuckoo-filter"
+  ],
+  "sub_kind": "hash-based",
+  "depth": "deep"
+ },
+ {
+  "name": "quotient filter",
+  "aliases": [
+   "quotient-filter"
+  ],
+  "sub_kind": "hash-based",
+  "depth": "deep"
+ },
+ {
+  "name": "tree",
+  "aliases": [
+   "trees"
+  ],
+  "sub_kind": "tree",
+  "depth": "common"
+ },
+ {
+  "name": "binary tree",
+  "aliases": [
+   "bin tree",
+   "binary trees"
+  ],
+  "sub_kind": "tree",
+  "depth": "common"
+ },
+ {
+  "name": "binary search tree",
+  "aliases": [
+   "BST",
+   "binary search trees"
+  ],
+  "sub_kind": "tree",
+  "depth": "common"
+ },
+ {
+  "name": "trie",
+  "aliases": [
+   "prefix tree",
+   "digital tree"
+  ],
+  "sub_kind": "tree",
+  "depth": "common"
+ },
+ {
+  "name": "B-tree",
+  "aliases": [
+   "B tree",
+   "btree"
+  ],
+  "sub_kind": "tree",
+  "depth": "common"
+ },
+ {
+  "name": "red-black tree",
+  "aliases": [
+   "red black tree",
+   "rbtree",
+   "RB tree"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "AVL tree",
+  "aliases": [
+   "AVL",
+   "avl tree"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "B+ tree",
+  "aliases": [
+   "B+tree",
+   "B plus tree",
+   "bplus tree"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "radix tree",
+  "aliases": [
+   "patricia trie",
+   "compact prefix tree"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "segment tree",
+  "aliases": [
+   "segtree"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "Fenwick tree",
+  "aliases": [
+   "binary indexed tree",
+   "BIT"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "k-d tree",
+  "aliases": [
+   "kd tree",
+   "k-dimensional tree"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "quadtree",
+  "aliases": [
+   "quad tree"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "R-tree",
+  "aliases": [
+   "R tree",
+   "rtree"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "splay tree",
+  "aliases": [
+   "splay"
+  ],
+  "sub_kind": "tree",
+  "depth": "mid"
+ },
+ {
+  "name": "treap",
+  "aliases": [
+   "tree heap"
+  ],
+  "sub_kind": "tree",
+  "depth": "deep"
+ },
+ {
+  "name": "XArray",
+  "aliases": [
+   "xarray",
+   "x array"
+  ],
+  "sub_kind": "tree",
+  "depth": "deep"
+ },
+ {
+  "name": "heap",
+  "aliases": [
+   "binary heap",
+   "heap data structure"
+  ],
+  "sub_kind": "heap",
+  "depth": "common"
+ },
+ {
+  "name": "priority queue",
+  "aliases": [
+   "PQ",
+   "priority-queue"
+  ],
+  "sub_kind": "heap",
+  "depth": "mid"
+ },
+ {
+  "name": "min-heap",
+  "aliases": [
+   "min heap",
+   "minheap"
+  ],
+  "sub_kind": "heap",
+  "depth": "mid"
+ },
+ {
+  "name": "Fibonacci heap",
+  "aliases": [
+   "fibonacci heap",
+   "F-heap"
+  ],
+  "sub_kind": "heap",
+  "depth": "deep"
+ },
+ {
+  "name": "binomial heap",
+  "aliases": [
+   "binomial queue"
+  ],
+  "sub_kind": "heap",
+  "depth": "deep"
+ },
+ {
+  "name": "pairing heap",
+  "aliases": [
+   "pairing-heap"
+  ],
+  "sub_kind": "heap",
+  "depth": "deep"
+ },
+ {
+  "name": "leftist heap",
+  "aliases": [
+   "leftist tree"
+  ],
+  "sub_kind": "heap",
+  "depth": "deep"
+ },
+ {
+  "name": "d-ary heap",
+  "aliases": [
+   "d-ary",
+   "dary heap"
+  ],
+  "sub_kind": "heap",
+  "depth": "deep"
+ },
+ {
+  "name": "graph",
+  "aliases": [
+   "graphs"
+  ],
+  "sub_kind": "graph",
+  "depth": "common"
+ },
+ {
+  "name": "adjacency list",
+  "aliases": [
+   "adj list",
+   "adjacency lists"
+  ],
+  "sub_kind": "graph",
+  "depth": "common"
+ },
+ {
+  "name": "adjacency matrix",
+  "aliases": [
+   "adj matrix"
+  ],
+  "sub_kind": "graph",
+  "depth": "deep"
+ },
+ {
+  "name": "directed acyclic graph",
+  "aliases": [
+   "DAG"
+  ],
+  "sub_kind": "graph",
+  "depth": "deep"
+ },
+ {
+  "name": "control flow graph",
+  "aliases": [
+   "CFG"
+  ],
+  "sub_kind": "graph",
+  "depth": "deep"
+ },
+ {
+  "name": "bit array",
+  "aliases": [
+   "bitarray",
+   "bitmap",
+   "bit vector"
+  ],
+  "sub_kind": "sketch and summary",
+  "depth": "mid"
+ },
+ {
+  "name": "disjoint-set",
+  "aliases": [
+   "disjoint set",
+   "union-find",
+   "union find"
+  ],
+  "sub_kind": "sketch and summary",
+  "depth": "mid"
+ },
+ {
+  "name": "count-min sketch",
+  "aliases": [
+   "CMS",
+   "count min sketch"
+  ],
+  "sub_kind": "sketch and summary",
+  "depth": "deep"
+ },
+ {
+  "name": "HyperLogLog",
+  "aliases": [
+   "HLL",
+   "hyper log log"
+  ],
+  "sub_kind": "sketch and summary",
+  "depth": "deep"
+ },
+ {
+  "name": "roaring bitmap",
+  "aliases": [
+   "roaring bitmaps",
+   "Roaring"
+  ],
+  "sub_kind": "sketch and summary",
+  "depth": "deep"
+ },
+ {
+  "name": "page table",
+  "aliases": [
+   "pagetable",
+   "page tables"
+  ],
+  "sub_kind": "kernel and system tables",
+  "depth": "mid"
+ },
+ {
+  "name": "free list",
+  "aliases": [
+   "freelist"
+  ],
+  "sub_kind": "kernel and system tables",
+  "depth": "mid"
+ },
+ {
+  "name": "process table",
+  "aliases": [
+   "proc table",
+   "process control table"
+  ],
+  "sub_kind": "kernel and system tables",
+  "depth": "deep"
+ },
+ {
+  "name": "interrupt descriptor table",
+  "aliases": [
+   "IDT"
+  ],
+  "sub_kind": "kernel and system tables",
+  "depth": "deep"
+ },
+ {
+  "name": "scatter-gather list",
+  "aliases": [
+   "scatterlist",
+   "scatter gather list",
+   "SG list"
+  ],
+  "sub_kind": "kernel and system tables",
+  "depth": "deep"
+ },
+ {
+  "name": "socket buffer",
+  "aliases": [
+   "skbuff",
+   "sk_buff",
+   "socket buffers"
+  ],
+  "sub_kind": "kernel and system tables",
+  "depth": "deep"
+ },
+ {
+  "name": "global offset table",
+  "aliases": [
+   "GOT"
+  ],
+  "sub_kind": "kernel and system tables",
+  "depth": "deep"
+ },
+ {
+  "name": "inverted index",
+  "aliases": [
+   "inverted file",
+   "posting list index"
+  ],
+  "sub_kind": "indexes and text",
+  "depth": "mid"
+ },
+ {
+  "name": "suffix tree",
+  "aliases": [
+   "suffix trees"
+  ],
+  "sub_kind": "indexes and text",
+  "depth": "mid"
+ },
+ {
+  "name": "suffix array",
+  "aliases": [
+   "suffix arrays"
+  ],
+  "sub_kind": "indexes and text",
+  "depth": "deep"
+ },
+ {
+  "name": "symbol table",
+  "aliases": [
+   "symtab",
+   "symbol-table"
+  ],
+  "sub_kind": "indexes and text",
+  "depth": "deep"
+ },
+ {
+  "name": "abstract syntax tree",
+  "aliases": [
+   "AST",
+   "syntax tree"
+  ],
+  "sub_kind": "indexes and text",
+  "depth": "deep"
+ },
+ {
+  "name": "LSM tree",
+  "aliases": [
+   "log-structured merge tree",
+   "LSM-tree"
+  ],
+  "sub_kind": "indexes and text",
+  "depth": "deep"
+ }
+]

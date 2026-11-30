@@ -34,5 +34,10 @@
 "preemptirqsoff\tpreemptoff": 0.96,
 "wakeup_dl\twakeup_rt": 0.99,
 "reset-ftrace\treset-trace": 1.03,
-"Intel PT\tIntel Trace Hub": 0.87
+"Intel PT\tIntel Trace Hub": 0.87,
+"perf\tperf trace": 1.34,
+"perf\tperf probe": 1.06,
+"perf\tperf sched": 1.05,
+"perf\tperf lock": 1.04,
+"perf trace\ttrace": 1.04
 }

@@ -1,0 +1,102 @@
+{
+ "filesystem": [
+  {
+   "name": "EXOFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux object-based kernel filesystem, in-tree"
+  },
+  {
+   "name": "Live File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Microsoft UDF-based CD-RW filesystem"
+  },
+  {
+   "name": "Logic File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unsure of the named implementation"
+  },
+  {
+   "name": "WinFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Microsoft database-based filesystem, cancelled"
+  },
+  {
+   "name": "Non-Volatile File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Flash filesystem name, unsure of identity"
+  },
+  {
+   "name": "HAMMER",
+   "aliases": [
+    "HAMMER (file system)"
+   ],
+   "judge": "heisenbug",
+   "why": "DragonFly BSD on-disk filesystem"
+  },
+  {
+   "name": "NOVA",
+   "aliases": [
+    "NOVA (filesystem)"
+   ],
+   "judge": "heisenbug",
+   "why": "Log-structured filesystem for persistent memory"
+  },
+  {
+   "name": "Kernfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BSD kernel pseudo filesystem"
+  },
+  {
+   "name": "UVFAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "FAT variant, unsure of scope"
+  },
+  {
+   "name": "ISO 9660",
+   "aliases": [
+    "High Sierra Format",
+    "ISO 9660:1988",
+    "ISO 9660:1999"
+   ],
+   "judge": "npe",
+   "why": "Standard read-only CD filesystem; version aliases"
+  },
+  {
+   "name": "VMFS",
+   "aliases": [
+    "VMFS2",
+    "VMFS3"
+   ],
+   "judge": "heisenbug",
+   "why": "VMware clustered disk filesystem"
+  },
+  {
+   "name": "Rubberhose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Deniable-encryption disk filesystem"
+  },
+  {
+   "name": "CMS Shared File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic IBM VM/CMS filesystem"
+  },
+  {
+   "name": "CP/M file system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic CP/M disk filesystem"
+  }
+ ]
+}

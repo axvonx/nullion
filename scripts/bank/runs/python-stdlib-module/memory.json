@@ -1,0 +1,561 @@
+{
+ "subkinds": [
+  {
+   "name": "pure-Python modules",
+   "answers": [
+    {
+     "name": "json",
+     "aliases": [
+      "JSON",
+      "json module"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "pickle",
+     "aliases": [
+      "Pickle",
+      "pickle module"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "pprint",
+     "aliases": [
+      "pretty print",
+      "pprint module"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "difflib",
+     "aliases": [
+      "diff lib",
+      "difflib module"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "textwrap",
+     "aliases": [
+      "text wrap",
+      "textwrap module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "shlex",
+     "aliases": [
+      "shell lexer",
+      "shlex module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fractions",
+     "aliases": [
+      "fraction module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "statistics",
+     "aliases": [
+      "statistics module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dis",
+     "aliases": [
+      "disassembler module",
+      "dis module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "this",
+     "aliases": [
+      "import this",
+      "Zen of Python"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "colorsys",
+     "aliases": [
+      "color sys",
+      "colorsys module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tokenize",
+     "aliases": [
+      "tokenize module"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Lib",
+     "why": "pure-Python stdlib modules live under Lib/"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "why": "full module index, filter to pure-Python entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/index.html",
+     "why": "official stdlib index listing every module entry"
+    }
+   ]
+  },
+  {
+   "name": "C extension modules",
+   "answers": [
+    {
+     "name": "math",
+     "aliases": [
+      "math module"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "zlib",
+     "aliases": [
+      "zLIB",
+      "zlib module"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "select",
+     "aliases": [
+      "select module"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "array",
+     "aliases": [
+      "array module"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "unicodedata",
+     "aliases": [
+      "unicode data",
+      "unicodedata module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mmap",
+     "aliases": [
+      "memory map",
+      "mmap module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bz2",
+     "aliases": [
+      "bzip2",
+      "bz2 module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pwd",
+     "aliases": [
+      "password database",
+      "pwd module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lzma",
+     "aliases": [
+      "LZMA",
+      "lzma module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "termios",
+     "aliases": [
+      "termios module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fcntl",
+     "aliases": [
+      "fcntl module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "binascii",
+     "aliases": [
+      "binary ascii",
+      "binascii module"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Modules",
+     "why": "C extension modules are implemented in Modules/"
+    },
+    {
+     "kind": "local",
+     "ref": "src/cpython/Modules",
+     "why": "local copy of CPython's C module sources"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "why": "module index to filter for C-backed entries"
+    }
+   ]
+  },
+  {
+   "name": "built-in modules compiled into the interpreter",
+   "answers": [
+    {
+     "name": "sys",
+     "aliases": [
+      "sys module",
+      "system"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "builtins",
+     "aliases": [
+      "__builtins__",
+      "builtins module"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "itertools",
+     "aliases": [
+      "iter tools",
+      "itertools module"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "gc",
+     "aliases": [
+      "garbage collector",
+      "gc module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "atexit",
+     "aliases": [
+      "at exit",
+      "atexit module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "errno",
+     "aliases": [
+      "error number",
+      "errno module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "time",
+     "aliases": [
+      "time module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "marshal",
+     "aliases": [
+      "marshal module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "faulthandler",
+     "aliases": [
+      "fault handler",
+      "faulthandler module"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/index.html",
+     "why": "official docs list built-in module entries"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Modules",
+     "why": "built-in modules are compiled from Modules/"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "why": "module index for cross-checking built-in entries"
+    }
+   ]
+  },
+  {
+   "name": "packages and documented submodules",
+   "answers": [
+    {
+     "name": "urllib",
+     "aliases": [
+      "url lib",
+      "urllib package"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "xml",
+     "aliases": [
+      "xml package"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "email",
+     "aliases": [
+      "email package"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "importlib",
+     "aliases": [
+      "import lib",
+      "importlib package"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "concurrent.futures",
+     "aliases": [
+      "concurrent futures",
+      "futures"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xml.etree.ElementTree",
+     "aliases": [
+      "ElementTree",
+      "etree",
+      "element tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "http.server",
+     "aliases": [
+      "http server",
+      "HTTPServer module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "unittest.mock",
+     "aliases": [
+      "mock",
+      "unittest mock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "email.mime",
+     "aliases": [
+      "email mime",
+      "MIME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "logging.handlers",
+     "aliases": [
+      "logging handlers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "collections.abc",
+     "aliases": [
+      "collections abc",
+      "abc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "multiprocessing.pool",
+     "aliases": [
+      "multiprocessing pool",
+      "mp pool"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/index.html",
+     "why": "docs give each package and submodule its own entry"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Doc/library",
+     "why": "reStructuredText source for each library entry"
+    },
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Lib",
+     "why": "package directories such as Lib/xml and Lib/email"
+    }
+   ]
+  },
+  {
+   "name": "runnable tool modules (python -m)",
+   "answers": [
+    {
+     "name": "unittest",
+     "aliases": [
+      "unit test",
+      "unittest module"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pdb",
+     "aliases": [
+      "python debugger",
+      "pdb module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "timeit",
+     "aliases": [
+      "time it",
+      "timeit module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "venv",
+     "aliases": [
+      "virtual environment",
+      "venv module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pydoc",
+     "aliases": [
+      "py doc",
+      "pydoc module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cProfile",
+     "aliases": [
+      "c profile",
+      "cprofile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "profile",
+     "aliases": [
+      "profile module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "trace",
+     "aliases": [
+      "trace module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tabnanny",
+     "aliases": [
+      "tab nanny",
+      "tabnanny module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ensurepip",
+     "aliases": [
+      "ensure pip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "zipapp",
+     "aliases": [
+      "zip app",
+      "zipapp module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "json.tool",
+     "aliases": [
+      "json tool",
+      "python -m json.tool"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "python/cpython",
+     "path": "Lib",
+     "why": "runnable tool modules such as pdb.py and timeit.py sit in Lib/"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/python-modindex.txt",
+     "why": "module index to cross-check tool entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/",
+     "why": "docs describe each module's python -m usage"
+    }
+   ]
+  }
+ ]
+}

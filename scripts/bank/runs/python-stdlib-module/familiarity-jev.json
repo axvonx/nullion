@@ -1058,5 +1058,21 @@
  "tkinter.systray": {
   "score": 0.37,
   "confidence": 0.85
+ },
+ "cProfile": {
+  "score": 2.28,
+  "confidence": 0.67
+ },
+ "opcode": {
+  "score": 1.28,
+  "confidence": 0.63
+ },
+ "posixpath": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "ntpath": {
+  "score": 0.75,
+  "confidence": 0.64
  }
 }

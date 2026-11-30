@@ -1,102 +1,52 @@
 {
- "MMPL-1.0.1": {
+ "HPND-Fenneberg-Livingston": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "SPDX identifier for a standalone permissive license (source line in spdx license-list-data); obscure enough for heisenbug."
  },
- "psutils": {
+ "Intel Open Source License": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Standalone published license named by its full title; Wikipedia list source line and article exist; obscure, so heisenbug fits."
  },
- "McPhee-slideshow": {
+ "HPND-Intel": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "SPDX identifier for a distinct standalone license (source line in spdx license-list-data); not a spelling variant of another entry; heisenbug fits."
  },
- "GD": {
+ "BSD-2-Clause-first-lines": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Distinct standalone SPDX license identifier (source line in spdx license-list-data), not pinned to a project; heisenbug fits."
  },
- "bcrypt-Solar-Designer": {
+ "MIT-STK": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Standalone SPDX license identifier (source line in spdx license-list-data); obscure, so heisenbug fits."
  },
- "CC BY-NC-ND": {
+ "CC-BY-3.0-US": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "SPDX identifier for the standalone Creative Commons Attribution 3.0 US license (source line in spdx license-list-data), not the CC organisation; niche, so race fits."
  },
- "CAPEC-tou": {
+ "OLDAP-2.2": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "SPDX identifier for the standalone OpenLDAP Public License 2.2 (source lines in spdx license-list-data); versions are separate entries as with GPL-2.0 and GPL-3.0; heisenbug fits."
  },
- "Zlib": {
-  "member": true,
+ "BSD-3-Clause-acpica": {
+  "member": false,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "A BSD variant written for the ACPICA project; this is a license version pinned to a particular project, which the scope excludes, even though the SPDX source line exists."
  },
- "CC BY": {
+ "HPND-MIT-disclaimer": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Standalone SPDX license identifier (source line in spdx license-list-data), not project-pinned; heisenbug fits."
  },
- "ssh-keyscan": {
-  "member": true,
+ "BSD-3-Clause-OpenWebUI": {
+  "member": false,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "NGPL": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "HP-1989": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "DRL": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "BSD Source Code Attribution": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "FSFAP": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "FDK-MPEG-H": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "Boost Software License": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "OpenSSL License": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "GPL": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "cve-tou": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "A BSD-3-Clause variant written for the Open WebUI project; this is a license version pinned to a particular project, which the scope excludes, even though the SPDX source line exists."
  }
 }

@@ -30,7 +30,7 @@ Missing: integer truncation, catastrophic cancellation, sign extension error, si
 Missing: probe effect, observer effect
 
 - ~ local `refs/jargon`: 1 entries, 0 already in the bank, 1 new, 0% of it already in the tiers (shares almost nothing with the bank's tiers: probably not a list of this category). New: 4.4
-- ✗ url `http://www.catb.org/jargon/html/index.html`: URLError: <urlopen error timed out>
+- ✓ url `http://www.catb.org/jargon/html/index.html`: HTTP 200, 5018 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
 
 ## control-flow and logic defects · ~8 in bank · 1 verified missing
 

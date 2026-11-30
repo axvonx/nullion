@@ -25,7 +25,7 @@ Missing: devtmpfs, bpffs, securityfs
 
 - ✗ wiki `Category:Virtual file systems`: no such category in the local index
 - ✗ local `kernel/linux/fs`: no such path under ~/nullion-corpora
-- ✓ url `https://en.wikipedia.org/wiki/List_of_file_systems`: HTTP 200, 342129 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
+- ✓ url `https://en.wikipedia.org/wiki/List_of_file_systems`: HTTP 200, 342474 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract
 
 ## flash and embedded · ~3 in bank · 2 verified missing
 

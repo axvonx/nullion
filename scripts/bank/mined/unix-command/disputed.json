@@ -1,212 +1,233 @@
 [
  {
-  "name": "coreutils",
+  "name": "ls",
   "a": {
-   "name": "coreutils",
+   "name": "ls",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "coreutils",
-   "why": "GNU coreutils multicall binary"
+   "judge": "off-by-one",
+   "evidence": "ls-dir (coreutils/coreutils/src (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "csplit",
+  "name": "false",
   "a": {
-   "name": "csplit",
+   "name": "false",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "coreutils-false (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "true",
+  "a": {
+   "name": "true",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "true-false (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "test",
+  "a": {
+   "name": "test",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "test_uuidd (util-linux/util-linux/misc-utils (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wc",
+  "a": {
+   "name": "wc",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "wc_avx2 (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "uname",
+  "a": {
+   "name": "uname",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "uname-arch (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "date",
+  "a": {
+   "name": "date",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "hwclock-parse-date (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "md5sum",
+  "a": {
+   "name": "md5sum",
    "aliases": [],
    "judge": "npe",
-   "evidence": "csplit",
-   "why": "POSIX/coreutils command splitting a file into sections by context"
+   "evidence": "coreutils-md5sum (coreutils/coreutils/src (file names))"
   },
-  "b": {
-   "name": "csplit",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "csplit",
-   "why": "POSIX command splitting a file into sections by context lines"
-  },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "factor",
+  "name": "sha1sum",
   "a": {
-   "name": "factor",
+   "name": "sha1sum",
    "aliases": [],
    "judge": "npe",
-   "evidence": "factor",
-   "why": "coreutils/BSD command factoring numbers into primes"
+   "evidence": "coreutils-sha1sum (coreutils/coreutils/src (file names))"
   },
-  "b": {
-   "name": "factor",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "factor",
-   "why": "coreutils/BSD command factoring integers into primes"
-  },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "logname",
+  "name": "sha224sum",
   "a": {
-   "name": "logname",
+   "name": "sha224sum",
    "aliases": [],
    "judge": "npe",
-   "evidence": "logname",
-   "why": "POSIX/coreutils command printing user's login name"
+   "evidence": "coreutils-sha224sum (coreutils/coreutils/src (file names))"
   },
-  "b": {
-   "name": "logname",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "logname",
-   "why": "POSIX command printing user's login name"
-  },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "pinky",
+  "name": "sha256sum",
   "a": {
-   "name": "pinky",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "pinky",
-   "why": "coreutils lightweight finger user information lookup program"
-  },
-  "b": {
-   "name": "pinky",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "pinky",
-   "why": "coreutils lightweight finger utility"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ptx",
-  "a": {
-   "name": "ptx",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ptx",
-   "why": "coreutils command producing a permuted index of file contents"
-  },
-  "b": {
-   "name": "ptx",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ptx",
-   "why": "coreutils command producing a permuted index of file contents"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "runcon",
-  "a": {
-   "name": "runcon",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "runcon",
-   "why": "coreutils command running a command with a specified SELinux security context"
-  },
-  "b": {
-   "name": "runcon",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "runcon",
-   "why": "coreutils command running a command with specified SELinux context"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "sum",
-  "a": {
-   "name": "sum",
+   "name": "sha256sum",
    "aliases": [],
    "judge": "npe",
-   "evidence": "sum",
-   "why": "coreutils command checksumming and counting blocks in a file"
+   "evidence": "coreutils-sha256sum (coreutils/coreutils/src (file names))"
   },
-  "b": {
-   "name": "sum",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "sum",
-   "why": "Unix command computing checksum and counting blocks in a file"
-  },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "tsort",
+  "name": "sha384sum",
   "a": {
-   "name": "tsort",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "tsort",
-   "why": "POSIX/coreutils command performing topological sort"
-  },
-  "b": {
-   "name": "tsort",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "tsort",
-   "why": "POSIX command performing topological sort"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ctrlaltdel",
-  "a": {
-   "name": "ctrlaltdel",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ctrlaltdel",
-   "why": "util-linux command setting the function of the Ctrl-Alt-Del combination"
-  },
-  "b": {
-   "name": "ctrlaltdel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ctrlaltdel",
-   "why": "util-linux command setting the function of Ctrl-Alt-Del"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ldattach",
-  "a": {
-   "name": "ldattach",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ldattach",
-   "why": "util-linux command attaching a line discipline to a serial line"
-  },
-  "b": {
-   "name": "ldattach",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ldattach",
-   "why": "util-linux command attaching a line discipline to a serial line"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "lsns",
-  "a": {
-   "name": "lsns",
+   "name": "sha384sum",
    "aliases": [],
    "judge": "npe",
-   "evidence": "lsns",
-   "why": "util-linux command listing namespaces"
+   "evidence": "coreutils-sha384sum (coreutils/coreutils/src (file names))"
   },
-  "b": {
-   "name": "lsns",
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sha512sum",
+  "a": {
+   "name": "sha512sum",
    "aliases": [],
-   "judge": "race",
-   "evidence": "lsns",
-   "why": "util-linux command listing Linux namespaces"
+   "judge": "npe",
+   "evidence": "coreutils-sha512sum (coreutils/coreutils/src (file names))"
   },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cksum",
+  "a": {
+   "name": "cksum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cksum_avx2 (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chown",
+  "a": {
+   "name": "chown",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "chown-chgrp (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chgrp",
+  "a": {
+   "name": "chgrp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "chown-chgrp (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tac",
+  "a": {
+   "name": "tac",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tac-pipe (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "expand",
+  "a": {
+   "name": "expand",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "expand-common (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dir",
+  "a": {
+   "name": "dir",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-dir (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vdir",
+  "a": {
+   "name": "vdir",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-vdir (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "arch",
+  "a": {
+   "name": "arch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-arch (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
@@ -214,34 +235,14 @@
   "a": {
    "name": "mcookie",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "mcookie",
-   "why": "util-linux command generating magic cookies for xauth"
+   "judge": "npe",
+   "evidence": "mcookie.1 (util-linux/util-linux/misc-utils (file names))"
   },
   "b": {
    "name": "mcookie",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "mcookie",
-   "why": "util-linux command generating magic cookies for xauth"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "uuidd",
-  "a": {
-   "name": "uuidd",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "uuidd",
-   "why": "util-linux UUID generation daemon"
-  },
-  "b": {
-   "name": "uuidd",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "uuidd",
-   "why": "util-linux UUID generation daemon"
+   "evidence": "mcookie.1 (util-linux/util-linux/misc-utils (file names))"
   },
   "batch": "batch-00.txt"
  },
@@ -251,51 +252,61 @@
    "name": "uuidparse",
    "aliases": [],
    "judge": "leak",
-   "evidence": "uuidparse",
-   "why": "util-linux utility parsing unique identifiers"
+   "evidence": "uuidparse.1 (util-linux/util-linux/misc-utils (file names))"
   },
   "b": {
    "name": "uuidparse",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "uuidparse",
-   "why": "util-linux command parsing unique identifiers"
+   "evidence": "uuidparse.1 (util-linux/util-linux/misc-utils (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "wipefs",
+  "name": "col",
   "a": {
-   "name": "wipefs",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "wipefs",
-   "why": "util-linux command wiping a signature from a device"
-  },
-  "b": {
-   "name": "wipefs",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "wipefs",
-   "why": "util-linux command wiping filesystem, raid, or partition-table signatures"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "line",
-  "a": {
-   "name": "line",
+   "name": "col",
    "aliases": [],
    "judge": "leak",
-   "evidence": "line",
-   "why": "util-linux command reading one line"
+   "evidence": "col.1 (util-linux/util-linux/text-utils (file names))"
   },
   "b": {
-   "name": "line",
+   "name": "col",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "line",
-   "why": "util-linux command reading one line"
+   "evidence": "col.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "colcrt",
+  "a": {
+   "name": "colcrt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "colcrt.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "b": {
+   "name": "colcrt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "colcrt.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "colrm",
+  "a": {
+   "name": "colrm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "colrm.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "b": {
+   "name": "colrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "colrm.1 (util-linux/util-linux/text-utils (file names))"
   },
   "batch": "batch-00.txt"
  },
@@ -305,15 +316,13 @@
    "name": "pg",
    "aliases": [],
    "judge": "leak",
-   "evidence": "pg",
-   "why": "util-linux command browsing pagewise through text files"
+   "evidence": "pg.1 (util-linux/util-linux/text-utils (file names))"
   },
   "b": {
    "name": "pg",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "pg",
-   "why": "Unix/util-linux command browsing pagewise through text files"
+   "evidence": "pg.1 (util-linux/util-linux/text-utils (file names))"
   },
   "batch": "batch-00.txt"
  },
@@ -323,178 +332,229 @@
    "name": "ul",
    "aliases": [],
    "judge": "leak",
-   "evidence": "ul",
-   "why": "util-linux/BSD command doing underlining"
+   "evidence": "ul.1 (util-linux/util-linux/text-utils (file names))"
   },
   "b": {
    "name": "ul",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "ul",
-   "why": "Unix command doing underlining"
+   "evidence": "ul.1 (util-linux/util-linux/text-utils (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "beep",
+  "name": "lsblk",
   "a": {
-   "name": "beep",
+   "name": "lsblk",
    "aliases": [],
    "judge": "leak",
-   "evidence": "beep",
-   "why": "FreeBSD utility playing a beep"
+   "evidence": "unverified: the filter says batch, no line names it"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "bzip2recover",
+  "name": "fincore",
   "a": {
-   "name": "bzip2recover",
+   "name": "fincore",
    "aliases": [],
    "judge": "leak",
-   "evidence": "bzip2recover",
-   "why": "utility recovering data from damaged bzip2 files"
+   "evidence": "fincore.1 (util-linux/util-linux/misc-utils (file names))"
   },
   "b": {
-   "name": "bzip2recover",
+   "name": "fincore",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "bzip2recover",
-   "why": "utility recovering data from damaged bzip2 files"
+   "evidence": "fincore.1 (util-linux/util-linux/misc-utils (file names))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "clang",
+  "name": "lsns",
   "a": {
-   "name": "clang",
+   "name": "lsns",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lsns.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "lsns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lsns.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lsipc",
+  "a": {
+   "name": "lsipc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lsipc.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "lsipc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lsipc.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "namei",
+  "a": {
+   "name": "namei",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "namei.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "b": {
+   "name": "namei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "namei.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "prlimit",
+  "a": {
+   "name": "prlimit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prlimit.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "prlimit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "prlimit.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "setarch",
+  "a": {
+   "name": "setarch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "setarch.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "setarch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "setarch.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ctrlaltdel",
+  "a": {
+   "name": "ctrlaltdel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ctrlaltdel.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ipcmk",
+  "a": {
+   "name": "ipcmk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ipcmk.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "ipcmk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ipcmk.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ipcrm",
+  "a": {
+   "name": "ipcrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ipcrm.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "ipcrm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ipcrm.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pivot_root",
+  "a": {
+   "name": "pivot_root",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pivot_root.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "pivot_root",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pivot_root.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "switch_root",
+  "a": {
+   "name": "switch_root",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "switch_root.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "switch_root",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "switch_root.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "stdbuf",
+  "a": {
+   "name": "stdbuf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ls",
+  "a": {
+   "name": "ls",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "clang",
-   "why": "LLVM C/C++/Objective-C compiler in BSD userland"
+   "evidence": "ls-dir (coreutils/coreutils/src (file names))"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "getaddrinfo",
-  "a": {
-   "name": "getaddrinfo",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "getaddrinfo",
-   "why": "FreeBSD utility resolving host and service names"
-  },
+  "name": "lsclocks",
+  "a": null,
   "b": {
-   "name": "getaddrinfo",
+   "name": "lsclocks",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "getaddrinfo",
-   "why": "FreeBSD command resolving host and service names"
+   "evidence": "lsclocks.1 (util-linux/util-linux/misc-utils (file names))"
   },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "lzmainfo",
-  "a": {
-   "name": "lzmainfo",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "lzmainfo",
-   "why": "xz-utils command showing information stored in .lzma file header"
-  },
-  "b": {
-   "name": "lzmainfo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "lzmainfo",
-   "why": "XZ Utils command showing information stored in .lzma file header"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "perror",
-  "a": {
-   "name": "perror",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "perror",
-   "why": "FreeBSD command printing an error number's description"
-  },
-  "b": {
-   "name": "perror",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "perror",
-   "why": "FreeBSD command printing error text for an errno number"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "rpcinfo",
-  "a": {
-   "name": "rpcinfo",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "rpcinfo",
-   "why": "BSD/Unix command reporting RPC information"
-  },
-  "b": {
-   "name": "rpcinfo",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rpcinfo",
-   "why": "Unix command reporting RPC information"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "showmount",
-  "a": {
-   "name": "showmount",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "showmount",
-   "why": "BSD/Linux command showing mount information for an NFS server"
-  },
-  "b": {
-   "name": "showmount",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "showmount",
-   "why": "Unix command showing remote NFS mounts on host"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "what",
-  "a": {
-   "name": "what",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "what",
-   "why": "POSIX/BSD command identifying SCCS version strings in files"
-  },
-  "b": {
-   "name": "what",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "what",
-   "why": "POSIX/SCCS command identifying SCCS version strings"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "xargs",
-  "a": {
-   "name": "xargs",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "xargs",
-   "why": "POSIX/BSD command constructing argument lists and executing utility"
-  },
-  "b": null,
   "batch": "batch-00.txt"
  }
 ]

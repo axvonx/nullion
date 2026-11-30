@@ -1,3 +1,6 @@
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py linux-tracing-tool  [0s, exit 0]
 linux-tracing-tool: 19 agreed, 4 disputed (17%) across 1 batches
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py linux-tracing-tool  [0s, exit 0]
+linux-tracing-tool: 148 agreed, 18 disputed (11%) across 1 batches
+

@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py python-stdlib-module /Users/axvon/nullion/scripts/bank/mined/python-stdlib-module/final.json /Users/axvon/nullion/scripts/bank/mined/python-stdlib-module/agreed /Users/axvon/nullion/scripts/bank/mined/python-stdlib-module/resolved  [0s, exit 0]
+python-stdlib-module: 5 new candidates -> /Users/axvon/nullion/scripts/bank/mined/python-stdlib-module/final.json; 42 aliases added to bank/languages-tools/python-stdlib-module.md
+
+--- haiku call, 2s, exit 0, prompt 465 chars, stdout 18 chars
+{"0": "different"}
+stderr: usage: 1430 in, 105 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/python-stdlib-module/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+python-stdlib-module: 4 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  10:27:56
+   Duration  191ms (transform 53%, tests 28%, import 18%, worker 1%)
+
+

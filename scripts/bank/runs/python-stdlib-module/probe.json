@@ -1,0 +1,500 @@
+[
+ {
+  "name": "json",
+  "aliases": [
+   "JSON",
+   "json module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "common"
+ },
+ {
+  "name": "pickle",
+  "aliases": [
+   "Pickle",
+   "pickle module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "common"
+ },
+ {
+  "name": "pprint",
+  "aliases": [
+   "pretty print",
+   "pprint module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "common"
+ },
+ {
+  "name": "difflib",
+  "aliases": [
+   "diff lib",
+   "difflib module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "common"
+ },
+ {
+  "name": "textwrap",
+  "aliases": [
+   "text wrap",
+   "textwrap module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "mid"
+ },
+ {
+  "name": "shlex",
+  "aliases": [
+   "shell lexer",
+   "shlex module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "mid"
+ },
+ {
+  "name": "fractions",
+  "aliases": [
+   "fraction module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "mid"
+ },
+ {
+  "name": "statistics",
+  "aliases": [
+   "statistics module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "mid"
+ },
+ {
+  "name": "dis",
+  "aliases": [
+   "disassembler module",
+   "dis module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "mid"
+ },
+ {
+  "name": "this",
+  "aliases": [
+   "import this",
+   "Zen of Python"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "mid"
+ },
+ {
+  "name": "colorsys",
+  "aliases": [
+   "color sys",
+   "colorsys module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "deep"
+ },
+ {
+  "name": "tokenize",
+  "aliases": [
+   "tokenize module"
+  ],
+  "sub_kind": "pure-Python modules",
+  "depth": "deep"
+ },
+ {
+  "name": "math",
+  "aliases": [
+   "math module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "common"
+ },
+ {
+  "name": "zlib",
+  "aliases": [
+   "zLIB",
+   "zlib module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "common"
+ },
+ {
+  "name": "select",
+  "aliases": [
+   "select module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "common"
+ },
+ {
+  "name": "array",
+  "aliases": [
+   "array module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "common"
+ },
+ {
+  "name": "unicodedata",
+  "aliases": [
+   "unicode data",
+   "unicodedata module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "mid"
+ },
+ {
+  "name": "mmap",
+  "aliases": [
+   "memory map",
+   "mmap module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "mid"
+ },
+ {
+  "name": "bz2",
+  "aliases": [
+   "bzip2",
+   "bz2 module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "mid"
+ },
+ {
+  "name": "pwd",
+  "aliases": [
+   "password database",
+   "pwd module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "deep"
+ },
+ {
+  "name": "lzma",
+  "aliases": [
+   "LZMA",
+   "lzma module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "deep"
+ },
+ {
+  "name": "termios",
+  "aliases": [
+   "termios module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "deep"
+ },
+ {
+  "name": "fcntl",
+  "aliases": [
+   "fcntl module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "deep"
+ },
+ {
+  "name": "binascii",
+  "aliases": [
+   "binary ascii",
+   "binascii module"
+  ],
+  "sub_kind": "C extension modules",
+  "depth": "deep"
+ },
+ {
+  "name": "sys",
+  "aliases": [
+   "sys module",
+   "system"
+  ],
+  "sub_kind": "built-in modules compiled into the interpreter",
+  "depth": "common"
+ },
+ {
+  "name": "builtins",
+  "aliases": [
+   "__builtins__",
+   "builtins module"
+  ],
+  "sub_kind": "built-in modules compiled into the interpreter",
+  "depth": "common"
+ },
+ {
+  "name": "itertools",
+  "aliases": [
+   "iter tools",
+   "itertools module"
+  ],
+  "sub_kind": "built-in modules compiled into the interpreter",
+  "depth": "common"
+ },
+ {
+  "name": "gc",
+  "aliases": [
+   "garbage collector",
+   "gc module"
+  ],
+  "sub_kind": "built-in modules compiled into the interpreter",
+  "depth": "mid"
+ },
+ {
+  "name": "atexit",
+  "aliases": [
+   "at exit",
+   "atexit module"
+  ],
+  "sub_kind": "built-in modules compiled into the interpreter",
+  "depth": "mid"
+ },
+ {
+  "name": "errno",
+  "aliases": [
+   "error number",
+   "errno module"
+  ],
+  "sub_kind": "built-in modules compiled into the interpreter",
+  "depth": "mid"
+ },
+ {
+  "name": "time",
+  "aliases": [
+   "time module"
+  ],
+  "sub_kind": "built-in modules compiled into the interpreter",
+  "depth": "mid"
+ },
+ {
+  "name": "marshal",
+  "aliases": [
+   "marshal module"
+  ],
+  "sub_kind": "built-in modules compiled into the interpreter",
+  "depth": "deep"
+ },
+ {
+  "name": "faulthandler",
+  "aliases": [
+   "fault handler",
+   "faulthandler module"
+  ],
+  "sub_kind": "built-in modules compiled into the interpreter",
+  "depth": "deep"
+ },
+ {
+  "name": "urllib",
+  "aliases": [
+   "url lib",
+   "urllib package"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "common"
+ },
+ {
+  "name": "xml",
+  "aliases": [
+   "xml package"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "common"
+ },
+ {
+  "name": "email",
+  "aliases": [
+   "email package"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "mid"
+ },
+ {
+  "name": "importlib",
+  "aliases": [
+   "import lib",
+   "importlib package"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "mid"
+ },
+ {
+  "name": "concurrent.futures",
+  "aliases": [
+   "concurrent futures",
+   "futures"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "mid"
+ },
+ {
+  "name": "xml.etree.ElementTree",
+  "aliases": [
+   "ElementTree",
+   "etree",
+   "element tree"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "mid"
+ },
+ {
+  "name": "http.server",
+  "aliases": [
+   "http server",
+   "HTTPServer module"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "mid"
+ },
+ {
+  "name": "unittest.mock",
+  "aliases": [
+   "mock",
+   "unittest mock"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "mid"
+ },
+ {
+  "name": "email.mime",
+  "aliases": [
+   "email mime",
+   "MIME"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "deep"
+ },
+ {
+  "name": "logging.handlers",
+  "aliases": [
+   "logging handlers"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "deep"
+ },
+ {
+  "name": "collections.abc",
+  "aliases": [
+   "collections abc",
+   "abc"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "deep"
+ },
+ {
+  "name": "multiprocessing.pool",
+  "aliases": [
+   "multiprocessing pool",
+   "mp pool"
+  ],
+  "sub_kind": "packages and documented submodules",
+  "depth": "deep"
+ },
+ {
+  "name": "unittest",
+  "aliases": [
+   "unit test",
+   "unittest module"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "common"
+ },
+ {
+  "name": "pdb",
+  "aliases": [
+   "python debugger",
+   "pdb module"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "deep"
+ },
+ {
+  "name": "timeit",
+  "aliases": [
+   "time it",
+   "timeit module"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "mid"
+ },
+ {
+  "name": "venv",
+  "aliases": [
+   "virtual environment",
+   "venv module"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "mid"
+ },
+ {
+  "name": "pydoc",
+  "aliases": [
+   "py doc",
+   "pydoc module"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "mid"
+ },
+ {
+  "name": "cProfile",
+  "aliases": [
+   "c profile",
+   "cprofile"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "mid"
+ },
+ {
+  "name": "profile",
+  "aliases": [
+   "profile module"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "deep"
+ },
+ {
+  "name": "trace",
+  "aliases": [
+   "trace module"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "deep"
+ },
+ {
+  "name": "tabnanny",
+  "aliases": [
+   "tab nanny",
+   "tabnanny module"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "deep"
+ },
+ {
+  "name": "ensurepip",
+  "aliases": [
+   "ensure pip"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "deep"
+ },
+ {
+  "name": "zipapp",
+  "aliases": [
+   "zip app",
+   "zipapp module"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "deep"
+ },
+ {
+  "name": "json.tool",
+  "aliases": [
+   "json tool",
+   "python -m json.tool"
+  ],
+  "sub_kind": "runnable tool modules (python -m)",
+  "depth": "deep"
+ }
+]

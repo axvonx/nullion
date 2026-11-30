@@ -1,0 +1,108 @@
+[
+ {
+  "name": "Software bug",
+  "a": {
+   "name": "Software bug",
+   "aliases": [
+    "software defect"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Shellshock (software bug) (Wikipedia Category:Software bugs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Leap year problem",
+  "a": {
+   "name": "Leap year problem",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Leap year problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  "b": {
+   "name": "Leap year problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Leap year problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fragile binary interface problem",
+  "a": {
+   "name": "Fragile binary interface problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fragile binary interface problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sorcerer's Apprentice syndrome",
+  "a": {
+   "name": "Sorcerer's Apprentice syndrome",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sorcerer's Apprentice syndrome (Wikipedia Category:Software bugs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Year 1900 problem",
+  "a": null,
+  "b": {
+   "name": "Year 1900 problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Year 1900 problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GPS week number rollover",
+  "a": null,
+  "b": {
+   "name": "GPS week number rollover",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPS week number rollover (Wikipedia Category:Software bugs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese calendar era bug",
+  "a": null,
+  "b": {
+   "name": "Japanese calendar era bug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Japanese calendar era bug (Wikipedia Category:Software bugs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Racetrack problem",
+  "a": null,
+  "b": {
+   "name": "Racetrack problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Racetrack problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scunthorpe problem",
+  "a": null,
+  "b": {
+   "name": "Scunthorpe problem",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Scunthorpe problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

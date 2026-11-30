@@ -1,0 +1,128 @@
+{
+ "shading-technique": [
+  {
+   "name": "Blinn-Phong reflection model",
+   "aliases": [
+    "Blinn–Phong reflection model"
+   ],
+   "judge": "npe",
+   "evidence": "Blinn–Phong reflection model (Wikipedia Category:Shading (article titles))"
+  },
+  {
+   "name": "Horizon mapping",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Horizon mapping (Wikipedia Category:Shading (article titles))"
+  },
+  {
+   "name": "Oren-Nayar reflectance model",
+   "aliases": [
+    "Oren–Nayar reflectance model"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oren–Nayar reflectance model (Wikipedia Category:Shading (article titles))"
+  },
+  {
+   "name": "Per-pixel lighting",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Per-pixel lighting (Wikipedia Category:Shading (article titles))"
+  },
+  {
+   "name": "Phong reflection model",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Blinn–Phong reflection model (Wikipedia Category:Shading (article titles))"
+  },
+  {
+   "name": "Ray tracing",
+   "aliases": [
+    "Ray tracing (graphics)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ray tracing (graphics) (Wikipedia Category:Shading (article titles))"
+  },
+  {
+   "name": "Ray-traced ambient occlusion",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ray-traced ambient occlusion (Wikipedia Category:Shading (article titles))"
+  },
+  {
+   "name": "Screen space directional occlusion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Screen space directional occlusion (Wikipedia Category:Shading (article titles))"
+  },
+  {
+   "name": "Shadow volume",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shadow volume (Wikipedia Category:Shading (article titles))"
+  },
+  {
+   "name": "Relief mapping",
+   "aliases": [
+    "Relief mapping (computer graphics)"
+   ],
+   "judge": "race",
+   "evidence": "Relief mapping (computer graphics) (Wikipedia Category:Texture mapping (article titles))"
+  },
+  {
+   "name": "Polynomial texture mapping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polynomial texture mapping (Wikipedia Category:Texture mapping (article titles))"
+  },
+  {
+   "name": "Beam tracing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beam tracing (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "Cone tracing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cone tracing (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "Distributed ray tracing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Distributed ray tracing (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "Global illumination",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Global illumination (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "Metropolis light transport",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Metropolis light transport (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "Radiosity",
+   "aliases": [
+    "Radiosity (computer graphics)"
+   ],
+   "judge": "leak",
+   "evidence": "Radiosity (computer graphics) (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "Spatiotemporal reservoir resampling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spatiotemporal reservoir resampling (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "Volumetric path tracing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Volumetric path tracing (Wikipedia Category:Global illumination algorithms (article titles))"
+  }
+ ]
+}

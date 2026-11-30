@@ -100,5 +100,20 @@
 "Ward BRDF\tWrap lighting": 0.7,
 "Neural shading\tWrap lighting": 0.44,
 "Neural shading\tTiled deferred shading": 0.85,
-"Relief mapping\tRelief shading": 1.01
+"Relief mapping\tRelief shading": 1.01,
+"Phong reflection model\tPhong shading": 1.37,
+"Beam tracing\tray tracing": 0.99,
+"Distributed ray tracing\tray tracing": 1.0,
+"Blinn-Phong\tPhong reflection model": 1.0,
+"Ray-traced ambient occlusion\tambient occlusion": 1.01,
+"Screen space directional occlusion\tambient occlusion": 0.99,
+"Oren-Nayar\tOren-Nayar reflectance model": 1.92,
+"Path tracing\tVolumetric path tracing": 1.01,
+"Lafortune\tOren-Nayar reflectance model": 0.9,
+"Oren-Nayar reflectance model\tStrauss shading": 0.82,
+"Horizon mapping\tPhoton mapping": 0.78,
+"Oren-Nayar reflectance model\tWard BRDF": 0.96,
+"Cone tracing\tVoxel cone tracing": 1.56,
+"Global illumination\tScreen-space global illumination": 1.01,
+"ReSTIR\tSpatiotemporal reservoir resampling": 1.9
 }

@@ -1,0 +1,291 @@
+{
+ "filesystem": [
+  {
+   "name": "AXFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AdvFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Advanced Disc Filing System",
+   "aliases": [
+    "ADFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disc Filing System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amiga Fast File System",
+   "aliases": [
+    "AFFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amiga Old File System",
+   "aliases": [
+    "OFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Be File System",
+   "aliases": [
+    "BeFS",
+    "BFS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Boot File System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMS file system",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chiron FS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Episode filesystem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extended file system",
+   "aliases": [
+    "ext"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Extent File System",
+   "aliases": [
+    "EFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FAT",
+   "aliases": [
+    "File Allocation Table",
+    "FAT12"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Files-11",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fossil (file system)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fusion-io NVMFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "High Performance File System",
+   "aliases": [
+    "HPFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hierarchical File System (Apple)",
+   "aliases": [
+    "HFS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hierarchical File System (IBM MVS)",
+   "aliases": [
+    "IBM HFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JFS",
+   "aliases": [
+    "JFS (file system)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Log-structured File System (BSD)",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LogFS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MINIX file system",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh File System",
+   "aliases": [
+    "MFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetWare File System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Next3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Novell Storage Services",
+   "aliases": [
+    "NSS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Professional File System",
+   "aliases": [
+    "PFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QNX4FS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reiser4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Smart File System",
+   "aliases": [
+    "SFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StegFS",
+   "aliases": [
+    "Steganographic file system"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TiVo Media File System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tux3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transaction-Safe FAT File System",
+   "aliases": [
+    "TFAT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Veritas File System",
+   "aliases": [
+    "VxFS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xiafs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zFS",
+   "aliases": [
+    "ZFS (z/OS file system)",
+    "IBM zFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CHFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JFFS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "YAFFS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Berkeley Fast File System",
+   "aliases": [
+    "FFS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FATX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MultiVersion File System",
+   "aliases": [
+    "Rational MultiVersion File System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMSDOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compact Disc File System",
+   "aliases": [
+    "CDFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AtheOS File System",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

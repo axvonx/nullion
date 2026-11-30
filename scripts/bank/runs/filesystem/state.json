@@ -1,0 +1,113 @@
+{
+ "id": "filesystem",
+ "stages": {
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T16:23:46+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:23:46+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T16:23:46+00:00",
+   "seconds": 66,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:24:52+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T16:24:52+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:24:52+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T16:24:52+00:00",
+   "seconds": 20,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:25:12+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T16:25:12+00:00",
+   "seconds": 12,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:25:24+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T16:34:25+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:34:32+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T16:34:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:34:32+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T16:34:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:34:33+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 63, pass B kept 55 of 1028 harvested lines"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "99/144 answers have an article (0 found now) (69%); score.py looks up the rest itself"
+  },
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "46/61 -> 52/61 probe answers playable; misses: LittleFS, devtmpfs, bpffs, securityfs, Xenix fs, System V file system, LFS, RT-11 file system, Plan 9 kfs"
+  },
+  "precision (added answers)": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "9/10 sampled additions are members"
+  }
+ },
+ "warnings": [],
+ "harvest": {
+  "batches": 1,
+  "lines": 1028,
+  "summary": "filesystem: 1024 mined lines from 4 sources -> 1 batches in scripts/bank/mined/filesystem"
+ },
+ "filter": [
+  "batch-00.a: 63 kept (112 batch lines already in the bank)",
+  "batch-00.b: 55 kept (112 batch lines already in the bank)"
+ ],
+ "compare": "filesystem: 48 agreed, 19 disputed (28%) across 1 batches",
+ "escalate": "19 disputes in 1 calls -> 14 kept (3 low-confidence -> Inbox), 5 dropped",
+ "samename": "23 look-alike pairs asked; 3 lines took new aliases, 0 candidates joined",
+ "inbox_dropped": [
+  "MINIX file system (suggested: leak)",
+  "QNX4 file system | Qnx4fs (suggested: leak)",
+  "Be File System | BFS Be File System (suggested: leak)"
+ ],
+ "merge": "101 tiered answers, 88 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 47 proposals",
+ "links": "99/144 answers have an article (0 found now)",
+ "search": "filesystem: 144 answers, 0 asked, 0 stale dropped"
+}

@@ -4,9 +4,48 @@
    "repo": "python/cpython",
    "path": "Doc/library",
    "type": "file"
+  },
+  {
+   "repo": "python/cpython",
+   "path": "Lib",
+   "type": "file"
+  },
+  {
+   "repo": "python/cpython",
+   "path": "Modules",
+   "type": "file"
   }
  ],
  "context": [
   "python"
- ]
+ ],
+ "main": {
+  "python/cpython/Modules": [
+   "python/cpython/Modules"
+  ],
+  "python/cpython/Doc/library": [
+   "python/cpython/Doc/library"
+  ],
+  "python/cpython/Lib": [
+   "python/cpython/Lib"
+  ]
+ },
+ "covers": {
+  "pure-Python modules": [
+   "python/cpython/Lib"
+  ],
+  "C extension modules": [
+   "python/cpython/Modules"
+  ],
+  "built-in modules compiled into the interpreter": [
+   "python/cpython/Modules"
+  ],
+  "packages and documented submodules": [
+   "python/cpython/Doc/library",
+   "python/cpython/Lib"
+  ],
+  "runnable tool modules (python -m)": [
+   "python/cpython/Lib"
+  ]
+ }
 }

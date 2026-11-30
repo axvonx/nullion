@@ -1,0 +1,619 @@
+{
+ "data-structure": [
+  {
+   "name": "Association list",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Dancing links",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Non-blocking linked list",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Self-organizing list",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Concurrent hash table",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Count sketch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Counting Bloom filter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ctrie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hash tree",
+   "aliases": [
+    "Hash tree (persistent data structure)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hopscotch hashing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Linear hashing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MinHash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimHash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2–3 heap",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AA tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ball tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Beap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Expression tree",
+   "aliases": [
+    "Binary expression tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Binary space partitioning",
+   "aliases": [
+    "BSP tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cardinal tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cover tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compressed cover tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Double-ended priority queue",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Enfilade (Xanadu)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exponential tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Finger search tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fractal tree index",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Generalized suffix tree",
+   "aliases": [
+    "Generalised suffix tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Heap",
+   "aliases": [
+    "Heap (data structure)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Hilbert R-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iacono's working set structure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K-D heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kinetic heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Left-leaning red–black tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Leftist tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K-ary tree",
+   "aliases": [
+    "M-ary tree"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Metric tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Min/max kd-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ordinal tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PH-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PQ tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palindrome tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parent pointer tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parse tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Priority R-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Priority search tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Queap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R*-tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "R+ tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Random binary tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Randomized binary search tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Range tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Relaxed k-d tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rope",
+   "aliases": [
+    "Rope (data structure)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rose tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPQR tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Search tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Self-balancing binary search tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Simplex tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skew binomial heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stern–Brocot tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strict Fibonacci heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tango tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ternary heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tree",
+   "aliases": [
+    "Tree (abstract data type)",
+    "Tree (data structure)",
+    "Tree structure"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UB-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WAVL tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weak heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weight-balanced tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-fast trie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Y-fast trie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zip tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Winged edge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Doubly connected edge list",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quad-edge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Algebraic decision diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Binary decision diagram",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Binary moment diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zero-suppressed decision diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sentential decision diagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deterministic acyclic finite state automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E-graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Edge list",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GADDAG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Graph",
+   "aliases": [
+    "Graph (abstract data type)",
+    "Graph (data structure)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Graph-structured stack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Incidence matrix",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Propositional directed acyclic graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scene graph",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Skip graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Term graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Approximate membership query filter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Array",
+   "aliases": [
+    "Array (data structure)",
+    "Array (data type)",
+    "Array data structure"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "B*-tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bitboard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bx-tree Moving Object Index",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dancing tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dope vector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FM-index",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hashed array tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iliffe vector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compressed suffix array",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "List",
+   "aliases": [
+    "List (abstract data type)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sparse matrix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Multimap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pagoda",
+   "aliases": [
+    "Pagoda (data structure)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parallel array",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Prefix hash tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Queue",
+   "aliases": [
+    "Queue (abstract data type)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Set",
+   "aliases": [
+    "Set (abstract data type)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sorted array",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Spaghetti stack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stack",
+   "aliases": [
+    "Stack (abstract data type)"
+   ],
+   "judge": "off-by-one"
+  }
+ ]
+}

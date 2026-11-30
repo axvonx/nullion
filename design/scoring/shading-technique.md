@@ -1,16 +1,16 @@
 # Scoring: shading-technique (Name a shading technique)
 
-79 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+92 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 2 (3%) | 4 | 0 |
-| npe | 11 (14%) | 8 | 4 |
-| leak | 0 (0%) | 3 | 0 |
-| race | 7 (9%) | 9 | 1 |
-| heisenbug | 59 (75%) | 55 | 4 |
+| off-by-one | 2 (2%) | 5 | 0 |
+| npe | 11 (12%) | 11 | 4 |
+| leak | 0 (0%) | 5 | 0 |
+| race | 9 (10%) | 16 | 1 |
+| heisenbug | 70 (76%) | 55 | 4 |
 
-Same tier as today: 70/79 (89%).
+Same tier as today: 70/92 (76%).
 
 ## Off-by-one (2)
 
@@ -24,13 +24,13 @@ shadow mapping 2.7 [1243c 201q 0f 0s], deferred shading 2.6 [0c 144q 0f 0s], Pho
 
 
 
-## Race condition (7)
+## Race condition (9)
 
-Path tracing 2.0 [2797c 0q 0f 0s], Halftone shading 1.9 [4452c 0q 0f 0s], Hatching 1.8 [3535c 0q 0f 0s], normal mapping 1.8 [2747c 0q 0f 0s], Stipple shading 1.4 [2579c 0q 0f 0s], subsurface scattering 1.0 [1588c 0q 0f 0s], Thin-film interference 0.7 [3421c 0q 0f 0s]
+Path tracing 2.0 [2797c 0q 0f 0s], Halftone shading 1.9 [4452c 0q 0f 0s], Hatching 1.8 [3535c 0q 0f 0s], normal mapping 1.8 [2747c 0q 0f 0s], Shadow volume 1.6 [1912c 0q 0f 0s], Phong reflection model 1.6 [2470c 0q 0f 0s], Stipple shading 1.4 [2579c 0q 0f 0s], subsurface scattering 1.0 [1588c 0q 0f 0s], Thin-film interference 0.7 [3421c 0q 0f 0s]
 
-## Heisenbug (59)
+## Heisenbug (70)
 
-Procedural shading 2.0 [0c 0q 0f 0s], Rim lighting 1.9 [0c 0q 0f 0s], Hemisphere lighting 1.9 [0c 0q 0f 0s], Deferred lighting 1.8 [0c 0q 0f 0s], Environment mapping 1.6 [356c 0q 0f 0s], Half-Lambert 1.6 [0c 0q 0f 0s], Displacement mapping 1.5 [660c 0q 0f 0s], Tiled deferred shading 1.4 [0c 0q 0f 0s], Radiosity 1.4 [1017c 0q 0f 0s], Image-based lighting 1.4 [314c 0q 0f 0s], Relief mapping 1.3 [151c 0q 0f 0s], Relief shading 1.3 [0c 0q 0f 0s], parallax mapping 1.3 [797c 0q 0f 0s], Disney BRDF 1.3 [0c 0q 0f 0s], Forward+ 1.3 [0c 0q 0f 0s], Wrap lighting 1.2 [0c 0q 0f 0s], Screen-space reflections 1.1 [0c 0q 0f 0s], spherical harmonic lighting 1.1 [178c 0q 0f 0s], visibility buffer 1.1 [0c 0q 0f 0s], MatCap 1.1 [0c 0q 0f 0s], Photon mapping 1.0 [593c 0q 0f 0s], Object-space shading 1.0 [0c 0q 0f 0s], Burley diffuse 0.9 [0c 0q 0f 0s], Cook-Torrance 0.9 [0c 0q 0f 0s], Variable rate shading 0.9 [0c 0q 0f 0s], Screen-space global illumination 0.9 [0c 0q 0f 0s], Schlick BRDF 0.9 [687c 0q 0f 0s], Ambient cube 0.9 [0c 0q 0f 0s], GGX 0.9 [0c 0q 0f 0s], Reyes shading 0.8 [215c 0q 0f 0s], Parallax occlusion mapping 0.8 [512c 0q 0f 0s], Gooch shading 0.8 [450c 0q 0f 0s], clustered shading 0.8 [0c 0q 0f 0s], Virtual point lights 0.7 [0c 0q 0f 0s], Decoupled deferred shading 0.7 [0c 0q 0f 0s], Voxel cone tracing 0.7 [0c 0q 0f 0s], Ward BRDF 0.7 [0c 0q 0f 0s], Texture-space shading 0.7 [0c 0q 0f 0s], Beckmann 0.6 [0c 0q 0f 0s], Minnaert shading 0.6 [0c 0q 0f 0s], Banks shading 0.6 [0c 0q 0f 0s], Reflective shadow maps 0.6 [0c 0q 0f 0s], Lafortune 0.6 [0c 0q 0f 0s], Kulla-Conty 0.6 [0c 0q 0f 0s], Charlie sheen 0.5 [0c 0q 0f 0s], Oren-Nayar 0.5 [574c 0q 0f 0s], Ashikhmin-Shirley 0.5 [0c 0q 0f 0s], ReSTIR 0.5 [0c 0q 0f 0s], Light propagation volumes 0.4 [0c 0q 0f 0s], Linearly transformed cosines 0.4 [0c 0q 0f 0s], He-Torrance-Sillion-Greenberg 0.4 [0c 0q 0f 0s], Spherical Gaussian lighting 0.4 [0c 0q 0f 0s], Marschner 0.4 [0c 0q 0f 0s], Torrance-Sparrow 0.4 [0c 0q 0f 0s], Precomputed radiance transfer 0.3 [0c 0q 0f 0s], Kajiya-Kay 0.3 [0c 0q 0f 0s], Neural shading 0.3 [0c 0q 0f 0s], Strauss shading 0.3 [0c 0q 0f 0s], Hapke 0.1 [173c 0q 0f 0s]
+Procedural shading 2.0 [0c 0q 0f 0s], Per-pixel lighting 1.9 [123c 0q 0f 0s], Rim lighting 1.9 [0c 0q 0f 0s], Hemisphere lighting 1.9 [0c 0q 0f 0s], Deferred lighting 1.8 [0c 0q 0f 0s], Environment mapping 1.6 [356c 0q 0f 0s], Half-Lambert 1.6 [0c 0q 0f 0s], Displacement mapping 1.5 [660c 0q 0f 0s], Global illumination 1.5 [1223c 0q 0f 0s], Tiled deferred shading 1.4 [0c 0q 0f 0s], Radiosity 1.4 [1017c 0q 0f 0s], Image-based lighting 1.4 [314c 0q 0f 0s], Relief mapping 1.3 [151c 0q 0f 0s], Relief shading 1.3 [0c 0q 0f 0s], parallax mapping 1.3 [797c 0q 0f 0s], Disney BRDF 1.3 [0c 0q 0f 0s], Forward+ 1.3 [0c 0q 0f 0s], Ray-traced ambient occlusion 1.2 [81c 0q 0f 0s], Wrap lighting 1.2 [0c 0q 0f 0s], Screen-space reflections 1.1 [0c 0q 0f 0s], spherical harmonic lighting 1.1 [178c 0q 0f 0s], Volumetric path tracing 1.1 [171c 0q 0f 0s], visibility buffer 1.1 [0c 0q 0f 0s], MatCap 1.1 [0c 0q 0f 0s], Distributed ray tracing 1.0 [141c 0q 0f 0s], Photon mapping 1.0 [593c 0q 0f 0s], Object-space shading 1.0 [0c 0q 0f 0s], Beam tracing 1.0 [157c 0q 0f 0s], Burley diffuse 0.9 [0c 0q 0f 0s], Cook-Torrance 0.9 [0c 0q 0f 0s], Variable rate shading 0.9 [0c 0q 0f 0s], Screen-space global illumination 0.9 [0c 0q 0f 0s], Schlick BRDF 0.9 [687c 0q 0f 0s], Ambient cube 0.9 [0c 0q 0f 0s], GGX 0.9 [0c 0q 0f 0s], Reyes shading 0.8 [215c 0q 0f 0s], Parallax occlusion mapping 0.8 [512c 0q 0f 0s], Gooch shading 0.8 [450c 0q 0f 0s], clustered shading 0.8 [0c 0q 0f 0s], Virtual point lights 0.7 [0c 0q 0f 0s], Decoupled deferred shading 0.7 [0c 0q 0f 0s], Voxel cone tracing 0.7 [0c 0q 0f 0s], Ward BRDF 0.7 [0c 0q 0f 0s], Horizon mapping 0.7 [115c 0q 0f 0s], Texture-space shading 0.7 [0c 0q 0f 0s], Cone tracing 0.6 [256c 0q 0f 0s], Beckmann 0.6 [0c 0q 0f 0s], Minnaert shading 0.6 [0c 0q 0f 0s], Banks shading 0.6 [0c 0q 0f 0s], Reflective shadow maps 0.6 [0c 0q 0f 0s], Lafortune 0.6 [0c 0q 0f 0s], Kulla-Conty 0.6 [0c 0q 0f 0s], Charlie sheen 0.5 [0c 0q 0f 0s], Oren-Nayar 0.5 [574c 0q 0f 0s], Screen space directional occlusion 0.5 [231c 0q 0f 0s], ReSTIR 0.5 [1312c 0q 0f 0s], Ashikhmin-Shirley 0.5 [0c 0q 0f 0s], Light propagation volumes 0.4 [0c 0q 0f 0s], Linearly transformed cosines 0.4 [0c 0q 0f 0s], He-Torrance-Sillion-Greenberg 0.4 [0c 0q 0f 0s] ...
 
 ## Confirmed lines the scores disagree with (never moved)
 

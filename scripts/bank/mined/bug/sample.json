@@ -1,0 +1,49 @@
+[
+ {
+  "name": "Sorcerer's Apprentice syndrome",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Lapsed listener problem",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Handle leak",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Scunthorpe problem",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Stale pointer bug",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "GPS week number rollover",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Japanese calendar era bug",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Fragile binary interface problem",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Leap year problem",
+  "aliases": [
+   "Year 1900 problem"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

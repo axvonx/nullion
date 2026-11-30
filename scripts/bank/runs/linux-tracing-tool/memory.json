@@ -1,0 +1,604 @@
+{
+ "subkinds": [
+  {
+   "name": "toolkits and front-ends",
+   "answers": [
+    {
+     "name": "perf",
+     "aliases": [
+      "perf tools",
+      "linux perf",
+      "perf_events",
+      "perf-events"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ftrace",
+     "aliases": [
+      "Ftrace",
+      "function tracer",
+      "kernel ftrace"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "trace-cmd",
+     "aliases": [
+      "trace cmd",
+      "tracecmd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LTTng",
+     "aliases": [
+      "Linux Trace Toolkit next generation",
+      "lttng-tools",
+      "LTTng tools"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SystemTap",
+     "aliases": [
+      "systemtap",
+      "stap",
+      "System Tap"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bpftrace",
+     "aliases": [
+      "bpf trace",
+      "bpftrace tool"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BCC",
+     "aliases": [
+      "BPF Compiler Collection",
+      "bcc tools",
+      "bcc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sysdig",
+     "aliases": [
+      "sysdig tool",
+      "sysdig-probe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Perfetto",
+     "aliases": [
+      "perfetto tracing",
+      "Perfetto tracing suite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rtla",
+     "aliases": [
+      "real-time tracing analysis",
+      "rtla tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DTrace for Linux",
+     "aliases": [
+      "DTrace",
+      "dtrace4linux",
+      "Linux DTrace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ktap",
+     "aliases": [
+      "KTAP",
+      "ktap tracer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "tools/perf",
+     "why": "perf source tree lives here"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Tracing (software)",
+     "why": "broad tracing tools category"
+    }
+   ]
+  },
+  {
+   "name": "ftrace built-in tracers",
+   "answers": [
+    {
+     "name": "function",
+     "aliases": [
+      "function tracer",
+      "function tracing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "function_graph",
+     "aliases": [
+      "function graph",
+      "function-graph",
+      "function_graph tracer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "irqsoff",
+     "aliases": [
+      "irqs off",
+      "irq off tracer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wakeup",
+     "aliases": [
+      "wakeup tracer",
+      "wakeup latency"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "blk",
+     "aliases": [
+      "blk tracer",
+      "block tracer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "preemptoff",
+     "aliases": [
+      "preempt off",
+      "preemptoff tracer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mmiotrace",
+     "aliases": [
+      "mmio trace",
+      "mmio tracer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hwlat",
+     "aliases": [
+      "hardware latency tracer",
+      "hwlat tracer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "osnoise",
+     "aliases": [
+      "os noise tracer",
+      "osnoise tracer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "timerlat",
+     "aliases": [
+      "timer latency tracer",
+      "timerlat tracer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wakeup_rt",
+     "aliases": [
+      "wakeup rt",
+      "wakeup_rt tracer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/kernel/trace",
+     "why": "ftrace tracer implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/trace",
+     "why": "ftrace tracer documentation"
+    }
+   ]
+  },
+  {
+   "name": "probe and event mechanisms",
+   "answers": [
+    {
+     "name": "eBPF",
+     "aliases": [
+      "extended BPF",
+      "ebpf",
+      "BPF"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "kprobes",
+     "aliases": [
+      "kprobe",
+      "kernel probes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "uprobes",
+     "aliases": [
+      "uprobe",
+      "user probes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tracepoints",
+     "aliases": [
+      "tracepoint",
+      "trace points"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "trace events",
+     "aliases": [
+      "trace event",
+      "tracing events"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fprobe",
+     "aliases": [
+      "f-probe",
+      "function probe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eprobes",
+     "aliases": [
+      "eprobe",
+      "event probes"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "user_events",
+     "aliases": [
+      "user events",
+      "userevents"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "kernel/trace",
+     "why": "kernel probe and event code"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "Documentation/trace",
+     "why": "probe and event documentation"
+    }
+   ]
+  },
+  {
+   "name": "named bcc, bpftrace and perf-tools tools",
+   "answers": [
+    {
+     "name": "execsnoop",
+     "aliases": [
+      "exec snoop",
+      "execsnoop tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "opensnoop",
+     "aliases": [
+      "open snoop",
+      "opensnoop tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "biolatency",
+     "aliases": [
+      "bio latency",
+      "biolatency tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "runqlat",
+     "aliases": [
+      "runq latency",
+      "runqlat tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cachestat",
+     "aliases": [
+      "cache stat",
+      "cachestat tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "funccount",
+     "aliases": [
+      "func count",
+      "funccount tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "criticalstat",
+     "aliases": [
+      "critical stat",
+      "criticalstat tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "offcputime",
+     "aliases": [
+      "off cpu time",
+      "offcpu time"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "stackcount",
+     "aliases": [
+      "stack count",
+      "stackcount tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "memleak",
+     "aliases": [
+      "mem leak",
+      "memleak tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "syscount",
+     "aliases": [
+      "sys count",
+      "syscount tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bitesize",
+     "aliases": [
+      "bite size",
+      "bitesize tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "perf-tools",
+     "aliases": [
+      "perf tools collection",
+      "brendangregg perf-tools"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "iovisor/bcc",
+     "path": "tools",
+     "why": "bcc tool scripts"
+    },
+    {
+     "kind": "github",
+     "ref": "bpftrace/bpftrace",
+     "path": "tools",
+     "why": "bpftrace tool scripts"
+    },
+    {
+     "kind": "github",
+     "ref": "brendangregg/perf-tools",
+     "path": "bin",
+     "why": "perf-tools scripts"
+    }
+   ]
+  },
+  {
+   "name": "user-space tracers",
+   "answers": [
+    {
+     "name": "strace",
+     "aliases": [
+      "string trace",
+      "strace tool"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ltrace",
+     "aliases": [
+      "library trace",
+      "ltrace tool"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "uftrace",
+     "aliases": [
+      "u ftrace",
+      "uftrace tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rr",
+     "aliases": [
+      "rr record",
+      "record and replay"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "apitrace",
+     "aliases": [
+      "api trace",
+      "apitrace tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LTTng-UST",
+     "aliases": [
+      "lttng ust",
+      "LTTng user-space tracer",
+      "lttng-ust"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://man7.org/linux/man-pages/man1/strace.1.html",
+     "why": "strace reference page"
+    }
+   ]
+  },
+  {
+   "name": "trace viewers and formats",
+   "answers": [
+    {
+     "name": "KernelShark",
+     "aliases": [
+      "kernel shark",
+      "kernelshark viewer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Trace Compass",
+     "aliases": [
+      "TraceCompass",
+      "trace compass viewer",
+      "Eclipse Trace Compass"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CTF",
+     "aliases": [
+      "Common Trace Format",
+      "ctf format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "babeltrace",
+     "aliases": [
+      "babel trace",
+      "babeltrace2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hotspot",
+     "aliases": [
+      "hotspot perf viewer",
+      "KDAB Hotspot"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "hardware tracing",
+   "answers": [
+    {
+     "name": "Intel PT",
+     "aliases": [
+      "Intel Processor Trace",
+      "intel pt",
+      "Intel PT tracing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CoreSight",
+     "aliases": [
+      "ARM CoreSight",
+      "coresight tracing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Trace Hub",
+     "aliases": [
+      "intel th",
+      "Intel TH",
+      "trace hub"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/hwtracing/coresight",
+     "why": "CoreSight driver code"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/hwtracing/intel_th",
+     "why": "Intel Trace Hub driver code"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/events/intel",
+     "why": "Intel PT support code"
+    }
+   ]
+  }
+ ]
+}

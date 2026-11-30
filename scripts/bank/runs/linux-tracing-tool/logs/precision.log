@@ -7,3 +7,9 @@ stderr: usage: 5170 in, 2974 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-tracing-tool score  [0s, exit 0]
 linux-tracing-tool: precision 95% (19/20), tier ok 18/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-tracing-tool sample 10 --names /Users/axvon/nullion/scripts/bank/runs/linux-tracing-tool/resource-added.json  [0s, exit 0]
+linux-tracing-tool: sampled 2 of 2 unconfirmed answers -> scripts/bank/mined/linux-tracing-tool/sample.json
+
+--- haiku call, 6s, exit 0, prompt 6841 chars, stdout 470 chars
+{"cthreads": {"member": false, "tier_ok": false, "why": "cthreads_example is a bcc example file, not a tool, and cthreads names a C threads library rather than a tracing tool or facility. Out of scope."}, "hisi-ptt": {"member": true, "tier_ok": true, "why": "Documentation/trace/hisi-ptt.rst documents the HiSilicon PTT (Performance Trace and Tuning) hardware trace facility on Linux, which the scope lists as in-scope hardware tracing. Niche enough to fit Heisenbug."}}
+stderr: usage: 3904 in, 984 out

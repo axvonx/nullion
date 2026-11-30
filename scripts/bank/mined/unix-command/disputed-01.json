@@ -1,0 +1,35 @@
+[
+ {
+  "name": "stdbuf",
+  "a": {
+   "name": "stdbuf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ls",
+  "a": {
+   "name": "ls",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ls-dir (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lsclocks",
+  "a": null,
+  "b": {
+   "name": "lsclocks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lsclocks.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

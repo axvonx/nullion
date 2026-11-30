@@ -1,0 +1,81 @@
+{
+ "linux-tracing-tool": [
+  {
+   "name": "preemptoff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ftrace built-in tracer, in scope"
+  },
+  {
+   "name": "preemptirqsoff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named ftrace tracer, in scope"
+  },
+  {
+   "name": "wakeup_rt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ftrace built-in tracer, in scope"
+  },
+  {
+   "name": "tcpcong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bcc tool; only example file seen"
+  },
+  {
+   "name": "sslsniff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named bcc tool, traces SSL data"
+  },
+  {
+   "name": "criticalstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named tool, explicitly in scope"
+  },
+  {
+   "name": "cpudist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named bcc tool, traces on-CPU time"
+  },
+  {
+   "name": "perf",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "perf toolkit, explicitly in scope"
+  },
+  {
+   "name": "bpftrace",
+   "aliases": [],
+   "judge": "npe",
+   "why": "tracing toolkit, explicitly in scope"
+  },
+  {
+   "name": "BCC",
+   "aliases": [
+    "BPF Compiler Collection"
+   ],
+   "judge": "npe",
+   "why": "bcc toolkit, explicitly in scope"
+  },
+  {
+   "name": "hisi-ptt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "hardware PCIe trace on Linux; doc only"
+  },
+  {
+   "name": "vfsstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bcc VFS tracer; may be a counter"
+  }
+ ]
+}

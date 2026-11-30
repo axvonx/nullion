@@ -29,11 +29,66 @@
    "repo": "freebsd/freebsd-src",
    "path": "usr.bin",
    "type": "dir"
+  },
+  {
+   "repo": "coreutils/coreutils",
+   "path": "src",
+   "type": "file"
   }
  ],
  "context": [
   "command",
   "unix",
   "shell"
- ]
+ ],
+ "main": {
+  "coreutils/coreutils/src": [
+   "coreutils/coreutils/src"
+  ],
+  "util-linux/util-linux/sys-utils": [
+   "util-linux/util-linux/sys-utils"
+  ],
+  "util-linux/util-linux/misc-utils": [
+   "util-linux/util-linux/misc-utils"
+  ],
+  "freebsd/freebsd-src/usr.bin": [
+   "freebsd/freebsd-src/usr.bin"
+  ],
+  "util-linux/util-linux/text-utils": [
+   "util-linux/util-linux/text-utils"
+  ]
+ },
+ "covers": {
+  "file and text utilities": [
+   "coreutils/coreutils/src",
+   "freebsd/freebsd-src/usr.bin",
+   "util-linux/util-linux/text-utils"
+  ],
+  "shell builtins that also ship as standalone programs": [
+   "coreutils/coreutils/src",
+   "freebsd/freebsd-src/bin"
+  ],
+  "process and system inspection": [
+   "freebsd/freebsd-src/bin"
+  ],
+  "archiving and compression": [
+   "coreutils/coreutils/src",
+   "freebsd/freebsd-src/usr.bin"
+  ],
+  "networking clients and tools": [
+   "freebsd/freebsd-src/bin",
+   "freebsd/freebsd-src/usr.bin"
+  ],
+  "user and permission tools": [
+   "freebsd/freebsd-src/usr.bin"
+  ],
+  "disk and filesystem tools": [
+   "util-linux/util-linux/misc-utils",
+   "util-linux/util-linux/sys-utils"
+  ],
+  "build and scripting utilities named in standard toolsets": [
+   "coreutils/coreutils/src",
+   "freebsd/freebsd-src/usr.bin"
+  ]
+ }
 }

@@ -1,102 +1,12 @@
 {
- "kprobes": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Kernel probe mechanism listed in scope; source line 'kprobes' in torvalds/linux Documentation/trace. Tier matches the npe example."
- },
- "tpoint": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named perf-tools script ('tpoint' in brendangregg/perf-tools/bin), which counts as a tool under the scope. Deep-internals tier is plausible."
- },
- "rdmaucma": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('rdmaucma' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "ext4dist": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('ext4dist' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "btrfsdist": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('btrfsdist' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "fileslower": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('fileslower' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "tcpcong": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('tcpcong' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "strace": {
-  "member": true,
-  "tier_ok": true,
-  "why": "User-space tracer listed in scope. A Wikipedia article 'Strace' exists, so it is not false on recall alone. Off-by-one tier is correct."
- },
- "tclobjnew": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('tclobjnew' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "dcstat": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('dcstat' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "bindsnoop": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('bindsnoop' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "rubycalls": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('rubycalls' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "solisten": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('solisten' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "pidpersec": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('pidpersec' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "biolatpcts": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('biolatpcts' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "kprobe": {
+ "cthreads": {
   "member": false,
-  "tier_ok": true,
-  "why": "Singular inflection of 'kprobes', which is already kept, so it is an alias rather than a new entry under the membership rule. Tier matches kprobes."
- },
- "uprobes": {
-  "member": true,
   "tier_ok": false,
-  "why": "Kernel probe mechanism listed in scope and sourced from 'uprobetracer' in torvalds/linux Documentation/trace. The spec's example places it in the leak tier, and a widely known probe mechanism is not heisenbug-level."
+  "why": "cthreads_example is a bcc example file, not a tool, and cthreads names a C threads library rather than a tracing tool or facility. Out of scope."
  },
- "BCC": {
+ "hisi-ptt": {
   "member": true,
   "tier_ok": true,
-  "why": "Toolkit named in scope. Its Wikipedia disambiguation page supports existence, and the npe tier is plausible for a well-known toolkit."
- },
- "tclflow": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named bcc tool ('tclflow' in iovisor/bcc/tools). Specialist tier is plausible."
- },
- "trace-cmd": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Toolkit listed in scope and in the npe example. Wikipedia 'Ftrace' article covers it as a front-end for ftrace."
+  "why": "Documentation/trace/hisi-ptt.rst documents the HiSilicon PTT (Performance Trace and Tuning) hardware trace facility on Linux, which the scope lists as in-scope hardware tracing. Niche enough to fit Heisenbug."
  }
 }

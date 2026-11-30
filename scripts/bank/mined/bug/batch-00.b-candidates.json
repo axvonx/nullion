@@ -1,0 +1,72 @@
+{
+ "bug": [
+  {
+   "name": "Deadlock",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Deadlock (computer science) (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Y2K",
+   "aliases": [
+    "Year 2000 problem"
+   ],
+   "judge": "npe",
+   "evidence": "Year 2000 problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Year 1900 problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Year 1900 problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Leap year problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Leap year problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "GPS week number rollover",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPS week number rollover (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Japanese calendar era bug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Japanese calendar era bug (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Racetrack problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Racetrack problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Lapsed listener problem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lapsed listener problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Stale pointer bug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Stale pointer bug (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Handle leak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Handle leak (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Scunthorpe problem",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Scunthorpe problem (Wikipedia Category:Software bugs (article titles))"
+  }
+ ]
+}

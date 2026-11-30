@@ -1,0 +1,96 @@
+{
+ "bug": [
+  {
+   "name": "Handle leak",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Stale pointer bug",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lapsed listener problem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Leap year problem",
+   "aliases": [
+    "Year 1900 problem"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Fragile binary interface problem",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Sorcerer's Apprentice syndrome",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPS week number rollover",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Japanese calendar era bug",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Scunthorpe problem",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Leap year problem ← Year 1900 problem"
+  ],
+  "decisions": [
+   {
+    "a": "Y2K",
+    "b": "Leap year problem",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Y2K",
+    "b": "Year 1900 problem",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Y2038",
+    "b": "Leap year problem",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Y2038",
+    "b": "Year 1900 problem",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leap year problem",
+    "b": "Year 1900 problem",
+    "score": 1.33,
+    "vetted": "same",
+    "same": true
+   }
+  ]
+ }
+}

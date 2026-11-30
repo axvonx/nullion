@@ -489,11 +489,8 @@ def attribute(p, cid: str) -> tuple[dict[tuple[str, str], int], int]:
 OVERRIDES: dict[str, list[tuple[str, str]]] = {
     # commit d90ba3b "Repair today's 5 placeholder categories: Wikidata (languages, OSes, sorting)": the lists were
     # hand-written, then extended from Wikidata (scripts/wikidata-merge.py). (sorting-algorithm left this table when
-    # its 2026-11-30 re-source gave it a plan whose harvest attribution can read.)
+    # its 2026-11-30 re-source gave it a plan whose harvest attribution can read; filesystem likewise.)
     "programming-language": [WIKIDATA],
-    # no build record names a source (commits a1f76e5, d7fc934; its mined batches were deleted); 66 of 101 tiered
-    # answers (65%) resolve to an English Wikipedia article in the local index (wikilocal.resolve on name or alias).
-    "filesystem": [WIKIPEDIA],
     # plan source riscv/riscv-isa-manual (design/source-audit/riscv-extension.md); the extensions are defined by the
     # RISC-V specifications. The filter kept the names from memory, so no line-level evidence exists.
     "riscv-extension": [S("RISC-V specifications", "https://riscv.org/specifications/")],

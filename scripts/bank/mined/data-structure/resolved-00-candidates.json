@@ -1,0 +1,253 @@
+{
+ "data-structure": [
+  {
+   "name": "Difference list",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Functional linked-list variant, Hughes"
+  },
+  {
+   "name": "Linked data structure",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Generic linked family term; ambiguous"
+  },
+  {
+   "name": "Coalesced hashing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named hashing scheme, Knuth-era"
+  },
+  {
+   "name": "Dynamic perfect hashing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named dynamic perfect hashing design"
+  },
+  {
+   "name": "Extendible hashing",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named disk-index hashing design"
+  },
+  {
+   "name": "AF-heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named adaptive heap variant"
+  },
+  {
+   "name": "Adaptive k-d tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named k-d tree variant"
+  },
+  {
+   "name": "Addressable heap",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standard heap-with-handles design"
+  },
+  {
+   "name": "B-heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named cache-efficient heap variant"
+  },
+  {
+   "name": "Bounding interval hierarchy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named ray-tracing hierarchy"
+  },
+  {
+   "name": "Bounding volume hierarchy",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standard graphics tree structure"
+  },
+  {
+   "name": "HAT-trie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named cache-conscious trie"
+  },
+  {
+   "name": "Hash trie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named hash-based trie design"
+  },
+  {
+   "name": "Implicit k-d tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named implicit k-d variant"
+  },
+  {
+   "name": "K-D-B-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named k-d/B-tree hybrid"
+  },
+  {
+   "name": "Kinetic hanger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kinetic data structure; name unsure"
+  },
+  {
+   "name": "Kinetic heater",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kinetic data structure; name unsure"
+  },
+  {
+   "name": "Left-child right-sibling binary tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named tree representation variant"
+  },
+  {
+   "name": "Linear octree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named linear octree representation"
+  },
+  {
+   "name": "Mergeable heap",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standard heap family with merge"
+  },
+  {
+   "name": "Optimal binary search tree",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Textbook binary search tree variant"
+  },
+  {
+   "name": "Ternary search tree",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named trie variant, Bentley-Sedgewick"
+  },
+  {
+   "name": "Ternary tree",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Generic tree kind"
+  },
+  {
+   "name": "Threaded binary tree",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Textbook binary tree variant"
+  },
+  {
+   "name": "Vantage-point tree",
+   "aliases": [
+    "VP-tree"
+   ],
+   "judge": "heisenbug",
+   "why": "Named metric-space tree"
+  },
+  {
+   "name": "Disjoint-set",
+   "aliases": [
+    "Disjoint-set data structure"
+   ],
+   "judge": "leak",
+   "why": "Named union-find structure"
+  },
+  {
+   "name": "Multiset",
+   "aliases": [
+    "Multiset (abstract data type)"
+   ],
+   "judge": "leak",
+   "why": "Standard bag abstract type"
+  },
+  {
+   "name": "Variable-length array",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "C language array kind; may not count"
+  },
+  {
+   "name": "Zipper",
+   "aliases": [
+    "Zipper (data structure)"
+   ],
+   "judge": "leak",
+   "why": "Named functional cursor structure"
+  },
+  {
+   "name": "And-inverter graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named graph in synthesis tools"
+  },
+  {
+   "name": "Hash calendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Hashing scheme name unsure"
+  },
+  {
+   "name": "Spiral hashing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named hashing scheme, Wikipedia-listed"
+  },
+  {
+   "name": "Anatree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure tree; name unsure"
+  },
+  {
+   "name": "Binary expression tree",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Textbook compiler tree"
+  },
+  {
+   "name": "Conc-tree list",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named concatenation tree, Scala"
+  },
+  {
+   "name": "Doubly logarithmic tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named loglog-depth tree"
+  },
+  {
+   "name": "M-ary tree",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Generic m-ary tree kind"
+  },
+  {
+   "name": "Program structure tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named compiler program structure"
+  },
+  {
+   "name": "Shadow heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Heap name unsure"
+  }
+ ]
+}

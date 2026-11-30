@@ -1,0 +1,62 @@
+{
+ "bug": [
+  {
+   "name": "Software bug",
+   "aliases": [
+    "software defect"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Shellshock (software bug) (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Deadlock",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Deadlock (computer science) (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Handle leak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Handle leak (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Stale pointer bug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Stale pointer bug (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Year 2000 problem",
+   "aliases": [
+    "Y2K"
+   ],
+   "judge": "npe",
+   "evidence": "Year 2000 problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Leap year problem",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Leap year problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Lapsed listener problem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lapsed listener problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Fragile binary interface problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fragile binary interface problem (Wikipedia Category:Software bugs (article titles))"
+  },
+  {
+   "name": "Sorcerer's Apprentice syndrome",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sorcerer's Apprentice syndrome (Wikipedia Category:Software bugs (article titles))"
+  }
+ ]
+}

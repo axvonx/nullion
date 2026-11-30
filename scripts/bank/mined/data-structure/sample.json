@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Doubly logarithmic tree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VP-tree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Min/max kd-tree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Non-blocking linked list",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Weak heap",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Self-balancing binary search tree",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "B-heap",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Winged edge",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Game tree",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cover tree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

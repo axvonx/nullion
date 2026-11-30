@@ -11,6 +11,11 @@ Any named technique for computing how a rendered surface is shaded or lit, from 
 - light transport and environment lighting: ray tracing, ambient occlusion, subsurface scattering, spherical harmonic lighting
 - pipeline and visibility schemes for shading: deferred shading, clustered shading, visibility buffer
 
+## Main sources
+- Shading: shading articles (33 names new to the bank)
+- Global illumination algorithms: global illumination methods (16 names new to the bank)
+- Texture mapping: surface detail methods (12 names new to the bank)
+
 ## In
 - Any named shading or lighting technique in the Accepts sense, identified by its algorithm name, paper name, or common name (cel shading, Blinn-Phong).
 - Techniques whose names describe the method rather than a person (normal mapping, ambient occlusion).

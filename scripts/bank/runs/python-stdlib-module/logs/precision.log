@@ -1,0 +1,6 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py python-stdlib-module sample 10 --names /Users/axvon/nullion/scripts/bank/runs/python-stdlib-module/resource-added.json  [0s, exit 0]
+python-stdlib-module: sampled 4 of 4 unconfirmed answers -> scripts/bank/mined/python-stdlib-module/sample.json
+
+--- haiku call, 6s, exit 0, prompt 6483 chars, stdout 839 chars
+{"posixpath": {"member": true, "tier_ok": true, "why": "Lib/posixpath.py is a pure-Python stdlib module in python/cpython/Lib. It is the module behind os.path on POSIX. Its deep-internals tier fits."}, "opcode": {"member": true, "tier_ok": true, "why": "Lib/opcode.py is a stdlib module in python/cpython/Lib, and the library docs cover opcode metadata. Obscure internals fit the heisenbug tier."}, "ntpath": {"member": true, "tier_ok": true, "why": "Lib/ntpath.py is a pure-Python stdlib module in python/cpython/Lib, the Windows counterpart of posixpath. It is a distinct module, not an alias. Its deep-internals tier fits."}, "cProfile": {"member": true, "tier_ok": true, "why": "Lib/cProfile.py is a documented stdlib module in python/cpython/Lib and is runnable with python -m. Many Python developers know it, so the npe tier fits."}}
+stderr: usage: 3626 in, 1037 out

@@ -1,0 +1,650 @@
+{
+ "subkinds": [
+  {
+   "name": "file and text utilities",
+   "answers": [
+    {
+     "name": "ls",
+     "aliases": [
+      "list",
+      "list files"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "grep",
+     "aliases": [
+      "global regex print",
+      "global regular expression print"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "cut",
+     "aliases": [
+      "cut fields",
+      "cut columns"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tr",
+     "aliases": [
+      "translate",
+      "translate chars"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "uniq",
+     "aliases": [
+      "unique lines",
+      "unique"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "join",
+     "aliases": [
+      "relational join",
+      "join files"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "comm",
+     "aliases": [
+      "compare sorted",
+      "compare files"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "paste",
+     "aliases": [
+      "merge lines",
+      "paste columns"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "coreutils/coreutils",
+     "path": "src",
+     "why": "GNU text utilities such as ls, cut, tr, uniq, join, comm, paste"
+    },
+    {
+     "kind": "github",
+     "ref": "util-linux/util-linux",
+     "path": "text-utils",
+     "why": "util-linux text tools"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "usr.bin",
+     "why": "BSD text tools such as grep, sed, awk, sort"
+    }
+   ]
+  },
+  {
+   "name": "shell builtins that also ship as standalone programs",
+   "answers": [
+    {
+     "name": "echo",
+     "aliases": [
+      "print",
+      "echo command"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "test",
+     "aliases": [
+      "test command",
+      "test expression"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "printf",
+     "aliases": [
+      "print formatted",
+      "format print"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pwd",
+     "aliases": [
+      "print working directory",
+      "working directory"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "kill",
+     "aliases": [
+      "send signal",
+      "kill process"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "false",
+     "aliases": [
+      "false command",
+      "false builtin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "true",
+     "aliases": [
+      "true command",
+      "true builtin"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "coreutils/coreutils",
+     "path": "src",
+     "why": "standalone true, false, echo, printf, pwd, test"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "bin",
+     "why": "BSD standalone echo, test, kill, pwd"
+    }
+   ]
+  },
+  {
+   "name": "process and system inspection",
+   "answers": [
+    {
+     "name": "ps",
+     "aliases": [
+      "process status",
+      "process list"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "df",
+     "aliases": [
+      "disk free",
+      "disk space"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "uptime",
+     "aliases": [
+      "up time",
+      "system uptime"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "free",
+     "aliases": [
+      "free memory",
+      "memory usage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "uname",
+     "aliases": [
+      "unix name",
+      "system name"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "vmstat",
+     "aliases": [
+      "virtual memory statistics",
+      "vm stat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iostat",
+     "aliases": [
+      "io statistics",
+      "io stat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lsof",
+     "aliases": [
+      "list open files",
+      "open files"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "bin",
+     "why": "BSD ps, df, uname"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/cmd",
+     "why": "illumos system commands"
+    }
+   ]
+  },
+  {
+   "name": "archiving and compression",
+   "answers": [
+    {
+     "name": "tar",
+     "aliases": [
+      "tape archive",
+      "tar archive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "gzip",
+     "aliases": [
+      "gnu zip",
+      "gunzip"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bzip2",
+     "aliases": [
+      "bz2",
+      "bzip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xz",
+     "aliases": [
+      "xz utils",
+      "xzip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cpio",
+     "aliases": [
+      "copy in out",
+      "cpio archive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pax",
+     "aliases": [
+      "portable archive",
+      "posix archive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "compress",
+     "aliases": [
+      "lzw compress",
+      "compress utility"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "usr.bin",
+     "why": "BSD tar, gzip, bzip2, xz, compress, pax"
+    },
+    {
+     "kind": "github",
+     "ref": "coreutils/coreutils",
+     "path": "src",
+     "why": "GNU compression helpers"
+    }
+   ]
+  },
+  {
+   "name": "networking clients and tools",
+   "answers": [
+    {
+     "name": "ping",
+     "aliases": [
+      "icmp ping",
+      "ping test"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "curl",
+     "aliases": [
+      "client url",
+      "curl tool"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "traceroute",
+     "aliases": [
+      "trace route",
+      "tracert"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "netstat",
+     "aliases": [
+      "network statistics",
+      "net stat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ifconfig",
+     "aliases": [
+      "interface config",
+      "if config"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "nc",
+     "aliases": [
+      "netcat",
+      "net cat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "arp",
+     "aliases": [
+      "address resolution",
+      "arp table"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "route",
+     "aliases": [
+      "routing table",
+      "route table"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "usr.bin",
+     "why": "BSD netstat, nc and networking clients"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "bin",
+     "why": "BSD ping and network utilities"
+    }
+   ]
+  },
+  {
+   "name": "user and permission tools",
+   "answers": [
+    {
+     "name": "chmod",
+     "aliases": [
+      "change mode",
+      "change permissions"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sudo",
+     "aliases": [
+      "superuser do",
+      "run as root"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "chown",
+     "aliases": [
+      "change owner",
+      "change ownership"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "id",
+     "aliases": [
+      "user id",
+      "user identity"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "passwd",
+     "aliases": [
+      "password",
+      "change password"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "groups",
+     "aliases": [
+      "show groups",
+      "user groups"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "newgrp",
+     "aliases": [
+      "new group",
+      "switch group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "chsh",
+     "aliases": [
+      "change shell",
+      "change login shell"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "usr.bin",
+     "why": "BSD id, groups, passwd, chsh"
+    },
+    {
+     "kind": "local",
+     "ref": "src/illumos-gate",
+     "path": "usr/src/cmd",
+     "why": "illumos user and permission commands"
+    }
+   ]
+  },
+  {
+   "name": "disk and filesystem tools",
+   "answers": [
+    {
+     "name": "mount",
+     "aliases": [
+      "mount fs",
+      "mount filesystem"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "fdisk",
+     "aliases": [
+      "partition editor",
+      "fdisk partition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fsck",
+     "aliases": [
+      "file system check",
+      "filesystem check"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "lsblk",
+     "aliases": [
+      "list block devices",
+      "block devices"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "blkid",
+     "aliases": [
+      "block id",
+      "block device id"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "losetup",
+     "aliases": [
+      "loop setup",
+      "loop device"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mkswap",
+     "aliases": [
+      "make swap",
+      "swap setup"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "util-linux/util-linux",
+     "path": "misc-utils",
+     "why": "util-linux lsblk, blkid and disk tools"
+    },
+    {
+     "kind": "github",
+     "ref": "util-linux/util-linux",
+     "path": "sys-utils",
+     "why": "util-linux system and mount tools"
+    }
+   ]
+  },
+  {
+   "name": "build and scripting utilities",
+   "answers": [
+    {
+     "name": "make",
+     "aliases": [
+      "gnu make",
+      "build make"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "env",
+     "aliases": [
+      "environment",
+      "run with env"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "expr",
+     "aliases": [
+      "expression",
+      "evaluate expression"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "nohup",
+     "aliases": [
+      "no hangup",
+      "no hang up"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xargs",
+     "aliases": [
+      "extended args",
+      "x args"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "timeout",
+     "aliases": [
+      "timeout command",
+      "run with timeout"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "script",
+     "aliases": [
+      "typescript",
+      "record session"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "at",
+     "aliases": [
+      "at job",
+      "scheduled job"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "coreutils/coreutils",
+     "path": "src",
+     "why": "GNU env, expr, nohup, timeout"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "usr.bin",
+     "why": "BSD make, xargs, script, env"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "wiki": [
+  "Category:Disk file systems",
+  "Category:Flash file systems"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Comparison_of_file_systems.links.txt",
+   "regex": "^(.+)$"
+  },
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_file_systems.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "main": {
+  "List of file systems": [
+   "refs/wikipedia-lists/List_of_file_systems.links.txt"
+  ],
+  "Comparison of file systems": [
+   "refs/wikipedia-lists/Comparison_of_file_systems.links.txt"
+  ],
+  "Disk file systems": [
+   "Category:Disk file systems"
+  ],
+  "Flash file systems": [
+   "Category:Flash file systems"
+  ]
+ },
+ "covers": {
+  "on-disk general-purpose": [
+   "Category:Disk file systems",
+   "refs/wikipedia-lists/Comparison_of_file_systems.links.txt"
+  ],
+  "flash and embedded": [
+   "Category:Flash file systems",
+   "refs/wikipedia-lists/List_of_file_systems.links.txt"
+  ],
+  "read-only and archive": [
+   "refs/wikipedia-lists/Comparison_of_file_systems.links.txt"
+  ],
+  "historic": [
+   "Category:Disk file systems",
+   "refs/wikipedia-lists/List_of_file_systems.links.txt"
+  ]
+ }
+}

@@ -1,0 +1,601 @@
+{
+ "subkinds": [
+  {
+   "name": "permissive",
+   "answers": [
+    {
+     "name": "MIT",
+     "aliases": [
+      "MIT License",
+      "Expat"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BSD-3-Clause",
+     "aliases": [
+      "BSD 3-Clause",
+      "New BSD",
+      "Modified BSD"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Apache-2.0",
+     "aliases": [
+      "Apache License 2.0",
+      "Apache 2",
+      "Apache 2.0"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BSD-2-Clause",
+     "aliases": [
+      "BSD 2-Clause",
+      "Simplified BSD",
+      "FreeBSD License"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ISC",
+     "aliases": [
+      "ISC License"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zlib",
+     "aliases": [
+      "zlib License"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Boost-1.0",
+     "aliases": [
+      "BSL-1.0",
+      "Boost Software License",
+      "Boost License"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "X11",
+     "aliases": [
+      "X11 License",
+      "MIT/X11"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PSF-2.0",
+     "aliases": [
+      "Python Software Foundation License",
+      "PSF License"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PostgreSQL",
+     "aliases": [
+      "PostgreSQL License"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Python-2.0",
+     "aliases": [
+      "Python License"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NCSA",
+     "aliases": [
+      "University of Illinois/NCSA Open Source License",
+      "UIUC License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UPL-1.0",
+     "aliases": [
+      "Universal Permissive License",
+      "Universal Permissive License 1.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MIT-0",
+     "aliases": [
+      "MIT No Attribution",
+      "MIT No Attribution License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BSD-4-Clause",
+     "aliases": [
+      "BSD 4-Clause",
+      "Original BSD",
+      "BSD with advertising clause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenSSL",
+     "aliases": [
+      "OpenSSL License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Libpng",
+     "aliases": [
+      "libpng License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PHP-3.01",
+     "aliases": [
+      "PHP License 3.01",
+      "PHP License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ruby",
+     "aliases": [
+      "Ruby License",
+      "Ruby BSD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MS-PL",
+     "aliases": [
+      "Microsoft Public License"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.json",
+     "why": "license comparison table with permissive licenses"
+    },
+    {
+     "kind": "github",
+     "ref": "spdx/license-list-data",
+     "path": "json/details",
+     "why": "SPDX per-license records"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/spdx-licenses.json",
+     "why": "SPDX license list"
+    }
+   ]
+  },
+  {
+   "name": "copyleft",
+   "answers": [
+    {
+     "name": "GPL-2.0",
+     "aliases": [
+      "GNU General Public License v2",
+      "GPLv2",
+      "GPL-2.0-only"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GPL-3.0",
+     "aliases": [
+      "GNU General Public License v3",
+      "GPLv3",
+      "GPL-3.0-only"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LGPL-2.1",
+     "aliases": [
+      "GNU Lesser General Public License v2.1",
+      "LGPLv2.1",
+      "LGPL-2.1-only"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AGPL-3.0",
+     "aliases": [
+      "GNU Affero General Public License v3",
+      "AGPLv3",
+      "AGPL-3.0-only"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MPL-2.0",
+     "aliases": [
+      "Mozilla Public License 2.0",
+      "MPL 2.0"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EPL-2.0",
+     "aliases": [
+      "Eclipse Public License 2.0",
+      "EPL 2.0"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LGPL-3.0",
+     "aliases": [
+      "GNU Lesser General Public License v3",
+      "LGPLv3",
+      "LGPL-3.0-only"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CDDL-1.0",
+     "aliases": [
+      "Common Development and Distribution License",
+      "CDDL 1.0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EPL-1.0",
+     "aliases": [
+      "Eclipse Public License 1.0",
+      "EPL 1.0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Artistic-2.0",
+     "aliases": [
+      "Artistic License 2.0",
+      "Perl Artistic License"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EUPL-1.2",
+     "aliases": [
+      "European Union Public Licence 1.2",
+      "EUPL 1.2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LGPL-2.0",
+     "aliases": [
+      "GNU Library General Public License v2",
+      "LGPL-2.0-only"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OSL-3.0",
+     "aliases": [
+      "Open Software License 3.0",
+      "Open Software License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CPAL-1.0",
+     "aliases": [
+      "Common Public Attribution License 1.0",
+      "Common Public Attribution License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CECILL-2.1",
+     "aliases": [
+      "CeCILL License 2.1",
+      "CeCILL 2.1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sleepycat",
+     "aliases": [
+      "Sleepycat License",
+      "Berkeley DB License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MPL-1.1",
+     "aliases": [
+      "Mozilla Public License 1.1",
+      "MPL 1.1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NPL-1.1",
+     "aliases": [
+      "Netscape Public License 1.1",
+      "Netscape Public License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Watcom-1.0",
+     "aliases": [
+      "Sybase Open Watcom Public License 1.0",
+      "Watcom Public License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QPL-1.0",
+     "aliases": [
+      "Qt Public License 1.0",
+      "Q Public License"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.json",
+     "why": "license comparison table with copyleft licenses"
+    },
+    {
+     "kind": "github",
+     "ref": "spdx/license-list-data",
+     "path": "json/details",
+     "why": "SPDX per-license records"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/spdx-licenses.json",
+     "why": "SPDX license list"
+    }
+   ]
+  },
+  {
+   "name": "public-domain dedications and do-what-you-want",
+   "answers": [
+    {
+     "name": "Unlicense",
+     "aliases": [
+      "The Unlicense",
+      "Unlicence"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CC0-1.0",
+     "aliases": [
+      "CC0 1.0 Universal",
+      "CC0"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WTFPL",
+     "aliases": [
+      "Do What The F*** You Want To Public License",
+      "Do What The Fuck You Want"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GLWTPL",
+     "aliases": [
+      "Good Luck With That Public License",
+      "Good Luck With That"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "0BSD",
+     "aliases": [
+      "BSD Zero Clause License",
+      "Zero-Clause BSD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PDDL-1.0",
+     "aliases": [
+      "Open Data Commons Public Domain Dedication and License",
+      "PDDL 1.0"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/spdx-licenses.json",
+     "why": "SPDX license list with dedication licenses"
+    },
+    {
+     "kind": "github",
+     "ref": "spdx/license-list-data",
+     "path": "json/details",
+     "why": "SPDX per-license records"
+    },
+    {
+     "kind": "url",
+     "ref": "https://spdx.org/licenses/",
+     "why": "SPDX license index"
+    }
+   ]
+  },
+  {
+   "name": "source-available and network-restricted",
+   "answers": [
+    {
+     "name": "SSPL-1.0",
+     "aliases": [
+      "Server Side Public License",
+      "SSPL"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BUSL-1.1",
+     "aliases": [
+      "Business Source License 1.1",
+      "Business Source License",
+      "BSL"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Elastic-2.0",
+     "aliases": [
+      "Elastic License 2.0",
+      "Elastic License"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Commons Clause",
+     "aliases": [
+      "Commons Clause License",
+      "Commons Clause License Condition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PolyForm-Noncommercial-1.0.0",
+     "aliases": [
+      "PolyForm Noncommercial License 1.0.0",
+      "PolyForm Noncommercial"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PolyForm-Shield-1.0.0",
+     "aliases": [
+      "PolyForm Shield License 1.0.0",
+      "PolyForm Shield"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "spdx/license-list-data",
+     "path": "json/details",
+     "why": "SPDX per-license records"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/spdx-licenses.json",
+     "why": "SPDX license list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://spdx.org/licenses/",
+     "why": "SPDX license index"
+    }
+   ]
+  },
+  {
+   "name": "academic, historical and joke",
+   "answers": [
+    {
+     "name": "Beerware",
+     "aliases": [
+      "Beer-ware",
+      "Beer ware license"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sendmail",
+     "aliases": [
+      "Sendmail License"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vim",
+     "aliases": [
+      "Vim License",
+      "Vim charityware"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Spencer-86",
+     "aliases": [
+      "Henry Spencer License",
+      "Spencer 86"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NTP",
+     "aliases": [
+      "NTP License",
+      "Network Time Protocol License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fair",
+     "aliases": [
+      "Fair License",
+      "Fair License Agreement"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Naumen",
+     "aliases": [
+      "Naumen Public License"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HPND",
+     "aliases": [
+      "Historical Permission Notice and Disclaimer",
+      "HPND License"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/spdx-licenses.json",
+     "why": "SPDX license list with historical licenses"
+    },
+    {
+     "kind": "github",
+     "ref": "spdx/license-list-data",
+     "path": "json/details",
+     "why": "SPDX per-license records"
+    },
+    {
+     "kind": "url",
+     "ref": "https://spdx.org/licenses/",
+     "why": "SPDX license index"
+    }
+   ]
+  }
+ ]
+}

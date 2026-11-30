@@ -314,5 +314,57 @@
  "Ambient cube": {
   "score": 0.86,
   "confidence": 0.68
+ },
+ "Phong reflection model": {
+  "score": 1.61,
+  "confidence": 0.61
+ },
+ "Per-pixel lighting": {
+  "score": 1.95,
+  "confidence": 0.57
+ },
+ "Shadow volume": {
+  "score": 1.62,
+  "confidence": 0.57
+ },
+ "Global illumination": {
+  "score": 1.5,
+  "confidence": 0.63
+ },
+ "Ray-traced ambient occlusion": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "Polynomial texture mapping": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Horizon mapping": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Screen space directional occlusion": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Beam tracing": {
+  "score": 0.96,
+  "confidence": 0.71
+ },
+ "Cone tracing": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "Distributed ray tracing": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "Metropolis light transport": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Volumetric path tracing": {
+  "score": 1.05,
+  "confidence": 0.71
  }
 }

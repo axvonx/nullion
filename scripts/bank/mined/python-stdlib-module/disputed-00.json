@@ -1,0 +1,227 @@
+[
+ {
+  "name": "bisect",
+  "a": {
+   "name": "bisect",
+   "aliases": [
+    "_bisectmodule"
+   ],
+   "judge": "npe",
+   "evidence": "_bisectmodule (python/cpython/Modules (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dbm",
+  "a": {
+   "name": "dbm",
+   "aliases": [
+    "_dbmmodule"
+   ],
+   "judge": "leak",
+   "evidence": "_dbmmodule (python/cpython/Modules (file names))"
+  },
+  "b": {
+   "name": "dbm",
+   "aliases": [
+    "_dbmmodule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "_dbmmodule (python/cpython/Modules (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "concurrent.interpreters",
+  "a": {
+   "name": "concurrent.interpreters",
+   "aliases": [
+    "_interpretersmodule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "_interpretersmodule (python/cpython/Modules (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "atexit",
+  "a": {
+   "name": "atexit",
+   "aliases": [
+    "atexitmodule"
+   ],
+   "judge": "npe",
+   "evidence": "atexitmodule (python/cpython/Modules (file names))"
+  },
+  "b": {
+   "name": "atexit",
+   "aliases": [
+    "atexitmodule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "atexitmodule (python/cpython/Modules (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cmath",
+  "a": {
+   "name": "cmath",
+   "aliases": [
+    "cmathmodule"
+   ],
+   "judge": "npe",
+   "evidence": "cmathmodule (python/cpython/Modules (file names))"
+  },
+  "b": {
+   "name": "cmath",
+   "aliases": [
+    "cmathmodule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cmathmodule (python/cpython/Modules (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "grp",
+  "a": {
+   "name": "grp",
+   "aliases": [
+    "grpmodule"
+   ],
+   "judge": "npe",
+   "evidence": "grpmodule (python/cpython/Modules (file names))"
+  },
+  "b": {
+   "name": "grp",
+   "aliases": [
+    "grpmodule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "grpmodule (python/cpython/Modules (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "os",
+  "a": {
+   "name": "os",
+   "aliases": [
+    "posixmodule"
+   ],
+   "judge": "off-by-one",
+   "evidence": "posixmodule (python/cpython/Modules (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pwd",
+  "a": {
+   "name": "pwd",
+   "aliases": [
+    "pwdmodule"
+   ],
+   "judge": "npe",
+   "evidence": "pwdmodule (python/cpython/Modules (file names))"
+  },
+  "b": {
+   "name": "pwd",
+   "aliases": [
+    "pwdmodule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pwdmodule (python/cpython/Modules (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "syslog",
+  "a": {
+   "name": "syslog",
+   "aliases": [
+    "syslogmodule"
+   ],
+   "judge": "npe",
+   "evidence": "syslogmodule (python/cpython/Modules (file names))"
+  },
+  "b": {
+   "name": "syslog",
+   "aliases": [
+    "syslogmodule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "syslogmodule (python/cpython/Modules (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cProfile",
+  "a": {
+   "name": "cProfile",
+   "aliases": [
+    "_lsprof"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cProfile (python/cpython/Lib (file names))"
+  },
+  "b": {
+   "name": "cProfile",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cProfile (python/cpython/Lib (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "io",
+  "a": {
+   "name": "io",
+   "aliases": [
+    "_pyio"
+   ],
+   "judge": "npe",
+   "evidence": "_pyio (python/cpython/Lib (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "decimal",
+  "a": {
+   "name": "decimal",
+   "aliases": [
+    "_pydecimal"
+   ],
+   "judge": "npe",
+   "evidence": "_pydecimal (python/cpython/Lib (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "posixpath",
+  "a": null,
+  "b": {
+   "name": "posixpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "posixpath (python/cpython/Lib (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ntpath",
+  "a": null,
+  "b": {
+   "name": "ntpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ntpath (python/cpython/Lib (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

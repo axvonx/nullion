@@ -1,0 +1,60 @@
+{
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/List_of_data_structures.links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "wiki": [
+  "Category:Linked lists",
+  "Category:Hashing",
+  "Category:Trees (data structures)",
+  "Category:Graph data structures",
+  "Category:Probabilistic data structures"
+ ],
+ "main": {
+  "Trees (data structures)": [
+   "Category:Trees (data structures)"
+  ],
+  "List of data structures": [
+   "refs/wikipedia-lists/List_of_data_structures.links.txt"
+  ],
+  "Hashing": [
+   "Category:Hashing"
+  ],
+  "Graph data structures": [
+   "Category:Graph data structures"
+  ],
+  "Probabilistic data structures": [
+   "Category:Probabilistic data structures"
+  ]
+ },
+ "covers": {
+  "linear": [
+   "Category:Linked lists",
+   "refs/wikipedia-lists/List_of_data_structures.links.txt"
+  ],
+  "hash-based": [
+   "Category:Hashing",
+   "refs/wikipedia-lists/List_of_data_structures.links.txt"
+  ],
+  "tree": [
+   "Category:Trees (data structures)"
+  ],
+  "heap": [
+   "refs/wikipedia-lists/List_of_data_structures.links.txt"
+  ],
+  "graph": [
+   "Category:Graph data structures",
+   "refs/wikipedia-lists/List_of_data_structures.links.txt"
+  ],
+  "sketch and summary": [
+   "Category:Probabilistic data structures",
+   "refs/wikipedia-lists/List_of_data_structures.links.txt"
+  ],
+  "indexes and text": [
+   "refs/wikipedia-lists/List_of_data_structures.links.txt"
+  ]
+ }
+}

@@ -1,2697 +1,3792 @@
 {
  "software-license": [
   {
-   "name": "0BSD",
-   "aliases": [
-    "BSD Zero Clause",
-    "Zero-Clause BSD"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Academic Free License",
-   "aliases": [
-    "AFL",
-    "AFL-1.1",
-    "AFL-1.2",
-    "AFL-2.0",
-    "AFL-2.1",
-    "AFL-3.0"
-   ],
+   "name": "BSD-3-Clause-No-Military-License",
+   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "AGPL",
-   "aliases": [
-    "GNU Affero General Public License",
-    "AGPL-1.0",
-    "AGPL-3.0",
-    "AGPL-3.0-only",
-    "AGPL-3.0-or-later"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Apple Public Source License",
-   "aliases": [
-    "APSL",
-    "APSL-1.0",
-    "APSL-1.1",
-    "APSL-1.2",
-    "APSL-2.0"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Aladdin Free Public License",
-   "aliases": [
-    "Aladdin"
-   ],
+   "name": "BSD-3-Clause-No-Nuclear-License",
+   "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Apache License",
+   "name": "BSD-3-Clause-No-Nuclear-Warranty",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BSD-Advertising-Acknowledgement",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BSD-Attribution-HPND-disclaimer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BSD-ask-to-endorse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-2.5-AU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-3.0-AT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-3.0-AU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-3.0-DE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-3.0-IGO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-3.0-NL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-3.0-US",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CC-BY-NC-3.0-DE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-NC-3.0-IGO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-NC-ND-3.0-DE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-NC-ND-3.0-IGO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-NC-SA-2.0-DE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-NC-SA-2.0-FR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-NC-SA-2.0-UK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-NC-SA-3.0-DE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-NC-SA-3.0-IGO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-ND-3.0-DE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-SA-2.0-UK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-SA-2.1-JP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-SA-3.0-AT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-SA-3.0-DE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CC-BY-SA-3.0-IGO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HPND-DEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HPND-UC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HPND-X11",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OFL-1.0-RFN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OFL-1.0-no-RFN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-1.2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-1.3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-1.4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.0.1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.2.1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.2.2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.6",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLDAP-2.7",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BSD License",
    "aliases": [
-    "Apache",
-    "Apache-1.0",
-    "Apache-1.1",
-    "Apache-2.0"
+    "BSD",
+    "BSD licenses"
    ],
    "judge": "off-by-one"
   },
   {
-   "name": "Artistic License",
-   "aliases": [
-    "Artistic",
-    "Artistic-1.0",
-    "Artistic-1.0-Perl",
-    "Artistic-1.0-cl8",
-    "Artistic-2.0",
-    "Artistic-dist"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "BSD 2-Clause",
-   "aliases": [
-    "Simplified BSD",
-    "FreeBSD License",
-    "BSD-2-Clause-FreeBSD",
-    "BSD-2-Clause-NetBSD",
-    "BSD-2-Clause-Patent",
-    "BSD-2-Clause-Darwin"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "BSD 3-Clause",
-   "aliases": [
-    "New BSD",
-    "Modified BSD",
-    "BSD-3-Clause-Clear",
-    "BSD-3-Clause-Attribution",
-    "BSD-3-Clause-LBNL",
-    "BSD-3-Clause-HP",
-    "BSD-3-Clause-Sun"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "BSD 4-Clause",
-   "aliases": [
-    "Original BSD",
-    "BSD-4-Clause-UC",
-    "BSD-4-Clause-Shortened",
-    "BSD-4.3RENO",
-    "BSD-4.3TAHOE"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Boost Software License",
-   "aliases": [
-    "BSL",
-    "BSL-1.0"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Business Source License",
-   "aliases": [
-    "BUSL",
-    "BUSL-1.1"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Beerware",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "BitTorrent Open Source License",
-   "aliases": [
-    "BitTorrent-1.0",
-    "BitTorrent-1.1",
-    "BitTorrent"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Blue Oak Model License",
-   "aliases": [
-    "BlueOak-1.0.0"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Cryptographic Autonomy License",
-   "aliases": [
-    "CAL-1.0",
-    "CAL-1.0-Combined-Work-Exception"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "CATOSL",
-   "aliases": [
-    "CATOSL-1.1",
-    "Computer Associates Trusted Open Source License"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CC BY",
-   "aliases": [
-    "CC-BY-1.0",
-    "CC-BY-2.0",
-    "CC-BY-2.5",
-    "CC-BY-3.0",
-    "CC-BY-4.0"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CC BY-NC",
-   "aliases": [
-    "CC-BY-NC-1.0",
-    "CC-BY-NC-2.0",
-    "CC-BY-NC-2.5",
-    "CC-BY-NC-3.0",
-    "CC-BY-NC-4.0"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CC BY-NC-ND",
-   "aliases": [
-    "CC-BY-NC-ND-1.0",
-    "CC-BY-NC-ND-2.0",
-    "CC-BY-NC-ND-2.5",
-    "CC-BY-NC-ND-3.0",
-    "CC-BY-NC-ND-4.0"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CC BY-NC-SA",
-   "aliases": [
-    "CC-BY-NC-SA-1.0",
-    "CC-BY-NC-SA-2.0",
-    "CC-BY-NC-SA-2.5",
-    "CC-BY-NC-SA-3.0",
-    "CC-BY-NC-SA-4.0"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CC BY-ND",
-   "aliases": [
-    "CC-BY-ND-1.0",
-    "CC-BY-ND-2.0",
-    "CC-BY-ND-2.5",
-    "CC-BY-ND-3.0",
-    "CC-BY-ND-4.0"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CC BY-SA",
-   "aliases": [
-    "CC-BY-SA-1.0",
-    "CC-BY-SA-2.0",
-    "CC-BY-SA-2.5",
-    "CC-BY-SA-3.0",
-    "CC-BY-SA-4.0"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CC0",
-   "aliases": [
-    "CC0-1.0",
-    "Creative Commons Zero"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CDDL",
-   "aliases": [
-    "Common Development and Distribution License",
-    "CDDL-1.0",
-    "CDDL-1.1"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "CeCILL",
-   "aliases": [
-    "CECILL-1.0",
-    "CECILL-1.1",
-    "CECILL-2.0",
-    "CECILL-2.1",
-    "CECILL-B",
-    "CECILL-C"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "CERN Open Hardware Licence",
-   "aliases": [
-    "CERN-OHL-1.1",
-    "CERN-OHL-1.2",
-    "CERN-OHL-P-2.0",
-    "CERN-OHL-S-2.0",
-    "CERN-OHL-W-2.0",
-    "CERN-OHL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "CPAL-1.0",
-   "aliases": [
-    "CPAL",
-    "Common Public Attribution License"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "CPL-1.0",
-   "aliases": [
-    "Common Public License",
-    "CPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Caldera",
-   "aliases": [
-    "Caldera-no-preamble"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Condor-1.1",
+   "name": "Cryptix General License",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Educational Community License",
-   "aliases": [
-    "ECL-1.0",
-    "ECL-2.0",
-    "ECL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Eiffel Forum License",
-   "aliases": [
-    "EFL-1.0",
-    "EFL-2.0",
-    "EFL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Eclipse Public License",
-   "aliases": [
-    "EPL",
-    "EPL-1.0",
-    "EPL-2.0"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "EUDatagrid",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "EUPL",
-   "aliases": [
-    "European Union Public Licence",
-    "EUPL-1.0",
-    "EUPL-1.1",
-    "EUPL-1.2"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Elastic License",
-   "aliases": [
-    "Elastic-2.0"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Entessa",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Erlang Public License",
-   "aliases": [
-    "ErlPL-1.1",
-    "ErlPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Functional Source License",
-   "aliases": [
-    "FSL-1.1-ALv2",
-    "FSL-1.1-MIT",
-    "FSL-1.1"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "FreeType License",
-   "aliases": [
-    "FTL",
-    "FreeType Project License"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Fair",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Frameworx-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FreeImage",
+   "name": "XFree86 License",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "GFDL",
-   "aliases": [
-    "GNU Free Documentation License",
-    "GFDL-1.1",
-    "GFDL-1.2",
-    "GFDL-1.3"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "GLWTPL",
-   "aliases": [
-    "Good Luck With That Public License"
-   ],
-   "pin": "bitflip"
-  },
-  {
-   "name": "GPL",
-   "aliases": [
-    "GNU General Public License",
-    "GPL-1.0",
-    "GPL-2.0",
-    "GPL-3.0",
-    "GPL-2.0-only",
-    "GPL-2.0-or-later",
-    "GPL-3.0-only",
-    "GPL-3.0-or-later"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "HPND",
-   "aliases": [
-    "Historical Permission Notice and Disclaimer"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Hippocratic License",
-   "aliases": [
-    "Hippocratic-2.1",
-    "Hippocratic-3.0-core",
-    "Hippocratic"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "IPA",
-   "aliases": [
-    "IPA Font License"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "IBM Public License",
-   "aliases": [
-    "IPL-1.0",
-    "IPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "ISC",
-   "aliases": [
-    "ISC License",
-    "ISC-Veillard"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Info-ZIP",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Interbase-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "JSON",
-   "aliases": [
-    "JSON License"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "JasPer-2.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Licence Art Libre",
-   "aliases": [
-    "LAL-1.2",
-    "LAL-1.3",
-    "Free Art License",
-    "LAL"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LGPL",
-   "aliases": [
-    "GNU Lesser General Public License",
-    "LGPL-2.0",
-    "LGPL-2.1",
-    "LGPL-3.0",
-    "LGPL-2.1-only",
-    "LGPL-2.1-or-later",
-    "LGPL-3.0-only",
-    "LGPL-3.0-or-later"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Lucent Public License",
-   "aliases": [
-    "LPL-1.0",
-    "LPL-1.02",
-    "LPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "LaTeX Project Public License",
-   "aliases": [
-    "LPPL",
-    "LPPL-1.0",
-    "LPPL-1.1",
-    "LPPL-1.2",
-    "LPPL-1.3a",
-    "LPPL-1.3c"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "LiLiQ-P",
-   "aliases": [
-    "LiLiQ-P-1.1",
-    "LiLiQ",
-    "LiLiQ-R-1.1",
-    "LiLiQ-Rplus-1.1",
-    "LiLiQ-R",
-    "LiLiQ-Rplus"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Libpng",
-   "aliases": [
-    "libpng-1.6.35",
-    "libpng-2.0"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "MIT",
-   "aliases": [
-    "MIT License"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "MIT-0",
-   "aliases": [
-    "MIT No Attribution"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "MPL",
-   "aliases": [
-    "Mozilla Public License",
-    "MPL-1.0",
-    "MPL-1.1",
-    "MPL-2.0",
-    "MPL-2.0-no-copyleft-exception"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Microsoft Limited Public License",
-   "aliases": [
-    "MS-LPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Microsoft Public License",
-   "aliases": [
-    "MS-PL"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Microsoft Reciprocal License",
-   "aliases": [
-    "MS-RL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "MirOS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Motosoto",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MulanPSL",
-   "aliases": [
-    "Mulan Permissive Software License",
-    "MulanPSL-1.0",
-    "MulanPSL-2.0"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Multics",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NASA-1.3",
-   "aliases": [
-    "NASA Open Source Agreement"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "NCSA",
-   "aliases": [
-    "University of Illinois/NCSA Open Source License"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "NOSL",
-   "aliases": [
-    "Netizen Open Source License"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Netscape Public License",
-   "aliases": [
-    "NPL-1.0",
-    "NPL-1.1",
-    "NPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "NTP",
-   "aliases": [
-    "NTP-0",
-    "NTP License"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Naumen",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Nokia",
-   "aliases": [
-    "Nokia Open Source License"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "OCLC-2.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ODC-By-1.0",
-   "aliases": [
-    "ODC-By"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "ODbL-1.0",
-   "aliases": [
-    "ODbL",
-    "Open Database License"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "SIL Open Font License",
-   "aliases": [
-    "OFL",
-    "OFL-1.0",
-    "OFL-1.1",
-    "OFL-1.1-RFN",
-    "OFL-1.1-no-RFN"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "OGTSL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Open LDAP Public License",
-   "aliases": [
-    "OLDAP-1.1",
-    "OLDAP-2.0",
-    "OLDAP-2.8",
-    "OLDAP"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "OPL-1.0",
-   "aliases": [
-    "Open Publication License"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OSET-PL-2.1",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Open Software License",
-   "aliases": [
-    "OSL",
-    "OSL-1.0",
-    "OSL-1.1",
-    "OSL-2.0",
-    "OSL-2.1",
-    "OSL-3.0"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "OpenPBS-2.3",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OpenSSL License",
-   "aliases": [
-    "OpenSSL",
-    "OpenSSL-standalone"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "PDDL-1.0",
-   "aliases": [
-    "PDDL",
-    "Public Domain Dedication and License"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "PHP License",
-   "aliases": [
-    "PHP-3.0",
-    "PHP-3.01"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Python Software Foundation License",
-   "aliases": [
-    "PSF",
-    "PSF-2.0",
-    "Python-2.0",
-    "Python-2.0.1"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Parity Public License",
-   "aliases": [
-    "Parity-6.0.0",
-    "Parity-7.0.0",
-    "Parity"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "PolyForm-Noncommercial-1.0.0",
-   "aliases": [
-    "PolyForm-Noncommercial"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "PolyForm-Small-Business-1.0.0",
-   "aliases": [
-    "PolyForm-Small-Business"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "PostgreSQL License",
-   "aliases": [
-    "PostgreSQL"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Q Public License",
-   "aliases": [
-    "QPL-1.0",
-    "QPL-1.0-INRIA-2004",
-    "QPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Reciprocal Public License",
-   "aliases": [
-    "RPL-1.1",
-    "RPL-1.5",
-    "RPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "RealNetworks Public Source License",
-   "aliases": [
-    "RPSL-1.0",
-    "RPSL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Ruby License",
-   "aliases": [
-    "Ruby",
-    "Ruby-pty"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "SGI Free Software License B",
-   "aliases": [
-    "SGI-B-1.0",
-    "SGI-B-1.1",
-    "SGI-B-2.0",
-    "SGI-B"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Sun Industry Standards Source License",
-   "aliases": [
-    "SISSL",
-    "SISSL-1.2"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "SML/NJ License",
-   "aliases": [
-    "SMLNJ",
-    "StandardML-NJ"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "SNIA",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Sun Public License",
-   "aliases": [
-    "SPL-1.0",
-    "SPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Server Side Public License",
-   "aliases": [
-    "SSPL",
-    "SSPL-1.0"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Sendmail",
-   "aliases": [
-    "Sendmail-8.23",
-    "Sendmail-Open-Source-1.1"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Simple Public License",
-   "aliases": [
-    "SimPL-2.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Sleepycat",
-   "aliases": [
-    "Sleepycat License"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "SugarCRM-1.1.3",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TAPR Open Hardware License",
-   "aliases": [
-    "TAPR-OHL-1.0",
-    "TAPR-OHL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Tcl/Tk License",
-   "aliases": [
-    "TCL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "TMate",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TORQUE-1.1",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "UCL-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Universal Permissive License",
-   "aliases": [
-    "UPL",
-    "UPL-1.0"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "UnRAR",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Unlicense",
-   "aliases": [
-    "Unlicense-libtelnet",
-    "Unlicense-libwhirlpool",
-    "The Unlicense"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Vovida Software License",
-   "aliases": [
-    "VSL-1.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Vim License",
-   "aliases": [
-    "Vim"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "W3C Software Notice and License",
-   "aliases": [
-    "W3C",
-    "W3C-19980720",
-    "W3C-20150513",
-    "W3C Software License"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "WTFNMFPL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "WTFPL",
-   "aliases": [],
-   "pin": "womm"
-  },
-  {
-   "name": "Sybase Open Watcom Public License",
-   "aliases": [
-    "Watcom-1.0"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "X11 License",
-   "aliases": [
-    "X11",
-    "X11-distribute-modifications-variant",
-    "X11-no-permit-persons",
-    "X11-swapped"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "XFree86-1.1",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Yahoo! Public License",
-   "aliases": [
-    "YPL-1.0",
-    "YPL-1.1",
-    "YPL"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Zope Public License",
-   "aliases": [
-    "ZPL-1.1",
-    "ZPL-2.0",
-    "ZPL-2.1",
-    "ZPL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Zend-2.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Zimbra",
-   "aliases": [
-    "Zimbra-1.3",
-    "Zimbra-1.4"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Zlib",
-   "aliases": [
-    "zlib License",
-    "zlib-acknowledgement"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "bzip2 License",
-   "aliases": [
-    "bzip2-1.0.5",
-    "bzip2-1.0.6"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "copyleft-next",
-   "aliases": [
-    "copyleft-next-0.3.0",
-    "copyleft-next-0.3.1"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "curl License",
-   "aliases": [
-    "curl"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "eCos-2.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "3D Slicer License",
-   "aliases": [
-    "3D-Slicer-1.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Attribution Assurance License",
-   "aliases": [
-    "AAL"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Amazon Digital Services License",
-   "aliases": [
-    "ADSL"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ALGLIB Documentation License",
-   "aliases": [
-    "ALGLIB-Documentation"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AMD newlib License",
-   "aliases": [
-    "AMD-newlib"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AMDPLPA",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Apple MIT License",
-   "aliases": [
-    "AML"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AML glslang License",
-   "aliases": [
-    "AML-glslang"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AMPAS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ANTLR Software Rights Notice",
-   "aliases": [
-    "ANTLR-PD",
-    "ANTLR-PD-fallback"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Adobe PostScript AFM License",
-   "aliases": [
-    "APAFML"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Adaptive Public License",
-   "aliases": [
-    "APL-1.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ASWF Digital Assets License",
-   "aliases": [
-    "ASWF-Digital-Assets-1.0",
-    "ASWF-Digital-Assets-1.1"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Abstyles",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AdaCore Doc License",
-   "aliases": [
-    "AdaCore-doc"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Adobe-2006",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Adobe-Display-PostScript",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Adobe-Glyph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Adobe-Utopia",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Advanced Cryptics Dictionary License",
-   "aliases": [
-    "Advanced-Cryptics-Dictionary"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Afmparse",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "App-s2p",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Arphic Public License",
-   "aliases": [
-    "Arphic-1999"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Aspell-RU",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "BOLA",
-   "aliases": [
-    "BOLA-1.1"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "BSD 1-Clause",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "BSD Protection License",
-   "aliases": [
-    "BSD-Protection"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "BSD Source Code Attribution",
-   "aliases": [
-    "BSD-Source-Code"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "BaKoMa",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Baekmuk",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bahyph",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Barr",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bitstream-Charter",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bitstream-Vera",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Boehm-Demers-Weiser GC License",
-   "aliases": [
-    "Boehm-GC",
-    "Boehm-GC-without-fee"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Borceux",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Brian Gladman License",
-   "aliases": [
-    "Brian-Gladman-2-Clause",
-    "Brian-Gladman-3-Clause",
-    "Brian-Gladman-3-Clause-no-conversion"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Buddy",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bugroff",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Computational Use of Data Agreement",
-   "aliases": [
-    "C-UDA-1.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CAPEC-tou",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CC-PDDC",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CC-PDM-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CC-SA-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Common Documentation License",
-   "aliases": [
-    "CDL-1.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CDLA-Permissive",
-   "aliases": [
-    "CDLA-Permissive-1.0",
-    "CDLA-Permissive-2.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CDLA-Sharing",
-   "aliases": [
-    "CDLA-Sharing-1.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CFITSIO",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CMU-Mach",
-   "aliases": [
-    "CMU-Mach-nodoc"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CNRI-Jython",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CNRI-Python",
-   "aliases": [
-    "CNRI-Python-GPL-Compatible"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "COIL-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CPOL-1.02",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CUA-OPL-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Catharon",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Clarified Artistic License",
-   "aliases": [
-    "ClArtistic"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Clips",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Community-Spec-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Cornell-Lossless-JPEG",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Cronyx",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Crossword",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CryptoSwift",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CrystalStacker",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Cube",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "D-FSL-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DEC-3-Clause",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DL-DE-BY-2.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DL-DE-ZERO-2.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DOC",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DRL",
-   "aliases": [
-    "DRL-1.0",
-    "DRL-1.1"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DSDP",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DocBook-DTD",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DocBook-Schema",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DocBook-Stylesheet",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DocBook-XML",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Dotseqn",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "EPICS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ESA-PL-permissive-2.4",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ESA-PL-strong-copyleft-2.4",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ESA-PL-weak-copyleft-2.4",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Eurosym",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FBM",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FDK-AAC",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FDK-MPEG-H",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FSFAP",
-   "aliases": [
-    "FSFAP-no-warranty-disclaimer"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "FSFUL",
-   "aliases": [
-    "FSFULLR",
-    "FSFULLRSD",
-    "FSFULLRWD"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Ferguson-Twofish",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FreeBSD-DOC",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Furuseth",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "GCR-docs",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "GD",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "GL2PS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Game-Programming-Gems",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Giftware",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Glide",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Glulxe",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Graphics-Gems",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Gutmann",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HDF5",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HIDAPI",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HP-1986",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HP-1989",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HTMLTIDY",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "HaskellReport",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "IBM-pibs",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ICU",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "IEC-Code-Components-EULA",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "IJG",
-   "aliases": [
-    "IJG-short"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ISO-permission",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ImageMagick",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Imlib2",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Informatica",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Inner-Net-2.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "InnoSetup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Intel",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Intel-ACPI",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "JPL-image",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "JPNIC",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Jam",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Kastrup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Kazlib",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Knuth-CTAN",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LGPLLR",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LOOP",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LPD-document",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LZMA-SDK",
-   "aliases": [
-    "LZMA-SDK-9.11-to-9.20",
-    "LZMA-SDK-9.22"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Latex2e",
-   "aliases": [
-    "Latex2e-translated-notice"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Leptonica",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Linux-OpenIB",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Linux-man-pages-copyleft",
-   "aliases": [
-    "Linux-man-pages-1-para",
-    "Linux-man-pages-copyleft-2-para",
-    "Linux-man-pages-copyleft-var"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Lucida-Bitmap-Fonts",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MIPS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MIT-CMU",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MIT-Modern-Variant",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MIT-open-group",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MITNFA",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MMIXware",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MMPL-1.0.1",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MPEG-SSG",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MTLL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MVT-1.1",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Mackerras-3-Clause",
-   "aliases": [
-    "Mackerras-3-Clause-acknowledgment"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MakeIndex",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Martin-Birgmeier",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "McPhee-slideshow",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Minpack",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Mup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NAIST-2003",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NBPL-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NCBI-PD",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NCGL-UK-2.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NCL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NGPL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NICTA-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NIST-PD",
-   "aliases": [
-    "NIST-PD-TNT",
-    "NIST-PD-fallback",
-    "NIST-Software"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NLOD",
-   "aliases": [
-    "NLOD-1.0",
-    "NLOD-2.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NLPL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NPOSL-3.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NRL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NTIA-PD",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Net-SNMP",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NetCDF",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Newsletr",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Noweb",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Nunit",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "O-UDA-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OAR",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OCCT-PL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OFFIS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OGC-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OGDL-Taiwan-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OGL-Canada-2.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OGL-UK",
-   "aliases": [
-    "OGL-UK-1.0",
-    "OGL-UK-2.0",
-    "OGL-UK-3.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OLFL-1.3",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OML",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OPL-UK-3.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OPUBL-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OSC-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OSSP",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OpenMDW-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OpenVision",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PADL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PDL-Japan-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PPL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ParaType-Free-Font-1.3",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Pixar",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Plexus",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Qhull",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RHeCos-1.1",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RSA-MD",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Ricoh Source Code Public License",
-   "aliases": [
-    "RSCPL"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Rdisc",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SAX-PD",
-   "aliases": [
-    "SAX-PD-2.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SCEA",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SGI-OpenGL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SGMLUG-PM",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SGP4",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Solderpad Hardware License",
-   "aliases": [
-    "SHL-0.5",
-    "SHL-0.51"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "SL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SMAIL-GPL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SMPPL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SOFA",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SSH-OpenSSH",
-   "aliases": [
-    "SSH-short"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SSLeay-standalone",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SUL-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SWL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Saxpath",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SchemeReport",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Soundex",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Spencer",
-   "aliases": [
-    "Spencer-86",
-    "Spencer-94",
-    "Spencer-99"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Sun-PPP",
-   "aliases": [
-    "Sun-PPP-2000"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SunPro",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Symlinks",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TCP-wrappers",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Transitive Grace Period Public Licence",
-   "aliases": [
-    "TGPPL-1.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TOSL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TPDL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TPL-1.0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TTWL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TTYP0",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TU-Berlin",
-   "aliases": [
-    "TU-Berlin-1.0",
-    "TU-Berlin-2.0"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TekHVC",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TermReadKey",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ThirdEye",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TrustedQSL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "UCAR",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "UMich-Merit",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "URT-RLE",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Ubuntu Font Licence",
-   "aliases": [
-    "Ubuntu-font-1.0"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Unicode License",
-   "aliases": [
-    "Unicode-3.0",
-    "Unicode-DFS-2015",
-    "Unicode-DFS-2016",
-    "Unicode-TOU"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "UnixCrypt",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "VOSTROM",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Vixie-Cron",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Widget-Workshop",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "WordNet",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Wsuipa",
+   "name": "XCore Open Source License",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "XSkat",
+   "name": "BSD-2-Clause-Views",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Xdebug-1.03",
+   "name": "BSD-2-Clause-first-lines",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Xerox",
+   "name": "BSD-2-Clause-pkgconf-disclaimer",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Xfig",
+   "name": "BSD-2-Clause-pos-unchanged",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Xnet",
+   "name": "BSD-3-Clause-Modification",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "Zed",
+   "name": "BSD-3-Clause-No-Nuclear-License-2014",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Zeeff",
+   "name": "BSD-3-Clause-Open-MPI",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "any-OSI",
-   "aliases": [
-    "any-OSI-perl-modules"
-   ],
    "judge": "heisenbug"
   },
   {
-   "name": "atc-game",
+   "name": "BSD-3-Clause-OpenWebUI",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "bcrypt-Solar-Designer",
+   "name": "BSD-3-Clause-Tso",
    "aliases": [],
    "judge": "heisenbug"
-  },
-  {
-   "name": "blessing",
-   "aliases": [],
-   "judge": "race"
   },
   {
-   "name": "check-cvs",
+   "name": "BSD-3-Clause-acpica",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "checkmk",
+   "name": "BSD-3-Clause-flex",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "cve-tou",
+   "name": "BSD-3-Clause-pos-unchanged",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "diffmark",
+   "name": "BSD-Inferno-Nettverk",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "dtoa",
+   "name": "BSD-Mark-Modifications",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "dvipdfm",
+   "name": "BSD-Source-Code-no-disclaimer",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "eGenix",
+   "name": "BSD-Source-alt-GPL",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Etalab Open License",
-   "aliases": [
-    "etalab-2.0"
-   ],
    "judge": "heisenbug"
   },
   {
-   "name": "fwlw",
+   "name": "BSD-Source-beginning-file",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "gSOAP-1.3b",
+   "name": "BSD-Systemics",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "generic-xts",
+   "name": "BSD-Systemics-W3Works",
    "aliases": [],
    "judge": "heisenbug"
-  },
-  {
-   "name": "gnuplot",
-   "aliases": [],
-   "judge": "race"
   },
   {
-   "name": "gtkbook",
+   "name": "HPND-Fenneberg-Livingston",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "hdparm",
+   "name": "HPND-INRIA-IMAG",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "hyphen-bulgarian",
+   "name": "HPND-Intel",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "iMatix",
+   "name": "HPND-Kevlin-Henney",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "jove",
+   "name": "HPND-MIT-disclaimer",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "libselinux-1.0",
+   "name": "HPND-Markus-Kuhn",
    "aliases": [],
    "judge": "heisenbug"
-  },
-  {
-   "name": "libtiff",
-   "aliases": [],
-   "judge": "race"
   },
   {
-   "name": "libutil-David-Nugent",
+   "name": "HPND-Netrek",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "lsof",
+   "name": "HPND-Pbmplus",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "magaz",
+   "name": "HPND-SMC",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "mailprio",
+   "name": "HPND-UC-export-US",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "man2html",
+   "name": "HPND-doc",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "metamail",
+   "name": "HPND-doc-sell",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "mpi-permissive",
+   "name": "HPND-export-US",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "mpich2",
+   "name": "HPND-export-US-acknowledgement",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "mplus",
+   "name": "HPND-export-US-modify",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "ngrep",
+   "name": "HPND-export2-US",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "pkgconf",
+   "name": "HPND-merchantability-variant",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "pnmstitch",
+   "name": "HPND-sell-MIT-disclaimer-xserver",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "psfrag",
+   "name": "HPND-sell-regexpr",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "psutils",
+   "name": "HPND-sell-variant",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "python-ldap",
+   "name": "HPND-sell-variant-MIT-disclaimer",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "radvd",
+   "name": "HPND-sell-variant-MIT-disclaimer-rev",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "snprintf",
+   "name": "HPND-sell-variant-critical-systems",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "softSurfer",
+   "name": "MIT-Click",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ssh-keyscan",
+   "name": "MIT-Festival",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "swrule",
+   "name": "MIT-Khronos-old",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "threeparttable",
+   "name": "MIT-STK",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ulem",
+   "name": "MIT-Wu",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "w3m",
+   "name": "MIT-advertising",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "wwl",
+   "name": "MIT-enna",
    "aliases": [],
    "judge": "heisenbug"
-  },
-  {
-   "name": "wxWindows",
-   "aliases": [],
-   "judge": "leak"
   },
   {
-   "name": "xinetd",
+   "name": "MIT-feh",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "xkeyboard-config-Zinoviev",
+   "name": "MIT-kdevelop-ideal",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "xlock",
+   "name": "MIT-testregex",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "xpp",
+   "name": "Ruby-pty",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "xzoom",
+   "name": "Intel Open Source License",
    "aliases": [],
    "judge": "heisenbug"
   }
  ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "GPL",
+    "b": "BSD-Source-alt-GPL",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "HPND-MIT-disclaimer",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "HPND-sell-MIT-disclaimer-xserver",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "HPND-sell-variant-MIT-disclaimer",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "HPND-sell-variant-MIT-disclaimer-rev",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-Click",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-Festival",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-Khronos-old",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-STK",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-Wu",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-advertising",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-enna",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-feh",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-kdevelop-ideal",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIT",
+    "b": "MIT-testregex",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-2.5-AU",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-3.0-AT",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-3.0-AU",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-3.0-DE",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-3.0-NL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-3.0-US",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-NC-SA-2.0-FR",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-NC-SA-2.0-UK",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-SA-2.0-UK",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-SA-2.1-JP",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-2.5-AU",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-NC-SA-2.0-FR",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-NC-SA-2.0-UK",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-ND",
+    "b": "CC-BY-SA-2.0-UK",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-2.5-AU",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-NC-SA-2.0-FR",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-NC-SA-2.0-UK",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-SA-2.0-UK",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-SA-2.1-JP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC-SA",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GFDL",
+    "b": "OLDAP-1.2",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GFDL",
+    "b": "OLDAP-2.1",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GFDL",
+    "b": "OLDAP-2.2.1",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zlib",
+    "b": "BSD License",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD 2-Clause",
+    "b": "BSD License",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 2-Clause",
+    "b": "XFree86 License",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD 2-Clause",
+    "b": "BSD-2-Clause-Views",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 2-Clause",
+    "b": "BSD-2-Clause-first-lines",
+    "score": 1.43,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 2-Clause",
+    "b": "BSD-2-Clause-pkgconf-disclaimer",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 2-Clause",
+    "b": "BSD-2-Clause-pos-unchanged",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 2-Clause",
+    "b": "BSD-3-Clause-Tso",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD 2-Clause",
+    "b": "BSD-3-Clause-flex",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-No-Military-License",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-No-Nuclear-License",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-No-Nuclear-Warranty",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD License",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-Modification",
+    "score": 1.56,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-No-Nuclear-License-2014",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-Open-MPI",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-OpenWebUI",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-Tso",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-acpica",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-flex",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 3-Clause",
+    "b": "BSD-3-Clause-pos-unchanged",
+    "score": 1.56,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LGPL",
+    "b": "OLDAP-1.2",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LGPL",
+    "b": "OLDAP-2.1",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LGPL",
+    "b": "OLDAP-2.2.1",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-2.5-AU",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-NC-SA-2.0-FR",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-NC-SA-2.0-UK",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-NC",
+    "b": "CC-BY-SA-2.0-UK",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-2.5-AU",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-NC-SA-2.0-FR",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-NC-SA-2.0-UK",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-SA-2.0-UK",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-SA-2.1-JP",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-SA",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BitTorrent Open Source License",
+    "b": "XCore Open Source License",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BitTorrent Open Source License",
+    "b": "Intel Open Source License",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JSON",
+    "b": "BSD License",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nokia",
+    "b": "XCore Open Source License",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nokia",
+    "b": "Intel Open Source License",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zimbra",
+    "b": "OLDAP-1.3",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zimbra",
+    "b": "OLDAP-1.4",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intel",
+    "b": "HPND-Intel",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intel",
+    "b": "Intel Open Source License",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "pkgconf",
+    "b": "BSD-2-Clause-pkgconf-disclaimer",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ruby License",
+    "b": "BSD License",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ruby License",
+    "b": "Ruby-pty",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ISC",
+    "b": "BSD License",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Licence Art Libre",
+    "b": "OLDAP-1.2",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Licence Art Libre",
+    "b": "OLDAP-1.3",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Licence Art Libre",
+    "b": "OLDAP-2.1",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Licence Art Libre",
+    "b": "OLDAP-2.2.1",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Licence Art Libre",
+    "b": "XFree86 License",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NOSL",
+    "b": "XCore Open Source License",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NOSL",
+    "b": "Intel Open Source License",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenPBS-2.3",
+    "b": "OLDAP-2.3",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SugarCRM-1.1.3",
+    "b": "OLDAP-1.3",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD Protection License",
+    "b": "BSD License",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD Source Code Attribution",
+    "b": "BSD License",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD Source Code Attribution",
+    "b": "BSD-Source-Code-no-disclaimer",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD Source Code Attribution",
+    "b": "BSD-Source-beginning-file",
+    "score": 1.48,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DL-DE-BY-2.0",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OLFL-1.3",
+    "b": "OLDAP-1.3",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bcrypt-Solar-Designer",
+    "b": "BSD License",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SIL Open Font License",
+    "b": "OFL-1.0-RFN",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SIL Open Font License",
+    "b": "OFL-1.0-no-RFN",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Functional Source License",
+    "b": "Intel Open Source License",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "BSD-Attribution-HPND-disclaimer",
+    "score": 1.33,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-DEC",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-UC",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-X11",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-Fenneberg-Livingston",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-INRIA-IMAG",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-Intel",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-Kevlin-Henney",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-MIT-disclaimer",
+    "score": 1.43,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-Markus-Kuhn",
+    "score": 1.51,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-Netrek",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-Pbmplus",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-SMC",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-UC-export-US",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-doc",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-doc-sell",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-export-US",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-export-US-acknowledgement",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-export-US-modify",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-export2-US",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-merchantability-variant",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-sell-MIT-disclaimer-xserver",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-sell-regexpr",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-sell-variant",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-sell-variant-MIT-disclaimer",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-sell-variant-MIT-disclaimer-rev",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND",
+    "b": "HPND-sell-variant-critical-systems",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hippocratic License",
+    "b": "OLDAP-1.2",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hippocratic License",
+    "b": "OLDAP-2.1",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hippocratic License",
+    "b": "OLDAP-2.2.1",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NASA-1.3",
+    "b": "OLDAP-1.3",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-1.2",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-1.3",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-1.4",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.0.1",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.1",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.2",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.2.1",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.2.2",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.3",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.4",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.5",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.6",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Open LDAP Public License",
+    "b": "OLDAP-2.7",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sun Industry Standards Source License",
+    "b": "OLDAP-1.2",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sun Industry Standards Source License",
+    "b": "OLDAP-2.1",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sun Industry Standards Source License",
+    "b": "OLDAP-2.2.1",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD 1-Clause",
+    "b": "BSD License",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 1-Clause",
+    "b": "BSD-3-Clause-Tso",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD 1-Clause",
+    "b": "BSD-3-Clause-flex",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Academic Free License",
+    "b": "OLDAP-1.2",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Academic Free License",
+    "b": "OLDAP-2.1",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Academic Free License",
+    "b": "OLDAP-2.2.1",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-ND",
+    "b": "CC-BY-2.5-AU",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-ND",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-ND",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-ND",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-ND",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-ND",
+    "b": "CC-BY-NC-SA-2.0-FR",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-ND",
+    "b": "CC-BY-NC-SA-2.0-UK",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC BY-ND",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC BY-ND",
+    "b": "CC-BY-SA-2.0-UK",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DOC",
+    "b": "HPND-doc",
+    "score": 1.48,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DOC",
+    "b": "HPND-doc-sell",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "0BSD",
+    "b": "BSD License",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "0BSD",
+    "b": "BSD-3-Clause-Tso",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "0BSD",
+    "b": "BSD-3-Clause-flex",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD 4-Clause",
+    "b": "BSD License",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD 4-Clause",
+    "b": "BSD-3-Clause-Tso",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD 4-Clause",
+    "b": "BSD-3-Clause-flex",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X11 License",
+    "b": "HPND-X11",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FreeType License",
+    "b": "XFree86 License",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zope Public License",
+    "b": "OLDAP-1.2",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zope Public License",
+    "b": "OLDAP-2.1",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zope Public License",
+    "b": "OLDAP-2.2.1",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-No-Military-License",
+    "b": "BSD-3-Clause-No-Nuclear-License",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-No-Military-License",
+    "b": "BSD-3-Clause-No-Nuclear-Warranty",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-No-Military-License",
+    "b": "BSD License",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-No-Military-License",
+    "b": "BSD-3-Clause-No-Nuclear-License-2014",
+    "score": 1.53,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-No-Nuclear-License",
+    "b": "BSD-3-Clause-No-Nuclear-Warranty",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-No-Nuclear-License",
+    "b": "BSD License",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-No-Nuclear-License",
+    "b": "BSD-3-Clause-No-Nuclear-License-2014",
+    "score": 1.73,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-No-Nuclear-Warranty",
+    "b": "BSD License",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-No-Nuclear-Warranty",
+    "b": "BSD-3-Clause-No-Nuclear-License-2014",
+    "score": 1.66,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-Advertising-Acknowledgement",
+    "b": "BSD License",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-Attribution-HPND-disclaimer",
+    "b": "BSD License",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-ask-to-endorse",
+    "b": "BSD License",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-3.0-AU",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-3.0-NL",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-3.0-US",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AT",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-3.0-NL",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-3.0-US",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-AU",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-3.0-NL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-3.0-US",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-DE",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-3.0-NL",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-3.0-US",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-IGO",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-3.0-US",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-NL",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-NC-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-3.0-US",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-NC-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-DE",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-IGO",
+    "b": "CC-BY-NC-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-IGO",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-IGO",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-IGO",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-IGO",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-IGO",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-IGO",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-3.0-IGO",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-DE",
+    "b": "CC-BY-NC-ND-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-DE",
+    "b": "CC-BY-NC-SA-2.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-DE",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-DE",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-DE",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-DE",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-IGO",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-IGO",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-IGO",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-ND-3.0-IGO",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-DE",
+    "b": "CC-BY-NC-SA-2.0-FR",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-DE",
+    "b": "CC-BY-NC-SA-2.0-UK",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-DE",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-DE",
+    "b": "CC-BY-SA-2.0-UK",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-DE",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-FR",
+    "b": "CC-BY-NC-SA-2.0-UK",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-FR",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-FR",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-FR",
+    "b": "CC-BY-SA-2.0-UK",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-UK",
+    "b": "CC-BY-NC-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-UK",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-2.0-UK",
+    "b": "CC-BY-SA-2.0-UK",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-3.0-DE",
+    "b": "CC-BY-NC-SA-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-3.0-DE",
+    "b": "CC-BY-ND-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-3.0-DE",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-3.0-DE",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-3.0-DE",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-3.0-IGO",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-3.0-IGO",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-NC-SA-3.0-IGO",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-ND-3.0-DE",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-ND-3.0-DE",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-ND-3.0-DE",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-SA-2.0-UK",
+    "b": "CC-BY-SA-2.1-JP",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-SA-2.0-UK",
+    "b": "CC-BY-SA-3.0-AT",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-SA-2.0-UK",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-SA-2.0-UK",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-SA-3.0-AT",
+    "b": "CC-BY-SA-3.0-DE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CC-BY-SA-3.0-AT",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CC-BY-SA-3.0-DE",
+    "b": "CC-BY-SA-3.0-IGO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HPND-DEC",
+    "b": "HPND-UC",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-DEC",
+    "b": "HPND-doc",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-UC",
+    "b": "HPND-SMC",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-UC",
+    "b": "HPND-UC-export-US",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-UC",
+    "b": "HPND-doc",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OFL-1.0-RFN",
+    "b": "OFL-1.0-no-RFN",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-1.2",
+    "b": "OLDAP-2.0.1",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-1.2",
+    "b": "OLDAP-2.2.1",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-1.2",
+    "b": "OLDAP-2.2.2",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-1.3",
+    "b": "OLDAP-2.0.1",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-1.3",
+    "b": "OLDAP-2.2.1",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-1.4",
+    "b": "OLDAP-2.0.1",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-1.4",
+    "b": "OLDAP-2.2.1",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.0.1",
+    "b": "OLDAP-2.1",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.0.1",
+    "b": "OLDAP-2.2",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.0.1",
+    "b": "OLDAP-2.3",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.0.1",
+    "b": "OLDAP-2.4",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.0.1",
+    "b": "OLDAP-2.5",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.0.1",
+    "b": "OLDAP-2.6",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.0.1",
+    "b": "OLDAP-2.7",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.1",
+    "b": "OLDAP-2.2.1",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.1",
+    "b": "OLDAP-2.2.2",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2",
+    "b": "OLDAP-2.2.1",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2",
+    "b": "OLDAP-2.2.2",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.1",
+    "b": "OLDAP-2.3",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.1",
+    "b": "OLDAP-2.4",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.1",
+    "b": "OLDAP-2.5",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.1",
+    "b": "OLDAP-2.6",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.1",
+    "b": "OLDAP-2.7",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.2",
+    "b": "OLDAP-2.3",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.2",
+    "b": "OLDAP-2.4",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.2",
+    "b": "OLDAP-2.5",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.2",
+    "b": "OLDAP-2.6",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OLDAP-2.2.2",
+    "b": "OLDAP-2.7",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-2-Clause-Views",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-2-Clause-first-lines",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-2-Clause-pkgconf-disclaimer",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-2-Clause-pos-unchanged",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-3-Clause-Modification",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-3-Clause-No-Nuclear-License-2014",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-3-Clause-Open-MPI",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-3-Clause-OpenWebUI",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-3-Clause-Tso",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-3-Clause-acpica",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-3-Clause-flex",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-3-Clause-pos-unchanged",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-Inferno-Nettverk",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-Mark-Modifications",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-Source-Code-no-disclaimer",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-Source-alt-GPL",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-Source-beginning-file",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-Systemics",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD License",
+    "b": "BSD-Systemics-W3Works",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XCore Open Source License",
+    "b": "Intel Open Source License",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD-2-Clause-Views",
+    "b": "BSD-2-Clause-first-lines",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-2-Clause-Views",
+    "b": "BSD-2-Clause-pkgconf-disclaimer",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-2-Clause-Views",
+    "b": "BSD-2-Clause-pos-unchanged",
+    "score": 1.34,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Modification",
+    "b": "BSD-3-Clause-Open-MPI",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Modification",
+    "b": "BSD-3-Clause-OpenWebUI",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Modification",
+    "b": "BSD-3-Clause-Tso",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Modification",
+    "b": "BSD-3-Clause-acpica",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Modification",
+    "b": "BSD-3-Clause-flex",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Modification",
+    "b": "BSD-3-Clause-pos-unchanged",
+    "score": 1.42,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Modification",
+    "b": "BSD-Mark-Modifications",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Open-MPI",
+    "b": "BSD-3-Clause-OpenWebUI",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Open-MPI",
+    "b": "BSD-3-Clause-Tso",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Open-MPI",
+    "b": "BSD-3-Clause-acpica",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Open-MPI",
+    "b": "BSD-3-Clause-flex",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-OpenWebUI",
+    "b": "BSD-3-Clause-Tso",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-OpenWebUI",
+    "b": "BSD-3-Clause-acpica",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-OpenWebUI",
+    "b": "BSD-3-Clause-flex",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-OpenWebUI",
+    "b": "BSD-3-Clause-pos-unchanged",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Tso",
+    "b": "BSD-3-Clause-acpica",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Tso",
+    "b": "BSD-3-Clause-flex",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-Tso",
+    "b": "BSD-3-Clause-pos-unchanged",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-acpica",
+    "b": "BSD-3-Clause-flex",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-acpica",
+    "b": "BSD-3-Clause-pos-unchanged",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-3-Clause-flex",
+    "b": "BSD-3-Clause-pos-unchanged",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BSD-Systemics",
+    "b": "BSD-Systemics-W3Works",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-MIT-disclaimer",
+    "b": "HPND-sell-MIT-disclaimer-xserver",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-MIT-disclaimer",
+    "b": "HPND-sell-variant-MIT-disclaimer",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-MIT-disclaimer",
+    "b": "HPND-sell-variant-MIT-disclaimer-rev",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-UC-export-US",
+    "b": "HPND-export-US",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-UC-export-US",
+    "b": "HPND-export-US-acknowledgement",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-UC-export-US",
+    "b": "HPND-export-US-modify",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-UC-export-US",
+    "b": "HPND-export2-US",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-doc",
+    "b": "HPND-doc-sell",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-doc-sell",
+    "b": "HPND-sell-regexpr",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-doc-sell",
+    "b": "HPND-sell-variant",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-export-US",
+    "b": "HPND-export-US-acknowledgement",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-export-US",
+    "b": "HPND-export-US-modify",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-export-US",
+    "b": "HPND-export2-US",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-export-US-acknowledgement",
+    "b": "HPND-export-US-modify",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-export-US-modify",
+    "b": "HPND-export2-US",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-merchantability-variant",
+    "b": "HPND-sell-variant",
+    "score": 1.64,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-sell-MIT-disclaimer-xserver",
+    "b": "HPND-sell-variant-MIT-disclaimer",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-sell-MIT-disclaimer-xserver",
+    "b": "HPND-sell-variant-MIT-disclaimer-rev",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-sell-regexpr",
+    "b": "HPND-sell-variant",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-sell-variant",
+    "b": "HPND-sell-variant-MIT-disclaimer",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-sell-variant",
+    "b": "HPND-sell-variant-MIT-disclaimer-rev",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-sell-variant",
+    "b": "HPND-sell-variant-critical-systems",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HPND-sell-variant-MIT-disclaimer",
+    "b": "HPND-sell-variant-MIT-disclaimer-rev",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "software-license": [
    "license"

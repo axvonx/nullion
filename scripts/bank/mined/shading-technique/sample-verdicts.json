@@ -1,0 +1,52 @@
+{
+ "Global illumination": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Umbrella name for a class of light-transport methods (the Wikipedia category title), not a specific technique."
+ },
+ "Distributed ray tracing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Cook et al. (1984) method; Wikipedia article and source line in Global illumination algorithms."
+ },
+ "Beam tracing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Heckbert and Hanrahan (1984) light-transport method; Wikipedia article and source line in Global illumination algorithms."
+ },
+ "Screen space directional occlusion": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ambient-occlusion-style shading method (SSDO); source lines in Shading and Global illumination algorithms."
+ },
+ "Polynomial texture mapping": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named relighting/reflectance method (Malzbender et al.); source line in Texture mapping, borderline but it models per-pixel lighting, so it fits the scope's reflectance and surface-detail sub-kinds."
+ },
+ "Per-pixel lighting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named per-pixel shading approach in scope sub-kinds; Wikipedia article and source lines in Shading and Global illumination algorithms."
+ },
+ "Shadow volume": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named Crow (1977) shadowing technique; source line in Shading and Wikipedia article. Its prominence matches shadow mapping, which the scope rates leak, so npe is too shallow."
+ },
+ "Volumetric path tracing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named path-tracing variant for participating media; Wikipedia article and source line in Global illumination algorithms."
+ },
+ "Cone tracing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cone-tracing technique (Amanatides; Crassin); Wikipedia article and source line in Global illumination algorithms."
+ },
+ "Metropolis light transport": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Veach and Guibas (1997) algorithm; Wikipedia article and source line in Global illumination algorithms."
+ }
+}

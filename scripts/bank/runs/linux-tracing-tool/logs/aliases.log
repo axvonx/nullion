@@ -4,3 +4,13 @@ stderr: usage: 3957 in, 4030 out
 --- haiku call, 12s, exit 0, prompt 4141 chars, stdout 49 chars
 {"aliases": {"rr": ["Mozilla rr"]}, "merges": []}
 stderr: usage: 3207 in, 2429 out
+--- haiku call, 14s, exit 0, prompt 7373 chars, stdout 214 chars
+{"aliases": {"ftrace": ["Function Tracer"], "function": ["function tracer"], "Tracee": ["Aqua Tracee"]}, "queries": {"cthreads": "cthreads Linux tracing tool", "hisi-ptt": "HiSilicon PTT PCIe trace kernel driver"}}
+stderr: usage: 4483 in, 2610 out
+--- haiku call, 8s, exit 0, prompt 4774 chars, stdout 263 chars
+{"aliases": {"rr": ["Mozilla rr"], "Trace Compass": ["Eclipse Trace Compass"], "Intel PT": ["Intel Processor Trace", "Processor Trace", "IPT"], "CoreSight": ["Arm CoreSight"], "rtla": ["Real-time Linux Analysis"], "hisi-ptt": ["HiSilicon PCIe Trace and Tuning"]}}
+stderr: usage: 3232 in, 1624 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py linux-tracing-tool --bare-only --with-search  [23s, exit 0]
+linux-tracing-tool: {'cid': 'linux-tracing-tool', 'applied': 0, 'proposed': 5, 'dropped': 6}
+1 categories: 0 entries got aliases, 5 proposals
+

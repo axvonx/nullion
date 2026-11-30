@@ -1,0 +1,52 @@
+{
+ "Doubly logarithmic tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named tree structure with its own Wikipedia article and a line in the Trees (data structures) category; obscure enough for Heisenbug."
+ },
+ "VP-tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named metric tree in the List of data structures registry, with a Vantage-point tree article; niche, so Heisenbug fits."
+ },
+ "Min/max kd-tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kd-tree variant listed in the Trees category and the List of data structures registry; a specialist structure, so Heisenbug fits."
+ },
+ "Non-blocking linked list": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named lock-free design in the Linked lists category with its own article; concurrency specialists know it, so Race condition fits."
+ },
+ "Weak heap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named heap variant (Dutton's weak heap) listed in the Trees category and the registry, with an article; specialist knowledge fits Race condition."
+ },
+ "Self-balancing binary search tree": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A generic description of a property shared by a family (AVL, red-black, etc.), not a single named kind, so it fails the rule against generic descriptions. The tier would be plausible for a known family name."
+ },
+ "B-heap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cache-efficient heap listed in the Trees category and the registry, with an article; deep-internals knowledge fits Heisenbug."
+ },
+ "Winged edge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named mesh data structure (winged-edge representation) in the registry and with an article; graphics specialists know it, so Heisenbug fits."
+ },
+ "Game tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named tree of game states in the registry with an article; a domain-specific structure, so Memory leak (domain people) fits."
+ },
+ "Cover tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named nearest-neighbour tree in the Trees category (with a Compressed cover tree variant) and its own article; niche, so Heisenbug fits."
+ }
+}

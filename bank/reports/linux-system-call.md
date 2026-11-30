@@ -461,3 +461,16 @@ In the bank file but not scored: none
 ## Precision sample
 
 19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: getmsg (unimplemented STREAMS stub, returns ENOSYS).
+
+## Re-source report
+
+2026-11-30 16:33 UTC, scripts/bank/resource.py (pipeline v1, 32f8b51+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 440 -> 440 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 85): 77 -> 77 playable. Still missed (no source names them; add by hand if they belong): io_uring_enter, io_uring_setup, rseq, process_mrelease, futex_waitv, landlock_create_ruleset, fsopen, open_tree.
+- Precision on added answers: nothing added.
+- Sources added to the plan: Category:System calls.
+- Cost: 7 calls, 28,060 tokens in, 26,427 out; 219 s wall (scope 23s, memory 32s, sources 15s, pipeline 110s, names 39s).
+
+### Added, by tier
+

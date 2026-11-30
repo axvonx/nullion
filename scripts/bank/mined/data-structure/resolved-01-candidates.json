@@ -1,0 +1,41 @@
+{
+ "data-structure": [
+  {
+   "name": "Combinatorial map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named graph-based data structure family"
+  },
+  {
+   "name": "Multigraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named graph variant with parallel edges"
+  },
+  {
+   "name": "(a,b)-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named B-tree family member"
+  },
+  {
+   "name": "Game tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Tree of states; may be conceptual"
+  },
+  {
+   "name": "Hypergraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named graph variant with hyperedges"
+  },
+  {
+   "name": "Retrieval Data Structure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named static-lookup structure in papers"
+  }
+ ]
+}

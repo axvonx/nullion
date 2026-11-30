@@ -1,0 +1,111 @@
+{
+ "id": "data-structure",
+ "stages": {
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-30T16:25:18+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:25:18+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-30T16:25:18+00:00",
+   "seconds": 80,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:26:38+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-30T16:26:38+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:26:38+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-30T16:26:38+00:00",
+   "seconds": 39,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:27:17+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-30T16:27:17+00:00",
+   "seconds": 37,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:27:53+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-11-30T16:27:54+00:00",
+   "seconds": 101,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:29:35+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-30T16:29:35+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:29:36+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-11-30T16:29:36+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "32f8b51+dirty",
+   "finished": "2026-11-30T16:29:36+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 147, pass B kept 152 of 593 harvested lines"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "235/326 answers have an article (112 found now) (72%); score.py looks up the rest itself"
+  },
+  "head recall (re-source: no drop)": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "65/65 -> 65/65 probe answers playable; misses: none"
+  },
+  "precision (added answers)": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "9/10 sampled additions are members"
+  }
+ },
+ "warnings": [],
+ "harvest": {
+  "batches": 1,
+  "lines": 593,
+  "summary": "data-structure: 587 mined lines from 6 sources -> 1 batches in scripts/bank/mined/data-structure"
+ },
+ "filter": [
+  "batch-00.a: 147 kept (139 batch lines already in the bank)",
+  "batch-00.b: 152 kept (139 batch lines already in the bank)"
+ ],
+ "compare": "data-structure: 116 agreed, 46 disputed (28%) across 1 batches",
+ "escalate": "46 disputes in 2 calls -> 45 kept (8 low-confidence -> Inbox), 1 dropped",
+ "samename": "425 look-alike pairs asked; 1 lines took new aliases, 1 candidates joined",
+ "inbox_dropped": [
+  "Disjoint-set data structure (suggested: leak)"
+ ],
+ "merge": "181 tiered answers, 164 in the Inbox",
+ "aliases": "1 categories: 0 entries got aliases, 28 proposals",
+ "links": "235/326 answers have an article (112 found now)",
+ "search": "data-structure: 326 answers, 0 asked, 0 stale dropped"
+}

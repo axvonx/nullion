@@ -1,0 +1,527 @@
+[
+ {
+  "name": "ls",
+  "a": {
+   "name": "ls",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ls-dir (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "false",
+  "a": {
+   "name": "false",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "coreutils-false (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "true",
+  "a": {
+   "name": "true",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "true-false (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "test",
+  "a": {
+   "name": "test",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "test_uuidd (util-linux/util-linux/misc-utils (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wc",
+  "a": {
+   "name": "wc",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "wc_avx2 (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "uname",
+  "a": {
+   "name": "uname",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "uname-arch (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "date",
+  "a": {
+   "name": "date",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "hwclock-parse-date (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "md5sum",
+  "a": {
+   "name": "md5sum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-md5sum (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sha1sum",
+  "a": {
+   "name": "sha1sum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-sha1sum (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sha224sum",
+  "a": {
+   "name": "sha224sum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-sha224sum (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sha256sum",
+  "a": {
+   "name": "sha256sum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-sha256sum (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sha384sum",
+  "a": {
+   "name": "sha384sum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-sha384sum (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sha512sum",
+  "a": {
+   "name": "sha512sum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-sha512sum (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cksum",
+  "a": {
+   "name": "cksum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cksum_avx2 (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chown",
+  "a": {
+   "name": "chown",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "chown-chgrp (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chgrp",
+  "a": {
+   "name": "chgrp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "chown-chgrp (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tac",
+  "a": {
+   "name": "tac",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tac-pipe (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "expand",
+  "a": {
+   "name": "expand",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "expand-common (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dir",
+  "a": {
+   "name": "dir",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-dir (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vdir",
+  "a": {
+   "name": "vdir",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-vdir (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "arch",
+  "a": {
+   "name": "arch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "coreutils-arch (coreutils/coreutils/src (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mcookie",
+  "a": {
+   "name": "mcookie",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mcookie.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "b": {
+   "name": "mcookie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mcookie.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "uuidparse",
+  "a": {
+   "name": "uuidparse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "uuidparse.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "b": {
+   "name": "uuidparse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "uuidparse.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "col",
+  "a": {
+   "name": "col",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "col.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "b": {
+   "name": "col",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "col.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "colcrt",
+  "a": {
+   "name": "colcrt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "colcrt.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "b": {
+   "name": "colcrt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "colcrt.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "colrm",
+  "a": {
+   "name": "colrm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "colrm.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "b": {
+   "name": "colrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "colrm.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pg",
+  "a": {
+   "name": "pg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pg.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "b": {
+   "name": "pg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pg.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ul",
+  "a": {
+   "name": "ul",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ul.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "b": {
+   "name": "ul",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ul.1 (util-linux/util-linux/text-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lsblk",
+  "a": {
+   "name": "lsblk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "fincore",
+  "a": {
+   "name": "fincore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fincore.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "b": {
+   "name": "fincore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fincore.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lsns",
+  "a": {
+   "name": "lsns",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lsns.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "lsns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lsns.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lsipc",
+  "a": {
+   "name": "lsipc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lsipc.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "lsipc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lsipc.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "namei",
+  "a": {
+   "name": "namei",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "namei.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "b": {
+   "name": "namei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "namei.1 (util-linux/util-linux/misc-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "prlimit",
+  "a": {
+   "name": "prlimit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prlimit.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "prlimit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "prlimit.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "setarch",
+  "a": {
+   "name": "setarch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "setarch.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "setarch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "setarch.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ctrlaltdel",
+  "a": {
+   "name": "ctrlaltdel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ctrlaltdel.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ipcmk",
+  "a": {
+   "name": "ipcmk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ipcmk.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "ipcmk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ipcmk.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ipcrm",
+  "a": {
+   "name": "ipcrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ipcrm.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "ipcrm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ipcrm.1 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pivot_root",
+  "a": {
+   "name": "pivot_root",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pivot_root.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "pivot_root",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pivot_root.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "switch_root",
+  "a": {
+   "name": "switch_root",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "switch_root.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "b": {
+   "name": "switch_root",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "switch_root.8 (util-linux/util-linux/sys-utils (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

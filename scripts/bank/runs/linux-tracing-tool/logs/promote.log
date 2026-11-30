@@ -1,0 +1,9 @@
+linux-tracing-tool: 2 promoted
+  stays (the filter did not keep it): - CTF (Common Trace Format) | CTF (suggested: leak)
+  stays (the filter did not keep it): - Perfetto trace processor (suggested: race)
+  stays (the filter did not keep it): - fatrace (suggested: heisenbug)
+  stays (no source names it): - perf trace (suggested: npe)
+  stays (no source names it): - perf probe (suggested: leak)
+  stays (no source names it): - perf sched (suggested: race)
+  stays (no source names it): - perf lock (suggested: race)
+2 lines promoted

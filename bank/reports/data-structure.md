@@ -4,103 +4,181 @@ Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(ref
 
 ## data-structure
 
-89 candidates; 44 with no evidence.
+145 candidates; 49 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| call graph ⚠ counts said off-by-one | 9 | 376 | 437 | 0.91 | leak | judge (override) | leak | — |
-| directed acyclic graph | 1 | 686 | 1816 | 0.84 | npe | counts | npe | — |
-| page table | 469 | 112 | 104 | 0.82 | npe | counts | npe | — |
-| control flow graph | 0 | 845 | 533 | 0.80 | npe | counts | leak | — |
-| GIN ⚠ counts said npe | 17 | 110 | 134 | 0.78 | heisenbug | judge (override) | heisenbug | — |
-| abstract syntax tree | 0 | 233 | 604 | 0.77 | npe | counts | npe | — |
-| inverted index | 0 | 220 | 196 | 0.70 | npe | counts | leak | — |
-| access control list | 16 | 48 | 31 | 0.63 | npe | counts | npe | — |
-| combining tree ⚠ counts said npe | 21 | 33 | 32 | 0.62 | heisenbug | judge (override) | heisenbug | — |
-| symbol table | 24 | 24 | 18 | 0.57 | npe | counts | npe | — |
-| auxiliary vector ⚠ counts said leak | 25 | 19 | 18 | 0.56 | heisenbug | judge (override) | heisenbug | — |
-| virtual table | 10 | 27 | 10 | 0.50 | leak | counts | leak | — |
-| dominator tree | 0 | 66 | 23 | 0.49 | leak | counts | race | — |
-| free list | 18 | 18 | 7 | 0.48 | leak | counts | leak | — |
-| visibility map | 0 | 47 | 28 | 0.48 | leak | counts | race | — |
-| translation lookaside buffer | 3 | 24 | 15 | 0.47 | leak | counts | leak | — |
-| rax | 22 | 10 | 6 | 0.45 | leak | counts | race | — |
-| partition table | 26 | 13 | 3 | 0.44 | leak | counts | npe | — |
-| min_heap | 47 | 3 | 5 | 0.41 | leak | counts | race | — |
-| socket buffer | 26 | 7 | 3 | 0.40 | leak | counts | race | — |
-| BRIN ⚠ counts said leak | 0 | 15 | 14 | 0.36 | heisenbug | judge (override) | heisenbug | — |
-| posting list ⚠ counts said leak | 0 | 11 | 18 | 0.36 | heisenbug | judge (override) | heisenbug | — |
-| jump table | 4 | 6 | 6 | 0.34 | leak | judge | leak | — |
-| process table | 5 | 2 | 9 | 0.31 | leak | judge | leak | — |
-| device queue | 25 | 1 | 3 | 0.30 | race | counts | heisenbug | — |
-| shadow page table | 8 | 4 | 2 | 0.29 | race | judge | race | — |
-| extended page table | 4 | 3 | 5 | 0.29 | race | judge | race | — |
-| generalized search tree | 0 | 13 | 4 | 0.28 | race | counts | race | — |
-| roaring bitmap | 0 | 9 | 4 | 0.26 | leak | judge | leak | — |
-| scatter-gather list | 38 | 0 | 1 | 0.23 | race | counts | leak | — |
-| free space map | 0 | 4 | 4 | 0.21 | race | judge | race | — |
-| string table | 4 | 2 | 1 | 0.20 | leak | judge | leak | — |
-| ACPI table | 118 | 0 | 0 | 0.20 | heisenbug | counts | heisenbug | — |
-| concurrent skip list | 0 | 4 | 3 | 0.20 | race | judge | race | — |
-| assoc_array | 36 | 0 | 0 | 0.19 | heisenbug | counts | heisenbug | — |
-| PRD table | 25 | 0 | 0 | 0.17 | heisenbug | counts | heisenbug | — |
-| folio_queue | 23 | 0 | 0 | 0.16 | heisenbug | counts | race | — |
-| file descriptor table | 9 | 0 | 1 | 0.16 | race | judge | race | — |
-| interrupt descriptor table | 2 | 1 | 1 | 0.15 | leak | judge | leak | — |
-| block translation table | 6 | 0 | 1 | 0.14 | heisenbug | judge | heisenbug | — |
-| LPM trie | 15 | 0 | 0 | 0.14 | heisenbug | counts | race | — |
-| generic radix tree | 9 | 0 | 0 | 0.12 | heisenbug | judge | heisenbug | — |
-| e820 table | 8 | 0 | 0 | 0.11 | heisenbug | judge | heisenbug | — |
-| fib_trie | 2 | 0 | 1 | 0.10 | heisenbug | judge | heisenbug | — |
-| write-intent bitmap | 6 | 0 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
-| kvstore | 0 | 1 | 1 | 0.09 | heisenbug | judge | heisenbug | — |
-| Treiber stack | 0 | 0 | 2 | 0.07 | race | judge | race | — |
-| memory descriptor list | 2 | 0 | 0 | 0.06 | race | judge | race | — |
-| IntervalMap | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
-| CLH queue | 0 | 1 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
-| Swiss table | 0 | 0 | 1 | 0.04 | leak | judge | leak | — |
-| sbitmap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SLRU ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| buf_ring ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| lookaside list ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| SLIST ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| cancel-safe IRP queue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SmallVector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| DenseMap ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| DenseSet ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| SmallPtrSet ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| SetVector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| MapVector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| SparseSet ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| SparseMultiSet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SparseBitVector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| CoalescingBitVector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SmallBitVector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FoldingSet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ImmutableMap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ImmutableSet ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| global offset table ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| F14 hash table ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| AtomicHashMap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| concurrent B-skip list ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| bounded MPMC queue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ProducerConsumerQueue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| EvictingCacheMap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| intrusive heap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| listpack ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| quicklist ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| ebuckets ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SpinedBuffer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ChainMap ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| LinkedHashMap ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| IdentityHashMap ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| CopyOnWriteArrayList ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| ziplist ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| intset ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Search tree | 6 | 925 | 680 | 0.95 | off-by-one | counts | npe | — |
+| B*-tree | 14 | 639 | 188 | 0.86 | npe | counts | leak | — |
+| Scene graph | 0 | 1829 | 1393 | 0.80 | npe | counts | leak | — |
+| Sparse matrix | 0 | 1586 | 917 | 0.80 | npe | counts | leak | — |
+| Hypergraph ⚠ counts said npe | 0 | 8363 | 2978 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| Multiset | 0 | 835 | 625 | 0.74 | npe | counts | leak | — |
+| Multigraph ⚠ counts said npe | 0 | 736 | 383 | 0.71 | heisenbug | judge (override) | heisenbug | — |
+| Binary decision diagram | 0 | 578 | 219 | 0.66 | npe | counts | leak | — |
+| Linked data structure | 7 | 66 | 25 | 0.62 | npe | counts | leak | — |
+| Parse tree | 0 | 183 | 307 | 0.62 | npe | counts | leak | — |
+| Game tree ⚠ counts said npe | 0 | 225 | 152 | 0.59 | heisenbug | judge (override) | heisenbug | — |
+| R*-tree | 0 | 367 | 89 | 0.58 | npe | counts | leak | — |
+| R+ tree ⚠ counts said npe | 0 | 367 | 89 | 0.58 | heisenbug | judge (override) | heisenbug | — |
+| E-graph ⚠ counts said npe | 0 | 88 | 274 | 0.57 | heisenbug | judge (override) | heisenbug | — |
+| (a,b)-tree ⚠ counts said leak | 3 | 39 | 34 | 0.55 | heisenbug | judge (override) | heisenbug | — |
+| Parallel array | 2 | 93 | 21 | 0.54 | leak | counts | leak | — |
+| Sorted array | 4 | 14 | 39 | 0.53 | leak | counts | leak | — |
+| Term graph ⚠ counts said leak | 0 | 106 | 67 | 0.50 | heisenbug | judge (override) | heisenbug | — |
+| MinHash ⚠ counts said leak | 0 | 74 | 82 | 0.49 | heisenbug | judge (override) | heisenbug | — |
+| Incidence matrix | 0 | 54 | 98 | 0.49 | leak | counts | npe | — |
+| FM-index ⚠ counts said leak | 0 | 82 | 57 | 0.48 | heisenbug | judge (override) | heisenbug | — |
+| Expression tree | 0 | 63 | 72 | 0.48 | leak | counts | npe | — |
+| Linear hashing | 0 | 107 | 38 | 0.47 | leak | counts | leak | — |
+| Bounding volume hierarchy | 0 | 91 | 43 | 0.47 | leak | counts | leak | — |
+| Binary space partitioning | 0 | 129 | 29 | 0.46 | leak | counts | leak | — |
+| K-ary tree | 0 | 86 | 33 | 0.45 | leak | counts | npe | — |
+| Cover tree ⚠ counts said leak | 0 | 47 | 41 | 0.43 | heisenbug | judge (override) | heisenbug | — |
+| Count sketch ⚠ counts said leak | 0 | 32 | 52 | 0.42 | heisenbug | judge (override) | heisenbug | — |
+| Range tree | 1 | 28 | 14 | 0.41 | leak | counts | leak | — |
+| Extendible hashing | 1 | 56 | 7 | 0.41 | leak | counts | leak | — |
+| Compressed suffix array ⚠ counts said leak | 0 | 46 | 28 | 0.41 | heisenbug | judge (override) | heisenbug | — |
+| SimHash ⚠ counts said leak | 0 | 37 | 31 | 0.40 | heisenbug | judge (override) | heisenbug | — |
+| Skip graph ⚠ counts said leak | 0 | 72 | 16 | 0.40 | heisenbug | judge (override) | heisenbug | — |
+| Metric tree ⚠ counts said leak | 0 | 39 | 28 | 0.40 | heisenbug | judge (override) | heisenbug | — |
+| Counting Bloom filter ⚠ counts said leak | 0 | 59 | 18 | 0.39 | heisenbug | judge (override) | heisenbug | — |
+| Concurrent hash table | 3 | 14 | 5 | 0.39 | leak | counts | race | — |
+| Difference list ⚠ counts said leak | 3 | 5 | 12 | 0.39 | heisenbug | judge (override) | heisenbug | — |
+| Sentential decision diagram ⚠ counts said leak | 0 | 32 | 26 | 0.38 | heisenbug | judge (override) | heisenbug | — |
+| Ternary tree | 0 | 53 | 16 | 0.38 | leak | counts | leak | — |
+| Random binary tree ⚠ counts said leak | 0 | 46 | 17 | 0.38 | heisenbug | judge (override) | heisenbug | — |
+| M-tree ⚠ counts said leak | 0 | 46 | 16 | 0.38 | heisenbug | judge (override) | heisenbug | — |
+| SPQR tree ⚠ counts said leak | 0 | 25 | 23 | 0.36 | heisenbug | judge (override) | heisenbug | — |
+| PQ tree ⚠ counts said leak | 0 | 27 | 20 | 0.36 | heisenbug | judge (override) | heisenbug | — |
+| And-inverter graph ⚠ counts said leak | 0 | 13 | 34 | 0.35 | heisenbug | judge (override) | heisenbug | — |
+| Edge list | 0 | 11 | 39 | 0.35 | leak | counts | npe | — |
+| Variable-length array | 3 | 4 | 6 | 0.34 | leak | judge | leak | — |
+| Optimal binary search tree | 0 | 37 | 11 | 0.34 | leak | counts | leak | — |
+| Multimap | 0 | 40 | 9 | 0.34 | leak | counts | leak | — |
+| Combinatorial map ⚠ counts said leak | 0 | 33 | 8 | 0.32 | heisenbug | judge (override) | heisenbug | — |
+| Algebraic decision diagram | 0 | 10 | 22 | 0.31 | race | counts | heisenbug | — |
+| Ball tree | 0 | 16 | 12 | 0.30 | race | counts | leak | — |
+| Pagoda | 0 | 32 | 6 | 0.30 | race | counts | heisenbug | — |
+| X-tree | 0 | 26 | 6 | 0.29 | race | counts | heisenbug | — |
+| Vantage-point tree | 0 | 17 | 9 | 0.29 | race | counts | heisenbug | — |
+| Association list | 2 | 3 | 4 | 0.28 | npe | judge | npe | — |
+| Stern–Brocot tree | 0 | 17 | 7 | 0.28 | race | counts | heisenbug | — |
+| Retrieval Data Structure | 0 | 6 | 16 | 0.27 | race | counts | heisenbug | — |
+| Hash trie | 0 | 12 | 7 | 0.26 | race | counts | heisenbug | — |
+| T-tree | 0 | 19 | 4 | 0.26 | race | counts | heisenbug | — |
+| Ordinal tree | 0 | 8 | 9 | 0.25 | heisenbug | judge | heisenbug | — |
+| Self-balancing binary search tree | 1 | 3 | 5 | 0.25 | npe | judge | npe | — |
+| Self-organizing list | 0 | 17 | 4 | 0.25 | race | counts | leak | — |
+| Generalized suffix tree | 0 | 17 | 4 | 0.25 | race | counts | leak | — |
+| Weight-balanced tree | 0 | 11 | 6 | 0.25 | race | counts | heisenbug | — |
+| Linear octree | 0 | 20 | 3 | 0.25 | race | counts | heisenbug | — |
+| Priority search tree | 0 | 13 | 4 | 0.24 | race | counts | heisenbug | — |
+| Bitboard | 0 | 13 | 4 | 0.24 | race | counts | heisenbug | — |
+| Zero-suppressed decision diagram | 0 | 10 | 4 | 0.22 | race | counts | heisenbug | — |
+| Double-ended priority queue ⚠ counts said heisenbug | 0 | 11 | 3 | 0.22 | leak | judge (override) | leak | — |
+| Rose tree | 0 | 7 | 4 | 0.21 | heisenbug | judge | heisenbug | — |
+| Cardinal tree | 0 | 20 | 1 | 0.21 | heisenbug | counts | heisenbug | — |
+| Simplex tree | 0 | 5 | 5 | 0.20 | heisenbug | judge | heisenbug | — |
+| Zip tree | 0 | 6 | 4 | 0.20 | heisenbug | judge | heisenbug | — |
+| Coalesced hashing | 0 | 13 | 1 | 0.18 | heisenbug | counts | heisenbug | — |
+| Compressed cover tree | 0 | 4 | 4 | 0.18 | heisenbug | judge | heisenbug | — |
+| Dancing links | 0 | 3 | 5 | 0.18 | heisenbug | judge | heisenbug | — |
+| Palindrome tree | 0 | 4 | 3 | 0.17 | heisenbug | judge | heisenbug | — |
+| Exponential tree | 0 | 2 | 5 | 0.16 | heisenbug | judge | heisenbug | — |
+| Beap | 0 | 3 | 3 | 0.16 | heisenbug | judge | heisenbug | — |
+| Finger search tree | 0 | 7 | 1 | 0.15 | leak | judge | leak | — |
+| Dynamic perfect hashing | 0 | 7 | 1 | 0.15 | heisenbug | judge | heisenbug | — |
+| Tango tree | 0 | 1 | 6 | 0.15 | heisenbug | judge | heisenbug | — |
+| UB-tree | 0 | 15 | 0 | 0.15 | heisenbug | counts | heisenbug | — |
+| Graph-structured stack | 0 | 3 | 2 | 0.14 | heisenbug | judge | heisenbug | — |
+| Hopscotch hashing | 0 | 4 | 1 | 0.13 | leak | judge | leak | — |
+| Relaxed k-d tree | 0 | 4 | 1 | 0.13 | heisenbug | judge | heisenbug | — |
+| Hilbert R-tree | 0 | 9 | 0 | 0.12 | heisenbug | judge | heisenbug | — |
+| Strict Fibonacci heap | 0 | 2 | 2 | 0.12 | heisenbug | judge | heisenbug | — |
+| Leftist tree | 0 | 8 | 0 | 0.12 | heisenbug | judge | heisenbug | — |
+| Quad-edge | 0 | 8 | 0 | 0.12 | heisenbug | judge | heisenbug | — |
+| Ternary search tree | 0 | 3 | 1 | 0.12 | leak | judge | leak | — |
+| Weak heap | 0 | 7 | 0 | 0.11 | heisenbug | judge | heisenbug | — |
+| Ctrie | 0 | 2 | 1 | 0.10 | race | judge | race | — |
+| Program structure tree | 0 | 2 | 1 | 0.10 | heisenbug | judge | heisenbug | — |
+| Priority R-tree | 0 | 5 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| K-D-B-tree | 0 | 5 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| Spiral hashing | 0 | 5 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| Winged edge | 0 | 4 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
+| Binary moment diagram | 0 | 4 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
+| Prefix hash tree | 0 | 4 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
+| AA tree | 0 | 1 | 1 | 0.08 | npe | judge | npe | — |
+| X-fast trie | 0 | 1 | 1 | 0.08 | heisenbug | judge | heisenbug | — |
+| Approximate membership query filter | 0 | 1 | 1 | 0.08 | heisenbug | judge | heisenbug | — |
+| PH-tree | 0 | 3 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| Threaded binary tree | 0 | 3 | 0 | 0.08 | leak | judge | leak | — |
+| Left-leaning red–black tree | 0 | 0 | 2 | 0.06 | npe | judge | npe | — |
+| 2–3 heap | 0 | 2 | 0 | 0.06 | npe | judge | npe | — |
+| Kinetic heap | 0 | 2 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
+| Queap | 0 | 2 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
+| Adaptive k-d tree | 0 | 2 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
+| Mergeable heap | 0 | 2 | 0 | 0.06 | leak | judge | leak | — |
+| Shadow heap | 0 | 2 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
+| Non-blocking linked list | 0 | 1 | 0 | 0.04 | race | judge | race | — |
+| K-D heap | 0 | 1 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| Min/max kd-tree | 0 | 1 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| Skew binomial heap | 0 | 1 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| Doubly connected edge list | 0 | 1 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| Bounding interval hierarchy | 0 | 1 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| HAT-trie | 0 | 1 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| Kinetic hanger | 0 | 1 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| Anatree | 0 | 1 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| Enfilade (Xanadu) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Iacono's working set structure ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Parent pointer tree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Ternary heap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WAVL tree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Y-fast trie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Deterministic acyclic finite state automaton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GADDAG ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Propositional directed acyclic graph ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Bx-tree Moving Object Index ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dancing tree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dope vector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hashed array tree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Iliffe vector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Spaghetti stack ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AF-heap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Addressable heap ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| B-heap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Implicit k-d tree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Kinetic heater ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Left-child right-sibling binary tree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hash calendar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Conc-tree list ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Doubly logarithmic tree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): auxiliary vector (counts said leak, now heisenbug), combining tree (counts said npe, now heisenbug), posting list (counts said leak, now heisenbug), GIN (counts said npe, now heisenbug), BRIN (counts said leak, now heisenbug), call graph (counts said off-by-one, now leak)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Count sketch (counts said leak, now heisenbug), Counting Bloom filter (counts said leak, now heisenbug), MinHash (counts said leak, now heisenbug), SimHash (counts said leak, now heisenbug), Cover tree (counts said leak, now heisenbug), Double-ended priority queue (counts said heisenbug, now leak), M-tree (counts said leak, now heisenbug), Metric tree (counts said leak, now heisenbug), PQ tree (counts said leak, now heisenbug), R+ tree (counts said npe, now heisenbug), Random binary tree (counts said leak, now heisenbug), SPQR tree (counts said leak, now heisenbug), Sentential decision diagram (counts said leak, now heisenbug), E-graph (counts said npe, now heisenbug), Skip graph (counts said leak, now heisenbug), Term graph (counts said leak, now heisenbug), FM-index (counts said leak, now heisenbug), Compressed suffix array (counts said leak, now heisenbug), Difference list (counts said leak, now heisenbug), And-inverter graph (counts said leak, now heisenbug), Combinatorial map (counts said leak, now heisenbug), Multigraph (counts said npe, now heisenbug), (a,b)-tree (counts said leak, now heisenbug), Game tree (counts said npe, now heisenbug), Hypergraph (counts said npe, now heisenbug)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: 2-3 tree, 2-3-4 tree, adaptive radix tree, adjacency list, adjacency matrix, array, avl tree, b+ tree, b-epsilon tree, b-tree, binary search tree, binary tree, binomial heap, bit array, bk-tree, bloom filter, brodal queue, bw-tree, cartesian tree, champ, count-min sketch, cuckoo filter, cuckoo hash table, d-ary heap, dawg, deque, disjoint-set, doubly linked list, euler tour tree, fenwick tree, fibonacci heap, finger tree, fusion tree, gap buffer, graph, hash array mapped trie, hash table, heap, hlist, hyperloglog, idr, interval tree, judy array, k-d tree, kfifo, leftist heap, link-cut tree, linked list, lsm tree, maple tree, merkle tree, min-max heap, octree, order-statistic tree, pairing heap, piece table, plist, priority queue, quadtree, queue, quotient filter, r-tree, radix heap, radix tree, red-black tree, ring buffer, rope, rrb vector, scapegoat tree, segment tree, skew heap, skip list, soft heap, sparse table, splay tree, stack, suffix array, suffix tree, top tree, treap, trie, unrolled linked list, van emde boas tree, wavelet tree, xarray, xor filter, xor linked list, zipper
+In the bank file but not scored: 2-3 tree, 2-3-4 tree, abstract syntax tree, acpi table, adaptive radix tree, adjacency list, adjacency matrix, array, assoc_array, atomichashmap, auxiliary vector, avl tree, b+ tree, b-epsilon tree, b-tree, binary search tree, binary tree, binomial heap, bit array, bk-tree, block translation table, bloom filter, bounded mpmc queue, brin, brodal queue, buf_ring, bw-tree, call graph, cancel-safe irp queue, cartesian tree, chainmap, champ, clh queue, coalescingbitvector, combining tree, concurrent b-skip list, concurrent skip list, control flow graph, copyonwritearraylist, count-min sketch, cuckoo filter, cuckoo hash table, d-ary heap, dawg, densemap, denseset, deque, device queue, directed acyclic graph, disjoint-set, dominator tree, doubly linked list, e820 table, ebuckets, euler tour tree, evictingcachemap, extended page table, f14 hash table, fenwick tree, fib_trie, fibonacci heap, file descriptor table, finger tree, foldingset, folio_queue, free list, free space map, fusion tree, gap buffer, generalized search tree, generic radix tree, gin, global offset table, graph, hash array mapped trie, hash table, heap, hlist, hyperloglog, identityhashmap, idr, immutablemap, immutableset, interrupt descriptor table, interval tree, intervalmap, intrusive heap, intset, inverted index, judy array, jump table, k-d tree, kfifo, kvstore, leftist heap, link-cut tree, linked list, linkedhashmap, list, listpack, lookaside list, lpm trie, lsm tree, maple tree, mapvector, matrix, max-heap, memory descriptor list, merkle tree, min-heap, min-max heap, octree, order-statistic tree, page table, pairing heap, partition table, piece table, plist, posting list, prd table, priority queue, process table, producerconsumerqueue, quadtree, queue, quicklist, quotient filter, r-tree, radix heap, radix tree, rax, red-black tree, ring buffer, roaring bitmap, rope, rrb vector, sbitmap, scapegoat tree, scatter-gather list, segment tree, set, setvector, shadow page table, skew heap, skip list, slist, slru, smallbitvector, smallptrset, smallvector, socket buffer, soft heap, sparse table, sparsebitvector, sparsemultiset, sparseset, spinedbuffer, splay tree, stack, string table, suffix array, suffix tree, swiss table, symbol table, top tree, treap, tree, treiber stack, trie, tuple, unrolled linked list, van emde boas tree, virtual table, visibility map, wavelet tree, write-intent bitmap, xarray, xor filter, xor linked list, ziplist, zipper
 
+## Re-source report
+
+2026-11-30 16:29 UTC, scripts/bank/resource.py (pipeline v1, 32f8b51+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 181 -> 326 (145 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 65): 65 -> 65 playable. Still missed (no source names them; add by hand if they belong): none.
+- Precision on added answers: 9/10 members.
+- Sources added to the plan: Category:Graph data structures, Category:Hashing, Category:Linked lists, Category:Probabilistic data structures, Category:Trees (data structures), refs/wikipedia-lists/List_of_data_structures.links.txt; scope Main sources written: Trees (data structures), List of data structures, Hashing, Graph data structures, Probabilistic data structures.
+- **Sub-kinds with no source** (nothing harvested for them; name a listing for each, or edit scripts/bank/scopes/data-structure.md if the sub-kind is wrong): kernel and system tables.
+- Cost: 12 calls, 67,971 tokens in, 90,771 out; 312 s wall (scope 7s, memory 36s, sources 1s, pipeline 155s, names 102s, precision 11s).
+
+### Flagged by the precision reviewer
+
+- Self-balancing binary search tree (A generic description of a property shared by a family (AVL, red-black, etc.), not a single named kind, so it fails the rule against generic descriptions. The tier would be plausible for a known family name.)
+
+### Added, by tier
+
+- **Off-by-one** (1): Search tree
+- **Null pointer exception** (9): Sorted array, Sparse matrix, K-ary tree, Parse tree, Expression tree, Self-balancing binary search tree, AA tree, Left-leaning red–black tree, Linked data structure
+- **Memory leak** (28): Multimap, Multiset, Parallel array, Variable-length array, Association list, Difference list, B*-tree, Generalized suffix tree, Ternary search tree, Ternary tree, Range tree, R*-tree, Bounding volume hierarchy, Binary space partitioning tree, Game tree, Scene graph, Binary decision diagram, Concurrent hash table, Hopscotch hashing, Linear hashing, Double-ended priority queue, Finger search tree, Edge list, Incidence matrix, Extendible hashing, Addressable heap, Mergeable heap, Optimal binary search tree
+- **Race condition** (26): Doubly connected edge list, Left-child right-sibling binary tree, Randomized binary search tree, Threaded binary tree, Weight-balanced tree, Weak heap, Ternary heap, Compressed suffix array, X-fast trie, Y-fast trie, Spaghetti stack, Rose tree, R+ tree, Hilbert R-tree, X-tree, Metric tree, Bounding interval hierarchy, Multigraph, Hypergraph, Non-blocking linked list, Ball tree, Priority search tree, Stern–Brocot tree, Algebraic decision diagram, Pagoda, Retrieval Data Structure
+- **Heisenbug** (81): Bitboard, Dope vector, Hashed array tree, Iliffe vector, Self-organizing list, Conc-tree list, T-tree, Tango tree, WAVL tree, Zip tree, Dancing tree, Queap, 2-3 heap, FM-index, SPQR-tree, Exponential search tree, Implicit k-d tree, Relaxed k-d tree, Adaptive k-d tree, Linear octree, UB-tree, Cover tree, M-tree, VP-tree, PQ-tree, Hash trie, Prefix hash tree, Ctrie, Graph-structured stack, Zero-suppressed decision diagram, And-inverter graph, Propositional directed acyclic graph, Winged edge, Quad-edge, E-graph, B-heap, Dancing links, Count sketch, Counting Bloom filter, MinHash, SimHash, Beap, Cardinal tree, Compressed cover tree, Enfilade (Xanadu), Iacono's working set structure, K-D heap, Kinetic heap, Leftist tree, Min/max kd-tree, Ordinal tree, PH-tree, Palindrome tree, Parent pointer tree, Priority R-tree, Simplex tree, Skew binomial heap, Strict Fibonacci heap, Binary moment diagram, Sentential decision diagram, Deterministic acyclic finite state automaton, GADDAG, Skip graph, Term graph, Approximate membership query filter, Bx-tree Moving Object Index, Coalesced hashing, Dynamic perfect hashing, AF-heap, HAT-trie, K-D-B-tree, Kinetic hanger, Kinetic heater, Hash calendar, Spiral hashing, Anatree, Doubly logarithmic tree, Program structure tree, Shadow heap, Combinatorial map, (a,b)-tree

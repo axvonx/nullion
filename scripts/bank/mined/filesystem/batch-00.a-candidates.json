@@ -1,0 +1,433 @@
+{
+ "filesystem": [
+  {
+   "name": "AXFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AXFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "AdvFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AdvFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Advanced Disc Filing System",
+   "aliases": [
+    "ADFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Advanced Disc Filing System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Disc Filing System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Advanced Disc Filing System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Amiga Fast File System",
+   "aliases": [
+    "AFFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amiga Fast File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Amiga Old File System",
+   "aliases": [
+    "OFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amiga Old File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Be File System",
+   "aliases": [
+    "BeFS"
+   ],
+   "judge": "race",
+   "evidence": "Be File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Boot File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boot File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "CMS file system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMS file system (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Chiron FS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chiron FS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "EXOFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXOFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Episode filesystem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Episode filesystem (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Extended file system",
+   "aliases": [
+    "ext"
+   ],
+   "judge": "race",
+   "evidence": "Extended file system (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Extent File System",
+   "aliases": [
+    "EFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extent File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "FAT",
+   "aliases": [
+    "File Allocation Table",
+    "FAT12"
+   ],
+   "judge": "off-by-one",
+   "evidence": "FAT filesystem and Linux (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Files-11",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Files-11 (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Fossil (file system)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fossil (file system) (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Fusion-io NVMFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fusion-io NVMFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "High Performance File System",
+   "aliases": [
+    "HPFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High Performance File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Hierarchical File System (Apple)",
+   "aliases": [
+    "HFS"
+   ],
+   "judge": "leak",
+   "evidence": "Hierarchical File System (Apple) (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Hierarchical File System (IBM MVS)",
+   "aliases": [
+    "IBM HFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hierarchical File System (IBM MVS) (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "JFS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JFS (file system) (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Live File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Live File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Log-structured File System (BSD)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Log-structured File System (BSD) (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "LogFS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LogFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Logic File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Logic File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "MINIX file system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MINIX file system (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Macintosh File System",
+   "aliases": [
+    "MFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Macintosh File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "NetWare File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetWare File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Next3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Next3 (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Novell Storage Services",
+   "aliases": [
+    "NSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Novell Storage Services (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Professional File System",
+   "aliases": [
+    "PFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Professional File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "QNX4FS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QNX4FS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Reiser4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reiser4 (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Smart File System",
+   "aliases": [
+    "SFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Smart File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "StegFS",
+   "aliases": [
+    "Steganographic file system"
+   ],
+   "judge": "heisenbug",
+   "evidence": "StegFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "TiVo Media File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TiVo Media File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Tux3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tux3 (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Transaction-Safe FAT File System",
+   "aliases": [
+    "TFAT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Transaction-Safe FAT File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Veritas File System",
+   "aliases": [
+    "VxFS"
+   ],
+   "judge": "race",
+   "evidence": "Veritas File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "WinFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WinFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "Xiafs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xiafs (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "zFS",
+   "aliases": [
+    "ZFS (z/OS file system)",
+    "IBM zFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oracle ZFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "ZFS+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oracle ZFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  {
+   "name": "CHFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CHFS (Wikipedia Category:Flash file systems (article titles))"
+  },
+  {
+   "name": "JFFS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JFFS (Wikipedia Category:Flash file systems (article titles))"
+  },
+  {
+   "name": "YAFFS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "YAFFS (Wikipedia Category:Flash file systems (article titles))"
+  },
+  {
+   "name": "Non-Volatile File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Non-Volatile File System (Wikipedia Category:Flash file systems (article titles))"
+  },
+  {
+   "name": "Berkeley Fast File System",
+   "aliases": [
+    "FFS"
+   ],
+   "judge": "npe",
+   "evidence": "Berkeley Fast File System (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "UFS1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UFS1 (file system) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "UFS2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UFS2 (file system) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "FATX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FATX (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "HAMMER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HAMMER (file system) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "NOVA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOVA (filesystem) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "MultiVersion File System",
+   "aliases": [
+    "Rational MultiVersion File System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MultiVersion File System (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Kernfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kernfs (BSD) (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "UMSDOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMSDOS (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "UVFAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UVFAT (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Compact Disc File System",
+   "aliases": [
+    "CDFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Compact Disc File System (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "ISO 9660",
+   "aliases": [
+    "High Sierra Format",
+    "ISO 9660:1988",
+    "ISO 9660:1999"
+   ],
+   "judge": "leak",
+   "evidence": "High Sierra Format (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "VMFS",
+   "aliases": [
+    "VMFS2",
+    "VMFS3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VMFS2 (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "AtheOS File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AtheOS File System (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  },
+  {
+   "name": "Rubberhose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rubberhose (file system) (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  }
+ ]
+}

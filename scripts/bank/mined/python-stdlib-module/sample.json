@@ -1,101 +1,21 @@
 [
  {
-  "name": "tkinter.messagebox",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "rlcompleter",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "sysconfig",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "argparse",
-  "aliases": [],
-  "tier": "Off-by-one"
- },
- {
-  "name": "pyclbr",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "shelve",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "dataclasses",
-  "aliases": [],
-  "tier": "Off-by-one"
- },
- {
-  "name": "tkinter",
-  "aliases": [],
-  "tier": "Off-by-one"
- },
- {
-  "name": "readline",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "dis",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "tkinter.dnd",
+  "name": "posixpath",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "xml.dom",
+  "name": "opcode",
   "aliases": [],
-  "tier": "Memory leak"
+  "tier": "Heisenbug"
  },
  {
-  "name": "tarfile",
+  "name": "ntpath",
   "aliases": [],
-  "tier": "Null pointer exception"
+  "tier": "Heisenbug"
  },
  {
-  "name": "string",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "wave",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "distutils",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "math",
-  "aliases": [],
-  "tier": "Off-by-one"
- },
- {
-  "name": "py_compile",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "ctypes",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "types",
+  "name": "cProfile",
   "aliases": [],
   "tier": "Null pointer exception"
  }

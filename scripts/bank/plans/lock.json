@@ -1,0 +1,34 @@
+{
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Lock_(computer_science).links.txt",
+   "regex": "^(.+)$"
+  }
+ ],
+ "wiki": [
+  "Category:Concurrency control"
+ ],
+ "covers": {
+  "blocking mutexes and semaphores": [
+   "refs/wikipedia-lists/Lock_(computer_science).links.txt"
+  ],
+  "reader-writer and read-mostly schemes": [
+   "Category:Concurrency control"
+  ],
+  "software-only mutual exclusion": [
+   "Category:Concurrency control",
+   "refs/wikipedia-lists/Lock_(computer_science).links.txt"
+  ],
+  "NUMA-aware and scalable locks": [
+   "Category:Concurrency control",
+   "refs/wikipedia-lists/Lock_(computer_science).links.txt"
+  ],
+  "database and transaction locks": [
+   "Category:Concurrency control"
+  ],
+  "lock modes": [
+   "refs/wikipedia-lists/Lock_(computer_science).links.txt"
+  ]
+ }
+}

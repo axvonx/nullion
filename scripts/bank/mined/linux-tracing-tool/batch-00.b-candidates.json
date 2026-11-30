@@ -1,160 +1,954 @@
 {
  "linux-tracing-tool": [
   {
-   "name": "boot-time tracing",
-   "aliases": [
-    "boottime-trace"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Documentation/trace/boottime-trace",
-   "why": "kernel boot-time tracing facility"
+   "name": "perf",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "perf-archive (torvalds/linux/tools/perf (file names))"
   },
   {
-   "name": "trace events",
+   "name": "ftrace",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ftrace-design (torvalds/linux/Documentation/trace (file names))"
+  },
+  {
+   "name": "perf trace",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Documentation/trace/events",
-   "why": "kernel trace event subsystem"
+   "evidence": "unverified: the filter says batch, no line names it"
   },
   {
-   "name": "eprobes",
-   "aliases": [
-    "eprobetrace"
-   ],
+   "name": "perf sched",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "perf lock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "perf kmem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "perf timechart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "perf ftrace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "perf probe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "perf kwork",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Documentation/trace/eprobetrace",
-   "why": "ftrace event-probe mechanism"
+   "evidence": "unverified: the filter says batch, no line names it"
   },
   {
-   "name": "fprobe",
-   "aliases": [
-    "fprobetrace"
-   ],
-   "judge": "race",
-   "evidence": "Documentation/trace/fprobe",
-   "why": "ftrace function-entry probe mechanism"
-  },
-  {
-   "name": "user_events",
+   "name": "bpftrace",
    "aliases": [],
-   "judge": "race",
-   "evidence": "Documentation/trace/user_events",
-   "why": "user-space trace event mechanism"
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
   },
   {
-   "name": "hwlat",
-   "aliases": [
-    "hwlat_detector"
-   ],
-   "judge": "race",
-   "evidence": "registry: hwlat; Documentation/trace/hwlat_detector",
-   "why": "ftrace hardware latency tracer"
-  },
-  {
-   "name": "timerlat",
-   "aliases": [
-    "timerlat-tracer"
-   ],
-   "judge": "race",
-   "evidence": "registry: timerlat; timerlat-tracer doc",
-   "why": "ftrace timer wakeup latency tracer"
-  },
-  {
-   "name": "osnoise",
-   "aliases": [
-    "osnoise-tracer"
-   ],
-   "judge": "race",
-   "evidence": "registry: osnoise; osnoise-tracer doc",
-   "why": "ftrace OS noise tracer"
-  },
-  {
-   "name": "mmiotrace",
+   "name": "BCC",
    "aliases": [],
-   "judge": "race",
-   "evidence": "registry: mmiotrace",
-   "why": "ftrace MMIO access tracer"
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
   },
   {
    "name": "function",
    "aliases": [],
    "judge": "leak",
-   "evidence": "registry: function",
-   "why": "ftrace default function tracer"
+   "evidence": "function-graph-fold (torvalds/linux/Documentation/trace (file names))"
   },
   {
    "name": "function_graph",
    "aliases": [],
    "judge": "leak",
-   "evidence": "registry: function_graph",
-   "why": "ftrace function call graph tracer"
+   "evidence": "function-graph-fold (torvalds/linux/Documentation/trace (file names))"
   },
   {
-   "name": "blk",
+   "name": "mmiotrace",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "registry: blk",
-   "why": "ftrace block I/O tracer"
+   "judge": "race",
+   "evidence": "trace_mmiotrace (torvalds/linux/kernel/trace (file names))"
   },
   {
-   "name": "branch",
-   "aliases": [
-    "branch tracer"
-   ],
-   "judge": "heisenbug",
-   "evidence": "registry: branch",
-   "why": "ftrace branch-correctness tracer"
+   "name": "hwlat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trace_hwlat (torvalds/linux/kernel/trace (file names))"
+  },
+  {
+   "name": "osnoise",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trace_osnoise (torvalds/linux/kernel/trace (file names))"
   },
   {
    "name": "irqsoff",
    "aliases": [],
    "judge": "race",
-   "evidence": "registry: irqsoff",
-   "why": "ftrace IRQ-disabled latency tracer"
-  },
-  {
-   "name": "preemptirqsoff",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "registry: preemptirqsoff",
-   "why": "ftrace preempt/IRQ-off latency tracer"
-  },
-  {
-   "name": "preemptoff",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "registry: preemptoff",
-   "why": "ftrace preemption-off latency tracer"
+   "evidence": "trace_irqsoff (torvalds/linux/kernel/trace (file names))"
   },
   {
    "name": "wakeup",
    "aliases": [],
    "judge": "race",
-   "evidence": "registry: wakeup",
-   "why": "ftrace wakeup latency tracer"
+   "evidence": "trace_sched_wakeup (torvalds/linux/kernel/trace (file names))"
   },
   {
-   "name": "wakeup_rt",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "registry: wakeup_rt",
-   "why": "ftrace RT wakeup latency tracer"
-  },
-  {
-   "name": "wakeup_dl",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "registry: wakeup_dl",
-   "why": "ftrace deadline wakeup latency tracer"
-  },
-  {
-   "name": "Intel Trace Hub",
+   "name": "kprobes",
    "aliases": [
-    "intel_th"
+    "kprobe"
+   ],
+   "judge": "npe",
+   "evidence": "kprobe_event_gen_test (torvalds/linux/kernel/trace (file names))"
+  },
+  {
+   "name": "uprobes",
+   "aliases": [
+    "uprobe"
+   ],
+   "judge": "leak",
+   "evidence": "trace_uprobe (torvalds/linux/kernel/trace (file names))"
+  },
+  {
+   "name": "fprobe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trace_fprobe (torvalds/linux/kernel/trace (file names))"
+  },
+  {
+   "name": "eprobes",
+   "aliases": [
+    "eprobe"
    ],
    "judge": "race",
-   "evidence": "Documentation/trace/intel_th",
-   "why": "hardware tracing on Intel SoCs"
+   "evidence": "trace_eprobe (torvalds/linux/kernel/trace (file names))"
+  },
+  {
+   "name": "user_events",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "events (torvalds/linux/Documentation/trace (file names))"
+  },
+  {
+   "name": "trace events",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "trace_events_filter (torvalds/linux/kernel/trace (file names))"
+  },
+  {
+   "name": "tracepoints",
+   "aliases": [
+    "tracepoint"
+   ],
+   "judge": "npe",
+   "evidence": "tracepoint-analysis (torvalds/linux/Documentation/trace (file names))"
+  },
+  {
+   "name": "branch tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "hisi-ptt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hisi-ptt (torvalds/linux/Documentation/trace (file names))"
+  },
+  {
+   "name": "execsnoop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "execsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "opensnoop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "opensnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "biolatency",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "biolatency_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "biosnoop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "biosnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "funccount",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "funccount_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "criticalstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "criticalstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "memleak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memleak_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "offcputime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "offcputime_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "offwaketime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "offwaketime_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "runqlat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "runqlat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "wakeuptime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wakeuptime_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "argdist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "argdist_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "bashreadline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bashreadline_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "bindsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bindsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "biolatpcts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "biolatpcts_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "biopattern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "biopattern_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "biotop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "biotop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "bitesize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bitesize_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "bpflist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bpflist_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "btrfsdist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "btrfsdist_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "btrfsslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "btrfsslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "cachestat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cachestat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "cachetop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cachetop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "capable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "capable_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "cobjnew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cobjnew_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "compactsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "compactsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "cpudist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cpudist_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "cpuunclaimed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cpuunclaimed_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "cthreads",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cthreads_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "dbslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dbslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "dbstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dbstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "dcsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dcsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "dcstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dcstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "deadlock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "deadlock_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "dirtop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dirtop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "drsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "exitsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "exitsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "ext4dist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ext4dist_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "ext4slower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ext4slower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "f2fsslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "f2fsslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "filegone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "filegone_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "filelife",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "filelife_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "fileslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fileslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "filetop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "filetop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "funcinterval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "funcinterval_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "funclatency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "funclatency_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "funcslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "funcslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "gethostlatency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gethostlatency_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "hardirqs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hardirqs_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "javacalls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "javacalls_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "javaflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "javaflow_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "javagc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "javagc_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "javaobjnew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "javaobjnew_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "javastat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "javastat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "javathreads",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "javathreads_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "killsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "killsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "klockstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "klockstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "kvmexit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kvmexit_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "llcstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "llcstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "mdflush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mdflush_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "mountsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mountsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "mysqld_qslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mysqld_qslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "netqtop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "netqtop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "nfsdist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nfsdist_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "nfsslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nfsslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "nodegc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nodegc_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "nodestat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nodestat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "numasched",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "numasched_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "oomkill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "oomkill_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "perlcalls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "perlcalls_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "perlflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "perlflow_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "perlstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "perlstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "phpcalls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phpcalls_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "phpflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phpflow_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "phpstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phpstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "pidpersec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pidpersec_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "ppchcalls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ppchcalls_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "pythoncalls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pythoncalls_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "pythonflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pythonflow_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "pythongc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pythongc_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "pythonstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pythonstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "rdmaucma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rdmaucma_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "readahead",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "readahead_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "rubycalls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubycalls_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "rubyflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubyflow_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "rubygc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygc_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "rubyobjnew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubyobjnew_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "rubystat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubystat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "runqlen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "runqlen_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "runqslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "runqslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "shmsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shmsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "slabratetop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "slabratetop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "sofdsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sofdsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "softirqs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "softirqs_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "softirqslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "softirqslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "solisten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "solisten_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "sslsniff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sslsniff_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "stackcount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stackcount_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "statsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "statsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "swapin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "swapin_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "syncsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "syncsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "syscount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "syscount_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tclcalls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tclcalls_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tclflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tclflow_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tclobjnew",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tclobjnew_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tclstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tclstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcpaccept",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcpaccept_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcpconnect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcpconnect_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcpconnlat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcpconnlat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcpdrop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcpdrop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcplife",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcplife_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcpretrans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcpretrans_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcprtt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcprtt_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcpstates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcpstates_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcpsubnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcpsubnet_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcpsynbl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcpsynbl_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcptop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcptop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tcptracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcptracer_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "threadsnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "threadsnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "tplist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tplist_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "ttysnoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ttysnoop_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "vfscount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vfscount_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "vfsstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vfsstat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "virtiostat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "virtiostat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "wqlat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wqlat_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "xfsdist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xfsdist_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "xfsslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xfsslower_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "zfsdist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zfsdist_example (iovisor/bcc/tools (file names))"
+  },
+  {
+   "name": "zfsslower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zfsslower_example (iovisor/bcc/tools (file names))"
   }
  ]
 }

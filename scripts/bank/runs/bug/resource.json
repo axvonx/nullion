@@ -3,13 +3,26 @@
  "done": [
   "baseline",
   "scope",
-  "memory"
+  "memory",
+  "sources",
+  "pipeline",
+  "promote",
+  "names",
+  "recall",
+  "precision",
+  "report"
  ],
  "times": {
   "baseline": 0.05235886573791504,
   "scope": 5.623743057250977,
   "memory": 49.174084186553955,
-  "sources": 30.718034982681274
+  "sources": 47.37696099281311,
+  "pipeline": 47.89172315597534,
+  "promote": 0.570422887802124,
+  "names": 31.097542762756348,
+  "recall": 0.003515958786010742,
+  "precision": 11.884827136993408,
+  "report": 0.003946065902709961
  },
  "before": [
   "off-by-one",
@@ -161,8 +174,77 @@
   "probe": "memory"
  },
  "plan_was": "none (built before plans)",
- "failed": {
-  "step": "sources",
-  "error": "bug: the extended plan fails its check: covers names no source for these scope sub-kinds: ['arithmetic and numeric defects', 'concurrency defects', 'heisenbug']. Add a source that lists them (a listing, a Wikipedia category, head nouns over a tree) and map it in covers"
- }
+ "sources": {
+  "added": [
+   "Category:Software bugs"
+  ],
+  "notes": [],
+  "yield": {
+   "Category:Software bugs": 114
+  },
+  "rejected": [
+   "wiki Category:Memory management (shared 2)",
+   "local src/linux/mm (no such path under ~/nullion-corpora)",
+   "wiki Category:Floating-point arithmetic (no such category in the local index)",
+   "local refs/foldoc-Dictionary.txt (a file (5451795 bytes) naming 0 of the missing: needs an extract regex to harvest)",
+   "local refs/jargon (shared 0)",
+   "wiki Category:Concurrency control (shared 2)",
+   "local src/linux/kernel/locking (no such path under ~/nullion-corpora)",
+   "local refs/jargon (shared 0)",
+   "url http://www.catb.org/jargon/html/index.html (HTTP 200, 5018 bytes, naming 0 of the missing: needs fetching (fetch-references.py) and an extract)"
+  ],
+  "gaps": 21,
+  "subkind_gaps": [
+   "arithmetic and numeric defects",
+   "concurrency defects",
+   "heisenbug"
+  ]
+ },
+ "pipeline_reset": true,
+ "added": [
+  "Leap year problem",
+  "Scunthorpe problem",
+  "Handle leak",
+  "Stale pointer bug",
+  "Lapsed listener problem",
+  "Fragile binary interface problem",
+  "Sorcerer's Apprentice syndrome",
+  "GPS week number rollover",
+  "Japanese calendar era bug"
+ ],
+ "recall_after": {
+  "hit": 38,
+  "of": 59,
+  "misses": [
+   "uninitialized memory read",
+   "wild pointer",
+   "use-after-return",
+   "use-after-scope",
+   "uninitialized pointer",
+   "integer truncation",
+   "catastrophic cancellation",
+   "sign extension error",
+   "sign extension defect",
+   "boundary condition error",
+   "starvation",
+   "lost update",
+   "lock convoy",
+   "memory ordering bug",
+   "lost wakeup",
+   "double fetch",
+   "lock-order inversion",
+   "double unlock",
+   "reentrancy bug",
+   "probe effect",
+   "observer effect"
+  ]
+ },
+ "precision": {
+  "members": 9,
+  "of": 9,
+  "flagged": [],
+  "tier_off": []
+ },
+ "summary": "108 -> 117 answers; recall 38->38/59; precision 9/9; 8 calls, 32k in / 30k out; 194s; NO SOURCE for sub-kinds: arithmetic and numeric defects, concurrency defects, heisenbug",
+ "finished": "2026-11-30T16:25:32+00:00"
 }

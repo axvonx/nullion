@@ -1,0 +1,551 @@
+[
+ {
+  "name": "ls",
+  "aliases": [
+   "list",
+   "list files"
+  ],
+  "sub_kind": "file and text utilities",
+  "depth": "common"
+ },
+ {
+  "name": "grep",
+  "aliases": [
+   "global regex print",
+   "global regular expression print"
+  ],
+  "sub_kind": "file and text utilities",
+  "depth": "common"
+ },
+ {
+  "name": "cut",
+  "aliases": [
+   "cut fields",
+   "cut columns"
+  ],
+  "sub_kind": "file and text utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "tr",
+  "aliases": [
+   "translate",
+   "translate chars"
+  ],
+  "sub_kind": "file and text utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "uniq",
+  "aliases": [
+   "unique lines",
+   "unique"
+  ],
+  "sub_kind": "file and text utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "join",
+  "aliases": [
+   "relational join",
+   "join files"
+  ],
+  "sub_kind": "file and text utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "comm",
+  "aliases": [
+   "compare sorted",
+   "compare files"
+  ],
+  "sub_kind": "file and text utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "paste",
+  "aliases": [
+   "merge lines",
+   "paste columns"
+  ],
+  "sub_kind": "file and text utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "echo",
+  "aliases": [
+   "print",
+   "echo command"
+  ],
+  "sub_kind": "shell builtins that also ship as standalone programs",
+  "depth": "common"
+ },
+ {
+  "name": "test",
+  "aliases": [
+   "test command",
+   "test expression"
+  ],
+  "sub_kind": "shell builtins that also ship as standalone programs",
+  "depth": "common"
+ },
+ {
+  "name": "printf",
+  "aliases": [
+   "print formatted",
+   "format print"
+  ],
+  "sub_kind": "shell builtins that also ship as standalone programs",
+  "depth": "mid"
+ },
+ {
+  "name": "pwd",
+  "aliases": [
+   "print working directory",
+   "working directory"
+  ],
+  "sub_kind": "shell builtins that also ship as standalone programs",
+  "depth": "mid"
+ },
+ {
+  "name": "kill",
+  "aliases": [
+   "send signal",
+   "kill process"
+  ],
+  "sub_kind": "shell builtins that also ship as standalone programs",
+  "depth": "deep"
+ },
+ {
+  "name": "false",
+  "aliases": [
+   "false command",
+   "false builtin"
+  ],
+  "sub_kind": "shell builtins that also ship as standalone programs",
+  "depth": "deep"
+ },
+ {
+  "name": "true",
+  "aliases": [
+   "true command",
+   "true builtin"
+  ],
+  "sub_kind": "shell builtins that also ship as standalone programs",
+  "depth": "deep"
+ },
+ {
+  "name": "ps",
+  "aliases": [
+   "process status",
+   "process list"
+  ],
+  "sub_kind": "process and system inspection",
+  "depth": "common"
+ },
+ {
+  "name": "df",
+  "aliases": [
+   "disk free",
+   "disk space"
+  ],
+  "sub_kind": "process and system inspection",
+  "depth": "common"
+ },
+ {
+  "name": "uptime",
+  "aliases": [
+   "up time",
+   "system uptime"
+  ],
+  "sub_kind": "process and system inspection",
+  "depth": "mid"
+ },
+ {
+  "name": "free",
+  "aliases": [
+   "free memory",
+   "memory usage"
+  ],
+  "sub_kind": "process and system inspection",
+  "depth": "mid"
+ },
+ {
+  "name": "uname",
+  "aliases": [
+   "unix name",
+   "system name"
+  ],
+  "sub_kind": "process and system inspection",
+  "depth": "mid"
+ },
+ {
+  "name": "vmstat",
+  "aliases": [
+   "virtual memory statistics",
+   "vm stat"
+  ],
+  "sub_kind": "process and system inspection",
+  "depth": "deep"
+ },
+ {
+  "name": "iostat",
+  "aliases": [
+   "io statistics",
+   "io stat"
+  ],
+  "sub_kind": "process and system inspection",
+  "depth": "deep"
+ },
+ {
+  "name": "lsof",
+  "aliases": [
+   "list open files",
+   "open files"
+  ],
+  "sub_kind": "process and system inspection",
+  "depth": "deep"
+ },
+ {
+  "name": "tar",
+  "aliases": [
+   "tape archive",
+   "tar archive"
+  ],
+  "sub_kind": "archiving and compression",
+  "depth": "common"
+ },
+ {
+  "name": "gzip",
+  "aliases": [
+   "gnu zip",
+   "gunzip"
+  ],
+  "sub_kind": "archiving and compression",
+  "depth": "common"
+ },
+ {
+  "name": "bzip2",
+  "aliases": [
+   "bz2",
+   "bzip"
+  ],
+  "sub_kind": "archiving and compression",
+  "depth": "mid"
+ },
+ {
+  "name": "xz",
+  "aliases": [
+   "xz utils",
+   "xzip"
+  ],
+  "sub_kind": "archiving and compression",
+  "depth": "mid"
+ },
+ {
+  "name": "cpio",
+  "aliases": [
+   "copy in out",
+   "cpio archive"
+  ],
+  "sub_kind": "archiving and compression",
+  "depth": "deep"
+ },
+ {
+  "name": "pax",
+  "aliases": [
+   "portable archive",
+   "posix archive"
+  ],
+  "sub_kind": "archiving and compression",
+  "depth": "deep"
+ },
+ {
+  "name": "compress",
+  "aliases": [
+   "lzw compress",
+   "compress utility"
+  ],
+  "sub_kind": "archiving and compression",
+  "depth": "deep"
+ },
+ {
+  "name": "ping",
+  "aliases": [
+   "icmp ping",
+   "ping test"
+  ],
+  "sub_kind": "networking clients and tools",
+  "depth": "common"
+ },
+ {
+  "name": "curl",
+  "aliases": [
+   "client url",
+   "curl tool"
+  ],
+  "sub_kind": "networking clients and tools",
+  "depth": "common"
+ },
+ {
+  "name": "traceroute",
+  "aliases": [
+   "trace route",
+   "tracert"
+  ],
+  "sub_kind": "networking clients and tools",
+  "depth": "mid"
+ },
+ {
+  "name": "netstat",
+  "aliases": [
+   "network statistics",
+   "net stat"
+  ],
+  "sub_kind": "networking clients and tools",
+  "depth": "mid"
+ },
+ {
+  "name": "ifconfig",
+  "aliases": [
+   "interface config",
+   "if config"
+  ],
+  "sub_kind": "networking clients and tools",
+  "depth": "mid"
+ },
+ {
+  "name": "nc",
+  "aliases": [
+   "netcat",
+   "net cat"
+  ],
+  "sub_kind": "networking clients and tools",
+  "depth": "deep"
+ },
+ {
+  "name": "arp",
+  "aliases": [
+   "address resolution",
+   "arp table"
+  ],
+  "sub_kind": "networking clients and tools",
+  "depth": "deep"
+ },
+ {
+  "name": "route",
+  "aliases": [
+   "routing table",
+   "route table"
+  ],
+  "sub_kind": "networking clients and tools",
+  "depth": "deep"
+ },
+ {
+  "name": "chmod",
+  "aliases": [
+   "change mode",
+   "change permissions"
+  ],
+  "sub_kind": "user and permission tools",
+  "depth": "common"
+ },
+ {
+  "name": "sudo",
+  "aliases": [
+   "superuser do",
+   "run as root"
+  ],
+  "sub_kind": "user and permission tools",
+  "depth": "common"
+ },
+ {
+  "name": "chown",
+  "aliases": [
+   "change owner",
+   "change ownership"
+  ],
+  "sub_kind": "user and permission tools",
+  "depth": "mid"
+ },
+ {
+  "name": "id",
+  "aliases": [
+   "user id",
+   "user identity"
+  ],
+  "sub_kind": "user and permission tools",
+  "depth": "mid"
+ },
+ {
+  "name": "passwd",
+  "aliases": [
+   "password",
+   "change password"
+  ],
+  "sub_kind": "user and permission tools",
+  "depth": "mid"
+ },
+ {
+  "name": "groups",
+  "aliases": [
+   "show groups",
+   "user groups"
+  ],
+  "sub_kind": "user and permission tools",
+  "depth": "deep"
+ },
+ {
+  "name": "newgrp",
+  "aliases": [
+   "new group",
+   "switch group"
+  ],
+  "sub_kind": "user and permission tools",
+  "depth": "deep"
+ },
+ {
+  "name": "chsh",
+  "aliases": [
+   "change shell",
+   "change login shell"
+  ],
+  "sub_kind": "user and permission tools",
+  "depth": "deep"
+ },
+ {
+  "name": "mount",
+  "aliases": [
+   "mount fs",
+   "mount filesystem"
+  ],
+  "sub_kind": "disk and filesystem tools",
+  "depth": "common"
+ },
+ {
+  "name": "fdisk",
+  "aliases": [
+   "partition editor",
+   "fdisk partition"
+  ],
+  "sub_kind": "disk and filesystem tools",
+  "depth": "common"
+ },
+ {
+  "name": "fsck",
+  "aliases": [
+   "file system check",
+   "filesystem check"
+  ],
+  "sub_kind": "disk and filesystem tools",
+  "depth": "mid"
+ },
+ {
+  "name": "lsblk",
+  "aliases": [
+   "list block devices",
+   "block devices"
+  ],
+  "sub_kind": "disk and filesystem tools",
+  "depth": "mid"
+ },
+ {
+  "name": "blkid",
+  "aliases": [
+   "block id",
+   "block device id"
+  ],
+  "sub_kind": "disk and filesystem tools",
+  "depth": "deep"
+ },
+ {
+  "name": "losetup",
+  "aliases": [
+   "loop setup",
+   "loop device"
+  ],
+  "sub_kind": "disk and filesystem tools",
+  "depth": "deep"
+ },
+ {
+  "name": "mkswap",
+  "aliases": [
+   "make swap",
+   "swap setup"
+  ],
+  "sub_kind": "disk and filesystem tools",
+  "depth": "deep"
+ },
+ {
+  "name": "make",
+  "aliases": [
+   "gnu make",
+   "build make"
+  ],
+  "sub_kind": "build and scripting utilities",
+  "depth": "common"
+ },
+ {
+  "name": "env",
+  "aliases": [
+   "environment",
+   "run with env"
+  ],
+  "sub_kind": "build and scripting utilities",
+  "depth": "common"
+ },
+ {
+  "name": "expr",
+  "aliases": [
+   "expression",
+   "evaluate expression"
+  ],
+  "sub_kind": "build and scripting utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "nohup",
+  "aliases": [
+   "no hangup",
+   "no hang up"
+  ],
+  "sub_kind": "build and scripting utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "xargs",
+  "aliases": [
+   "extended args",
+   "x args"
+  ],
+  "sub_kind": "build and scripting utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "timeout",
+  "aliases": [
+   "timeout command",
+   "run with timeout"
+  ],
+  "sub_kind": "build and scripting utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "script",
+  "aliases": [
+   "typescript",
+   "record session"
+  ],
+  "sub_kind": "build and scripting utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "at",
+  "aliases": [
+   "at job",
+   "scheduled job"
+  ],
+  "sub_kind": "build and scripting utilities",
+  "depth": "deep"
+ }
+]

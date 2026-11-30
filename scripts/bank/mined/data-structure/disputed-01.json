@@ -1,0 +1,68 @@
+[
+ {
+  "name": "Combinatorial map",
+  "a": null,
+  "b": {
+   "name": "Combinatorial map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Combinatorial map (Wikipedia Category:Graph data structures (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Multigraph",
+  "a": null,
+  "b": {
+   "name": "Multigraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Multigraph (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "(a,b)-tree",
+  "a": null,
+  "b": {
+   "name": "(a,b)-tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "(a,b)-tree (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Game tree",
+  "a": null,
+  "b": {
+   "name": "Game tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Game tree (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hypergraph",
+  "a": null,
+  "b": {
+   "name": "Hypergraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hypergraph (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Retrieval Data Structure",
+  "a": null,
+  "b": {
+   "name": "Retrieval Data Structure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Retrieval Data Structure (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

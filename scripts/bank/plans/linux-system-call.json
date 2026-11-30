@@ -9,5 +9,47 @@
  "context": [
   "system call",
   "syscall"
- ]
+ ],
+ "wiki": [
+  "Category:System calls"
+ ],
+ "covers": {
+  "file and I/O": [
+   "Category:System calls",
+   "mkerrisk/man-pages/man2"
+  ],
+  "processes and threads": [
+   "mkerrisk/man-pages/man2"
+  ],
+  "memory": [
+   "Category:System calls",
+   "mkerrisk/man-pages/man2"
+  ],
+  "signals": [
+   "mkerrisk/man-pages/man2"
+  ],
+  "networking": [
+   "Category:System calls",
+   "mkerrisk/man-pages/man2"
+  ],
+  "IPC and synchronisation": [
+   "mkerrisk/man-pages/man2"
+  ],
+  "time, timers and scheduling": [
+   "mkerrisk/man-pages/man2"
+  ],
+  "security and credentials": [
+   "Category:System calls",
+   "mkerrisk/man-pages/man2"
+  ],
+  "mounts and namespaces": [
+   "mkerrisk/man-pages/man2"
+  ],
+  "kernel and modules": [
+   "mkerrisk/man-pages/man2"
+  ],
+  "architecture-specific": [
+   "mkerrisk/man-pages/man2"
+  ]
+ }
 }

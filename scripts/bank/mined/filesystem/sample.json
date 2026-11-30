@@ -1,107 +1,53 @@
 [
  {
-  "name": "exFAT",
+  "name": "YAFFS",
   "aliases": [],
-  "tier": "Null pointer exception"
+  "tier": "Memory leak"
  },
  {
-  "name": "EFS",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "ZFS",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "V7FS",
+  "name": "Logic File System",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Fossil",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Lustre",
+  "name": "Smart File System",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "tracefs",
+  "name": "Non-Volatile File System",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SFS",
+  "aliases": [
+   "Self-certifying"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "kernfs",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WinFS",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "dcfs",
+  "name": "LogFS",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AtheOS File System",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Btrfs",
-  "aliases": [],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "ctfs",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "MFS",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "ext2",
-  "aliases": [
-   "ext2fs"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "QNX4",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "unionfs",
-  "aliases": [
-   "union"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "NILFS2",
-  "aliases": [
-   "nilfs"
-  ],
-  "tier": "Heisenbug"
- },
- {
-  "name": "OCFS2",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "nullfs",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "tarfs",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "eCryptfs",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "UBIFS",
+  "name": "CHFS",
   "aliases": [],
   "tier": "Heisenbug"
  }

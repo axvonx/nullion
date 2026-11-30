@@ -436,3 +436,16 @@ In the bank file but not scored: none
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
+## Re-source report
+
+2026-11-30 16:30 UTC, scripts/bank/resource.py (pipeline v1, 32f8b51+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 419 -> 419 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 61): 46 -> 46 playable. Still missed (no source names them; add by hand if they belong): free, iostat, lsof, ping, traceroute, ifconfig, arp, route, sudo, chsh, fdisk, fsck, lsblk, mkswap, make.
+- Precision on added answers: nothing added.
+- Sources added to the plan: coreutils/coreutils/src; scope Main sources written: coreutils/coreutils/src, util-linux/util-linux/sys-utils, util-linux/util-linux/misc-utils, freebsd/freebsd-src/usr.bin, util-linux/util-linux/text-utils.
+- Cost: 8 calls, 41,373 tokens in, 38,972 out; 288 s wall (scope 6s, memory 45s, sources 18s, pipeline 181s, names 37s).
+
+### Added, by tier
+

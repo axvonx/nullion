@@ -1,0 +1,911 @@
+{
+ "subkinds": [
+  {
+   "name": "file and I/O",
+   "answers": [
+    {
+     "name": "read",
+     "aliases": [
+      "read(2)",
+      "sys_read"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "write",
+     "aliases": [
+      "write(2)",
+      "sys_write"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "open",
+     "aliases": [
+      "open(2)",
+      "sys_open"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "close",
+     "aliases": [
+      "close(2)",
+      "sys_close"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "chmod",
+     "aliases": [
+      "chmod(2)",
+      "sys_chmod"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "openat",
+     "aliases": [
+      "openat(2)",
+      "open at"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "lseek",
+     "aliases": [
+      "lseek(2)",
+      "llseek"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fsync",
+     "aliases": [
+      "fsync(2)",
+      "fdatasync"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "getdents64",
+     "aliases": [
+      "getdents",
+      "getdents(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "io_uring_enter",
+     "aliases": [
+      "io uring enter",
+      "io_uring_enter(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "io_uring_setup",
+     "aliases": [
+      "io uring setup",
+      "io_uring_setup(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "preadv2",
+     "aliases": [
+      "preadv",
+      "pread v2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "sync_file_range",
+     "aliases": [
+      "sync file range",
+      "syncfilerange"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages name every file and I/O call"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls",
+     "why": "x86 syscall table lists the I/O entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:System calls",
+     "path": "",
+     "why": "broad coverage of named calls"
+    }
+   ]
+  },
+  {
+   "name": "processes and threads",
+   "answers": [
+    {
+     "name": "fork",
+     "aliases": [
+      "fork(2)",
+      "sys_fork"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "execve",
+     "aliases": [
+      "exec",
+      "execve(2)"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "exit",
+     "aliases": [
+      "exit(2)",
+      "sys_exit"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "clone",
+     "aliases": [
+      "clone(2)",
+      "sys_clone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wait4",
+     "aliases": [
+      "wait(2)",
+      "waitpid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "getpid",
+     "aliases": [
+      "get pid",
+      "getpid(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "clone3",
+     "aliases": [
+      "clone 3",
+      "clone3(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "exit_group",
+     "aliases": [
+      "exit group",
+      "exitgroup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "execveat",
+     "aliases": [
+      "execve at",
+      "execveat(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rseq",
+     "aliases": [
+      "restartable sequences",
+      "rseq(2)"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages cover process creation and waiting"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls",
+     "why": "syscall table lists process entries per ABI"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/arch/x86/entry/syscalls",
+     "path": "",
+     "why": "local kernel copy of the same table"
+    }
+   ]
+  },
+  {
+   "name": "memory",
+   "answers": [
+    {
+     "name": "mmap",
+     "aliases": [
+      "mmap(2)",
+      "memory map"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "brk",
+     "aliases": [
+      "brk(2)",
+      "sys_brk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mprotect",
+     "aliases": [
+      "m protect",
+      "mprotect(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "madvise",
+     "aliases": [
+      "ma dvise",
+      "madvise(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "remap_file_pages",
+     "aliases": [
+      "remap file pages",
+      "remap file"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mlock2",
+     "aliases": [
+      "mlock 2",
+      "mlock2(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "memfd_create",
+     "aliases": [
+      "memfd create",
+      "memfd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "userfaultfd",
+     "aliases": [
+      "user fault fd",
+      "userfault"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "process_mrelease",
+     "aliases": [
+      "process m release",
+      "pidfd mrelease"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages cover mapping and protection calls"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:System calls",
+     "path": "",
+     "why": "lists common memory-management calls"
+    }
+   ]
+  },
+  {
+   "name": "signals",
+   "answers": [
+    {
+     "name": "kill",
+     "aliases": [
+      "kill(2)",
+      "sys_kill"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "rt_sigaction",
+     "aliases": [
+      "sigaction",
+      "rt sigaction"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rt_sigprocmask",
+     "aliases": [
+      "sigprocmask",
+      "rt sigprocmask"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rt_sigreturn",
+     "aliases": [
+      "rt sigreturn",
+      "sigreturn"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "signalfd4",
+     "aliases": [
+      "signalfd 4",
+      "signalfd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pidfd_send_signal",
+     "aliases": [
+      "pidfd send signal",
+      "pidfd signal"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages cover signal calls"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls",
+     "why": "table lists rt_ signal entries"
+    }
+   ]
+  },
+  {
+   "name": "networking",
+   "answers": [
+    {
+     "name": "socket",
+     "aliases": [
+      "socket(2)",
+      "sys_socket"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bind",
+     "aliases": [
+      "bind(2)",
+      "sys_bind"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "listen",
+     "aliases": [
+      "listen(2)",
+      "sys_listen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "connect",
+     "aliases": [
+      "connect(2)",
+      "sys_connect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "accept4",
+     "aliases": [
+      "accept 4",
+      "accept4(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "sendmmsg",
+     "aliases": [
+      "send mmsg",
+      "sendmmsg(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "recvmmsg",
+     "aliases": [
+      "recv mmsg",
+      "recvmmsg(2)"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages cover socket calls"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:System calls",
+     "path": "",
+     "why": "names common socket entry points"
+    }
+   ]
+  },
+  {
+   "name": "IPC and synchronisation",
+   "answers": [
+    {
+     "name": "futex",
+     "aliases": [
+      "futex(2)",
+      "fast userspace mutex"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "shmget",
+     "aliases": [
+      "shm get",
+      "shmget(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "semget",
+     "aliases": [
+      "sem get",
+      "semget(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "msgget",
+     "aliases": [
+      "msg get",
+      "msgget(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "eventfd2",
+     "aliases": [
+      "eventfd 2",
+      "eventfd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mq_open",
+     "aliases": [
+      "mq open",
+      "mqopen"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "semop",
+     "aliases": [
+      "sem op",
+      "semop(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "shmat",
+     "aliases": [
+      "shm at",
+      "shmat(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "futex_waitv",
+     "aliases": [
+      "futex wait v",
+      "futex waitv"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages cover System V IPC and futex"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls",
+     "why": "table lists IPC and sync entries"
+    }
+   ]
+  },
+  {
+   "name": "time, timers and scheduling",
+   "answers": [
+    {
+     "name": "nanosleep",
+     "aliases": [
+      "nano sleep",
+      "nanosleep(2)"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "clock_gettime",
+     "aliases": [
+      "clock get time",
+      "clock gettime"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sched_yield",
+     "aliases": [
+      "sched yield",
+      "sched_yield(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sched_setaffinity",
+     "aliases": [
+      "sched set affinity",
+      "setaffinity"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "clock_nanosleep",
+     "aliases": [
+      "clock nano sleep",
+      "clock_nanosleep(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "timerfd_create",
+     "aliases": [
+      "timerfd create",
+      "timerfd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "timer_create",
+     "aliases": [
+      "timer create",
+      "timer_create(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "adjtimex",
+     "aliases": [
+      "adj time x",
+      "adjtimex(2)"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages cover clocks, timers and scheduling"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls",
+     "why": "table lists time and sched entries"
+    }
+   ]
+  },
+  {
+   "name": "security and credentials",
+   "answers": [
+    {
+     "name": "setuid",
+     "aliases": [
+      "set uid",
+      "setuid(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "getuid",
+     "aliases": [
+      "get uid",
+      "getuid(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "prctl",
+     "aliases": [
+      "pr ctl",
+      "prctl(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "capset",
+     "aliases": [
+      "cap set",
+      "capset(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "seccomp",
+     "aliases": [
+      "sec comp",
+      "seccomp(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "landlock_create_ruleset",
+     "aliases": [
+      "landlock create ruleset",
+      "landlock"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages cover credential and seccomp calls"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:System calls",
+     "path": "",
+     "why": "lists security-related calls"
+    }
+   ]
+  },
+  {
+   "name": "mounts and namespaces",
+   "answers": [
+    {
+     "name": "mount",
+     "aliases": [
+      "mount(2)",
+      "sys_mount"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "umount2",
+     "aliases": [
+      "umount 2",
+      "umount(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "chroot",
+     "aliases": [
+      "chroot(2)",
+      "change root"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "unshare",
+     "aliases": [
+      "unshare(2)",
+      "un share"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pivot_root",
+     "aliases": [
+      "pivot root",
+      "pivot_root(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fsopen",
+     "aliases": [
+      "fs open",
+      "fsopen(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "setns",
+     "aliases": [
+      "set ns",
+      "setns(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "open_tree",
+     "aliases": [
+      "open tree",
+      "open_tree(2)"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages cover mount and namespace calls"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls",
+     "why": "table lists mount-related entries"
+    }
+   ]
+  },
+  {
+   "name": "kernel and modules",
+   "answers": [
+    {
+     "name": "reboot",
+     "aliases": [
+      "reboot(2)",
+      "sys_reboot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "init_module",
+     "aliases": [
+      "init module",
+      "init_module(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "finit_module",
+     "aliases": [
+      "finit module",
+      "finit_module(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bpf",
+     "aliases": [
+      "bpf(2)",
+      "eBPF syscall"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kexec_load",
+     "aliases": [
+      "kexec load",
+      "kexec_load(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "perf_event_open",
+     "aliases": [
+      "perf event open",
+      "perf_event_open(2)"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages cover kernel and module calls"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/x86/entry/syscalls",
+     "why": "table lists module and kernel entries"
+    }
+   ]
+  },
+  {
+   "name": "architecture-specific",
+   "answers": [
+    {
+     "name": "arch_prctl",
+     "aliases": [
+      "arch prctl",
+      "arch_prctl(2)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "modify_ldt",
+     "aliases": [
+      "modify ldt",
+      "modify_ldt(2)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "subpage_prot",
+     "aliases": [
+      "subpage prot",
+      "subpage_prot(2)"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/arch/x86/entry/syscalls",
+     "path": "",
+     "why": "per-architecture syscall tables"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/powerpc/kernel",
+     "why": "PowerPC-specific syscall code"
+    },
+    {
+     "kind": "github",
+     "ref": "mkerrisk/man-pages",
+     "path": "man2",
+     "why": "section 2 pages mark architecture-specific calls"
+    }
+   ]
+  }
+ ]
+}

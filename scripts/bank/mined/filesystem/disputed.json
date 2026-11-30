@@ -1,0 +1,236 @@
+[
+ {
+  "name": "EXOFS",
+  "a": {
+   "name": "EXOFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXOFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Live File System",
+  "a": {
+   "name": "Live File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Live File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Logic File System",
+  "a": {
+   "name": "Logic File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Logic File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WinFS",
+  "a": {
+   "name": "WinFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WinFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ZFS+",
+  "a": {
+   "name": "ZFS+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oracle ZFS (Wikipedia Category:Disk file systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Non-Volatile File System",
+  "a": {
+   "name": "Non-Volatile File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Non-Volatile File System (Wikipedia Category:Flash file systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UFS1",
+  "a": {
+   "name": "UFS1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UFS1 (file system) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "UFS1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UFS1 (file system) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UFS2",
+  "a": {
+   "name": "UFS2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UFS2 (file system) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "UFS2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UFS2 (file system) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HAMMER",
+  "a": {
+   "name": "HAMMER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HAMMER (file system) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NOVA",
+  "a": {
+   "name": "NOVA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOVA (filesystem) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kernfs",
+  "a": {
+   "name": "Kernfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kernfs (BSD) (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UVFAT",
+  "a": {
+   "name": "UVFAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UVFAT (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ISO 9660",
+  "a": {
+   "name": "ISO 9660",
+   "aliases": [
+    "High Sierra Format",
+    "ISO 9660:1988",
+    "ISO 9660:1999"
+   ],
+   "judge": "leak",
+   "evidence": "High Sierra Format (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "ISO 9660",
+   "aliases": [
+    "ISO 9660:1988",
+    "ISO 9660:1999"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ISO 9660:1988 (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VMFS",
+  "a": {
+   "name": "VMFS",
+   "aliases": [
+    "VMFS2",
+    "VMFS3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VMFS2 (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rubberhose",
+  "a": {
+   "name": "Rubberhose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rubberhose (file system) (refs/wikipedia-lists/List_of_file_systems.links.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CMS Shared File System",
+  "a": null,
+  "b": {
+   "name": "CMS Shared File System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMS Shared File System (Wikipedia Category:Disk file systems (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HAMMER (file system)",
+  "a": null,
+  "b": {
+   "name": "HAMMER (file system)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HAMMER (file system) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NOVA (filesystem)",
+  "a": null,
+  "b": {
+   "name": "NOVA (filesystem)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOVA (filesystem) (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CP/M file system",
+  "a": null,
+  "b": {
+   "name": "CP/M file system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CP/M file system (refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

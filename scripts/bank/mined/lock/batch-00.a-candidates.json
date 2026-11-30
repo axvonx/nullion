@@ -1,0 +1,100 @@
+{
+ "lock": [
+  {
+   "name": "Array Based Queuing Locks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Array Based Queuing Locks (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Eisenberg & McGuire algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eisenberg & McGuire algorithm (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Lamport's distributed mutual exclusion algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lamport's distributed mutual exclusion algorithm (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Locks with ordered sharing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Locks with ordered sharing (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Maekawa's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maekawa's algorithm (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Monitor (synchronization)",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Monitor (synchronization) (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Multiple granularity locking",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Multiple granularity locking (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Naimi–Trehel algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Naimi–Trehel algorithm (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Priority ceiling protocol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Priority ceiling protocol (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Priority inheritance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Priority inheritance (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Record locking",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Record locking (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Semaphore (programming)",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Semaphore (programming) (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Test and test-and-set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Test and test-and-set (Wikipedia Category:Concurrency control (article titles))"
+  },
+  {
+   "name": "Read/write lock pattern",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Read/write lock pattern (refs/wikipedia-lists/Lock_(computer_science).links.txt (registry lines))"
+  },
+  {
+   "name": "Critical sections",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Critical sections (refs/wikipedia-lists/Lock_(computer_science).links.txt (registry lines))"
+  },
+  {
+   "name": "Szymański's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Szymański's algorithm (Wikipedia Category:Concurrency control (article titles))"
+  }
+ ]
+}

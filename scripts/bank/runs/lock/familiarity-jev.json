@@ -422,5 +422,45 @@
  "SHARE UPDATE EXCLUSIVE lock": {
   "score": 0.61,
   "confidence": 0.69
+ },
+ "Priority ceiling protocol": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Priority inheritance": {
+  "score": 1.4,
+  "confidence": 0.5
+ },
+ "Lamport's distributed mutual exclusion algorithm": {
+  "score": 1.37,
+  "confidence": 0.32
+ },
+ "Multiple granularity locking": {
+  "score": 1.77,
+  "confidence": 0.43
+ },
+ "Eisenberg & McGuire algorithm": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Locks with ordered sharing": {
+  "score": 1.42,
+  "confidence": 0.32
+ },
+ "Maekawa's algorithm": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "Naimi–Trehel algorithm": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "Szymański's algorithm": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "Raymond's algorithm": {
+  "score": 1.54,
+  "confidence": 0.5
  }
 }

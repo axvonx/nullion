@@ -7,3 +7,16 @@ stderr: usage: 4627 in, 5823 out
 --- haiku call, 14s, exit 0, prompt 6066 chars, stdout 29 chars
 {"aliases": {}, "merges": []}
 stderr: usage: 4423 in, 3118 out
+--- haiku call, 14s, exit 0, prompt 5214 chars, stdout 397 chars
+{"aliases": {"grep": ["global regular expression print"], "sed": ["stream editor"], "tar": ["tape archive"], "su": ["substitute user"], "ssh": ["secure shell"], "od": ["octal dump"], "wc": ["word count"], "ps": ["process status"], "test": ["["], "tty": ["teletype"], "nc": ["netcat"], "vi": ["visual editor"], "sh": ["bourne shell"], "csh": ["C shell"], "yacc": ["yet another compiler compiler"]}}
+stderr: usage: 3504 in, 3017 out
+--- haiku call, 12s, exit 0, prompt 5432 chars, stdout 84 chars
+{"aliases": {"zstd": ["zstandard"], "pkgconf": ["pkg-config"], "wg": ["wireguard"]}}
+stderr: usage: 3682 in, 2571 out
+--- haiku call, 11s, exit 0, prompt 5042 chars, stdout 46 chars
+{"aliases": {"dtc": ["device tree compiler"]}}
+stderr: usage: 3468 in, 2191 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py unix-command --bare-only --with-search  [37s, exit 0]
+unix-command: {'cid': 'unix-command', 'applied': 0, 'proposed': 17, 'dropped': 2}
+1 categories: 0 entries got aliases, 17 proposals
+

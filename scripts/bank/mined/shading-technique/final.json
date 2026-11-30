@@ -1,0 +1,188 @@
+{
+ "shading-technique": [
+  {
+   "name": "Horizon mapping",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Per-pixel lighting",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Phong reflection model",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ray-traced ambient occlusion",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Screen space directional occlusion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shadow volume",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Polynomial texture mapping",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Beam tracing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cone tracing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Distributed ray tracing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Global illumination",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Metropolis light transport",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Volumetric path tracing",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {
+   "Oren-Nayar": [
+    "Oren-Nayar reflectance model",
+    "Oren–Nayar reflectance model"
+   ],
+   "ReSTIR": [
+    "Spatiotemporal reservoir resampling"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Phong shading",
+    "b": "Phong reflection model",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ray tracing",
+    "b": "Beam tracing",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ray tracing",
+    "b": "Distributed ray tracing",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Blinn-Phong",
+    "b": "Phong reflection model",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ambient occlusion",
+    "b": "Ray-traced ambient occlusion",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ambient occlusion",
+    "b": "Screen space directional occlusion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oren-Nayar",
+    "b": "Oren-Nayar reflectance model",
+    "score": 1.92,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Path tracing",
+    "b": "Volumetric path tracing",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Lafortune",
+    "b": "Oren-Nayar reflectance model",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Strauss shading",
+    "b": "Oren-Nayar reflectance model",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Photon mapping",
+    "b": "Horizon mapping",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ward BRDF",
+    "b": "Oren-Nayar reflectance model",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Voxel cone tracing",
+    "b": "Cone tracing",
+    "score": 1.56,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Screen-space global illumination",
+    "b": "Global illumination",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ReSTIR",
+    "b": "Spatiotemporal reservoir resampling",
+    "score": 1.9,
+    "vetted": "same",
+    "same": true
+   }
+  ]
+ }
+}

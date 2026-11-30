@@ -358,10 +358,13 @@ entry NAMES are the kinds themselves (one directory or file per compiler, per DN
 canonical project or registry repo. Several listings are fine. Mixed plans (listings + head-noun mining) are fine."""
 
 
-def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[str] | None = None) -> None:
+def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[str] | None = None,
+               gaps: list[str] | None = None) -> None:
     """Raise ValueError on a plan the harvest can't use. `kept`: source ids a re-source carries over from the plan it
     extends; one that shrank upstream below the 8-name floor (openjdk's gc dir, 7) still counts while it resolves,
-    noted in `notes` instead of failing (the floor screens new sources)."""
+    noted in `notes` instead of failing (the floor screens new sources). `gaps`: only a re-source passes it; scope
+    sub-kinds no source covers go there (the caller must report them) instead of failing, so the covered ones still
+    grow. A new plan (the full pipeline) keeps the hard check."""
     keys = {"sparse", "heads", "trees", "listings", "extract", "wiki", "repology", "packages", "main", "covers", "context", "reference"}
     if not isinstance(plan, dict) or not set(plan) <= keys:
         raise ValueError(f"plan must be an object with only the keys {sorted(keys)}")
@@ -387,7 +390,9 @@ def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[s
         if not isinstance(cov, dict):
             raise ValueError("this category has a scope spec: the plan needs a covers object, one key per sub-kind")
         missing = [k for k in scope_subkinds(scope) if not (isinstance(cov.get(k), list) and cov[k] and all(isinstance(x, str) for x in cov[k]))]
-        if missing:
+        if missing and gaps is not None:
+            gaps += missing
+        elif missing:
             raise ValueError(f"covers names no source for these scope sub-kinds: {missing}. Add a source that lists them "
                              f"(a listing, a Wikipedia category, head nouns over a tree) and map it in covers")
     if plan.get("packages"):

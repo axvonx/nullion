@@ -3,13 +3,26 @@
  "done": [
   "baseline",
   "scope",
-  "memory"
+  "memory",
+  "sources",
+  "pipeline",
+  "promote",
+  "names",
+  "recall",
+  "precision",
+  "report"
  ],
  "times": {
   "baseline": 0.027948856353759766,
   "scope": 32.116164207458496,
   "memory": 54.71282601356506,
-  "sources": 3.6786344051361084
+  "sources": 7.565505266189575,
+  "pipeline": 38.726256132125854,
+  "promote": 0.5290312767028809,
+  "names": 18.149883031845093,
+  "recall": 0.0035347938537597656,
+  "precision": 9.163387060165405,
+  "report": 0.003294229507446289
  },
  "before": [
   "mutex",
@@ -138,8 +151,59 @@
   "probe": "memory"
  },
  "plan_was": "none (built before plans)",
- "failed": {
-  "step": "sources",
-  "error": "lock: the extended plan fails its check: covers names no source for these scope sub-kinds: ['spin locks', 'OS, file and kernel-global locks', 'runtime and distributed locks']. Add a source that lists them (a listing, a Wikipedia category, head nouns over a tree) and map it in covers"
- }
+ "sources": {
+  "added": [
+   "Category:Concurrency control",
+   "refs/wikipedia-lists/Lock_(computer_science).links.txt"
+  ],
+  "notes": [],
+  "yield": {
+   "refs/wikipedia-lists/Lock_(computer_science).links.txt": 176,
+   "Category:Concurrency control": 159
+  },
+  "rejected": [
+   "local src/linux/kernel/locking (no such path under ~/nullion-corpora)",
+   "wiki Category:Synchronization (shared 11)",
+   "local src/linux/kernel/locking (no such path under ~/nullion-corpora)",
+   "local src/linux/kernel/locking (no such path under ~/nullion-corpora)",
+   "github postgres/postgres src/backend/storage/lmgr (shared 2)",
+   "github postgres/postgres src/backend/storage/lmgr (shared 2)",
+   "github torvalds/linux fs (shared 0)",
+   "github freebsd/freebsd-src sys/kern (shared 0)",
+   "local src/cpython/Python (no such path under ~/nullion-corpora)",
+   "github openjdk/jdk src/hotspot/share/runtime (shared 2)"
+  ],
+  "gaps": 0,
+  "subkind_gaps": [
+   "spin locks",
+   "OS, file and kernel-global locks",
+   "runtime and distributed locks"
+  ]
+ },
+ "pipeline_reset": true,
+ "added": [
+  "Priority ceiling protocol",
+  "Priority inheritance",
+  "Lamport's distributed mutual exclusion algorithm",
+  "Multiple granularity locking",
+  "Eisenberg & McGuire algorithm",
+  "Locks with ordered sharing",
+  "Maekawa's algorithm",
+  "Naimi–Trehel algorithm",
+  "Szymański's algorithm",
+  "Raymond's algorithm"
+ ],
+ "recall_after": {
+  "hit": 64,
+  "of": 64,
+  "misses": []
+ },
+ "precision": {
+  "members": 10,
+  "of": 10,
+  "flagged": [],
+  "tier_off": []
+ },
+ "summary": "108 -> 118 answers; recall 64->64/64; precision 10/10; 7 calls, 34k in / 31k out; 161s; NO SOURCE for sub-kinds: spin locks, OS, file and kernel-global locks, runtime and distributed locks",
+ "finished": "2026-11-30T16:24:54+00:00"
 }

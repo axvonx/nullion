@@ -1,42 +1,34 @@
 {
  "linux-tracing-tool": [
   {
-   "name": "boot-time tracing",
-   "aliases": [
-    "boottime-trace"
-   ],
-   "judge": "heisenbug"
+   "name": "ftrace",
+   "aliases": [],
+   "judge": "off-by-one"
   },
   {
-   "name": "eprobes",
-   "aliases": [
-    "eprobetrace"
-   ],
-   "judge": "heisenbug"
+   "name": "perf trace",
+   "aliases": [],
+   "judge": "npe"
   },
   {
-   "name": "fprobe",
-   "aliases": [
-    "fprobetrace"
-   ],
-   "judge": "race"
+   "name": "perf probe",
+   "aliases": [],
+   "judge": "leak"
   },
   {
-   "name": "user_events",
+   "name": "perf sched",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Intel Trace Hub",
-   "aliases": [
-    "intel_th"
-   ],
+   "name": "perf lock",
+   "aliases": [],
    "judge": "race"
   },
   {
    "name": "function",
    "aliases": [],
-   "judge": "npe"
+   "judge": "leak"
   },
   {
    "name": "function_graph",
@@ -50,23 +42,12 @@
   },
   {
    "name": "hwlat",
-   "aliases": [
-    "hwlat_detector"
-   ],
+   "aliases": [],
    "judge": "race"
   },
   {
    "name": "osnoise",
-   "aliases": [
-    "osnoise-tracer"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "timerlat",
-   "aliases": [
-    "timerlat-tracer"
-   ],
+   "aliases": [],
    "judge": "race"
   },
   {
@@ -75,40 +56,696 @@
    "judge": "race"
   },
   {
-   "name": "preemptoff",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "preemptirqsoff",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
    "name": "wakeup",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "wakeup_dl",
-   "aliases": [],
-   "judge": "heisenbug"
+   "name": "kprobes",
+   "aliases": [
+    "kprobe"
+   ],
+   "judge": "npe"
   },
   {
-   "name": "wakeup_rt",
-   "aliases": [],
-   "judge": "heisenbug"
+   "name": "uprobes",
+   "aliases": [
+    "uprobe"
+   ],
+   "judge": "leak"
   },
   {
-   "name": "blk",
+   "name": "fprobe",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "branch",
+   "name": "eprobes",
    "aliases": [
-    "branch tracer"
+    "eprobe"
    ],
+   "judge": "race"
+  },
+  {
+   "name": "user_events",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "trace events",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tracepoints",
+   "aliases": [
+    "tracepoint"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "branch tracer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "criticalstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "execsnoop",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "opensnoop",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "biolatency",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "offcputime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "funccount",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "memleak",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "biosnoop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "biotop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bitesize",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cachestat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cachetop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "killsnoop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "exitsnoop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tcpconnect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tcplife",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tcpretrans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tcprtt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tcpstates",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tcptracer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runqlat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "runqslower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wakeuptime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "offwaketime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stackcount",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "syscount",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pythoncalls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pythonflow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rubycalls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rubyflow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "javacalls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "javaflow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "perlcalls",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "phpcalls",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tclcalls",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sslsniff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tplist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "argdist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dbslower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ext4slower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xfsslower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zfsslower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nfsslower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "klockstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "softirqslower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hardirqs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "softirqs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "drsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "statsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "syncsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shmsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ttysnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mountsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "threadsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "deadlock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "oomkill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pidpersec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bpflist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kvmexit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sofdsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vfscount",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dcsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "numasched",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runqlen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wqlat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mdflush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nfsdist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cpudist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "funclatency",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "funcslower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "funcinterval",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "llcstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gethostlatency",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "solisten",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tcpaccept",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tcpsynbl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tcpdrop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tcpsubnet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tcptop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tcpconnlat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bindsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dirtop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "filetop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "filelife",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fileslower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "filegone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "btrfsslower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "f2fsslower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ext4dist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xfsdist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zfsdist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "btrfsdist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "readahead",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "swapin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "compactsnoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "slabratetop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "virtiostat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netqtop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cpuunclaimed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "capable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cthreads",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cobjnew",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dbstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dcstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rdmaucma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rubygc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rubyobjnew",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nodegc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nodestat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "javagc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "javaobjnew",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "javathreads",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "javastat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "perlstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "phpstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pythonstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pythongc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rubystat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tclstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tclflow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tclobjnew",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ppchcalls",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "phpflow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "perlflow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mysqld_qslower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "biopattern",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "biolatpcts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bashreadline",
+   "aliases": [],
    "judge": "heisenbug"
   }
  ]

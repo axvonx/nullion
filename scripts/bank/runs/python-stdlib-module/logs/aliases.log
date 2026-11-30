@@ -4,3 +4,13 @@ stderr: usage: 3989 in, 7447 out
 --- haiku call, 15s, exit 0, prompt 5971 chars, stdout 277 chars
 {"aliases": {"tkinter.ttk": ["ttk"], "urllib.robotparser": ["robotparser"], "xml.dom.minidom": ["minidom"], "xml.sax": ["SAX", "Simple API for XML"], "abc": ["ABC", "Abstract Base Classes"], "gc": ["garbage collector"], "compression.zstd": ["zstd", "zstandard"]}, "merges": []}
 stderr: usage: 3983 in, 3699 out
+--- haiku call, 24s, exit 0, prompt 6642 chars, stdout 589 chars
+{"aliases": {"pdb": ["python debugger"], "pprint": ["pretty print"], "json": ["JavaScript Object Notation"], "csv": ["comma separated values"], "ast": ["abstract syntax tree"], "unittest": ["PyUnit"], "unittest.mock": ["mock"], "urllib.request": ["urllib2"], "urllib.parse": ["urlparse"], "pickle": ["cPickle"], "_thread": ["thread"]}, "queries": {"cProfile": "Python cProfile module deterministic profiler", "opcode": "Python opcode module bytecode instructions", "posixpath": "Python posixpath module POSIX path manipulation", "ntpath": "Python ntpath module Windows path manipulation"}}
+stderr: usage: 3940 in, 5101 out
+--- haiku call, 14s, exit 0, prompt 4649 chars, stdout 275 chars
+{"aliases": {"reprlib": ["repr"], "tkinter.ttk": ["ttk"], "xml.dom.minidom": ["minidom", "minimal DOM"], "xml.sax": ["sax", "Simple API for XML"], "pyexpat": ["expat", "xml.parsers.expat"], "abc": ["Abstract Base Classes"], "nis": ["yellow pages"], "posixpath": ["os.path"]}}
+stderr: usage: 3103 in, 3039 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py python-stdlib-module --bare-only --with-search  [38s, exit 0]
+python-stdlib-module: {'cid': 'python-stdlib-module', 'applied': 0, 'proposed': 15, 'dropped': 6}
+1 categories: 0 entries got aliases, 15 proposals
+

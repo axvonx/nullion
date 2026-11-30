@@ -1,0 +1,93 @@
+{
+ "lock": [
+  {
+   "name": "Eisenberg & McGuire algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lamport's distributed mutual exclusion algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Locks with ordered sharing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maekawa's algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multiple granularity locking",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Naimi–Trehel algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Priority ceiling protocol",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Priority inheritance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Szymański's algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raymond's algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {
+   "Anderson lock": [
+    "Array Based Queuing Locks",
+    "array-based queuing lock"
+   ]
+  },
+  "joined": [],
+  "decisions": [
+   {
+    "a": "file lock",
+    "b": "Array Based Queuing Locks",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "file lock",
+    "b": "Multiple granularity locking",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "queue lock",
+    "b": "Array Based Queuing Locks",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Anderson lock",
+    "b": "Array Based Queuing Locks",
+    "score": 1.91,
+    "vetted": "same",
+    "same": true
+   }
+  ]
+ }
+}

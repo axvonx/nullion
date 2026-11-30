@@ -358,5 +358,9 @@
 "ROW EXCLUSIVE lock\tROW SHARE lock": 0.99,
 "ROW EXCLUSIVE lock\tSHARE ROW EXCLUSIVE lock": 0.99,
 "ROW SHARE lock\tSHARE ROW EXCLUSIVE lock": 0.94,
-"SHARE ROW EXCLUSIVE lock\tSHARE UPDATE EXCLUSIVE lock": 1.09
+"SHARE ROW EXCLUSIVE lock\tSHARE UPDATE EXCLUSIVE lock": 1.09,
+"Array Based Queuing Locks\tfile lock": 0.67,
+"Multiple granularity locking\tfile lock": 0.8,
+"Array Based Queuing Locks\tqueue lock": 1.21,
+"Anderson lock\tArray Based Queuing Locks": 1.91
 }

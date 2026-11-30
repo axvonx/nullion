@@ -1,0 +1,18 @@
+{
+ "lock": [
+  {
+   "name": "test-and-test-and-set lock",
+   "aliases": [
+    "Test and test-and-set"
+   ],
+   "judge": "race",
+   "why": "Named spin lock, listed in scope"
+  },
+  {
+   "name": "Raymond's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named distributed mutual exclusion algorithm"
+  }
+ ]
+}

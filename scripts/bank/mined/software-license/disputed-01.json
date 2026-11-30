@@ -1,0 +1,235 @@
+[
+ {
+  "name": "HPND-sell-variant-MIT-disclaimer-rev",
+  "a": {
+   "name": "HPND-sell-variant-MIT-disclaimer-rev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HPND-sell-variant-MIT-disclaimer-rev (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HPND-sell-variant-critical-systems",
+  "a": {
+   "name": "HPND-sell-variant-critical-systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HPND-sell-variant-critical-systems (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-Click",
+  "a": {
+   "name": "MIT-Click",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-Click (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-Festival",
+  "a": {
+   "name": "MIT-Festival",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-Festival (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-Khronos-old",
+  "a": {
+   "name": "MIT-Khronos-old",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-Khronos-old (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-STK",
+  "a": {
+   "name": "MIT-STK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-STK (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-Wu",
+  "a": {
+   "name": "MIT-Wu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-Wu (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-advertising",
+  "a": {
+   "name": "MIT-advertising",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-advertising (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-enna",
+  "a": {
+   "name": "MIT-enna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-enna (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-feh",
+  "a": {
+   "name": "MIT-feh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-feh (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-kdevelop-ideal",
+  "a": {
+   "name": "MIT-kdevelop-ideal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-kdevelop-ideal (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT-testregex",
+  "a": {
+   "name": "MIT-testregex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIT-testregex (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ruby-pty",
+  "a": {
+   "name": "Ruby-pty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ruby-pty (spdx/license-list-data/json/details (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Intel Open Source License",
+  "a": {
+   "name": "Intel Open Source License",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Intel Open Source License (refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt (registry lines))"
+  },
+  "b": {
+   "name": "Intel Open Source License",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intel Open Source License (refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GPL-2.0",
+  "a": null,
+  "b": {
+   "name": "GPL-2.0",
+   "aliases": [
+    "GPL-2.0+"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GPL-2.0+ (spdx/license-list-data/json/details (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GPL-3.0",
+  "a": null,
+  "b": {
+   "name": "GPL-3.0",
+   "aliases": [
+    "GPL-3.0+"
+   ],
+   "judge": "npe",
+   "evidence": "GPL-3.0+ (spdx/license-list-data/json/details (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LGPL-2.1",
+  "a": null,
+  "b": {
+   "name": "LGPL-2.1",
+   "aliases": [
+    "LGPL-2.1+"
+   ],
+   "judge": "npe",
+   "evidence": "LGPL-2.1+ (spdx/license-list-data/json/details (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LGPL-3.0",
+  "a": null,
+  "b": {
+   "name": "LGPL-3.0",
+   "aliases": [
+    "LGPL-3.0+"
+   ],
+   "judge": "race",
+   "evidence": "LGPL-3.0+ (spdx/license-list-data/json/details (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BSD-Source-Code",
+  "a": null,
+  "b": {
+   "name": "BSD-Source-Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BSD-Source-Code-no-disclaimer (spdx/license-list-data/json/details (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sleepycat",
+  "a": null,
+  "b": {
+   "name": "Sleepycat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sleepycat Software (refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

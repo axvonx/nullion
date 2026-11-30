@@ -19,6 +19,16 @@
    "repo": "torvalds/linux",
    "path": "Documentation/trace",
    "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "tools/perf",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "kernel/trace",
+   "type": "file"
   }
  ],
  "context": [
@@ -35,53 +45,72 @@
  ],
  "covers": {
   "toolkits and front-ends": [
-   "iovisor/bcc/tools",
    "bpftrace/bpftrace/tools",
    "brendangregg/perf-tools/bin",
+   "iovisor/bcc/tools",
+   "refs/linux-ftrace-tracers.txt",
    "torvalds/linux/Documentation/trace",
-   "refs/linux-ftrace-tracers.txt"
+   "torvalds/linux/tools/perf"
   ],
   "ftrace's built-in tracers (named by `current_tracer`)": [
-   "iovisor/bcc/tools",
    "bpftrace/bpftrace/tools",
    "brendangregg/perf-tools/bin",
-   "torvalds/linux/Documentation/trace",
-   "refs/linux-ftrace-tracers.txt"
+   "iovisor/bcc/tools",
+   "refs/linux-ftrace-tracers.txt",
+   "torvalds/linux/Documentation/trace"
   ],
   "probe and event mechanisms": [
-   "iovisor/bcc/tools",
    "bpftrace/bpftrace/tools",
    "brendangregg/perf-tools/bin",
+   "iovisor/bcc/tools",
+   "refs/linux-ftrace-tracers.txt",
    "torvalds/linux/Documentation/trace",
-   "refs/linux-ftrace-tracers.txt"
+   "torvalds/linux/kernel/trace"
   ],
   "named bcc, bpftrace and perf-tools tools": [
-   "iovisor/bcc/tools",
    "bpftrace/bpftrace/tools",
    "brendangregg/perf-tools/bin",
-   "torvalds/linux/Documentation/trace",
-   "refs/linux-ftrace-tracers.txt"
+   "iovisor/bcc/tools",
+   "refs/linux-ftrace-tracers.txt",
+   "torvalds/linux/Documentation/trace"
   ],
   "user-space tracers": [
-   "iovisor/bcc/tools",
    "bpftrace/bpftrace/tools",
    "brendangregg/perf-tools/bin",
-   "torvalds/linux/Documentation/trace",
-   "refs/linux-ftrace-tracers.txt"
+   "iovisor/bcc/tools",
+   "refs/linux-ftrace-tracers.txt",
+   "torvalds/linux/Documentation/trace"
   ],
   "trace viewers and formats people name": [
-   "iovisor/bcc/tools",
    "bpftrace/bpftrace/tools",
    "brendangregg/perf-tools/bin",
-   "torvalds/linux/Documentation/trace",
-   "refs/linux-ftrace-tracers.txt"
+   "iovisor/bcc/tools",
+   "refs/linux-ftrace-tracers.txt",
+   "torvalds/linux/Documentation/trace"
   ],
   "hardware tracing exposed on Linux": [
-   "iovisor/bcc/tools",
    "bpftrace/bpftrace/tools",
    "brendangregg/perf-tools/bin",
-   "torvalds/linux/Documentation/trace",
-   "refs/linux-ftrace-tracers.txt"
+   "iovisor/bcc/tools",
+   "refs/linux-ftrace-tracers.txt",
+   "torvalds/linux/Documentation/trace"
+  ]
+ },
+ "main": {
+  "iovisor/bcc/tools": [
+   "iovisor/bcc/tools"
+  ],
+  "torvalds/linux/kernel/trace": [
+   "torvalds/linux/kernel/trace"
+  ],
+  "torvalds/linux/tools/perf": [
+   "torvalds/linux/tools/perf"
+  ],
+  "torvalds/linux/Documentation/trace": [
+   "torvalds/linux/Documentation/trace"
+  ],
+  "bpftrace/bpftrace/tools": [
+   "bpftrace/bpftrace/tools"
   ]
  }
 }

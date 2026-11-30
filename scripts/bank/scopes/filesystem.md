@@ -10,6 +10,12 @@ A named file system implementation that stores or serves a file hierarchy on a l
 - in-memory and pseudo: tmpfs, ramfs, procfs, sysfs, devtmpfs, configfs, debugfs, spufs
 - historic: Minix FS, HPFS, Amiga FFS, Acorn ADFS, classic MFS, Xenix fs
 
+## Main sources
+- List of file systems: Wikipedia list including flash and embedded file systems (392 names new to the bank)
+- Comparison of file systems: Wikipedia comparison table of file system implementations (337 names new to the bank)
+- Disk file systems: Wikipedia category of disk-based file system implementations (81 names new to the bank)
+- Flash file systems: Wikipedia category of flash-based file systems (6 names new to the bank)
+
 ## In
 - Current and historic implementations, including ones only the Linux or BSD kernel sources or Wikipedia's comparison list still record.
 - In-memory and pseudo filesystems that the kernel mounts as a file tree (procfs, sysfs, spufs).

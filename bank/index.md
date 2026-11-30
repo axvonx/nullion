@@ -20,7 +20,7 @@
 | conflict-free-replicated-data-type | Name a conflict-free replicated data type | data-graphics-algorithms | draft | 32 | 31 | 1 |
 | consensus-protocol | Name a consensus protocol | data-graphics-algorithms | draft | 68 | 67 | 0 |
 | cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | draft | 62 | 61 | 0 |
-| data-structure | Name a data structure | data-graphics-algorithms | approved | 181 | 2 | 95 |
+| data-structure | Name a data structure | data-graphics-algorithms | approved | 326 | 147 | 19 |
 | database | Name a database | data-graphics-algorithms | approved | 239 | 234 | 12 |
 | distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | draft | 59 | 58 | 1 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 60 | 59 | 2 |
@@ -50,7 +50,7 @@
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | draft | 60 | 59 | 1 |
 | query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 53 | 49 | 13 |
-| shading-technique | Name a shading technique | data-graphics-algorithms | approved | 81 | 61 | 0 |
+| shading-technique | Name a shading technique | data-graphics-algorithms | approved | 94 | 74 | 0 |
 | sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 62 | 41 | 10 |
 | storage-engine | Name a storage engine | data-graphics-algorithms | draft | 64 | 62 | 1 |
 | stream-processing-system | Name a stream processing system | data-graphics-algorithms | draft | 63 | 62 | 0 |
@@ -111,7 +111,7 @@
 | x86-instruction | Name an x86 instruction | hardware-security-history | draft | 1045 | 1044 | 152 |
 | architectural-pattern | Name an architectural pattern | languages-tools | draft | 68 | 67 | 0 |
 | benchmarking-tool | Name a benchmarking tool | languages-tools | draft | 178 | 176 | 0 |
-| bug | Name a type of bug | languages-tools | approved | 108 | 82 | 0 |
+| bug | Name a type of bug | languages-tools | approved | 117 | 91 | 0 |
 | bug-tracker | Name a bug tracker | languages-tools | draft | 60 | 59 | 1 |
 | build-tool | Name a build tool | languages-tools | draft | 79 | 77 | 0 |
 | ci-service | Name a continuous integration service | languages-tools | draft | 61 | 60 | 1 |
@@ -141,7 +141,7 @@
 | profiler | Name a profiler | languages-tools | draft | 78 | 77 | 0 |
 | programming-language | Name a programming language | languages-tools | approved | 1857 | 1836 | 73 |
 | programming-paradigm | Name a programming paradigm | languages-tools | draft | 83 | 81 | 0 |
-| python-stdlib-module | Name a Python standard library module | languages-tools | approved | 267 | 265 | 57 |
+| python-stdlib-module | Name a Python standard library module | languages-tools | approved | 271 | 269 | 57 |
 | refactoring | Name a refactoring | languages-tools | draft | 71 | 69 | 8 |
 | rust-crate | Name a Rust crate | languages-tools | draft | 876 | 874 | 3 |
 | software-license | Name a software license | languages-tools | approved | 431 | 429 | 117 |
@@ -166,7 +166,7 @@
 | eap-method | Name an EAP method | os-systems | draft | 0 | 0 | 7 |
 | elf-section | Name an ELF section | os-systems | draft | 72 | 71 | 0 |
 | erasure-code | Name an erasure code | os-systems | draft | 0 | 0 | 7 |
-| filesystem | Name a filesystem | os-systems | approved | 101 | 99 | 68 |
+| filesystem | Name a filesystem | os-systems | approved | 144 | 142 | 45 |
 | http-status-code | Name an HTTP status code | os-systems | approved | 62 | 60 | 0 |
 | ieee-802-standard | Name an IEEE 802 standard | os-systems | draft | 105 | 103 | 0 |
 | kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 67 | 65 | 3 |
@@ -182,7 +182,7 @@
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | draft | 80 | 78 | 0 |
 | linux-system-call | Name a Linux system call | os-systems | approved | 440 | 438 | 84 |
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 205 | 193 | 3 |
-| lock | Name a type of lock | os-systems | approved | 108 | 1 | 0 |
+| lock | Name a type of lock | os-systems | approved | 118 | 11 | 0 |
 | macho-load-command | Name a Mach-O load command | os-systems | draft | 0 | 0 | 7 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 54 | 52 | 0 |
 | memory-consistency-model | Name a memory consistency model | os-systems | draft | 61 | 60 | 0 |

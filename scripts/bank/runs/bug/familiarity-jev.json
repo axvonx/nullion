@@ -418,5 +418,41 @@
  "Loch Ness monster bug": {
   "score": 0.59,
   "confidence": 0.7
+ },
+ "Leap year problem": {
+  "score": 2.54,
+  "confidence": 0.14
+ },
+ "Scunthorpe problem": {
+  "score": 0.92,
+  "confidence": 0.67
+ },
+ "Handle leak": {
+  "score": 2.79,
+  "confidence": 0.48
+ },
+ "Stale pointer bug": {
+  "score": 2.83,
+  "confidence": 0.5
+ },
+ "Lapsed listener problem": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "Fragile binary interface problem": {
+  "score": 1.59,
+  "confidence": 0.43
+ },
+ "Sorcerer's Apprentice syndrome": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "GPS week number rollover": {
+  "score": 1.16,
+  "confidence": 0.64
+ },
+ "Japanese calendar era bug": {
+  "score": 1.17,
+  "confidence": 0.62
  }
 }

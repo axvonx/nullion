@@ -1,0 +1,767 @@
+[
+ {
+  "name": "read",
+  "aliases": [
+   "read(2)",
+   "sys_read"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "common"
+ },
+ {
+  "name": "write",
+  "aliases": [
+   "write(2)",
+   "sys_write"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "common"
+ },
+ {
+  "name": "open",
+  "aliases": [
+   "open(2)",
+   "sys_open"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "common"
+ },
+ {
+  "name": "close",
+  "aliases": [
+   "close(2)",
+   "sys_close"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "common"
+ },
+ {
+  "name": "chmod",
+  "aliases": [
+   "chmod(2)",
+   "sys_chmod"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "common"
+ },
+ {
+  "name": "openat",
+  "aliases": [
+   "openat(2)",
+   "open at"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "mid"
+ },
+ {
+  "name": "lseek",
+  "aliases": [
+   "lseek(2)",
+   "llseek"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "mid"
+ },
+ {
+  "name": "fsync",
+  "aliases": [
+   "fsync(2)",
+   "fdatasync"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "mid"
+ },
+ {
+  "name": "getdents64",
+  "aliases": [
+   "getdents",
+   "getdents(2)"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "mid"
+ },
+ {
+  "name": "io_uring_enter",
+  "aliases": [
+   "io uring enter",
+   "io_uring_enter(2)"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "deep"
+ },
+ {
+  "name": "io_uring_setup",
+  "aliases": [
+   "io uring setup",
+   "io_uring_setup(2)"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "deep"
+ },
+ {
+  "name": "preadv2",
+  "aliases": [
+   "preadv",
+   "pread v2"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "deep"
+ },
+ {
+  "name": "sync_file_range",
+  "aliases": [
+   "sync file range",
+   "syncfilerange"
+  ],
+  "sub_kind": "file and I/O",
+  "depth": "deep"
+ },
+ {
+  "name": "fork",
+  "aliases": [
+   "fork(2)",
+   "sys_fork"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "execve",
+  "aliases": [
+   "exec",
+   "execve(2)"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "exit",
+  "aliases": [
+   "exit(2)",
+   "sys_exit"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "clone",
+  "aliases": [
+   "clone(2)",
+   "sys_clone"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "mid"
+ },
+ {
+  "name": "wait4",
+  "aliases": [
+   "wait(2)",
+   "waitpid"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "mid"
+ },
+ {
+  "name": "getpid",
+  "aliases": [
+   "get pid",
+   "getpid(2)"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "mid"
+ },
+ {
+  "name": "clone3",
+  "aliases": [
+   "clone 3",
+   "clone3(2)"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "deep"
+ },
+ {
+  "name": "exit_group",
+  "aliases": [
+   "exit group",
+   "exitgroup"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "deep"
+ },
+ {
+  "name": "execveat",
+  "aliases": [
+   "execve at",
+   "execveat(2)"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "deep"
+ },
+ {
+  "name": "rseq",
+  "aliases": [
+   "restartable sequences",
+   "rseq(2)"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "deep"
+ },
+ {
+  "name": "mmap",
+  "aliases": [
+   "mmap(2)",
+   "memory map"
+  ],
+  "sub_kind": "memory",
+  "depth": "common"
+ },
+ {
+  "name": "brk",
+  "aliases": [
+   "brk(2)",
+   "sys_brk"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "mprotect",
+  "aliases": [
+   "m protect",
+   "mprotect(2)"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "madvise",
+  "aliases": [
+   "ma dvise",
+   "madvise(2)"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "remap_file_pages",
+  "aliases": [
+   "remap file pages",
+   "remap file"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "mlock2",
+  "aliases": [
+   "mlock 2",
+   "mlock2(2)"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "memfd_create",
+  "aliases": [
+   "memfd create",
+   "memfd"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "userfaultfd",
+  "aliases": [
+   "user fault fd",
+   "userfault"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "process_mrelease",
+  "aliases": [
+   "process m release",
+   "pidfd mrelease"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "kill",
+  "aliases": [
+   "kill(2)",
+   "sys_kill"
+  ],
+  "sub_kind": "signals",
+  "depth": "common"
+ },
+ {
+  "name": "rt_sigaction",
+  "aliases": [
+   "sigaction",
+   "rt sigaction"
+  ],
+  "sub_kind": "signals",
+  "depth": "mid"
+ },
+ {
+  "name": "rt_sigprocmask",
+  "aliases": [
+   "sigprocmask",
+   "rt sigprocmask"
+  ],
+  "sub_kind": "signals",
+  "depth": "mid"
+ },
+ {
+  "name": "rt_sigreturn",
+  "aliases": [
+   "rt sigreturn",
+   "sigreturn"
+  ],
+  "sub_kind": "signals",
+  "depth": "deep"
+ },
+ {
+  "name": "signalfd4",
+  "aliases": [
+   "signalfd 4",
+   "signalfd"
+  ],
+  "sub_kind": "signals",
+  "depth": "deep"
+ },
+ {
+  "name": "pidfd_send_signal",
+  "aliases": [
+   "pidfd send signal",
+   "pidfd signal"
+  ],
+  "sub_kind": "signals",
+  "depth": "deep"
+ },
+ {
+  "name": "socket",
+  "aliases": [
+   "socket(2)",
+   "sys_socket"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "bind",
+  "aliases": [
+   "bind(2)",
+   "sys_bind"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "listen",
+  "aliases": [
+   "listen(2)",
+   "sys_listen"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "connect",
+  "aliases": [
+   "connect(2)",
+   "sys_connect"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "accept4",
+  "aliases": [
+   "accept 4",
+   "accept4(2)"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "sendmmsg",
+  "aliases": [
+   "send mmsg",
+   "sendmmsg(2)"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "recvmmsg",
+  "aliases": [
+   "recv mmsg",
+   "recvmmsg(2)"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "futex",
+  "aliases": [
+   "futex(2)",
+   "fast userspace mutex"
+  ],
+  "sub_kind": "IPC and synchronisation",
+  "depth": "mid"
+ },
+ {
+  "name": "shmget",
+  "aliases": [
+   "shm get",
+   "shmget(2)"
+  ],
+  "sub_kind": "IPC and synchronisation",
+  "depth": "mid"
+ },
+ {
+  "name": "semget",
+  "aliases": [
+   "sem get",
+   "semget(2)"
+  ],
+  "sub_kind": "IPC and synchronisation",
+  "depth": "mid"
+ },
+ {
+  "name": "msgget",
+  "aliases": [
+   "msg get",
+   "msgget(2)"
+  ],
+  "sub_kind": "IPC and synchronisation",
+  "depth": "mid"
+ },
+ {
+  "name": "eventfd2",
+  "aliases": [
+   "eventfd 2",
+   "eventfd"
+  ],
+  "sub_kind": "IPC and synchronisation",
+  "depth": "deep"
+ },
+ {
+  "name": "mq_open",
+  "aliases": [
+   "mq open",
+   "mqopen"
+  ],
+  "sub_kind": "IPC and synchronisation",
+  "depth": "deep"
+ },
+ {
+  "name": "semop",
+  "aliases": [
+   "sem op",
+   "semop(2)"
+  ],
+  "sub_kind": "IPC and synchronisation",
+  "depth": "deep"
+ },
+ {
+  "name": "shmat",
+  "aliases": [
+   "shm at",
+   "shmat(2)"
+  ],
+  "sub_kind": "IPC and synchronisation",
+  "depth": "deep"
+ },
+ {
+  "name": "futex_waitv",
+  "aliases": [
+   "futex wait v",
+   "futex waitv"
+  ],
+  "sub_kind": "IPC and synchronisation",
+  "depth": "deep"
+ },
+ {
+  "name": "nanosleep",
+  "aliases": [
+   "nano sleep",
+   "nanosleep(2)"
+  ],
+  "sub_kind": "time, timers and scheduling",
+  "depth": "common"
+ },
+ {
+  "name": "clock_gettime",
+  "aliases": [
+   "clock get time",
+   "clock gettime"
+  ],
+  "sub_kind": "time, timers and scheduling",
+  "depth": "mid"
+ },
+ {
+  "name": "sched_yield",
+  "aliases": [
+   "sched yield",
+   "sched_yield(2)"
+  ],
+  "sub_kind": "time, timers and scheduling",
+  "depth": "mid"
+ },
+ {
+  "name": "sched_setaffinity",
+  "aliases": [
+   "sched set affinity",
+   "setaffinity"
+  ],
+  "sub_kind": "time, timers and scheduling",
+  "depth": "mid"
+ },
+ {
+  "name": "clock_nanosleep",
+  "aliases": [
+   "clock nano sleep",
+   "clock_nanosleep(2)"
+  ],
+  "sub_kind": "time, timers and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "timerfd_create",
+  "aliases": [
+   "timerfd create",
+   "timerfd"
+  ],
+  "sub_kind": "time, timers and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "timer_create",
+  "aliases": [
+   "timer create",
+   "timer_create(2)"
+  ],
+  "sub_kind": "time, timers and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "adjtimex",
+  "aliases": [
+   "adj time x",
+   "adjtimex(2)"
+  ],
+  "sub_kind": "time, timers and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "setuid",
+  "aliases": [
+   "set uid",
+   "setuid(2)"
+  ],
+  "sub_kind": "security and credentials",
+  "depth": "mid"
+ },
+ {
+  "name": "getuid",
+  "aliases": [
+   "get uid",
+   "getuid(2)"
+  ],
+  "sub_kind": "security and credentials",
+  "depth": "mid"
+ },
+ {
+  "name": "prctl",
+  "aliases": [
+   "pr ctl",
+   "prctl(2)"
+  ],
+  "sub_kind": "security and credentials",
+  "depth": "mid"
+ },
+ {
+  "name": "capset",
+  "aliases": [
+   "cap set",
+   "capset(2)"
+  ],
+  "sub_kind": "security and credentials",
+  "depth": "deep"
+ },
+ {
+  "name": "seccomp",
+  "aliases": [
+   "sec comp",
+   "seccomp(2)"
+  ],
+  "sub_kind": "security and credentials",
+  "depth": "deep"
+ },
+ {
+  "name": "landlock_create_ruleset",
+  "aliases": [
+   "landlock create ruleset",
+   "landlock"
+  ],
+  "sub_kind": "security and credentials",
+  "depth": "deep"
+ },
+ {
+  "name": "mount",
+  "aliases": [
+   "mount(2)",
+   "sys_mount"
+  ],
+  "sub_kind": "mounts and namespaces",
+  "depth": "common"
+ },
+ {
+  "name": "umount2",
+  "aliases": [
+   "umount 2",
+   "umount(2)"
+  ],
+  "sub_kind": "mounts and namespaces",
+  "depth": "mid"
+ },
+ {
+  "name": "chroot",
+  "aliases": [
+   "chroot(2)",
+   "change root"
+  ],
+  "sub_kind": "mounts and namespaces",
+  "depth": "mid"
+ },
+ {
+  "name": "unshare",
+  "aliases": [
+   "unshare(2)",
+   "un share"
+  ],
+  "sub_kind": "mounts and namespaces",
+  "depth": "mid"
+ },
+ {
+  "name": "pivot_root",
+  "aliases": [
+   "pivot root",
+   "pivot_root(2)"
+  ],
+  "sub_kind": "mounts and namespaces",
+  "depth": "deep"
+ },
+ {
+  "name": "fsopen",
+  "aliases": [
+   "fs open",
+   "fsopen(2)"
+  ],
+  "sub_kind": "mounts and namespaces",
+  "depth": "deep"
+ },
+ {
+  "name": "setns",
+  "aliases": [
+   "set ns",
+   "setns(2)"
+  ],
+  "sub_kind": "mounts and namespaces",
+  "depth": "deep"
+ },
+ {
+  "name": "open_tree",
+  "aliases": [
+   "open tree",
+   "open_tree(2)"
+  ],
+  "sub_kind": "mounts and namespaces",
+  "depth": "deep"
+ },
+ {
+  "name": "reboot",
+  "aliases": [
+   "reboot(2)",
+   "sys_reboot"
+  ],
+  "sub_kind": "kernel and modules",
+  "depth": "mid"
+ },
+ {
+  "name": "init_module",
+  "aliases": [
+   "init module",
+   "init_module(2)"
+  ],
+  "sub_kind": "kernel and modules",
+  "depth": "deep"
+ },
+ {
+  "name": "finit_module",
+  "aliases": [
+   "finit module",
+   "finit_module(2)"
+  ],
+  "sub_kind": "kernel and modules",
+  "depth": "deep"
+ },
+ {
+  "name": "bpf",
+  "aliases": [
+   "bpf(2)",
+   "eBPF syscall"
+  ],
+  "sub_kind": "kernel and modules",
+  "depth": "deep"
+ },
+ {
+  "name": "kexec_load",
+  "aliases": [
+   "kexec load",
+   "kexec_load(2)"
+  ],
+  "sub_kind": "kernel and modules",
+  "depth": "deep"
+ },
+ {
+  "name": "perf_event_open",
+  "aliases": [
+   "perf event open",
+   "perf_event_open(2)"
+  ],
+  "sub_kind": "kernel and modules",
+  "depth": "deep"
+ },
+ {
+  "name": "arch_prctl",
+  "aliases": [
+   "arch prctl",
+   "arch_prctl(2)"
+  ],
+  "sub_kind": "architecture-specific",
+  "depth": "mid"
+ },
+ {
+  "name": "modify_ldt",
+  "aliases": [
+   "modify ldt",
+   "modify_ldt(2)"
+  ],
+  "sub_kind": "architecture-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "subpage_prot",
+  "aliases": [
+   "subpage prot",
+   "subpage_prot(2)"
+  ],
+  "sub_kind": "architecture-specific",
+  "depth": "deep"
+ }
+]

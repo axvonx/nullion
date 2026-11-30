@@ -2,121 +2,148 @@
 
 Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
 
-Counts only rows that also mention: file system, filesystem, file systems, filesystems.
-
 ## filesystem
 
-99 candidates; 35 with no evidence.
+45 candidates; 29 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| NFS | 85 | 25 | 15 | 1.00 | off-by-one | counts | off-by-one | — |
-| ext4 | 107 | 13 | 21 | 0.97 | off-by-one | counts | off-by-one | — |
-| Ceph | 9 | 16 | 13 | 0.88 | off-by-one | counts | npe | — |
-| Lustre ⚠ counts said npe | 3 | 33 | 33 | 0.86 | race | judge (override) | race | — |
-| XFS | 109 | 7 | 8 | 0.81 | npe | counts | leak | — |
-| ext2 | 39 | 5 | 4 | 0.65 | npe | counts | npe | — |
-| NTFS | 10 | 8 | 4 | 0.65 | npe | counts | off-by-one | — |
-| F2FS ⚠ counts said npe | 37 | 3 | 6 | 0.64 | race | judge (override) | race | — |
-| AFS | 10 | 4 | 6 | 0.62 | npe | counts | leak | — |
-| Btrfs | 17 | 5 | 4 | 0.61 | npe | counts | npe | — |
-| ext3 | 30 | 5 | 2 | 0.57 | npe | counts | npe | — |
-| Coda | 19 | 9 | 1 | 0.56 | leak | counts | race | — |
-| ZFS | 0 | 5 | 6 | 0.53 | npe | judge | npe | — |
-| exFAT | 5 | 4 | 2 | 0.47 | npe | judge | npe | — |
-| UBIFS ⚠ counts said leak | 25 | 1 | 3 | 0.44 | heisenbug | judge (override) | heisenbug | — |
-| ReFS | 32 | 6 | 0 | 0.43 | leak | counts | leak | — |
-| JFS ⚠ counts said leak | 12 | 3 | 1 | 0.41 | heisenbug | judge (override) | heisenbug | — |
-| WAFL | 0 | 8 | 1 | 0.41 | heisenbug | judge | heisenbug | — |
-| FAT32 | 0 | 3 | 3 | 0.40 | off-by-one | judge | off-by-one | — |
-| SquashFS | 9 | 0 | 5 | 0.36 | leak | judge | leak | — |
-| HFS+ | 14 | 4 | 0 | 0.35 | leak | counts | leak | — |
-| tmpfs | 21 | 0 | 3 | 0.34 | leak | counts | npe | — |
-| HFS | 10 | 4 | 0 | 0.33 | leak | counts | npe | — |
-| GlusterFS | 0 | 2 | 2 | 0.31 | race | judge | race | — |
-| tracefs | 10 | 1 | 1 | 0.31 | race | counts | leak | — |
-| JFFS2 | 8 | 0 | 3 | 0.30 | race | judge | race | — |
-| GPFS | 1 | 2 | 1 | 0.29 | race | judge | race | — |
-| CIFS ⚠ counts said race | 27 | 0 | 1 | 0.25 | npe | judge (override) | npe | — |
-| OCFS2 | 17 | 0 | 1 | 0.23 | race | counts | heisenbug | — |
-| ISO 9660 | 4 | 2 | 0 | 0.23 | npe | judge | npe | — |
-| OverlayFS ⚠ counts said race | 14 | 0 | 1 | 0.22 | npe | judge (override) | npe | — |
-| ramfs ⚠ counts said heisenbug | 13 | 0 | 1 | 0.22 | leak | judge (override) | leak | — |
-| eCryptfs | 10 | 1 | 0 | 0.21 | heisenbug | counts | race | — |
-| OrangeFS | 8 | 0 | 1 | 0.20 | heisenbug | judge | heisenbug | — |
-| EROFS | 8 | 1 | 0 | 0.20 | race | judge | race | — |
-| EFS | 1 | 0 | 2 | 0.19 | heisenbug | judge | heisenbug | — |
-| MFS | 1 | 2 | 0 | 0.19 | heisenbug | judge | heisenbug | — |
-| sysfs ⚠ counts said heisenbug | 47 | 0 | 0 | 0.17 | npe | judge (override) | npe | — |
-| UFS | 4 | 1 | 0 | 0.17 | leak | judge | leak | — |
-| debugfs ⚠ counts said heisenbug | 36 | 0 | 0 | 0.16 | leak | judge (override) | leak | — |
-| autofs ⚠ counts said heisenbug | 36 | 0 | 0 | 0.16 | leak | judge (override) | leak | — |
-| HPFS | 2 | 0 | 1 | 0.15 | heisenbug | judge | heisenbug | — |
-| ADFS | 2 | 0 | 1 | 0.15 | heisenbug | judge | heisenbug | — |
-| devfs | 2 | 1 | 0 | 0.15 | leak | judge | leak | — |
-| configfs | 21 | 0 | 0 | 0.14 | heisenbug | counts | heisenbug | — |
-| ReiserFS | 1 | 0 | 1 | 0.13 | womm | pin | — | — |
-| ntfs3 | 1 | 1 | 0 | 0.13 | heisenbug | judge | heisenbug | — |
-| GFS2 | 12 | 0 | 0 | 0.12 | heisenbug | counts | race | — |
-| resctrl | 11 | 0 | 0 | 0.11 | heisenbug | counts | heisenbug | — |
-| hugetlbfs ⚠ counts said heisenbug | 11 | 0 | 0 | 0.11 | leak | judge (override) | leak | — |
-| devpts | 9 | 0 | 0 | 0.10 | leak | judge | leak | — |
-| virtiofs | 9 | 0 | 0 | 0.10 | race | judge | race | — |
-| dcfs | 0 | 0 | 1 | 0.10 | heisenbug | judge | heisenbug | — |
-| 9P | 8 | 0 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
-| ctfs | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
-| APFS | 0 | 1 | 0 | 0.10 | npe | judge | npe | — |
-| procfs | 7 | 0 | 0 | 0.09 | npe | judge | npe | — |
-| NILFS2 | 7 | 0 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
-| cramfs | 6 | 0 | 0 | 0.09 | race | judge | race | — |
-| ROMFS | 6 | 0 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
-| hostfs | 6 | 0 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
-| efivarfs | 5 | 0 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
-| pstore | 5 | 0 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
-| AFFS | 4 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
-| spufs | 4 | 0 | 0 | 0.07 | bitflip | pin | — | — |
-| zonefs | 4 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
-| UDF | 3 | 0 | 0 | 0.06 | leak | judge | leak | — |
-| BeFS | 3 | 0 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
-| OMFS | 2 | 0 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
-| QNX6 | 2 | 0 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
-| nullfs | 2 | 0 | 0 | 0.05 | heisenbug | judge | heisenbug | — |
-| dlmfs | 1 | 0 | 0 | 0.03 | heisenbug | judge | heisenbug | — |
-| Minix FS | 1 | 0 | 0 | 0.03 | race | judge | race | — |
-| QNX4 | 1 | 0 | 0 | 0.03 | heisenbug | judge | heisenbug | — |
-| sockfs | 1 | 0 | 0 | 0.03 | heisenbug | judge | heisenbug | — |
-| OpenPROM FS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| vboxsf ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| fdescfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| tarfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| unionfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| mntfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ptyfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SysV BFS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| V7FS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| HAMMER ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| HAMMER2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| doorfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| lofs ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| namefs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| objfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| portfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| sharefs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| bindfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| CDDA ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| packagefs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| websearchfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Fossil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| tapefs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| bcachefs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NOVA ⚠ counts said off-by-one | 179 | 334 | 146 | 1.00 | heisenbug | judge (override) | heisenbug | — |
+| VMFS ⚠ counts said off-by-one | 6 | 35 | 88 | 1.00 | heisenbug | judge (override) | heisenbug | — |
+| CHFS ⚠ counts said off-by-one | 3 | 47 | 41 | 0.94 | heisenbug | judge (override) | heisenbug | — |
+| YAFFS | 1 | 2 | 4 | 0.37 | race | judge | race | — |
+| StegFS ⚠ counts said leak | 0 | 11 | 1 | 0.35 | heisenbug | judge (override) | heisenbug | — |
+| JFFS | 6 | 1 | 0 | 0.28 | race | judge | race | — |
+| Extended file system | 0 | 5 | 0 | 0.20 | race | judge | race | — |
+| WinFS | 0 | 5 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Kernfs | 8 | 0 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Files-11 | 1 | 0 | 2 | 0.19 | heisenbug | judge | heisenbug | — |
+| Reiser4 | 4 | 0 | 0 | 0.17 | race | judge | race | — |
+| Logic File System | 0 | 3 | 0 | 0.15 | heisenbug | judge | heisenbug | — |
+| Disc Filing System | 1 | 1 | 0 | 0.15 | heisenbug | judge | heisenbug | — |
+| AXFS | 0 | 2 | 0 | 0.12 | heisenbug | judge | heisenbug | — |
+| LogFS | 0 | 2 | 0 | 0.12 | race | judge | race | — |
+| Smart File System | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| EXOFS | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| CMS Shared File System | 0 | 1 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| Xiafs | 1 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| UMSDOS | 1 | 0 | 0 | 0.07 | heisenbug | judge | heisenbug | — |
+| AdvFS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Amiga Old File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Boot File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CMS file system ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Chiron FS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Episode filesystem ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fusion-io NVMFS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hierarchical File System (IBM MVS) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Log-structured File System (BSD) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| NetWare File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Next3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Novell Storage Services ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Professional File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TiVo Media File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Tux3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Transaction-Safe FAT File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Veritas File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| FATX ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MultiVersion File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AtheOS File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Live File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Non-Volatile File System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| UVFAT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rubberhose ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CP/M file system ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): CIFS (counts said race, now npe), debugfs (counts said heisenbug, now leak), F2FS (counts said npe, now race), OverlayFS (counts said race, now npe), ramfs (counts said heisenbug, now leak), sysfs (counts said heisenbug, now npe), UBIFS (counts said leak, now heisenbug), autofs (counts said heisenbug, now leak), hugetlbfs (counts said heisenbug, now leak), JFS (counts said leak, now heisenbug), Lustre (counts said npe, now race)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): StegFS (counts said leak, now heisenbug), CHFS (counts said off-by-one, now heisenbug), NOVA (counts said off-by-one, now heisenbug), VMFS (counts said off-by-one, now heisenbug)
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: 9p, adfs, affs, afs, apfs, autofs, bcachefs, befs, bindfs, btrfs, cdda, ceph, cephfs, cifs, coda, configfs, cramfs, ctfs, dcfs, debugfs, devfs, devpts, dlmfs, doorfs, ecryptfs, efivarfs, efs, erofs, exfat, ext2, ext3, ext4, f2fs, fat16, fat32, fdescfs, fossil, gfs2, glusterfs, gpfs, hammer, hammer2, hfs, hfs+, hostfs, hpfs, hugetlbfs, iso 9660, jffs2, jfs, lofs, lustre, mfs, minix fs, mntfs, namefs, nfs, nilfs2, ntfs, ntfs3, nullfs, objfs, ocfs2, omfs, openprom fs, orangefs, overlayfs, packagefs, portfs, procfs, pstore, ptyfs, qnx4, qnx6, ramfs, refs, reiserfs, resctrl, romfs, sharefs, sockfs, spufs, squashfs, sysfs, sysv bfs, tapefs, tarfs, tmpfs, tracefs, ubifs, udf, ufs, unionfs, v7fs, vboxsf, virtiofs, wafl, websearchfs, xfs, zfs, zonefs
 
+## Pipeline report
 
-## Precision sample
+Generated 2026-11-30 16:26 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `approved`: approval is the owner's call.
 
-20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+**INCOMPLETE RUN: stage search failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py filesystem` exited 1: call last):
+  File "/Users/axvon/nullion/scripts/bank/source-names.py", line 561, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/so**
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 63, pass B kept 55 of 1028 harvested lines |
+| link coverage | PASS | 99/144 answers have an article (29 found now) (69%); score.py looks up the rest itself |
+| answer count | PASS | 144 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 1 | 1 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 24 | 24 |
+| Memory leak | 17 | 17 |
+| Race condition | 19 | 19 |
+| Heisenbug | 81 | 81 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 45.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## filesystem
+_Name a filesystem_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | pending |  |
+| harvest | done | 0 |
+| filter | done | 66 |
+| compare | done | 0 |
+| escalate | done | 20 |
+| merge | done | 12 |
+| aliases | done | 38 |
+| recall | pending |  |
+| links | done | 0 |
+| precision | pending |  |
+| search | failed | 0 |
+| report | pending |  |
+
+## Re-source report
+
+2026-11-30 16:34 UTC, scripts/bank/resource.py (pipeline v1, 567a81a). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 101 -> 144 (43 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 61): 46 -> 52 playable. Still missed (no source names them; add by hand if they belong): LittleFS, devtmpfs, bpffs, securityfs, Xenix fs, System V file system, LFS, RT-11 file system, Plan 9 kfs.
+- Precision on added answers: 9/10 members; tier questionable: YAFFS.
+- Sources added to the plan: Category:Disk file systems, Category:Flash file systems, refs/wikipedia-lists/Comparison_of_file_systems.links.txt, refs/wikipedia-lists/List_of_file_systems.links.txt; scope Main sources written: List of file systems, Comparison of file systems, Disk file systems, Flash file systems.
+- **Sub-kinds with no source** (nothing harvested for them; name a listing for each, or edit scripts/bank/scopes/filesystem.md if the sub-kind is wrong): in-memory and pseudo.
+- Cost: 8 calls, 48,660 tokens in, 56,269 out; 223 s wall (scope 20s, memory 44s, sources 5s, pipeline 98s, names 46s, precision 11s).
+
+### Flagged by the precision reviewer
+
+- SFS (Alias for Self-certifying File System, which is a network/distributed file system and is out of scope. Tier is not decisive here.)
+
+### Added, by tier
+
+- **Null pointer exception** (1): JFFS
+- **Memory leak** (3): AdvFS, LogFS, YAFFS
+- **Race condition** (12): WinFS, Files-11, TiVo Media File System, NetWare File System, Smart File System, Tux3, VxFS, NOVA, UMSDOS, Rubberhose, Log-structured File System (BSD), Reiser4
+- **Heisenbug** (27): Next3, TFAT, AXFS, Xiafs, kernfs, SFS, Disc Filing System, Amiga Old File System, Boot File System, CMS file system, Chiron FS, Episode filesystem, Fusion-io NVMFS, Hierarchical File System (IBM MVS), StegFS, CHFS, FATX, MultiVersion File System, AtheOS File System, EXOFS, Live File System, Logic File System, Non-Volatile File System, UVFAT, VMFS, CMS Shared File System, CP/M file system

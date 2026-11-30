@@ -1,0 +1,23 @@
+{
+ "unix-command": [
+  {
+   "name": "ls",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Core GNU file lister, coreutils src"
+  },
+  {
+   "name": "stdbuf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real coreutils tool; no batch evidence"
+  },
+  {
+   "name": "lsclocks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "util-linux clock-source tool, man page"
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "subkinds": [
+  {
+   "name": "linear",
+   "answers": [
+    {
+     "name": "array",
+     "aliases": [
+      "arr",
+      "dynamic array",
+      "vector"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "linked list",
+     "aliases": [
+      "linkedlist",
+      "singly linked list",
+      "doubly linked list"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "stack",
+     "aliases": [
+      "LIFO"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "queue",
+     "aliases": [
+      "FIFO"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "deque",
+     "aliases": [
+      "double-ended queue",
+      "double ended queue"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ring buffer",
+     "aliases": [
+      "circular buffer",
+      "circular queue"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "skip list",
+     "aliases": [
+      "skiplist"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gap buffer",
+     "aliases": [
+      "gap-buffer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rope",
+     "aliases": [
+      "cord"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "piece table",
+     "aliases": [
+      "piece-table"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.json",
+     "why": "enumerates named data structures incl. linear ones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Linked lists",
+     "why": "linked-list variants"
+    }
+   ]
+  },
+  {
+   "name": "hash-based",
+   "answers": [
+    {
+     "name": "hash table",
+     "aliases": [
+      "hash map",
+      "hashtable",
+      "hashmap"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "bloom filter",
+     "aliases": [
+      "Bloom filter",
+      "bloomfilter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LinkedHashMap",
+     "aliases": [
+      "linked hash map",
+      "linkedhashmap"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cuckoo hash table",
+     "aliases": [
+      "cuckoo hashing",
+      "cuckoo hash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hash array mapped trie",
+     "aliases": [
+      "HAMT",
+      "hash array mapped tries"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cuckoo filter",
+     "aliases": [
+      "cuckoo-filter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "quotient filter",
+     "aliases": [
+      "quotient-filter"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hashing",
+     "why": "hash-based structures"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.json",
+     "why": "enumerates named hash-based structures"
+    }
+   ]
+  },
+  {
+   "name": "tree",
+   "answers": [
+    {
+     "name": "tree",
+     "aliases": [
+      "trees"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "binary tree",
+     "aliases": [
+      "bin tree",
+      "binary trees"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "binary search tree",
+     "aliases": [
+      "BST",
+      "binary search trees"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "trie",
+     "aliases": [
+      "prefix tree",
+      "digital tree"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "B-tree",
+     "aliases": [
+      "B tree",
+      "btree"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "red-black tree",
+     "aliases": [
+      "red black tree",
+      "rbtree",
+      "RB tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AVL tree",
+     "aliases": [
+      "AVL",
+      "avl tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "B+ tree",
+     "aliases": [
+      "B+tree",
+      "B plus tree",
+      "bplus tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "radix tree",
+     "aliases": [
+      "patricia trie",
+      "compact prefix tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "segment tree",
+     "aliases": [
+      "segtree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fenwick tree",
+     "aliases": [
+      "binary indexed tree",
+      "BIT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "k-d tree",
+     "aliases": [
+      "kd tree",
+      "k-dimensional tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "quadtree",
+     "aliases": [
+      "quad tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "R-tree",
+     "aliases": [
+      "R tree",
+      "rtree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "splay tree",
+     "aliases": [
+      "splay"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "treap",
+     "aliases": [
+      "tree heap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XArray",
+     "aliases": [
+      "xarray",
+      "x array"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Trees (data structures)",
+     "why": "tree family members"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/lib",
+     "why": "kernel rbtree, radix-tree and xarray implementations"
+    }
+   ]
+  },
+  {
+   "name": "heap",
+   "answers": [
+    {
+     "name": "heap",
+     "aliases": [
+      "binary heap",
+      "heap data structure"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "priority queue",
+     "aliases": [
+      "PQ",
+      "priority-queue"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "min-heap",
+     "aliases": [
+      "min heap",
+      "minheap"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fibonacci heap",
+     "aliases": [
+      "fibonacci heap",
+      "F-heap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "binomial heap",
+     "aliases": [
+      "binomial queue"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pairing heap",
+     "aliases": [
+      "pairing-heap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "leftist heap",
+     "aliases": [
+      "leftist tree"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "d-ary heap",
+     "aliases": [
+      "d-ary",
+      "dary heap"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Heap_(data_structure)",
+     "why": "heap variants described on the main article"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.json",
+     "why": "enumerates heap-family names"
+    }
+   ]
+  },
+  {
+   "name": "graph",
+   "answers": [
+    {
+     "name": "graph",
+     "aliases": [
+      "graphs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "adjacency list",
+     "aliases": [
+      "adj list",
+      "adjacency lists"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "adjacency matrix",
+     "aliases": [
+      "adj matrix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "directed acyclic graph",
+     "aliases": [
+      "DAG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "control flow graph",
+     "aliases": [
+      "CFG"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graph data structures",
+     "why": "graph representations and variants"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.json",
+     "why": "enumerates graph structures"
+    }
+   ]
+  },
+  {
+   "name": "sketch and summary",
+   "answers": [
+    {
+     "name": "bit array",
+     "aliases": [
+      "bitarray",
+      "bitmap",
+      "bit vector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "disjoint-set",
+     "aliases": [
+      "disjoint set",
+      "union-find",
+      "union find"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "count-min sketch",
+     "aliases": [
+      "CMS",
+      "count min sketch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HyperLogLog",
+     "aliases": [
+      "HLL",
+      "hyper log log"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "roaring bitmap",
+     "aliases": [
+      "roaring bitmaps",
+      "Roaring"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Probabilistic data structures",
+     "why": "probabilistic sketches and summaries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.json",
+     "why": "enumerates summary structures"
+    }
+   ]
+  },
+  {
+   "name": "kernel and system tables",
+   "answers": [
+    {
+     "name": "page table",
+     "aliases": [
+      "pagetable",
+      "page tables"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "free list",
+     "aliases": [
+      "freelist"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "process table",
+     "aliases": [
+      "proc table",
+      "process control table"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "interrupt descriptor table",
+     "aliases": [
+      "IDT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "scatter-gather list",
+     "aliases": [
+      "scatterlist",
+      "scatter gather list",
+      "SG list"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "socket buffer",
+     "aliases": [
+      "skbuff",
+      "sk_buff",
+      "socket buffers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "global offset table",
+     "aliases": [
+      "GOT"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/kernel",
+     "why": "kernel tables and lists in the kernel tree"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/lib",
+     "why": "kernel library containers such as radix-tree and xarray"
+    }
+   ]
+  },
+  {
+   "name": "indexes and text",
+   "answers": [
+    {
+     "name": "inverted index",
+     "aliases": [
+      "inverted file",
+      "posting list index"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "suffix tree",
+     "aliases": [
+      "suffix trees"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "suffix array",
+     "aliases": [
+      "suffix arrays"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "symbol table",
+     "aliases": [
+      "symtab",
+      "symbol-table"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "abstract syntax tree",
+     "aliases": [
+      "AST",
+      "syntax tree"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LSM tree",
+     "aliases": [
+      "log-structured merge tree",
+      "LSM-tree"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_data_structures.json",
+     "why": "enumerates index and text structures"
+    },
+    {
+     "kind": "local",
+     "ref": "src/postgres/src/backend/access/gin",
+     "why": "inverted-index implementation in postgres"
+    }
+   ]
+  }
+ ]
+}

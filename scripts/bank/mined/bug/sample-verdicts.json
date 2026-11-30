@@ -1,0 +1,47 @@
+{
+ "Sorcerer's Apprentice syndrome": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named software bug pattern: source line in Wikipedia Category:Software bugs and a matching article. Obscure enough for a specialist tier."
+ },
+ "Lapsed listener problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named leak pattern where event listeners are never deregistered, causing memory retention. Source line in Category:Software bugs plus a matching article. Known to systems and domain people."
+ },
+ "Handle leak": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named resource-leak kind (unreleased OS handles). Source line in Category:Software bugs plus a matching article. Systems-level knowledge."
+ },
+ "Scunthorpe problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named defect class (substring false positives in content filters). Source line in Category:Software bugs plus a matching article. Widely known, so NPE-level tier is reasonable."
+ },
+ "Stale pointer bug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named memory-error kind (dangling pointer use). Source line in Category:Software bugs plus a matching article. Memory-error knowledge is common among systems programmers."
+ },
+ "GPS week number rollover": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named timing/representation defect in the Y2K family. Source line in Category:Software bugs plus a matching article. Known mainly to GNSS and avionics specialists."
+ },
+ "Japanese calendar era bug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named representation defect from era-name changes. Source line in Category:Software bugs plus a matching article. Niche, so specialist tier fits."
+ },
+ "Fragile binary interface problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named binary-compatibility defect kind. Source line in Category:Software bugs plus a matching article. Specialist knowledge."
+ },
+ "Leap year problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named arithmetic/date defect (century years mishandled as leap years). Source lines in Category:Software bugs plus a matching article. Known to many programmers, so NPE-level tier fits."
+ }
+}

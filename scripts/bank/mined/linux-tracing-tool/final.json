@@ -1,132 +1,78 @@
 {
  "linux-tracing-tool": [
   {
-   "name": "boot-time tracing",
-   "aliases": [
-    "boottime-trace"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "eprobes",
-   "aliases": [
-    "eprobetrace"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "fprobe",
-   "aliases": [
-    "fprobetrace"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "user_events",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Intel Trace Hub",
-   "aliases": [
-    "intel_th"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "function",
+   "name": "perf trace",
    "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "function_graph",
+   "name": "perf probe",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "mmiotrace",
+   "name": "perf sched",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "hwlat",
-   "aliases": [
-    "hwlat_detector"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "osnoise",
-   "aliases": [
-    "osnoise-tracer"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "timerlat",
-   "aliases": [
-    "timerlat-tracer"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "irqsoff",
+   "name": "perf lock",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "preemptoff",
+   "name": "cthreads",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "preemptirqsoff",
+   "name": "hisi-ptt",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "wakeup",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "wakeup_dl",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "wakeup_rt",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "blk",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "branch",
-   "aliases": [
-    "branch tracer"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "reset-trace",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "reset-ftrace",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "trace events",
-   "aliases": [],
-   "judge": "leak"
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "perf",
+    "b": "perf trace",
+    "score": 1.34,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "perf",
+    "b": "perf probe",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "perf",
+    "b": "perf sched",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "perf",
+    "b": "perf lock",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "trace",
+    "b": "perf trace",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
  "_context": {
   "linux-tracing-tool": [
    "trace",

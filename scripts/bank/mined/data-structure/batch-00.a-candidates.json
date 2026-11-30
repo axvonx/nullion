@@ -1,0 +1,937 @@
+{
+ "data-structure": [
+  {
+   "name": "Association list",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Association list (Wikipedia Category:Linked lists (article titles))"
+  },
+  {
+   "name": "Dancing links",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dancing links (Wikipedia Category:Linked lists (article titles))"
+  },
+  {
+   "name": "Difference list",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Difference list (Wikipedia Category:Linked lists (article titles))"
+  },
+  {
+   "name": "Linked data structure",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Linked data structure (Wikipedia Category:Linked lists (article titles))"
+  },
+  {
+   "name": "Non-blocking linked list",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Non-blocking linked list (Wikipedia Category:Linked lists (article titles))"
+  },
+  {
+   "name": "Self-organizing list",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Self-organizing list (Wikipedia Category:Linked lists (article titles))"
+  },
+  {
+   "name": "Coalesced hashing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coalesced hashing (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Concurrent hash table",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Concurrent hash table (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Count sketch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Count sketch (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Counting Bloom filter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Counting Bloom filter (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Ctrie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ctrie (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Dynamic perfect hashing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dynamic perfect hashing (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Extendible hashing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Extendible hashing (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Hash tree",
+   "aliases": [
+    "Hash tree (persistent data structure)"
+   ],
+   "judge": "leak",
+   "evidence": "Hash tree (persistent data structure) (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Hopscotch hashing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hopscotch hashing (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Linear hashing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Linear hashing (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "MinHash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MinHash (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "SimHash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SimHash (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "2–3 heap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2–3 heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "AA tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AA tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "AF-heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AF-heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Adaptive k-d tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adaptive k-d tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Addressable heap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Addressable heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "B-heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "B-heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Ball tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ball tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Beap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Expression tree",
+   "aliases": [
+    "Binary expression tree"
+   ],
+   "judge": "leak",
+   "evidence": "Binary expression tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Binary space partitioning",
+   "aliases": [
+    "BSP tree"
+   ],
+   "judge": "leak",
+   "evidence": "Binary space partitioning (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Bounding interval hierarchy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bounding interval hierarchy (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Bounding volume hierarchy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bounding volume hierarchy (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Cardinal tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cardinal tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Cover tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compressed cover tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Compressed cover tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compressed cover tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Double-ended priority queue",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Double-ended priority queue (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Enfilade (Xanadu)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Enfilade (Xanadu) (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Exponential tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Exponential tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Finger search tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Finger search tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Fractal tree index",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fractal tree index (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Generalized suffix tree",
+   "aliases": [
+    "Generalised suffix tree"
+   ],
+   "judge": "leak",
+   "evidence": "Generalized suffix tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "HAT-trie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HAT-trie (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Hash trie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hash trie (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Heap",
+   "aliases": [
+    "Heap (data structure)"
+   ],
+   "judge": "npe",
+   "evidence": "2–3 heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Hilbert R-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hilbert R-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Iacono's working set structure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iacono's working set structure (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Implicit k-d tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Implicit k-d tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "K-D heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "K-D heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "K-D-B-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "K-D-B-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Kinetic heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kinetic heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Kinetic hanger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kinetic hanger (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Kinetic heater",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kinetic heater (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Left-child right-sibling binary tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Left-child right-sibling binary tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Left-leaning red–black tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Left-leaning red–black tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Leftist tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leftist tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Linear octree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linear octree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "M-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "K-ary tree",
+   "aliases": [
+    "M-ary tree"
+   ],
+   "judge": "leak",
+   "evidence": "M-ary tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Mergeable heap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mergeable heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Metric tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metric tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Min/max kd-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Min/max kd-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Optimal binary search tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Optimal binary search tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Ordinal tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ordinal tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "PH-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PH-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "PQ tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PQ tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Palindrome tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palindrome tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Parent pointer tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parent pointer tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Parse tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Parse tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Priority R-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Priority R-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Priority search tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Priority search tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Queap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Queap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "R*-tree",
+   "aliases": [
+    "R* tree"
+   ],
+   "judge": "leak",
+   "evidence": "Hilbert R-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "R+ tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hilbert R-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Random binary tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Random binary tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Randomized binary search tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Randomized binary search tree (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Range tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Range tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Relaxed k-d tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Relaxed k-d tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Rope",
+   "aliases": [
+    "Rope (data structure)"
+   ],
+   "judge": "leak",
+   "evidence": "Rope (data structure) (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Rose tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rose tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "SPQR tree",
+   "aliases": [
+    "SPQR-tree"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPQR tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Search tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Finger search tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Self-balancing binary search tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Self-balancing binary search tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Simplex tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simplex tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Skew binomial heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Skew binomial heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Stern–Brocot tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stern–Brocot tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Strict Fibonacci heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strict Fibonacci heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "T-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Tango tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tango tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Ternary search tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ternary search tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Ternary tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ternary tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Ternary heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ternary heap (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Threaded binary tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Threaded binary tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Tree",
+   "aliases": [
+    "Tree (abstract data type)",
+    "Tree (data structure)",
+    "Tree structure"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Hash tree (persistent data structure) (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "UB-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UB-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Vantage-point tree",
+   "aliases": [
+    "VP-tree"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vantage-point tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "WAVL tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WAVL tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Weak heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Weak heap (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Weight-balanced tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Weight-balanced tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "X-fast trie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "X-fast trie (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Y-fast trie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Y-fast trie (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "X-tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "X-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Zip tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zip tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Winged edge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Winged edge (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Doubly connected edge list",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Doubly connected edge list (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Quad-edge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quad-edge (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Algebraic decision diagram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Algebraic decision diagram (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Binary decision diagram",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Binary decision diagram (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Binary moment diagram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Binary moment diagram (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Zero-suppressed decision diagram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zero-suppressed decision diagram (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Sentential decision diagram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sentential decision diagram (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Deterministic acyclic finite state automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deterministic acyclic finite state automaton (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "E-graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E-graph (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Edge list",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Doubly connected edge list (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "GADDAG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GADDAG (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Graph",
+   "aliases": [
+    "Graph (abstract data type)",
+    "Graph (data structure)"
+   ],
+   "judge": "npe",
+   "evidence": "Abstract semantic graph (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Graph-structured stack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Graph-structured stack (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Incidence matrix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Incidence matrix (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Propositional directed acyclic graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Propositional directed acyclic graph (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Scene graph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Scene graph (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Skip graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Skip graph (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Term graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Term graph (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Approximate membership query filter",
+   "aliases": [
+    "Approximate Membership Query Filter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Approximate membership query filter (Wikipedia Category:Probabilistic data structures (article titles))"
+  },
+  {
+   "name": "Array",
+   "aliases": [
+    "Array (data structure)",
+    "Array (data type)",
+    "Array data structure"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Array (data structure) (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "B*-tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "K-D-B-tree (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Bitboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bitboard (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Bx-tree Moving Object Index",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bx-tree Moving Object Index (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Dancing tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dancing tree (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Disjoint-set",
+   "aliases": [
+    "Disjoint-set data structure"
+   ],
+   "judge": "leak",
+   "evidence": "Disjoint-set data structure (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Dope vector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dope vector (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "FM-index",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FM-index (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Hashed array tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hashed array tree (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Iliffe vector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iliffe vector (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Compressed suffix array",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compressed suffix array (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "List",
+   "aliases": [
+    "List (abstract data type)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Association list (Wikipedia Category:Linked lists (article titles))"
+  },
+  {
+   "name": "Matrix",
+   "aliases": [
+    "Matrix (computer science)"
+   ],
+   "judge": "npe",
+   "evidence": "Incidence matrix (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Sparse matrix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sparse matrix (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Multimap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Multimap (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Multiset",
+   "aliases": [
+    "Multiset (abstract data type)"
+   ],
+   "judge": "leak",
+   "evidence": "Multiset (abstract data type) (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Pagoda",
+   "aliases": [
+    "Pagoda (data structure)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pagoda (data structure) (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Parallel array",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Parallel array (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Prefix hash tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prefix hash tree (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Queue",
+   "aliases": [
+    "Queue (abstract data type)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Double-ended priority queue (Wikipedia Category:Trees (data structures) (article titles))"
+  },
+  {
+   "name": "Set",
+   "aliases": [
+    "Set (abstract data type)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Private set intersection (Wikipedia Category:Hashing (article titles))"
+  },
+  {
+   "name": "Sorted array",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sorted array (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Spaghetti stack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spaghetti stack (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Stack",
+   "aliases": [
+    "Stack (abstract data type)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Graph-structured stack (Wikipedia Category:Graph data structures (article titles))"
+  },
+  {
+   "name": "Variable-length array",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Variable-length array (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "Zipper",
+   "aliases": [
+    "Zipper (data structure)"
+   ],
+   "judge": "leak",
+   "evidence": "Zipper (data structure) (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  },
+  {
+   "name": "And-inverter graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "And-inverter graph (refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines))"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+[
+ {
+  "name": "Test and test-and-set",
+  "a": {
+   "name": "Test and test-and-set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Test and test-and-set (Wikipedia Category:Concurrency control (article titles))"
+  },
+  "b": {
+   "name": "test-and-test-and-set lock",
+   "aliases": [
+    "Test and test-and-set"
+   ],
+   "judge": "race",
+   "evidence": "Test and test-and-set (Wikipedia Category:Concurrency control (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Raymond's algorithm",
+  "a": null,
+  "b": {
+   "name": "Raymond's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Raymond's algorithm (Wikipedia Category:Concurrency control (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

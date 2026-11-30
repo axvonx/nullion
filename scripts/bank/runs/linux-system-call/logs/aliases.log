@@ -7,3 +7,16 @@ stderr: usage: 5664 in, 3822 out
 --- haiku call, 17s, exit 0, prompt 8637 chars, stdout 250 chars
 {"aliases": {}, "merges": [{"keep": "lseek", "fold": ["_llseek"], "why": "_llseek is the 32-bit kernel-table name for lseek"}, {"keep": "select", "fold": ["_newselect"], "why": "_newselect is the kernel-table name for select on some architectures"}]}
 stderr: usage: 5578 in, 3395 out
+--- haiku call, 19s, exit 0, prompt 4992 chars, stdout 133 chars
+{"aliases": {"futex": ["fast userspace mutex"], "bpf": ["ebpf", "extended berkeley packet filter"], "seccomp": ["secure computing"]}}
+stderr: usage: 3441 in, 4263 out
+--- haiku call, 8s, exit 0, prompt 5290 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 3599 in, 1863 out
+--- haiku call, 10s, exit 0, prompt 5037 chars, stdout 15 chars
+{"aliases": {}}
+stderr: usage: 3456 in, 2183 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py linux-system-call --bare-only --with-search  [38s, exit 0]
+linux-system-call: {'cid': 'linux-system-call', 'applied': 0, 'proposed': 3, 'dropped': 0}
+1 categories: 0 entries got aliases, 3 proposals
+

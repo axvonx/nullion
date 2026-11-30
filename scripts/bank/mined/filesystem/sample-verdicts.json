@@ -1,102 +1,52 @@
 {
- "exFAT": {
+ "YAFFS": {
   "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "tier_ok": false,
+  "why": "Flash file system listed in Wikipedia's flash and disk category and the List of file systems. The scope examples place YAFFS at race condition, not memory leak."
  },
- "EFS": {
+ "Logic File System": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Historic Amiga disk file system in Wikipedia's disk file systems category. Obscure enough for heisenbug."
  },
- "ZFS": {
+ "Smart File System": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "AmigaOS disk file system in the disk file systems category and the List of file systems. Specialist-level, so race condition fits."
  },
- "V7FS": {
+ "Non-Volatile File System": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Flash file system in the flash file systems category and the Comparison of file systems list. Deep-internals tier fits."
  },
- "Fossil": {
-  "member": true,
+ "SFS": {
+  "member": false,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Alias for Self-certifying File System, which is a network/distributed file system and is out of scope. Tier is not decisive here."
  },
- "Lustre": {
+ "kernfs": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "BSD kernel pseudo file system that mounts a file tree, listed as Kernfs (BSD) in the List of file systems. In scope as a pseudo file system."
  },
- "tracefs": {
+ "WinFS": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Microsoft relational file system layered on NTFS, in the disk file systems category and the List of file systems. Specialist tier fits."
  },
- "dcfs": {
+ "LogFS": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Log-structured file system for flash, in both the disk and flash categories. Systems people know it, so memory leak fits."
  },
- "Btrfs": {
+ "AtheOS File System": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Named file system of the AtheOS OS, listed in the List of file systems. Deep-internals tier fits."
  },
- "ctfs": {
+ "CHFS": {
   "member": true,
   "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "MFS": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "ext2": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "QNX4": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "unionfs": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "NILFS2": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "OCFS2": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "nullfs": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "tarfs": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "eCryptfs": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
- },
- "UBIFS": {
-  "member": true,
-  "tier_ok": true,
-  "why": "real, fits category, tier plausible"
+  "why": "Flash file system in the flash file systems category and the Comparison of file systems list. Deep-internals tier fits."
  }
 }
