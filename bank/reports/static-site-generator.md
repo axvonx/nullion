@@ -392,3 +392,16 @@ In the bank file but not scored: none
 ## Precision sample
 
 12/20 sampled answers are members (60%); 12/20 also have an acceptable tier. Not members: iron-beard (could not verify), Trio (could not verify), Kotsu (could not verify), Slick (could not verify), mini-site-generator (could not verify), Jungle (could not verify), Sitefi (could not verify), Curvenote (could not verify).
+
+## Re-source report
+
+2026-12-01 02:47 UTC, scripts/bank/resource.py (pipeline v1, 84fcc11b+dirty). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 368 -> 368 (0 added). Scope: drafted (anchored; the owner may veto).
+- Head recall (probe of 52): 48 -> 48 playable. Still missed (no source names them; add by hand if they belong): Hyde, Jupyter Book, Stasis, Scribble.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 4,975 tokens in, 15,285 out; 86 s wall (scope 19s, memory 63s, sources 3s).
+
+### Added, by tier
+

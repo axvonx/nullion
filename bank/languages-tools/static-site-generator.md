@@ -1,5 +1,5 @@
 # Name a static site generator
-id: static-site-generator · domain: languages-tools · status: draft
+id: static-site-generator · domain: languages-tools · status: approved
 > Any named tool that builds a website of static HTML files from source content and templates.
 
 ## Off-by-one
@@ -7,19 +7,19 @@ id: static-site-generator · domain: languages-tools · status: draft
 
 ## Null pointer exception
 - GitBook (auto)
-- Hexo (auto)
-- Pelican (auto)
+- Hexo | hexo.io | Hexo SSG (auto)
+- Pelican | Pelican Python | Pelican SSG (auto)
 - VitePress (auto)
 - VuePress (auto)
-- Astro (auto)
-- Docusaurus (auto)
+- Astro | AstroJS | Astro.build (auto)
+- Docusaurus | docusaurus.io (auto)
 - Gatsby | GatsbyJS (auto)
-- Hugo | gohugo (auto)
-- Jekyll (auto)
-- MkDocs (auto)
+- Hugo | gohugo | Hugo SSG (auto)
+- Jekyll | jekyllrb | Jekyll SSG (auto)
+- MkDocs | mkdocs.org | MkDocs Python (auto)
 - Nuxt | nuxtjs (auto)
-- Sphinx (auto)
-- Eleventy | 11ty (auto)
+- Sphinx | Sphinx-doc | Sphinx HTML builder (auto)
+- Eleventy | 11ty | Eleventy 11ty (auto)
 
 ## Memory leak
 - blogdown | blogdown-r (auto)
@@ -34,10 +34,10 @@ id: static-site-generator · domain: languages-tools · status: draft
 - Lego (auto)
 - Tags (auto)
 - Lektor (auto)
-- Metalsmith (auto)
+- Metalsmith | metalsmith.io | Metalsmith JS (auto)
 - Nanoc (auto)
 - Statamic (auto)
-- Zola (auto)
+- Zola | zola-ssg (auto)
 - Analog | AnalogJS (auto)
 - Blackhole (auto)
 - Docsify (auto)
@@ -58,7 +58,7 @@ id: static-site-generator · domain: languages-tools · status: draft
 - Log4brains (auto)
 - Primo (auto)
 - Routify (auto)
-- Nikola (auto)
+- Nikola | Nikola Python | Nikola SSG (auto)
 
 ## Heisenbug
 - 20ful (auto)
@@ -358,7 +358,7 @@ id: static-site-generator · domain: languages-tools · status: draft
 - Brunch (auto)
 - Sapper (auto)
 - Slate (auto)
-- Middleman (auto)
+- Middleman | middleman gem | Middleman Ruby (auto)
 - Quarto (auto)
 - Silex (auto)
 - Ace (auto)
@@ -386,3 +386,5 @@ id: static-site-generator · domain: languages-tools · status: draft
 - Remix (suggested: npe)
 - TanStack Start (suggested: leak)
 - Umi | umijs (suggested: leak)
+- Hyde (suggested: race)
+- Jupyter Book (suggested: race)

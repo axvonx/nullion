@@ -8,5 +8,19 @@
  ],
  "context": [
   "static site"
- ]
+ ],
+ "covers": {
+  "file-based generators": [
+   "jamstack/jamstack.org/src/site/generators"
+  ],
+  "JavaScript and framework generators": [
+   "jamstack/jamstack.org/src/site/generators"
+  ],
+  "documentation site generators": [
+   "jamstack/jamstack.org/src/site/generators"
+  ],
+  "language-based publishing systems": [
+   "jamstack/jamstack.org/src/site/generators"
+  ]
+ }
 }

@@ -1,0 +1,455 @@
+{
+ "subkinds": [
+  {
+   "name": "file-based generators",
+   "answers": [
+    {
+     "name": "Jekyll",
+     "aliases": [
+      "jekyllrb",
+      "Jekyll SSG"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Hugo",
+     "aliases": [
+      "gohugo",
+      "Hugo SSG"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pelican",
+     "aliases": [
+      "Pelican Python",
+      "Pelican SSG"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Hexo",
+     "aliases": [
+      "hexo.io",
+      "Hexo SSG"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Zola",
+     "aliases": [
+      "zola-ssg",
+      "Zola SSG"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nikola",
+     "aliases": [
+      "Nikola Python",
+      "Nikola SSG"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Middleman",
+     "aliases": [
+      "middleman gem",
+      "Middleman Ruby"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nanoc",
+     "aliases": [
+      "Nanoc Ruby"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cactus",
+     "aliases": [
+      "Cactus Python"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hyde",
+     "aliases": [
+      "Hyde Python"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Publii",
+     "aliases": [
+      "Publii app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blogofile",
+     "aliases": [
+      "Blogofile Python"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Poole",
+     "aliases": [
+      "Poole Python"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ruhoh",
+     "aliases": [
+      "ruhoh Ruby"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cobalt",
+     "aliases": [
+      "cobalt.rs",
+      "Cobalt Rust"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Statik",
+     "aliases": [
+      "Statik Python"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sculpin",
+     "aliases": [
+      "Sculpin PHP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bridgetown",
+     "aliases": [
+      "Bridgetown Ruby"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Static site generators",
+     "why": "enumerates generators"
+    },
+    {
+     "kind": "github",
+     "ref": "jamstack/jamstack.org",
+     "path": "src/site/generators",
+     "why": "curated generator listing"
+    }
+   ]
+  },
+  {
+   "name": "JavaScript and framework generators",
+   "answers": [
+    {
+     "name": "Eleventy",
+     "aliases": [
+      "11ty",
+      "Eleventy 11ty"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Gatsby",
+     "aliases": [
+      "GatsbyJS",
+      "Gatsby.js"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Docusaurus",
+     "aliases": [
+      "docusaurus.io",
+      "Docusaurus.io"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Astro",
+     "aliases": [
+      "AstroJS",
+      "Astro.build"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VuePress",
+     "aliases": [
+      "Vue Press"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Metalsmith",
+     "aliases": [
+      "metalsmith.io",
+      "Metalsmith JS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gridsome",
+     "aliases": [
+      "Gridsome Vue"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Scully",
+     "aliases": [
+      "Scully Angular"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VitePress",
+     "aliases": [
+      "Vite Press"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Phenomic",
+     "aliases": [
+      "Phenomic React"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sapper",
+     "aliases": [
+      "Sapper Svelte"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Assemble",
+     "aliases": [
+      "assemble.io",
+      "Assemble JS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Roots",
+     "aliases": [
+      "Roots Node"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Harp",
+     "aliases": [
+      "Harp.js"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wintersmith",
+     "aliases": [
+      "Wintersmith Node"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lume",
+     "aliases": [
+      "lume.land",
+      "Lume Deno"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "jamstack/jamstack.org",
+     "path": "src/site/generators",
+     "why": "curated generator listing"
+    },
+    {
+     "kind": "url",
+     "ref": "https://jamstack.org/generators/",
+     "why": "Jamstack generator directory"
+    }
+   ]
+  },
+  {
+   "name": "documentation site generators",
+   "answers": [
+    {
+     "name": "MkDocs",
+     "aliases": [
+      "mkdocs.org",
+      "MkDocs Python"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sphinx",
+     "aliases": [
+      "Sphinx-doc",
+      "Sphinx HTML builder"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Antora",
+     "aliases": [
+      "antora.org",
+      "Antora docs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mdBook",
+     "aliases": [
+      "mdbook",
+      "mdBook Rust"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jupyter Book",
+     "aliases": [
+      "jupyter-book"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Slate",
+     "aliases": [
+      "slate API docs",
+      "Slate Ruby"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DocPad",
+     "aliases": [
+      "DocPad Node"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GitBook",
+     "aliases": [
+      "gitbook-cli",
+      "GitBook toolchain"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Documentation generators",
+     "why": "documentation tool category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Static site generators",
+     "why": "generators category"
+    }
+   ]
+  },
+  {
+   "name": "language-based publishing systems",
+   "answers": [
+    {
+     "name": "Hakyll",
+     "aliases": [
+      "Hakyll Haskell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lektor",
+     "aliases": [
+      "Lektor Python"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Octopress",
+     "aliases": [
+      "Octopress Ruby"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pollen",
+     "aliases": [
+      "Pollen Racket"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frog",
+     "aliases": [
+      "Frog Haskell"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stasis",
+     "aliases": [
+      "Stasis Clojure"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scribble",
+     "aliases": [
+      "Scribble Racket"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Serum",
+     "aliases": [
+      "Serum Elixir"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jigsaw",
+     "aliases": [
+      "Jigsaw PHP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Franklin",
+     "aliases": [
+      "Franklin.jl",
+      "Franklin Julia"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Static site generators",
+     "why": "generators category"
+    }
+   ]
+  }
+ ]
+}

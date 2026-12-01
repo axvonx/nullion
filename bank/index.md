@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-224 categories: 19 draft, 201 approved, 4 retired.
+224 categories: 18 draft, 202 approved, 4 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -176,7 +176,7 @@
 | software-metric | Name a software metric | languages-tools | approved | 75 | 73 | 0 |
 | state-management-library | Name a state management library | languages-tools | approved | 61 | 59 | 1 |
 | static-analysis-tool | Name a static analysis tool | languages-tools | approved | 112 | 111 | 1 |
-| static-site-generator | Name a static site generator | languages-tools | draft | 368 | 367 | 3 |
+| static-site-generator | Name a static site generator | languages-tools | approved | 368 | 367 | 5 |
 | template-engine | Name a template engine | languages-tools | approved | 68 | 67 | 1 |
 | terminal-emulator | Name a terminal emulator | languages-tools | approved | 77 | 75 | 0 |
 | test-framework | Name a test framework | languages-tools | approved | 79 | 77 | 0 |

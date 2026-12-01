@@ -1,0 +1,121 @@
+[
+ {
+  "name": "Jekyll",
+  "aliases": [
+   "jekyllrb",
+   "Jekyll SSG"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Hugo",
+  "aliases": [
+   "gohugo",
+   "Hugo SSG"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pelican",
+  "aliases": [
+   "Pelican Python",
+   "Pelican SSG"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Hexo",
+  "aliases": [
+   "hexo.io",
+   "Hexo SSG"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zola",
+  "aliases": [
+   "zola-ssg",
+   "Zola SSG"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nikola",
+  "aliases": [
+   "Nikola Python",
+   "Nikola SSG"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Middleman",
+  "aliases": [
+   "middleman gem",
+   "Middleman Ruby"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Eleventy",
+  "aliases": [
+   "11ty",
+   "Eleventy 11ty"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gatsby",
+  "aliases": [
+   "GatsbyJS",
+   "Gatsby.js"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Docusaurus",
+  "aliases": [
+   "docusaurus.io",
+   "Docusaurus.io"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Astro",
+  "aliases": [
+   "AstroJS",
+   "Astro.build"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VuePress",
+  "aliases": [
+   "Vue Press"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Metalsmith",
+  "aliases": [
+   "metalsmith.io",
+   "Metalsmith JS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MkDocs",
+  "aliases": [
+   "mkdocs.org",
+   "MkDocs Python"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sphinx",
+  "aliases": [
+   "Sphinx-doc",
+   "Sphinx HTML builder"
+  ],
+  "tier": "npe"
+ }
+]
