@@ -7,6 +7,7 @@ id: ci-service · domain: languages-tools · status: draft
 - Jenkins | Jenkins CI | Jenkins server (auto)
 
 ## Works on my machine
+- Tinderbox
 
 ## Null pointer exception
 - Travis CI | Travis (auto)
@@ -61,7 +62,6 @@ id: ci-service · domain: languages-tools · status: draft
 - Buddy (auto)
 - Pulse (auto)
 - Apache Gump (auto)
-- Tinderbox (auto)
 - Bitten (auto)
 - Brigade (auto)
 - Nevercode (auto)

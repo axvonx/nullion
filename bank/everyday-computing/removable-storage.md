@@ -12,6 +12,9 @@ id: removable-storage · domain: everyday-computing · status: draft
 - 3.5-inch floppy disk | 3.5in floppy (auto)
 - DVD-ROM (auto)
 
+## Works on my machine
+- Flexplay
+
 ## Null pointer exception
 - DVD+RW (auto)
 - DVD-R (auto)
@@ -62,7 +65,6 @@ id: removable-storage · domain: everyday-computing · status: draft
 - DiscoVision (auto)
 - Hi-MD (auto)
 - DualDisc (auto)
-- Flexplay (auto)
 - DataPlay (auto)
 - Professional Disc (auto)
 - Sony HiFD (auto)

@@ -6,6 +6,9 @@ id: benchmarking-tool · domain: languages-tools · status: draft
 - JMeter | Apache JMeter (auto)
 - Geekbench | Geekbench 6 (auto)
 
+## Works on my machine
+- poop
+
 ## Null pointer exception
 - hey | hey load generator (auto)
 - iperf3 (auto)
@@ -187,7 +190,6 @@ id: benchmarking-tool · domain: languages-tools · status: draft
 - BenchBase | OLTPBench (auto)
 - Renaissance (auto)
 - Rodinia (auto)
-- poop (auto)
 
 ## Bit Flip
 - Fhourstones

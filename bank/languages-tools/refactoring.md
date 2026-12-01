@@ -12,9 +12,6 @@ id: refactoring · domain: languages-tools · status: draft
 - Rename Field (auto)
 - Replace Magic Literal | Replace Magic Number with Symbolic Constant | magic number | extract constant | replace magic number (auto)
 
-## Works on my machine
-- Strangler Fig | strangler fig pattern | strangler pattern
-
 ## Null pointer exception
 - Move Method | Move Function | move fn (auto)
 - Extract Class | extract object | split class (auto)
@@ -53,6 +50,7 @@ id: refactoring · domain: languages-tools · status: draft
 - Decompose Conditional | extract conditional | decompose condition (auto)
 - Split Loop (auto)
 - Parameterize Function | Parameterize Method (auto)
+- Strangler Fig | strangler fig pattern | strangler pattern (auto)
 
 ## Heisenbug
 - Replace Loop with Pipeline (auto)

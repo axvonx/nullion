@@ -12,6 +12,9 @@ id: social-network · domain: everyday-computing · status: draft
 - Pinterest | Pinterest.com (auto)
 - Threads | Threads (social network) | Threads.net | Threads app (auto)
 
+## Works on my machine
+- The WELL | Whole Earth 'Lectronic Link
+
 ## Null pointer exception
 - Badoo (auto)
 - BeReal (auto)
@@ -169,7 +172,6 @@ id: social-network · domain: everyday-computing · status: draft
 - MiGente (auto)
 - Identi.ca (auto)
 - Kaixin001 | Kaixin (auto)
-- The WELL | Whole Earth 'Lectronic Link (auto)
 - theglobe.com (auto)
 - Netlog (auto)
 - Renren | Renren.com | Xiaonei (auto)

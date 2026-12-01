@@ -7,6 +7,7 @@ id: intel-microarchitecture · domain: hardware-security-history · status: draf
 - Skylake | SKL (auto)
 
 ## Works on my machine
+- Cannon Lake | CNL
 
 ## Null pointer exception
 - Alder Lake | ADL (auto)
@@ -60,7 +61,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: draf
 - Goldmont (auto)
 - Silvermont | SLM (auto)
 - Tremont (auto)
-- Cannon Lake | CNL (auto)
 - Coppermine (auto)
 - Dothan (auto)
 - Cooper Lake (auto)

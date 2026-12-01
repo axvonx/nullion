@@ -1,16 +1,16 @@
 # Scoring: git-hosting-service (Name a git hosting service)
 
-57 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+56 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (4%) | 2 | 0 |
-| npe | 7 (12%) | 8 | 0 |
-| leak | 22 (39%) | 21 | 0 |
+| npe | 7 (12%) | 7 | 0 |
+| leak | 22 (39%) | 22 | 0 |
 | race | 4 (7%) | 4 | 0 |
-| heisenbug | 22 (39%) | 22 | 0 |
+| heisenbug | 21 (38%) | 21 | 0 |
 
-Same tier as today: 56/57 (98%).
+Same tier as today: 56/56 (100%).
 
 ## Off-by-one (2)
 
@@ -28,8 +28,8 @@ Azure DevOps Server 1.8 [1721c 22306q 0f 0s], AWS CodeCommit 1.8 [0c 580q 0f 0s]
 
 Codeberg 1.7 [3237c 0q 0f 0s], GitBucket 1.1 [0c 29q 2f 0s], ProjectLocker 0.5 [0c 12q 0f 0s], Kallithea 0.5 [97c 21q 2f 0s]
 
-## Heisenbug (22)
+## Heisenbug (21)
 
-Gitee 1.7 [757c 0q 0f 0s], Coding.net 1.3 [0c 0q 0f 0s], Beanstalk 1.3 [0c 0q 0f 0s], Savannah 1.3 [0c 0q 0f 0s], SourceHut 1.2 [0c 0q 1f 0s], Google Cloud Source Repositories 1.2 [0c 0q 0f 0s], JetBrains Space 1.2 [0c 8q 1f 0s], Pagure 0.9 [0c 0q 5f 0s], repo.or.cz 0.9 [0c 0q 0f 0s], GitHub AE 0.8 [0c 0q 0f 0s], CollabNet TeamForge 0.8 [178c 9q 0f 0s], Perforce Helix TeamHub 0.8 [0c 0q 0f 0s], Girocco 0.8 [0c 0q 0f 0s], Phorge 0.8 [0c 1q 0f 0s], OneDev 0.7 [0c 0q 2f 0s], Radicle 0.7 [0c 0q 6f 0s], Alioth 0.7 [0c 0q 2f 0s], Perforce Git Fusion 0.6 [0c 0q 0f 0s], FusionForge 0.5 [0c 0q 2f 0s], Apache Allura 0.4 [285c 0q 0f 0s], Soft Serve 0.4 [0c 0q 7f 0s], Kiln 0.4 [0c 0q 6f 0s]
+Gitee 1.7 [757c 0q 0f 0s], Coding.net 1.3 [0c 0q 0f 0s], Beanstalk 1.3 [0c 0q 0f 0s], Savannah 1.3 [0c 0q 0f 0s], SourceHut 1.2 [0c 0q 1f 0s], Google Cloud Source Repositories 1.2 [0c 0q 0f 0s], JetBrains Space 1.2 [0c 8q 1f 0s], Pagure 0.9 [0c 0q 5f 0s], GitHub AE 0.8 [0c 0q 0f 0s], CollabNet TeamForge 0.8 [178c 9q 0f 0s], Perforce Helix TeamHub 0.8 [0c 0q 0f 0s], Girocco 0.8 [0c 0q 0f 0s], Phorge 0.8 [0c 1q 0f 0s], OneDev 0.7 [0c 0q 2f 0s], Radicle 0.7 [0c 0q 6f 0s], Alioth 0.7 [0c 0q 2f 0s], Perforce Git Fusion 0.6 [0c 0q 0f 0s], FusionForge 0.5 [0c 0q 2f 0s], Apache Allura 0.4 [285c 0q 0f 0s], Soft Serve 0.4 [0c 0q 7f 0s], Kiln 0.4 [0c 0q 6f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

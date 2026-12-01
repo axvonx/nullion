@@ -5,6 +5,9 @@ id: linux-kernel-config-option · domain: os-systems · status: draft
 ## Off-by-one
 - swap | swap space | swap partition (auto)
 
+## Works on my machine
+- Magic SysRq key | SysRq
+
 ## Null pointer exception
 - zswap | compressed swap cache | compressed swap (auto)
 - ext2 | second extended filesystem | ext2fs (auto)
@@ -51,7 +54,6 @@ id: linux-kernel-config-option · domain: os-systems · status: draft
 - Inotify (auto)
 - PREEMPT RT | real-time kernel | RT kernel (auto)
 - Seccomp | secure computing | seccomp-bpf (auto)
-- Magic SysRq key | SysRq (auto)
 - Ftrace (auto)
 - Direct Rendering Manager | DRM (auto)
 - Device mapper (auto)

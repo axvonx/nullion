@@ -1,16 +1,16 @@
 # Scoring: static-site-generator (Name a static site generator)
 
-367 answers (Bit Flip and Works on my machine left out); 23 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+366 answers (Bit Flip and Works on my machine left out); 23 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (0%) | 1 | 0 |
 | npe | 14 (4%) | 14 | 0 |
-| leak | 22 (6%) | 22 | 0 |
+| leak | 21 (6%) | 21 | 0 |
 | race | 13 (4%) | 13 | 0 |
-| heisenbug | 317 (86%) | 317 | 0 |
+| heisenbug | 317 (87%) | 317 | 0 |
 
-Same tier as today: 367/367 (100%).
+Same tier as today: 366/366 (100%).
 
 ## Off-by-one (1)
 
@@ -20,9 +20,9 @@ Next.js 6.0* [0c 40766q 1f 0s]
 
 Jekyll 4.1 [0c 6342q 0f 0s], Hugo 3.6 [0c 1327q 0f 0s], Gatsby 3.6 [0c 5966q 0f 0s], MkDocs 3.0 [0c 295q 8f 22579s], Astro 2.8 [0c 1q 2f 0s], Docusaurus 2.6 [0c 520q 0f 0s], Eleventy 2.5 [0c 272q 2f 20064s], Sphinx 2.4 [0c 0q 0f 0s], VuePress 2.4 [0c 245q 0f 0s], Hexo 2.3 [0c 281q 1f 41782s], Pelican 2.3 [0c 0q 0f 0s], VitePress 2.3 [0c 33q 0f 0s], Nuxt 2.2 [0c 12684q 0f 0s], GitBook 2.1 [0c 179q 0f 0s]
 
-## Memory leak (22)
+## Memory leak (21)
 
-Zola 1.9 [0c 15q 26f 17625s], Docsify 1.8 [0c 41q 0f 0s], Statamic 1.8 [0c 59q 0f 0s], Octopress 1.7 [0c 351q 0f 0s], Gridsome 1.7 [0c 184q 0f 0s], blogdown 1.6 [0c 526q 0f 0s], SvelteKit 1.6 [0c 2738q 0f 0s], R Markdown 1.3 [0c 10740q 12f 89s], DocFX 1.3 [0c 133q 6f 4452s], Publii 1.3 [0c 0q 5f 7408s], Nanoc 1.3 [0c 97q 3f 2157s], bookdown 1.3 [0c 1038q 0f 0s], DocPad 1.2 [0c 254q 0f 0s], Hakyll 1.2 [0c 80q 0f 0s], Lektor 1.1 [0c 58q 0f 0s], Metalsmith 1.0 [0c 59q 0f 0s], Jigsaw 0.9 [0c 519q 0f 0s], Analog 0.9 [0c 36q 15f 0s], React Static 0.9 [0c 38q 1f 10338s], Tags 0.6 [0c 11836q 3f 0s], Lego 0.4 [0c 245q 17f 0s], Blackhole 0.3 [0c 33q 2f 0s]
+Zola 1.9 [0c 15q 26f 17625s], Docsify 1.8 [0c 41q 0f 0s], Statamic 1.8 [0c 59q 0f 0s], Octopress 1.7 [0c 351q 0f 0s], Gridsome 1.7 [0c 184q 0f 0s], blogdown 1.6 [0c 526q 0f 0s], SvelteKit 1.6 [0c 2738q 0f 0s], R Markdown 1.3 [0c 10740q 12f 89s], DocFX 1.3 [0c 133q 6f 4452s], Publii 1.3 [0c 0q 5f 7408s], Nanoc 1.3 [0c 97q 3f 2157s], bookdown 1.3 [0c 1038q 0f 0s], DocPad 1.2 [0c 254q 0f 0s], Lektor 1.1 [0c 58q 0f 0s], Metalsmith 1.0 [0c 59q 0f 0s], Jigsaw 0.9 [0c 519q 0f 0s], Analog 0.9 [0c 36q 15f 0s], React Static 0.9 [0c 38q 1f 10338s], Tags 0.6 [0c 11836q 3f 0s], Lego 0.4 [0c 245q 17f 0s], Blackhole 0.3 [0c 33q 2f 0s]
 
 ## Race condition (13)
 

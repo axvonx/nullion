@@ -46,11 +46,11 @@ id: unix-shell · domain: os-systems · status: draft
 - ysh | Oil shell YSH | Yorick shell (auto)
 - hush | BusyBox hush | hush shell (auto)
 - es | es shell | extensible shell (auto)
-- scsh | Scheme shell (auto)
 - pdksh | Public domain Korn shell | public domain ksh (auto)
 - posh | Policy-compliant Ordinary SHell | Debian Policy shell (auto)
 - Oils | osh | Oil shell | oil | Oils for Unix (auto)
 - loksh (auto)
+- scsh | Scheme shell (auto)
 
 ## Bit Flip
 - schemesh

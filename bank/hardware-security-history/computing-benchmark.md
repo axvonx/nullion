@@ -6,6 +6,9 @@ id: computing-benchmark · domain: hardware-security-history · status: draft
 - Geekbench | Geekbench 6 (auto)
 - 3DMark | 3DMark Time Spy (auto)
 
+## Works on my machine
+- Dhrystone | Dhrystone benchmark | Dhrystone MIPS
+
 ## Null pointer exception
 - LINPACK | LINPACK benchmarks | linpack benchmark (auto)
 - STREAM | STREAM benchmark | McCalpin STREAM (auto)
@@ -55,7 +58,6 @@ id: computing-benchmark · domain: hardware-security-history · status: draft
 - Unigine Superposition | Superposition Benchmark (auto)
 - HD Tach (auto)
 - Whetstone | Whetstone benchmark | Curnow Whetstone (auto)
-- Dhrystone | Dhrystone benchmark | Dhrystone MIPS (auto)
 
 ## Memory leak
 - YCSB | Yahoo Cloud Serving Benchmark | ycsb benchmark (auto)

@@ -1,24 +1,24 @@
 # Scoring: x86-cpu-feature-flag (Name an x86 CPU feature flag)
 
-73 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+74 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (1%) | 1 | 0 |
-| npe | 33 (45%) | 33 | 0 |
+| npe | 34 (46%) | 34 | 0 |
 | leak | 3 (4%) | 3 | 0 |
 | race | 3 (4%) | 3 | 0 |
 | heisenbug | 33 (45%) | 33 | 0 |
 
-Same tier as today: 73/73 (100%).
+Same tier as today: 74/74 (100%).
 
 ## Off-by-one (1)
 
 Hyper-threading 6.0* [2713c 1037q 0f 0s]
 
-## Null pointer exception (33)
+## Null pointer exception (34)
 
-SSE 4.0 [2225c 2351q 0f 0s], SSE2 3.9 [1559c 278q 0f 0s], AVX 3.9 [0c 1308q 0f 0s], NX bit 3.7 [1184c 0q 0f 0s], SSE4 3.6 [0c 55q 0f 0s], MMX 3.6 [0c 111q 0f 0s], AES-NI 3.5 [1526c 36q 0f 0s], SSE3 3.5 [687c 28q 0f 0s], AVX2 3.4 [0c 714q 0f 0s], SSE4.1 3.3 [0c 0q 0f 0s], SSE4.2 3.1 [0c 0q 0f 0s], VMX 3.1 [0c 159q 0f 0s], PAE 2.9 [1193c 74q 0f 0s], SVM 2.9 [0c 4553q 0f 0s], POPCNT 2.9 [0c 12q 0f 0s], AVX-512 2.8 [0c 371q 0f 0s], SSSE3 2.8 [574c 0q 0f 0s], FMA 2.8 [1241c 85q 0f 0s], AVX512F 2.5 [0c 0q 0f 0s], RDRAND 2.4 [0c 40q 2f 0s], constant_tsc 2.4 [0c 0q 0f 0s], x87 2.3 [5640c 264q 0f 0s], SGX 2.3 [1403c 181q 0f 0s], RDSEED 2.2 [0c 0q 0f 0s], F16C 2.2 [409c 0q 0f 0s], BMI2 2.2 [0c 0q 0f 0s], BMI1 2.1 [0c 0q 0f 0s], BMI 2.1 [0c 39q 0f 0s], PSE 2.1 [0c 0q 0f 0s], TSX 2.1 [0c 726q 0f 0s], Extended MMX 2.0 [0c 0q 0f 0s], invariant TSC 2.0 [0c 0q 0f 0s], x2APIC 2.0 [881c 0q 0f 0s]
+SSE 4.0 [2225c 2351q 0f 0s], SSE2 3.9 [1559c 278q 0f 0s], AVX 3.9 [0c 1308q 0f 0s], NX bit 3.7 [1184c 0q 0f 0s], SSE4 3.6 [0c 55q 0f 0s], MMX 3.6 [0c 111q 0f 0s], AES-NI 3.5 [1526c 36q 0f 0s], SSE3 3.5 [687c 28q 0f 0s], AVX2 3.4 [0c 714q 0f 0s], SSE4.1 3.3 [0c 0q 0f 0s], SSE4.2 3.1 [0c 0q 0f 0s], VMX 3.1 [0c 159q 0f 0s], PAE 2.9 [1193c 74q 0f 0s], SVM 2.9 [0c 4553q 0f 0s], POPCNT 2.9 [0c 12q 0f 0s], AVX-512 2.8 [0c 371q 0f 0s], SSSE3 2.8 [574c 0q 0f 0s], FMA 2.8 [1241c 85q 0f 0s], AVX512F 2.5 [0c 0q 0f 0s], RDRAND 2.4 [0c 40q 2f 0s], constant_tsc 2.4 [0c 0q 0f 0s], x87 2.3 [5640c 264q 0f 0s], SGX 2.3 [1403c 181q 0f 0s], RDSEED 2.2 [0c 0q 0f 0s], F16C 2.2 [409c 0q 0f 0s], BMI2 2.2 [0c 0q 0f 0s], BMI1 2.1 [0c 0q 0f 0s], BMI 2.1 [0c 39q 0f 0s], PSE 2.1 [0c 0q 0f 0s], 3DNow! 2.1 [1047c 0q 0f 0s], TSX 2.1 [0c 726q 0f 0s], Extended MMX 2.0 [0c 0q 0f 0s], invariant TSC 2.0 [0c 0q 0f 0s], x2APIC 2.0 [881c 0q 0f 0s]
 
 ## Memory leak (3)
 

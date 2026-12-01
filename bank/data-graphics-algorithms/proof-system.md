@@ -30,7 +30,6 @@ id: proof-system · domain: data-graphics-algorithms · status: draft
 - Lambda-mu calculus | λμ-calculus (auto)
 - Hypersequent (auto)
 - Model elimination (auto)
-- Automath (auto)
 - Ligero (auto)
 - Aurora (auto)
 - Sonic (auto)
@@ -93,6 +92,7 @@ id: proof-system · domain: data-graphics-algorithms · status: draft
 - Rely-guarantee logic (auto)
 - Extended Frege system (auto)
 - Separation logic | Reynolds separation logic | Concurrent separation logic (auto)
+- Automath (auto)
 
 ## Bit Flip
 - Cirquent calculus

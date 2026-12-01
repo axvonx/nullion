@@ -7,6 +7,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: draft
 - Metropolis-Hastings | Metropolis–Hastings algorithm | MH | MH sampler (auto)
 
 ## Works on my machine
+- Coupling from the past | CFTP
 
 ## Null pointer exception
 - Gibbs sampling | Gibbs sampler | Gibbs (auto)
@@ -75,7 +76,6 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: draft
 - Robust adaptive Metropolis (auto)
 - reversible-jump MCMC | RJMCMC | reversible-jump Markov chain Monte Carlo (auto)
 - Wang-Landau algorithm | Wang and Landau algorithm | Wang-Landau (auto)
-- Coupling from the past | CFTP (auto)
 
 ## Bit Flip
 - preconditioned Crank–Nicolson algorithm | pCN

@@ -5,8 +5,6 @@ id: javascript-engine · domain: languages-tools · status: draft
 ## Off-by-one
 - V8 | V8 JavaScript engine | Google V8 | v8 engine (auto)
 
-## Works on my machine
-
 ## Null pointer exception
 - SpiderMonkey | Mozilla SpiderMonkey (auto)
 - JavaScriptCore | JSCore | JSC | WebKit JavaScriptCore (auto)
@@ -47,7 +45,6 @@ id: javascript-engine · domain: languages-tools · status: draft
 - Engine262 (auto)
 - Kiesel (auto)
 - LibJS (auto)
-- Narcissus (auto)
 - JS-Interpreter (auto)
 - Hermes (auto)
 - KJS (auto)
@@ -56,6 +53,7 @@ id: javascript-engine · domain: languages-tools · status: draft
 - XS | Moddable XS (auto)
 - Otto (auto)
 - JScript9 (auto)
+- Narcissus (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine

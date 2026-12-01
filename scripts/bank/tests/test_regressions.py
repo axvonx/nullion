@@ -386,6 +386,17 @@ class RepickWomm(unittest.TestCase):
             self.assertEqual(RW.apply(sb.bank, []), ["Plain"])  # dropped again: back to NPE as (auto)
             self.assertIn("## Null pointer exception\n- Plain (auto)", sb.bank.read_text())
 
+    def test_no_edit_keeps_the_named_ids(self):  # --no-edit took the --approved-over branch: 65 ids became 10 others
+        RW = load("repick_womm3", "scripts/bank/repick-womm.py")
+        seen = []
+        with tempfile.TemporaryDirectory() as d, \
+                mock.patch.object(RW, "run", lambda c, dry, po: seen.append((c, po)) or {"before": [], "womm": [], "dropped": []}), \
+                mock.patch.object(sys, "argv", ["repick", "alpha", "beta", "--no-edit", "--out", f"{d}/o.json", "--jobs", "2"]), \
+                mock.patch("builtins.print"):
+            self.assertEqual(RW.main(), 0)
+            self.assertEqual(sorted(seen), [("alpha", True), ("beta", True)])
+            self.assertEqual(sorted(json.loads(pathlib.Path(d, "o.json").read_text())), ["alpha", "beta"])
+
     def test_a_stale_name_is_a_reported_failure(self):  # BankEditError escaped main()'s except: no repick.json at all
         RW = load("repick_womm2", "scripts/bank/repick-womm.py")
         with Sandbox() as sb:

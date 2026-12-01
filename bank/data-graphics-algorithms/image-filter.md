@@ -7,8 +7,6 @@ id: image-filter · domain: data-graphics-algorithms · status: draft
 - Motion blur (auto)
 - Pixelate (auto)
 
-## Works on my machine
-
 ## Null pointer exception
 - Gaussian blur | Gaussian filter | Gaussian smoothing | Gaussian blurring (auto)
 - Median filter | median blur | median filtering | median smoothing (auto)
@@ -65,7 +63,6 @@ id: image-filter · domain: data-graphics-algorithms · status: draft
 - Dilation | Morphological dilation (auto)
 - Kuwahara filter | Kuwahara (auto)
 - CLAHE (auto)
-- Atkinson dithering | Atkinson (auto)
 - Top-hat transform | Top-hat (auto)
 - Morphological gradient (auto)
 - Morphological opening (auto)
@@ -77,6 +74,7 @@ id: image-filter · domain: data-graphics-algorithms · status: draft
 - Burkes dithering | Burkes (auto)
 - Guided filter (auto)
 - Bilateral filter (auto)
+- Atkinson dithering | Atkinson (auto)
 
 ## Bit Flip
 - StackBlur

@@ -6,6 +6,9 @@ id: git-hosting-service · domain: languages-tools · status: draft
 - GitHub | github.com (auto)
 - GitLab | GitLab Inc. | gitlab.com (auto)
 
+## Works on my machine
+- repo.or.cz
+
 ## Null pointer exception
 - Gitea | gitea.io (auto)
 - Gogs (auto)
@@ -51,7 +54,6 @@ id: git-hosting-service · domain: languages-tools · status: draft
 - Savannah | savannah.gnu.org (auto)
 - Radicle (auto)
 - Kiln | Fog Creek Kiln (auto)
-- repo.or.cz (auto)
 - Soft Serve (auto)
 - Girocco (auto)
 - Perforce Helix TeamHub | TeamHub | Helix TeamHub (auto)

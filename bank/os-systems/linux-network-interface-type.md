@@ -6,9 +6,6 @@ id: linux-network-interface-type · domain: os-systems · status: draft
 - Ethernet | eth | ether | IEEE 802.3 (auto)
 - loopback | loopback interface | local loopback (auto)
 
-## Works on my machine
-- plip
-
 ## Null pointer exception
 - bond | bonding | bonding interface | link aggregation (auto)
 - veth | veth pair | virtual ethernet (auto)
@@ -80,6 +77,7 @@ id: linux-network-interface-type · domain: os-systems · status: draft
 - Frame relay (auto)
 - netdevsim (auto)
 - amt (auto)
+- plip (auto)
 
 ## Bit Flip
 - eql

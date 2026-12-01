@@ -5,9 +5,6 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: draft
 ## Off-by-one
 - Hyper-threading | SMT | Simultaneous Multithreading | Hyper-Threading Technology (auto)
 
-## Works on my machine
-- 3DNow!
-
 ## Null pointer exception
 - AVX-512 (auto)
 - AVX | Advanced Vector Extensions (auto)
@@ -42,6 +39,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: draft
 - PSE | Page Size Extension (auto)
 - constant_tsc (auto)
 - invariant TSC (auto)
+- 3DNow! (auto)
 
 ## Memory leak
 - ADX | Intel ADX | Multi-Precision Add-Carry Instruction Extensions (auto)

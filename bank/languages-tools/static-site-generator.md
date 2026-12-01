@@ -6,6 +6,7 @@ id: static-site-generator · domain: languages-tools · status: draft
 - Next.js | next | nextjs (auto)
 
 ## Works on my machine
+- Hakyll
 
 ## Null pointer exception
 - GitBook (auto)
@@ -35,7 +36,6 @@ id: static-site-generator · domain: languages-tools · status: draft
 - SvelteKit (auto)
 - Lego (auto)
 - Tags (auto)
-- Hakyll (auto)
 - Lektor (auto)
 - Metalsmith (auto)
 - Nanoc (auto)

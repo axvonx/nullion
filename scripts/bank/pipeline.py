@@ -865,18 +865,26 @@ def stage_escalate(run: Run) -> None:
 # own picks, split into the two kinds a calibration on them showed (joke picks are what the web jokes about; insider
 # picks are not joked about at all, so no web count finds them: the rule and the sceptic below carry the judgement).
 WOMM_RULE = """Works on my machine = the answer a player types ON PURPOSE to seem smart: the move a show-off makes, which
-the category is known for. It must pass BOTH tests:
+the category is known for. It must pass ALL THREE tests:
  1. Intent. Typing it signals something; it is not just remembered. Only two kinds count:
     - joke pick: the famous oddity or in-joke the crowd loves to bring up: TempleOS (operating system), bogosort and
       sleep sort (sorting algorithm), 418 I'm a teapot (HTTP status code), Brainfuck (programming language), WTFPL
       (software license), `this` (Python module), ENOTTY "Not a typewriter" (errno);
-    - insider pick: the practitioner's word that shows you know the field from the inside, not from a textbook: Plan 9
+    - insider pick: the deep cut that shows you know the field from the inside, not from a textbook: Plan 9
       (operating system), rerere (git subcommand), RCU (lock), futex (system call), /dev/full (device node), SCUMM
       (game engine), heisenbug (bug), yes (Unix command), Lynx (web browser).
- 2. Show-offs say it; casual players do not. Common among players trying to be clever, rare among everyone else.
-    Being obscure or mid-depth fails (EOVERFLOW is not clever). Being famous or important fails (Linux, quicksort,
-    Grace Hopper): the clever pick is never the obvious one, and never merely the best one.
-NONE IS THE DEFAULT. Most categories have no answer that passes both tests: say none rather than settle. People
+ 2. A sincere answer for nobody. Picture an ordinary tech-literate player, someone who reads Hacker News or tech
+    news: would they type it sincerely, just as an answer they know? Then it fails. Popular, admired, fashionable or
+    "all the rage" answers fail however clever they feel (Nix for package manager, Rust for language, Arch for Linux
+    distribution): everyone in tech has heard of them, so typing them signals nothing. Being obscure or mid-depth
+    fails too (EOVERFLOW): nobody reaches for it, so it signals nothing either.
+ 3. Known AS the clever answer, with a reputation you can name. The field itself treats it as the in-joke,
+    shibboleth or deep cut: people bring it up to signal, or tease each other about it, and you can say where that
+    reputation comes from (TempleOS: Terry Davis and the HolyC lore; ENOTTY: the "Not a typewriter" message every
+    Unix hacker has seen; rerere: git's famous deep cut, the subcommand blog posts reveal). Being what experts like,
+    use or recommend is not enough; being an obscure fact only specialists know is not enough. No nameable
+    reputation, no pick.
+NONE IS THE DEFAULT. Most categories have no answer that passes all three: say none rather than settle. People
 categories (pioneers, founders, figures) get none: naming a person shows knowledge, not a clever move. One pick; a
 second only when two are equally iconic; never three."""
 WOMM_MAX = 2
@@ -901,10 +909,13 @@ A proposer chose these "Works on my machine" picks:
 
 {WOMM_RULE}
 
-Argue against each pick. Ask: would a casual player who knows the topic type this without trying to be clever (then
-it fails test 2)? Is it famous mainly for being clever, odd or insider (it passes), or just obscure, important or
-well known (it fails)? Is this a person (it fails, unless the person is themselves the in-joke)? Keep a pick only
-if you would bet the owner of the game agrees; in doubt, drop it.
+Argue against each pick. First state the strongest case that it is just a normal answer: who would type it sincerely
+(an ordinary tech-literate player, test 2), or why it is merely popular, admired, fashionable or obscure rather than
+known as the clever answer (test 3). If that case holds, drop it. Then name its reputation as THE clever answer: the
+story, meme, lore or famous mention that makes people bring it up to signal. If you cannot name one that many people
+in the field would recognise, drop it: an obscure fact a specialist could cite is not a reputation. A person fails unless the person is themselves the
+in-joke. Keep a pick only if you would bet the owner of the game agrees; in doubt, drop it. Each "why" gives that
+strongest case and whether it held.
 Reply with ONLY JSON: {{"verdicts": [{{"name": "<name exactly as given>", "keep": true|false, "why": "one sentence"}}, ...]}}
 with one verdict per pick."""
     want = [p["name"] for p in picks]

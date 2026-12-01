@@ -6,8 +6,6 @@ id: bug-tracker · domain: languages-tools · status: draft
 - GitHub Issues | GitHub issue tracker | GH issues (auto)
 - Jira | Atlassian Jira | Jira Software (auto)
 
-## Works on my machine
-
 ## Null pointer exception
 - Bugzilla | Mozilla Bugzilla (auto)
 - Redmine (auto)

@@ -1,24 +1,24 @@
 # Scoring: refactoring (Name a refactoring)
 
-69 answers (Bit Flip and Works on my machine left out); 18 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+70 answers (Bit Flip and Works on my machine left out); 18 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 8 (12%) | 2 | 0 |
-| npe | 37 (54%) | 11 | 0 |
-| leak | 0 (0%) | 24 | 0 |
-| race | 0 (0%) | 28 | 0 |
-| heisenbug | 24 (35%) | 4 | 0 |
+| off-by-one | 8 (11%) | 8 | 0 |
+| npe | 38 (54%) | 38 | 0 |
+| leak | 0 (0%) | 0 | 0 |
+| race | 0 (0%) | 0 | 0 |
+| heisenbug | 24 (34%) | 24 | 0 |
 
-Same tier as today: 7/69 (10%).
+Same tier as today: 70/70 (100%).
 
 ## Off-by-one (8)
 
 Rename Variable 5.9 [0c 0q 0f 0s], Remove Dead Code 5.5 [288c 0q 0f 0s], Extract Method 5.1 [0c 9q 0f 0s], Rename Method 5.1 [0c 0q 0f 0s], Extract Variable 4.9 [0c 0q 0f 0s], Rename Field 4.9 [0c 0q 0f 0s], Replace Magic Literal 4.5 [9715c 0q 0f 0s], Inline Method 4.5 [0c 183q 0f 0s]
 
-## Null pointer exception (37)
+## Null pointer exception (38)
 
-Move Method 4.2 [0c 0q 0f 0s], Inline Variable 4.2 [0c 37q 0f 0s], Replace Nested Conditional with Guard Clauses 4.2 [0c 64q 0f 0s], Extract Class 3.9 [0c 0q 0f 0s], Replace Conditional with Polymorphism 3.0* [0c 0q 0f 0s], Encapsulate Field 3.0* [0c 0q 0f 0s], Extract Superclass 3.0* [0c 0q 0f 0s], Extract Interface 3.0* [0c 0q 0f 0s], Decompose Conditional 3.0* [0c 0q 0f 0s], Replace Primitive with Object 2.9 [0c 0q 0f 0s], Collapse Hierarchy 2.8 [0c 0q 0f 0s], Remove Setting Method 2.8 [0c 0q 0f 0s], Consolidate Conditional Expression 2.7 [0c 0q 0f 0s], Introduce Parameter Object 2.7 [0c 14q 0f 0s], Encapsulate Collection 2.7 [0c 0q 0f 0s], Pull Up Field 2.6 [0c 0q 0f 0s], Replace Constructor with Factory Function 2.6 [0c 0q 0f 0s], Replace Inheritance with Delegation 2.6 [0c 0q 0f 0s], Push Down Field 2.5 [0c 0q 0f 0s], Inline Class 2.5 [0c 0q 0f 0s], Replace Control Flag with Break 2.4 [0c 0q 0f 0s], Replace Parameter with Query 2.4 [0c 0q 0f 0s], Replace Temp with Query 2.3 [0c 0q 0f 0s], Split Table 2.3 [0c 0q 0f 0s], Introduce Assertion 2.2 [0c 0q 0f 0s], Encapsulate Record 2.2 [0c 0q 0f 0s], Replace Command with Function 2.2 [0c 0q 0f 0s], Separate Query from Modifier 2.1 [0c 0q 0f 0s], Introduce Null Object 2.1 [791c 87q 0f 0s], Split Loop 2.1 [0c 0q 0f 0s], Combine Functions into Class 2.1 [0c 0q 0f 0s], Pull Up Method 2.0* [0c 0q 0f 0s], Move Field 2.0* [0c 0q 0f 0s], Replace Error Code with Exception 2.0* [0c 0q 0f 0s], Substitute Algorithm 2.0* [0c 0q 0f 0s], Remove Flag Argument 2.0* [0c 0q 0f 0s], Parameterize Function 2.0* [0c 0q 0f 0s]
+Move Method 4.2 [0c 0q 0f 0s], Inline Variable 4.2 [0c 37q 0f 0s], Replace Nested Conditional with Guard Clauses 4.2 [0c 64q 0f 0s], Extract Class 3.9 [0c 0q 0f 0s], Replace Conditional with Polymorphism 3.0* [0c 0q 0f 0s], Encapsulate Field 3.0* [0c 0q 0f 0s], Extract Superclass 3.0* [0c 0q 0f 0s], Extract Interface 3.0* [0c 0q 0f 0s], Decompose Conditional 3.0* [0c 0q 0f 0s], Replace Primitive with Object 2.9 [0c 0q 0f 0s], Collapse Hierarchy 2.8 [0c 0q 0f 0s], Remove Setting Method 2.8 [0c 0q 0f 0s], Consolidate Conditional Expression 2.7 [0c 0q 0f 0s], Introduce Parameter Object 2.7 [0c 14q 0f 0s], Encapsulate Collection 2.7 [0c 0q 0f 0s], Pull Up Field 2.6 [0c 0q 0f 0s], Replace Constructor with Factory Function 2.6 [0c 0q 0f 0s], Replace Inheritance with Delegation 2.6 [0c 0q 0f 0s], Push Down Field 2.5 [0c 0q 0f 0s], Inline Class 2.5 [0c 0q 0f 0s], Replace Control Flag with Break 2.4 [0c 0q 0f 0s], Replace Parameter with Query 2.4 [0c 0q 0f 0s], Replace Temp with Query 2.3 [0c 0q 0f 0s], Split Table 2.3 [0c 0q 0f 0s], Strangler Fig 2.3 [2996c 0q 0f 0s], Introduce Assertion 2.2 [0c 0q 0f 0s], Encapsulate Record 2.2 [0c 0q 0f 0s], Replace Command with Function 2.2 [0c 0q 0f 0s], Separate Query from Modifier 2.1 [0c 0q 0f 0s], Introduce Null Object 2.1 [791c 87q 0f 0s], Split Loop 2.1 [0c 0q 0f 0s], Combine Functions into Class 2.1 [0c 0q 0f 0s], Pull Up Method 2.0* [0c 0q 0f 0s], Move Field 2.0* [0c 0q 0f 0s], Replace Error Code with Exception 2.0* [0c 0q 0f 0s], Substitute Algorithm 2.0* [0c 0q 0f 0s], Remove Flag Argument 2.0* [0c 0q 0f 0s], Parameterize Function 2.0* [0c 0q 0f 0s]
 
 ## Memory leak (0)
 

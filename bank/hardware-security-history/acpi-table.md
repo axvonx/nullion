@@ -6,6 +6,9 @@ id: acpi-table · domain: hardware-security-history · status: draft
 - DSDT | Differentiated System Description Table (auto)
 - SSDT | Secondary System Description Table (auto)
 
+## Works on my machine
+- WPBT
+
 ## Null pointer exception
 - RSDP | rsdp table | Root System Description Pointer (auto)
 - MADT | apic description table | Multiple APIC Description Table (auto)
@@ -46,7 +49,6 @@ id: acpi-table · domain: hardware-security-history · status: draft
 - SDEV | Secure Devices Table (auto)
 - SPMI (auto)
 - CPEP | Corrected Platform Error Polling Table (auto)
-- WPBT (auto)
 - VFCT (auto)
 - WSMT | Windows SMM Security Mitigations Table (auto)
 - PDTT | Platform Debug Trigger Table (auto)

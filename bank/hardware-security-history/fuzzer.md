@@ -6,9 +6,6 @@ id: fuzzer · domain: hardware-security-history · status: draft
 - libFuzzer | llvm fuzzer | LLVM libFuzzer (auto)
 - AFL | afl-fuzz | American Fuzzy Lop (auto)
 
-## Works on my machine
-- Radamsa | radamsa fuzzer
-
 ## Null pointer exception
 - AFL++ | aflplusplus (auto)
 - syzkaller | syzkaller fuzzer (auto)
@@ -22,6 +19,7 @@ id: fuzzer · domain: hardware-security-history · status: draft
 - kAFL (auto)
 - SPIKE (auto)
 - go-fuzz (auto)
+- Radamsa | radamsa fuzzer (auto)
 
 ## Race condition
 - Nautilus (auto)

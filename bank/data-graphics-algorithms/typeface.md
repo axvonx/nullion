@@ -15,7 +15,6 @@ id: typeface · domain: data-graphics-algorithms · status: draft
 
 ## Works on my machine
 - Papyrus | Papyrus (typeface) | Papyrus MT
-- Wingdings
 
 ## Null pointer exception
 - Cascadia Code | Cascadia Mono | Cascadia Code NF | Cascadia Code PL | Cascadia Mono NF | Cascadia Mono PL | Cascadia (auto)
@@ -138,6 +137,7 @@ id: typeface · domain: data-graphics-algorithms · status: draft
 - Terminal | Terminal (typeface) (auto)
 - MS Serif | Microsoft Serif (auto)
 - Droid Fallback (auto)
+- Wingdings (auto)
 
 ## Memory leak
 - Cairo (auto)

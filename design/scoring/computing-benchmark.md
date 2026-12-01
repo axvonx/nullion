@@ -1,24 +1,24 @@
 # Scoring: computing-benchmark (Name a computing benchmark)
 
-158 answers (Bit Flip and Works on my machine left out); 12 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+157 answers (Bit Flip and Works on my machine left out); 12 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 49 (31%) | 49 | 0 |
+| npe | 48 (31%) | 48 | 0 |
 | leak | 5 (3%) | 5 | 0 |
 | race | 8 (5%) | 8 | 0 |
-| heisenbug | 94 (59%) | 94 | 0 |
+| heisenbug | 94 (60%) | 94 | 0 |
 
-Same tier as today: 158/158 (100%).
+Same tier as today: 157/157 (100%).
 
 ## Off-by-one (2)
 
 Geekbench 4.0 [796c 0q 10f 0s], 3DMark 3.5 [1064c 6q 1f 0s]
 
-## Null pointer exception (49)
+## Null pointer exception (48)
 
-AnTuTu 3.5 [2203c 0q 0f 0s], SPEC CPU 3.3 [222c 0q 0f 0s], Octane 3.2 [0c 0q 1f 192s], PassMark 3.0 [0c 5442q 2f 0s], Bonnie 3.0* [0c 0q 7f 0s], IMB 3.0* [0c 0q 3f 0s], siege 3.0* [0c 0q 21f 6215s], Cinebench 3.0 [0c 0q 3f 0s], PCMark 2.9 [139c 0q 0f 0s], CrystalDiskMark 2.9 [2530c 0q 3f 0s], LINPACK 2.9 [761c 16q 3f 0s], STREAM 2.9 [0c 0q 5f 0s], TPC-C 2.8 [116c 0q 0f 0s], Super PI 2.7 [242c 0q 1f 0s], Dhrystone 2.7 [873c 0q 4f 0s], Prime95 2.6 [1062c 15q 4f 0s], Unigine Heaven 2.5 [0c 0q 3f 0s], JetStream 2.5 [0c 0q 0f 0s], TPC-H 2.5 [0c 0q 0f 0s], Sysbench 2.5 [0c 28q 31f 6818s], iperf 2.5 [1304c 360q 40f 0s], GFXBench 2.5 [0c 0q 1f 0s], HPL 2.5 [0c 0q 0f 0s], fio 2.5 [0c 0q 0f 0s], PARSEC 2.5 [0c 0q 0f 0s], UnixBench 2.4 [0c 0q 8f 1448s], IOzone 2.4 [0c 25q 25f 0s], Unigine Superposition 2.3 [0c 0q 3f 0s], MemTest86 2.3 [0c 7q 6f 0s], Speedometer 2.3 [0c 0q 6f 0s], DiskSpd 2.3 [0c 0q 2f 0s], MLPerf 2.2 [0c 0q 0f 0s], HD Tach 2.2 [0c 0q 0f 0s], MMLU 2.2 [0c 0q 0f 0s], Whetstone 2.2 [273c 0q 3f 0s], Iometer 2.2 [0c 8q 4f 0s], wrk 2.2 [0c 0q 0f 40427s], redis-benchmark 2.2 [0c 2q 0f 0s], stress-ng 2.2 [0c 9q 30f 2832s], netperf 2.1 [0c 0q 29f 978s], GLUE 2.1 [0c 0q 0f 0s], Vdbench 2.1 [0c 0q 0f 0s], Unigine Valley 2.1 [0c 0q 3f 0s], lmbench 2.1 [0c 0q 10f 0s], mdtest 2.1 [0c 0q 3f 0s], kdiskmark 2.1 [0c 0q 17f 1742s], SPECpower 2.0 [0c 0q 0f 0s], IOR 2.0* [0c 0q 0f 0s], vegeta 1.0* [0c 17q 11f 25259s]^
+AnTuTu 3.5 [2203c 0q 0f 0s], SPEC CPU 3.3 [222c 0q 0f 0s], Octane 3.2 [0c 0q 1f 192s], PassMark 3.0 [0c 5442q 2f 0s], Bonnie 3.0* [0c 0q 7f 0s], IMB 3.0* [0c 0q 3f 0s], siege 3.0* [0c 0q 21f 6215s], Cinebench 3.0 [0c 0q 3f 0s], PCMark 2.9 [139c 0q 0f 0s], CrystalDiskMark 2.9 [2530c 0q 3f 0s], LINPACK 2.9 [761c 16q 3f 0s], STREAM 2.9 [0c 0q 5f 0s], TPC-C 2.8 [116c 0q 0f 0s], Super PI 2.7 [242c 0q 1f 0s], Prime95 2.6 [1062c 15q 4f 0s], Unigine Heaven 2.5 [0c 0q 3f 0s], JetStream 2.5 [0c 0q 0f 0s], TPC-H 2.5 [0c 0q 0f 0s], Sysbench 2.5 [0c 28q 31f 6818s], iperf 2.5 [1304c 360q 40f 0s], GFXBench 2.5 [0c 0q 1f 0s], HPL 2.5 [0c 0q 0f 0s], fio 2.5 [0c 0q 0f 0s], PARSEC 2.5 [0c 0q 0f 0s], UnixBench 2.4 [0c 0q 8f 1448s], IOzone 2.4 [0c 25q 25f 0s], Unigine Superposition 2.3 [0c 0q 3f 0s], MemTest86 2.3 [0c 7q 6f 0s], Speedometer 2.3 [0c 0q 6f 0s], DiskSpd 2.3 [0c 0q 2f 0s], MLPerf 2.2 [0c 0q 0f 0s], HD Tach 2.2 [0c 0q 0f 0s], MMLU 2.2 [0c 0q 0f 0s], Whetstone 2.2 [273c 0q 3f 0s], Iometer 2.2 [0c 8q 4f 0s], wrk 2.2 [0c 0q 0f 40427s], redis-benchmark 2.2 [0c 2q 0f 0s], stress-ng 2.2 [0c 9q 30f 2832s], netperf 2.1 [0c 0q 29f 978s], GLUE 2.1 [0c 0q 0f 0s], Vdbench 2.1 [0c 0q 0f 0s], Unigine Valley 2.1 [0c 0q 3f 0s], lmbench 2.1 [0c 0q 10f 0s], mdtest 2.1 [0c 0q 3f 0s], kdiskmark 2.1 [0c 0q 17f 1742s], SPECpower 2.0 [0c 0q 0f 0s], IOR 2.0* [0c 0q 0f 0s], vegeta 1.0* [0c 17q 11f 25259s]^
 
 ## Memory leak (5)
 

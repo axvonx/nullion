@@ -1,16 +1,16 @@
 # Scoring: intel-microarchitecture (Name an Intel microarchitecture)
 
-64 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+63 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 22 (34%) | 22 | 0 |
+| npe | 22 (35%) | 22 | 0 |
 | leak | 1 (2%) | 1 | 0 |
 | race | 2 (3%) | 2 | 0 |
-| heisenbug | 37 (58%) | 37 | 0 |
+| heisenbug | 36 (57%) | 36 | 0 |
 
-Same tier as today: 64/64 (100%).
+Same tier as today: 63/63 (100%).
 
 ## Off-by-one (2)
 
@@ -28,8 +28,8 @@ Yonah 1.6 [19459c 0q 0f 0s]
 
 P6 1.9 [2337c 0q 0f 0s], Knights Landing 1.7 [0c 10q 0f 0s]
 
-## Heisenbug (37)
+## Heisenbug (36)
 
-Cannon Lake 2.0 [0c 0q 0f 0s], Sunny Cove 1.9 [707c 0q 0f 0s], Merom 1.9 [0c 0q 0f 0s], P5 1.9 [0c 0q 0f 0s], Gracemont 1.9 [1097c 0q 0f 0s], Coppermine 1.9 [0c 0q 2f 0s], Tualatin 1.8 [0c 0q 0f 0s], Goldmont 1.7 [0c 0q 0f 0s], Silvermont 1.7 [0c 0q 0f 0s], Dothan 1.6 [0c 0q 0f 0s], Bonnell 1.5 [469c 0q 0f 0s], Willamette 1.5 [0c 0q 0f 0s], Katmai 1.3 [0c 0q 0f 0s], Goldmont Plus 1.3 [0c 0q 0f 0s], Knights Corner 1.2 [0c 0q 0f 0s], Lion Cove 1.2 [1377c 0q 0f 0s], Cooper Lake 1.2 [0c 0q 0f 0s], Panther Lake 1.2 [0c 0q 0f 0s], Banias 1.2 [0c 0q 0f 0s], Airmont 1.2 [0c 0q 0f 0s], Tremont 1.1 [986c 0q 0f 0s], Crestmont 1.1 [0c 0q 0f 0s], Deschutes 1.1 [0c 0q 0f 0s], Willow Cove 1.1 [291c 0q 0f 0s], Klamath 1.0 [0c 0q 0f 0s], Montecito 1.0 [0c 0q 0f 0s], Merced 0.9 [0c 0q 0f 0s], Knights Mill 0.8 [0c 0q 0f 0s], Nova Lake 0.8 [0c 0q 0f 0s], McKinley 0.8 [0c 0q 0f 0s], Cypress Cove 0.8 [0c 0q 0f 0s], Madison 0.7 [0c 0q 0f 0s], Tejas 0.7 [366c 0q 0f 0s], Redwood Cove 0.6 [0c 0q 0f 0s], Knights Ferry 0.6 [0c 0q 0f 0s], Skymont 0.6 [0c 0q 0f 0s], Poulson 0.0* [0c 0q 0f 0s]
+Sunny Cove 1.9 [707c 0q 0f 0s], Merom 1.9 [0c 0q 0f 0s], P5 1.9 [0c 0q 0f 0s], Gracemont 1.9 [1097c 0q 0f 0s], Coppermine 1.9 [0c 0q 2f 0s], Tualatin 1.8 [0c 0q 0f 0s], Goldmont 1.7 [0c 0q 0f 0s], Silvermont 1.7 [0c 0q 0f 0s], Dothan 1.6 [0c 0q 0f 0s], Bonnell 1.5 [469c 0q 0f 0s], Willamette 1.5 [0c 0q 0f 0s], Katmai 1.3 [0c 0q 0f 0s], Goldmont Plus 1.3 [0c 0q 0f 0s], Knights Corner 1.2 [0c 0q 0f 0s], Lion Cove 1.2 [1377c 0q 0f 0s], Cooper Lake 1.2 [0c 0q 0f 0s], Panther Lake 1.2 [0c 0q 0f 0s], Banias 1.2 [0c 0q 0f 0s], Airmont 1.2 [0c 0q 0f 0s], Tremont 1.1 [986c 0q 0f 0s], Crestmont 1.1 [0c 0q 0f 0s], Deschutes 1.1 [0c 0q 0f 0s], Willow Cove 1.1 [291c 0q 0f 0s], Klamath 1.0 [0c 0q 0f 0s], Montecito 1.0 [0c 0q 0f 0s], Merced 0.9 [0c 0q 0f 0s], Knights Mill 0.8 [0c 0q 0f 0s], Nova Lake 0.8 [0c 0q 0f 0s], McKinley 0.8 [0c 0q 0f 0s], Cypress Cove 0.8 [0c 0q 0f 0s], Madison 0.7 [0c 0q 0f 0s], Tejas 0.7 [366c 0q 0f 0s], Redwood Cove 0.6 [0c 0q 0f 0s], Knights Ferry 0.6 [0c 0q 0f 0s], Skymont 0.6 [0c 0q 0f 0s], Poulson 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

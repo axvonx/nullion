@@ -6,6 +6,9 @@ id: arm-core · domain: hardware-security-history · status: draft
 - Cortex-M4 | M4 (auto)
 - Cortex-M3 | CM3 (auto)
 
+## Works on my machine
+- ARM1
+
 ## Null pointer exception
 - Cortex-A53 | A53 (auto)
 - Cortex-A55 | A55 (auto)
@@ -58,7 +61,6 @@ id: arm-core · domain: hardware-security-history · status: draft
 - Cortex-M35P | CM35P (auto)
 - SC000 | SecurCore SC000 (auto)
 - SC300 | SecurCore SC300 (auto)
-- ARM1 (auto)
 - ARM2 (auto)
 - ARM3 (auto)
 - ARM6 (auto)

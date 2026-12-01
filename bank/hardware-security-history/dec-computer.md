@@ -45,7 +45,6 @@ id: dec-computer · domain: hardware-security-history · status: draft
 - AlphaServer 8400 | AS8400 (auto)
 - AlphaStation (auto)
 - LSI-11 (auto)
-- Multia (auto)
 - PDP-15 (auto)
 - PDP-6 (auto)
 - PDP-11/03 | 11/03 (auto)
@@ -64,6 +63,7 @@ id: dec-computer · domain: hardware-security-history · status: draft
 - DEC 7000 AXP | DEC 7000 (auto)
 - AlphaStation 600 | AS600 (auto)
 - DEC 2000 AXP | DEC 2000 (auto)
+- Multia (auto)
 
 ## Bit Flip
 - Jensen

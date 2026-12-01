@@ -87,7 +87,6 @@ id: ieee-802-standard · domain: os-systems · status: draft
 - 802.21 | MIH | IEEE 802.21 (auto)
 - 802.1p | IEEE P802.1p (auto)
 - 10BASE2 | Thinnet | Cheapernet | 802.3a (auto)
-- 10BASE5 | Thicknet (auto)
 - Time-Sensitive Networking | TSN (auto)
 - 802.11af | White-Fi (auto)
 - 802.11d | 802.11d-2001 (auto)
@@ -115,6 +114,7 @@ id: ieee-802-standard · domain: os-systems · status: draft
 - 802.15.3 (auto)
 - 802.16e (auto)
 - 802.3an | 10GBASE-T (auto)
+- 10BASE5 | Thicknet (auto)
 
 ## Bit Flip
 - 802.9

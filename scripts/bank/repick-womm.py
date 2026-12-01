@@ -2,9 +2,10 @@
 """Re-pick Works on my machine under the owner's rule (pipeline.WOMM_RULE: intent, two kinds, none by default) with
 pipeline.womm_sceptic's check. Stdlib + the lean Claude CLI (llm.py).
 
-Usage: python3 -I scripts/bank/repick-womm.py --all | --drafts | --approved-over | <id>... [--dry-run] [--jobs J]
+Usage: python3 -I scripts/bank/repick-womm.py --all | --drafts | --approved-over | <id>... [--dry-run] [--no-edit]
+                                              [--out FILE] [--jobs J]
 
-Sonnet sees every answer of the category by tier (Bit Flip excluded) plus the filter's shortlist and proposes 0-2 picks,
+Sonnet sees every answer of the category by tier (Bit Flip excluded; blind: not the current picks) and proposes 0-2 picks,
 each with its kind (joke or insider) and who would type it; the Sonnet sceptic then argues against each and drops the
 weak ones. A draft is edited:
   - a kept pick moves to ## Works on my machine, its `(auto)` dropped (picks are never auto);
@@ -34,20 +35,18 @@ WOMM = "Works on my machine"
 def choose(cid: str, b: dict) -> dict:
     by_tier = "\n".join(f"{t}: " + "; ".join(a["name"] for a in b["tiers"].get(t, []))
                         for t in pipeline.TIER_HEADINGS if t != "Bit Flip" and b["tiers"].get(t))
-    picks_f = REPO / "scripts" / "bank" / "mined" / cid / "picks.json"
-    short = json.loads(picks_f.read_text()).get("womm_candidates", []) if picks_f.exists() else []
+    # Blind (owner, 2026-11-30): no current picks and no old shortlist in the prompt: shown them, the proposer kept
+    # 51 of 104 old picks verbatim and argued for them (Nix for package manager).
     names = {a["name"] for t, v in b["tiers"].items() if t != "Bit Flip" for a in v}
     prompt = f"""For nullion, a computing-trivia game, choose the Works on my machine pick for the category "{b['prompt']}".
 Accepted answers: {b['accepts'] or 'every named kind'}.
 
 {pipeline.WOMM_RULE}
 
-Current picks (made under a looser rule; keep them only if they pass): {[a['name'] for a in b['tiers'].get(WOMM, [])]}.
-An earlier filter's shortlist (also loose): {short}.
 Every answer in the category, by its current tier (choose from these names, spelled exactly):
 {by_tier}
 
-Reply with ONLY JSON: {{"womm": [{{"name": "<name>", "kind": "joke|insider", "why": "who types it to seem clever, and why"}}],
+Reply with ONLY JSON: {{"womm": [{{"name": "<name>", "kind": "joke|insider", "why": "who types it to seem clever, and the reputation that makes it the clever answer"}}],
 "none": "<only when womm is empty: one sentence on why nothing passes>"}}. "womm" has 0, 1 or (only when two are equally
 iconic) 2 picks."""
 
@@ -106,19 +105,20 @@ def main() -> int:
     argv = sys.argv[1:]
     dry = "--dry-run" in argv
     jobs = int(argv[argv.index("--jobs") + 1]) if "--jobs" in argv else 8
-    ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--jobs")]
+    ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] not in ("--jobs", "--out"))]
     files = [p for p in sorted((REPO / "bank").glob("*/*.md")) if p.parent.name != "reports" and p.name != "index.md"]
-    propose_only = "--approved-over" in argv
+    propose_only = "--approved-over" in argv or "--no-edit" in argv  # --no-edit: proposals only, whatever the status
+    out = pathlib.Path(argv[argv.index("--out") + 1]) if "--out" in argv else OUT
     if "--all" in argv:  # every live category: drafts edited, approved ones proposed (run() decides per status)
         ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] in ("draft", "approved") and b["tiers"]]
     elif "--drafts" in argv:
         ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] == "draft" and b["tiers"]]
-    elif propose_only:
+    elif "--approved-over" in argv:
         ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] == "approved"
                and len(b["tiers"].get(WOMM, [])) > pipeline.WOMM_MAX]
     if not ids:
         raise SystemExit(__doc__)
-    saved = json.loads(OUT.read_text()) if OUT.exists() else {}
+    saved = json.loads(out.read_text()) if out.exists() else {}
     failed = []
     with concurrent.futures.ThreadPoolExecutor(jobs) as ex:
         futs = {ex.submit(run, c, dry, propose_only): c for c in ids}
@@ -132,8 +132,8 @@ def main() -> int:
                 failed.append(f"{c}: {e}")
                 print(f"{c}: FAILED: {e}", file=sys.stderr, flush=True)
     if not dry:
-        OUT.parent.mkdir(parents=True, exist_ok=True)
-        OUT.write_text(json.dumps(saved, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(saved, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
     if failed:
         print(f"FAILED {len(failed)}: {failed}", file=sys.stderr)
     return 1 if failed else 0

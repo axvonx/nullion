@@ -6,9 +6,6 @@ id: static-analysis-tool · domain: languages-tools · status: draft
 - ESLint (auto)
 - Lint (auto)
 
-## Works on my machine
-- Clippy
-
 ## Null pointer exception
 - PMD | PMD Source Code Analyzer (auto)
 - Clang Static Analyzer | clang analyzer | CSA (auto)
@@ -124,6 +121,7 @@ id: static-analysis-tool · domain: languages-tools · status: draft
 - Locksmith (auto)
 - Chord (auto)
 - Sparse (auto)
+- Clippy (auto)
 
 ## Bit Flip
 - Fluctuat

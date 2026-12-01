@@ -113,8 +113,8 @@ id: code-smell · domain: languages-tools · status: draft
 - Implicit Columns (auto)
 - Metadata Tribbles (auto)
 - Jaywalking (auto)
-- Ravioli Code (auto)
 - Lasagna Code (auto)
+- Ravioli Code (auto)
 
 ## Bit Flip
 - Database-as-IPC

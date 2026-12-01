@@ -6,9 +6,6 @@ id: join-algorithm · domain: data-graphics-algorithms · status: draft
 - hash join (auto)
 - nested-loop join | nested loops join | NLJ (auto)
 
-## Works on my machine
-- leapfrog triejoin | LFTJ
-
 ## Null pointer exception
 - sort-merge join | merge join | SMJ (auto)
 - block nested-loop join | blockwise nested loop join | BNL | BNLJ (auto)
@@ -61,6 +58,7 @@ id: join-algorithm · domain: data-graphics-algorithms · status: draft
 - Spatial hash join (auto)
 - Partition-based spatial-merge join | PBSM (auto)
 - Grace hash join | GHJ | Grace join (auto)
+- leapfrog triejoin | LFTJ (auto)
 
 ## Bit Flip
 - IEJoin

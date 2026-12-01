@@ -6,6 +6,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - greedy algorithm | greedy heuristic (auto)
 
 ## Works on my machine
+- firefly algorithm
 
 ## Null pointer exception
 - hill climbing (auto)
@@ -45,7 +46,6 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - reactive tabu search | RTS (auto)
 - scatter search (auto)
 - artificial bee colony | ABC (auto)
-- firefly algorithm (auto)
 - iterated greedy (auto)
 - adaptive large neighbourhood search | ALNS (auto)
 - Fiduccia-Mattheyses | FM algorithm | FM heuristic (auto)

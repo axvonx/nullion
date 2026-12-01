@@ -1,24 +1,24 @@
 # Scoring: typeface (Name a font or typeface)
 
-2719 answers (Bit Flip and Works on my machine left out); 760 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+2720 answers (Bit Flip and Works on my machine left out); 761 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 9 (0%) | 9 | 0 |
-| npe | 120 (4%) | 120 | 0 |
+| npe | 121 (4%) | 121 | 0 |
 | leak | 28 (1%) | 28 | 0 |
 | race | 50 (2%) | 50 | 0 |
 | heisenbug | 2512 (92%) | 2512 | 0 |
 
-Same tier as today: 2719/2719 (100%).
+Same tier as today: 2720/2720 (100%).
 
 ## Off-by-one (9)
 
 Courier 5.2 [4051c 0q 6f 0s], Comic Sans 5.2 [14957c 0q 0f 0s], Times New Roman 5.2 [12749c 0q 1f 0s], Courier New 5.1 [0c 0q 0f 0s], Arial 5.1 [36689c 0q 0f 0s], Helvetica 4.9 [19834c 0q 0f 0s], Calibri 4.5 [4769c 0q 0f 0s], Consolas 4.5 [1995c 11q 0f 0s], Verdana 4.5 [2641c 0q 1f 0s]
 
-## Null pointer exception (120)
+## Null pointer exception (121)
 
-Segoe 4.2 [3213c 0q 0f 0s], Terminal 4.1 [1185c 0q 0f 0s], Roboto 4.0 [2857c 79q 0f 0s], SF Mono 4.0* [3096c 0q 0f 0s], Impact 4.0* [3029c 0q 0f 0s], Georgia 4.0* [2449c 0q 0f 0s], Arial Black 4.0* [0c 0q 0f 0s], Menlo 3.6 [1229c 0q 0f 0s], Fixedsys 3.4 [1462c 0q 0f 0s], Hack 3.4 [0c 0q 0f 0s], Microsoft Sans Serif 3.3 [933c 0q 0f 0s], Lucida 3.2 [1875c 0q 0f 0s], Computer Modern 3.1 [4116c 0q 0f 0s], Arial Unicode MS 3.0 [697c 0q 0f 0s], Ubuntu Mono 3.0 [0c 0q 0f 0s], Ubuntu 3.0 [702c 113813q 0f 0s], Inter 3.0* [3567c 0q 0f 0s], Trebuchet MS 3.0* [1579c 0q 0f 0s], Tahoma 3.0* [1513c 0q 0f 0s], Open Sans 3.0* [1169c 0q 0f 0s], Cascadia Code 3.0 [786c 0q 2f 0s], Fira Code 3.0* [0c 11q 0f 0s], JetBrains Mono 3.0* [0c 2676q 0f 0s], Input 3.0* [0c 0q 1f 0s], New Computer Modern 3.0* [0c 0q 1f 0s], Century Gothic 3.0 [3386c 0q 0f 0s], DejaVu Sans Mono 3.0 [0c 0q 0f 0s], Bookman 3.0 [1373c 0q 0f 0s], Monaco 2.9 [1164c 0q 2f 0s], Fira Sans 2.9 [815c 0q 0f 0s], Poppins 2.9 [0c 0q 1f 516s], Anonymous Pro 2.8 [0c 0q 0f 0s], OCR-A 2.8 [2092c 62q 0f 0s], DejaVu Sans 2.8 [0c 0q 3f 0s], Garamond 2.8 [5798c 0q 0f 0s], Symbol 2.7 [645c 0q 0f 0s], Lato 2.7 [667c 0q 0f 0s], Noto Sans 2.7 [0c 0q 0f 0s], Fira Mono 2.7 [0c 0q 0f 0s], Palatino 2.6 [3089c 0q 0f 0s], Terminus 2.6 [0c 0q 0f 0s], Corbel 2.6 [329c 0q 0f 0s], Roboto Condensed 2.5 [0c 0q 0f 0s], Stencil 2.5 [1016c 0q 2f 0s], Geneva 2.5 [677c 0q 0f 0s], Droid Sans Mono 2.5 [0c 0q 1f 0s], Zapf Dingbats 2.5 [1401c 0q 0f 0s], Lucida Sans Unicode 2.5 [461c 0q 0f 0s], Candara 2.5 [360c 0q 0f 0s], Space Mono 2.5 [0c 0q 0f 0s], Liberation Mono 2.5 [3015c 0q 0f 0s], Gotham 2.5 [2367c 0q 0f 0s], Futura 2.5 [7623c 0q 0f 0s], EB Garamond 2.5 [1124c 0q 0f 0s], Ubuntu Sans 2.4 [0c 0q 1f 0s], Courier Prime 2.4 [0c 0q 0f 0s], Indie Flower 2.4 [0c 0q 0f 0s], Bitstream Vera Sans Mono 2.4 [953c 0q 0f 0s], Press Start 2P 2.4 [0c 0q 0f 0s], Roboto Slab 2.4 [0c 0q 0f 0s] ...
+Segoe 4.2 [3213c 0q 0f 0s], Terminal 4.1 [1185c 0q 0f 0s], Roboto 4.0 [2857c 79q 0f 0s], SF Mono 4.0* [3096c 0q 0f 0s], Impact 4.0* [3029c 0q 0f 0s], Georgia 4.0* [2449c 0q 0f 0s], Arial Black 4.0* [0c 0q 0f 0s], Menlo 3.6 [1229c 0q 0f 0s], Fixedsys 3.4 [1462c 0q 0f 0s], Hack 3.4 [0c 0q 0f 0s], Microsoft Sans Serif 3.3 [933c 0q 0f 0s], Lucida 3.2 [1875c 0q 0f 0s], Computer Modern 3.1 [4116c 0q 0f 0s], Arial Unicode MS 3.0 [697c 0q 0f 0s], Ubuntu Mono 3.0 [0c 0q 0f 0s], Ubuntu 3.0 [702c 113813q 0f 0s], Wingdings 3.0* [19313c 19q 0f 0s], Inter 3.0* [3567c 0q 0f 0s], Trebuchet MS 3.0* [1579c 0q 0f 0s], Tahoma 3.0* [1513c 0q 0f 0s], Open Sans 3.0* [1169c 0q 0f 0s], Cascadia Code 3.0 [786c 0q 2f 0s], Fira Code 3.0* [0c 11q 0f 0s], JetBrains Mono 3.0* [0c 2676q 0f 0s], Input 3.0* [0c 0q 1f 0s], New Computer Modern 3.0* [0c 0q 1f 0s], Century Gothic 3.0 [3386c 0q 0f 0s], DejaVu Sans Mono 3.0 [0c 0q 0f 0s], Bookman 3.0 [1373c 0q 0f 0s], Monaco 2.9 [1164c 0q 2f 0s], Fira Sans 2.9 [815c 0q 0f 0s], Poppins 2.9 [0c 0q 1f 516s], Anonymous Pro 2.8 [0c 0q 0f 0s], OCR-A 2.8 [2092c 62q 0f 0s], DejaVu Sans 2.8 [0c 0q 3f 0s], Garamond 2.8 [5798c 0q 0f 0s], Symbol 2.7 [645c 0q 0f 0s], Lato 2.7 [667c 0q 0f 0s], Noto Sans 2.7 [0c 0q 0f 0s], Fira Mono 2.7 [0c 0q 0f 0s], Palatino 2.6 [3089c 0q 0f 0s], Terminus 2.6 [0c 0q 0f 0s], Corbel 2.6 [329c 0q 0f 0s], Roboto Condensed 2.5 [0c 0q 0f 0s], Stencil 2.5 [1016c 0q 2f 0s], Geneva 2.5 [677c 0q 0f 0s], Droid Sans Mono 2.5 [0c 0q 1f 0s], Zapf Dingbats 2.5 [1401c 0q 0f 0s], Lucida Sans Unicode 2.5 [461c 0q 0f 0s], Candara 2.5 [360c 0q 0f 0s], Space Mono 2.5 [0c 0q 0f 0s], Liberation Mono 2.5 [3015c 0q 0f 0s], Gotham 2.5 [2367c 0q 0f 0s], Futura 2.5 [7623c 0q 0f 0s], EB Garamond 2.5 [1124c 0q 0f 0s], Ubuntu Sans 2.4 [0c 0q 1f 0s], Courier Prime 2.4 [0c 0q 0f 0s], Indie Flower 2.4 [0c 0q 0f 0s], Bitstream Vera Sans Mono 2.4 [953c 0q 0f 0s], Press Start 2P 2.4 [0c 0q 0f 0s] ...
 
 ## Memory leak (28)
 

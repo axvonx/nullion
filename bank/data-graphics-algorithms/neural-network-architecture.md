@@ -6,6 +6,9 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: d
 - Convolutional neural network | CNN | ConvNet (auto)
 - Transformer | transformer network | transformer model (auto)
 
+## Works on my machine
+- Neocognitron
+
 ## Null pointer exception
 - Autoencoder | autoencoder network (auto)
 - Graph neural network | GNN (auto)
@@ -48,7 +51,6 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: d
 - Differentiable neural computer | DNC (auto)
 - Highway network (auto)
 - Neural Turing machine | NTM (auto)
-- Neocognitron (auto)
 - Extreme learning machine | ELM (auto)
 - Liquid state machine | LSM (auto)
 - Helmholtz machine (auto)

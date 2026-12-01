@@ -10,6 +10,7 @@ id: frontend-ui-library · domain: languages-tools · status: draft
 - Bootstrap | Twitter Bootstrap | Bootstrap CSS (auto)
 
 ## Works on my machine
+- MooTools
 
 ## Null pointer exception
 - AngularJS | Angular.js | Angular | Angular 2 | Angular 17 | Angular 1 | AngularJS 1 (auto)
@@ -33,7 +34,6 @@ id: frontend-ui-library · domain: languages-tools · status: draft
 - MobX (auto)
 - Gatsby | Gatsby.js (auto)
 - ExtJS | Sencha Ext JS (auto)
-- MooTools (auto)
 - Carbon | carbon-components | Carbon Design System | IBM Carbon (auto)
 - Angular UI Bootstrap | UI Bootstrap (auto)
 - Bootstrap Select (auto)
