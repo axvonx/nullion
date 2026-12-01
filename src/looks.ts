@@ -54,7 +54,7 @@ export const LOOK_SLOTS = {
   },
   singularity: {
     label: 'Singularity pull (Endless finale)',
-    options: { lens: 'Lens: zoom out, then swallow', sheet: 'Rubber sheet (original)' },
+    options: { lens: 'Lens: zoom out, then swallow', orbit: 'Orbit: stack unwinds into orbit', sheet: 'Rubber sheet (original)' },
     default: 'lens',
   },
   motion: {
