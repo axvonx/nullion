@@ -1,17 +1,16 @@
 import { describe, expect, it } from 'vitest';
 import { ENDLESS_LAYERS } from '../core/layers';
-import { INNER_RINGS, ORBIT_PHASES, cardJoinAt, entityJoinAt, orbitU, popAt, swallowAt } from './singularity-orbit';
+import { INNER_RINGS, ORBIT_MAIN_MS, ORBIT_PHASES, ORBIT_PULL_MS, ORBIT_WAKE_MS, cardJoinAt, entityJoinAt, orbitU, popAt, swallowAt } from './singularity-orbit';
 
 const n = ENDLESS_LAYERS.length;
 const P = ORBIT_PHASES;
 
 describe('singularity orbit timeline', () => {
-  it('wakes the hole, then sends the cursor, the entities and the HUD cards before the stack starts popping', () => {
+  it('after the wake, sends the cursor, the entities and the HUD cards before the stack starts popping', () => {
     expect(P.cursorJoin).toBeLessThan(entityJoinAt(0));
     expect(entityJoinAt(0)).toBeLessThanOrEqual(cardJoinAt(0));
     expect(entityJoinAt(99)).toBeLessThan(P.landauerPop); // the stagger stops growing: any number of entities fits
     expect(cardJoinAt(5)).toBeLessThan(P.landauerPop);
-    expect(P.activated).toBeLessThan(P.landauerPop);
   });
 
   it('pops Landauer first, then the rest bottom-up, all before the first ring decays', () => {
@@ -32,6 +31,11 @@ describe('singularity orbit timeline', () => {
     expect(P.cursorFallFrom).toBeGreaterThan(swallowAt(INNER_RINGS + n - 2, INNER_RINGS + n - 1));
     expect(P.cursorFallTo).toBeGreaterThan(P.gulpFrom);
     expect(P.cursorFallTo).toBeLessThanOrEqual(P.gulpTo);
+  });
+
+  it('gives the wake its own stretch before the main timeline, within Act 1', () => {
+    expect(ORBIT_WAKE_MS).toBeGreaterThanOrEqual(2000);
+    expect(ORBIT_PULL_MS).toBe(ORBIT_WAKE_MS + ORBIT_MAIN_MS);
   });
 
   it('ends Act 1 with the gulp complete', () => {

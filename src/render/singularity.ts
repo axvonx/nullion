@@ -10,7 +10,7 @@ import { drawEntity, setPaint } from './v4/kit';
 import { V4_LIBRARIES } from './v4/libraries';
 import { drawSetpiece } from './v4/setpieces';
 import { LANDAUER_DROP, LENS_PHASES, LensWarpGL, lensFrame, type LensGeom, type StackTexture } from './singularity-lens';
-import { ORBIT_PULL_MS, OrbitPull, type OrbitStack } from './singularity-orbit';
+import { ORBIT_PULL_MS, ORBIT_WAKE_MS, OrbitPull, type OrbitStack } from './singularity-orbit';
 import { HOLE, setHoleActive, type OrbitWarp } from './black-hole';
 import { worldArtTime } from './art-v4';
 import './singularity.css';
@@ -1201,9 +1201,10 @@ export class SingularityFinale {
   private renderOrbitPull(ctx: CanvasRenderingContext2D, p: number, orbit: OrbitPull) {
     orbit.render(ctx, p, this.bgScale);
     ctx.setTransform(this.bgScale, 0, 0, this.bgScale, 0, 0);
-    // The prompt box has no place in the finale: it goes at once (it comes back as the end card).
+    // The prompt box has no place in the finale: it fades as the hole finishes waking (it comes back as the end card).
     const consoleEl = this.root?.querySelector<HTMLElement>('.console');
-    if (consoleEl) consoleEl.style.opacity = String(1 - clamp(p / 0.03, 0, 1));
+    const ms = p * ORBIT_PULL_MS;
+    if (consoleEl) consoleEl.style.opacity = String(1 - clamp((ms - ORBIT_WAKE_MS * 0.55) / (ORBIT_WAKE_MS * 0.35), 0, 1));
     this.orbitCards.forEach((s, k) => {
       const q = orbit.cardPose(k, p);
       const warp = `translate(${q.dx.toFixed(1)}px, ${q.dy.toFixed(1)}px) rotate(${q.rotDeg.toFixed(1)}deg) scale(${q.scale.toFixed(3)})`;

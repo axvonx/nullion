@@ -22,13 +22,19 @@ import { DISK, HOLE, diskPoint, type OrbitPose } from './black-hole';
 import { snapColor } from './palettes';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from './v4/watermark';
 
-/** Act 1 length for this look; the timeline below runs on u = p · U_END so the gulp lands right at the blackout. */
-export const ORBIT_PULL_MS = 6300;
+/**
+ * Act 1 for this look: the hole wakes (ORBIT_WAKE_MS: the horizon brightens and throbs, the disk warms; it only starts
+ * to spin near the end), then the main timeline (ORBIT_MAIN_MS) runs on u = main progress · U_END, so the gulp lands
+ * right at the blackout.
+ */
+export const ORBIT_WAKE_MS = 2800;
+export const ORBIT_MAIN_MS = 6300;
+export const ORBIT_PULL_MS = ORBIT_WAKE_MS + ORBIT_MAIN_MS;
 const U_END = 0.9;
+/** The disk starts to spin up this far into the wake. */
+const SPIN_FROM = 0.62;
 
 export const ORBIT_PHASES = {
-  /** The hole lights up (0 → activated). */
-  activated: 0.06,
   /** The cursor leaves for its orbit. */
   cursorJoin: 0.015,
   /** The band's entities follow, one every entityStagger (the stagger stops growing after 10). */
@@ -87,8 +93,15 @@ export function swallowAt(k: number, count: number): number {
 export const entityJoinAt = (k: number) => ORBIT_PHASES.entitiesJoin + ORBIT_PHASES.entityStagger * Math.min(k, 10);
 export const cardJoinAt = (k: number) => ORBIT_PHASES.cardsJoin + ORBIT_PHASES.cardStagger * k;
 
-/** Map Act 1 progress p ∈ [0, 1] onto the orbit timeline. */
+/** Map main-timeline progress ∈ [0, 1] onto the orbit timeline. */
 export const orbitU = (p: number) => clamp01(p) * U_END;
+
+/** Act 1 progress p (wake + main) → ms since Act 1 began, and the main timeline's u and seconds. */
+function clockOf(p: number): { ms: number; u: number; t: number } {
+  const ms = clamp01(p) * ORBIT_PULL_MS;
+  const main = Math.max(0, ms - ORBIT_WAKE_MS);
+  return { ms, u: orbitU(main / ORBIT_MAIN_MS), t: main / 1000 };
+}
 
 /** The real RHS stack, handed over by the HUD. */
 export interface OrbitStack {
@@ -250,7 +263,7 @@ export class OrbitPull {
     const R = this.holeR();
     const fly = smooth(b.join, b.join + JOIN_DUR, u);
     const { r, dec } = this.orbit(b.ring, u, R);
-    const tJoin = (b.join / U_END) * (ORBIT_PULL_MS / 1000);
+    const tJoin = (b.join / U_END) * (ORBIT_MAIN_MS / 1000);
     const a = b.a0 - (t - tJoin) * this.omega(r);
     const tx = hole.x + r * Math.cos(a);
     const ty = hole.y + r * Math.sin(a) * K;
@@ -272,7 +285,8 @@ export class OrbitPull {
   /** The scene's cursor, in orbit: called by the scene's draw with the cursor's resting centre (scene px). */
   readonly cursorWarp = (key: object, x: number, y: number): OrbitPose | null => {
     const b = this.body(key, 0, x, y, 12, ORBIT_PHASES.cursorJoin);
-    const q = this.bodyPose(b, orbitU(this.p), this.t(), 1);
+    const c = clockOf(this.p);
+    const q = this.bodyPose(b, c.u, c.t, 1);
     return this.toScene(q);
   };
 
@@ -282,7 +296,8 @@ export class OrbitPull {
     const b = this.body(key, 1 + (Math.max(0, k) % ENTITY_RINGS), x, y, Math.max(w, h), entityJoinAt(Math.max(0, k)));
     // Shrink big ones to about a ring's width; small trinkets keep their size.
     const fit = Math.min(1, (this.gap * 2.2) / this.px / Math.max(1, b.size));
-    return this.toScene(this.bodyPose(b, orbitU(this.p), this.t(), fit));
+    const c = clockOf(this.p);
+    return this.toScene(this.bodyPose(b, c.u, c.t, fit));
   };
 
   /** Card k's pose (CSS transform relative to its start, opacity, redshift 0..1). */
@@ -291,7 +306,8 @@ export class OrbitPull {
     if (!card) throw new Error(`singularity orbit: no card ${k}`);
     const b = this.bodyCss(card, k);
     const fit = Math.min(0.5, (0.3 * 2 * Math.PI * this.r0) / Math.max(1, card.w), (this.gap * 1.6) / Math.max(1, card.h));
-    const q = this.bodyPose(b, orbitU(p), (p * ORBIT_PULL_MS) / 1000, fit);
+    const c = clockOf(p);
+    const q = this.bodyPose(b, c.u, c.t, fit);
     return { dx: q.x - card.cx, dy: q.y - card.cy, rotDeg: (q.rot * 180) / Math.PI, scale: q.scale, opacity: q.alpha, red: q.red };
   }
 
@@ -327,9 +343,6 @@ export class OrbitPull {
     return b;
   }
 
-  private t(): number {
-    return (this.p * ORBIT_PULL_MS) / 1000;
-  }
 
   /** A CSS-px pose to the scene's px. */
   private toScene(q: { x: number; y: number; rot: number; scale: number; alpha: number }): OrbitPose {
@@ -416,8 +429,8 @@ export class OrbitPull {
   /** Draw Act 1 at progress p onto the CSS-px background context `ctx` (drawn at `bgScale` device px per CSS px). */
   render(ctx: CanvasRenderingContext2D, p: number, bgScale: number) {
     this.p = p;
-    const u = orbitU(p);
-    const t = this.t();
+    const { ms, u, t } = clockOf(p);
+    const W = ORBIT_WAKE_MS;
     const { vw, vh, scene } = this.s;
     // Follow where the world drew the hole this frame (it draws first), so the two are one object.
     this.hole = this.s.hole();
@@ -430,20 +443,25 @@ export class OrbitPull {
     // The live scene dims a little as the hole wakes, then goes dark as the orbits fall in.
     ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
     ctx.imageSmoothingEnabled = false;
-    ctx.fillStyle = `rgba(0,0,0,${(0.3 * smooth(0, 0.14, u) + 0.7 * smooth(0.45, 0.85, u)).toFixed(3)})`;
+    ctx.fillStyle = `rgba(0,0,0,${(0.3 * smooth(0, W, ms) + 0.7 * smooth(0.45, 0.85, u)).toFixed(3)})`;
     ctx.fillRect(0, 0, vw, vh);
 
-    const lit = smooth(0, ORBIT_PHASES.activated, u);
+    // The wake: the horizon brightens slowly with an uneasy throb that settles as it finishes; the disk warms behind it.
+    const throb = 0.62 + 0.38 * Math.pow(Math.sin((ms / 1000) * Math.PI * 0.75), 2);
+    const horizon = smooth(0, W * 0.9, ms) * lerp(throb, 1, smooth(W * 0.75, W, ms));
+    const lit = smooth(W * 0.25, W * 1.05, ms);
     const R = this.holeR();
     const Rs = HOLE.R;
-    // The disk carries on from the idle spin, then spins up.
-    const phase = this.s.diskPhase0 + t * HOLE.idleSpin + lit * t * (0.9 + 2.6 * u * u);
+    // The disk carries on at its idle spin through most of the wake, then spins up from near its end.
+    const spin = smooth(W * SPIN_FROM, W * 1.05, ms);
+    const spinT = Math.max(0, ms - W * SPIN_FROM) / 1000;
+    const phase = this.s.diskPhase0 + (ms / 1000) * HOLE.idleSpin + spin * spinT * (0.9 + 2.6 * u * u);
     const hs = { x: (hole.x - scene.left) / px, y: (hole.y - scene.top) / px };
 
     const blit = (part: 'back' | 'core' | 'front') => {
       const d = this.dctx;
       d.clearRect(0, 0, scene.sw, scene.sh);
-      if (part === 'core') this.drawCore(hs.x, hs.y, Rs, lit);
+      if (part === 'core') this.drawCore(hs.x, hs.y, Rs, horizon);
       else this.drawDisk(hs.x, hs.y, Rs, phase, lit, part);
       ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
       ctx.drawImage(this.diskCanvas, scene.left, scene.top, scene.width, scene.height);
