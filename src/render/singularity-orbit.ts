@@ -18,6 +18,7 @@ import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
 import { look } from '../looks';
 import type { LayerTheme } from '../ui/layer-stack';
+import type { ScoreTimeline } from '../audio/singularity-score';
 import { DISK, HOLE, diskPoint, type OrbitPose } from './black-hole';
 import { snapColor } from './palettes';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from './v4/watermark';
@@ -127,7 +128,6 @@ export interface OrbitSetup {
   cards: { cx: number; cy: number; w: number; h: number }[];
   /** Convert a client rect coordinate to CSS px (UI zoom). */
   toCss: (px: number) => number;
-  onPop: (id: LayerId) => void;
 }
 
 interface Ring {
@@ -350,6 +350,33 @@ export class OrbitPull {
     return { x: (q.x - scene.left) / this.px, y: (q.y - scene.top) / this.px, rot: q.rot, scale: q.scale, alpha: q.alpha };
   }
 
+  /**
+   * The score's cue times (src/audio/singularity-score.ts), in seconds from the main pull's start, read off this very
+   * timeline so the music lands on what the screen does.
+   */
+  scoreCues(): Omit<ScoreTimeline, 'wake' | 'main'> {
+    const n = this.rings.length;
+    const sec = (u: number) => (u / U_END) * (ORBIT_MAIN_MS / 1000);
+    const count = INNER_RINGS + n - 1;
+    const P = ORBIT_PHASES;
+    const wakeSec = ORBIT_WAKE_MS / 1000;
+    return {
+      hold: wakeSec + 1.5,
+      fade: 1.6,
+      pull: ORBIT_MAIN_MS / 1000,
+      landauer: sec(P.landauerPop),
+      cursorFall: sec(P.cursorFallFrom),
+      gulp: sec(P.gulpFrom),
+      joins: [
+        { t: sec(P.cursorJoin), kind: 'cursor' as const, k: 0, pan: 0 },
+        ...Array.from({ length: 10 }, (_, k) => ({ t: sec(entityJoinAt(k)), kind: 'entity' as const, k: k + 1, pan: Math.sin(k * 2.3) * 0.8 })),
+        ...this.s.cards.map((_, k) => ({ t: sec(cardJoinAt(k)), kind: 'card' as const, k: k + 11, pan: [-0.8, 0, 0.8][k % 3]! })),
+      ],
+      pops: Array.from({ length: n - 1 }, (_, j) => ({ t: sec(popAt(n - 2 - j, n)), j, pan: 0.75 })),
+      swallows: Array.from({ length: count }, (_, k) => ({ t: sec(swallowAt(k, count) + 0.06), k, pan: Math.sin(k * 1.7) * 0.6 })),
+    };
+  }
+
   // ---------------------------------------------------------------------------------------------
   // The stack
 
@@ -395,7 +422,6 @@ export class OrbitPull {
   private pop(i: number) {
     const ring = this.rings[i]!;
     ring.popped = true;
-    this.s.onPop(ring.id);
     const el = ring.el;
     if (!el || !el.isConnected) return;
     const r = el.getBoundingClientRect();

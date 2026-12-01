@@ -587,6 +587,8 @@ export class SingularityFinale {
   private warpGL: SingularityWarpGL | null = null;
   private lens: LensRun | null = null;
   private orbit: OrbitPull | null = null;
+  /** This run is the orbit look (its score replaces the pull, blackout and explode sounds). */
+  private orbitLook = false;
   /** Orbit look: the scroll that centres the hole before Act 1 (scene px to slide the view by). */
   private centring: { canvas: HTMLCanvasElement; from: number; shift: number } | null = null;
   /** The orbit look's HUD cards (the bar's groups, any open panel), in card order. */
@@ -675,6 +677,7 @@ export class SingularityFinale {
     this.capturePanels();
     // The orbit look first scrolls the whole intact screen until the hole is centred; the pull starts after (see tick).
     const orbitLook = this.pullMs === ORBIT_PULL_MS && !!sceneCanvas;
+    this.orbitLook = orbitLook;
     if (orbitLook) this.centring = { canvas: sceneCanvas!, from: this.startedAt, shift: this.centringShift(sceneCanvas!) };
 
     // Hide the live canvas.scene while Act 1's smooth-distorted stack snapshot owns the screen.
@@ -933,7 +936,7 @@ export class SingularityFinale {
       this.centring = null;
       this.orbit = this.startOrbit(c.canvas);
       this.startedAt = now;
-      sound.singularityPull(this.pullMs / 1000);
+      sound.singularityScore(this.orbit.scoreCues(), ORBIT_WAKE_MS / 1000);
       return;
     }
 
@@ -947,7 +950,8 @@ export class SingularityFinale {
         this.blackoutPlayed = true;
         this.hideAllPulledPanels();
         this.releaseAct1Resources();
-        sound.singularityBlackout(blackoutMs / 1000);
+        // The orbit look's score carries its own tail through the black beat.
+        if (!this.orbitLook) sound.singularityBlackout(blackoutMs / 1000);
       }
       this.renderBlackout(bg);
       return;
@@ -958,7 +962,8 @@ export class SingularityFinale {
       this.restorePanels(true);
       // The console comes back only as the victory card: until then it would show the empty prompt box.
       this.consoleShown(false);
-      sound.singularityExplode();
+      if (this.orbitLook) sound.singularityBloom();
+      else sound.singularityExplode();
     }
 
     if (!this.cardShown && elapsed >= showCardAt) {
@@ -1045,7 +1050,6 @@ export class SingularityFinale {
       hole,
       stack: shown,
       toCss,
-      onPop: (id) => sound.stackCrunch(id),
     });
     // The world's hole wakes: the finale draws its disk from here, and takes the cursor and the band's entities.
     setHoleActive(true);

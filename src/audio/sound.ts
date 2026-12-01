@@ -1,3 +1,4 @@
+import { playSingularityBloom, playSingularityScore, type ScoreTimeline } from './singularity-score';
 import type { LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
 import type { TierId } from '../core/tiers';
@@ -1542,6 +1543,26 @@ export class SoundEngine {
       crush: true,
       track: true,
     });
+  }
+
+  /**
+   * The orbit finale's score (src/audio/singularity-score.ts): from the hole waking (now) through the gulp. `cues` are
+   * times from the main pull's start, which is `wakeSec` after now.
+   */
+  singularityScore(cues: Omit<ScoreTimeline, 'wake' | 'main'>, wakeSec: number) {
+    this.stopReactions();
+    const ctx = this.ensureCtx();
+    if (!ctx || !this.master) return;
+    this.duckAmbience(wakeSec + cues.pull + 5.0);
+    const wake = ctx.currentTime + 0.02;
+    this.reactionNodes.push(playSingularityScore(ctx, this.master, { ...cues, wake, main: wake + wakeSec }));
+  }
+
+  /** The orbit finale's pop-out: the grand C major bloom, now. */
+  singularityBloom() {
+    const ctx = this.ensureCtx();
+    if (!ctx || !this.master) return;
+    this.reactionNodes.push(playSingularityBloom(ctx, this.master, ctx.currentTime + 0.01));
   }
 
   /** Landauer Singularity Finale — Act 2: Intentional near-silent vacuum hold with a faint sub-throb & pre-explosion ping. */
