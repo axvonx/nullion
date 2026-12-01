@@ -1,5 +1,5 @@
 # Name a logic gate
-id: logic-gate · domain: hardware-security-history · status: draft
+id: logic-gate · domain: hardware-security-history · status: retired
 > a named Boolean logic gate or gate-like switching primitive, including reversible and asynchronous types.
 
 ## Inbox

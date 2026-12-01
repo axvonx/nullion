@@ -1,5 +1,5 @@
 # Name a DHCP option
-id: dhcp-option · domain: os-systems · status: draft
+id: dhcp-option · domain: os-systems · status: retired
 > Any option name in the IANA BOOTP and DHCP parameters registry or the DHCP option lists in RFC 2132 and its successors.
 
 ## Inbox

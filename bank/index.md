@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-224 categories: 18 draft, 202 approved, 4 retired.
+224 categories: 1 draft, 202 approved, 21 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -36,7 +36,7 @@
 | map-projection | Name a map projection | data-graphics-algorithms | retired | 114 | 112 | 62 |
 | matrix-factorization | Name a matrix factorization | data-graphics-algorithms | approved | 54 | 53 | 10 |
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | approved | 66 | 65 | 0 |
-| mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | retired | 0 | 0 | 7 |
 | multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | approved | 61 | 59 | 1 |
 | neural-network-architecture | Name a neural network architecture | data-graphics-algorithms | approved | 111 | 110 | 1 |
 | non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 83 | 82 | 3 |
@@ -49,7 +49,7 @@
 | proof-system | Name a proof system | data-graphics-algorithms | approved | 83 | 82 | 0 |
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | approved | 76 | 74 | 0 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | approved | 60 | 59 | 1 |
-| query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | retired | 0 | 0 | 7 |
 | serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 61 | 57 | 5 |
 | shading-technique | Name a shading technique | data-graphics-algorithms | approved | 97 | 78 | 0 |
 | sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 65 | 44 | 1 |
@@ -115,22 +115,22 @@
 | instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 116 | 114 | 38 |
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | approved | 65 | 63 | 0 |
 | interconnect-topology | Name an interconnect topology | hardware-security-history | retired | 28 | 24 | 42 |
-| key-derivation-function | Name a key derivation function | hardware-security-history | draft | 0 | 0 | 7 |
+| key-derivation-function | Name a key derivation function | hardware-security-history | retired | 0 | 0 | 7 |
 | lgbtq-person-in-computing | Name an LGBTQ+ person in computing | hardware-security-history | approved | 18 | 17 | 0 |
-| logic-gate | Name a logic gate | hardware-security-history | draft | 0 | 0 | 7 |
+| logic-gate | Name a logic gate | hardware-security-history | retired | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | approved | 710 | 708 | 28 |
 | memory-technology | Name a computer memory technology | hardware-security-history | approved | 42 | 39 | 5 |
 | microprocessor | Name a microprocessor | hardware-security-history | approved | 92 | 90 | 0 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 65 | 64 | 0 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 57 | 56 | 4 |
-| public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | draft | 0 | 0 | 7 |
+| public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | retired | 0 | 0 | 7 |
 | riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 78 | 77 | 0 |
 | simd-extension | Name a SIMD extension | hardware-security-history | approved | 73 | 71 | 0 |
 | stream-cipher | Name a stream cipher | hardware-security-history | approved | 83 | 81 | 1 |
 | supercomputer-pre-2000 | Name a supercomputer built before 2000 | hardware-security-history | approved | 87 | 85 | 0 |
-| tpm2-command | Name a TPM 2.0 command | hardware-security-history | draft | 0 | 0 | 7 |
+| tpm2-command | Name a TPM 2.0 command | hardware-security-history | retired | 0 | 0 | 7 |
 | turing-award-winner | Name a Turing Award winner | hardware-security-history | approved | 81 | 80 | 0 |
-| uefi-protocol | Name a UEFI protocol | hardware-security-history | draft | 0 | 0 | 7 |
+| uefi-protocol | Name a UEFI protocol | hardware-security-history | retired | 0 | 0 | 7 |
 | video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | approved | 28 | 26 | 3 |
 | web-attack | Name a web attack | hardware-security-history | approved | 76 | 74 | 0 |
 | win32-api-function | Name a Windows API function | hardware-security-history | approved | 119 | 117 | 0 |
@@ -183,17 +183,17 @@
 | testing-technique | Name a software testing technique | languages-tools | approved | 110 | 108 | 1 |
 | text-editor | Name a text editor | languages-tools | approved | 202 | 200 | 8 |
 | version-control-system | Name a version control system | languages-tools | approved | 57 | 55 | 0 |
-| vim-plugin | Name a Vim plugin | languages-tools | draft | 0 | 0 | 7 |
+| vim-plugin | Name a Vim plugin | languages-tools | retired | 0 | 0 | 7 |
 | web-framework | Name a web framework | languages-tools | approved | 126 | 125 | 4 |
 | web-server | Name a web server | languages-tools | approved | 90 | 89 | 0 |
-| bgp-path-attribute | Name a BGP path attribute | os-systems | draft | 0 | 0 | 7 |
+| bgp-path-attribute | Name a BGP path attribute | os-systems | retired | 0 | 0 | 7 |
 | cache-replacement-policy | Name a cache replacement policy | os-systems | approved | 60 | 59 | 0 |
 | cpu-scheduling-algorithm | Name a CPU scheduling algorithm | os-systems | retired | 0 | 0 | 7 |
-| dhcp-option | Name a DHCP option | os-systems | draft | 0 | 0 | 7 |
+| dhcp-option | Name a DHCP option | os-systems | retired | 0 | 0 | 7 |
 | dns-record-type | Name a DNS record type | os-systems | approved | 91 | 89 | 1 |
-| eap-method | Name an EAP method | os-systems | draft | 0 | 0 | 7 |
+| eap-method | Name an EAP method | os-systems | retired | 0 | 0 | 7 |
 | elf-section | Name an ELF section | os-systems | approved | 72 | 70 | 0 |
-| erasure-code | Name an erasure code | os-systems | draft | 0 | 0 | 7 |
+| erasure-code | Name an erasure code | os-systems | retired | 0 | 0 | 7 |
 | filesystem | Name a filesystem | os-systems | approved | 164 | 162 | 9 |
 | http-status-code | Name an HTTP status code | os-systems | approved | 62 | 60 | 0 |
 | ieee-802-standard | Name an IEEE 802 standard | os-systems | approved | 105 | 104 | 0 |
@@ -202,7 +202,7 @@
 | linux-capability | Name a Linux capability | os-systems | approved | 41 | 40 | 0 |
 | linux-device-node | Name a Linux device node | os-systems | approved | 112 | 110 | 0 |
 | linux-errno | Name a Linux errno value | os-systems | approved | 152 | 150 | 0 |
-| linux-ioctl-request | Name a Linux ioctl request | os-systems | draft | 0 | 0 | 7 |
+| linux-ioctl-request | Name a Linux ioctl request | os-systems | retired | 0 | 0 | 7 |
 | linux-kernel-config-option | Name a Linux kernel config option | os-systems | approved | 229 | 227 | 0 |
 | linux-kernel-thread | Name a Linux kernel thread | os-systems | approved | 59 | 58 | 1 |
 | linux-network-interface-type | Name a Linux network interface type | os-systems | approved | 68 | 67 | 0 |
@@ -211,22 +211,22 @@
 | linux-system-call | Name a Linux system call | os-systems | approved | 499 | 497 | 14 |
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 206 | 195 | 2 |
 | lock | Name a type of lock | os-systems | approved | 119 | 12 | 0 |
-| macho-load-command | Name a Mach-O load command | os-systems | draft | 0 | 0 | 7 |
+| macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 54 | 53 | 0 |
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 61 | 59 | 0 |
 | monitoring-system | Name a monitoring system | os-systems | approved | 67 | 66 | 0 |
 | network-protocol | Name a network protocol | os-systems | approved | 566 | 564 | 19 |
-| nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
+| nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 2182 | 2161 | 5 |
 | routing-protocol | Name a routing protocol | os-systems | approved | 76 | 74 | 1 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 127 | 125 | 10 |
 | socket-address-family | Name a socket address family | os-systems | approved | 61 | 60 | 0 |
 | systemd-directive | Name a systemd unit directive | os-systems | approved | 312 | 311 | 200 |
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 41 | 40 | 5 |
-| tls-extension | Name a TLS extension | os-systems | draft | 0 | 0 | 7 |
+| tls-extension | Name a TLS extension | os-systems | retired | 0 | 0 | 7 |
 | unix-command | Name a Unix command | os-systems | approved | 451 | 449 | 10 |
 | unix-daemon | Name a Unix daemon | os-systems | approved | 1171 | 1170 | 0 |
 | unix-shell | Name a Unix shell | os-systems | draft | 41 | 40 | 12 |
 | unix-signal | Name a Unix signal | os-systems | approved | 56 | 54 | 2 |
 | window-manager | Name a window manager | os-systems | approved | 80 | 78 | 1 |
-| windows-kernel-object-type | Name a Windows kernel object type | os-systems | draft | 0 | 0 | 7 |
+| windows-kernel-object-type | Name a Windows kernel object type | os-systems | retired | 0 | 0 | 7 |

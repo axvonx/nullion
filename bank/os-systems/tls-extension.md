@@ -1,5 +1,5 @@
 # Name a TLS extension
-id: tls-extension · domain: os-systems · status: draft
+id: tls-extension · domain: os-systems · status: retired
 > Any extension name in the IANA TLS ExtensionType registry.
 
 ## Inbox

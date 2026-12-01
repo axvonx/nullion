@@ -1,5 +1,5 @@
 # Name a query optimization technique
-id: query-optimization-technique · domain: data-graphics-algorithms · status: draft
+id: query-optimization-technique · domain: data-graphics-algorithms · status: retired
 > Any named rewrite or planning technique a database query optimizer applies to produce or choose a query plan.
 
 ## Inbox

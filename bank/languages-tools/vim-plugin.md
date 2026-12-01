@@ -1,5 +1,5 @@
 # Name a Vim plugin
-id: vim-plugin · domain: languages-tools · status: draft
+id: vim-plugin · domain: languages-tools · status: retired
 > Any named plugin for Vim or Neovim published on GitHub or a plugin manager index, which a judge can look up by name.
 
 ## Inbox

@@ -1,5 +1,5 @@
 # Name a key derivation function
-id: key-derivation-function · domain: hardware-security-history · status: draft
+id: key-derivation-function · domain: hardware-security-history · status: retired
 > a named algorithm that derives cryptographic keys from a secret or password.
 
 ## Inbox

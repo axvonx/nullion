@@ -1,5 +1,5 @@
 # Name a Mach-O load command
-id: macho-load-command · domain: os-systems · status: draft
+id: macho-load-command · domain: os-systems · status: retired
 > Any LC_ constant defined in Apple's mach-o/loader.h for Mach-O binaries.
 
 ## Inbox

@@ -1,5 +1,5 @@
 # Name an NVMe command
-id: nvme-command · domain: os-systems · status: draft
+id: nvme-command · domain: os-systems · status: retired
 > Any admin or I/O command opcode defined in the NVMe base specification or its command-set specifications, such as the NVM or Zoned Namespace command sets.
 
 ## Inbox

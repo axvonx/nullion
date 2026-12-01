@@ -1,5 +1,5 @@
 # Name an EAP method
-id: eap-method · domain: os-systems · status: draft
+id: eap-method · domain: os-systems · status: retired
 > Any authentication method registered with IANA for the Extensible Authentication Protocol or defined in an RFC for EAP.
 
 ## Inbox

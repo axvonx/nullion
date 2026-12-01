@@ -1,5 +1,5 @@
 # Name a UEFI protocol
-id: uefi-protocol · domain: hardware-security-history · status: draft
+id: uefi-protocol · domain: hardware-security-history · status: retired
 > a protocol interface defined in the UEFI specification (EFI_*_PROTOCOL).
 
 ## Inbox

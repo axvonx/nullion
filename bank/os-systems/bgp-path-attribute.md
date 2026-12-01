@@ -1,5 +1,5 @@
 # Name a BGP path attribute
-id: bgp-path-attribute · domain: os-systems · status: draft
+id: bgp-path-attribute · domain: os-systems · status: retired
 > Any attribute type name in the IANA BGP Path Attributes registry.
 
 ## Inbox

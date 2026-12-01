@@ -1,5 +1,5 @@
 # Name a TPM 2.0 command
-id: tpm2-command · domain: hardware-security-history · status: draft
+id: tpm2-command · domain: hardware-security-history · status: retired
 > a command defined in the TPM 2.0 Library Specification (TPM2_ prefix).
 
 ## Inbox

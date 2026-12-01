@@ -1,5 +1,5 @@
 # Name a Windows kernel object type
-id: windows-kernel-object-type · domain: os-systems · status: draft
+id: windows-kernel-object-type · domain: os-systems · status: retired
 > Any named object type registered with the Windows NT Object Manager, as listed by tools such as WinObj or documented in Windows internals references.
 
 ## Inbox

@@ -1,5 +1,5 @@
 # Name a mesh simplification algorithm
-id: mesh-simplification-algorithm · domain: data-graphics-algorithms · status: draft
+id: mesh-simplification-algorithm · domain: data-graphics-algorithms · status: retired
 > Any named algorithm or method that reduces the triangle count of a polygon mesh while preserving shape.
 
 ## Inbox

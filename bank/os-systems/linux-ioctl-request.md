@@ -1,5 +1,5 @@
 # Name a Linux ioctl request
-id: linux-ioctl-request · domain: os-systems · status: draft
+id: linux-ioctl-request · domain: os-systems · status: retired
 > Any ioctl request constant defined in Linux uapi headers, such as those under linux/fs.h, linux/fd.h or asm-generic/ioctls.h.
 
 ## Inbox

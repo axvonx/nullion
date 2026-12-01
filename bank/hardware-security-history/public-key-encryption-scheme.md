@@ -1,5 +1,5 @@
 # Name a public-key encryption scheme
-id: public-key-encryption-scheme · domain: hardware-security-history · status: draft
+id: public-key-encryption-scheme · domain: hardware-security-history · status: retired
 > a named public-key encryption scheme (asymmetric encryption, not signatures or key exchange).
 
 ## Inbox
