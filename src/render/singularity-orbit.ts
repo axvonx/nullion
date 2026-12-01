@@ -5,12 +5,13 @@
  * activates: the horizon brightens and the disk the world was drawing dim and slow heats up and spins faster (the
  * finale takes over drawing the same particles). Then, in order, each lifting off and spiralling onto its own orbit:
  *   1. the player's cursor (the scene still draws it, at the pose given here);
- *   2. the Landauer band's entities (the world still draws them, animation and all);
+ *   2. every entity and critter still on screen, the Landauer band's and any left from the band above (the world
+ *      still draws them, animation and all);
  *   3. the HUD cards (the bar's groups, any open panel: the real elements, moved with transforms);
  *   4. the RHS stack, popped off the bottom: Landauer falls straight in, every other block (a clone flies; the stack's
  *      own strata rule unsquashes one older layer per pop) becomes a ring of its name in the stack's bitmap font.
- * Orbits turn at ω ∝ r^-1.5 on the disk's tilted plane and decay inside-out (entities, cards, then the stack, while
- * the stack's real frame counter runs to 0). The cursor, innermost, holds on longest and falls in last; then the hole
+ * Orbits turn at ω ∝ r^-1.5 on the disk's tilted plane and decay inside-out (entities, cards, then the stack; the
+ * stack's frame counter hides for the finale). The cursor, innermost, holds on longest and falls in last; then the hole
  * swallows the screen (Acts 2–4 take it from there).
  */
 import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
@@ -82,17 +83,6 @@ export function swallowAt(k: number, count: number): number {
   return swallowFrom + (swallowTo - SWALLOW_DUR - swallowFrom) * (k / Math.max(1, count - 1));
 }
 
-/**
- * Frames still on screen at timeline position u for a stack of n layers whose rings decay after `inner` other rings:
- * counts down as the stack's rings are swallowed, 0 from swallowTo on.
- */
-export function framesLeft(u: number, n: number, total: number, inner = 0): number {
-  if (u >= ORBIT_PHASES.swallowTo) return 0;
-  const count = inner + n - 1;
-  let gone = 0;
-  for (let k = inner; k < count; k++) gone += smooth(swallowAt(k, count), swallowAt(k, count) + SWALLOW_DUR, u);
-  return Math.round(total * (1 - gone / (n - 1)));
-}
 
 export const entityJoinAt = (k: number) => ORBIT_PHASES.entitiesJoin + ORBIT_PHASES.entityStagger * Math.min(k, 10);
 export const cardJoinAt = (k: number) => ORBIT_PHASES.cardsJoin + ORBIT_PHASES.cardStagger * k;
@@ -104,8 +94,8 @@ export const orbitU = (p: number) => clamp01(p) * U_END;
 export interface OrbitStack {
   /** Block elements, top to bottom, each with `data-layer`. */
   blocks: HTMLElement[];
-  /** Show `n` on the stack's frame counter. */
-  setFrames(n: number): void;
+  /** The stack's frame counter: it has no place in the finale and hides at the start. */
+  counter: HTMLElement;
 }
 
 export interface OrbitSetup {
@@ -118,8 +108,6 @@ export interface OrbitSetup {
   hole: { x: number; y: number };
   /** The idle disk's phase when the finale starts (world art time × idle spin), so the disk carries on unbroken. */
   diskPhase0: number;
-  /** Frames at the start (the counter runs from here to 0). */
-  frames: number;
   /** Null when the stack is off or hidden: the rings then fade in where they form. */
   stack: OrbitStack | null;
   /** The HUD cards: their CSS-px centre and size at the start. */
@@ -169,7 +157,7 @@ export class OrbitPull {
   private gap: number;
   private ringCount: number;
   private touched: { el: HTMLElement; display: string; strata: boolean }[] = [];
-  private lastFrames = -1;
+  private counterVisibility = '';
   /** The latest Act 1 progress, for the world's draw (which asks for poses between our frames). */
   private p = 0;
   private bodies = new Map<object, Body>();
@@ -197,6 +185,10 @@ export class OrbitPull {
       if (!/^#[0-9a-f]{6}$/i.test(r.theme.accent)) throw new Error(`singularity orbit: ${r.id} accent ${r.theme.accent} is not #rrggbb`);
     }
     for (const el of fromStack) this.touched.push({ el, display: el.style.display, strata: el.classList.contains('is-strata') });
+    if (s.stack) {
+      this.counterVisibility = s.stack.counter.style.visibility;
+      s.stack.counter.style.visibility = 'hidden';
+    }
 
     this.diskCanvas = document.createElement('canvas');
     this.diskCanvas.width = s.scene.sw;
@@ -280,7 +272,7 @@ export class OrbitPull {
     return this.toScene(q);
   };
 
-  /** The Landauer band's entities, in orbit: called by the world's draw for each visible one (scene px). */
+  /** Entities and critters on screen, in orbit: called by the world's draw for each visible one (scene px). */
   readonly entityWarp = (key: object, x: number, y: number, w: number, h: number): OrbitPose | null => {
     const k = this.bodies.has(key) ? -1 : [...this.bodies.values()].filter((b) => b.ring >= 1 && b.ring <= ENTITY_RINGS).length;
     const b = this.body(key, 1 + (Math.max(0, k) % ENTITY_RINGS), x, y, Math.max(w, h), entityJoinAt(Math.max(0, k)));
@@ -426,11 +418,6 @@ export class OrbitPull {
     const px = this.px;
 
     for (let i = n - 1; i >= 0; i--) if (!this.rings[i]!.popped && u >= popAt(i, n)) this.pop(i);
-    const frames = framesLeft(u, n, this.s.frames, INNER_RINGS);
-    if (frames !== this.lastFrames) {
-      this.lastFrames = frames;
-      this.s.stack?.setFrames(frames);
-    }
 
     // The live scene dims a little as the hole wakes, then goes dark as the orbits fall in.
     ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
@@ -606,7 +593,7 @@ export class OrbitPull {
       el.style.display = display;
       el.classList.toggle('is-strata', strata);
     }
-    this.s.stack?.setFrames(this.s.frames);
+    if (this.s.stack) this.s.stack.counter.style.visibility = this.counterVisibility;
     this.diskCanvas.width = 0;
     this.diskCanvas.height = 0;
   }

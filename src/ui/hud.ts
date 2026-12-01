@@ -1355,9 +1355,10 @@ ${REVEAL_HTML}`;
       root: this.root,
       clips,
       cursorWarp: (warp) => this.scene!.setCursorWarp(warp),
+      worldWarp: (warp) => this.scene!.setWorldWarp(warp),
       stack: {
         blocks: this.layerStack.blockEls(),
-        setFrames: (n) => this.layerStack.setFrames(framesLabel(n)),
+        counter: this.layerStack.depthEl,
       },
       origin: () => this.scene!.landauerCenterCss(),
       onShowCard: () => {

@@ -5,6 +5,7 @@ import type { HopTuning, SpriteEnv } from '../layers/types';
 import { look } from '../looks';
 import { FONT, SEAM_H, hash, type Band } from './art-common';
 import type { Box, Collectibles } from './collectibles';
+import type { OrbitWarp } from './black-hole';
 import { MotionType } from './motion';
 import { darkestInk, snapColor } from './palettes';
 
@@ -126,6 +127,8 @@ function bandProps(boxes: readonly Box[], b: Band, worldMinY: number, worldMaxY:
 
 export class CritterSystem {
   private seed = -1;
+  /** Set while the Endless finale has the critters in orbit (see setWarp). */
+  private warp: OrbitWarp | null = null;
   private byLayer = new Map<LayerId, CritterState[]>();
   private lastTByLayer = new Map<LayerId, number>();
   private lastGlobalCall = -Infinity;
@@ -207,6 +210,14 @@ export class CritterSystem {
    * Critters perch on the props `b.collectibles` holds from `propsSince` (a `Collectibles.mark()` taken before this
    * band's props were drawn) and report themselves into it as click targets.
    */
+  /**
+   * Hand the critters on screen to the Endless finale: each frame `warp` gets each one's centre and says where to draw
+   * it (the critter still animates itself). While it holds them, dead ones stay dead. Null gives them back.
+   */
+  setWarp(warp: OrbitWarp | null) {
+    this.warp = warp;
+  }
+
   drawBand(
     ctx: CanvasRenderingContext2D,
     layerId: LayerId,
@@ -280,7 +291,7 @@ export class CritterSystem {
         if (!c.alive) continue;
       } else if (!c.motions.has(MotionType.Frozen) && t > 0) {
         if (!c.alive) {
-          if (t >= c.respawnAtT) {
+          if (t >= c.respawnAtT && !this.warp) {
             c.alive = true;
             c.gen++;
             c.variant = (c.variant + 1 + (c.gen % 2)) % 5;
@@ -360,6 +371,20 @@ export class CritterSystem {
       ctx.save();
       ctx.globalAlpha = alpha;
       const drawY = exiting ? sy - Math.round(exitP * 4) : sy;
+      if (this.warp) {
+        // In orbit: posed around its centre (a critter is about 6 px), no exit tag.
+        const pose = this.warp(c, c.x + 3, drawY + 3, 6, 6);
+        if (pose && pose.alpha > 0.01) {
+          ctx.globalAlpha = alpha * pose.alpha;
+          ctx.translate(pose.x, pose.y);
+          ctx.rotate(pose.rot);
+          ctx.scale(pose.scale, pose.scale);
+          ctx.translate(-(c.x + 3), -(drawY + 3));
+          this.drawCritter(ctx, layerId, c, c.x, drawY, c.dir, t, col, chirping, W, hopFrac, perched, b.collectibles);
+        }
+        ctx.restore();
+        continue;
+      }
       this.drawCritter(ctx, layerId, c, c.x, drawY, c.dir, t, col, chirping, W, hopFrac, perched, b.collectibles);
       ctx.restore();
 

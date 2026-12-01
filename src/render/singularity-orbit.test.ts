@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ENDLESS_LAYERS } from '../core/layers';
-import { INNER_RINGS, ORBIT_PHASES, cardJoinAt, entityJoinAt, framesLeft, orbitU, popAt, swallowAt } from './singularity-orbit';
+import { INNER_RINGS, ORBIT_PHASES, cardJoinAt, entityJoinAt, orbitU, popAt, swallowAt } from './singularity-orbit';
 
 const n = ENDLESS_LAYERS.length;
 const P = ORBIT_PHASES;
@@ -32,19 +32,6 @@ describe('singularity orbit timeline', () => {
     expect(P.cursorFallFrom).toBeGreaterThan(swallowAt(INNER_RINGS + n - 2, INNER_RINGS + n - 1));
     expect(P.cursorFallTo).toBeGreaterThan(P.gulpFrom);
     expect(P.cursorFallTo).toBeLessThanOrEqual(P.gulpTo);
-  });
-
-  it('counts the frames down to 0 by swallowTo and never back up, holding while the inner rings go', () => {
-    let last = Infinity;
-    for (let k = 0; k <= 100; k++) {
-      const f = framesLeft(orbitU(k / 100), n, 2562, INNER_RINGS);
-      expect(f).toBeLessThanOrEqual(last);
-      last = f;
-    }
-    expect(framesLeft(0, n, 2562, INNER_RINGS)).toBe(2562);
-    const firstStackRing = swallowAt(INNER_RINGS, INNER_RINGS + n - 1);
-    expect(framesLeft(firstStackRing, n, 2562, INNER_RINGS)).toBe(2562);
-    expect(framesLeft(P.swallowTo, n, 2562, INNER_RINGS)).toBe(0);
   });
 
   it('ends Act 1 with the gulp complete', () => {

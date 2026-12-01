@@ -4,7 +4,7 @@ import type { TierId } from '../core/tiers';
 import { look, reducedMotion } from '../looks';
 import { enforce } from '../core/enforce';
 import { FONT, SEAM_H, hash, type Art, type Band } from './art-common';
-import { LAYER_ART_V4, ensureWorldV4, prewarmNextBand, setActiveTopicV4 } from './art-v4';
+import { LAYER_ART_V4, ensureWorldV4, prewarmNextBand, setActiveTopicV4, setEntityWarp } from './art-v4';
 import { Collectibles } from './collectibles';
 import { CritterSystem } from './critters';
 import { MANUAL_RARITIES, manualEntryById, manualStore } from '../game/manual';
@@ -684,6 +684,15 @@ export class Scene {
    */
   setCursorWarp(warp: OrbitWarp | null) {
     this.cursorWarp = warp;
+  }
+
+  /**
+   * Hand everything living on screen (every band's entities and critters) to the Endless finale, like the cursor:
+   * the world still draws each one, posed where `warp` says. Null gives them back.
+   */
+  setWorldWarp(warp: OrbitWarp | null) {
+    setEntityWarp(warp);
+    this.critters.setWarp(warp);
   }
 
   /** Temporarily hide the scrolling virtual cursor (e.g. while Dottybase takes center stage). */

@@ -10,9 +10,9 @@ import { drawEntity, setPaint } from './v4/kit';
 import { V4_LIBRARIES } from './v4/libraries';
 import { drawSetpiece } from './v4/setpieces';
 import { LANDAUER_DROP, LENS_PHASES, LensWarpGL, lensFrame, type LensGeom, type StackTexture } from './singularity-lens';
-import { ORBIT_PHASES, ORBIT_PULL_MS, OrbitPull, orbitU, type OrbitStack } from './singularity-orbit';
+import { ORBIT_PULL_MS, OrbitPull, type OrbitStack } from './singularity-orbit';
 import { HOLE, setHoleActive, type OrbitWarp } from './black-hole';
-import { setEntityWarp, worldArtTime } from './art-v4';
+import { worldArtTime } from './art-v4';
 import './singularity.css';
 
 /**
@@ -63,6 +63,8 @@ export interface SingularityOpts {
   stack?: OrbitStack;
   /** Hand the player's cursor to the finale (null gives it back): the orbit look puts it in orbit first. */
   cursorWarp?: (warp: OrbitWarp | null) => void;
+  /** Hand every entity and critter on screen to the finale (null gives them back): they follow the cursor in. */
+  worldWarp?: (warp: OrbitWarp | null) => void;
   /** Returns the live screen rect of the victory card so foreground props bounce gently around its perimeter. */
   cardRect: () => DOMRect | null;
 }
@@ -992,7 +994,6 @@ export class SingularityFinale {
       vh: this.vh,
       scene,
       hole: this.opts?.origin?.() ?? { x: scene.left + scene.width / 2, y: scene.top + scene.height / 2 },
-      frames: ENDLESS_SINGULARITY_DEPTH,
       stack: shown,
       toCss,
       onPop: (id) => sound.stackCrunch(id),
@@ -1000,7 +1001,7 @@ export class SingularityFinale {
     // The world's hole wakes: the finale draws its disk from here, and takes the cursor and the band's entities.
     setHoleActive(true);
     this.opts?.cursorWarp?.(pull.cursorWarp);
-    setEntityWarp('landauer', pull.entityWarp);
+    this.opts?.worldWarp?.(pull.entityWarp);
     return pull;
   }
 
@@ -1011,7 +1012,7 @@ export class SingularityFinale {
       this.orbit.dispose();
       setHoleActive(false);
       this.opts?.cursorWarp?.(null);
-      setEntityWarp('landauer', null);
+      this.opts?.worldWarp?.(null);
     }
     this.orbit = null;
     this.orbitCards = [];
@@ -1169,17 +1170,12 @@ export class SingularityFinale {
       s.el.style.opacity = q.opacity.toFixed(3);
       s.el.style.filter = q.red > 0.02 ? `brightness(${(1 - 0.5 * q.red).toFixed(2)}) sepia(${(0.8 * q.red).toFixed(2)}) saturate(${(1 + 2 * q.red).toFixed(2)})` : '';
     });
-    // The emptied stack (just its frame counter by then) is the last thing in, at ret.
-    const { x, y } = this.opts?.origin?.() ?? this.originPoint();
-    const retP = ORBIT_PHASES.swallowTo / orbitU(1);
-    this.infallPanels(p, x, y, retP, 0, 0.97, '.layer-stack');
   }
 
   /**
    * HUD panels fall into the hole at (hx, hy) one by one, nearest first: the nearest starts at p = `from`, the farthest
    * `spread` later, and all are gone by `to`:
-   * accelerating, stretched along the line to the hole, curling with it, and reddening. `only` limits it to the panels
-   * matching that selector.
+   * accelerating, stretched along the line to the hole, curling with it, and reddening.
    */
   private infallPanels(
     p: number,
@@ -1188,12 +1184,10 @@ export class SingularityFinale {
     from: number,
     spread: number,
     to: number,
-    only?: string,
   ) {
     const far = Math.hypot(this.vw, this.vh);
     for (const s of this.savedStyles) {
       if (s.el.tagName === 'CANVAS') continue;
-      if (only && !s.el.matches(only)) continue;
       const dx = hx - s.cx;
       const dy = hy - s.cy;
       const dist = Math.hypot(dx, dy);

@@ -37,15 +37,16 @@ for (const id of ALL_LAYER_IDS) {
 
 let mode: PaletteMode = 'full';
 let T = 0;
-/** The Endless finale's hold on one band's entities (see setEntityWarp). */
-let entityWarp: { layer: LayerId; warp: OrbitWarp } | null = null;
+/** The Endless finale's hold on the entities on screen (see setEntityWarp). */
+let entityWarp: OrbitWarp | null = null;
 
 /**
- * Hand a band's visible entities to the Endless finale: each frame `warp` gets each one's natural centre and size and
- * says where to draw it (the entity still draws itself, animation and all). Null gives them back.
+ * Hand every visible entity (whichever band it belongs to) to the Endless finale: each frame `warp` gets each one's
+ * natural centre and size and says where to draw it (the entity still draws itself, animation and all). Null gives
+ * them back.
  */
-export function setEntityWarp(layer: LayerId, warp: OrbitWarp | null) {
-  entityWarp = warp ? { layer, warp } : null;
+export function setEntityWarp(warp: OrbitWarp | null) {
+  entityWarp = warp;
 }
 
 /** The world's art clock (seconds; 0 under reduced motion), as the setpieces see it. */
@@ -218,7 +219,7 @@ function entities(ctx: Ctx, b: Band, id: LayerId) {
   const [y0, y1] = vis(b);
   setPaint(mode, LAYER_ART[id].fog);
   const ft = R(b.top * FAR_F + (b.farShift ?? 0));
-  const warp = entityWarp?.layer === id ? entityWarp.warp : undefined;
+  const warp = entityWarp ?? undefined;
   for (let i = firstAtOrAfter(pl.far, y0 - ft - pl.maxFarH); i < pl.far.length; i++) {
     const e = pl.far[i]!;
     const sy = ft + e.y;
