@@ -1,7 +1,8 @@
 /**
  * Singularity pull, "orbit" look: the real RHS stack unwinds into orbit around the Landauer point.
  *
- * The live scene keeps running under the hole. The stack's bottom block (Landauer) pops first, flies into the point and
+ * The live scene keeps running under the hole. The HUD's cards (the bar's groups, any open panel) leave first: each
+ * flies onto one of the innermost orbits, so they are also the first swallowed. The stack's bottom block (Landauer) pops first, flies into the point and
  * lights it. Every other block then pops off the bottom of the real stack (a clone of the block flies; the stack's own
  * strata rule unsquashes one older layer per pop) and settles into its own ring, written in the stack's 5×7 bitmap font
  * with its 9×9 icon at the same pixel size as on the stack. Rings fill inside-out in pop order and turn at ω ∝ r^-1.5
@@ -18,13 +19,16 @@ export const ORBIT_PULL_MS = 6300;
 const U_END = 0.9;
 
 export const ORBIT_PHASES = {
+  /** The HUD cards leave for their orbits, one every cardStagger. */
+  cardsJoin: 0.005,
+  cardStagger: 0.02,
   /** The bottom block (Landauer) pops and the hole lights. */
-  ignite: 0.05,
+  ignite: 0.09,
   /** First and last of the other pops (deepest first, accelerating). */
-  firstPop: 0.08,
-  lastPop: 0.42,
+  firstPop: 0.12,
+  lastPop: 0.44,
   /** Ring decay window: innermost ring starts at swallowFrom, outermost ends at swallowTo. */
-  swallowFrom: 0.45,
+  swallowFrom: 0.47,
   swallowTo: 0.83,
   /** The hole grows over the whole screen. */
   gulpFrom: 0.85,
@@ -32,6 +36,7 @@ export const ORBIT_PHASES = {
 } as const;
 const SWALLOW_DUR = 0.12;
 const FLY_DUR = 0.07;
+const CARD_FLY = 0.08;
 /** The RHS stack's rule: the deepest this-many blocks are full, the older ones squashed strata. */
 const EXPANDED = 10;
 
@@ -49,19 +54,26 @@ export function popAt(i: number, n: number): number {
   return firstPop + (lastPop - firstPop) * (1 - Math.pow(i / (n - 2), 1.8));
 }
 
-/** When ring `j` (0 = innermost) starts its plunge. */
-export function swallowAt(j: number, n: number): number {
+/** When ring `j` of `rings` (0 = innermost) starts its plunge. */
+export function swallowAt(j: number, rings: number): number {
   const { swallowFrom, swallowTo } = ORBIT_PHASES;
-  return swallowFrom + (swallowTo - SWALLOW_DUR - swallowFrom) * (j / Math.max(1, n - 2));
+  return swallowFrom + (swallowTo - SWALLOW_DUR - swallowFrom) * (j / Math.max(1, rings - 1));
 }
 
-/** Frames still on screen at timeline position u (counts down as rings are swallowed; 0 from swallowTo on). */
-export function framesLeft(u: number, n: number, total: number): number {
+/**
+ * Frames still on screen at timeline position u for a stack of n layers whose rings sit outside `inner` card rings:
+ * counts down as the stack's rings are swallowed, 0 from swallowTo on.
+ */
+export function framesLeft(u: number, n: number, total: number, inner = 0): number {
   if (u >= ORBIT_PHASES.swallowTo) return 0;
+  const rings = inner + n - 1;
   let gone = 0;
-  for (let j = 0; j < n - 1; j++) gone += smooth(swallowAt(j, n), swallowAt(j, n) + SWALLOW_DUR, u);
+  for (let j = inner; j < rings; j++) gone += smooth(swallowAt(j, rings), swallowAt(j, rings) + SWALLOW_DUR, u);
   return Math.round(total * (1 - gone / (n - 1)));
 }
+
+/** When HUD card k leaves for its orbit. */
+export const cardJoinAt = (k: number) => ORBIT_PHASES.cardsJoin + ORBIT_PHASES.cardStagger * k;
 
 /** Map Act 1 progress p ∈ [0, 1] onto the orbit timeline. */
 export const orbitU = (p: number) => clamp01(p) * U_END;
@@ -86,6 +98,8 @@ export interface OrbitSetup {
   frames: number;
   /** Null when the stack is off or hidden: the rings then fade in where they form. */
   stack: OrbitStack | null;
+  /** The HUD cards that join the orbit first: their CSS-px centre and size at the start. */
+  cards: { cx: number; cy: number; w: number; h: number }[];
   /** Convert a client rect coordinate to CSS px (UI zoom). */
   toCss: (px: number) => number;
   onPop: (id: LayerId) => void;
@@ -119,6 +133,9 @@ export class OrbitPull {
   private gap: number;
   private touched: { el: HTMLElement; display: string; strata: boolean }[] = [];
   private lastFrames = -1;
+  /** Card rings (innermost) and all rings. */
+  private m: number;
+  private ringCount: number;
 
   constructor(private s: OrbitSetup) {
     const fromStack = s.stack?.blocks ?? [];
@@ -160,10 +177,11 @@ export class OrbitPull {
 
     // Orbits fit the screen around the hole (the outer ones may run off the sides, never off the top or bottom).
     const px = s.scene.width / s.scene.sw;
-    const n = this.rings.length;
+    this.m = s.cards.length;
+    this.ringCount = this.m + this.rings.length - 1;
     this.r0 = 22 * px;
     const rMax = Math.min(0.46 * s.vw, (Math.min(s.hole.y, s.vh - s.hole.y) - 16) / K);
-    this.gap = Math.max(4, (rMax - this.r0) / Math.max(1, n - 2));
+    this.gap = Math.max(4, (rMax - this.r0) / Math.max(1, this.ringCount - 1));
   }
 
   /** Pixel sprite of one glyph (or the ring's icon) in the ring's colours, reddened by `t` (quantized, cached). */
@@ -201,8 +219,8 @@ export class OrbitPull {
   }
 
   /** Ring j's radius and decay at timeline u (j = 0 innermost). */
-  private orbit(j: number, n: number, u: number, R: number) {
-    const dec = smooth(swallowAt(j, n), swallowAt(j, n) + SWALLOW_DUR, u);
+  private orbit(j: number, u: number, R: number) {
+    const dec = smooth(swallowAt(j, this.ringCount), swallowAt(j, this.ringCount) + SWALLOW_DUR, u);
     const r = lerp(this.r0 + j * this.gap, R * 0.9, Math.pow(dec, 2.2));
     return { r, dec };
   }
@@ -254,7 +272,7 @@ export class OrbitPull {
     const px = scene.width / scene.sw;
 
     for (let i = n - 1; i >= 0; i--) if (!this.rings[i]!.popped && u >= popAt(i, n)) this.pop(i);
-    const frames = framesLeft(u, n, this.s.frames);
+    const frames = framesLeft(u, n, this.s.frames, this.m);
     if (frames !== this.lastFrames) {
       this.lastFrames = frames;
       this.s.stack?.setFrames(frames);
@@ -342,7 +360,7 @@ export class OrbitPull {
       // The ring text takes over from the flying block as it lands (or fades in when there is no stack).
       const arrive = smooth(p0 + FLY_DUR * 0.75, p0 + FLY_DUR, u);
       if (arrive <= 0) continue;
-      const { r, dec } = this.orbit(n - 2 - i, n, u, R);
+      const { r, dec } = this.orbit(this.m + n - 2 - i, u, R);
       if (r < R * 1.05) continue;
       const alphaBase = arrive * (1 - smooth(0.85, 1, dec));
       if (alphaBase <= 0.01) continue;
@@ -399,7 +417,7 @@ export class OrbitPull {
         ty = hole.y;
         endScale = 0.05;
       } else {
-        const { r } = this.orbit(n - 2 - i, n, u, R);
+        const { r } = this.orbit(this.m + n - 2 - i, u, R);
         const a = this.ringStartAngle(i, r, t);
         tx = hole.x + r * Math.cos(a);
         ty = hole.y + r * Math.sin(a) * K;
@@ -414,6 +432,43 @@ export class OrbitPull {
       f.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px) rotate(${((rot * fly * 180) / Math.PI).toFixed(1)}deg) scale(${sc.toFixed(3)})`;
       f.style.opacity = String(1 - smooth(0.8, 1, fly));
     });
+  }
+
+  /**
+   * Where HUD card k sits at Act 1 progress p, as a CSS transform relative to its starting centre, plus its opacity
+   * and redshift (0..1). It flies out to its orbit (innermost rings), turns with it, and plunges first.
+   */
+  cardPose(k: number, p: number): { dx: number; dy: number; rotDeg: number; scale: number; opacity: number; red: number } {
+    const card = this.s.cards[k];
+    if (!card) throw new Error(`singularity orbit: no card ${k}`);
+    const u = orbitU(p);
+    const t = (p * ORBIT_PULL_MS) / 1000;
+    const { hole, scene } = this.s;
+    const px = scene.width / scene.sw;
+    const R = (5 + 5 * smooth(ORBIT_PHASES.ignite, ORBIT_PHASES.ignite + 0.07, u)) * px;
+    const j0 = cardJoinAt(k);
+    const fly = smooth(j0, j0 + CARD_FLY, u);
+    const { r, dec } = this.orbit(k, u, R);
+    const om = 0.77 * Math.pow((40 * px) / r, 1.5);
+    const a = 1.1 + (k * 2 * Math.PI) / Math.max(1, this.m) - t * om;
+    const tx = hole.x + r * Math.cos(a);
+    const ty = hole.y + r * Math.sin(a) * K;
+    const tan = Math.atan2(Math.cos(a) * K, -Math.sin(a));
+    // Shrink to a fraction of the orbit so a card reads as a card in orbit, not a wall across it.
+    const fit = Math.min(0.5, (0.3 * 2 * Math.PI * r * 0.75) / Math.max(1, card.w), (this.gap * 1.6) / Math.max(1, card.h));
+    const arc = Math.sin(fly * Math.PI) * -40;
+    const near = 1 - smooth(R, R * 5, r);
+    const dop = 0.55 + 0.45 * -Math.cos(a);
+    // Behind the hole the disk hides it (the DOM sits above the canvas, so fade it out there).
+    const behind = Math.sin(a) < 0 && Math.abs(tx - hole.x) < R * 1.6 ? 1 - near * 0.5 : 0;
+    return {
+      dx: (tx - card.cx) * fly,
+      dy: (ty - card.cy) * fly + arc,
+      rotDeg: ((tan * fly) * 180) / Math.PI,
+      scale: lerp(1, fit * (1 + 0.6 * near), fly),
+      opacity: lerp(1, 0.45 + 0.55 * dop, fly) * (1 - smooth(0.7, 1, dec)) * (1 - behind * fly),
+      red: Math.max(near, dec * 0.6) * fly,
+    };
   }
 
   /** Remove the flyers and put the real stack back as it was. */

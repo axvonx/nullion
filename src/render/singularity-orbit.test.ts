@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ENDLESS_LAYERS } from '../core/layers';
-import { ORBIT_PHASES, framesLeft, orbitU, popAt, swallowAt } from './singularity-orbit';
+import { ORBIT_PHASES, cardJoinAt, framesLeft, orbitU, popAt, swallowAt } from './singularity-orbit';
 
 const n = ENDLESS_LAYERS.length;
 
@@ -13,8 +13,8 @@ describe('singularity orbit timeline', () => {
   });
 
   it('swallows the rings inside-out and finishes before the gulp', () => {
-    for (let j = 0; j < n - 2; j++) expect(swallowAt(j + 1, n)).toBeGreaterThan(swallowAt(j, n));
-    expect(swallowAt(0, n)).toBe(ORBIT_PHASES.swallowFrom);
+    for (let j = 0; j < n - 2; j++) expect(swallowAt(j + 1, n - 1)).toBeGreaterThan(swallowAt(j, n - 1));
+    expect(swallowAt(0, n - 1)).toBe(ORBIT_PHASES.swallowFrom);
     expect(ORBIT_PHASES.swallowTo).toBeLessThanOrEqual(ORBIT_PHASES.gulpFrom);
   });
 
@@ -27,6 +27,14 @@ describe('singularity orbit timeline', () => {
     }
     expect(framesLeft(0, n, 2562)).toBe(2562);
     expect(framesLeft(ORBIT_PHASES.swallowTo, n, 2562)).toBe(0);
+  });
+
+  it('sends the HUD cards first: they leave before the stack pops and are swallowed before any layer', () => {
+    const cards = 4;
+    expect(cardJoinAt(cards - 1)).toBeLessThan(ORBIT_PHASES.ignite);
+    for (let k = 0; k < cards; k++) expect(swallowAt(k, cards + n - 1)).toBeLessThan(swallowAt(cards, cards + n - 1));
+    // The counter only counts the stack: it holds while the cards go.
+    expect(framesLeft(swallowAt(cards, cards + n - 1), n, 2562, cards)).toBe(2562);
   });
 
   it('ends Act 1 with the gulp complete', () => {

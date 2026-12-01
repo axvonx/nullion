@@ -575,6 +575,8 @@ export class SingularityFinale {
   private warpGL: SingularityWarpGL | null = null;
   private lens: LensRun | null = null;
   private orbit: OrbitPull | null = null;
+  /** The orbit look's HUD cards (the bar's groups, any open panel), in card order. */
+  private orbitCards: SavedStyle[] = [];
   private bgScale = 1;
   /** Act 1 length for the active look (the orbit look runs longer). */
   private pullMs = PULL_MS;
@@ -644,8 +646,7 @@ export class SingularityFinale {
     if (!this.reduced && sceneCanvas && sceneCanvas.width > 0 && pullLook === 'lens') {
       this.lens = this.startLens(sceneCanvas);
     } else if (!this.reduced && sceneCanvas && sceneCanvas.width > 0 && pullLook === 'orbit') {
-      this.orbit = this.startOrbit(sceneCanvas);
-      this.pullMs = ORBIT_PULL_MS;
+      this.pullMs = ORBIT_PULL_MS; // the orbit itself starts once the panels are captured (its cards are panels)
     } else {
       this.stackStrip = this.reduced ? null : bakeTraversedStackStrip(sceneCanvas, this.vw, this.vh);
     }
@@ -658,6 +659,7 @@ export class SingularityFinale {
 
     // Capture every visible UI panel in #app so Act 1 can spaghettify & pull them inward from the sides.
     this.capturePanels();
+    if (this.pullMs === ORBIT_PULL_MS && sceneCanvas) this.orbit = this.startOrbit(sceneCanvas);
 
     // Hide the live canvas.scene while Act 1's smooth-distorted stack snapshot owns the screen.
     // (The orbit look keeps it: the hole opens over the live scene.)
@@ -757,24 +759,29 @@ export class SingularityFinale {
       const el = this.root.querySelector<HTMLElement>(sel);
       if (el && !el.hidden) els.push(el);
     }
-    for (const el of els) {
-      const r = el.getBoundingClientRect();
-      const computed = window.getComputedStyle(el).transform;
-      const baseTransform = computed && computed !== 'none' ? computed : '';
-      this.savedStyles.push({
-        el,
-        transform: el.style.transform,
-        baseTransform,
-        transformOrigin: el.style.transformOrigin,
-        opacity: el.style.opacity,
-        filter: el.style.filter,
-        transition: el.style.transition,
-        cx: toCss(r.left + r.width / 2),
-        cy: toCss(r.top + r.height / 2),
-      });
-      el.style.transition = 'none';
-      el.style.transformOrigin = 'center center';
-    }
+    for (const el of els) this.saveStyle(el);
+  }
+
+  /** Note a panel's styles (restored by `restorePanels`) and its centre, and free its transform for Act 1. */
+  private saveStyle(el: HTMLElement): SavedStyle {
+    const r = el.getBoundingClientRect();
+    const computed = window.getComputedStyle(el).transform;
+    const baseTransform = computed && computed !== 'none' ? computed : '';
+    const saved: SavedStyle = {
+      el,
+      transform: el.style.transform,
+      baseTransform,
+      transformOrigin: el.style.transformOrigin,
+      opacity: el.style.opacity,
+      filter: el.style.filter,
+      transition: el.style.transition,
+      cx: toCss(r.left + r.width / 2),
+      cy: toCss(r.top + r.height / 2),
+    };
+    this.savedStyles.push(saved);
+    el.style.transition = 'none';
+    el.style.transformOrigin = 'center center';
+    return saved;
   }
 
   private restorePanels(keepHiddenExceptConsole = false) {
@@ -961,7 +968,20 @@ export class SingularityFinale {
     const stack = this.opts?.stack;
     // The stack is an expected absence when it's switched off or hidden: the rings then fade in where they form.
     const shown = stack && stack.blocks.length > 0 && stack.blocks[0]!.getBoundingClientRect().width > 0 ? stack : null;
+    // The HUD cards: the bar's three groups fly separately (the bar itself is just their frame), plus any open panel.
+    const cardEls = [
+      ...this.root.querySelectorAll<HTMLElement>('.bar > *'),
+      ...['.reveal', '.notice', '.te-nav'].map((q) => this.root!.querySelector<HTMLElement>(q)),
+    ].filter((el): el is HTMLElement => !!el && !el.hidden && el.getBoundingClientRect().width > 0);
+    const cards: { cx: number; cy: number; w: number; h: number }[] = [];
+    this.orbitCards = cardEls.map((el) => {
+      const saved = this.savedStyles.find((x) => x.el === el) ?? this.saveStyle(el);
+      const r = el.getBoundingClientRect();
+      cards.push({ cx: saved.cx, cy: saved.cy, w: toCss(r.width), h: toCss(r.height) });
+      return saved;
+    });
     return new OrbitPull({
+      cards,
       root: this.root,
       vw: this.vw,
       vh: this.vh,
@@ -979,6 +999,7 @@ export class SingularityFinale {
     this.lens = null;
     this.orbit?.dispose();
     this.orbit = null;
+    this.orbitCards = [];
     this.warpGL?.dispose();
     this.warpGL = null;
     if (this.stackStrip) {
@@ -1123,24 +1144,45 @@ export class SingularityFinale {
   private renderOrbitPull(ctx: CanvasRenderingContext2D, p: number, orbit: OrbitPull) {
     orbit.render(ctx, p, this.bgScale);
     ctx.setTransform(this.bgScale, 0, 0, this.bgScale, 0, 0);
+    // The prompt box has no place in the finale: it goes at once (it comes back as the end card).
+    const consoleEl = this.root?.querySelector<HTMLElement>('.console');
+    if (consoleEl) consoleEl.style.opacity = String(1 - clamp(p / 0.03, 0, 1));
+    this.orbitCards.forEach((s, k) => {
+      const q = orbit.cardPose(k, p);
+      const warp = `translate(${q.dx.toFixed(1)}px, ${q.dy.toFixed(1)}px) rotate(${q.rotDeg.toFixed(1)}deg) scale(${q.scale.toFixed(3)})`;
+      s.el.style.transform = s.baseTransform ? `${warp} ${s.baseTransform}` : warp;
+      s.el.style.opacity = q.opacity.toFixed(3);
+      s.el.style.filter = q.red > 0.02 ? `brightness(${(1 - 0.5 * q.red).toFixed(2)}) sepia(${(0.8 * q.red).toFixed(2)}) saturate(${(1 + 2 * q.red).toFixed(2)})` : '';
+    });
+    // The emptied stack (just its frame counter by then) is the last thing in, at ret.
     const { x, y } = this.opts?.origin?.() ?? this.originPoint();
     const retP = ORBIT_PHASES.swallowTo / orbitU(1);
-    this.infallPanels(p, x, y, 0.55, 0.2, 0.97, { sel: '.layer-stack', from: retP });
+    this.infallPanels(p, x, y, retP, 0, 0.97, '.layer-stack');
   }
 
   /**
    * HUD panels fall into the hole at (hx, hy) one by one, nearest first: the nearest starts at p = `from`, the farthest
    * `spread` later, and all are gone by `to`:
-   * accelerating, stretched along the line to the hole, curling with it, and reddening. A `late` panel starts at its own time.
+   * accelerating, stretched along the line to the hole, curling with it, and reddening. `only` limits it to the panels
+   * matching that selector.
    */
-  private infallPanels(p: number, hx: number, hy: number, from: number, spread: number, to: number, late?: { sel: string; from: number }) {
+  private infallPanels(
+    p: number,
+    hx: number,
+    hy: number,
+    from: number,
+    spread: number,
+    to: number,
+    only?: string,
+  ) {
     const far = Math.hypot(this.vw, this.vh);
     for (const s of this.savedStyles) {
       if (s.el.tagName === 'CANVAS') continue;
+      if (only && !s.el.matches(only)) continue;
       const dx = hx - s.cx;
       const dy = hy - s.cy;
       const dist = Math.hypot(dx, dy);
-      const start = late && s.el.matches(late.sel) ? late.from : from + spread * clamp(dist / far, 0, 1);
+      const start = from + spread * clamp(dist / far, 0, 1);
       const u = clamp((p - start) / (to - start), 0, 1);
       const fallen = u * u * u;
       // Frame dragging: the path curls around the hole as it closes in.
