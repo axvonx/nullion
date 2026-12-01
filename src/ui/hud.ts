@@ -1354,6 +1354,7 @@ ${REVEAL_HTML}`;
     this.singularity.start({
       root: this.root,
       clips,
+      cursorWarp: (warp) => this.scene!.setCursorWarp(warp),
       stack: {
         blocks: this.layerStack.blockEls(),
         setFrames: (n) => this.layerStack.setFrames(framesLabel(n)),

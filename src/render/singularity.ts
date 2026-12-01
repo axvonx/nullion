@@ -11,6 +11,8 @@ import { V4_LIBRARIES } from './v4/libraries';
 import { drawSetpiece } from './v4/setpieces';
 import { LANDAUER_DROP, LENS_PHASES, LensWarpGL, lensFrame, type LensGeom, type StackTexture } from './singularity-lens';
 import { ORBIT_PHASES, ORBIT_PULL_MS, OrbitPull, orbitU, type OrbitStack } from './singularity-orbit';
+import { HOLE, setHoleActive, type OrbitWarp } from './black-hole';
+import { setEntityWarp, worldArtTime } from './art-v4';
 import './singularity.css';
 
 /**
@@ -59,6 +61,8 @@ export interface SingularityOpts {
   onShowCard: () => void;
   /** The real RHS stack, complete for the run (the orbit look pops its blocks off one by one). */
   stack?: OrbitStack;
+  /** Hand the player's cursor to the finale (null gives it back): the orbit look puts it in orbit first. */
+  cursorWarp?: (warp: OrbitWarp | null) => void;
   /** Returns the live screen rect of the victory card so foreground props bounce gently around its perimeter. */
   cardRect: () => DOMRect | null;
 }
@@ -980,7 +984,8 @@ export class SingularityFinale {
       cards.push({ cx: saved.cx, cy: saved.cy, w: toCss(r.width), h: toCss(r.height) });
       return saved;
     });
-    return new OrbitPull({
+    const pull = new OrbitPull({
+      diskPhase0: worldArtTime() * HOLE.idleSpin,
       cards,
       root: this.root,
       vw: this.vw,
@@ -992,12 +997,22 @@ export class SingularityFinale {
       toCss,
       onPop: (id) => sound.stackCrunch(id),
     });
+    // The world's hole wakes: the finale draws its disk from here, and takes the cursor and the band's entities.
+    setHoleActive(true);
+    this.opts?.cursorWarp?.(pull.cursorWarp);
+    setEntityWarp('landauer', pull.entityWarp);
+    return pull;
   }
 
   private releaseAct1Resources() {
     this.lens?.gl?.dispose();
     this.lens = null;
-    this.orbit?.dispose();
+    if (this.orbit) {
+      this.orbit.dispose();
+      setHoleActive(false);
+      this.opts?.cursorWarp?.(null);
+      setEntityWarp('landauer', null);
+    }
     this.orbit = null;
     this.orbitCards = [];
     this.warpGL?.dispose();

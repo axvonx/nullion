@@ -1,17 +1,24 @@
 /**
- * Singularity pull, "orbit" look: the real RHS stack unwinds into orbit around the Landauer point.
+ * Singularity pull, "orbit" look: everything on screen goes into orbit around the Landauer Limit's black hole.
  *
- * The live scene keeps running under the hole. The HUD's cards (the bar's groups, any open panel) leave first: each
- * flies onto one of the innermost orbits, so they are also the first swallowed. The stack's bottom block (Landauer) pops first, flies into the point and
- * lights it. Every other block then pops off the bottom of the real stack (a clone of the block flies; the stack's own
- * strata rule unsquashes one older layer per pop) and settles into its own ring, written in the stack's 5×7 bitmap font
- * with its 9×9 icon at the same pixel size as on the stack. Rings fill inside-out in pop order and turn at ω ∝ r^-1.5
- * on a tilted disk. They decay inner-first while the stack's real frame counter runs to 0; then the hole swallows the
- * screen (Acts 2–4 take it from there).
+ * The hole is the world's own (`black-hole.ts`, drawn idle by the Landauer setpiece). When the player reaches it, it
+ * activates: the horizon brightens and the disk the world was drawing dim and slow heats up and spins faster (the
+ * finale takes over drawing the same particles). Then, in order, each lifting off and spiralling onto its own orbit:
+ *   1. the player's cursor (the scene still draws it, at the pose given here);
+ *   2. the Landauer band's entities (the world still draws them, animation and all);
+ *   3. the HUD cards (the bar's groups, any open panel: the real elements, moved with transforms);
+ *   4. the RHS stack, popped off the bottom: Landauer falls straight in, every other block (a clone flies; the stack's
+ *      own strata rule unsquashes one older layer per pop) becomes a ring of its name in the stack's bitmap font.
+ * Orbits turn at ω ∝ r^-1.5 on the disk's tilted plane and decay inside-out (entities, cards, then the stack, while
+ * the stack's real frame counter runs to 0). The cursor, innermost, holds on longest and falls in last; then the hole
+ * swallows the screen (Acts 2–4 take it from there).
  */
 import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
+import { look } from '../looks';
 import type { LayerTheme } from '../ui/layer-stack';
+import { DISK, HOLE, diskPoint, type OrbitPose } from './black-hole';
+import { snapColor } from './palettes';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from './v4/watermark';
 
 /** Act 1 length for this look; the timeline below runs on u = p · U_END so the gulp lands right at the blackout. */
@@ -19,26 +26,41 @@ export const ORBIT_PULL_MS = 6300;
 const U_END = 0.9;
 
 export const ORBIT_PHASES = {
-  /** The HUD cards leave for their orbits, one every cardStagger. */
-  cardsJoin: 0.005,
-  cardStagger: 0.02,
-  /** The bottom block (Landauer) pops and the hole lights. */
-  ignite: 0.09,
+  /** The hole lights up (0 → activated). */
+  activated: 0.06,
+  /** The cursor leaves for its orbit. */
+  cursorJoin: 0.015,
+  /** The band's entities follow, one every entityStagger (the stagger stops growing after 10). */
+  entitiesJoin: 0.035,
+  entityStagger: 0.006,
+  /** The HUD cards follow, one every cardStagger. */
+  cardsJoin: 0.06,
+  cardStagger: 0.01,
+  /** The stack's bottom block (Landauer) falls in. */
+  landauerPop: 0.12,
   /** First and last of the other pops (deepest first, accelerating). */
-  firstPop: 0.12,
-  lastPop: 0.44,
-  /** Ring decay window: innermost ring starts at swallowFrom, outermost ends at swallowTo. */
-  swallowFrom: 0.47,
+  firstPop: 0.15,
+  lastPop: 0.46,
+  /** Ring decay window: the innermost decaying ring starts at swallowFrom, the outermost ends at swallowTo. */
+  swallowFrom: 0.49,
   swallowTo: 0.83,
+  /** The cursor, last of all, falls in. */
+  cursorFallFrom: 0.8,
+  cursorFallTo: 0.86,
   /** The hole grows over the whole screen. */
   gulpFrom: 0.85,
   gulpTo: 0.9,
 } as const;
 const SWALLOW_DUR = 0.12;
 const FLY_DUR = 0.07;
-const CARD_FLY = 0.08;
+const JOIN_DUR = 0.08;
 /** The RHS stack's rule: the deepest this-many blocks are full, the older ones squashed strata. */
 const EXPANDED = 10;
+/** Orbits from the hole out: the cursor's, the entities', the cards', then one per stack layer but Landauer. */
+const ENTITY_RINGS = 3;
+const CARD_RINGS = 2;
+/** Rings that decay before the stack's (entities and cards); the cursor's never decays, it falls at the end. */
+export const INNER_RINGS = ENTITY_RINGS + CARD_RINGS;
 
 const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
 const smooth = (a: number, b: number, x: number) => {
@@ -49,30 +71,30 @@ const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 
 /** When layer `i` (0 = top of the stack) pops off. The bottom goes first; the rest accelerate. */
 export function popAt(i: number, n: number): number {
-  if (i === n - 1) return ORBIT_PHASES.ignite;
+  if (i === n - 1) return ORBIT_PHASES.landauerPop;
   const { firstPop, lastPop } = ORBIT_PHASES;
   return firstPop + (lastPop - firstPop) * (1 - Math.pow(i / (n - 2), 1.8));
 }
 
-/** When ring `j` of `rings` (0 = innermost) starts its plunge. */
-export function swallowAt(j: number, rings: number): number {
+/** When decaying ring `k` of `count` (0 = innermost decaying ring) starts its plunge. */
+export function swallowAt(k: number, count: number): number {
   const { swallowFrom, swallowTo } = ORBIT_PHASES;
-  return swallowFrom + (swallowTo - SWALLOW_DUR - swallowFrom) * (j / Math.max(1, rings - 1));
+  return swallowFrom + (swallowTo - SWALLOW_DUR - swallowFrom) * (k / Math.max(1, count - 1));
 }
 
 /**
- * Frames still on screen at timeline position u for a stack of n layers whose rings sit outside `inner` card rings:
+ * Frames still on screen at timeline position u for a stack of n layers whose rings decay after `inner` other rings:
  * counts down as the stack's rings are swallowed, 0 from swallowTo on.
  */
 export function framesLeft(u: number, n: number, total: number, inner = 0): number {
   if (u >= ORBIT_PHASES.swallowTo) return 0;
-  const rings = inner + n - 1;
+  const count = inner + n - 1;
   let gone = 0;
-  for (let j = inner; j < rings; j++) gone += smooth(swallowAt(j, rings), swallowAt(j, rings) + SWALLOW_DUR, u);
+  for (let k = inner; k < count; k++) gone += smooth(swallowAt(k, count), swallowAt(k, count) + SWALLOW_DUR, u);
   return Math.round(total * (1 - gone / (n - 1)));
 }
 
-/** When HUD card k leaves for its orbit. */
+export const entityJoinAt = (k: number) => ORBIT_PHASES.entitiesJoin + ORBIT_PHASES.entityStagger * Math.min(k, 10);
 export const cardJoinAt = (k: number) => ORBIT_PHASES.cardsJoin + ORBIT_PHASES.cardStagger * k;
 
 /** Map Act 1 progress p ∈ [0, 1] onto the orbit timeline. */
@@ -88,17 +110,19 @@ export interface OrbitStack {
 
 export interface OrbitSetup {
   root: HTMLElement;
-  /** CSS viewport size and the scene canvas's CSS rect + pixel grid (for the pixel-art disk). */
+  /** CSS viewport size and the scene canvas's CSS rect + pixel grid. */
   vw: number;
   vh: number;
   scene: { left: number; top: number; width: number; height: number; sw: number; sh: number };
-  /** The Landauer point in CSS px. */
+  /** The hole's centre in CSS px (the Landauer setpiece's centre). */
   hole: { x: number; y: number };
+  /** The idle disk's phase when the finale starts (world art time × idle spin), so the disk carries on unbroken. */
+  diskPhase0: number;
   /** Frames at the start (the counter runs from here to 0). */
   frames: number;
   /** Null when the stack is off or hidden: the rings then fade in where they form. */
   stack: OrbitStack | null;
-  /** The HUD cards that join the orbit first: their CSS-px centre and size at the start. */
+  /** The HUD cards: their CSS-px centre and size at the start. */
   cards: { cx: number; cy: number; w: number; h: number }[];
   /** Convert a client rect coordinate to CSS px (UI zoom). */
   toCss: (px: number) => number;
@@ -118,24 +142,38 @@ interface Ring {
   popped: boolean;
 }
 
-const K = 0.5; // disk tilt: vertical squash of every orbit
+/** A world object (cursor or entity) in orbit: its ring, where it started (scene px), and when it left. */
+interface Body {
+  ring: number;
+  x0: number;
+  y0: number;
+  size: number;
+  join: number;
+  /** Its own angle around the hole at the start, so it spirals out from where it is. */
+  a0: number;
+}
+
+const K = HOLE.tilt; // every orbit lies in the disk's tilted plane
 const RED = '#ff4030';
 const RED_STEPS = 5;
 const ICON = '\u0000';
 
 export class OrbitPull {
   private rings: Ring[];
-  private disk: { f: number; a: number }[];
   private diskCanvas: HTMLCanvasElement;
   private dctx: CanvasRenderingContext2D;
   private sprites = new Map<string, HTMLCanvasElement>();
+  /** CSS px per scene px. */
+  private px: number;
   private r0: number;
   private gap: number;
+  private ringCount: number;
   private touched: { el: HTMLElement; display: string; strata: boolean }[] = [];
   private lastFrames = -1;
-  /** Card rings (innermost) and all rings. */
-  private m: number;
-  private ringCount: number;
+  /** The latest Act 1 progress, for the world's draw (which asks for poses between our frames). */
+  private p = 0;
+  private bodies = new Map<object, Body>();
+  private idleInk: (hex: string) => string;
 
   constructor(private s: OrbitSetup) {
     const fromStack = s.stack?.blocks ?? [];
@@ -160,29 +198,150 @@ export class OrbitPull {
     }
     for (const el of fromStack) this.touched.push({ el, display: el.style.display, strata: el.classList.contains('is-strata') });
 
-    let seed = 7;
-    const rnd = () => {
-      seed = (seed + 0x6d2b79f5) | 0;
-      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
-      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-    };
-    this.disk = Array.from({ length: 260 }, () => ({ f: Math.pow(rnd(), 1.6), a: rnd() * Math.PI * 2 }));
     this.diskCanvas = document.createElement('canvas');
     this.diskCanvas.width = s.scene.sw;
     this.diskCanvas.height = s.scene.sh;
     const dctx = this.diskCanvas.getContext('2d');
     if (!dctx) throw new Error('singularity orbit: no 2D context');
     this.dctx = dctx;
+    // The idle disk's colours as the world drew them (snapped to the Landauer palette), so activation starts unbroken.
+    const pal = LAYER_ART.landauer.palette;
+    this.idleInk = look('palette') === 'per-layer' ? (hex) => snapColor(hex, pal) : (hex) => hex;
 
-    // Orbits fit the screen around the hole (the outer ones may run off the sides, never off the top or bottom).
-    const px = s.scene.width / s.scene.sw;
-    this.m = s.cards.length;
-    this.ringCount = this.m + this.rings.length - 1;
-    this.r0 = 22 * px;
-    const rMax = Math.min(0.46 * s.vw, (Math.min(s.hole.y, s.vh - s.hole.y) - 16) / K);
+    // Orbits fill the screen out from just past the shadow (the outer ones may run off the sides, not the top/bottom).
+    this.px = s.scene.width / s.scene.sw;
+    this.ringCount = 1 + INNER_RINGS + this.rings.length - 1;
+    this.r0 = HOLE.R * 1.45 * this.px;
+    const rMax = Math.min(0.62 * s.vw, (Math.min(s.hole.y - s.scene.top, s.scene.top + s.scene.height - s.hole.y) - 6) / K);
     this.gap = Math.max(4, (rMax - this.r0) / Math.max(1, this.ringCount - 1));
   }
+
+  // ---------------------------------------------------------------------------------------------
+  // Orbits
+
+  /** Ring j's radius (CSS px) and decay at timeline u. Ring 0 (the cursor's) never decays: the cursor falls at the end. */
+  private orbit(j: number, u: number, R: number) {
+    const base = this.r0 + j * this.gap;
+    if (j === 0) {
+      const fall = smooth(ORBIT_PHASES.cursorFallFrom, ORBIT_PHASES.cursorFallTo, u);
+      return { r: lerp(base, R * 0.9, fall * fall), dec: fall };
+    }
+    const count = this.ringCount - 1;
+    const k = j - 1;
+    const dec = smooth(swallowAt(k, count), swallowAt(k, count) + SWALLOW_DUR, u);
+    return { r: lerp(base, R * 0.9, Math.pow(dec, 2.2)), dec };
+  }
+
+  /** Angular speed at radius r (CSS px): Keplerian, brisk enough to read as a whirlpool. */
+  private omega(r: number): number {
+    return 1.15 * Math.pow((HOLE.R * 3 * this.px) / r, 1.5);
+  }
+
+  private holeR(): number {
+    return HOLE.R * this.px;
+  }
+
+  private stackRing(i: number): number {
+    return 1 + INNER_RINGS + (this.rings.length - 2 - i);
+  }
+
+  /**
+   * Pose of a body on its orbit at u, in CSS px: it lifts off from (x0, y0) at `join`, spirals onto ring `ring` from its
+   * own angle, and turns with it. `fit` is the scale it settles at. Hidden behind the shadow; fades as its orbit decays.
+   */
+  private bodyPose(b: Body, u: number, t: number, fit: number) {
+    const { hole } = this.s;
+    const R = this.holeR();
+    const fly = smooth(b.join, b.join + JOIN_DUR, u);
+    const { r, dec } = this.orbit(b.ring, u, R);
+    const tJoin = (b.join / U_END) * (ORBIT_PULL_MS / 1000);
+    const a = b.a0 - (t - tJoin) * this.omega(r);
+    const tx = hole.x + r * Math.cos(a);
+    const ty = hole.y + r * Math.sin(a) * K;
+    const tan = Math.atan2(Math.cos(a) * K, -Math.sin(a));
+    const lift = Math.sin(fly * Math.PI) * -18 * this.px;
+    const near = 1 - smooth(R, R * 1.6, r);
+    const dop = 0.55 + 0.45 * -Math.cos(a);
+    const behind = Math.sin(a) < 0 && behindShadow(tx - hole.x, ty - hole.y, R * 1.05) ? fly : 0;
+    return {
+      x: lerp(b.x0, tx, fly),
+      y: lerp(b.y0, ty, fly) + lift,
+      rot: wrap(tan) * fly,
+      scale: lerp(1, fit * (1 + 0.5 * near), fly),
+      alpha: lerp(1, 0.5 + 0.5 * dop, fly) * (1 - smooth(0.7, 1, dec)) * (1 - behind),
+      red: Math.max(near, dec * 0.6) * fly,
+    };
+  }
+
+  /** The scene's cursor, in orbit: called by the scene's draw with the cursor's resting centre (scene px). */
+  readonly cursorWarp = (key: object, x: number, y: number): OrbitPose | null => {
+    const b = this.body(key, 0, x, y, 12, ORBIT_PHASES.cursorJoin);
+    const q = this.bodyPose(b, orbitU(this.p), this.t(), 1);
+    return this.toScene(q);
+  };
+
+  /** The Landauer band's entities, in orbit: called by the world's draw for each visible one (scene px). */
+  readonly entityWarp = (key: object, x: number, y: number, w: number, h: number): OrbitPose | null => {
+    const k = this.bodies.has(key) ? -1 : [...this.bodies.values()].filter((b) => b.ring >= 1 && b.ring <= ENTITY_RINGS).length;
+    const b = this.body(key, 1 + (Math.max(0, k) % ENTITY_RINGS), x, y, Math.max(w, h), entityJoinAt(Math.max(0, k)));
+    // Shrink big ones to about a ring's width; small trinkets keep their size.
+    const fit = Math.min(1, (this.gap * 2.2) / this.px / Math.max(1, b.size));
+    return this.toScene(this.bodyPose(b, orbitU(this.p), this.t(), fit));
+  };
+
+  /** Card k's pose (CSS transform relative to its start, opacity, redshift 0..1). */
+  cardPose(k: number, p: number): { dx: number; dy: number; rotDeg: number; scale: number; opacity: number; red: number } {
+    const card = this.s.cards[k];
+    if (!card) throw new Error(`singularity orbit: no card ${k}`);
+    const b = this.bodyCss(card, k);
+    const fit = Math.min(0.5, (0.3 * 2 * Math.PI * this.r0) / Math.max(1, card.w), (this.gap * 1.6) / Math.max(1, card.h));
+    const q = this.bodyPose(b, orbitU(p), (p * ORBIT_PULL_MS) / 1000, fit);
+    return { dx: q.x - card.cx, dy: q.y - card.cy, rotDeg: (q.rot * 180) / Math.PI, scale: q.scale, opacity: q.alpha, red: q.red };
+  }
+
+  private cardBodies: Body[] = [];
+  private bodyCss(card: { cx: number; cy: number; w: number; h: number }, k: number): Body {
+    let b = this.cardBodies[k];
+    if (!b) {
+      const { hole } = this.s;
+      b = {
+        ring: 1 + ENTITY_RINGS + (k % CARD_RINGS),
+        x0: card.cx,
+        y0: card.cy,
+        size: Math.max(card.w, card.h),
+        join: cardJoinAt(k),
+        a0: Math.atan2((card.cy - hole.y) / K, card.cx - hole.x),
+      };
+      this.cardBodies[k] = b;
+    }
+    return b;
+  }
+
+  /** A world body by key, created on first sight at its scene-px resting centre. */
+  private body(key: object, ring: number, x: number, y: number, size: number, join: number): Body {
+    let b = this.bodies.get(key);
+    if (!b) {
+      const { scene, hole } = this.s;
+      const cx = scene.left + x * this.px;
+      const cy = scene.top + y * this.px;
+      b = { ring, x0: cx, y0: cy, size, join, a0: Math.atan2((cy - hole.y) / K, cx - hole.x) };
+      this.bodies.set(key, b);
+    }
+    return b;
+  }
+
+  private t(): number {
+    return (this.p * ORBIT_PULL_MS) / 1000;
+  }
+
+  /** A CSS-px pose to the scene's px. */
+  private toScene(q: { x: number; y: number; rot: number; scale: number; alpha: number }): OrbitPose {
+    const { scene } = this.s;
+    return { x: (q.x - scene.left) / this.px, y: (q.y - scene.top) / this.px, rot: q.rot, scale: q.scale, alpha: q.alpha };
+  }
+
+  // ---------------------------------------------------------------------------------------------
+  // The stack
 
   /** Pixel sprite of one glyph (or the ring's icon) in the ring's colours, reddened by `t` (quantized, cached). */
   private sprite(ch: string, ring: Ring, t: number): HTMLCanvasElement {
@@ -218,18 +377,9 @@ export class OrbitPull {
     return c;
   }
 
-  /** Ring j's radius and decay at timeline u (j = 0 innermost). */
-  private orbit(j: number, u: number, R: number) {
-    const dec = smooth(swallowAt(j, this.ringCount), swallowAt(j, this.ringCount) + SWALLOW_DUR, u);
-    const r = lerp(this.r0 + j * this.gap, R * 0.9, Math.pow(dec, 2.2));
-    return { r, dec };
-  }
-
-  /** Where ring i's text begins: it turns at ω ∝ r^-1.5. */
+  /** Where stack ring i's text begins. */
   private ringStartAngle(i: number, r: number, t: number): number {
-    const px = this.s.scene.width / this.s.scene.sw;
-    const om = 0.77 * Math.pow((40 * px) / r, 1.5);
-    return i * 0.7 - t * om;
+    return i * 0.7 - t * this.omega(r);
   }
 
   private pop(i: number) {
@@ -263,61 +413,52 @@ export class OrbitPull {
     left.forEach((rg, k) => rg.el!.classList.toggle('is-strata', k < squash));
   }
 
+  // ---------------------------------------------------------------------------------------------
+  // Drawing
+
   /** Draw Act 1 at progress p onto the CSS-px background context `ctx` (drawn at `bgScale` device px per CSS px). */
   render(ctx: CanvasRenderingContext2D, p: number, bgScale: number) {
+    this.p = p;
     const u = orbitU(p);
-    const t = (p * ORBIT_PULL_MS) / 1000;
+    const t = this.t();
     const { vw, vh, hole, scene } = this.s;
     const n = this.rings.length;
-    const px = scene.width / scene.sw;
+    const px = this.px;
 
     for (let i = n - 1; i >= 0; i--) if (!this.rings[i]!.popped && u >= popAt(i, n)) this.pop(i);
-    const frames = framesLeft(u, n, this.s.frames, this.m);
+    const frames = framesLeft(u, n, this.s.frames, INNER_RINGS);
     if (frames !== this.lastFrames) {
       this.lastFrames = frames;
       this.s.stack?.setFrames(frames);
     }
 
-    // The live scene dims under the hole, then goes dark as the orbits fall in.
+    // The live scene dims a little as the hole wakes, then goes dark as the orbits fall in.
     ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
     ctx.imageSmoothingEnabled = false;
-    ctx.fillStyle = `rgba(0,0,0,${(0.55 * smooth(0, 0.14, u) + 0.45 * smooth(0.45, 0.85, u)).toFixed(3)})`;
+    ctx.fillStyle = `rgba(0,0,0,${(0.3 * smooth(0, 0.14, u) + 0.7 * smooth(0.45, 0.85, u)).toFixed(3)})`;
     ctx.fillRect(0, 0, vw, vh);
 
-    const lit = smooth(ORBIT_PHASES.ignite, ORBIT_PHASES.ignite + 0.07, u);
-    const Rs = 5 + 5 * lit; // scene px
-    const R = Rs * px; // CSS px
-    const phase = t * (1.4 + 4 * u * u);
+    const lit = smooth(0, ORBIT_PHASES.activated, u);
+    const R = this.holeR();
+    const Rs = HOLE.R;
+    // The disk carries on from the idle spin, then spins up.
+    const phase = this.s.diskPhase0 + t * HOLE.idleSpin + lit * t * (0.9 + 2.6 * u * u);
     const hs = { x: (hole.x - scene.left) / px, y: (hole.y - scene.top) / px };
 
-    const blitDisk = (part: 'back' | 'core' | 'front') => {
+    const blit = (part: 'back' | 'core' | 'front') => {
       const d = this.dctx;
       d.clearRect(0, 0, scene.sw, scene.sh);
-      if (part === 'core') {
-        if (lit <= 0) return;
-        d.fillStyle = '#000';
-        d.beginPath();
-        d.arc(hs.x, hs.y, Rs, 0, Math.PI * 2);
-        d.fill();
-        d.globalAlpha = lit;
-        d.strokeStyle = '#9ce0ff';
-        d.lineWidth = 1;
-        d.beginPath();
-        d.arc(hs.x, hs.y, Rs + 0.5, 0, Math.PI * 2);
-        d.stroke();
-        d.globalAlpha = 1;
-      } else {
-        this.drawDisk(hs.x, hs.y, Rs, phase, lit, part);
-      }
+      if (part === 'core') this.drawCore(hs.x, hs.y, Rs, lit);
+      else this.drawDisk(hs.x, hs.y, Rs, phase, lit, part);
       ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
       ctx.drawImage(this.diskCanvas, scene.left, scene.top, scene.width, scene.height);
     };
 
-    blitDisk('back');
+    blit('back');
     this.drawRings(ctx, 'back', u, t, R, bgScale);
-    blitDisk('core');
+    blit('core');
     this.drawRings(ctx, 'front', u, t, R, bgScale);
-    blitDisk('front');
+    blit('front');
     ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
     this.moveFlyers(u, t, R);
 
@@ -330,23 +471,46 @@ export class OrbitPull {
     }
   }
 
-  private drawDisk(hx: number, hy: number, R: number, phase: number, alpha: number, half: 'back' | 'front') {
-    if (alpha <= 0) return;
-    const c = this.dctx;
-    for (const p of this.disk) {
-      const rr = R * (1.35 + 2.6 * p.f);
-      const a = p.a + phase * Math.pow((R * 1.35) / rr, 1.5);
-      if (Math.sin(a) < 0 !== (half === 'back')) continue;
-      const dop = 0.55 + 0.45 * -Math.cos(a); // the side coming toward us is brighter
+  /**
+   * The horizon brightening. The shadow itself is the world's (under this canvas), so the live cursor and entities stay
+   * visible over it; what passes behind the hole is clipped out instead (see `behindShadow`).
+   */
+  private drawCore(hx: number, hy: number, R: number, lit: number) {
+    const d = this.dctx;
+    if (lit <= 0) return;
+    d.globalAlpha = lit;
+    d.fillStyle = '#9ce0ff';
+    const ring = R + 1;
+    const steps = Math.ceil(ring * 6.5);
+    for (let k = 0; k < steps; k++) {
+      const a = (k * Math.PI * 2) / steps;
+      d.fillRect(Math.round(hx + Math.cos(a) * ring), Math.round(hy + Math.sin(a) * ring), 1, 1);
+    }
+    d.globalAlpha = 1;
+  }
+
+  /** The world's disk particles, from their idle greys heating to white-hot inside, orange, then violet at the edge. */
+  private drawDisk(hx: number, hy: number, R: number, phase: number, lit: number, half: 'back' | 'front') {
+    const d = this.dctx;
+    for (const p of DISK) {
+      const { r, a } = diskPoint(p, R, phase);
+      if (Math.sin(a) > 0 !== (half === 'front')) continue;
+      if (half === 'back' && behindShadow(r * Math.cos(a), r * Math.sin(a) * K, R)) continue;
+      const idle = this.idleInk(p.f < 0.35 && Math.cos(a) < 0 ? '#555555' : p.f < 0.6 ? '#333333' : '#222222');
       const heat = 1 - p.f;
-      c.globalAlpha = alpha * dop * (0.35 + 0.65 * heat);
-      c.fillStyle = heat > 0.7 ? '#fff1c8' : heat > 0.4 ? '#ffb060' : heat > 0.2 ? '#ff7a4c' : '#a05ad0';
-      for (let j = 0; j < 3; j++) {
-        const aj = a - j * 0.06;
-        c.fillRect(Math.round(hx + rr * Math.cos(aj)), Math.round(hy + rr * Math.sin(aj) * K), 1, 1);
+      const hot = heat > 0.7 ? '#fff1c8' : heat > 0.4 ? '#ffb060' : heat > 0.2 ? '#ff7a4c' : '#a05ad0';
+      const dop = 0.55 + 0.45 * -Math.cos(a); // the side turning toward us is brighter
+      d.globalAlpha = lerp(1, dop * (0.4 + 0.6 * heat), lit);
+      d.fillStyle = lit > 0 ? mixAny(idle, hot, lit) : idle;
+      const x = Math.round(hx + r * Math.cos(a));
+      const y = Math.round(hy + r * Math.sin(a) * K);
+      d.fillRect(x, y, 1, 1);
+      if (lit > 0.3) {
+        const at = a - 0.05;
+        d.fillRect(Math.round(hx + r * Math.cos(at)), Math.round(hy + r * Math.sin(at) * K), 1, 1);
       }
     }
-    c.globalAlpha = 1;
+    d.globalAlpha = 1;
   }
 
   /** Ring text: the icon, then the name in the stack's bitmap font, one sprite per glyph along the orbit. */
@@ -360,11 +524,11 @@ export class OrbitPull {
       // The ring text takes over from the flying block as it lands (or fades in when there is no stack).
       const arrive = smooth(p0 + FLY_DUR * 0.75, p0 + FLY_DUR, u);
       if (arrive <= 0) continue;
-      const { r, dec } = this.orbit(this.m + n - 2 - i, u, R);
+      const { r, dec } = this.orbit(this.stackRing(i), u, R);
       if (r < R * 1.05) continue;
       const alphaBase = arrive * (1 - smooth(0.85, 1, dec));
       if (alphaBase <= 0.01) continue;
-      const near = 1 - smooth(R, R * 5, r);
+      const near = 1 - smooth(R, R * 1.6, r);
       const red = Math.max(near, dec * 0.6);
       // A 2× label that would overlap itself on a short orbit drops to 1×.
       const sc = lineWidth(ring.name) * ring.scale > 2 * Math.PI * r * 0.75 ? 1 : ring.scale;
@@ -378,6 +542,7 @@ export class OrbitPull {
         if (Math.sin(am) < 0 !== (pass === 'back')) continue;
         const x = hole.x + r * Math.cos(am);
         const y = hole.y + r * Math.sin(am) * K;
+        if (pass === 'back' && behindShadow(x - hole.x, y - hole.y, R)) continue;
         const rot = Math.atan2(Math.cos(am) * K, -Math.sin(am));
         const dop = 0.55 + 0.45 * -Math.cos(am);
         const spr = this.sprite(ch, ring, red);
@@ -417,7 +582,7 @@ export class OrbitPull {
         ty = hole.y;
         endScale = 0.05;
       } else {
-        const { r } = this.orbit(this.m + n - 2 - i, u, R);
+        const { r } = this.orbit(this.stackRing(i), u, R);
         const a = this.ringStartAngle(i, r, t);
         tx = hole.x + r * Math.cos(a);
         ty = hole.y + r * Math.sin(a) * K;
@@ -434,43 +599,6 @@ export class OrbitPull {
     });
   }
 
-  /**
-   * Where HUD card k sits at Act 1 progress p, as a CSS transform relative to its starting centre, plus its opacity
-   * and redshift (0..1). It flies out to its orbit (innermost rings), turns with it, and plunges first.
-   */
-  cardPose(k: number, p: number): { dx: number; dy: number; rotDeg: number; scale: number; opacity: number; red: number } {
-    const card = this.s.cards[k];
-    if (!card) throw new Error(`singularity orbit: no card ${k}`);
-    const u = orbitU(p);
-    const t = (p * ORBIT_PULL_MS) / 1000;
-    const { hole, scene } = this.s;
-    const px = scene.width / scene.sw;
-    const R = (5 + 5 * smooth(ORBIT_PHASES.ignite, ORBIT_PHASES.ignite + 0.07, u)) * px;
-    const j0 = cardJoinAt(k);
-    const fly = smooth(j0, j0 + CARD_FLY, u);
-    const { r, dec } = this.orbit(k, u, R);
-    const om = 0.77 * Math.pow((40 * px) / r, 1.5);
-    const a = 1.1 + (k * 2 * Math.PI) / Math.max(1, this.m) - t * om;
-    const tx = hole.x + r * Math.cos(a);
-    const ty = hole.y + r * Math.sin(a) * K;
-    const tan = Math.atan2(Math.cos(a) * K, -Math.sin(a));
-    // Shrink to a fraction of the orbit so a card reads as a card in orbit, not a wall across it.
-    const fit = Math.min(0.5, (0.3 * 2 * Math.PI * r * 0.75) / Math.max(1, card.w), (this.gap * 1.6) / Math.max(1, card.h));
-    const arc = Math.sin(fly * Math.PI) * -40;
-    const near = 1 - smooth(R, R * 5, r);
-    const dop = 0.55 + 0.45 * -Math.cos(a);
-    // Behind the hole the disk hides it (the DOM sits above the canvas, so fade it out there).
-    const behind = Math.sin(a) < 0 && Math.abs(tx - hole.x) < R * 1.6 ? 1 - near * 0.5 : 0;
-    return {
-      dx: (tx - card.cx) * fly,
-      dy: (ty - card.cy) * fly + arc,
-      rotDeg: ((tan * fly) * 180) / Math.PI,
-      scale: lerp(1, fit * (1 + 0.6 * near), fly),
-      opacity: lerp(1, 0.45 + 0.55 * dop, fly) * (1 - smooth(0.7, 1, dec)) * (1 - behind * fly),
-      red: Math.max(near, dec * 0.6) * fly,
-    };
-  }
-
   /** Remove the flyers and put the real stack back as it was. */
   dispose() {
     for (const r of this.rings) r.flyer?.remove();
@@ -484,9 +612,28 @@ export class OrbitPull {
   }
 }
 
+/** Is a point (offset from the hole's centre) inside the shadow's disc, where whatever is behind the hole is hidden? */
+function behindShadow(dx: number, dy: number, R: number): boolean {
+  return dx * dx + dy * dy < R * R;
+}
+
+/** Wrap an angle into (-π, π] so a turn eases the short way round. */
+function wrap(a: number): number {
+  return Math.atan2(Math.sin(a), Math.cos(a));
+}
+
 function mix(a: string, b: string, t: number): string {
   const p = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
   const A = p(a);
   const B = p(b);
   return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i]!, t))).join(',')})`;
+}
+
+/** `mix` for a first colour that may come back from the palette snap as #rrggbb or rgb(). */
+function mixAny(a: string, b: string, t: number): string {
+  if (a.startsWith('#')) return mix(a, b, t);
+  const m = /^rgba?\((\d+),\s*(\d+),\s*(\d+)/.exec(a);
+  if (!m) throw new Error(`singularity orbit: unreadable colour ${a}`);
+  const hex = `#${[m[1], m[2], m[3]].map((v) => Number(v).toString(16).padStart(2, '0')).join('')}`;
+  return mix(hex, b, t);
 }

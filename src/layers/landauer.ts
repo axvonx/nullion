@@ -1,9 +1,11 @@
 /** Layer `landauer`: The thermodynamic floor of computation: kT ln 2 per erased bit. */
 import { hash, vis } from '../render/art-common';
+import { DISK, HOLE, diskPoint, holeActive } from '../render/black-hole';
+import { c } from '../render/v4/kit';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
 import { ringMinus3 } from './ring-3';
-import { R, TAU, fill, frame, line, mod, rect, ring } from './shared/draw-kit';
+import { R, TAU, disc, fill, frame, line, mod, rect, ring } from './shared/draw-kit';
 import { aby, sl } from './shared/endless-props';
 import { text, variants } from '../text';
 import type { LayerArt } from './types';
@@ -103,6 +105,26 @@ const ANCHORS: EntityDef[] = [
   ),
 ];
 
+/** The idle hole: disk behind, shadow, dim horizon, disk in front. While the finale owns it, only shadow and horizon. */
+function idleHole(ctx: CanvasRenderingContext2D, cx: number, cy: number, t: number) {
+  const { R, tilt } = HOLE;
+  const phase = t * HOLE.idleSpin;
+  const disk = (front: boolean) => {
+    if (holeActive()) return;
+    for (const p of DISK) {
+      const { r, a } = diskPoint(p, R, phase);
+      if (Math.sin(a) > 0 !== front) continue;
+      // Inner matter a little brighter; the side turning toward us brighter still (both stay dim: it is idle).
+      ctx.fillStyle = c(p.f < 0.35 && Math.cos(a) < 0 ? '#555555' : p.f < 0.6 ? '#333333' : '#222222');
+      ctx.fillRect(Math.round(cx + r * Math.cos(a)), Math.round(cy + r * Math.sin(a) * tilt), 1, 1);
+    }
+  };
+  disk(false);
+  disc(ctx, cx, cy, R, '#000000');
+  ring(ctx, cx, cy, R + 1, '#555555');
+  disk(true);
+}
+
 export const landauer: LayerArt = {
   family: 'ring-3',
   wiki: 'https://en.wikipedia.org/wiki/Landauer%27s_principle',
@@ -138,14 +160,10 @@ export const landauer: LayerArt = {
   },
   setpiece: {
     base: ({ ctx, t, W, cx, top, bot, cy }) => {
-      // Full-bleed Thermodynamic Event Horizon + lone glowing bit (0/1) dissolving into expanding kT ln 2 heat-dissipation ripples!
-      const base = bot - 10;
-      for (const rad of [150, 118, 86, 56]) {
-        ring(ctx, cx, base + 56, rad, rad <= 86 ? '#aaaaaa' : '#555555');
-      }
-      const er = 48 + Math.floor(mod(t * 16, 110));
-      ring(ctx, cx, base + 56, er, '#555555');
-      // Lone glowing bit (0 or 1) hovering above the event horizon, periodically dissolving into expanding heat ripples
+      // The idle black hole at the bottom of computation (the finale's singularity point, `bot + 46`): its shadow, a
+      // dim event horizon and a faint grey disk turning slowly. The finale lights this same hole (render/black-hole.ts).
+      idleHole(ctx, cx, bot + 46, t);
+      // Lone glowing bit (0/1) hovering above the hole, periodically dissolving into kT ln 2 heat ripples.
       const cycle = mod(t * 0.28, 1);
       const bitY = cy - 18;
       if (cycle < 0.65) {

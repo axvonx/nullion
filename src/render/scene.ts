@@ -20,6 +20,7 @@ import { ReactionPaint } from './reaction-paint';
 import { BAYER16, get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
 import { CURSOR_FRAC, MARK_RX, MARK_RY, cursorNudge, markCenter, markExtentY, pixelScale, type CursorForm } from './cursor-geom';
+import type { OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from '../ui/title-logo';
 import { sound } from '../audio/sound';
 import { toCss, uiZoom } from '../ui/ui-scale';
@@ -314,6 +315,8 @@ export class Scene {
     blobHalfH: 0.13,
   };
   private cursorHidden = false;
+  /** Set while the Endless finale has the cursor in orbit (see setCursorWarp). */
+  private cursorWarp: OrbitWarp | null = null;
   /**
    * The frame as the reveal opened. The black region (the core and the darker half of its feather) samples this,
    * not the live frame, so nothing moving behind the reveal (a held jiggle, critters, ambience) flickers through it.
@@ -673,6 +676,14 @@ export class Scene {
     this.vignetteCfg.blobCx = blobCx;
     this.vignetteCfg.blobHalfW = blobHalfW;
     this.vignetteCfg.blobHalfH = blobHalfH;
+  }
+
+  /**
+   * Hand the cursor to the Endless finale: each frame `warp` gets the cursor's resting centre and says where to draw
+   * it (the cursor itself still draws as usual: blink, brackets, glyph). Null gives it back.
+   */
+  setCursorWarp(warp: OrbitWarp | null) {
+    this.cursorWarp = warp;
   }
 
   /** Temporarily hide the scrolling virtual cursor (e.g. while Dottybase takes center stage). */
@@ -1323,7 +1334,23 @@ export class Scene {
     }
     // The reveal's vignette dims the middle beneath the cursor pass, so the cursor and its reaction play in front of it.
     this.drawRevealBuffer(now, reduced, camY, stack);
-    if (!this.cursorHidden) {
+    if (!this.cursorHidden && this.cursorWarp) {
+      // The finale has it: the cursor alone, posed where the finale says (no bubbles or pops).
+      const cx = this.W / 2;
+      const cy = this.cursorY;
+      const pose = this.cursorWarp(this, cx, cy, 0, 0);
+      if (pose && pose.alpha > 0.01) {
+        const ctx = this.ctx;
+        ctx.save();
+        ctx.globalAlpha = pose.alpha;
+        ctx.translate(pose.x, pose.y);
+        ctx.rotate(pose.rot);
+        ctx.scale(pose.scale, pose.scale);
+        ctx.translate(-cx, -cy);
+        this.drawCursor(now, layer.id, reduced);
+        ctx.restore();
+      }
+    } else if (!this.cursorHidden) {
       this.drawBubbles(swayDt, speed, reduced, layer.id);
       this.drawCursor(now, layer.id, reduced);
       this.drawPops(now, layer.id, reduced);

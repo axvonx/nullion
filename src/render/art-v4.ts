@@ -6,6 +6,7 @@ import { offscreen, vis, type Art, type Band } from './art-common';
 import { LAYER_ART } from '../layers';
 import { prewarmPalette, type PaletteMode } from './palettes';
 import { baked, c, checkLibrary, drawEntity, hasBaked, setPaint } from './v4/kit';
+import type { OrbitPose, OrbitWarp } from './black-hole';
 import { V4_LIBRARIES } from './v4/libraries';
 import { FAR_F, type LayerPlacement, type Placed } from './v4/place';
 import { drawSetpiece } from './v4/setpieces';
@@ -36,6 +37,33 @@ for (const id of ALL_LAYER_IDS) {
 
 let mode: PaletteMode = 'full';
 let T = 0;
+/** The Endless finale's hold on one band's entities (see setEntityWarp). */
+let entityWarp: { layer: LayerId; warp: OrbitWarp } | null = null;
+
+/**
+ * Hand a band's visible entities to the Endless finale: each frame `warp` gets each one's natural centre and size and
+ * says where to draw it (the entity still draws itself, animation and all). Null gives them back.
+ */
+export function setEntityWarp(layer: LayerId, warp: OrbitWarp | null) {
+  entityWarp = warp ? { layer, warp } : null;
+}
+
+/** The world's art clock (seconds; 0 under reduced motion), as the setpieces see it. */
+export function worldArtTime(): number {
+  return T;
+}
+
+/** Draw an entity at a finale pose (centre, turn, scale, opacity) instead of its place. */
+function drawPosed(ctx: Ctx, e: Placed, pose: OrbitPose) {
+  if (pose.alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalAlpha = pose.alpha;
+  ctx.translate(pose.x, pose.y);
+  ctx.rotate(pose.rot);
+  ctx.scale(pose.scale, pose.scale);
+  drawEntity(ctx, e.def, e.v, e.look, -e.w / 2, -e.h / 2, e.flip, T + e.ph);
+  ctx.restore();
+}
 
 function use(id: LayerId, b: Band) {
   mode = look('palette') === 'per-layer' ? LAYER_ART[id].palette : 'full';
@@ -190,12 +218,15 @@ function entities(ctx: Ctx, b: Band, id: LayerId) {
   const [y0, y1] = vis(b);
   setPaint(mode, LAYER_ART[id].fog);
   const ft = R(b.top * FAR_F + (b.farShift ?? 0));
+  const warp = entityWarp?.layer === id ? entityWarp.warp : undefined;
   for (let i = firstAtOrAfter(pl.far, y0 - ft - pl.maxFarH); i < pl.far.length; i++) {
     const e = pl.far[i]!;
     const sy = ft + e.y;
     if (sy > y1) break;
     if (sy + e.h < y0) continue;
-    drawEntity(ctx, e.def, e.v, e.look, e.x, sy, e.flip, T + e.ph);
+    const pose = warp?.(e, e.x + e.w / 2, sy + e.h / 2, e.w, e.h);
+    if (pose) drawPosed(ctx, e, pose);
+    else if (!warp) drawEntity(ctx, e.def, e.v, e.look, e.x, sy, e.flip, T + e.ph);
   }
   setPaint(mode, undefined);
   // Only the live scene's full draw reports what it drew; a seam redraw (`from`) repaints the same props.
@@ -205,6 +236,11 @@ function entities(ctx: Ctx, b: Band, id: LayerId) {
     const sy = e.y - b.camY;
     if (sy > y1) break;
     if (sy + e.h < y0) continue;
+    if (warp) {
+      const pose = warp(e, e.x + e.w / 2, sy + e.h / 2, e.w, e.h);
+      if (pose) drawPosed(ctx, e, pose);
+      continue;
+    }
     const flipped = activeTopic ? pickTopicFlip(e, activeTopic.tags, activeTopic.seed) : undefined;
     if (flipped) drawTopicProp(ctx, flipped, e.w, e.h, e.x, sy, T + e.ph, e.v);
     else drawEntity(ctx, e.def, e.v, e.look, e.x, sy, e.flip, T + e.ph);
