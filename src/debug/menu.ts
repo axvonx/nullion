@@ -29,7 +29,8 @@ export interface DebugHooks {
   stackMode(): StackChoice;
   /** Switch Daily / Endless / True Endless; restarts. */
   setStackMode(m: StackChoice): void;
-  triggerSingularity(): Promise<void>;
+  /** Play the Endless finale; `onCardRendered` runs once the end card has finished its entrance. */
+  triggerSingularity(opts?: { onCardRendered?: () => void }): Promise<void>;
   sets: Record<string, AnswerSetSource>;
   quips: DynamicQuipsController;
 }

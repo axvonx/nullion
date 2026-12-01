@@ -3,6 +3,11 @@
  * Desktop: a dock on the right. Phones and narrow windows: a bottom sheet (half / full) that rides above the keyboard.
  */
 
+/* Player mode (player-mode.ts): no debug UI while a set piece plays. */
+.dbg-player :is(.dbg-toggle, .dbg-float-pins, .dbg-insp, #perf) {
+  display: none !important;
+}
+
 .dbg-toggle {
   position: fixed;
   right: 16px;

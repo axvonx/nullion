@@ -8,6 +8,7 @@ import { FORM_IDS, FORM_NAMES, type FormId } from '../ui/forms';
 import { VERSION_LABEL } from '../version';
 import { GLITCH_LINES, TABLE_CHECK_ANIMS, type Demos } from './demos';
 import type { DebugHooks, StackChoice } from './menu';
+import { playerMode } from './player-mode';
 import { quipPanel } from './quip-panel';
 import type { Entry } from './registry';
 
@@ -228,8 +229,23 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       run: () => {
         ui.close();
         demos.cancel();
-        void h.triggerSingularity();
+        // Player mode: no debug UI until the end card has finished rendering.
+        const done = playerMode.enter();
+        h.triggerSingularity({ onCardRendered: done }).catch((err: unknown) => {
+          done();
+          throw err;
+        });
       },
+    },
+    {
+      id: 'events.playerMode',
+      group: 'Events',
+      label: 'Finale in player mode (hide debug UI)',
+      kind: 'toggle',
+      keywords: 'singularity hide inspector clean capture record',
+      get: () => playerMode.isOn(),
+      set: (v) => playerMode.set(v),
+      default: true,
     },
   ];
 

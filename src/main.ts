@@ -274,7 +274,7 @@ async function boot() {
 
   if (DEBUG) {
     let triggeringSingularity = false;
-    const triggerSingularity = async () => {
+    const triggerSingularity = async (opts: { onCardRendered?: () => void } = {}) => {
       if (triggeringSingularity) return;
       triggeringSingularity = true;
       try {
@@ -307,7 +307,7 @@ async function boot() {
         scene.setTarget(approachDepth, true);
         scene.diveTo(ENDLESS_SINGULARITY_DEPTH, 'bitflip', 13, false, () => {
           if (game !== runGame) return;
-          hud.playSingularity(rowsOf(runGame), displayDepth, runGame.puzzle);
+          hud.playSingularity(rowsOf(runGame), displayDepth, runGame.puzzle, opts.onCardRendered);
         });
         hud.update(performance.now(), approachDepth, clock());
       } finally {

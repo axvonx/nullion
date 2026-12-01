@@ -1326,7 +1326,7 @@ ${REVEAL_HTML}`;
   }
 
   /** Play the 4-act Landauer Limit Singularity Finale, culminating in the Endless Victory Card. */
-  playSingularity(rows: RecordRow[], depth: number, puzzle: number) {
+  playSingularity(rows: RecordRow[], depth: number, puzzle: number, onCardRendered?: () => void) {
     if (!this.scene) throw new Error('Hud.playSingularity before bind()');
     if (this.singularityTriggered || this.singularity.isActive) return;
     this.singularityTriggered = true;
@@ -1361,9 +1361,18 @@ ${REVEAL_HTML}`;
       origin: () => this.scene!.landauerCenterCss(),
       onShowCard: () => {
         this.card.show(rows, depth, puzzle, { bottom: true });
+        if (onCardRendered) void this.cardEntranceDone().then(onCardRendered);
       },
       cardRect: () => (this.card.isShown && !this.card.isStowed ? this.els.console!.getBoundingClientRect() : null),
     });
+  }
+
+  /** Resolves when the end card's entrance animations (not its looping ones) have finished, from the next frame on. */
+  private async cardEntranceDone(): Promise<void> {
+    await new Promise((r) => requestAnimationFrame(r));
+    const anims = this.els.console!.getAnimations({ subtree: true }).filter((a) => a.effect?.getComputedTiming().iterations !== Infinity);
+    // A cancelled animation (the card closed mid-entrance) rejects `finished`: that's an expected end, not a failure.
+    await Promise.all(anims.map((a) => a.finished.catch(() => undefined)));
   }
 
   /** End of day: the result card, straight away (no replay): the day's backtrace, most recent frame first. */
