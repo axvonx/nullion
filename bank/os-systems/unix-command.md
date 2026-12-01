@@ -239,6 +239,7 @@ id: unix-command · domain: os-systems · status: approved
 - ngettext (auto)
 - prs (auto)
 - uux (auto)
+- cxref (auto)
 
 ## Heisenbug
 - blkpr (auto)
@@ -475,7 +476,6 @@ id: unix-command · domain: os-systems · status: approved
 - bg (suggested: leak)
 - fg (suggested: leak)
 - wait (suggested: leak)
-- cxref (suggested: race)
 - fc (suggested: race)
 - getopts (suggested: race)
 - jobs (suggested: npe)

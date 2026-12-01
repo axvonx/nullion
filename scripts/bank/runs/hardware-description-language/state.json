@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-28T21:49:22+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-28T21:49:22+00:00",
-   "seconds": 24,
-   "finished": "2026-11-28T21:49:46+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-28T21:49:46+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-28T21:50:12+00:00",
    "seconds": 0,
    "finished": "2026-11-28T21:50:12+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:12:42+00:00",
+   "seconds": 8,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:50+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:12:50+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:50+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:12:50+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:50+00:00"
   }
  },
  "gates": {
@@ -97,8 +115,8 @@
   },
   "link coverage": {
    "stage": "links",
-   "level": "warn",
-   "detail": "24/58 answers have a verified link (41%); prompt link yes"
+   "level": "pass",
+   "detail": "39/60 answers have an article (15 found now) (65%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -152,10 +170,8 @@
   "report": "design/recall/hardware-description-language-probe.md"
  },
  "dupes": [],
- "links": [
-  "24/58 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "7 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/hardware-description-language.md"
+ "links": "39/60 answers have an article (15 found now)",
+ "report": "bank/reports/hardware-description-language.md",
+ "aliases": "1 categories: 0 entries got aliases, 0 proposals",
+ "search": "hardware-description-language: 60 answers, 0 asked, 0 stale dropped"
 }

@@ -59,6 +59,8 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Primo (auto)
 - Routify (auto)
 - Nikola | Nikola Python | Nikola SSG (auto)
+- Hyde (auto)
+- Jupyter Book (auto)
 
 ## Heisenbug
 - 20ful (auto)
@@ -386,5 +388,3 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Remix (suggested: npe)
 - TanStack Start (suggested: leak)
 - Umi | umijs (suggested: leak)
-- Hyde (suggested: race)
-- Jupyter Book (suggested: race)

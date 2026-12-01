@@ -48,6 +48,3 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - deko3d
   note: devkitPro's open-source low-level API for the Nintendo Switch GPU, written by homebrew developers.
-
-## Inbox
-- XVideo (suggested: race)

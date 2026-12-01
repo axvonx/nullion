@@ -37,23 +37,11 @@
    "seconds": 143,
    "finished": "2026-11-30T05:04:56+00:00"
   },
-  "aliases": {
-   "status": "done",
-   "started": "2026-11-30T05:04:56+00:00",
-   "seconds": 160,
-   "finished": "2026-11-30T05:07:35+00:00"
-  },
   "recall": {
    "status": "done",
    "started": "2026-11-30T05:07:35+00:00",
    "seconds": 14,
    "finished": "2026-11-30T05:07:50+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-30T05:07:50+00:00",
-   "seconds": 1,
-   "finished": "2026-11-30T05:07:51+00:00"
   },
   "precision": {
    "status": "done",
@@ -61,17 +49,35 @@
    "seconds": 15,
    "finished": "2026-11-30T05:08:06+00:00"
   },
-  "search": {
-   "status": "done",
-   "started": "2026-11-30T05:08:06+00:00",
-   "seconds": 65,
-   "finished": "2026-11-30T05:09:11+00:00"
-  },
   "report": {
    "status": "done",
    "started": "2026-11-30T05:09:11+00:00",
    "seconds": 0,
    "finished": "2026-11-30T05:09:11+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:11:18+00:00",
+   "seconds": 167,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:05+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:14:05+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:06+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:14:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:07+00:00"
   }
  },
  "gates": {
@@ -93,7 +99,7 @@
   "link coverage": {
    "stage": "links",
    "level": "warn",
-   "detail": "460/2722 answers have an article (67 found now) (17%); score.py looks up the rest itself"
+   "detail": "461/2738 answers have an article (1 found now) (17%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -173,7 +179,7 @@
   ]
  },
  "merge": "2720 tiered answers, 9 in the Inbox",
- "aliases": "1 categories: 33 entries got aliases, 0 proposals",
+ "aliases": "1 categories: 0 entries got aliases, 10 proposals",
  "obvious_origin": "existing",
  "obvious": "typeface: 20 aliases, 2 new answers, 0 promoted from the Inbox; skipped: Garamond (its names match 2 different answers); San Francisco (its names match 2 different answers); Roboto (its names match 2 different answers); Ubuntu (its names match 2 different answers); Courier New (its names match 2 different answers)",
  "sources": "10 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/typeface.md)",
@@ -185,7 +191,7 @@
   "not_members": 0,
   "report": "design/recall/typeface-probe.md"
  },
- "links": "460/2722 answers have an article (67 found now)",
- "search": "typeface: 2722 answers, 426 asked, 251 stale dropped",
+ "links": "461/2738 answers have an article (1 found now)",
+ "search": "typeface: 2738 answers, 0 asked, 0 stale dropped",
  "report": "bank/reports/typeface.md"
 }

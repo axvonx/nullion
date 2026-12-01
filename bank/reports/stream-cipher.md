@@ -63,3 +63,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (32): RC4+ -> RC4, Achterbahn v1 -> Achterbahn, Achterbahn-80 -> Achterbahn, Achterbahn-128 -> Achterbahn, ChaCha6 -> ChaCha20, ChaCha7 -> ChaCha20, ChaCha10 -> ChaCha20, CryptMT v1 -> CryptMT, CryptMT v2 -> CryptMT, CryptMT v3 -> CryptMT, DECIM v1 -> DECIM, DECIM v2 -> DECIM, DECIM-128 -> DECIM, F-FCSR-8 -> F-FCSR, F-FCSR-H -> F-FCSR, F-FCSR-16 -> F-FCSR, Grain v0 -> Grain, Hermes8-128 -> Hermes8, Hermes8F -> Hermes8, Hermes8F-128 -> Hermes8, MICKEY v1 -> MICKEY, MICKEY-128 v1 -> MICKEY, MICKEY v2 -> MICKEY, MICKEY-128 v2 -> MICKEY, Pomaranch v2 -> Pomaranch, Pomaranch v3 -> Pomaranch, Salsa20/5 -> Salsa20, Salsa20/6 -> Salsa20, Salsa20/7 -> Salsa20, Salsa20/8 -> Salsa20, Salsa20/12 -> Salsa20, Salsa20/20 -> Salsa20.
 - Rejected to design/inbox-rejected/stream-cipher.md: 0.
 - Left for you in the Inbox: 1.
+
+### 2026-12-01 03:12 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/stream-cipher.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

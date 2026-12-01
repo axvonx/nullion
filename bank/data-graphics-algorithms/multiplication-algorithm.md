@@ -9,7 +9,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Harvey-van der Hoeven algorithm
 
 ## Null pointer exception
-- Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method (auto)
+- Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method | Polynomial Karatsuba (auto)
 - Shift-and-add multiplication (auto)
 - Booth's algorithm | Booth's multiplication algorithm | Booth algorithm | Booth multiplication | Booth's multiplication | Booth recoding (auto)
 - Russian peasant multiplication | Russian peasant | peasant multiplication | Russian multiplication | doubling and halving (auto)
@@ -76,6 +76,3 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 
 ## Bit Flip
 - Genaille–Lucas rulers
-
-## Inbox
-- Polynomial Karatsuba (suggested: npe)

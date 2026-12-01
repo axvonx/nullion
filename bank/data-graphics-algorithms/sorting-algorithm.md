@@ -36,6 +36,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - Fluxsort (auto)
 - Crumsort (auto)
 - Weak-heap sort (auto)
+- Cartesian tree sort (auto)
 
 ## Heisenbug
 - pdqsort | pattern-defeating quicksort
@@ -82,6 +83,3 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - spaghetti sort
   note: Sorting in O(n) with a fistful of uncooked spaghetti and a table.
-
-## Inbox
-- Cartesian tree sort (suggested: race)

@@ -67,3 +67,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): EE -> EXP.
 - Rejected to design/inbox-rejected/complexity-class.md: 2.
 - Left for you in the Inbox: 14.
+
+### 2026-12-01 03:10 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): DTISP, EEE.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/complexity-class.md: 0.
+- Left for you in the Inbox: 12 (10 unsure, 0 titles to name, 2 clash with a tiered name).

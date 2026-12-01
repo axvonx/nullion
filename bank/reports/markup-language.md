@@ -353,3 +353,14 @@ Bit Flip:
 | links | done | 50 |
 | precision | done | 17 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:14 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): SCRIPT (The cited Wikipedia category lines name ECMAScript for XML and Encapsulated PostScript, not SCRIPT. The only other evidence is the 'Script' disambiguation page, which the evidence itself says may be a namesake, and nothing shows SCRIPT as a named markup language. The bare word is also too generic to count without a specific source. The Memory leak tier would only fit a known mainframe formatter, which this evidence does not establish.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/markup-language.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

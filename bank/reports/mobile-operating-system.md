@@ -166,6 +166,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/mobile-operating-system.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-01 03:11 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): OpenZaurus.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/mobile-operating-system.md: 2.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.

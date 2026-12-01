@@ -3,7 +3,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 > Any optical disc or removable storage medium format (CD, MiniDisc, Zip, Jaz, UMD, floppy disk); fixed internal drives and memory chip technologies are out.
 
 ## Off-by-one
-- Compact disc | CD | Compact Disk (auto)
+- Compact disc | CD | Compact Disk | CD-DA (auto)
 - CD-ROM | Compact Disc Read-Only Memory (auto)
 - DVD | DVD-Video | Digital Versatile Disc | Digital Video Disc (auto)
 - Blu-ray | Blu-ray Disc | BD (auto)
@@ -94,15 +94,14 @@ id: removable-storage · domain: everyday-computing · status: approved
 - MMCD (auto)
 - 8-inch floppy disk (auto)
 - Bernoulli Box (auto)
+- SyQuest SparQ (auto)
+- Iomega REV (auto)
+- Castlewood Orb (auto)
+- SyQuest SyJet (auto)
 
 ## Bit Flip
 - Stacked Volumetric Optical Disc
 
 ## Inbox
-- CD-DA (suggested: leak)
 - MD Data 2 (suggested: heisenbug)
-- SyQuest SparQ (suggested: heisenbug)
 - Iomega Clik! (suggested: race)
-- Iomega REV (suggested: heisenbug)
-- Castlewood Orb (suggested: heisenbug)
-- SyQuest SyJet (suggested: heisenbug)

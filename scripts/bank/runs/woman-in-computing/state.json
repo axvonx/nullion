@@ -49,26 +49,10 @@
    "commit": "58937a0",
    "finished": "2026-11-30T22:08:03+00:00"
   },
-  "aliases": {
-   "status": "done",
-   "started": "2026-11-30T22:19:04+00:00",
-   "seconds": 21,
-   "pipeline": 1,
-   "commit": "fe05a94",
-   "finished": "2026-11-30T22:19:24+00:00"
-  },
   "recall": {
    "status": "done",
    "started": "2026-11-30T22:23:02+00:00",
    "seconds": 1,
-   "pipeline": 1,
-   "commit": "fe05a94+dirty",
-   "finished": "2026-11-30T22:23:03+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-30T22:23:03+00:00",
-   "seconds": 0,
    "pipeline": 1,
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:03+00:00"
@@ -81,14 +65,6 @@
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:16+00:00"
   },
-  "search": {
-   "status": "done",
-   "started": "2026-11-30T22:23:16+00:00",
-   "seconds": 0,
-   "pipeline": 1,
-   "commit": "fe05a94+dirty",
-   "finished": "2026-11-30T22:23:17+00:00"
-  },
   "report": {
    "status": "done",
    "started": "2026-11-30T22:23:17+00:00",
@@ -96,6 +72,30 @@
    "pipeline": 1,
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:17+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:13:10+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:20+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:13:20+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:20+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:13:20+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:21+00:00"
   }
  },
  "gates": {
@@ -117,7 +117,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "32/76 answers have an article (0 found now) (42%); score.py looks up the rest itself"
+   "detail": "32/77 answers have an article (0 found now) (42%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -159,7 +159,7 @@
   ]
  },
  "merge": "30 tiered answers, 1 in the Inbox",
- "aliases": "1 categories: 4 entries got aliases, 0 proposals",
+ "aliases": "1 categories: 0 entries got aliases, 2 proposals",
  "obvious_origin": "existing",
  "obvious": "woman-in-computing: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "3 listed answers the bank lacks; 13 proposed sources exist (design/source-audit/woman-in-computing.md)",
@@ -172,7 +172,7 @@
   "not_members": 0,
   "report": "design/recall/woman-in-computing-probe.md"
  },
- "links": "32/76 answers have an article (0 found now)",
- "search": "woman-in-computing: 76 answers, 0 asked, 0 stale dropped",
+ "links": "32/77 answers have an article (0 found now)",
+ "search": "woman-in-computing: 77 answers, 0 asked, 0 stale dropped",
  "report": "bank/reports/woman-in-computing.md"
 }

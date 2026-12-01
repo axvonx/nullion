@@ -193,3 +193,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/data-structure.md: 0.
 - Left for you in the Inbox: 6.
+
+### 2026-12-01 03:10 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/data-structure.md: 2.
+- Left for you in the Inbox: 5 (1 unsure, 1 titles to name, 3 clash with a tiered name).

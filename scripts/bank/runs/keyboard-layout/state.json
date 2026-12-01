@@ -49,26 +49,10 @@
    "commit": "58937a0",
    "finished": "2026-11-30T22:08:35+00:00"
   },
-  "aliases": {
-   "status": "done",
-   "started": "2026-11-30T22:18:31+00:00",
-   "seconds": 15,
-   "pipeline": 1,
-   "commit": "90d7556+dirty",
-   "finished": "2026-11-30T22:18:45+00:00"
-  },
   "recall": {
    "status": "done",
    "started": "2026-11-30T22:23:02+00:00",
    "seconds": 17,
-   "pipeline": 1,
-   "commit": "fe05a94+dirty",
-   "finished": "2026-11-30T22:23:19+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-30T22:23:19+00:00",
-   "seconds": 0,
    "pipeline": 1,
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:19+00:00"
@@ -81,14 +65,6 @@
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:45+00:00"
   },
-  "search": {
-   "status": "done",
-   "started": "2026-11-30T22:23:45+00:00",
-   "seconds": 0,
-   "pipeline": 1,
-   "commit": "fe05a94+dirty",
-   "finished": "2026-11-30T22:23:45+00:00"
-  },
   "report": {
    "status": "done",
    "started": "2026-11-30T22:23:45+00:00",
@@ -96,6 +72,30 @@
    "pipeline": 1,
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:45+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:11:14+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:23+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:11:23+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:23+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:11:23+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:23+00:00"
   }
  },
  "gates": {
@@ -117,7 +117,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "35/56 answers have an article (0 found now) (62%); score.py looks up the rest itself"
+   "detail": "35/57 answers have an article (0 found now) (61%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -155,7 +155,7 @@
   ]
  },
  "merge": "34 tiered answers, 2 in the Inbox",
- "aliases": "1 categories: 3 entries got aliases, 0 proposals",
+ "aliases": "1 categories: 0 entries got aliases, 0 proposals",
  "obvious_origin": "existing",
  "obvious": "keyboard-layout: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "9 listed answers the bank lacks; 8 proposed sources exist (design/source-audit/keyboard-layout.md)",
@@ -168,7 +168,7 @@
   "not_members": 2,
   "report": "design/recall/keyboard-layout-probe.md"
  },
- "links": "35/56 answers have an article (0 found now)",
- "search": "keyboard-layout: 56 answers, 0 asked, 0 stale dropped",
+ "links": "35/57 answers have an article (0 found now)",
+ "search": "keyboard-layout: 57 answers, 0 asked, 0 stale dropped",
  "report": "bank/reports/keyboard-layout.md"
 }

@@ -10,7 +10,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Colemak | Colemak layout (auto)
 - QWERTZ | German keyboard layout | German QWERTZ | QWERTZ layout | Swiss German (auto)
 - Programmer Dvorak (auto)
-- Dvorak | Dvorak keyboard layout | Dvorak layout | Dvorak Simplified Keyboard | DSK | Dvorak-Dealey (auto)
+- Dvorak | Dvorak keyboard layout | Dvorak layout | Dvorak Simplified Keyboard | DSK | Dvorak-Dealey | Dvorak left-handed (auto)
 
 ## Memory leak
 - Hangul 2-set | Dubeolsik (auto)
@@ -66,6 +66,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Latin International | Latin International keyboard layout (auto)
 - Engram (auto)
 - Bulgarian Phonetic (auto)
+- Sebeolsik (auto)
 
 ## Bit Flip
 - Bit-paired keyboard
@@ -73,8 +74,6 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 ## Inbox
 - Greek (suggested: race)
 - Ukrainian (suggested: race)
-- Dvorak left-handed (suggested: race)
 - Hangul 390 (suggested: heisenbug)
-- Sebeolsik (suggested: heisenbug)
 - Bangla Phonetic (suggested: race)
 - SS 1452 (Swedish) | SI-1452 (suggested: heisenbug)

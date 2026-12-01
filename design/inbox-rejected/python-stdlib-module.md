@@ -5,3 +5,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-11-30
 
 - idlelib (suggested: leak) — idlelib is IDLE's internal package; IDLE is excluded as a shipped application.
+
+## 2026-12-01
+
+- usercustomize (suggested: heisenbug) — User-created hook module imported by site; not shipped with CPython.

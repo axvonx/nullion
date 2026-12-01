@@ -24,6 +24,7 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 
 ## Race condition
 - oom_reaper (auto)
+- rcu_bh (auto)
 
 ## Heisenbug
 - kdamond (auto)
@@ -74,6 +75,3 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 
 ## Bit Flip
 - kpsmoused
-
-## Inbox
-- rcu_bh (suggested: race)

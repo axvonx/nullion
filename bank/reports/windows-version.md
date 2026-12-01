@@ -121,6 +121,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/windows-version.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-01 03:11 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Windows Embedded for Point of Service.
+- Folded into an existing answer as an alias (1): Windows Smartphone -> Windows Mobile.
+- Rejected to design/inbox-rejected/windows-version.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## windows-version
 _Name a Windows version_
 

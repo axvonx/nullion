@@ -170,3 +170,14 @@ Bit Flip:
 | links | done | 29 |
 | precision | done | 17 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:14 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): Move Column (I cannot confirm that a catalogue, book or article names this as a refactoring. No evidence line supports it, so I do not treat it as existing.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Rename Column, Introduce Surrogate Key, Form Template Method, Replace Column with Table, Drop Column.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/refactoring.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

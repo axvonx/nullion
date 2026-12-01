@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T03:05:38+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T03:05:38+00:00",
-   "seconds": 27,
-   "finished": "2026-11-29T03:06:05+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T03:06:05+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T03:06:35+00:00",
    "seconds": 0,
    "finished": "2026-11-29T03:06:35+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:15:09+00:00",
+   "seconds": 6,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:15+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:15:15+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:16+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:15:16+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:16+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "36/59 answers have a verified link (61%); prompt link yes"
+   "detail": "36/60 answers have an article (0 found now) (60%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -151,10 +169,8 @@
   "report": "design/recall/linux-kernel-thread-probe.md"
  },
  "dupes": [],
- "links": [
-  "36/59 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 1}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/linux-kernel-thread.md"
+ "links": "36/60 answers have an article (0 found now)",
+ "report": "bank/reports/linux-kernel-thread.md",
+ "aliases": "1 categories: 0 entries got aliases, 0 proposals",
+ "search": "linux-kernel-thread: 60 answers, 0 asked, 0 stale dropped"
 }

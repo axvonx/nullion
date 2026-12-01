@@ -58,6 +58,7 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - zizmor (auto)
 - NDepend (auto)
 - ast-grep (auto)
+- GCC -fanalyzer (auto)
 
 ## Race condition
 - checkmake (auto)
@@ -125,6 +126,3 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Fluctuat
-
-## Inbox
-- GCC -fanalyzer (suggested: leak)

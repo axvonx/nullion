@@ -61,3 +61,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (18): HAVAL-3-128 -> HAVAL, HAVAL-3-160 -> HAVAL, HAVAL-3-192 -> HAVAL, HAVAL-3-224 -> HAVAL, HAVAL-3-256 -> HAVAL, HAVAL-4-128 -> HAVAL, HAVAL-4-160 -> HAVAL, HAVAL-4-192 -> HAVAL, HAVAL-4-224 -> HAVAL, HAVAL-4-256 -> HAVAL, HAVAL-5-128 -> HAVAL, HAVAL-5-160 -> HAVAL, HAVAL-5-192 -> HAVAL, HAVAL-5-224 -> HAVAL, HAVAL-5-256 -> HAVAL, Tiger-192 -> Tiger, Tiger-160 -> Tiger, Tiger-128 -> Tiger.
 - Rejected to design/inbox-rejected/cryptographic-hash-function.md: 6.
 - Left for you in the Inbox: 1.
+
+### 2026-12-01 03:12 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hash-function.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

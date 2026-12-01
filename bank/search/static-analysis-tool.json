@@ -50,6 +50,7 @@
  "zizmor": "zizmor GitHub Actions security linter",
  "NDepend": "NDepend .NET static analysis",
  "ast-grep": "ast-grep structural code search linter",
+ "GCC -fanalyzer": "GCC fanalyzer static analyzer",
  "checkmake": "checkmake Makefile linter",
  "clazy": "clazy Qt static checker Clang",
  "rumdl": "rumdl Markdown linter",
@@ -98,7 +99,6 @@
  "Pysa": "Pysa Python security analyzer Pyre",
  "Kani": "Kani Rust model checker",
  "Prusti": "Prusti Rust formal verifier",
- "Clippy": "Clippy Rust linter",
  "Parasoft C/C++test": "Parasoft C/C++test static analysis",
  "RIPS": "RIPS PHP static code analysis security",
  "arduino-lint": "arduino-lint Arduino project linter",
@@ -110,5 +110,6 @@
  "Locksmith": "Locksmith Clang lock checker",
  "Chord": "Chord program analysis framework Java",
  "Sparse": "Sparse Linux kernel semantic checker",
+ "Clippy": "Clippy Rust linter",
  "Fluctuat": "Fluctuat floating-point abstract interpreter"
 }

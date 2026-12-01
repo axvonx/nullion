@@ -215,3 +215,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/compiler.md: 25.
 - Left for you in the Inbox: 27.
+
+### 2026-12-01 03:13 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): mruby (The project is a lightweight Ruby implementation, which is an interpreter and so out of scope. Its mrbc tool is a compiler, but the named project is not one. The list source line alone does not make it a compiler.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Turbo Ada, Interactive ALGOL 68, CLISP, Koka, 8c, Digital Mars DMC.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 1.
+- Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name).

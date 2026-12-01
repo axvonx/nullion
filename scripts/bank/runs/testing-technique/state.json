@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T02:42:05+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T02:42:05+00:00",
-   "seconds": 30,
-   "finished": "2026-11-29T02:42:34+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T02:42:34+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T02:43:12+00:00",
    "seconds": 0,
    "finished": "2026-11-29T02:43:12+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:14:41+00:00",
+   "seconds": 14,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:56+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:14:56+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:56+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:14:56+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:56+00:00"
   }
  },
  "gates": {
@@ -97,8 +115,8 @@
   },
   "link coverage": {
    "stage": "links",
-   "level": "warn",
-   "detail": "52/110 answers have a verified link (47%); prompt link yes"
+   "level": "pass",
+   "detail": "90/111 answers have an article (38 found now) (81%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -152,10 +170,8 @@
   "report": "design/recall/testing-technique-probe.md"
  },
  "dupes": [],
- "links": [
-  "52/110 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 1}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/testing-technique.md"
+ "links": "90/111 answers have an article (38 found now)",
+ "report": "bank/reports/testing-technique.md",
+ "aliases": "1 categories: 0 entries got aliases, 5 proposals",
+ "search": "testing-technique: 111 answers, 0 asked, 0 stale dropped"
 }

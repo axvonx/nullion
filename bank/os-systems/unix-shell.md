@@ -8,7 +8,7 @@ id: unix-shell · domain: os-systems · status: approved
 
 ## Null pointer exception
 - dash | Debian Almquist shell | Debian shell (auto)
-- ash | Almquist shell | Almquist (auto)
+- ash | Almquist shell | Almquist | busybox ash | busybox sh (auto)
 - ksh | Korn shell | Korn (auto)
 - zsh | Z shell (auto)
 - fish | fish shell | Friendly Interactive Shell (auto)
@@ -53,16 +53,15 @@ id: unix-shell · domain: os-systems · status: approved
 - Oils | osh | Oil shell | oil | Oils for Unix (auto)
 - loksh (auto)
 - scsh | Scheme shell (auto)
+- psh (auto)
+- ksh88 (auto)
+- Thompson shell (auto)
+- Mashey shell (auto)
+- Hilbish (auto)
 
 ## Bit Flip
 - schemesh
 
 ## Inbox
 - klish (suggested: heisenbug)
-- psh (suggested: heisenbug)
 - ibsh (suggested: heisenbug)
-- ksh88 (suggested: heisenbug)
-- Thompson shell (suggested: heisenbug)
-- Mashey shell (suggested: heisenbug)
-- Hilbish (suggested: heisenbug)
-- busybox ash | busybox sh (suggested: npe)

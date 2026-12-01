@@ -183,6 +183,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/computer-port.md: 0.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-01 03:11 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): LC connector, SC connector, ST connector.
+- Folded into an existing answer as an alias (2): Mini HDMI -> HDMI, USB Micro-A -> USB.
+- Rejected to design/inbox-rejected/computer-port.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.

@@ -138,12 +138,10 @@ id: web-framework · domain: languages-tools · status: approved
 - Falcon (auto)
 - Klein (auto)
 - Pippo (auto)
+- Mojolicious (auto)
+- Yesod (auto)
+- Kemal (auto)
+- Seaside (auto)
 
 ## Bit Flip
 - Binding.scala | binding-scala
-
-## Inbox
-- Mojolicious (suggested: heisenbug)
-- Yesod (suggested: heisenbug)
-- Kemal (suggested: heisenbug)
-- Seaside (suggested: heisenbug)

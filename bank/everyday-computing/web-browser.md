@@ -40,6 +40,8 @@ id: web-browser · domain: everyday-computing · status: approved
 - Floorp (auto)
 - Nyxt (auto)
 - Kylo | Kylo (web browser) | Origyn Web Browser (auto)
+- Mullvad Browser (auto)
+- DuckDuckGo Browser (auto)
 
 ## Race condition
 - NetSurf (auto)
@@ -62,6 +64,8 @@ id: web-browser · domain: everyday-computing · status: approved
 - Midori | Midori (web browser) (auto)
 - Amazon Silk (auto)
 - WorldWideWeb (auto)
+- Skyfire (auto)
+- Iceweasel (auto)
 
 ## Heisenbug
 - ViolaWWW (auto)
@@ -132,17 +136,13 @@ id: web-browser · domain: everyday-computing · status: approved
 - Cốc Cốc (auto)
 - CM Browser (auto)
 - SRWare Iron (auto)
+- Cake Browser (auto)
+- Cyberdog (auto)
+- Iridium (auto)
 
 ## Bit Flip
 - Erwise
 
 ## Inbox
-- Cake Browser (suggested: heisenbug)
 - LibreLynx Lite (suggested: heisenbug)
-- Cyberdog (suggested: heisenbug)
 - Edbrowse (suggested: race)
-- Skyfire (suggested: race)
-- Mullvad Browser (suggested: leak)
-- DuckDuckGo Browser (suggested: leak)
-- Iceweasel (suggested: race)
-- Iridium (suggested: heisenbug)

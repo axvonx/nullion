@@ -152,6 +152,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/code-smell.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-01 03:13 UTC (Sonnet; precision check 2/4; flagged (stayed in the Inbox): Fear of the Unknown (A psychological concept (the Wikipedia article is about fear, not code). Not a named code smell, so it is out of scope. Heisenbug is also wrong for a non-member.); Input Kluge (No source line and no article. Unsure it exists as a named smell, so false. Heisenbug is not a plausible tier for an unverified term.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Swiss Army Knife, Fragile Fixture.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/code-smell.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 18/20 sampled answers are members (90%); 13/20 also have an acceptable tier. Not members: Reinvent the Wheel (No source line names it. The only evidence is a Wikipedia article on the general idiom, which may be a namesake, so existence as a named smell is not confirmed.), Jaywalking (No source line names it. The only evidence is a Wikipedia article that may be a namesake, so existence as a code smell is not confirmed.).

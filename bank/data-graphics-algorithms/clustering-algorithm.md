@@ -84,6 +84,5 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
   note: Balanced Iterative Reducing and Clustering using Hierarchies — builds a CF-tree in a single pass.
 
 ## Inbox
-- Non-negative matrix factorization | NMF (suggested: race)
 - Consensus clustering (suggested: leak)
 - Sequence clustering (suggested: race)

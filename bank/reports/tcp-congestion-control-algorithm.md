@@ -46,3 +46,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 2.
 - Left for you in the Inbox: 5.
+
+### 2026-12-01 03:15 UTC (Sonnet; precision check 0/3; flagged (stayed in the Inbox): MaxNet (MaxNet (Wang and Crowcroft, 2005) is a router-assisted max-min rate protocol that requires network-side changes and is not a TCP window algorithm usable on standard stacks, so it falls under the In/Out rules. No source line or article supports it in the batch. Heisenbug is plausible for deep-internals research.); XCP (XCP (eXplicit Control Protocol, Katabi et al. 2002) is a router-assisted transport protocol with a new header, not a window rule usable on a standard TCP stack. Only a disambiguation page supports its existence, and the scope's Out list excludes other transports and explicit-signal protocols. Race fits as a specialist name.); VCP (VCP (Variable-structure Congestion-control Protocol, Xia et al. 2005) needs router-set ECN-style feedback and is a new transport protocol, not a TCP-stack algorithm. Only a disambiguation page supports it. Heisenbug is plausible for such an obscure research protocol.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

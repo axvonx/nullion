@@ -62,6 +62,7 @@ id: text-editor · domain: languages-tools · status: approved
 - MarkEdit (auto)
 - Kakoune | kak (auto)
   note: A modal editor that selects first and acts second, Vim's grammar inverted.
+- CodeWright (auto)
 
 ## Race condition
 - NEdit (auto)
@@ -222,7 +223,6 @@ id: text-editor · domain: languages-tools · status: approved
   note: A modern revival of TECO, the editor language Emacs began as macros for, built on Scintilla.
 
 ## Inbox
-- CodeWright (suggested: leak)
 - iA Writer (suggested: leak)
 - Kile (suggested: race)
 - Leo (suggested: race)

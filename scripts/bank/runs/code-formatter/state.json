@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-28T21:44:10+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-28T21:44:10+00:00",
-   "seconds": 58,
-   "finished": "2026-11-28T21:45:08+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T15:30:43+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T15:31:00+00:00",
    "seconds": 0,
    "finished": "2026-11-29T15:31:00+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:13:30+00:00",
+   "seconds": 15,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:45+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:13:45+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:46+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:13:46+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:46+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "96/142 answers have a verified link (68%); prompt link yes"
+   "detail": "96/149 answers have an article (0 found now) (64%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -152,10 +170,8 @@
   "report": "design/recall/code-formatter-probe.md"
  },
  "dupes": [],
- "links": [
-  "96/142 answers linked across 1 categories",
-  "dropped as broken: {'http 404': 4}",
-  "14 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/code-formatter.md"
+ "links": "96/149 answers have an article (0 found now)",
+ "report": "bank/reports/code-formatter.md",
+ "aliases": "1 categories: 0 entries got aliases, 4 proposals",
+ "search": "code-formatter: 149 answers, 0 asked, 0 stale dropped"
 }

@@ -3,14 +3,14 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 > Any named decomposition that writes a matrix as a product of structured matrices, from numerical linear algebra.
 
 ## Off-by-one
-- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition (auto)
+- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition | LUP decomposition | PLU decomposition (auto)
 - singular value decomposition | SVD | singular value factorization (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- Cholesky decomposition | Cholesky factorization | Cholesky factorisation (auto)
-- QR decomposition | QR factorization | QR factorisation (auto)
+- Cholesky decomposition | Cholesky factorization | Cholesky factorisation | Block Cholesky decomposition | Pivoted Cholesky decomposition (auto)
+- QR decomposition | QR factorization | QR factorisation | Householder QR decomposition | Householder QR (auto)
 - eigendecomposition | Eigendecomposition of a matrix | eigenvalue decomposition | diagonalization | spectral decomposition (auto)
 - non-negative matrix factorization | NMF (auto)
 - truncated SVD | truncated singular value decomposition | randomized SVD | block Krylov SVD (auto)
@@ -20,6 +20,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 
 ## Race condition
 - polar decomposition | polar factorization (auto)
+- LDU decomposition (auto)
 
 ## Heisenbug
 - Takagi factorization | Takagi decomposition (auto)
@@ -49,9 +50,9 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - SVD++ | svdplusplus | SVDpp (auto)
 - Crout decomposition | Crout matrix decomposition | Crout factorization (auto)
 - Bunch–Kaufman factorization | Bunch-Kaufman decomposition (auto)
-- Schur decomposition | Schur factorization | Schur form (auto)
+- Schur decomposition | Schur factorization | Schur form | Complex Schur decomposition | Real Schur decomposition (auto)
 - rank-revealing QR | RRQR | RRQR factorization | rank-revealing QR decomposition (auto)
-- generalized singular value decomposition | GSVD (auto)
+- generalized singular value decomposition | GSVD | Quotient singular value decomposition (auto)
 - CUR decomposition | CUR matrix approximation | CUR factorization (auto)
 - interpolative decomposition (auto)
 - rank factorization (auto)
@@ -72,12 +73,4 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Jordan–Chevalley decomposition (suggested: heisenbug)
-- Quotient singular value decomposition (suggested: race)
-- Block Cholesky decomposition (suggested: leak)
-- LUP decomposition | PLU decomposition (suggested: npe)
-- Householder QR decomposition | Householder QR (suggested: leak)
-- Complex Schur decomposition (suggested: leak)
-- Real Schur decomposition (suggested: leak)
-- LDU decomposition (suggested: race)
-- Pivoted Cholesky decomposition (suggested: race)
 - Sparse NMF (suggested: heisenbug)

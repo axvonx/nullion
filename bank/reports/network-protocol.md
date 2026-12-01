@@ -400,3 +400,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): IEEE 802.11 (Wi-Fi) -> IEEE 802.11.
 - Rejected to design/inbox-rejected/network-protocol.md: 4.
 - Left for you in the Inbox: 19.
+
+### 2026-12-01 03:15 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): IEEE 802.16 (This is the IEEE standard's document number, which the Out list excludes. The protocol's name is WiMAX, which already appears as an alias. Memory-tier fits domain people, but the entry itself is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): SAP, LLC, SCCP, TUP, ASP, ZIP.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/network-protocol.md: 2.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).

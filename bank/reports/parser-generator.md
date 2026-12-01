@@ -305,3 +305,14 @@ Bit Flip:
 | links | done | 23 |
 | precision | done | 23 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:14 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): XPL (No source line names it. The Wikipedia article is about XPL, a PL/I dialect used for writing compilers, i.e. a programming language, not a tool that generates parsers from a grammar. Its compiler-writing role is not a parser generator, so it is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/parser-generator.md: 1.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -134,6 +134,8 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - AutoIt (auto)
 - Starlark | Bazel Starlark | bzl (auto)
 - Dhall (auto)
+- XAML (auto)
+- EBNF (auto)
 
 ## Race condition
 - Kconfig (auto)
@@ -167,6 +169,12 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Soufflé (auto)
 - Attempto Controlled English (auto)
 - DataFlex (auto)
+- XSL Formatting Objects (auto)
+- Bluespec (auto)
+- SCons (auto)
+- CUE (auto)
+- PEG (auto)
+- Metal Shading Language (auto)
 
 ## Heisenbug
 - CUPL | Compiler for Universal Programmable Logic (auto)
@@ -347,25 +355,16 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - DOORS Extension Language | DXL (auto)
 - SVG path syntax (auto)
 - Esterel (auto)
+- WML (auto)
+- Binary Format Description language (auto)
+- Extensible Forms Description Language | XFDL (auto)
+- nML (auto)
+- RenderMan Shading Language (auto)
 
 ## Bit Flip
 - GNU poke
 
 ## Inbox
 - GYP (suggested: heisenbug)
-- WML (suggested: heisenbug)
-- XSL Formatting Objects (suggested: race)
 - Work Flow Language (suggested: heisenbug)
-- Computable Document Format (suggested: heisenbug)
 - RTML (suggested: heisenbug)
-- Binary Format Description language (suggested: heisenbug)
-- Extensible Forms Description Language | XFDL (suggested: heisenbug)
-- XAML (suggested: leak)
-- Bluespec (suggested: race)
-- nML (suggested: heisenbug)
-- SCons (suggested: race)
-- CUE (suggested: race)
-- EBNF (suggested: leak)
-- PEG (suggested: race)
-- Metal Shading Language (suggested: race)
-- RenderMan Shading Language (suggested: heisenbug)

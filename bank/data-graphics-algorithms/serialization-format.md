@@ -40,11 +40,13 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - SGML (auto)
 - WDDX (auto)
 - IDoc (auto)
+- Apache Arrow (auto)
 
 ## Race condition
 - Fast Infoset (auto)
 - Turtle (auto)
 - Recutils (auto)
+- D-Bus | D-Bus Message Protocol (auto)
 
 ## Heisenbug
 - Bencode | BitTorrent bencode (auto)
@@ -80,8 +82,6 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
   note: Amazon's typed superset of JSON, with interchangeable text and binary forms.
 
 ## Inbox
-- Apache Arrow (suggested: leak)
-- D-Bus | D-Bus Message Protocol (suggested: race)
 - XML-RPC (suggested: leak)
 - HL7 | Health Level 7 (suggested: leak)
 - FHIR | Fast Healthcare Interoperability Resources (suggested: leak)

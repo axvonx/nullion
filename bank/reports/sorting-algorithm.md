@@ -120,3 +120,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (4): In-place merge sort -> merge sort, LSD radix sort -> radix sort, MSD radix sort -> radix sort, Binary insertion sort -> insertion sort.
 - Rejected to design/inbox-rejected/sorting-algorithm.md: 2.
 - Left for you in the Inbox: 1.
+
+### 2026-12-01 03:10 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Cartesian tree sort.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/sorting-algorithm.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -53,6 +53,7 @@ id: filesystem · domain: os-systems · status: approved
 - VMFS | VMFS2 | VMFS3 | VMware VMFS (auto)
 - OS-9 RBF | OS-9 file system (auto)
 - Amiga OFS (auto)
+- LTFS (auto)
 
 ## Race condition
 - GFS2 | Global File System 2 | Global File System (auto)
@@ -177,6 +178,7 @@ id: filesystem · domain: os-systems · status: approved
 - PFS (auto)
 - Reliance (auto)
 - Episode (auto)
+- Soup (auto)
 
 ## Bit Flip
 - spufs
@@ -185,10 +187,8 @@ id: filesystem · domain: os-systems · status: approved
 ## Inbox
 - LFS (suggested: npe)
 - RFS (suggested: race)
-- LTFS (suggested: leak)
 - HAMMER / HAMMER2 (suggested: leak)
 - ReiserFS / Reiser4 (suggested: npe)
-- Soup (suggested: heisenbug)
 - MVFS (suggested: heisenbug)
 - specfs (suggested: heisenbug)
 - GFS | Clustered Global (suggested: leak)

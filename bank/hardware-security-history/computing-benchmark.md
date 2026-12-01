@@ -58,6 +58,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - Unigine Superposition | Superposition Benchmark (auto)
 - HD Tach (auto)
 - Whetstone | Whetstone benchmark | Curnow Whetstone (auto)
+- SunSpider (auto)
 
 ## Memory leak
 - YCSB | Yahoo Cloud Serving Benchmark | ycsb benchmark (auto)
@@ -65,6 +66,8 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - httperf (auto)
 - C-Ray (auto)
 - HPC Challenge Benchmark | HPC Challenge | HPCC (auto)
+- SPEC SFS (auto)
+- Kraken (auto)
 
 ## Race condition
 - glmark2 (auto)
@@ -75,6 +78,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - CoreMark | coremark benchmark | EEMBC CoreMark (auto)
 - Webbench (auto)
 - lzbench (auto)
+- Vellamo (auto)
 
 ## Heisenbug
 - BIG-Bench Hard | BBH (auto)
@@ -171,15 +175,11 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - QASMBench (auto)
 - perftest (auto)
 - Livermore loops (auto)
+- LFR benchmark | Lancichinetti-Fortunato-Radicchi benchmark | Lancichinetti–Fortunato–Radicchi benchmark (auto)
+- SPEC MPI2007 (auto)
 
 ## Bit Flip
 - HINT | Hierarchical INTegration
 
 ## Inbox
-- LFR benchmark | Lancichinetti-Fortunato-Radicchi benchmark | Lancichinetti–Fortunato–Radicchi benchmark (suggested: heisenbug)
-- SPEC SFS (suggested: leak)
-- Vellamo (suggested: race)
-- Kraken (suggested: leak)
-- SunSpider (suggested: npe)
 - ILSVRC (suggested: race)
-- SPEC MPI2007 (suggested: heisenbug)

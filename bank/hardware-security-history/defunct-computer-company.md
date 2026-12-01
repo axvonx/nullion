@@ -32,6 +32,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - 3dfx Interactive | 3dfx (auto)
 - Ad Lib (auto)
 - Cyrix | Cyrix Corporation (auto)
+- UNIVAC (auto)
 
 ## Memory leak
 - Adaptec (auto)
@@ -78,6 +79,9 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Goodyear Aerospace (auto)
 - Humane Inc. (auto)
 - Acorn Computers | Acorn | Acorn Computer (auto)
+- Silicon Valley Computer (auto)
+- Oric (auto)
+- IMSAI (auto)
 
 ## Heisenbug
 - Cortina Systems | Cortina (auto)
@@ -533,21 +537,17 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Wellfleet Communications | Wellfleet (auto)
 - Xsigo Systems | Xsigo (auto)
 - Inmos (auto)
+- Concurrent Computer Corporation | Concurrent Computer (auto)
+- Exidy (auto)
+- Be Inc. (auto)
+- LanSlide Gaming PCs (auto)
+- Ardent Computer (auto)
 
 ## Bit Flip
 - Foonly
 
 ## Inbox
-- Concurrent Computer Corporation | Concurrent Computer (suggested: heisenbug)
-- Exidy (suggested: heisenbug)
 - Phantom Entertainment (suggested: heisenbug)
 - Timex Sinclair (suggested: race)
-- Be Inc. (suggested: heisenbug)
 - Eyetech (suggested: heisenbug)
-- LanSlide Gaming PCs (suggested: heisenbug)
 - UltraCade Technologies (suggested: heisenbug)
-- UNIVAC (suggested: npe)
-- Silicon Valley Computer (suggested: race)
-- Oric (suggested: race)
-- IMSAI (suggested: race)
-- Ardent Computer (suggested: heisenbug)

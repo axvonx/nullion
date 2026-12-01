@@ -12,6 +12,7 @@
  "ext4lazyinit": "ext4lazyinit Linux kernel ext4 lazy inode table thread",
  "events": "events Linux kernel workqueue thread",
  "oom_reaper": "oom_reaper Linux kernel out of memory reaper thread",
+ "rcu_bh": "rcu_bh Linux kernel RCU flavor thread",
  "kdamond": "kdamond Linux kernel DAMON monitoring thread",
  "bdflush": "bdflush Linux kernel buffer dirty flush thread",
  "kupdated": "kupdated Linux kernel writeback thread",

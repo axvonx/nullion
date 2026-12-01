@@ -50,6 +50,9 @@ id: code-smell · domain: languages-tools · status: approved
 - Spaghetti Query (auto)
 - Cargo Cult Programming | cargo cult | cargo cult code (auto)
 
+## Race condition
+- Swiss Army Knife (auto)
+
 ## Heisenbug
 - Alternative Classes with Different Interfaces (auto)
 - Incomplete Library Class (auto)
@@ -115,6 +118,7 @@ id: code-smell · domain: languages-tools · status: approved
 - Jaywalking (auto)
 - Lasagna Code (auto)
 - Ravioli Code (auto)
+- Fragile Fixture (auto)
 
 ## Bit Flip
 - Database-as-IPC
@@ -122,7 +126,5 @@ id: code-smell · domain: languages-tools · status: approved
 ## Inbox
 - Fear of the Unknown (suggested: heisenbug)
 - Input Kluge (suggested: heisenbug)
-- Swiss Army Knife (suggested: race)
 - Lazy Test (suggested: heisenbug)
 - Indirect Testing (suggested: heisenbug)
-- Fragile Fixture (suggested: heisenbug)

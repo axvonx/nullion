@@ -114,3 +114,14 @@ Bit Flip:
 | links | done | 21 |
 | precision | done | 23 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:13 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): algebraic effects, delimited continuations, multiple dispatch, macro hygiene.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/language-feature.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

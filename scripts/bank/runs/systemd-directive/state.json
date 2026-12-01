@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T19:52:04+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T19:52:04+00:00",
-   "seconds": 0,
-   "finished": "2026-11-29T19:52:04+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T19:52:04+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T19:52:19+00:00",
    "seconds": 0,
    "finished": "2026-11-29T19:52:19+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:16:30+00:00",
+   "seconds": 82,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:17:52+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:17:52+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:17:52+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:17:52+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:17:52+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "warn",
-   "detail": "0/312 answers have a verified link (0%); prompt link yes"
+   "detail": "0/505 answers have an article (0 found now) (0%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -144,10 +162,8 @@
   "report": "design/recall/systemd-directive-probe.md"
  },
  "dupes": [],
- "links": [
-  "0/312 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "290 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/systemd-directive.md"
+ "links": "0/505 answers have an article (0 found now)",
+ "report": "bank/reports/systemd-directive.md",
+ "aliases": "1 categories: 0 entries got aliases, 22 proposals",
+ "search": "systemd-directive: 505 answers, 0 asked, 0 stale dropped"
 }

@@ -45,3 +45,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): TUOV -> UOV, SPHINCS-α -> SLH-DSA.
 - Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
 - Left for you in the Inbox: 4.
+
+### 2026-12-01 03:13 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): WalnutDSA (No source line names it and there is no article, so existence rests on memory. I am not confident it is a real post-quantum signature scheme, so the rule says false. Heisenbug is plausible for an obscure, unsupported scheme.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

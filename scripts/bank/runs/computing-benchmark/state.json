@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T07:40:22+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T07:40:22+00:00",
-   "seconds": 41,
-   "finished": "2026-11-29T07:41:03+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T07:41:03+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T07:41:23+00:00",
    "seconds": 0,
    "finished": "2026-11-29T07:41:23+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:12:08+00:00",
+   "seconds": 19,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:27+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:12:27+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:28+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:12:28+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:28+00:00"
   }
  },
  "gates": {
@@ -97,8 +115,8 @@
   },
   "link coverage": {
    "stage": "links",
-   "level": "warn",
-   "detail": "76/159 answers have a verified link (48%); prompt link yes"
+   "level": "pass",
+   "detail": "107/165 answers have an article (31 found now) (65%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -152,10 +170,8 @@
   "report": "design/recall/computing-benchmark-probe.md"
  },
  "dupes": [],
- "links": [
-  "76/159 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 2, 'not https': 3, 'http 451': 1}",
-  "36 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/computing-benchmark.md"
+ "links": "107/165 answers have an article (31 found now)",
+ "report": "bank/reports/computing-benchmark.md",
+ "aliases": "1 categories: 0 entries got aliases, 9 proposals",
+ "search": "computing-benchmark: 165 answers, 0 asked, 0 stale dropped"
 }

@@ -12,6 +12,8 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 
 ## Race condition
 - Philip Emeagwali | Phillip Emeagwali (auto)
+- James Mickens (auto)
+- Evelyn Boyd Granville (auto)
 
 ## Heisenbug
 - Marian Croak | Marian R. Croak (auto)
@@ -43,16 +45,14 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Kerrie Holley (auto)
 - Lester Mackey (auto)
 - Gladys West (auto)
+- Cheryl L. Shavers (auto)
+- Kevin Kornegay (auto)
+- Rediet Abebe (auto)
 
 ## Bit Flip
 - Melba Roy Mouton
 
 ## Inbox
-- Cheryl L. Shavers (suggested: heisenbug)
-- James Mickens (suggested: race)
 - Kaya Thomas (suggested: race)
 - Kelsey Hightower (suggested: leak)
-- Kevin Kornegay (suggested: heisenbug)
 - Leilani Battle (suggested: race)
-- Evelyn Boyd Granville (suggested: race)
-- Rediet Abebe (suggested: heisenbug)

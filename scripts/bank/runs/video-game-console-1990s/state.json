@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T16:25:09+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T16:25:09+00:00",
-   "seconds": 0,
-   "finished": "2026-11-29T16:25:09+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T16:25:09+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T16:25:23+00:00",
    "seconds": 0,
    "finished": "2026-11-29T16:25:23+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:13:05+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:12+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:13:12+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:12+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:13:12+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:12+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "28/28 answers have a verified link (100%); prompt link yes"
+   "detail": "28/31 answers have an article (0 found now) (90%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -148,10 +166,8 @@
   "report": "design/recall/video-game-console-1990s-probe.md"
  },
  "dupes": [],
- "links": [
-  "28/28 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/video-game-console-1990s.md"
+ "links": "28/31 answers have an article (0 found now)",
+ "report": "bank/reports/video-game-console-1990s.md",
+ "aliases": "1 categories: 0 entries got aliases, 1 proposals",
+ "search": "video-game-console-1990s: 31 answers, 0 asked, 0 stale dropped"
 }

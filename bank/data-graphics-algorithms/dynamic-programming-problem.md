@@ -6,7 +6,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - coin change | minimum coin change | coin change problem | change-making problem | making change (auto)
 - longest common subsequence | LCS (auto)
 - knapsack problem | knapsack | 0/1 knapsack | 0-1 knapsack (auto)
-- edit distance | minimum edit distance | Levenshtein distance | Levenshtein | Wagner-Fischer algorithm (auto)
+- edit distance | minimum edit distance | Levenshtein distance | Levenshtein | Wagner-Fischer algorithm | Weighted edit distance (auto)
 - longest increasing subsequence | LIS (auto)
 
 ## Works on my machine
@@ -77,5 +77,4 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - longest repeating subsequence
 
 ## Inbox
-- Weighted edit distance (suggested: race)
 - Multiple sequence alignment (suggested: leak)

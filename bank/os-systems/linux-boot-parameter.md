@@ -56,6 +56,7 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - memmap (auto)
 - cgroup_disable (auto)
 - mce | machine check exception (auto)
+- slub_debug (auto)
 
 ## Heisenbug
 - noapic (auto)
@@ -160,10 +161,7 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - nmi_watchdog (auto)
 - numa_balancing | autonuma (auto)
 - vsyscall (auto)
+- scsi_mod.scan (auto)
 
 ## Bit Flip
 - nopat
-
-## Inbox
-- scsi_mod.scan (suggested: heisenbug)
-- slub_debug (suggested: race)

@@ -150,3 +150,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (6): GNU Affero General Public License v3.0 only -> AGPL, GNU Affero General Public License v3.0 or later -> AGPL, BSD 2-Clause "Simplified" License -> BSD 2-Clause, BSD 3-Clause "New" or "Revised" License -> BSD 3-Clause, Business Source License 1.1 -> Business Source License, Creative Commons Zero v1.0 Universal -> CC0.
 - Rejected to design/inbox-rejected/software-license.md: 0.
 - Left for you in the Inbox: 22.
+
+### 2026-12-01 03:14 UTC (Sonnet; precision check 7/10; flagged (stayed in the Inbox): BSD 2-Clause with views sentence (This is BSD-2-Clause plus a modifying sentence (SPDX has it as a BSD-2-Clause-Views variant). It is a variant of an existing entry, not a standalone license.); Creative Commons Share Alike 1.0 Generic (Not a real license title. CC has no standalone 'Share Alike' license; the actual title is 'Attribution-ShareAlike 1.0 Generic' (CC BY-SA 1.0). This is a misnamed variant of that entry.); Artistic License 1.0 w/clause 8 (Artistic 1.0 is real, but 'w/clause 8' is a clause that modifies the base license, which the scope rules out. It is a variant of Artistic License 1.0, not a separate entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): SQLite Blessing, Boost Software License 1.0, Creative Commons Attribution 1.0 Generic, Creative Commons Attribution 2.0 Generic, Creative Commons Attribution 2.5 Generic, Creative Commons Attribution 3.0 Unported, Creative Commons Attribution 4.0 International.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/software-license.md: 0.
+- Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name).

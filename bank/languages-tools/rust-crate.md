@@ -272,6 +272,7 @@ id: rust-crate · domain: languages-tools · status: approved
 - thread-priority (auto)
 - mac_address (auto)
 - gix | gitoxide (auto)
+- cbindgen (auto)
 
 ## Race condition
 - resvg (auto)
@@ -306,6 +307,7 @@ id: rust-crate · domain: languages-tools · status: approved
 - lol-html (auto)
 - wasmi (auto)
 - xshell (auto)
+- logos (auto)
 
 ## Heisenbug
 - wit-dylib (auto)
@@ -886,11 +888,7 @@ id: rust-crate · domain: languages-tools · status: approved
 - valuable (auto)
 - loom (auto)
 - lsp-types (auto)
+- postcard (auto)
 
 ## Bit Flip
 - dlv-list
-
-## Inbox
-- cbindgen (suggested: leak)
-- logos (suggested: race)
-- postcard (suggested: heisenbug)

@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-28T19:42:25+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-28T19:42:25+00:00",
-   "seconds": 36,
-   "finished": "2026-11-28T19:43:01+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-28T19:43:01+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-28T19:43:49+00:00",
    "seconds": 0,
    "finished": "2026-11-28T19:43:49+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:12:23+00:00",
+   "seconds": 24,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:47+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:12:47+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:47+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:12:47+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:47+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "62/102 answers have a verified link (61%); prompt link yes"
+   "detail": "77/103 answers have an article (15 found now) (75%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -156,10 +174,8 @@
   "report": "design/recall/cryptographic-attack-probe.md"
  },
  "dupes": [],
- "links": [
-  "62/102 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 3}",
-  "4 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/cryptographic-attack.md"
+ "links": "77/103 answers have an article (15 found now)",
+ "report": "bank/reports/cryptographic-attack.md",
+ "aliases": "1 categories: 0 entries got aliases, 20 proposals",
+ "search": "cryptographic-attack: 103 answers, 0 asked, 0 stale dropped"
 }

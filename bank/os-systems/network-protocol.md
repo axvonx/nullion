@@ -175,6 +175,12 @@ id: network-protocol · domain: os-systems · status: approved
 - Simple Certificate Enrollment Protocol | SCEP (auto)
 - LLDP | LLDP Link Layer Discovery Protocol (auto)
 - HDLC (auto)
+- SAP (auto)
+- LLC (auto)
+- SCCP | SCCP Signalling Connection Control Part (auto)
+- TUP (auto)
+- ASP | ASP AppleTalk Session Protocol (auto)
+- ZIP | ZIP Zone Information Protocol {For AppleTalk} (auto)
 
 ## Heisenbug
 - ES-IS (auto)
@@ -587,22 +593,14 @@ id: network-protocol · domain: os-systems · status: approved
   note: RFC 3378's tunnel of whole Ethernet frames inside IP packets, as IP protocol 97.
 
 ## Inbox
-- SAP (suggested: race)
-- LLC (suggested: race)
 - I.430 (suggested: heisenbug)
 - I.431 (suggested: heisenbug)
-- PDH (suggested: race)
 - OTN (suggested: race)
 - IEEE 1394 (suggested: leak)
-- USB (suggested: npe)
 - X.21 (suggested: heisenbug)
 - IEEE 802.16 | IEEE 802.16 (WiMAX) | WiMAX (suggested: leak)
 - Simplified Message Transfer Part (Q.710) | Q.710 Simplified Message Transfer Part (suggested: leak)
 - NSP | NSP Network Service Part (suggested: heisenbug)
-- SCCP | SCCP Signalling Connection Control Part (suggested: race)
-- TUP (suggested: race)
-- ASP | ASP AppleTalk Session Protocol (suggested: race)
 - NCP | NCP NetWare Core Protocol (suggested: leak)
-- ZIP | ZIP Zone Information Protocol {For AppleTalk} (suggested: race)
 - X.25 PAD | X.25 Packet Assembler/Disassembler Protocol (suggested: leak)
 - SSH File Transfer (suggested: leak)

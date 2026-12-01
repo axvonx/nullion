@@ -118,3 +118,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Polyak SGD -> SGD, D-Adaptation AdamW -> D-Adaptation.
 - Rejected to design/inbox-rejected/gradient-based-optimizer.md: 0.
 - Left for you in the Inbox: 3.
+
+### 2026-12-01 03:10 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (2): AdamaxW -> Adamax, NAdamW -> NAdam.
+- Rejected to design/inbox-rejected/gradient-based-optimizer.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

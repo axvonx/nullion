@@ -80,5 +80,3 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - DiffTaichi (suggested: heisenbug)
-- RBDL (suggested: heisenbug)
-- Pinocchio (suggested: race)

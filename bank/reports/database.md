@@ -197,3 +197,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/database.md: 2.
 - Left for you in the Inbox: 3.
+
+### 2026-12-01 03:10 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): DM/BASIS Plus (No source line names it, so it rests on memory. I am not certain enough that this product exists under this name to mark it a member. Its heisenbug tier fits an obscure multivalue DBMS.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): EDB Postgres Advanced Server.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/database.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

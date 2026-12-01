@@ -293,3 +293,14 @@ Bit Flip:
 | precision | done | 31 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:10 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (3): DXT5nm -> DXT5, EAC RG11 -> EAC, ASTC HDR -> ASTC.
+- Rejected to design/inbox-rejected/texture-compression-format.md: 2.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

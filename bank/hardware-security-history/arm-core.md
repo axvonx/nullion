@@ -32,9 +32,13 @@ id: arm-core · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - Kryo | Qualcomm Kryo (auto)
+- Swift (auto)
 
 ## Race condition
 - XScale | XSC3 | Intel XScale (auto)
+- Cortex-A32 (auto)
+- Cortex-R7 (auto)
+- Cyclone (auto)
 
 ## Heisenbug
 - C1-Nano (auto)
@@ -97,15 +101,11 @@ id: arm-core · domain: hardware-security-history · status: approved
 - Cortex-A5 (auto)
 - StrongARM | SA-110 | SA-1100 (auto)
 - ARM1 (auto)
+- Cortex-R8 (auto)
+- Monsoon (auto)
 
 ## Bit Flip
 - FA526
 
 ## Inbox
-- Cortex-A32 (suggested: race)
-- Cortex-R7 (suggested: race)
-- Cortex-R8 (suggested: heisenbug)
 - Mongoose (suggested: race)
-- Swift (suggested: leak)
-- Cyclone (suggested: race)
-- Monsoon (suggested: heisenbug)

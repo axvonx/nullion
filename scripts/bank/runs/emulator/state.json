@@ -49,26 +49,10 @@
    "commit": "58937a0",
    "finished": "2026-11-30T22:09:04+00:00"
   },
-  "aliases": {
-   "status": "done",
-   "started": "2026-11-30T22:09:04+00:00",
-   "seconds": 31,
-   "pipeline": 1,
-   "commit": "58937a0",
-   "finished": "2026-11-30T22:09:35+00:00"
-  },
   "recall": {
    "status": "done",
    "started": "2026-11-30T22:11:03+00:00",
    "seconds": 1,
-   "pipeline": 1,
-   "commit": "58937a0",
-   "finished": "2026-11-30T22:11:04+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-30T22:11:04+00:00",
-   "seconds": 0,
    "pipeline": 1,
    "commit": "58937a0",
    "finished": "2026-11-30T22:11:04+00:00"
@@ -81,14 +65,6 @@
    "commit": "58937a0",
    "finished": "2026-11-30T22:11:22+00:00"
   },
-  "search": {
-   "status": "done",
-   "started": "2026-11-30T22:11:22+00:00",
-   "seconds": 8,
-   "pipeline": 1,
-   "commit": "58937a0",
-   "finished": "2026-11-30T22:11:30+00:00"
-  },
   "report": {
    "status": "done",
    "started": "2026-11-30T22:11:30+00:00",
@@ -96,6 +72,30 @@
    "pipeline": 1,
    "commit": "58937a0",
    "finished": "2026-11-30T22:11:30+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:11:12+00:00",
+   "seconds": 13,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:25+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:11:25+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:25+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:11:25+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:26+00:00"
   }
  },
  "gates": {
@@ -117,7 +117,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "48/83 answers have an article (48 found now) (58%); score.py looks up the rest itself"
+   "detail": "49/88 answers have an article (1 found now) (56%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -155,7 +155,7 @@
   ]
  },
  "merge": "71 tiered answers, 4 in the Inbox",
- "aliases": "1 categories: 5 entries got aliases, 0 proposals",
+ "aliases": "1 categories: 0 entries got aliases, 3 proposals",
  "obvious_origin": "existing",
  "obvious": "emulator: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "6 listed answers the bank lacks; 8 proposed sources exist (design/source-audit/emulator.md)",
@@ -167,7 +167,7 @@
   "not_members": 0,
   "report": "design/recall/emulator-probe.md"
  },
- "links": "48/83 answers have an article (48 found now)",
- "search": "emulator: 83 answers, 12 asked, 0 stale dropped",
+ "links": "49/88 answers have an article (1 found now)",
+ "search": "emulator: 88 answers, 0 asked, 0 stale dropped",
  "report": "bank/reports/emulator.md"
 }

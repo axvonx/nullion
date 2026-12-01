@@ -15,7 +15,7 @@ id: windows-version · domain: everyday-computing · status: approved
 - Longhorn
 
 ## Null pointer exception
-- Windows Mobile | WinMo (auto)
+- Windows Mobile | WinMo | Windows Smartphone (auto)
 - Windows 3.1 | Win3.1 (auto)
 - Windows Me | Windows Millennium Edition | WinME (auto)
 - Windows NT 4.0 | NT4 | WinNT4 (auto)
@@ -65,10 +65,7 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows Embedded POSReady | POSReady (auto)
 - Windows Embedded Handheld | WEH (auto)
 - Windows Mobile 2003 | WM2003 (auto)
+- Windows Embedded for Point of Service (auto)
 
 ## Bit Flip
 - Windows Embedded Automotive
-
-## Inbox
-- Windows Embedded for Point of Service (suggested: heisenbug)
-- Windows Smartphone (suggested: race)

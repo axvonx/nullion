@@ -405,3 +405,13 @@ In the bank file but not scored: none
 
 ### Added, by tier
 
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:14 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Hyde, Jupyter Book.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/static-site-generator.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

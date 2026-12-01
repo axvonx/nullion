@@ -49,26 +49,10 @@
    "commit": "58937a0",
    "finished": "2026-11-30T22:09:06+00:00"
   },
-  "aliases": {
-   "status": "done",
-   "started": "2026-11-30T22:18:07+00:00",
-   "seconds": 17,
-   "pipeline": 1,
-   "commit": "90d7556+dirty",
-   "finished": "2026-11-30T22:18:24+00:00"
-  },
   "recall": {
    "status": "done",
    "started": "2026-11-30T22:23:02+00:00",
    "seconds": 8,
-   "pipeline": 1,
-   "commit": "fe05a94+dirty",
-   "finished": "2026-11-30T22:23:10+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-30T22:23:10+00:00",
-   "seconds": 0,
    "pipeline": 1,
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:10+00:00"
@@ -81,14 +65,6 @@
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:27+00:00"
   },
-  "search": {
-   "status": "done",
-   "started": "2026-11-30T22:23:27+00:00",
-   "seconds": 0,
-   "pipeline": 1,
-   "commit": "fe05a94+dirty",
-   "finished": "2026-11-30T22:23:28+00:00"
-  },
   "report": {
    "status": "done",
    "started": "2026-11-30T22:23:28+00:00",
@@ -96,6 +72,30 @@
    "pipeline": 1,
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:28+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:11:10+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:18+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:11:18+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:18+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:11:18+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:18+00:00"
   }
  },
  "gates": {
@@ -117,7 +117,7 @@
   "link coverage": {
    "stage": "links",
    "level": "warn",
-   "detail": "18/82 answers have an article (0 found now) (22%); score.py looks up the rest itself"
+   "detail": "18/83 answers have an article (0 found now) (22%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -153,7 +153,7 @@
   "womm": []
  },
  "merge": "43 tiered answers, 0 in the Inbox",
- "aliases": "1 categories: 13 entries got aliases, 0 proposals",
+ "aliases": "1 categories: 0 entries got aliases, 2 proposals",
  "obvious_origin": "existing",
  "obvious": "instant-messenger: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "8 listed answers the bank lacks; 7 proposed sources exist (design/source-audit/instant-messenger.md)",
@@ -166,7 +166,7 @@
   "not_members": 1,
   "report": "design/recall/instant-messenger-probe.md"
  },
- "links": "18/82 answers have an article (0 found now)",
- "search": "instant-messenger: 82 answers, 0 asked, 0 stale dropped",
+ "links": "18/83 answers have an article (0 found now)",
+ "search": "instant-messenger: 83 answers, 0 asked, 0 stale dropped",
  "report": "bank/reports/instant-messenger.md"
 }

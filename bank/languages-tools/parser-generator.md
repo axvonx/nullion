@@ -81,6 +81,5 @@ id: parser-generator · domain: languages-tools · status: approved
 ## Inbox
 - XPL (suggested: heisenbug)
 - Spirit Parser Framework | Boost Spirit (suggested: race)
-- Ragel (suggested: heisenbug)
 - TWS (suggested: heisenbug)
 - Eli (suggested: heisenbug)

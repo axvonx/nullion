@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-28T21:30:31+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-28T21:30:31+00:00",
-   "seconds": 72,
-   "finished": "2026-11-28T21:31:42+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-28T21:31:42+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-28T21:32:17+00:00",
    "seconds": 0,
    "finished": "2026-11-28T21:32:17+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:13:49+00:00",
+   "seconds": 38,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:27+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:14:27+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:28+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:14:28+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:28+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "199/335 answers have a verified link (59%); prompt link yes"
+   "detail": "296/348 answers have an article (97 found now) (85%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -156,10 +174,8 @@
   "report": "design/recall/domain-specific-language-probe.md"
  },
  "dupes": [],
- "links": [
-  "199/335 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 12, 'wikipedia disambiguation': 5}",
-  "45 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/domain-specific-language.md"
+ "links": "296/348 answers have an article (97 found now)",
+ "report": "bank/reports/domain-specific-language.md",
+ "aliases": "1 categories: 0 entries got aliases, 19 proposals",
+ "search": "domain-specific-language: 348 answers, 0 asked, 0 stale dropped"
 }

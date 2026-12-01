@@ -33,6 +33,7 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Elevator algorithm | SCAN | elevator (auto)
 - Backfilling | Backfill scheduling (auto)
 - Least connection scheduling (auto)
+- SCHED_RR (auto)
 
 ## Memory leak
 - Tetris | Tetris scheduler (auto)
@@ -46,6 +47,7 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - scx_layered (auto)
 - SCHED_DEADLINE (auto)
 - Token bucket | TBF | Token Bucket Filter (auto)
+- BEAM scheduler (auto)
 
 ## Heisenbug
 - Proportional-fair scheduling | PF scheduler (auto)
@@ -139,18 +141,16 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - O(n) scheduler | Linux 2.4 scheduler (auto)
 - SCHED_IDLE (auto)
 - Lottery scheduling | lottery | ticket scheduling (auto)
+- FINO (auto)
 
 ## Bit Flip
 - Interleaved polling with adaptive cycle time | IPACT
 
 ## Inbox
 - Drift plus penalty (suggested: heisenbug)
-- FINO (suggested: heisenbug)
 - Top-nodes algorithm (suggested: heisenbug)
 - Leaky bucket (suggested: leak)
 - DRM scheduler (suggested: heisenbug)
 - 4BSD scheduler (suggested: race)
-- SCHED_RR (suggested: npe)
 - Tokio scheduler (suggested: leak)
-- BEAM scheduler (suggested: race)
 - Best-fit bin packing (suggested: race)

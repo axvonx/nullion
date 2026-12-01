@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T07:41:13+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T07:41:13+00:00",
-   "seconds": 35,
-   "finished": "2026-11-29T07:41:48+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T07:41:48+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T07:42:13+00:00",
    "seconds": 0,
    "finished": "2026-11-29T07:42:13+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:12:20+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:29+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:12:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:29+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:12:29+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:29+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "65/77 answers have a verified link (84%); prompt link yes"
+   "detail": "77/78 answers have an article (12 found now) (99%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -152,10 +170,8 @@
   "report": "design/recall/cpu-socket-probe.md"
  },
  "dupes": [],
- "links": [
-  "65/77 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 1, 'wikipedia disambiguation': 1}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/cpu-socket.md"
+ "links": "77/78 answers have an article (12 found now)",
+ "report": "bank/reports/cpu-socket.md",
+ "aliases": "1 categories: 0 entries got aliases, 0 proposals",
+ "search": "cpu-socket: 78 answers, 0 asked, 0 stale dropped"
 }

@@ -23,7 +23,6 @@
  "namespace": "namespace programming language",
  "string interpolation": "string interpolation programming language",
  "const": "const keyword programming language",
- "goto": "goto statement programming language",
  "list comprehension": "list comprehension Python",
  "type inference": "type inference programming language",
  "implicit coercion": "implicit type coercion programming language",
@@ -48,9 +47,14 @@
  "tuple": "tuple data type programming language",
  "function-like macro": "function-like macro C preprocessor",
  "dynamic dispatch": "dynamic dispatch object-oriented programming",
+ "goto": "goto statement programming language",
  "static polymorphism": "static polymorphism C++ templates",
  "derive macro": "derive macro Rust",
  "attribute macro": "attribute macro Rust procedural macro",
  "concept-based polymorphism": "C++ concepts polymorphism",
+ "algebraic effects": "algebraic effects and handlers programming language",
+ "delimited continuations": "delimited continuations programming language control",
+ "multiple dispatch": "multiple dispatch programming languages",
+ "macro hygiene": "macro hygiene Lisp Scheme macros",
  "generator-based coroutine": "generator-based coroutine Python"
 }

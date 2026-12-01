@@ -34,6 +34,7 @@ id: software-license · domain: languages-tools · status: approved
 - InnoSetup (auto)
 - BSD (auto)
 - Common Public License 1.0 (auto)
+- Boost Software License 1.0 (auto)
 
 ## Memory leak
 - BitTorrent Open Source License | BitTorrent-1.0 | BitTorrent-1.1 | BitTorrent (auto)
@@ -81,6 +82,8 @@ id: software-license · domain: languages-tools · status: approved
 - Beerware License (auto)
 - CNRI Python License (auto)
 - Common Public Attribution License 1.0 (auto)
+- Creative Commons Attribution 3.0 Unported (auto)
+- Creative Commons Attribution 4.0 International (auto)
 
 ## Race condition
 - curl License | curl (auto)
@@ -139,6 +142,7 @@ id: software-license · domain: languages-tools · status: approved
 - Code Project Open License 1.02 (auto)
 - Deutsche Freie Software Lizenz (auto)
 - DEC 3-Clause License (auto)
+- SQLite Blessing (auto)
 
 ## Heisenbug
 - CATOSL | CATOSL-1.1 | Computer Associates Trusted Open Source License (auto)
@@ -530,6 +534,9 @@ id: software-license · domain: languages-tools · status: approved
 - diffmark license (auto)
 - DOC License (auto)
 - DocBook Schema License (auto)
+- Creative Commons Attribution 1.0 Generic (auto)
+- Creative Commons Attribution 2.0 Generic (auto)
+- Creative Commons Attribution 2.5 Generic (auto)
 
 ## Bit Flip
 - GLWTPL | Good Luck With That Public License
@@ -538,22 +545,15 @@ id: software-license · domain: languages-tools · status: approved
 ## Inbox
 - Affero General Public License v1.0 or later (suggested: race)
 - Artistic License 1.0 w/clause 8 (suggested: race)
-- SQLite Blessing (suggested: race)
 - BSD-2-Clause pkgconf disclaimer variant (suggested: heisenbug)
 - BSD 2-Clause with views sentence (suggested: heisenbug)
-- Boost Software License 1.0 (suggested: npe)
-- Creative Commons Attribution 1.0 Generic (suggested: heisenbug)
-- Creative Commons Attribution 2.0 Generic (suggested: heisenbug)
-- Creative Commons Attribution 2.5 Generic (suggested: heisenbug)
 - Creative Commons Attribution 2.5 Australia (suggested: heisenbug)
-- Creative Commons Attribution 3.0 Unported (suggested: leak)
 - Creative Commons Attribution 3.0 Austria (suggested: heisenbug)
 - Creative Commons Attribution 3.0 Australia (suggested: heisenbug)
 - Creative Commons Attribution 3.0 Germany (suggested: heisenbug)
 - Creative Commons Attribution 3.0 IGO (suggested: heisenbug)
 - Creative Commons Attribution 3.0 Netherlands (suggested: heisenbug)
 - Creative Commons Attribution 3.0 United States (suggested: race)
-- Creative Commons Attribution 4.0 International (suggested: leak)
 - Creative Commons Attribution Share Alike 2.1 Japan (suggested: heisenbug)
 - Creative Commons Attribution-ShareAlike 3.0 IGO (suggested: heisenbug)
 - Creative Commons Share Alike 1.0 Generic (suggested: heisenbug)

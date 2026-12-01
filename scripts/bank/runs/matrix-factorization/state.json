@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T02:12:00+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T02:12:00+00:00",
-   "seconds": 28,
-   "finished": "2026-11-29T02:12:28+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T16:34:21+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T16:34:46+00:00",
    "seconds": 0,
    "finished": "2026-11-29T16:34:46+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:10:38+00:00",
+   "seconds": 15,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:53+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:10:53+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:53+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:10:53+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:53+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "31/61 answers have a verified link (51%); prompt link yes"
+   "detail": "31/55 answers have an article (4 found now) (56%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -152,10 +170,8 @@
   "report": "design/recall/matrix-factorization-probe.md"
  },
  "dupes": [],
- "links": [
-  "31/61 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/matrix-factorization.md"
+ "links": "31/55 answers have an article (4 found now)",
+ "report": "bank/reports/matrix-factorization.md",
+ "aliases": "1 categories: 0 entries got aliases, 11 proposals",
+ "search": "matrix-factorization: 55 answers, 0 asked, 0 stale dropped"
 }

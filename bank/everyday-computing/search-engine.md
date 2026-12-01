@@ -133,10 +133,10 @@ id: search-engine · domain: everyday-computing · status: approved
 - BASE | BASE (search engine) (auto)
 - Snap.com | Snap (auto)
 - Google Patents (auto)
+- W3Catalog (auto)
 
 ## Bit Flip
 - Veronica
 
 ## Inbox
 - Galaxy (suggested: heisenbug)
-- W3Catalog (suggested: heisenbug)

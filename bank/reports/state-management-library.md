@@ -185,3 +185,14 @@ Bit Flip:
 | links | done | 31 |
 | precision | done | 15 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:14 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Svelte stores (No source line names it, so it rests on memory. The scope spec puts Svelte's built-in store primitives (writable()) under Out, and only 'Svelte stores as a library' is In. The bare name points to the built-in, so it is out of scope. Tier npe is plausible: many Svelte users know it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/state-management-library.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

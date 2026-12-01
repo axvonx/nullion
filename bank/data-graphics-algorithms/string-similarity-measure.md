@@ -11,7 +11,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - Hamming distance | Hamming (auto)
 - Cosine similarity | cosine | cosine distance (auto)
 - Jaro-Winkler | Jaro–Winkler distance | Jaro-Winkler distance (auto)
-- Jaccard index | Jaccard | Jaccard similarity | Jaccard coefficient (auto)
+- Jaccard index | Jaccard | Jaccard similarity | Jaccard coefficient | Tanimoto coefficient (auto)
 - Damerau-Levenshtein distance | Damerau–Levenshtein distance | DamerauLevenshtein (auto)
 - Jaro | Jaro distance | Jaro similarity (auto)
 - LCSseq | Longest common subsequence | LCS (auto)
@@ -59,7 +59,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - Soft TF-IDF (auto)
 - Sift4 (auto)
 - Bag distance (auto)
-- Ochiai coefficient | Ochiai-Barkman coefficient (auto)
+- Ochiai coefficient | Ochiai-Barkman coefficient | Otsuka-Ochiai coefficient (auto)
 - Kulczynski coefficient (auto)
 - Bray-Curtis dissimilarity | Bray-Curtis distance (auto)
 - Soft cosine measure (auto)
@@ -72,7 +72,3 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 
 ## Bit Flip
 - Strike a Match
-
-## Inbox
-- Otsuka-Ochiai coefficient (suggested: heisenbug)
-- Tanimoto coefficient (suggested: race)

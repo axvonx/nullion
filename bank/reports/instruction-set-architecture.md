@@ -68,3 +68,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (18): ARMv2 -> ARM, ARMv3 -> ARM, ARMv4 -> ARM, PIC17 -> PIC, PIC18 -> PIC, MIPS III -> MIPS, MIPS IV -> MIPS, V850E1 -> NEC V850, V850ES -> NEC V850, V850E2 -> NEC V850, V850E2S -> NEC V850, SH-2 -> SuperH, SH2-DSP -> SuperH, SH-2A -> SuperH, SH-3 -> SuperH, SH-3E -> SuperH, SH3-DSP -> SuperH, SH-4A -> SuperH.
 - Rejected to design/inbox-rejected/instruction-set-architecture.md: 4.
 - Left for you in the Inbox: 38.
+
+### 2026-12-01 03:13 UTC (Sonnet; precision check 2/3; flagged (stayed in the Inbox): CDC 1604 (Names a specific computer model (the Control Data 1604 system, per its Wikipedia article), not an architecture name. The category asks for a named ISA, not a machine. Specialists-tier fits if it were kept.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): DSP1600, SH-5.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/instruction-set-architecture.md: 0.
+- Left for you in the Inbox: 36 (36 unsure, 0 titles to name, 0 clash with a tiered name).

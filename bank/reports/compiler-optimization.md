@@ -60,3 +60,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/compiler-optimization.md: 1.
 - Left for you in the Inbox: 2.
+
+### 2026-12-01 03:13 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Induction variable recognition and elimination (A compound description of two steps (an analysis and a transformation), not a single textbook name for a transformation. The only evidence is a Wikipedia article on the concept 'Induction variable', which does not name this transformation, and no source line names it. Its tier fits deep loop-optimization internals if it were a member.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler-optimization.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

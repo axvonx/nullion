@@ -43,6 +43,9 @@ id: software-failure · domain: everyday-computing · status: approved
 ## Memory leak
 - Qantas Flight 72 | QF72 (auto)
 
+## Race condition
+- GPS week number rollover (auto)
+
 ## Heisenbug
 - Hertzbleed (auto)
 - DROWN attack | DROWN (auto)
@@ -67,4 +70,3 @@ id: software-failure · domain: everyday-computing · status: approved
 
 ## Inbox
 - Year 2038 problem (suggested: leak)
-- GPS week number rollover (suggested: race)

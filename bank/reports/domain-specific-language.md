@@ -461,3 +461,14 @@ Bit Flip:
 | links | done | 72 |
 | precision | done | 35 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:13 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (13): WML, XSL Formatting Objects, Binary Format Description language, Extensible Forms Description Language, XAML, Bluespec, nML, SCons, CUE, EBNF, PEG, Metal Shading Language, RenderMan Shading Language.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/domain-specific-language.md: 1.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -649,3 +649,14 @@ Bit Flip:
 | links | done | 168 |
 | precision | done | 27 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:12 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Concurrent Computer Corporation, Exidy, Be Inc., LanSlide Gaming PCs, UNIVAC, Silicon Valley Computer, Oric, IMSAI, Ardent Computer.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/defunct-computer-company.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

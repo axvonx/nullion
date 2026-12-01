@@ -36,6 +36,7 @@ id: code-formatter · domain: languages-tools · status: approved
 - scalafmt (auto)
 - ktlint | Kotlin lint (auto)
 - perltidy (auto)
+- Eclipse code formatter (auto)
 
 ## Race condition
 - pg_format | pgFormatter (auto)
@@ -60,6 +61,8 @@ id: code-formatter · domain: languages-tools · status: approved
 - cljfmt (auto)
 - bibtex-tidy (auto)
 - treefmt (auto)
+- Brittany (auto)
+- JuliaFormatter (auto)
 
 ## Heisenbug
 - cabal-fmt (auto)
@@ -154,18 +157,15 @@ id: code-formatter · domain: languages-tools · status: approved
 - docformatter (auto)
 - fish_indent (auto)
 - palantir-java-format (auto)
+- sqruff (auto)
+- Scalariform (auto)
+- gnatpp (auto)
+- hackfmt (auto)
 
 ## Bit Flip
 - txtpbfmt
 
 ## Inbox
-- sqruff (suggested: heisenbug)
 - terraform fmt (suggested: heisenbug)
 - phpcbf (suggested: heisenbug)
-- Eclipse code formatter (suggested: leak)
-- Scalariform (suggested: heisenbug)
-- Brittany (suggested: race)
-- JuliaFormatter (suggested: race)
-- gnatpp (suggested: heisenbug)
-- hackfmt (suggested: heisenbug)
 - pug-beautify (suggested: heisenbug)

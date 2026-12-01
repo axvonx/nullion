@@ -134,6 +134,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/keyboard-layout.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-01 03:11 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Bangla Phonetic (Unsure it exists as a named keyboard layout rather than a software phonetic input method, which the Out rules exclude. No source line supports it. Specialist tier would fit if it were real.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Sebeolsik.
+- Folded into an existing answer as an alias (1): Dvorak left-handed -> Dvorak.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 0.
+- Left for you in the Inbox: 5 (4 unsure, 1 titles to name, 0 clash with a tiered name).
+
 ## keyboard-layout
 _Name a keyboard layout_
 

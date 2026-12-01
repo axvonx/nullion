@@ -1,7 +1,6 @@
 {
  "npm": "npm Node.js package manager",
  "pip": "pip Python package installer",
- "nix": "Nix package manager",
  "Composer": "Composer PHP dependency manager",
  "dnf": "DNF Fedora package manager",
  "dpkg": "dpkg Debian package manager",
@@ -32,6 +31,7 @@
  "Conan": "Conan C++ package manager",
  "Hex": "Hex Elixir Erlang package manager",
  "aptitude": "aptitude Debian package manager",
+ "nix": "Nix package manager",
  "Spack": "Spack HPC package manager",
  "FreeBSD Ports": "FreeBSD Ports package collection",
  "Carthage": "Carthage Swift dependency manager",
@@ -47,6 +47,7 @@
  "Julia Pkg": "Julia Pkg package manager",
  "PackageKit": "PackageKit software management framework Linux",
  "Portage": "Portage Gentoo package manager",
+ "Cabal": "Cabal Haskell package manager",
  "eepm": "eepm Easy Environment Package Manager",
  "Emdebian Grip": "Emdebian Grip package manager",
  "installp": "installp AIX package installer",

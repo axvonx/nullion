@@ -67,27 +67,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T18:55:08+00:00",
-   "seconds": 58,
+   "started": "2026-12-01T03:13:52+00:00",
+   "seconds": 33,
    "pipeline": 1,
-   "commit": "a1eabd0+dirty",
-   "finished": "2026-11-30T18:56:06+00:00"
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:25+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T18:56:06+00:00",
+   "started": "2026-12-01T03:14:25+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "a1eabd0+dirty",
-   "finished": "2026-11-30T18:56:06+00:00"
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:25+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T18:56:06+00:00",
+   "started": "2026-12-01T03:14:25+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "a1eabd0+dirty",
-   "finished": "2026-11-30T18:56:06+00:00"
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:26+00:00"
   }
  },
  "gates": {
@@ -119,7 +119,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "130/204 answers have an article (71 found now) (64%); score.py looks up the rest itself"
+   "detail": "130/209 answers have an article (0 found now) (62%); score.py looks up the rest itself"
   }
  },
  "warnings": [
@@ -152,10 +152,10 @@
  "obvious_origin": "existing",
  "obvious": "compiler: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "dupes": [],
- "links": "130/204 answers have an article (71 found now)",
+ "links": "130/209 answers have an article (0 found now)",
  "report": "bank/reports/compiler.md",
  "samename": "86 look-alike pairs asked; 1 lines took new aliases, 0 candidates joined",
- "aliases": "1 categories: 0 entries got aliases, 23 proposals",
+ "aliases": "1 categories: 0 entries got aliases, 40 proposals",
  "sources": "12 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/compiler.md)",
  "recall": {
   "playable": 44,
@@ -165,5 +165,5 @@
   "not_members": 0,
   "report": "design/recall/compiler-probe.md"
  },
- "search": "compiler: 204 answers, 0 asked, 0 stale dropped"
+ "search": "compiler: 209 answers, 0 asked, 0 stale dropped"
 }

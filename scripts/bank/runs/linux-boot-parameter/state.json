@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T02:50:37+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T02:50:37+00:00",
-   "seconds": 53,
-   "finished": "2026-11-29T02:51:30+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T02:51:30+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T02:51:53+00:00",
    "seconds": 0,
    "finished": "2026-11-29T02:51:53+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:15:04+00:00",
+   "seconds": 12,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:16+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:15:16+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:16+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:15:17+00:00",
+   "seconds": 1,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:17+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "145/148 answers have a verified link (98%); prompt link yes"
+   "detail": "145/150 answers have an article (0 found now) (97%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -154,10 +172,8 @@
  "dupes": [
   "linux-boot-parameter: 'noxsaves' duplicates 'noxsave'"
  ],
- "links": [
-  "145/148 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 3}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/linux-boot-parameter.md"
+ "links": "145/150 answers have an article (0 found now)",
+ "report": "bank/reports/linux-boot-parameter.md",
+ "aliases": "1 categories: 0 entries got aliases, 0 proposals",
+ "search": "linux-boot-parameter: 150 answers, 0 asked, 0 stale dropped"
 }

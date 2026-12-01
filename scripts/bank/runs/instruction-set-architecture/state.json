@@ -43,27 +43,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T18:54:50+00:00",
-   "seconds": 18,
+   "started": "2026-12-01T03:13:14+00:00",
+   "seconds": 14,
    "pipeline": 1,
-   "commit": "a1eabd0+dirty",
-   "finished": "2026-11-30T18:55:08+00:00"
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:28+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T18:55:08+00:00",
+   "started": "2026-12-01T03:13:28+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "a1eabd0+dirty",
-   "finished": "2026-11-30T18:55:08+00:00"
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:28+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T18:55:08+00:00",
+   "started": "2026-12-01T03:13:28+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "a1eabd0+dirty",
-   "finished": "2026-11-30T18:55:08+00:00"
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:29+00:00"
   }
  },
  "gates": {
@@ -75,7 +75,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "60/116 answers have an article (0 found now) (52%); score.py looks up the rest itself"
+   "detail": "60/118 answers have an article (0 found now) (51%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -105,7 +105,7 @@
   "ETRAX CRIS (suggested: race)"
  ],
  "merge": "61 tiered answers, 115 in the Inbox",
- "aliases": "1 categories: 0 entries got aliases, 19 proposals",
- "links": "60/116 answers have an article (0 found now)",
- "search": "instruction-set-architecture: 116 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 9 proposals",
+ "links": "60/118 answers have an article (0 found now)",
+ "search": "instruction-set-architecture: 118 answers, 0 asked, 0 stale dropped"
 }

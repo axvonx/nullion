@@ -168,6 +168,8 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Metro | Metro (typeface) (auto)
 - Skia | Skia (typeface) (auto)
 - Windsor | Windsor (typeface) (auto)
+- Noto | Noto fonts (auto)
+- Old English Text MT | Old English Text (auto)
 
 ## Race condition
 - Baloo 2 | Baloo (auto)
@@ -220,6 +222,11 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Schwabacher (auto)
 - LXGW NeoXiHei (auto)
 - Bembo (auto)
+- Adobe Jenson Pro (auto)
+- Berkeley Mono (auto)
+- Snell Roundhand (auto)
+- MS Sans Serif (auto)
+- VGA (auto)
 
 ## Heisenbug
 - Annotation Mono (auto)
@@ -2734,27 +2741,20 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Signal | Signal (typeface) (auto)
 - Fixed | Fixed (typeface) (auto)
 - Cormorant Garamond (auto)
+- N-Gage (auto)
+- Go (auto)
+- Monlam (auto)
+- Nafees (auto)
+- Kochi Mincho (auto)
+- Cooper Black (auto)
+- Caflisch Script (auto)
+- Tamsyn (auto)
+- Unscii (auto)
 
 ## Bit Flip
 - Adobe Blank
 
 ## Inbox
-- N-Gage (suggested: heisenbug)
-- Go (suggested: heisenbug)
-- Monlam (suggested: heisenbug)
-- Nafees (suggested: heisenbug)
-- Noto | Noto fonts (suggested: leak)
 - City | City (typeface) (suggested: heisenbug)
-- Kochi Mincho (suggested: heisenbug)
-- Adobe Jenson Pro (suggested: race)
 - Bell (suggested: heisenbug)
-- Berkeley Mono (suggested: race)
-- Cooper Black (suggested: heisenbug)
-- Old English Text MT | Old English Text (suggested: leak)
-- Snell Roundhand (suggested: race)
-- Caflisch Script (suggested: heisenbug)
-- MS Sans Serif (suggested: race)
-- VGA (suggested: race)
-- Tamsyn (suggested: heisenbug)
-- Unscii (suggested: heisenbug)
 - Px437 (suggested: heisenbug)

@@ -15,6 +15,9 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Cloudflare 2017 leap second (auto)
 - Zune leap-year freeze | Zune bug | Zune 30 bug | Zune leap year bug | Zune freeze (auto)
 
+## Memory leak
+- 2106 problem (auto)
+
 ## Heisenbug
 - Y2K22 bug | Y2K22 | Y22K | Y2K22 problem (auto)
 - Boeing 787 248-day bug | 787 248-day bug | 787 Dreamliner 248-day bug (auto)
@@ -26,4 +29,3 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 
 ## Inbox
 - 2015 leap second (suggested: race)
-- 2106 problem (suggested: leak)

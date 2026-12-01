@@ -19,6 +19,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 - TIFF | Tagged Image File Format | TIF (auto)
 - PSD | Photoshop Document | Photoshop (auto)
 - WPG | WordPerfect Graphics (auto)
+- AI (auto)
 
 ## Memory leak
 - EPS | Encapsulated PostScript | EPT (auto)
@@ -37,6 +38,8 @@ id: image-file-format · domain: everyday-computing · status: approved
 - EMF | Enhanced Metafile (auto)
 - GEM IMG | IMG (auto)
 - SGI RGB | Silicon Graphics Image | SGI (auto)
+- VML | Vector Markup Language (auto)
+- MacPaint (auto)
 
 ## Race condition
 - FLIF | Free Lossless Image Format (auto)
@@ -49,6 +52,9 @@ id: image-file-format · domain: everyday-computing · status: approved
 - BPG | Better Portable Graphics (auto)
 - XCF | XCF (file format) (auto)
 - AVS (auto)
+- DEGAS (auto)
+- CDR (auto)
+- PGM (auto)
 
 ## Heisenbug
 - PICT | PICtor PIC | PICtor PIC image format (auto)
@@ -82,18 +88,12 @@ id: image-file-format · domain: everyday-computing · status: approved
 - Ultra HDR (auto)
 - Cineon | Kodak Cineon (auto)
 - JBIG (auto)
+- PlayStation TIM (auto)
+- SPIFF (auto)
+- PAM (auto)
 
 ## Bit Flip
 - Farbfeld
 
 ## Inbox
 - JBIG2 (suggested: race)
-- VML | Vector Markup Language (suggested: leak)
-- DEGAS (suggested: race)
-- MacPaint (suggested: leak)
-- PlayStation TIM (suggested: heisenbug)
-- SPIFF (suggested: heisenbug)
-- CDR (suggested: race)
-- AI (suggested: npe)
-- PAM (suggested: heisenbug)
-- PGM (suggested: race)

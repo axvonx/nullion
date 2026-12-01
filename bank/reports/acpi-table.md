@@ -179,3 +179,14 @@ Bit Flip:
 | links | done | 13 |
 | precision | done | 17 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:11 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): WDRT (No source line names it, and the only evidence is a Wikipedia article of that title that may be a namesake. I cannot confirm WDRT as an ACPI table from the evidence or from memory, so I judge it not a member. If it were a real table, the heisenbug tier would be plausible for such an obscure one.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/acpi-table.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

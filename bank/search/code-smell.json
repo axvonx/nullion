@@ -10,7 +10,6 @@
  "Switch Statements": "switch statements code smell",
  "Copy-Paste Programming": "copy-paste programming anti-pattern",
  "Global Data": "global data code smell",
- "Cargo Cult Programming": "cargo cult programming",
  "Message Chains": "message chains code smell",
  "Middle Man": "middle man code smell",
  "Mutable Data": "mutable data code smell",
@@ -42,9 +41,9 @@
  "Hard Code": "Hard Code code smell",
  "Data Class": "Data Class code smell",
  "Inappropriate Intimacy": "Inappropriate Intimacy code smell",
- "Ravioli Code": "Ravioli Code anti-pattern software",
- "Lasagna Code": "Lasagna Code anti-pattern software",
  "Spaghetti Query": "Spaghetti Query SQL anti-pattern",
+ "Cargo Cult Programming": "cargo cult programming",
+ "Swiss Army Knife": "Swiss Army Knife anti-pattern code smell",
  "Alternative Classes with Different Interfaces": "alternative classes with different interfaces code smell",
  "Incomplete Library Class": "incomplete library class code smell",
  "Call Super": "call super code smell",
@@ -107,5 +106,8 @@
  "Implicit Columns": "Implicit Columns SQL antipattern",
  "Metadata Tribbles": "Metadata Tribbles database antipattern",
  "Jaywalking": "Jaywalking SQL antipattern",
+ "Lasagna Code": "Lasagna Code anti-pattern software",
+ "Ravioli Code": "Ravioli Code anti-pattern software",
+ "Fragile Fixture": "Fragile Fixture test smell",
  "Database-as-IPC": "database as IPC anti-pattern"
 }

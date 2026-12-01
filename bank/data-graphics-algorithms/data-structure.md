@@ -349,8 +349,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Min/max k-d tree (suggested: heisenbug)
-- Koorde (suggested: heisenbug)
-- Purely functional data structure (suggested: race)
 - 2–3 heap (suggested: npe)
 - PQ tree (suggested: heisenbug)
 - SPQR tree (suggested: heisenbug)

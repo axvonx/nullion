@@ -57,6 +57,7 @@ id: package-manager · domain: languages-tools · status: approved
 - Julia Pkg | Pkg (auto)
 - PackageKit (auto)
 - Portage | Gentoo Portage (auto)
+- Cabal (auto)
 
 ## Heisenbug
 - eepm | Easy Package Manager (auto)
@@ -81,6 +82,3 @@ id: package-manager · domain: languages-tools · status: approved
 
 ## Bit Flip
 - akku
-
-## Inbox
-- Cabal (suggested: race)

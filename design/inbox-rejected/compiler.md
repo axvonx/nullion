@@ -29,3 +29,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Screen COBOL | Screen COBOL [ 73 ] (suggested: leak) — Screen COBOL is a language, not a compiler program.
 - D (suggested: leak) — D is a language name, not a compiler (DMD, LDC, GDC are).
 - Clean (suggested: race) — Clean is a language name, not a compiler program.
+
+## 2026-12-01
+
+- Rocky Mountain BASIC (suggested: heisenbug) — Rocky Mountain BASIC is an interpreted BASIC dialect.

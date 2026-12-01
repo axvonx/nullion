@@ -161,3 +161,14 @@ Bit Flip:
 | links | done | 24 |
 | precision | done | 26 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:12 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Silage, CONLAN.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/hardware-description-language.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

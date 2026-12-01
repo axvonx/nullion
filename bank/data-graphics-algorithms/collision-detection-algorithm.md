@@ -22,6 +22,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 ## Memory leak
 - Cell list | linked cell method (auto)
 - interval tree (auto)
+- Verlet list (auto)
 
 ## Race condition
 - GJK | Gilbert-Johnson-Keerthi (auto)
@@ -48,7 +49,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Chazelle–Dobkin (auto)
 - expanding polytope algorithm | EPA (auto)
 - Möller triangle–triangle intersection test | Moller triangle-triangle test | Möller triangle-triangle intersection test (auto)
-- conservative advancement (auto)
+- conservative advancement | Time of impact (auto)
 - Minkowski portal refinement | MPR (auto)
 - Sphere tree (auto)
 - Bounding interval hierarchy | BIH (auto)
@@ -63,6 +64,4 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Dobkin–Kirkpatrick hierarchy | Dobkin-Kirkpatrick hierarchy
 
 ## Inbox
-- Verlet list (suggested: leak)
-- Time of impact (suggested: race)
 - Bounding volume test tree (suggested: heisenbug)

@@ -49,12 +49,6 @@
    "seconds": 0,
    "finished": "2026-11-27T22:51:04+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-27T22:51:04+00:00",
-   "seconds": 30,
-   "finished": "2026-11-27T22:51:34+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-27T22:51:34+00:00",
@@ -66,6 +60,30 @@
    "started": "2026-11-27T22:52:02+00:00",
    "seconds": 0,
    "finished": "2026-11-27T22:52:02+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:14:49+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:59+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:14:59+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:59+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:14:59+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:00+00:00"
   }
  },
  "gates": {
@@ -81,8 +99,8 @@
   },
   "link coverage": {
    "stage": "links",
-   "level": "warn",
-   "detail": "59/126 answers have a verified link (47%); prompt link yes"
+   "level": "pass",
+   "detail": "69/130 answers have an article (10 found now) (53%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -128,10 +146,8 @@
  "obvious_origin": "llm-drafted",
  "obvious": "web-framework: 4 aliases, 32 new answers, 2 promoted from the Inbox",
  "dupes": [],
- "links": [
-  "59/126 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 4, 'http 404': 2}",
-  "50 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/web-framework.md"
+ "links": "69/130 answers have an article (10 found now)",
+ "report": "bank/reports/web-framework.md",
+ "aliases": "1 categories: 0 entries got aliases, 4 proposals",
+ "search": "web-framework: 130 answers, 0 asked, 0 stale dropped"
 }

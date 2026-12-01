@@ -192,3 +192,14 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:12 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Cheryl L. Shavers, James Mickens, Kevin Kornegay, Evelyn Boyd Granville, Rediet Abebe.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/black-computing-pioneer.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

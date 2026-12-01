@@ -65,6 +65,7 @@ id: media-player · domain: everyday-computing · status: approved
 - QMPlay2 | QMPlay (auto)
 - Showtime (auto)
 - Timidity++ (auto)
+- FreeAmp (auto)
 
 ## Heisenbug
 - moc | Music on Console (auto)
@@ -152,10 +153,7 @@ id: media-player · domain: everyday-computing · status: approved
 - goodvibes (auto)
 - Noatun (auto)
 - Bomi (auto)
+- Freevo (auto)
 
 ## Bit Flip
 - ocp | Open Cubic Player
-
-## Inbox
-- FreeAmp (suggested: race)
-- Freevo (suggested: heisenbug)

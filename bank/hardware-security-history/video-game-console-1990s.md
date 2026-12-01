@@ -30,6 +30,8 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Neo Geo Pocket | Neo Geo Pocket Color | NGPC | NGP (auto)
 - PC-FX | NEC PC-FX (auto)
 - Amiga CD32 | CD32 | Commodore CD32 (auto)
+- Watara Supervision (auto)
+- Mega Duck (auto)
 
 ## Heisenbug
 - Bandai Playdia | Playdia (auto)
@@ -40,11 +42,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Sega Nomad | Nomad (auto)
 - Amstrad GX4000 | GX4000 (auto)
 - Casio Loopy | Loopy (auto)
+- Gamate (auto)
 
 ## Bit Flip
 - Super A'Can | Funtech Super A'Can
-
-## Inbox
-- Watara Supervision (suggested: race)
-- Gamate (suggested: heisenbug)
-- Mega Duck (suggested: race)

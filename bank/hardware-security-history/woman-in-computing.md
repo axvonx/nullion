@@ -84,6 +84,7 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Adele Goldberg (auto)
 - Joy Buolamwini (auto)
 - Mary Lou Jepsen (auto)
+- Lucy Suchman (auto)
 
 ## Bit Flip
 - Tsong Yueh Chen
@@ -91,4 +92,3 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 ## Inbox
 - Kathleen McNulty (suggested: heisenbug)
 - Frances Holberton (suggested: heisenbug)
-- Lucy Suchman (suggested: heisenbug)

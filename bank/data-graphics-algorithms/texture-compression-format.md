@@ -4,7 +4,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 
 ## Off-by-one
 - DXT1 | BC1 | S3TC DXT1 | DXT (auto)
-- DXT5 (auto)
+- DXT5 | DXT5nm (auto)
 
 ## Works on my machine
 
@@ -12,7 +12,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - BC3 (auto)
 - BC7 | BPTC (auto)
 - ETC1 | Ericsson Texture Compression | ETC (auto)
-- ASTC | Adaptive scalable texture compression (auto)
+- ASTC | Adaptive scalable texture compression | ASTC HDR (auto)
 - S3TC | S3 Texture Compression (auto)
 
 ## Memory leak
@@ -33,7 +33,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - ETC2 (auto)
 - ATC | ATITC | Adreno Texture Compression | ATI Texture Compression (auto)
 - DXT3 | BC2 (auto)
-- EAC (auto)
+- EAC | EAC RG11 (auto)
 - BC4 | ATI1N | LATC1 (auto)
 - BC5 | ATI2N (auto)
 - BC6H | BPTC float (auto)
@@ -54,12 +54,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - FXT1
 
 ## Inbox
-- DXT5nm (suggested: race)
 - Block linear (suggested: heisenbug)
-- RDO formats (suggested: heisenbug)
-- Swizzled texture layout (suggested: heisenbug)
-- EAC RG11 (suggested: race)
 - DXT5 YCoCg (suggested: race)
 - PVRTC2 (suggested: race)
-- ASTC HDR (suggested: race)
 - VQ texture (suggested: race)

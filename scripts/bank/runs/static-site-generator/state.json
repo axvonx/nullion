@@ -1,6 +1,31 @@
 {
  "id": "static-site-generator",
- "stages": {},
+ "stages": {
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:14:36+00:00",
+   "seconds": 36,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:11+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:15:11+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:11+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:15:11+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:15:12+00:00"
+  }
+ },
  "gates": {
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -20,7 +45,7 @@
   "link coverage": {
    "stage": "links",
    "level": "warn",
-   "detail": "5/368 answers have an article (5 found now) (1%); score.py looks up the rest itself"
+   "detail": "5/370 answers have an article (0 found now) (1%); score.py looks up the rest itself"
   }
  },
  "warnings": [
@@ -41,5 +66,7 @@
   "not_members": 2,
   "report": "design/recall/static-site-generator-probe.md"
  },
- "links": "5/368 answers have an article (5 found now)"
+ "links": "5/370 answers have an article (0 found now)",
+ "aliases": "1 categories: 0 entries got aliases, 1 proposals",
+ "search": "static-site-generator: 370 answers, 0 asked, 0 stale dropped"
 }

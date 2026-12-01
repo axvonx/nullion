@@ -94,3 +94,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/text-editor.md: 1.
 - Left for you in the Inbox: 7.
+
+### 2026-12-01 03:14 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): CodeWright.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/text-editor.md: 0.
+- Left for you in the Inbox: 7 (5 unsure, 2 titles to name, 0 clash with a tiered name).

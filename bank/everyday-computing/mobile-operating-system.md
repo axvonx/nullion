@@ -86,12 +86,10 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Open webOS (auto)
 - Plasma Mobile (auto)
 - PenPoint OS (auto)
+- OpenZaurus (auto)
 
 ## Bit Flip
 - Magic Cap
 
 ## Inbox
-- OpenZaurus (suggested: heisenbug)
-- LiMo (suggested: heisenbug)
 - Fuchsia (suggested: leak)
-- BREW (suggested: race)

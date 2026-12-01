@@ -66,6 +66,8 @@ id: compiler · domain: languages-tools · status: approved
 - IL2CPP (auto)
 - Oxygene (auto)
 - QuickBASIC (auto)
+- Turbo Ada (auto)
+- CLISP (auto)
 
 ## Race condition
 - MLton (auto)
@@ -94,6 +96,10 @@ id: compiler · domain: languages-tools · status: approved
 - MTASC (auto)
 - Kawa | Kawa (Scheme implementation) (auto)
 - CoreRT (auto)
+- Interactive ALGOL 68 | Interactive ALGOL 68 I (auto)
+- Koka (auto)
+- 8c | Plan 9's 8c (auto)
+- Digital Mars DMC (auto)
 
 ## Heisenbug
 - Gerbil | Gerbil Scheme (auto)
@@ -226,21 +232,17 @@ id: compiler · domain: languages-tools · status: approved
 
 ## Inbox
 - Tandem Ada (suggested: race)
-- Turbo Ada (suggested: leak)
 - Persistent S-algol (suggested: race)
-- Interactive ALGOL 68 | Interactive ALGOL 68 I (suggested: race)
 - High Level Assembly (suggested: race)
 - Mercury (suggested: race)
 - Xojo (suggested: leak)
 - Liberty BASIC (suggested: race)
-- Rocky Mountain BASIC (suggested: heisenbug)
 - Digital Mars (suggested: leak)
 - Tandem C (suggested: heisenbug)
 - Oracle C compiler (suggested: heisenbug)
 - Cray C/C++ (suggested: heisenbug)
 - Digital Mars C/C++ (suggested: heisenbug)
 - Oracle C++ Compiler (suggested: race)
-- CLISP (suggested: leak)
 - Retro Forth (suggested: heisenbug)
 - pForth (suggested: heisenbug)
 - Gforth (suggested: race)
@@ -249,6 +251,3 @@ id: compiler · domain: languages-tools · status: approved
 - Oracle Fortran (suggested: race)
 - PyPy (suggested: leak)
 - mruby (suggested: race)
-- Koka (suggested: race)
-- 8c | Plan 9's 8c (suggested: race)
-- Digital Mars DMC (suggested: race)

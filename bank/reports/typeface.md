@@ -2988,3 +2988,14 @@ Bit Flip:
 | precision | done | 15 |
 | search | done | 65 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:11 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Bell (Bare 'Bell' is a shortened prefix shared by distinct faces (Bell Centennial, Bell Gothic, Bell MT), not one family name. The Wikipedia hit is a namesake. Tier is also too deep for Bell MT, which is widely known.))
+
+- Accepted into their suggested tiers as (auto), no source names them (16): N-Gage, Go, Monlam, Nafees, Noto, Kochi Mincho, Adobe Jenson Pro, Berkeley Mono, Cooper Black, Old English Text MT, Snell Roundhand, Caflisch Script, MS Sans Serif, VGA, Tamsyn, Unscii.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/typeface.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

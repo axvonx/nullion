@@ -70,12 +70,12 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Balsa (auto)
 - Pyrope (auto)
 - Handel-C (auto)
+- Silage (auto)
+- CONLAN (auto)
 
 ## Bit Flip
 - ELLA
 
 ## Inbox
 - Veriloggen (suggested: race)
-- Silage (suggested: heisenbug)
 - AMPLE (suggested: leak)
-- CONLAN (suggested: heisenbug)

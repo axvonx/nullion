@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-28T21:23:35+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-28T21:23:35+00:00",
-   "seconds": 168,
-   "finished": "2026-11-28T21:26:23+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-28T21:26:23+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-28T21:26:50+00:00",
    "seconds": 0,
    "finished": "2026-11-28T21:26:50+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:12:47+00:00",
+   "seconds": 46,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:33+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:13:33+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:34+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:13:34+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:34+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "370/521 answers have a verified link (71%); prompt link yes"
+   "detail": "518/530 answers have an article (148 found now) (98%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -156,10 +174,8 @@
   "report": "design/recall/defunct-computer-company-probe.md"
  },
  "dupes": [],
- "links": [
-  "370/521 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia disambiguation': 6, 'wikipedia missing': 7}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/defunct-computer-company.md"
+ "links": "518/530 answers have an article (148 found now)",
+ "report": "bank/reports/defunct-computer-company.md",
+ "aliases": "1 categories: 0 entries got aliases, 13 proposals",
+ "search": "defunct-computer-company: 530 answers, 0 asked, 0 stale dropped"
 }

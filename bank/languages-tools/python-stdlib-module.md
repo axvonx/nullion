@@ -344,4 +344,3 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - encodings (suggested: leak)
 - test.regrtest (suggested: heisenbug)
 - urllib.response (suggested: race)
-- usercustomize (suggested: heisenbug)

@@ -181,3 +181,14 @@ Bit Flip:
 | precision | done | 19 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:12 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Cortex-A32, Cortex-R7, Cortex-R8, Swift, Cyclone, Monsoon.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/arm-core.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

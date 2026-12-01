@@ -49,12 +49,6 @@
    "seconds": 0,
    "finished": "2026-11-27T23:06:06+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-27T23:06:06+00:00",
-   "seconds": 21,
-   "finished": "2026-11-27T23:06:27+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-27T23:06:27+00:00",
@@ -66,6 +60,30 @@
    "started": "2026-11-27T23:06:50+00:00",
    "seconds": 0,
    "finished": "2026-11-27T23:06:50+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:13:56+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:03+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:14:03+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:03+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:14:03+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:04+00:00"
   }
  },
  "gates": {
@@ -82,7 +100,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "53/54 answers have a verified link (98%); prompt link yes"
+   "detail": "53/58 answers have an article (0 found now) (91%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -127,10 +145,8 @@
  "obvious_origin": "llm-drafted",
  "obvious": "language-feature: 14 aliases, 39 new answers, 3 promoted from the Inbox",
  "dupes": [],
- "links": [
-  "53/54 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "1 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/language-feature.md"
+ "links": "53/58 answers have an article (0 found now)",
+ "report": "bank/reports/language-feature.md",
+ "aliases": "1 categories: 0 entries got aliases, 3 proposals",
+ "search": "language-feature: 58 answers, 0 asked, 0 stale dropped"
 }

@@ -61,27 +61,27 @@
   },
   "aliases": {
    "status": "done",
-   "started": "2026-11-30T18:53:20+00:00",
-   "seconds": 10,
+   "started": "2026-12-01T03:10:45+00:00",
+   "seconds": 8,
    "pipeline": 1,
-   "commit": "a1eabd0+dirty",
-   "finished": "2026-11-30T18:53:30+00:00"
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:53+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-30T18:53:30+00:00",
+   "started": "2026-12-01T03:10:53+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "a1eabd0+dirty",
-   "finished": "2026-11-30T18:53:30+00:00"
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:54+00:00"
   },
   "search": {
    "status": "done",
-   "started": "2026-11-30T18:53:30+00:00",
+   "started": "2026-12-01T03:10:54+00:00",
    "seconds": 0,
    "pipeline": 1,
-   "commit": "a1eabd0+dirty",
-   "finished": "2026-11-30T18:53:31+00:00"
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:54+00:00"
   }
  },
  "gates": {
@@ -103,7 +103,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "49/61 answers have an article (0 found now) (80%); score.py looks up the rest itself"
+   "detail": "49/63 answers have an article (0 found now) (78%); score.py looks up the rest itself"
   },
   "head recall (re-source: no drop)": {
    "stage": "recall",
@@ -148,9 +148,9 @@
  "obvious_origin": "llm-drafted",
  "obvious": "serialization-format: 1 aliases, 28 new answers, 5 promoted from the Inbox",
  "dupes": [],
- "links": "49/61 answers have an article (0 found now)",
+ "links": "49/63 answers have an article (0 found now)",
  "report": "bank/reports/serialization-format.md",
  "samename": "27 look-alike pairs asked; 0 lines took new aliases, 0 candidates joined",
- "aliases": "1 categories: 0 entries got aliases, 16 proposals",
- "search": "serialization-format: 61 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 14 proposals",
+ "search": "serialization-format: 63 answers, 0 asked, 0 stale dropped"
 }

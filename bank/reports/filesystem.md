@@ -54,3 +54,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/filesystem.md: 23.
 - Left for you in the Inbox: 9.
+
+### 2026-12-01 03:15 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): LTFS, Soup.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/filesystem.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).

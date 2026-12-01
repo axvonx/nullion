@@ -4,7 +4,6 @@
  "regex": "regex Rust crate",
  "log": "log Rust logging crate",
  "chrono": "chrono Rust date and time crate",
- "nom": "nom Rust parser combinator crate",
  "actix-web": "actix-web Rust web framework",
  "async-trait": "async-trait Rust crate",
  "axum": "axum Rust web framework",
@@ -206,6 +205,7 @@
  "Inflector": "Inflector Rust crate string case conversion",
  "arrayvec": "arrayvec Rust crate fixed-capacity vectors",
  "smallvec": "smallvec Rust crate small vector optimization",
+ "nom": "nom Rust parser combinator crate",
  "handlebars": "handlebars Rust crate templating",
  "alsa": "alsa Rust crate ALSA sound bindings",
  "async-task": "async-task Rust crate task runnable",
@@ -264,6 +264,7 @@
  "thread-priority": "thread-priority Rust crate thread scheduling priority",
  "mac_address": "mac_address Rust crate MAC address",
  "gix": "gix Rust crate gitoxide",
+ "cbindgen": "cbindgen Rust C header generator",
  "resvg": "resvg Rust crate SVG rendering",
  "glib": "glib Rust crate GLib bindings gtk-rs",
  "json5": "json5 Rust crate JSON5 parser",
@@ -296,6 +297,7 @@
  "lol-html": "lol-html Rust crate streaming HTML rewriter",
  "wasmi": "wasmi Rust crate WebAssembly interpreter",
  "xshell": "xshell Rust crate shell commands",
+ "logos": "logos Rust lexer generator",
  "wit-dylib": "wit-dylib Rust crate WebAssembly interface types",
  "wit-encoder": "wit-encoder Rust crate WebAssembly interface types",
  "wasm-smith": "wasm-smith Rust crate WebAssembly fuzzing generator",
@@ -874,5 +876,6 @@
  "valuable": "valuable Rust crate tracing structured values",
  "loom": "loom Rust crate concurrency testing",
  "lsp-types": "lsp-types Rust crate Language Server Protocol",
+ "postcard": "postcard Rust serde serialization crate",
  "dlv-list": "dlv-list Rust crate data structure"
 }

@@ -320,3 +320,14 @@ Bit Flip:
 | links | done | 58 |
 | precision | done | 17 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:13 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): sqruff, Eclipse code formatter, Scalariform, Brittany, JuliaFormatter, gnatpp, hackfmt.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/code-formatter.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

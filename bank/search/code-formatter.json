@@ -26,6 +26,7 @@
  "scalafmt": "scalafmt Scala code formatter",
  "ktlint": "ktlint Kotlin code formatter",
  "perltidy": "perltidy Perl code formatter",
+ "Eclipse code formatter": "Eclipse IDE code formatter",
  "pg_format": "pgFormatter pg_format PostgreSQL SQL formatter",
  "cmake-format": "cmake-format CMake file formatter",
  "verible": "Verible SystemVerilog formatter",
@@ -48,6 +49,8 @@
  "cljfmt": "cljfmt Clojure code formatter",
  "bibtex-tidy": "bibtex-tidy BibTeX formatter",
  "treefmt": "treefmt multi-language code formatter",
+ "Brittany": "Brittany Haskell code formatter",
+ "JuliaFormatter": "JuliaFormatter.jl Julia code formatter",
  "cabal-fmt": "cabal-fmt Haskell cabal file formatter",
  "fourmolu": "Fourmolu Haskell code formatter",
  "hindent": "hindent Haskell code formatter",
@@ -140,5 +143,9 @@
  "docformatter": "docformatter Python docstring formatter",
  "fish_indent": "fish_indent fish shell script formatter",
  "palantir-java-format": "palantir-java-format Java code formatter",
+ "sqruff": "sqruff SQL formatter Rust",
+ "Scalariform": "Scalariform Scala code formatter",
+ "gnatpp": "gnatpp GNAT Ada pretty printer",
+ "hackfmt": "hackfmt Hack language formatter Facebook",
  "txtpbfmt": "txtpbfmt protobuf text format formatter"
 }

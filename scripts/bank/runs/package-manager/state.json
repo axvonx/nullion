@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-28T17:01:38+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-28T17:01:38+00:00",
-   "seconds": 29,
-   "finished": "2026-11-28T17:02:07+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-28T17:02:07+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-28T17:02:30+00:00",
    "seconds": 0,
    "finished": "2026-11-28T17:02:30+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:14:05+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:14+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:14:14+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:14+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:14:14+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:14:14+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "43/68 answers have a verified link (63%); prompt link yes"
+   "detail": "43/69 answers have an article (0 found now) (62%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -176,10 +194,8 @@
   "report": "design/recall/package-manager-probe.md"
  },
  "dupes": [],
- "links": [
-  "43/68 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia disambiguation': 1}",
-  "20 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/package-manager.md"
+ "links": "43/69 answers have an article (0 found now)",
+ "report": "bank/reports/package-manager.md",
+ "aliases": "1 categories: 0 entries got aliases, 2 proposals",
+ "search": "package-manager: 69 answers, 0 asked, 0 stale dropped"
 }

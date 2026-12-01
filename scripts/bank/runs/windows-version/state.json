@@ -49,14 +49,6 @@
    "commit": "58937a0",
    "finished": "2026-11-30T22:07:48+00:00"
   },
-  "aliases": {
-   "status": "done",
-   "started": "2026-11-30T22:18:32+00:00",
-   "seconds": 24,
-   "pipeline": 1,
-   "commit": "90d7556+dirty",
-   "finished": "2026-11-30T22:18:57+00:00"
-  },
   "recall": {
    "status": "done",
    "started": "2026-11-30T22:23:02+00:00",
@@ -65,26 +57,10 @@
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:02+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-30T22:23:02+00:00",
-   "seconds": 0,
-   "pipeline": 1,
-   "commit": "fe05a94+dirty",
-   "finished": "2026-11-30T22:23:03+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-30T22:23:03+00:00",
    "seconds": 14,
-   "pipeline": 1,
-   "commit": "fe05a94+dirty",
-   "finished": "2026-11-30T22:23:17+00:00"
-  },
-  "search": {
-   "status": "done",
-   "started": "2026-11-30T22:23:17+00:00",
-   "seconds": 0,
    "pipeline": 1,
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:17+00:00"
@@ -96,6 +72,30 @@
    "pipeline": 1,
    "commit": "fe05a94+dirty",
    "finished": "2026-11-30T22:23:17+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:11:50+00:00",
+   "seconds": 11,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:02+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:12:02+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:02+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:12:02+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:12:02+00:00"
   }
  },
  "gates": {
@@ -117,7 +117,7 @@
   "link coverage": {
    "stage": "links",
    "level": "warn",
-   "detail": "10/53 answers have an article (0 found now) (19%); score.py looks up the rest itself"
+   "detail": "10/54 answers have an article (0 found now) (19%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -155,7 +155,7 @@
   ]
  },
  "merge": "17 tiered answers, 0 in the Inbox",
- "aliases": "1 categories: 25 entries got aliases, 0 proposals",
+ "aliases": "1 categories: 0 entries got aliases, 6 proposals",
  "obvious_origin": "existing",
  "obvious": "windows-version: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "sources": "1 listed answers the bank lacks; 15 proposed sources exist (design/source-audit/windows-version.md)",
@@ -168,7 +168,7 @@
   "not_members": 0,
   "report": "design/recall/windows-version-probe.md"
  },
- "links": "10/53 answers have an article (0 found now)",
- "search": "windows-version: 53 answers, 0 asked, 0 stale dropped",
+ "links": "10/54 answers have an article (0 found now)",
+ "search": "windows-version: 54 answers, 0 asked, 0 stale dropped",
  "report": "bank/reports/windows-version.md"
 }

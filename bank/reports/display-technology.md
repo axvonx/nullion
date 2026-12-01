@@ -177,6 +177,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/display-technology.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-01 03:11 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Light-emitting polymer display -> OLED.
+- Rejected to design/inbox-rejected/display-technology.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 16/20 also have an acceptable tier. Not members: none.

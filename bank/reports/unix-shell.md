@@ -361,3 +361,14 @@ Bit Flip:
 | links | done | 79 |
 | precision | done | 19 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:15 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): psh, ksh88, Thompson shell, Mashey shell, Hilbish.
+- Folded into an existing answer as an alias (1): busybox ash -> ash.
+- Rejected to design/inbox-rejected/unix-shell.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

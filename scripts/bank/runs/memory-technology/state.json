@@ -49,12 +49,6 @@
    "seconds": 0,
    "finished": "2026-11-27T23:08:37+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-27T23:08:37+00:00",
-   "seconds": 17,
-   "finished": "2026-11-27T23:08:54+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-27T23:08:54+00:00",
@@ -66,6 +60,30 @@
    "started": "2026-11-27T23:09:10+00:00",
    "seconds": 0,
    "finished": "2026-11-27T23:09:10+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:12:58+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:05+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:13:05+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:06+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:13:06+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:06+00:00"
   }
  },
  "gates": {
@@ -82,7 +100,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "42/42 answers have a verified link (100%); prompt link yes"
+   "detail": "42/46 answers have an article (0 found now) (91%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -127,10 +145,8 @@
  "obvious_origin": "llm-drafted",
  "obvious": "memory-technology: 16 aliases, 24 new answers, 1 promoted from the Inbox",
  "dupes": [],
- "links": [
-  "42/42 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "0 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/memory-technology.md"
+ "links": "42/46 answers have an article (0 found now)",
+ "report": "bank/reports/memory-technology.md",
+ "aliases": "1 categories: 0 entries got aliases, 5 proposals",
+ "search": "memory-technology: 46 answers, 0 asked, 0 stale dropped"
 }

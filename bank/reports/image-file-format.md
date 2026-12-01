@@ -257,3 +257,14 @@ Bit Flip:
 | precision | done | 17 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:11 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): JBIG2 (Source line and Wikipedia article name JBIG2, but it is primarily a bilevel image compression standard and codec, which the Out rule excludes, rather than a standalone picture file format.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): VML, DEGAS, MacPaint, PlayStation TIM, SPIFF, CDR, AI, PAM, PGM.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/image-file-format.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

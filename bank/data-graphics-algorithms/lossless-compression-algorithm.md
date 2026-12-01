@@ -126,7 +126,5 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
   note: Variable-to-fixed-length prefix-free coding — the dual of Huffman coding.
 
 ## Inbox
-- PNG (suggested: npe)
-- GIF (suggested: npe)
 - LZH | LZSS + Huffman LHA/LZH (suggested: heisenbug)
 - Freeman chain code | Chain code (suggested: heisenbug)

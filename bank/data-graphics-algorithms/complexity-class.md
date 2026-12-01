@@ -42,6 +42,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - SC (auto)
 - BQP | bounded-error quantum polynomial time (auto)
   note: Bounded-error quantum polynomial time, where Shor's factoring algorithm lives.
+- DTISP (auto)
 
 ## Heisenbug
 - QCMA | quantum classical MA (auto)
@@ -206,6 +207,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - BPTIME (auto)
 - CNP (auto)
 - CZK (auto)
+- EEE (auto)
 
 ## Bit Flip
 - A_0PP
@@ -222,7 +224,5 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - D#P (suggested: heisenbug)
 - DCFL (suggested: leak)
 - DiffAC⁰ (suggested: heisenbug)
-- DTISP (suggested: race)
-- EEE (suggested: heisenbug)
 - DisNP (suggested: race)
 - L/poly (suggested: race)

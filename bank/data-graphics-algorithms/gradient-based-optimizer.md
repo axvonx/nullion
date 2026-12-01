@@ -55,8 +55,8 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - K-FAC (auto)
 - Hessian-free optimization (auto)
 - signSGD (auto)
-- NAdam | Nesterov-accelerated Adam (auto)
-- Adamax (auto)
+- NAdam | Nesterov-accelerated Adam | NAdamW | optax.nadamw (auto)
+- Adamax | AdamaxW | optax.adamaxw (auto)
 - RAdam | Rectified Adam (auto)
 - Adafactor (auto)
 - Rprop | Resilient Backpropagation (auto)
@@ -86,6 +86,4 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
   note: Second-order preconditioned optimizer using Kronecker-factored matrix roots of gradient statistics.
 
 ## Inbox
-- AdamaxW | optax.adamaxw (suggested: heisenbug)
-- NAdamW | optax.nadamw (suggested: heisenbug)
 - Noisy SGD | optax.noisy_sgd (suggested: heisenbug)

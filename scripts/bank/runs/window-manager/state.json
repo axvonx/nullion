@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-28T21:21:19+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-28T21:21:19+00:00",
-   "seconds": 36,
-   "finished": "2026-11-28T21:21:55+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T15:30:43+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T15:31:04+00:00",
    "seconds": 0,
    "finished": "2026-11-29T15:31:04+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:15:53+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:16:03+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:16:03+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:16:03+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:16:03+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:16:03+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "42/80 answers have a verified link (52%); prompt link yes"
+   "detail": "61/81 answers have an article (19 found now) (75%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -152,10 +170,8 @@
   "report": "design/recall/window-manager-probe.md"
  },
  "dupes": [],
- "links": [
-  "42/80 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 1, 'http 404': 1}",
-  "11 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/window-manager.md"
+ "links": "61/81 answers have an article (19 found now)",
+ "report": "bank/reports/window-manager.md",
+ "aliases": "1 categories: 0 entries got aliases, 4 proposals",
+ "search": "window-manager: 81 answers, 0 asked, 0 stale dropped"
 }

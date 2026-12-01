@@ -194,3 +194,14 @@ Bit Flip:
 | links | done | 28 |
 | precision | done | 26 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:10 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): DiffTaichi (No source line supports it, so it is kept from memory. It is a differentiable programming language and compiler for writing physics simulators (Hu et al., 2019), not a named engine that steps a simulation under its own name, so it falls outside the In rules. Heisenbug fits a niche research DSL if it were accepted.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/physics-engine.md: 2.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

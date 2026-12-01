@@ -1,7 +1,6 @@
 {
  "Cortex-M4": "ARM Cortex-M4 processor core",
  "Cortex-M3": "ARM Cortex-M3 processor core",
- "StrongARM": "StrongARM ARM processor core",
  "Cortex-A53": "ARM Cortex-A53 processor core",
  "Cortex-A55": "ARM Cortex-A55 processor core",
  "Cortex-A57": "ARM Cortex-A57 processor core",
@@ -25,7 +24,11 @@
  "Cortex-X1": "ARM Cortex-X1 processor core",
  "Cortex-X2": "ARM Cortex-X2 processor core",
  "Kryo": "Qualcomm Kryo CPU core",
+ "Swift": "Apple Swift CPU core",
  "XScale": "Intel XScale ARM processor core",
+ "Cortex-A32": "ARM Cortex-A32 core",
+ "Cortex-R7": "ARM Cortex-R7 real-time core",
+ "Cyclone": "Apple Cyclone CPU core",
  "C1-Nano": "Arm C1-Nano CPU core",
  "C2-Ultra": "Arm C2-Ultra CPU core",
  "ARM920T": "ARM920T processor core",
@@ -47,7 +50,6 @@
  "Cortex-M35P": "ARM Cortex-M35P processor core",
  "SC000": "ARM SC000 secure processor core",
  "SC300": "ARM SC300 secure processor core",
- "ARM1": "ARM1 Acorn RISC Machine processor",
  "ARM2": "ARM2 Acorn RISC Machine processor",
  "ARM3": "ARM3 Acorn RISC Machine processor",
  "ARM6": "ARM6 Acorn RISC Machine processor",
@@ -85,5 +87,9 @@
  "Denver": "Nvidia Denver ARM CPU core",
  "Cortex-A710": "ARM Cortex-A710 processor core",
  "Cortex-A5": "ARM Cortex-A5 processor core",
+ "StrongARM": "StrongARM ARM processor core",
+ "ARM1": "ARM1 Acorn RISC Machine processor",
+ "Cortex-R8": "ARM Cortex-R8 real-time core",
+ "Monsoon": "Apple Monsoon CPU core",
  "FA526": "Faraday FA526 ARM processor core"
 }

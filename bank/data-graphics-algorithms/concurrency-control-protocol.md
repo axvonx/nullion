@@ -5,6 +5,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 ## Off-by-one
 - two-phase locking | 2PL (auto)
 - multiversion concurrency control | MVCC (auto)
+- Kung–Robinson optimistic concurrency control (auto)
 
 ## Works on my machine
 
@@ -72,6 +73,3 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 
 ## Bit Flip
 - commitment ordering
-
-## Inbox
-- Kung–Robinson optimistic concurrency control (suggested: off-by-one)

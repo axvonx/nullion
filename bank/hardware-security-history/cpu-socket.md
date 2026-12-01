@@ -32,6 +32,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 ## Race condition
 - LGA 2066 | Socket 2066 (auto)
 - LGA 1954 (auto)
+- Socket rPGA988B | rPGA988B (auto)
 
 ## Heisenbug
 - LGA 1248 (auto)
@@ -74,7 +75,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - SP5 | Socket SP5 (auto)
 - sTRX4 | Socket sTRX4 | sTRX4 socket (auto)
 - sTR5 | Socket sTR5 (auto)
-- LGA 771 | Socket J (auto)
+- LGA 771 | Socket J | Socket 771 (auto)
 - LGA 1356 (auto)
 - LGA 1567 (auto)
 - Socket 479 | Socket M (auto)
@@ -92,8 +93,3 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - PAC418
-
-## Inbox
-- Slot A (suggested: heisenbug)
-- Socket rPGA988B | rPGA988B (suggested: race)
-- Socket 771 (suggested: heisenbug)

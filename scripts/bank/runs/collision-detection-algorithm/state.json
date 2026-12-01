@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T03:02:56+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T03:02:56+00:00",
-   "seconds": 23,
-   "finished": "2026-11-29T03:03:18+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T03:03:18+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T03:03:55+00:00",
    "seconds": 0,
    "finished": "2026-11-29T03:03:55+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:10:18+00:00",
+   "seconds": 7,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:25+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:10:25+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:25+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:10:25+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:26+00:00"
   }
  },
  "gates": {
@@ -98,7 +116,7 @@
   "link coverage": {
    "stage": "links",
    "level": "warn",
-   "detail": "16/46 answers have a verified link (35%); prompt link yes"
+   "detail": "18/47 answers have an article (2 found now) (38%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -152,10 +170,8 @@
   "report": "design/recall/collision-detection-algorithm-probe.md"
  },
  "dupes": [],
- "links": [
-  "16/46 answers linked across 1 categories",
-  "dropped as broken: {'wikipedia missing': 2}",
-  "2 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/collision-detection-algorithm.md"
+ "links": "18/47 answers have an article (2 found now)",
+ "report": "bank/reports/collision-detection-algorithm.md",
+ "aliases": "1 categories: 0 entries got aliases, 2 proposals",
+ "search": "collision-detection-algorithm: 47 answers, 0 asked, 0 stale dropped"
 }

@@ -98,3 +98,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/3d-model-file-format.md: 2.
 - Left for you in the Inbox: 10.
+
+### 2026-12-01 03:10 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): BIP (No source line, and the disambiguation page does not establish a 3D model format. I cannot confirm one exists, so it is out.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Draco, E57, PRC, RVM, VDA-FS.
+- Folded into an existing answer as an alias (1): Rhino 3DM -> 3DM.
+- Rejected to design/inbox-rejected/3d-model-file-format.md: 1.
+- Left for you in the Inbox: 3 (2 unsure, 1 titles to name, 0 clash with a tiered name).

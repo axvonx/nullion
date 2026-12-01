@@ -169,3 +169,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): Jython -> Python, TopSpeed Modula-2 -> Modula-2, Visual LISP -> AutoLISP.
 - Rejected to design/inbox-rejected/programming-language.md: 0.
 - Left for you in the Inbox: 21.
+
+### 2026-12-01 03:14 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Calcpad, LANSA, LINC, Magma, MuPAD, PortablE.
+- Folded into an existing answer as an alias (1): Rocq -> Rocq prover.
+- Rejected to design/inbox-rejected/programming-language.md: 1.
+- Left for you in the Inbox: 13 (7 unsure, 6 titles to name, 0 clash with a tiered name).

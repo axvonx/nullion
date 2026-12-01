@@ -54,3 +54,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (11): UNIX Time-Sharing System v2 -> Unix, UNIX Time-Sharing System v3 -> Unix, UNIX Time-Sharing System v4 -> Unix, UNIX Time-Sharing System v5 -> Unix, UNIX Time-Sharing System v8 -> Unix, SCOPE -> CDC SCOPE, MP/M II -> MP/M, CP-67/CMS -> CP/CMS, Windows Embedded Compact 2013 -> Windows Embedded Compact, DR-DOS 7.06 -> DR-DOS, DR-DOS 7.07 -> DR-DOS.
 - Rejected to design/inbox-rejected/operating-system.md: 7.
 - Left for you in the Inbox: 4.
+
+### 2026-12-01 03:15 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Serpent OS (No source line names it, so it rests on memory. It is a Linux distribution, which the scope puts out as an individual distribution, not a complete OS or kernel named by its project. The alias SerpaeOS is a spelling variant. Its obscurity fits the heisenbug tier.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/operating-system.md: 0.
+- Left for you in the Inbox: 5 (4 unsure, 1 titles to name, 0 clash with a tiered name).

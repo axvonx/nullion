@@ -83,9 +83,7 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - CIE xyY | xyY | CIE xyY color | Yxy (auto)
 - Hunter Lab (auto)
 - P3-D65 (auto)
+- ICtCp (auto)
 
 ## Bit Flip
 - IgPgTg
-
-## Inbox
-- ICtCp (suggested: heisenbug)

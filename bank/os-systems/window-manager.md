@@ -92,9 +92,7 @@ id: window-manager · domain: os-systems · status: approved
 - evilwm (auto)
 - ion3 (auto)
 - 9wm (auto)
+- lwm (auto)
 
 ## Bit Flip
 - Qvwm
-
-## Inbox
-- lwm (suggested: heisenbug)

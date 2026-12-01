@@ -62,12 +62,10 @@ id: language-feature · domain: languages-tools · status: approved
 - derive macro | custom derive (auto)
 - attribute macro (auto)
 - concept-based polymorphism (auto)
+- algebraic effects (auto)
+- delimited continuations (auto)
+- multiple dispatch (auto)
+- macro hygiene (auto)
 
 ## Bit Flip
 - generator-based coroutine | generator coroutine
-
-## Inbox
-- algebraic effects (suggested: heisenbug)
-- delimited continuations (suggested: heisenbug)
-- multiple dispatch (suggested: heisenbug)
-- macro hygiene (suggested: heisenbug)

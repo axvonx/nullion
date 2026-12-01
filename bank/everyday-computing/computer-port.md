@@ -4,11 +4,11 @@ id: computer-port · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - VGA | VGA connector | Video Graphics Array | DE-15 | D-Sub 15 (auto)
-- USB | usb port | usb connector | USB-A | USB Type-A (auto)
+- USB | usb port | usb connector | USB-A | USB Type-A | USB Micro-A (auto)
 - USB Type-C | usb type-c connector | type-c connector | USB-C | USB-C port (auto)
 - serial port | COM port (auto)
 - Micro-USB (auto)
-- HDMI | hdmi connector | High-Definition Multimedia Interface | HDMI port (auto)
+- HDMI | hdmi connector | High-Definition Multimedia Interface | HDMI port | Mini HDMI (auto)
 - Lightning | Apple Lightning | Lightning connector | Lightning port (auto)
 - Thunderbolt | Thunderbolt 3 | Thunderbolt port | TB3 (auto)
 - parallel port | printer port | pc parallel port (auto)
@@ -46,6 +46,9 @@ id: computer-port · domain: everyday-computing · status: approved
 - Registered jack (auto)
 - XLR | XLR connector | XLR3 | Cannon connector | XLR plug (auto)
 - Edison plug | NEMA 1-15 (auto)
+- LC connector (auto)
+- SC connector (auto)
+- ST connector (auto)
 
 ## Race condition
 - DIN connector (auto)
@@ -122,11 +125,6 @@ id: computer-port · domain: everyday-computing · status: approved
 - Concentric twinax connector
 
 ## Inbox
-- Mini HDMI (suggested: leak)
 - 2.5 mm TRS (suggested: race)
-- LC connector (suggested: leak)
-- SC connector (suggested: leak)
-- ST connector (suggested: leak)
 - NEMA 5-15 (suggested: leak)
-- USB Micro-A (suggested: race)
 - Dock connector (suggested: race)

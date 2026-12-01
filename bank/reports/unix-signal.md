@@ -268,3 +268,14 @@ Bit Flip:
 | links | done | 79 |
 | precision | done | 25 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:15 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): SIGXRES (No source line or article supports it, and I cannot confirm it exists in any Unix-like system's headers or man pages, so I can't treat it as a real signal. Its obscurity would fit the heisenbug tier if it were real.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/unix-signal.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

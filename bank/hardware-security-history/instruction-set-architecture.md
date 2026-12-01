@@ -74,6 +74,7 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 - COP8 (auto)
 - CR16 (auto)
 - 78K/I | 78K/1 Series (auto)
+- SH-5 | For SH-5 Series (auto)
 
 ## Heisenbug
 - C-SKY (auto)
@@ -129,6 +130,7 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 - IBM System/7 (auto)
 - 78K0R | 78K0R Series (auto)
 - 78K/0S | 78K/0S Series (auto)
+- DSP1600 (auto)
 
 ## Bit Flip
 - MMIX
@@ -137,7 +139,6 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 ## Inbox
 - ARCtangent (suggested: race)
 - DSP16A (suggested: heisenbug)
-- DSP1600 (suggested: heisenbug)
 - B1000 series (suggested: heisenbug)
 - CDC 1604 (suggested: race)
 - CDC 7600 (suggested: race)
@@ -172,4 +173,3 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
 - SX-4 (suggested: heisenbug)
 - SX-ACE (suggested: heisenbug)
 - CDP1802 (suggested: race)
-- SH-5 | For SH-5 Series (suggested: race)

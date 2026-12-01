@@ -267,3 +267,14 @@ Bit Flip:
 | links | done | 75 |
 | precision | done | 33 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:10 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Weighted edit distance -> edit distance.
+- Rejected to design/inbox-rejected/dynamic-programming-problem.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -54,13 +54,13 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - bubble memory | magnetic bubble memory (auto)
 - OTP memory | one-time programmable memory | OTP (auto)
 - phase-change memory | PCM | PRAM | PCRAM (auto)
+- Williams tube (auto)
+- mercury delay line (auto)
+- twistor (auto)
+- core rope (auto)
 
 ## Bit Flip
 - DataFlash
 
 ## Inbox
-- Williams tube (suggested: heisenbug)
-- mercury delay line (suggested: heisenbug)
-- twistor (suggested: heisenbug)
-- core rope (suggested: heisenbug)
 - CXL memory (suggested: heisenbug)

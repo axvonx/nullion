@@ -45,3 +45,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Foreshadow-NG (OS) -> L1 Terminal Fault, Foreshadow-NG (VMM) -> L1 Terminal Fault.
 - Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 1.
 - Left for you in the Inbox: 5.
+
+### 2026-12-01 03:12 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): SLAM (No source line names a CPU side-channel attack called SLAM. The only evidence is a Wikipedia disambiguation page for the word 'Slam', which does not establish a CPU attack, and I cannot confirm one from memory. Race tier is plausible for a specialist-level attack if it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

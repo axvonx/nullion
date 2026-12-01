@@ -40,6 +40,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Adium (auto)
 - Matrix | Matrix (protocol) (auto)
 - IBM Sametime | Sametime (auto)
+- Beeper (auto)
 
 ## Race condition
 - Gajim (auto)
@@ -97,7 +98,6 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - BitlBee
 
 ## Inbox
-- Beeper (suggested: leak)
 - Franz (suggested: race)
 - Ferdium (suggested: heisenbug)
 - IRCv3 (suggested: race)

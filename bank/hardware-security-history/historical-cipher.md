@@ -21,6 +21,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
   note: The Hebrew substitution that maps the alphabet onto itself reversed, found in the Book of Jeremiah.
 - Rail fence cipher | railfence | zigzag cipher (auto)
   note: A transposition that writes the message in a zigzag across rows, then reads it off row by row.
+- Keyword cipher (auto)
 
 ## Memory leak
 - Autokey cipher | autokey (auto)
@@ -34,6 +35,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Purple cipher | Purple machine | Angooki Taipu B (auto)
 - Book cipher | book code (auto)
 - Tap code (auto)
+- Null cipher | Null (auto)
 
 ## Heisenbug
 - Fractionated Morse | fracmorse | Fractionated Morse cipher (auto)
@@ -98,7 +100,5 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 
 ## Inbox
 - D'Agapeyeff cipher | D'Agapeyeff (suggested: race)
-- Null cipher | Null (suggested: race)
 - Zodiac cipher | Zodiac (suggested: leak)
-- Keyword cipher (suggested: npe)
 - FISH (suggested: heisenbug)

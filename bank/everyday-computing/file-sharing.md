@@ -38,6 +38,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 - aMule (auto)
 - Warpinator (auto)
 - NitroShare (auto)
+- Mojo Nation (auto)
 
 ## Heisenbug
 - GnucDNA (auto)
@@ -90,4 +91,3 @@ id: file-sharing · domain: everyday-computing · status: approved
 ## Inbox
 - Swarmcast (suggested: heisenbug)
 - Mainline DHT (suggested: race)
-- Mojo Nation (suggested: race)

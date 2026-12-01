@@ -117,6 +117,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/procedural-noise-function.md: 0.
 - Left for you in the Inbox: 12 (10 unsure, 2 titles to name, 0 clash with a tiered name).
 
+### 2026-12-01 03:10 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): Wavelet turbulence (Real named technique (Kim et al., SIGGRAPH 2008) that synthesizes turbulence detail with wavelet noise, but it is a simulation enhancement method rather than a noise function, so it falls outside the scope's In rule. No batch source line.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Jenkins hash noise, Inigo Quilez gradient noise, Spectral noise synthesis.
+- Folded into an existing answer as an alias (1): Iterated domain warping -> domain warping.
+- Rejected to design/inbox-rejected/procedural-noise-function.md: 0.
+- Left for you in the Inbox: 8 (6 unsure, 2 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 12/20 also have an acceptable tier. Not members: none.

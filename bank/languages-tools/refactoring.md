@@ -51,6 +51,15 @@ id: refactoring · domain: languages-tools · status: approved
 - Split Loop (auto)
 - Parameterize Function | Parameterize Method (auto)
 - Strangler Fig | strangler fig pattern | strangler pattern (auto)
+- Rename Column (auto)
+
+## Memory leak
+- Introduce Surrogate Key (auto)
+- Form Template Method (auto)
+
+## Race condition
+- Replace Column with Table (auto)
+- Drop Column (auto)
 
 ## Heisenbug
 - Replace Loop with Pipeline (auto)
@@ -82,11 +91,6 @@ id: refactoring · domain: languages-tools · status: approved
 - Preserve Whole Object
 
 ## Inbox
-- Rename Column (suggested: npe)
-- Introduce Surrogate Key (suggested: leak)
-- Form Template Method (suggested: leak)
 - Move Column (suggested: race)
-- Replace Column with Table (suggested: race)
 - Encapsulate Table with View (suggested: race)
 - Introduce Foreign Key (suggested: leak)
-- Drop Column (suggested: race)

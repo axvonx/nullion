@@ -179,3 +179,14 @@ Bit Flip:
 | links | done | 27 |
 | precision | done | 29 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:13 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): QuickBook (No source line supports it; judged from memory. QuickBook is Boost's documentation markup language, which converts to BoostBook (DocBook XML). The scope excludes formats and markup languages, so it is out. Race fits a Boost-specialist name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/documentation-generator.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

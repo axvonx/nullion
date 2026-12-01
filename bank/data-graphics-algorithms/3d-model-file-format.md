@@ -21,7 +21,7 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - USD | Universal Scene Description | USDZ | USDA | USDC (auto)
 - IrrMesh | Irr | Irrlicht (auto)
 - Q3BSP | BSP (auto)
-- 3DM | Rhino 3D | OpenNURBS (auto)
+- 3DM | Rhino 3D | OpenNURBS | Rhino 3DM | Rhino 2~8 3D Models (auto)
 - Alembic | ABC (auto)
 - DWG (auto)
 - IFC | Industry Foundation Classes (auto)
@@ -38,6 +38,8 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - Ogre XML (auto)
 - SMD | Studiomdl Data (auto)
 - U3D (auto)
+- Draco | DRC (auto)
+- E57 (auto)
 
 ## Heisenbug
 - Assbin (auto)
@@ -77,6 +79,9 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - IPT (auto)
 - GTS (auto)
 - DWF | Autodesk Design Web Format (auto)
+- PRC (auto)
+- RVM (auto)
+- VDA-FS | VDA (auto)
 
 ## Bit Flip
 - NDO | Nendo
@@ -84,12 +89,5 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - BIP (suggested: race)
-- MTL (suggested: npe)
-- Draco | DRC (suggested: race)
-- E57 (suggested: race)
-- PRC (suggested: heisenbug)
-- RVM (suggested: heisenbug)
-- VDA-FS | VDA (suggested: heisenbug)
 - ACIS (suggested: leak)
 - OFF (Object File Format) | Geomview OFF (suggested: leak)
-- Rhino 3DM | Rhino 2~8 3D Models (suggested: leak)

@@ -55,12 +55,6 @@
    "seconds": 0,
    "finished": "2026-11-29T02:58:28+00:00"
   },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T02:58:28+00:00",
-   "seconds": 28,
-   "finished": "2026-11-29T02:58:56+00:00"
-  },
   "precision": {
    "status": "done",
    "started": "2026-11-29T02:58:56+00:00",
@@ -72,6 +66,30 @@
    "started": "2026-11-29T02:59:22+00:00",
    "seconds": 0,
    "finished": "2026-11-29T02:59:22+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:10:19+00:00",
+   "seconds": 13,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:32+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:10:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:32+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:10:32+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:33+00:00"
   }
  },
  "gates": {
@@ -97,8 +115,8 @@
   },
   "link coverage": {
    "stage": "links",
-   "level": "warn",
-   "detail": "25/61 answers have a verified link (41%); prompt link yes"
+   "level": "pass",
+   "detail": "28/62 answers have an article (3 found now) (45%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -152,10 +170,8 @@
   "report": "design/recall/concurrency-control-protocol-probe.md"
  },
  "dupes": [],
- "links": [
-  "25/61 answers linked across 1 categories",
-  "dropped as broken: {}",
-  "1 links on other hosts left out → design/links/review.txt"
- ],
- "report": "bank/reports/concurrency-control-protocol.md"
+ "links": "28/62 answers have an article (3 found now)",
+ "report": "bank/reports/concurrency-control-protocol.md",
+ "aliases": "1 categories: 0 entries got aliases, 3 proposals",
+ "search": "concurrency-control-protocol: 62 answers, 0 asked, 0 stale dropped"
 }

@@ -107,11 +107,11 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Orbit Reader (auto)
 - HeadMouse (auto)
 - Emacspeak (auto)
+- Braille Edge (auto)
+- Tobii Pathfinder (auto)
 
 ## Bit Flip
 - Gnopernicus
 
 ## Inbox
-- Braille Edge (suggested: heisenbug)
 - IBM ViaVoice (suggested: heisenbug)
-- Tobii Pathfinder (suggested: heisenbug)

@@ -43,14 +43,14 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Eduardo Sontag (auto)
 - Carlos Castillo (auto)
 - César Hidalgo (auto)
+- Leopoldo Bertossi (auto)
+- Marcelo Arenas (auto)
+- Héctor Geffner (auto)
+- Jaime Carbonell (auto)
 
 ## Bit Flip
 - Manuel Sadosky
 
 ## Inbox
 - Alejandro López-Ortiz (suggested: heisenbug)
-- Leopoldo Bertossi (suggested: heisenbug)
-- Marcelo Arenas (suggested: heisenbug)
-- Héctor Geffner (suggested: heisenbug)
 - Rafael Reif (suggested: race)
-- Jaime Carbonell (suggested: heisenbug)

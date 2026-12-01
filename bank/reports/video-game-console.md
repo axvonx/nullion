@@ -330,3 +330,14 @@ Bit Flip:
 | precision | done | 33 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:12 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): N-Gage, VG Pocket, Videosmart, Benesse Pocket Challenge V2, Atari Home Pong, Mattel Intellivision II.
+- Folded into an existing answer as an alias (1): Sears Tele-Games -> Atari 2600.
+- Rejected to design/inbox-rejected/video-game-console.md: 0.
+- Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name).

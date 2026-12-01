@@ -342,7 +342,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Bubble (auto)
 - Pkl | pkl-lang (auto)
 - Rockstar (auto)
-- Rocq prover | Coq (auto)
+- Rocq prover | Coq | Rocq (auto)
 - Wren (auto)
 - Tcl | Tool Command Language (auto)
 - XML (auto)
@@ -408,6 +408,7 @@ id: programming-language · domain: languages-tools · status: approved
 - NSIS | Nullsoft Scriptable Install System (auto)
 - Pure Data (auto)
 - Serpent (auto)
+- MuPAD (auto)
 
 ## Race condition
 - APL
@@ -545,6 +546,8 @@ id: programming-language · domain: languages-tools · status: approved
 - MHEG-5 (auto)
 - POV-Ray SDL (auto)
 - QtScript (auto)
+- LANSA (auto)
+- Magma (auto)
 
 ## Heisenbug
 - BCPL
@@ -1875,25 +1878,20 @@ id: programming-language · domain: languages-tools · status: approved
 - BlooP (auto)
 - GOTRAN (auto)
 - Tensilica Instruction Extension (auto)
+- Calcpad (auto)
+- LINC (auto)
+- PortablE (auto)
 
 ## Bit Flip
 - Plankalkül | plankalkul
   note: Konrad Zuse, 1942–45: the first high-level language, implemented decades later.
 
 ## Inbox
-- Calcpad (suggested: heisenbug)
 - DAX (suggested: leak)
 - Grasshopper (suggested: race)
-- LANSA (suggested: race)
 - LIL (suggested: heisenbug)
-- LINC (suggested: heisenbug)
 - LLL (suggested: heisenbug)
-- Machine code (suggested: npe)
-- Magma (suggested: race)
 - Maxima (suggested: race)
-- MuPAD (suggested: leak)
-- PortablE (suggested: heisenbug)
-- Rocq (suggested: leak)
 - SPL (suggested: leak)
 - YQL (suggested: heisenbug)
 - LETA (AI assistant) | Leta CAI Technology | LETA legal AI (suggested: heisenbug)

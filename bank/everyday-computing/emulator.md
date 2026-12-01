@@ -34,6 +34,8 @@ id: emulator · domain: everyday-computing · status: approved
 ## Memory leak
 - melonDS (auto)
 - 86Box (auto)
+- Xenia (auto)
+- Kega Fusion (auto)
 
 ## Race condition
 - Mednafen (auto)
@@ -51,6 +53,8 @@ id: emulator · domain: everyday-computing · status: approved
 - VICE | Versatile Commodore Emulator | WinVICE (auto)
 - Atari800 (auto)
 - Dynamips (auto)
+- SheepShaver (auto)
+- Mesen (auto)
 
 ## Heisenbug
 - SoftPC | Insignia SoftPC (auto)
@@ -93,15 +97,11 @@ id: emulator · domain: everyday-computing · status: approved
 - ARAnyM (auto)
 - Gambatte (auto)
 - UltraHLE (auto)
+- Virtual Jaguar (auto)
 
 ## Bit Flip
 - PearPC
 
 ## Inbox
-- Virtual Jaguar (suggested: heisenbug)
-- SheepShaver (suggested: race)
-- Xenia (suggested: leak)
-- Kega Fusion (suggested: leak)
-- Mesen (suggested: race)
 - Cxbx-Reloaded (suggested: heisenbug)
 - Vita3K (suggested: heisenbug)

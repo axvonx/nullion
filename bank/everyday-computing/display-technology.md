@@ -4,7 +4,7 @@ id: display-technology · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - Liquid-crystal display | LCD (auto)
-- OLED | AMOLED | Organic LED | organic light-emitting diode | OLED display | Active-matrix OLED (auto)
+- OLED | AMOLED | Organic LED | organic light-emitting diode | OLED display | Active-matrix OLED | Light-emitting polymer display (auto)
 - Cathode ray tube | CRT | CRT display (auto)
 - LED display | Light-emitting diode display (auto)
 
@@ -91,7 +91,6 @@ id: display-technology · domain: everyday-computing · status: approved
 - Charactron
 
 ## Inbox
-- Light-emitting polymer display (suggested: race)
 - Blue phase LCD (suggested: heisenbug)
 - Liquid-crystal light valve (suggested: race)
 - Bistable LCD (suggested: heisenbug)

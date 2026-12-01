@@ -43,23 +43,7 @@
    "seconds": 0,
    "finished": "2026-11-29T16:28:25+00:00"
   },
-  "aliases": {
-   "status": "done",
-   "started": "2026-11-30T22:51:10+00:00",
-   "seconds": 13,
-   "pipeline": 1,
-   "commit": "cf8bec8+dirty",
-   "finished": "2026-11-30T22:51:23+00:00"
-  },
   "recall": {
-   "status": "done",
-   "started": "2026-11-30T22:51:32+00:00",
-   "seconds": 0,
-   "pipeline": 1,
-   "commit": "cf8bec8+dirty",
-   "finished": "2026-11-30T22:51:32+00:00"
-  },
-  "links": {
    "status": "done",
    "started": "2026-11-30T22:51:32+00:00",
    "seconds": 0,
@@ -75,14 +59,6 @@
    "commit": "cf8bec8+dirty",
    "finished": "2026-11-30T22:51:59+00:00"
   },
-  "search": {
-   "status": "done",
-   "started": "2026-11-30T22:51:59+00:00",
-   "seconds": 0,
-   "pipeline": 1,
-   "commit": "cf8bec8+dirty",
-   "finished": "2026-11-30T22:52:00+00:00"
-  },
   "report": {
    "status": "done",
    "started": "2026-11-30T22:52:00+00:00",
@@ -90,6 +66,30 @@
    "pipeline": 1,
    "commit": "cf8bec8+dirty",
    "finished": "2026-11-30T22:52:00+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:10:50+00:00",
+   "seconds": 9,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:59+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:10:59+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:10:59+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:10:59+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:11:00+00:00"
   }
  },
  "gates": {
@@ -111,7 +111,7 @@
   "link coverage": {
    "stage": "links",
    "level": "pass",
-   "detail": "16/35 answers have an article (0 found now) (46%); score.py looks up the rest itself"
+   "detail": "16/38 answers have an article (0 found now) (42%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -160,11 +160,11 @@
  "dupes": [
   "procedural-noise-function: 'OpenSimplex2S' duplicates 'OpenSimplex2'"
  ],
- "links": "16/35 answers have an article (0 found now)",
+ "links": "16/38 answers have an article (0 found now)",
  "report": "bank/reports/procedural-noise-function.md",
  "inbox_dropped": [
   "Ashima simplex noise (suggested: race)"
  ],
- "aliases": "1 categories: 1 entries got aliases, 0 proposals",
- "search": "procedural-noise-function: 35 answers, 0 asked, 0 stale dropped"
+ "aliases": "1 categories: 0 entries got aliases, 0 proposals",
+ "search": "procedural-noise-function: 38 answers, 0 asked, 0 stale dropped"
 }

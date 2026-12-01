@@ -15,7 +15,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Virtual Boy | Nintendo Virtual Boy
 
 ## Null pointer exception
-- Atari 2600 | VCS | Video Computer System | Atari VCS (auto)
+- Atari 2600 | VCS | Video Computer System | Atari VCS | Sears Tele-Games (auto)
 - Nintendo Switch 2 | Switch 2 | NS2 (auto)
 - Sega Genesis | Mega Drive | Sega Mega Drive | Genesis (auto)
 - Sega Saturn | Saturn (auto)
@@ -41,6 +41,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Nintendo DSi | DSi (auto)
 - NES Classic Edition (auto)
 - Super NES Classic Edition (auto)
+- Atari Home Pong (auto)
 
 ## Memory leak
 - 3DO | 3DO Interactive Multiplayer (auto)
@@ -108,6 +109,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Sega Pico (auto)
 - LaserActive | Pioneer LaserActive (auto)
 - WonderSwan Color (auto)
+- N-Gage (auto)
 
 ## Heisenbug
 - Super Cassette Vision | Epoch Super Cassette Vision (auto)
@@ -208,19 +210,21 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Caanoo (auto)
 - GCW Zero (auto)
 - Game Gadget (auto)
+- VG Pocket (auto)
+- Videosmart (auto)
+- Benesse Pocket Challenge V2 (auto)
+- Mattel Intellivision II (auto)
 
 ## Bit Flip
 - Barcode Battler
 
 ## Inbox
-- N-Gage (suggested: race)
 - Chameleon | Chameleon (console) (suggested: heisenbug)
 - Cybiko (suggested: race)
 - Red Jade (suggested: heisenbug)
 - SHG Black Point FS 1003/FS 2000 (suggested: heisenbug)
 - Swinxs (suggested: heisenbug)
 - Tele-Fever (suggested: heisenbug)
-- VG Pocket (suggested: heisenbug)
 - XGP (suggested: heisenbug)
 - Atari Joystick Controller TV Video Game System (suggested: heisenbug)
 - Anbernic RG351 (suggested: race)
@@ -235,8 +239,3 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Control-Vision (suggested: heisenbug)
 - Computer Mah-jong Yakuman (suggested: heisenbug)
 - EVO Smart Console (suggested: race)
-- Videosmart (suggested: heisenbug)
-- Benesse Pocket Challenge V2 (suggested: heisenbug)
-- Atari Home Pong (suggested: npe)
-- Mattel Intellivision II (suggested: heisenbug)
-- Sears Tele-Games (suggested: race)

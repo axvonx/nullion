@@ -36,6 +36,7 @@ id: css-framework · domain: languages-tools · status: approved
 - PatternFly (auto)
 - Windi CSS (auto)
 - Sakura | Sakura CSS (auto)
+- Golden Grid System (auto)
 
 ## Heisenbug
 - Bootcards (auto)
@@ -79,11 +80,10 @@ id: css-framework · domain: languages-tools · status: approved
 - YUI CSS | Yahoo UI CSS (auto)
 - Vanilla Framework (auto)
 - Pico CSS (auto)
+- Siimple (auto)
 
 ## Bit Flip
 - Yet Another Multicolumn Layout | YAML
 
 ## Inbox
-- Golden Grid System (suggested: race)
-- Siimple (suggested: heisenbug)
 - Material Components for the Web (suggested: race)

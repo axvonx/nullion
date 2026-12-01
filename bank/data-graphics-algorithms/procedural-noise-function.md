@@ -37,24 +37,23 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Heterogeneous multifractal (auto)
 - Voronoise (auto)
 - Phasor noise (auto)
-- domain warping | domain-warped noise (auto)
+- domain warping | domain-warped noise | Iterated domain warping (auto)
 - Flow noise (auto)
 - Gaussian random field | GRF (auto)
 - Sparse convolution noise (auto)
 - Lévy noise (auto)
 - Fourier-synthesis noise (auto)
+- Jenkins hash noise (auto)
+- Inigo Quilez gradient noise (auto)
+- Spectral noise synthesis (auto)
 
 ## Bit Flip
 - psrdnoise | psrdnoise2D
 
 ## Inbox
 - Simplex noise (Gustavson) | Gustavson simplex noise (suggested: race)
-- Jenkins hash noise (suggested: heisenbug)
 - PCG hash noise (suggested: heisenbug)
-- Inigo Quilez gradient noise (suggested: heisenbug)
-- Iterated domain warping (suggested: heisenbug)
 - Inigo Quilez derivative noise (suggested: heisenbug)
-- Spectral noise synthesis (suggested: heisenbug)
 - Heterogeneous terrain multifractal (suggested: leak)
 - Matérn random field (suggested: heisenbug)
 - Smooth Voronoi noise (suggested: race)

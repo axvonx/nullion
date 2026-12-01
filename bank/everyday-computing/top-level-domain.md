@@ -115,6 +115,7 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - wf (auto)
 - cs (auto)
 - ss (auto)
+- frl (auto)
 
 ## Race condition
 - cm (auto)
@@ -128,6 +129,10 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - arpa | Address and Routing Parameter Area (auto)
 - amazon (auto)
 - global (auto)
+- 한국 (auto)
+- مصر (auto)
+- 台灣 | 台湾 (auto)
+- ישראל (auto)
 
 ## Heisenbug
 - an (auto)
@@ -387,11 +392,3 @@ id: top-level-domain · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - tp
-
-## Inbox
-- frl (suggested: leak)
-- 한국 (suggested: race)
-- مصر (suggested: race)
-- 台灣 | 台湾 (suggested: race)
-- ישראל (suggested: race)
-- bu (suggested: heisenbug)

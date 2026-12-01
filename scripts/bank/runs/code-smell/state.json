@@ -43,26 +43,10 @@
    "seconds": 0,
    "finished": "2026-11-29T16:05:39+00:00"
   },
-  "aliases": {
-   "status": "done",
-   "started": "2026-11-30T22:51:12+00:00",
-   "seconds": 18,
-   "pipeline": 1,
-   "commit": "cf8bec8+dirty",
-   "finished": "2026-11-30T22:51:29+00:00"
-  },
   "recall": {
    "status": "done",
    "started": "2026-11-30T22:51:32+00:00",
    "seconds": 121,
-   "pipeline": 1,
-   "commit": "cf8bec8+dirty",
-   "finished": "2026-11-30T22:53:34+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-30T22:53:34+00:00",
-   "seconds": 0,
    "pipeline": 1,
    "commit": "cf8bec8+dirty",
    "finished": "2026-11-30T22:53:34+00:00"
@@ -75,14 +59,6 @@
    "commit": "cf8bec8+dirty",
    "finished": "2026-11-30T22:54:03+00:00"
   },
-  "search": {
-   "status": "done",
-   "started": "2026-11-30T22:54:03+00:00",
-   "seconds": 0,
-   "pipeline": 1,
-   "commit": "cf8bec8+dirty",
-   "finished": "2026-11-30T22:54:03+00:00"
-  },
   "report": {
    "status": "done",
    "started": "2026-11-30T22:54:03+00:00",
@@ -90,6 +66,30 @@
    "pipeline": 1,
    "commit": "cf8bec8+dirty",
    "finished": "2026-11-30T22:54:03+00:00"
+  },
+  "aliases": {
+   "status": "done",
+   "started": "2026-12-01T03:13:27+00:00",
+   "seconds": 10,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:37+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-12-01T03:13:37+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:37+00:00"
+  },
+  "search": {
+   "status": "done",
+   "started": "2026-12-01T03:13:37+00:00",
+   "seconds": 0,
+   "pipeline": 1,
+   "commit": "56bfecc0",
+   "finished": "2026-12-01T03:13:37+00:00"
   }
  },
  "gates": {
@@ -111,7 +111,7 @@
   "link coverage": {
    "stage": "links",
    "level": "warn",
-   "detail": "20/109 answers have an article (0 found now) (18%); score.py looks up the rest itself"
+   "detail": "20/111 answers have an article (0 found now) (18%); score.py looks up the rest itself"
   },
   "precision": {
    "stage": "precision",
@@ -158,9 +158,9 @@
   "report": "design/recall/code-smell-probe.md"
  },
  "dupes": [],
- "links": "20/109 answers have an article (0 found now)",
- "aliases": "1 categories: 2 entries got aliases, 1 proposals",
- "search": "code-smell: 109 answers, 0 asked, 0 stale dropped",
+ "links": "20/111 answers have an article (0 found now)",
+ "aliases": "1 categories: 0 entries got aliases, 2 proposals",
+ "search": "code-smell: 111 answers, 0 asked, 0 stale dropped",
  "sources": "7 listed answers the bank lacks; 13 proposed sources exist (design/source-audit/code-smell.md)",
  "report": "bank/reports/code-smell.md"
 }

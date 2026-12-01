@@ -114,9 +114,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Electromagnetic analysis | EM analysis | EMA (auto)
 - Pohlig-Hellman attack (auto)
 - Hertzbleed (auto)
+- Sandwich attack (auto)
 
 ## Bit Flip
 - Bar mitzvah attack
-
-## Inbox
-- Sandwich attack (suggested: heisenbug)

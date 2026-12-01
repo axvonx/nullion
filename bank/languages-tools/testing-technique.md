@@ -84,6 +84,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - pseudolocalization (auto)
 - Fault tree analysis | FTA (auto)
 - model-based testing | MBT (auto)
+- Shadow testing (auto)
 
 ## Heisenbug
 - lazy systematic unit testing (auto)
@@ -125,6 +126,3 @@ id: testing-technique · domain: languages-tools · status: approved
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine
-
-## Inbox
-- Shadow testing (suggested: race)

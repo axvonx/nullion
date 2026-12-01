@@ -209,3 +209,14 @@ Bit Flip:
 | precision | done | 16 |
 | search | done | 4 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-01 03:11 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): SyQuest SparQ, Iomega REV, Castlewood Orb, SyQuest SyJet.
+- Folded into an existing answer as an alias (1): CD-DA -> Compact disc.
+- Rejected to design/inbox-rejected/removable-storage.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

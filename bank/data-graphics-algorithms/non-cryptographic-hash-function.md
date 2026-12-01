@@ -31,6 +31,8 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - HighwayHash (auto)
 - wyhash | wyhash32 | wyhash_condom (auto)
 - SimHash (auto)
+- Fletcher-4 (auto)
+- fasthash32 (auto)
 
 ## Heisenbug
 - Chaskey (auto)
@@ -100,6 +102,4 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
   note: Casey Muratori's AES-NI throughput monster designed to saturate memory bandwidth.
 
 ## Inbox
-- Fletcher-4 (suggested: race)
-- fasthash32 (suggested: race)
 - MUM/mir (suggested: heisenbug)
