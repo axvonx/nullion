@@ -80,6 +80,22 @@ class FakeScene {
   landauerCenterCss() {
     return { x: 512, y: 384 };
   }
+  /** The orbit finale (the shipped default): where the hole sits, and the warps it hands the world. */
+  landauerHoleCss() {
+    return { x: 512, y: 384 };
+  }
+  viewShifts: number[] = [];
+  setViewShift(px: number) {
+    this.viewShifts.push(px);
+  }
+  cursorWarped: boolean[] = [];
+  setCursorWarp(warp: unknown) {
+    this.cursorWarped.push(warp !== null);
+  }
+  worldWarped: boolean[] = [];
+  setWorldWarp(warp: unknown) {
+    this.worldWarped.push(warp !== null);
+  }
   diveTo(to: number, tier: string, frames: number, _react?: boolean, onLand?: () => void) {
     this.dives.push({ to, tier, frames });
     this.displayDepth = to;
@@ -1464,8 +1480,9 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       h.hud.playSingularity([{ prompt: 'Duplicate', tier: 'race', name: 'mutex', pushed: 5 }], 2562, 7);
       expect(h.mount.querySelectorAll('.sg-bg')).toHaveLength(1);
 
-      // Advance past Act 1 (5200ms) + Act 2 (1050ms) + Act 3 card reveal (880ms)
-      vi.advanceTimersByTime(7600);
+      // Advance past the orbit look (the shipped default): centring (1600ms) + pull (9100ms) + Act 2 (1050ms) +
+      // Act 3 card reveal (880ms).
+      vi.advanceTimersByTime(13500);
       expect(h.$('[data-el="result"]').hidden).toBe(false);
       expect(h.$('[data-el="result"]').classList.contains('is-bottom')).toBe(true);
       expect(h.$('[data-el="wordmark"]').getAttribute('aria-label')).toBe("You've reached the bottom");
