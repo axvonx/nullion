@@ -6,9 +6,6 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: d
 - Convolutional neural network | CNN | ConvNet (auto)
 - Transformer | transformer network | transformer model (auto)
 
-## Works on my machine
-- Hopfield network
-
 ## Null pointer exception
 - Autoencoder | autoencoder network (auto)
 - Graph neural network | GNN (auto)
@@ -45,6 +42,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: d
 - Self-organizing map | SOM (auto)
 - Kolmogorov–Arnold network | KAN | Kolmogorov–Arnold Networks (auto)
 - Boltzmann machine (auto)
+- Hopfield network (auto)
 
 ## Heisenbug
 - Differentiable neural computer | DNC (auto)

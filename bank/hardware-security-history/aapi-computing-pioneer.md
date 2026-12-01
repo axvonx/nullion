@@ -7,9 +7,6 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: draft
 - Jerry Yang | Yang Jerry | Jerry Chih-Yuan Yang (auto)
 - Satya Nadella | Nadella Satya (auto)
 
-## Works on my machine
-- Tsutomu Shimomura
-
 ## Null pointer exception
 - Steve Chen | Chen Steve (auto)
 - Amit Singhal | Singhal Amit (auto)
@@ -123,6 +120,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: draft
 - Pradeep Sindhu (auto)
 - Anima Anandkumar (auto)
 - Rama Chellappa (auto)
+- Tsutomu Shimomura (auto)
 
 ## Bit Flip
 - Nasir Ahmed | Nasir Ahmed (engineer)

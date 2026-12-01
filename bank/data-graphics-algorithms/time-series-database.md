@@ -7,6 +7,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: draft
 - Prometheus | Prometheus (software) | Prometheus TSDB | prom (auto)
 
 ## Works on my machine
+- kdb+
 
 ## Null pointer exception
 - Graphite | Graphite (software) (auto)
@@ -58,7 +59,6 @@ id: time-series-database · domain: data-graphics-algorithms · status: draft
 - Canary Historian (auto)
 - DalmatinerDB (auto)
 - Cyanite (auto)
-- kdb+ (auto)
 - M3DB (auto)
 - Akumuli (auto)
 - InfluxDB IOx | IOx (auto)

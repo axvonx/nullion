@@ -7,7 +7,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: draft
 - Recursive descent parser | recursive descent | recursive descent parsing | descent parsing (auto)
 
 ## Works on my machine
-- Shunting yard algorithm | shunting-yard
+- Pratt parsing | Pratt parser | Pratt | TDOP | Top-down operator precedence
 
 ## Null pointer exception
 - LR parser | LR parsing (auto)
@@ -20,6 +20,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: draft
 - LR(0) parsing | LR(0) parser (auto)
 - LL(k) parsing | LL(k) parser | LL(k) (auto)
 - LR(k) parsing | LR(k) parser | LR(k) (auto)
+- Shunting yard algorithm | shunting-yard (auto)
 
 ## Race condition
 - Marpa | Marpa parser | Marpa algorithm (auto)
@@ -37,7 +38,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: draft
 - LR-regular parsing | LRR | LRR parsing (auto)
 - Canonical LR parser | canonical LR(1) | LR(1) parser | CLR | CLR(1) (auto)
 - Left corner parser | Left corner | Left corner parsing (auto)
-- Pratt parsing | Pratt parser | Pratt | TDOP | Top-down operator precedence (auto)
 - Canonical LR(1) parsing (auto)
 - Simple precedence parsing | Wirth-Weber precedence parsing (auto)
 - GLR parser | GLR | Generalized LR (auto)

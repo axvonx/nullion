@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 5 (9%) | 5 | 0 |
-| npe | 15 (28%) | 13 | 0 |
-| leak | 0 (0%) | 13 | 0 |
-| race | 1 (2%) | 8 | 0 |
-| heisenbug | 33 (61%) | 15 | 0 |
+| npe | 15 (28%) | 16 | 0 |
+| leak | 0 (0%) | 0 | 0 |
+| race | 1 (2%) | 1 | 0 |
+| heisenbug | 33 (61%) | 32 | 0 |
 
-Same tier as today: 26/54 (48%).
+Same tier as today: 53/54 (98%).
 
 ## Off-by-one (5)
 
@@ -30,6 +30,6 @@ SIGLIBRT 0.0* [0c 17q 0f 0s]
 
 ## Heisenbug (33)
 
-SIGVTALRM 1.7 [0c 0q 0f 0s], SIGXCPU 1.5 [0c 0q 0f 0s], SIGTTOU 1.4 [0c 0q 0f 0s], SIGIO 1.4 [0c 0q 1f 0s], SIGTTIN 1.3 [0c 0q 0f 0s], SIGPROF 1.2 [0c 0q 0f 0s], SIGRTMIN 1.2 [0c 0q 0f 0s], SIGSYS 1.2 [0c 0q 0f 0s], SIGRTMAX 1.1 [0c 0q 0f 0s], SIGPWR 1.1 [0c 0q 0f 0s], SIGSAK 1.1 [0c 0q 0f 0s], SIGPRE 1.1 [0c 0q 0f 0s], SIGURG 1.0 [0c 0q 0f 0s], SIGVIRT 1.0 [0c 0q 0f 0s], SIGXFSZ 0.9 [0c 0q 0f 0s], SIGEMT 0.9 [0c 0q 0f 0s], SIGSOUND 0.8 [0c 0q 0f 0s], SIGLOST 0.7 [0c 0q 0f 0s], SIGMIGRATE 0.7 [0c 0q 0f 0s], SIGDANGER 0.7 [0c 0q 0f 0s], SIGFREEZE 0.6 [0c 0q 0f 0s], SIGSTKFLT 0.5 [0c 0q 0f 0s], SIGCANCEL 0.5 [0c 0q 0f 0s], SIGTHR 0.5 [0c 0q 0f 0s], SIGTHAW 0.4 [0c 0q 0f 0s], SIGGRANT 0.4 [0c 0q 0f 0s], SIGMSG 0.4 [0c 0q 0f 0s], SIGWAITING 0.3 [0c 0q 0f 0s], SIGJVM2 0.2 [0c 0q 0f 0s], SIGJVM1 0.2 [0c 0q 0f 0s], SIGCPUFAIL 0.2 [0c 0q 0f 0s], SIGRETRACT 0.1 [0c 0q 0f 0s], SIGKAP 0.0* [0c 0q 0f 0s]
+SIGINFO 1.8 [0c 0q 0f 0s], SIGVTALRM 1.7 [0c 0q 0f 0s], SIGXCPU 1.5 [0c 0q 0f 0s], SIGTTOU 1.4 [0c 0q 0f 0s], SIGIO 1.4 [0c 0q 1f 0s], SIGTTIN 1.3 [0c 0q 0f 0s], SIGPROF 1.2 [0c 0q 0f 0s], SIGRTMIN 1.2 [0c 0q 0f 0s], SIGSYS 1.2 [0c 0q 0f 0s], SIGRTMAX 1.1 [0c 0q 0f 0s], SIGPWR 1.1 [0c 0q 0f 0s], SIGPRE 1.1 [0c 0q 0f 0s], SIGSAK 1.1 [0c 0q 0f 0s], SIGURG 1.0 [0c 0q 0f 0s], SIGVIRT 1.0 [0c 0q 0f 0s], SIGXFSZ 0.9 [0c 0q 0f 0s], SIGEMT 0.9 [0c 0q 0f 0s], SIGSOUND 0.8 [0c 0q 0f 0s], SIGLOST 0.7 [0c 0q 0f 0s], SIGMIGRATE 0.7 [0c 0q 0f 0s], SIGDANGER 0.7 [0c 0q 0f 0s], SIGFREEZE 0.6 [0c 0q 0f 0s], SIGCANCEL 0.5 [0c 0q 0f 0s], SIGTHR 0.5 [0c 0q 0f 0s], SIGTHAW 0.4 [0c 0q 0f 0s], SIGGRANT 0.4 [0c 0q 0f 0s], SIGMSG 0.4 [0c 0q 0f 0s], SIGWAITING 0.3 [0c 0q 0f 0s], SIGJVM2 0.2 [0c 0q 0f 0s], SIGJVM1 0.2 [0c 0q 0f 0s], SIGCPUFAIL 0.2 [0c 0q 0f 0s], SIGRETRACT 0.1 [0c 0q 0f 0s], SIGKAP 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

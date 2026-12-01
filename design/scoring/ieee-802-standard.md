@@ -1,24 +1,24 @@
 # Scoring: ieee-802-standard (Name an IEEE 802 standard)
 
-103 answers (Bit Flip and Works on my machine left out); 9 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+104 answers (Bit Flip and Works on my machine left out); 9 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (1%) | 1 | 0 |
-| npe | 21 (20%) | 22 | 0 |
-| leak | 5 (5%) | 4 | 0 |
+| npe | 22 (21%) | 22 | 0 |
+| leak | 5 (5%) | 5 | 0 |
 | race | 3 (3%) | 3 | 0 |
-| heisenbug | 73 (71%) | 73 | 0 |
+| heisenbug | 73 (70%) | 73 | 0 |
 
-Same tier as today: 102/103 (99%).
+Same tier as today: 104/104 (100%).
 
 ## Off-by-one (1)
 
 802.11 5.3 [0c 25151q 1f 0s]
 
-## Null pointer exception (21)
+## Null pointer exception (22)
 
-802.3 4.4 [5410c 5731q 0f 0s], 802.11g 4.2 [0c 27q 0f 0s], Gigabit Ethernet 4.0* [5286c 443q 0f 0s], Fast Ethernet 4.0* [3511c 0q 0f 0s], 802.11ac 3.8 [0c 62q 0f 0s], 802.11b 3.0* [0c 0q 0f 0s], 802.11ax 3.0 [15565c 0q 0f 0s], 802.1Q 3.0 [7307c 2055q 0f 0s], 802.1X 2.8 [5033c 143q 0f 0s], 802.1D 2.6 [0c 0q 0f 0s], 10 Gigabit Ethernet 2.6 [5183c 0q 0f 0s], Power over Ethernet 2.6 [0c 124q 0f 0s], 802.11i 2.5 [0c 107q 0f 0s], 802.3af 2.3 [0c 0q 0f 0s], Bluetooth 2.2 [47980c 20206q 0f 0s], 802.15 2.0 [0c 0q 0f 0s], Link Layer Discovery Protocol 2.0 [0c 0q 0f 0s], 802.3at 2.0 [0c 0q 0f 0s], 802.11a 2.0* [0c 0q 0f 0s], 802.11n 2.0* [0c 135q 0f 0s], 802.11be 1.6 [487548c 0q 0f 0s]^
+802.3 4.4 [5410c 5731q 0f 0s], 802.11g 4.2 [0c 27q 0f 0s], Gigabit Ethernet 4.0* [5286c 443q 0f 0s], Fast Ethernet 4.0* [3511c 0q 0f 0s], 802.11ac 3.8 [0c 62q 0f 0s], 802.11b 3.0* [0c 0q 0f 0s], 802.11ax 3.0 [15565c 0q 0f 0s], 802.1Q 3.0 [7307c 2055q 0f 0s], 802.1X 2.8 [5033c 143q 0f 0s], 802.1D 2.6 [0c 0q 0f 0s], 10 Gigabit Ethernet 2.6 [5183c 0q 0f 0s], Power over Ethernet 2.6 [0c 124q 0f 0s], 802.11i 2.5 [0c 107q 0f 0s], Token Ring 2.4 [0c 0q 0f 0s], 802.3af 2.3 [0c 0q 0f 0s], Bluetooth 2.2 [47980c 20206q 0f 0s], 802.15 2.0 [0c 0q 0f 0s], Link Layer Discovery Protocol 2.0 [0c 0q 0f 0s], 802.3at 2.0 [0c 0q 0f 0s], 802.11a 2.0* [0c 0q 0f 0s], 802.11n 2.0* [0c 135q 0f 0s], 802.11be 1.6 [487548c 0q 0f 0s]^
 
 ## Memory leak (5)
 

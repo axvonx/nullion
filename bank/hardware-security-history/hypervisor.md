@@ -6,6 +6,7 @@ id: hypervisor · domain: hardware-security-history · status: draft
 - VirtualBox | vbox | Oracle VirtualBox | Oracle VM VirtualBox (auto)
 
 ## Works on my machine
+- bhyve | FreeBSD bhyve
 
 ## Null pointer exception
 - Parallels Desktop | Parallels | Parallels Desktop for Mac (auto)
@@ -72,7 +73,6 @@ id: hypervisor · domain: hardware-security-history · status: draft
 - Virtual Iron (auto)
 - xhyve (auto)
 - VM/ESA | IBM VM/ESA (auto)
-- bhyve | FreeBSD bhyve (auto)
 
 ## Bit Flip
 - Denali

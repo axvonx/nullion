@@ -6,9 +6,6 @@ id: unix-shell · domain: os-systems · status: draft
 - bash | Bourne Again shell | GNU bash (auto)
 - sh | Bourne shell | Bourne | POSIX sh (auto)
 
-## Works on my machine
-- rc | Plan 9 rc | Plan 9 shell | rc shell
-
 ## Null pointer exception
 - dash | Debian Almquist shell | Debian shell (auto)
 - ash | Almquist shell | Almquist (auto)
@@ -23,6 +20,7 @@ id: unix-shell · domain: os-systems · status: draft
 - tcsh | TENEX C shell | Tenex csh (auto)
 - xonsh | xonsh shell (auto)
 - hotwire | Hotwire shell (auto)
+- rc | Plan 9 rc | Plan 9 shell | rc shell (auto)
 
 ## Race condition
 - mksh | MirBSD Korn shell | MirOS Korn shell (auto)

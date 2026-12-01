@@ -7,7 +7,7 @@ id: mobile-operating-system · domain: everyday-computing · status: draft
 - Android | Android (operating system) | Google Android | Android OS (auto)
 
 ## Works on my machine
-- PenPoint OS
+- Newton OS
 
 ## Null pointer exception
 - iPadOS (auto)
@@ -84,8 +84,8 @@ id: mobile-operating-system · domain: everyday-computing · status: draft
 - SHR | SHR (operating system) (auto)
 - Moblin (auto)
 - Open webOS (auto)
-- Newton OS (auto)
 - Plasma Mobile (auto)
+- PenPoint OS (auto)
 
 ## Bit Flip
 - Magic Cap

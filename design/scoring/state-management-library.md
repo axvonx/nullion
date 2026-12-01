@@ -1,16 +1,16 @@
 # Scoring: state-management-library (Name a state management library)
 
-60 answers (Bit Flip and Works on my machine left out); 4 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+59 answers (Bit Flip and Works on my machine left out); 4 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (2%) | 1 | 0 |
-| npe | 12 (20%) | 13 | 0 |
-| leak | 12 (20%) | 11 | 0 |
-| race | 4 (7%) | 4 | 0 |
-| heisenbug | 31 (52%) | 31 | 0 |
+| npe | 12 (20%) | 12 | 0 |
+| leak | 12 (20%) | 12 | 0 |
+| race | 3 (5%) | 3 | 0 |
+| heisenbug | 31 (53%) | 31 | 0 |
 
-Same tier as today: 59/60 (98%).
+Same tier as today: 59/59 (100%).
 
 ## Off-by-one (1)
 
@@ -24,9 +24,9 @@ Redux Toolkit 4.0* [0c 3650q 0f 0s], Vuex 3.0* [0c 7767q 0f 0s], MobX 3.0 [0c 18
 
 Knockout.js 1.8 [0c 20272q 0f 0s], Backbone.js 1.8 [543c 20615q 0f 0s], XState 1.8 [0c 151q 0f 0s], Jotai 1.8 [0c 37q 0f 0s], MobX State Tree 1.7 [0c 207q 0f 0s], Relay 1.5 [0c 145q 2f 0s], NGXS 1.2 [0c 548q 0f 0s], Ember Data 1.1 [0c 5483q 0f 0s], Akita 1.0 [0c 44q 1f 0s], Ampersand.js 0.9 [0c 52q 0f 0s], Cycle.js 0.9 [0c 117q 0f 0s], Easy Peasy 0.8 [0c 50q 0f 0s]
 
-## Race condition (4)
+## Race condition (3)
 
-The Elm Architecture 1.5 [0c 25q 0f 0s], Alt.js 0.7 [0c 28q 0f 0s], Overmind 0.6 [0c 0q 4f 3767s], Baobab 0.5 [0c 0q 33f 0s]
+Alt.js 0.7 [0c 28q 0f 0s], Overmind 0.6 [0c 0q 4f 3767s], Baobab 0.5 [0c 0q 33f 0s]
 
 ## Heisenbug (31)
 

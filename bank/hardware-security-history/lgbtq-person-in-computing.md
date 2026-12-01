@@ -5,12 +5,10 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: dr
 ## Off-by-one
 - Alan Turing | Alan Mathison Turing | Turing (auto)
 
-## Works on my machine
-- Lynn Conway | Conway
-
 ## Null pointer exception
 - Audrey Tang | Tang Feng (auto)
 - Tim Cook | Timothy Cook | Timothy Donald Cook (auto)
+- Lynn Conway | Conway (auto)
 
 ## Heisenbug
 - Luca Trevisan (auto)

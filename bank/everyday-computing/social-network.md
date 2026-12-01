@@ -12,9 +12,6 @@ id: social-network · domain: everyday-computing · status: draft
 - Pinterest | Pinterest.com (auto)
 - Threads | Threads (social network) | Threads.net | Threads app (auto)
 
-## Works on my machine
-- Diaspora | Diaspora (social network)
-
 ## Null pointer exception
 - Badoo (auto)
 - BeReal (auto)
@@ -49,6 +46,7 @@ id: social-network · domain: everyday-computing · status: draft
 - Musical.ly (auto)
 - AngelList | Wellfound (auto)
 - Whisper (auto)
+- Diaspora | Diaspora (social network) (auto)
 
 ## Memory leak
 - Loopt (auto)

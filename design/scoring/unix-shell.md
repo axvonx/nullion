@@ -1,16 +1,16 @@
 # Scoring: unix-shell (Name a Unix shell)
 
-39 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+40 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 2 (5%) | 5 | 0 |
+| off-by-one | 2 (5%) | 2 | 0 |
 | npe | 7 (18%) | 8 | 0 |
-| leak | 4 (10%) | 3 | 0 |
-| race | 5 (13%) | 7 | 0 |
-| heisenbug | 21 (54%) | 16 | 0 |
+| leak | 5 (12%) | 4 | 0 |
+| race | 5 (12%) | 5 | 0 |
+| heisenbug | 21 (52%) | 21 | 0 |
 
-Same tier as today: 22/39 (56%).
+Same tier as today: 39/40 (98%).
 
 ## Off-by-one (2)
 
@@ -20,9 +20,9 @@ bash 5.9 [16985c 0q 56f 0s], sh 4.7 [3671c 8601q 0f 9229s]
 
 csh 4.0* [1917c 1543q 2f 0s], zsh 3.5 [5142c 6062q 1f 0s], ksh 2.5 [0c 3738q 0f 289s], fish 2.2 [2030c 0q 45f 34570s], dash 2.0 [0c 0q 0f 0s], ash 2.0 [0c 0q 0f 0s], nushell 1.5 [0c 50q 29f 41158s]^
 
-## Memory leak (4)
+## Memory leak (5)
 
-tcsh 1.9 [1466c 1138q 43f 0s], xonsh 0.9 [0c 48q 16f 9707s], elvish 0.8 [0c 0q 22f 6401s], hotwire 0.2 [0c 44q 3f 0s]
+tcsh 1.9 [1466c 1138q 43f 0s], rc 1.1 [643c 381q 0f 0s], xonsh 0.9 [0c 48q 16f 9707s], elvish 0.8 [0c 0q 22f 6401s], hotwire 0.2 [0c 44q 3f 0s]
 
 ## Race condition (5)
 

@@ -10,7 +10,7 @@ id: software-failure · domain: everyday-computing · status: draft
 - Mars Climate Orbiter | MCO | Mars Climate Orbiter loss | Climate Orbiter (auto)
 
 ## Works on my machine
-- Therac-25
+- Mars Pathfinder priority inversion
 
 ## Null pointer exception
 - Shellshock | Shellshock (software bug) (auto)
@@ -37,8 +37,8 @@ id: software-failure · domain: everyday-computing · status: draft
 - Patriot missile Dhahran failure (auto)
 - Apollo 1202 alarm | 1202 alarm | 1202 program alarm (auto)
 - Windows Metafile vulnerability | WMF vulnerability (auto)
-- Mars Pathfinder priority inversion (auto)
 - Zune 30GB leap year bug | Zune leap day bug (auto)
+- Therac-25 (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 (auto)

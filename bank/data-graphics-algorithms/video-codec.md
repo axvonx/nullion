@@ -5,9 +5,6 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 ## Off-by-one
 - H.264 | AVC | MPEG-4 AVC | h264 | libx264 | x264 | libopenh264 | MPEG-4 Part 10 | ITU-T H.264 | OpenH264 (auto)
 
-## Works on my machine
-- Cinepak | CVID
-
 ## Null pointer exception
 - AV1 | AOMedia Video 1 | libaom | libdav1d | dav1d | librav1e | libsvtav1 | AV01 | libaom-av1 | SVT-AV1 | rav1e (auto)
 - Motion JPEG | MJPEG | MJPG (auto)
@@ -122,6 +119,7 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - Mimic (auto)
 - Argo (auto)
 - Dirac | Dirac Pro (auto)
+- Cinepak | CVID (auto)
 
 ## Bit Flip
 - Escape 130

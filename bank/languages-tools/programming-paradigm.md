@@ -9,7 +9,7 @@ id: programming-paradigm · domain: languages-tools · status: draft
 - Imperative programming | imperative (auto)
 
 ## Works on my machine
-- Tacit programming
+- Literate programming
 
 ## Null pointer exception
 - Declarative programming | declarative (auto)
@@ -27,13 +27,13 @@ id: programming-paradigm · domain: languages-tools · status: draft
 
 ## Memory leak
 - Dataflow programming | dataflow (auto)
-- Literate programming (auto)
 - Constraint programming | constraint (auto)
 - Stream processing | stream programming (auto)
 - lambda calculus | λ-calculus (auto)
 - Probabilistic programming (auto)
 - combinatory logic (auto)
 - answer set programming (auto)
+- Tacit programming (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)

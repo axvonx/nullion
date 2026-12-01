@@ -7,7 +7,7 @@ id: terminal-emulator · domain: languages-tools · status: draft
 - PuTTY | putty terminal (auto)
 
 ## Works on my machine
-- Ghostty | Ghostty terminal
+- st | suckless st | simple terminal
 
 ## Null pointer exception
 - Guake | Guake terminal (auto)
@@ -36,6 +36,7 @@ id: terminal-emulator · domain: languages-tools · status: draft
 - Tabby | Terminus | Tabby terminal (auto)
 - rxvt-unicode | urxvt (auto)
 - cool-retro-term | Cool Retro Term app (auto)
+- Ghostty | Ghostty terminal (auto)
 
 ## Memory leak
 - Console2 (auto)
@@ -88,7 +89,6 @@ id: terminal-emulator · domain: languages-tools · status: draft
 - Pantheon Terminal | elementary Terminal (auto)
 - ROXTerm (auto)
 - VTE | vte3 | VteTerminal (auto)
-- st | suckless st | simple terminal (auto)
 
 ## Bit Flip
 - x3270

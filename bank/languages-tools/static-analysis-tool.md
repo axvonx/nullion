@@ -7,6 +7,7 @@ id: static-analysis-tool · domain: languages-tools · status: draft
 - Lint (auto)
 
 ## Works on my machine
+- Clippy
 
 ## Null pointer exception
 - PMD | PMD Source Code Analyzer (auto)
@@ -112,7 +113,6 @@ id: static-analysis-tool · domain: languages-tools · status: draft
 - Pysa | Pyre Security Analyzer (auto)
 - Kani | Kani Rust Verifier (auto)
 - Prusti (auto)
-- Clippy (auto)
 - Parasoft C/C++test | C++test (auto)
 - RIPS (auto)
 - arduino-lint (auto)

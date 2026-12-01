@@ -1,16 +1,16 @@
 # Scoring: proof-system (Name a proof system)
 
-81 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+82 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
 | npe | 4 (5%) | 5 | 0 |
-| leak | 6 (7%) | 6 | 0 |
+| leak | 7 (9%) | 6 | 0 |
 | race | 2 (2%) | 2 | 0 |
-| heisenbug | 67 (83%) | 66 | 0 |
+| heisenbug | 67 (82%) | 67 | 0 |
 
-Same tier as today: 80/81 (99%).
+Same tier as today: 81/82 (99%).
 
 ## Off-by-one (2)
 
@@ -20,9 +20,9 @@ Hoare logic 2.6 [2855c 52q 0f 0s], Natural deduction 2.6 [0c 0q 0f 0s]
 
 Resolution 2.4 [0c 0q 0f 0s], Sequent calculus 2.3 [0c 1q 0f 0s], Martin-Löf type theory 2.1 [0c 0q 0f 0s], Lean kernel 1.4 [49519c 0q 7f 0s]^
 
-## Memory leak (6)
+## Memory leak (7)
 
-Calculus of Inductive Constructions 1.9 [0c 0q 0f 5685s], zk-SNARK 1.9 [9100c 28q 0f 0s], Isabelle/HOL 1.8 [0c 1127q 4f 0s], Agda 1.8 [2292c 841q 9f 2983s], Spartan 1.1 [0c 121q 1f 0s], Cubical type theory 0.8 [434c 34q 0f 0s]
+Calculus of Inductive Constructions 1.9 [0c 0q 0f 5685s], zk-SNARK 1.9 [9100c 28q 0f 0s], Isabelle/HOL 1.8 [0c 1127q 4f 0s], Agda 1.8 [2292c 841q 9f 2983s], Principia Mathematica 1.6 [14140c 0q 0f 0s], Spartan 1.1 [0c 121q 1f 0s], Cubical type theory 0.8 [434c 34q 0f 0s]
 
 ## Race condition (2)
 

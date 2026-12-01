@@ -10,10 +10,10 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: d
 - longest increasing subsequence | LIS (auto)
 
 ## Works on my machine
+- egg dropping problem | egg dropping puzzle | egg drop problem | egg drop
 
 ## Null pointer exception
 - subset sum | sum of subset | subset sum dynamic | subset sum problem (auto)
-- egg dropping problem | egg dropping puzzle | egg drop problem | egg drop (auto)
 - sequence alignment | sequence alignment problem (auto)
 - traveling salesman problem | travelling salesman problem | TSP | traveling salesman (auto)
 - maximum subarray problem | Kadane's algorithm | maximum subarray (auto)

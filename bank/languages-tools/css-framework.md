@@ -7,6 +7,7 @@ id: css-framework · domain: languages-tools · status: draft
 - Tailwind CSS | Tailwind (auto)
 
 ## Works on my machine
+- nes.css
 
 ## Null pointer exception
 - Bulma | Bulma CSS (auto)
@@ -78,7 +79,6 @@ id: css-framework · domain: languages-tools · status: draft
 - YUI CSS | Yahoo UI CSS (auto)
 - Vanilla Framework (auto)
 - Pico CSS (auto)
-- nes.css (auto)
 
 ## Bit Flip
 - Yet Another Multicolumn Layout | YAML

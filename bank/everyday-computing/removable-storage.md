@@ -12,9 +12,6 @@ id: removable-storage · domain: everyday-computing · status: draft
 - 3.5-inch floppy disk | 3.5in floppy (auto)
 - DVD-ROM (auto)
 
-## Works on my machine
-- Bernoulli Box
-
 ## Null pointer exception
 - DVD+RW (auto)
 - DVD-R (auto)
@@ -94,6 +91,7 @@ id: removable-storage · domain: everyday-computing · status: draft
 - CD-WO (auto)
 - MMCD (auto)
 - 8-inch floppy disk (auto)
+- Bernoulli Box (auto)
 
 ## Bit Flip
 - Stacked Volumetric Optical Disc

@@ -5,14 +5,12 @@ id: keyboard-layout · domain: everyday-computing · status: draft
 ## Off-by-one
 - QWERTY | QWERTY layout | US QWERTY | UK QWERTY | Spanish QWERTY | Italian QWERTY (auto)
 
-## Works on my machine
-- Dvorak | Dvorak keyboard layout | Dvorak layout | Dvorak Simplified Keyboard | DSK | Dvorak-Dealey
-
 ## Null pointer exception
 - AZERTY | French AZERTY | AZERTY layout (auto)
 - Colemak | Colemak layout (auto)
 - QWERTZ | German keyboard layout | German QWERTZ | QWERTZ layout | Swiss German (auto)
 - Programmer Dvorak (auto)
+- Dvorak | Dvorak keyboard layout | Dvorak layout | Dvorak Simplified Keyboard | DSK | Dvorak-Dealey (auto)
 
 ## Memory leak
 - Hangul 2-set | Dubeolsik (auto)

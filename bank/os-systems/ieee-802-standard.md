@@ -5,9 +5,6 @@ id: ieee-802-standard · domain: os-systems · status: draft
 ## Off-by-one
 - 802.11 | Wi-Fi | IEEE 802.11 (auto)
 
-## Works on my machine
-- Token Ring | 802.5 | IEEE 802.5
-
 ## Null pointer exception
 - 802.11a | 802.11a-1999 (auto)
 - 802.11ac (auto)
@@ -30,6 +27,7 @@ id: ieee-802-standard · domain: os-systems · status: draft
 - 802.15 (auto)
 - 10 Gigabit Ethernet | 802.3ae | 10GbE (auto)
 - 802.1X | dot1x | IEEE 802.1X (auto)
+- Token Ring | 802.5 | IEEE 802.5 (auto)
 
 ## Memory leak
 - 802.1 (auto)

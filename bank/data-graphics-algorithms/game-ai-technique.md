@@ -8,7 +8,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: draft
 - decision tree | decision trees (auto)
 
 ## Works on my machine
-- Radiant AI
+- goal-oriented action planning | GOAP
 
 ## Null pointer exception
 - minimax | min-max (auto)
@@ -65,7 +65,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: draft
 - Lazy Theta* (auto)
 - drama manager (auto)
 - 0x88 board representation | 0x88 (auto)
-- goal-oriented action planning | GOAP (auto)
 - imitation learning (auto)
 - expectiminimax | expectiminimax algorithm (auto)
 - quiescence search (auto)
@@ -99,6 +98,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: draft
 - subsumption architecture (auto)
 - OpenAI Gym-style environments (auto)
 - behavior selection algorithm | behaviour selection algorithm (auto)
+- Radiant AI (auto)
 
 ## Bit Flip
 - proof-number search | PNS

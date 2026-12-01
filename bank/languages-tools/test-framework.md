@@ -7,6 +7,7 @@ id: test-framework · domain: languages-tools · status: draft
 - Jest | jest.js (auto)
 
 ## Works on my machine
+- QuickCheck | Haskell QuickCheck
 
 ## Null pointer exception
 - MSTest | Visual Studio Unit Testing (auto)
@@ -40,7 +41,6 @@ id: test-framework · domain: languages-tools · status: draft
 - cmocka (auto)
 - Boost.Test (auto)
 - HUnit | Haskell HUnit (auto)
-- QuickCheck | Haskell QuickCheck (auto)
 - Hypothesis | Python Hypothesis (auto)
 - ScalaTest (auto)
 - ExUnit | Elixir ExUnit (auto)

@@ -7,6 +7,7 @@ id: memory-consistency-model · domain: os-systems · status: draft
 - Strict consistency (auto)
 
 ## Works on my machine
+- Alpha memory model | DEC Alpha memory model
 
 ## Null pointer exception
 - Java memory model | JMM | JSR-133 | Java memory model JSR-133 (auto)
@@ -58,7 +59,6 @@ id: memory-consistency-model · domain: os-systems · status: draft
 - SPARC-V9 memory model (auto)
 - ARMv9 memory model (auto)
 - Itanium memory model | IA-64 memory model (auto)
-- Alpha memory model | DEC Alpha memory model (auto)
 - SPIR-V memory model (auto)
 - HRF | HRF (heterogeneous-race-free) | heterogeneous-race-free (auto)
 - SPARC RMO | RMO | Relaxed Memory Order (auto)

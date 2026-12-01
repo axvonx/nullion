@@ -1,16 +1,16 @@
 # Scoring: neural-network-architecture (Name a neural network architecture)
 
-109 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+110 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
-| npe | 26 (24%) | 15 | 0 |
-| leak | 0 (0%) | 36 | 0 |
-| race | 7 (6%) | 31 | 0 |
-| heisenbug | 74 (68%) | 25 | 0 |
+| npe | 26 (24%) | 27 | 0 |
+| leak | 0 (0%) | 0 | 0 |
+| race | 8 (7%) | 7 | 0 |
+| heisenbug | 74 (67%) | 74 | 0 |
 
-Same tier as today: 37/109 (34%).
+Same tier as today: 109/110 (99%).
 
 ## Off-by-one (2)
 
@@ -24,9 +24,9 @@ Recurrent neural network 4.1 [9677c 3355q 0f 0s], Residual neural network 3.9 [4
 
 
 
-## Race condition (7)
+## Race condition (8)
 
-Self-organizing map 1.5 [2224c 0q 0f 0s], Boltzmann machine 1.4 [3421c 0q 0f 0s], GraphSAGE 1.3 [0c 11q 0f 0s], Spiking neural network 1.3 [4033c 0q 0f 0s], Kolmogorov–Arnold network 0.8 [1691c 0q 0f 0s], Efficiently updatable neural network 0.5 [1997c 0q 0f 0s], Cerebellar model articulation controller 0.3 [71c 26q 0f 0s]
+Self-organizing map 1.5 [2224c 0q 0f 0s], Boltzmann machine 1.4 [3421c 0q 0f 0s], Hopfield network 1.3 [4117c 0q 0f 0s], GraphSAGE 1.3 [0c 11q 0f 0s], Spiking neural network 1.3 [4033c 0q 0f 0s], Kolmogorov–Arnold network 0.8 [1691c 0q 0f 0s], Efficiently updatable neural network 0.5 [1997c 0q 0f 0s], Cerebellar model articulation controller 0.3 [71c 26q 0f 0s]
 
 ## Heisenbug (74)
 

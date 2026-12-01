@@ -13,6 +13,7 @@ id: architectural-pattern · domain: languages-tools · status: draft
 - REST | Representational State Transfer (auto)
 
 ## Works on my machine
+- Strangler fig pattern | Strangler pattern | Strangler fig
 
 ## Null pointer exception
 - Model–view–presenter | MVP (auto)
@@ -53,7 +54,6 @@ id: architectural-pattern · domain: languages-tools · status: draft
 
 ## Race condition
 - Model-View-Intent | MVI (auto)
-- Strangler fig pattern | Strangler pattern | Strangler fig (auto)
 
 ## Heisenbug
 - Space-based architecture (auto)

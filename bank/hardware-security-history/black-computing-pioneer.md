@@ -5,9 +5,6 @@ id: black-computing-pioneer · domain: hardware-security-history · status: draf
 ## Off-by-one
 - Katherine Johnson | Katherine G. Johnson | Kathrine Johnson | Katherine Coleman Johnson (auto)
 
-## Works on my machine
-- Gladys West
-
 ## Null pointer exception
 - Mark Dean | Mark Dean (computer scientist) | Mark E. Dean | Dean | Mark Dean IBM (auto)
 - Timnit Gebru | Timnit Gebru AI (auto)
@@ -45,6 +42,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: draf
 - James McLurkin (auto)
 - Kerrie Holley (auto)
 - Lester Mackey (auto)
+- Gladys West (auto)
 
 ## Bit Flip
 - Melba Roy Mouton

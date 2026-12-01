@@ -14,6 +14,7 @@ id: typeface · domain: data-graphics-algorithms · status: draft
 - Calibri (auto)
 
 ## Works on my machine
+- Papyrus | Papyrus (typeface) | Papyrus MT
 - Wingdings
 
 ## Null pointer exception
@@ -98,7 +99,6 @@ id: typeface · domain: data-graphics-algorithms · status: draft
 - American Typewriter (auto)
 - Aptos | Aptos (typeface) (auto)
 - Lucida (auto)
-- Papyrus | Papyrus (typeface) | Papyrus MT (auto)
 - SF Mono (auto)
 - Bookman | Bookman (typeface) (auto)
 - Copperplate Gothic (auto)

@@ -28,9 +28,6 @@ id: language-feature · domain: languages-tools · status: draft
 - string interpolation | f-strings | template literals | interpolated strings (auto)
 - const | constants | final (auto)
 
-## Works on my machine
-- goto | goto statement
-
 ## Null pointer exception
 - list comprehension | list comprehensions (auto)
 - type inference | inferred types | type deduction (auto)
@@ -56,6 +53,7 @@ id: language-feature · domain: languages-tools · status: draft
 - tuple | tuples (auto)
 - function-like macro (auto)
 - dynamic dispatch (auto)
+- goto | goto statement (auto)
 
 ## Memory leak
 - static polymorphism (auto)

@@ -15,9 +15,6 @@ id: code-smell · domain: languages-tools · status: draft
 - Copy-Paste Programming | copy-paste (auto)
 - Global Data (auto)
 
-## Works on my machine
-- Cargo Cult Programming | cargo cult | cargo cult code
-
 ## Null pointer exception
 - Message Chains | message-chain (auto)
 - Middle Man (auto)
@@ -51,6 +48,7 @@ id: code-smell · domain: languages-tools · status: draft
 - Data Class (auto)
 - Inappropriate Intimacy (auto)
 - Spaghetti Query (auto)
+- Cargo Cult Programming | cargo cult | cargo cult code (auto)
 
 ## Heisenbug
 - Alternative Classes with Different Interfaces (auto)

@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 2 (3%) | 4 | 0 |
-| npe | 8 (11%) | 8 | 0 |
-| leak | 17 (24%) | 13 | 0 |
-| race | 5 (7%) | 33 | 0 |
-| heisenbug | 40 (56%) | 14 | 0 |
+| off-by-one | 2 (3%) | 2 | 0 |
+| npe | 8 (11%) | 9 | 0 |
+| leak | 17 (24%) | 17 | 0 |
+| race | 5 (7%) | 5 | 0 |
+| heisenbug | 40 (56%) | 39 | 0 |
 
-Same tier as today: 23/72 (32%).
+Same tier as today: 71/72 (99%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ BlackBerry OS 2.0 [2531c 0q 0f 0s], OpenHarmony 1.4 [3904c 0q 0f 0s], S60 1.1 [2
 
 ## Heisenbug (40)
 
-PixelExperience 1.9 [691c 0q 0f 0s], Paranoid Android 1.6 [546c 0q 0f 0s], crDroid 1.5 [1283c 0q 0f 0s], AOKP 1.1 [274c 0q 0f 0s], postmarketOS 1.1 [0c 9q 0f 0s], Resurrection Remix OS 1.1 [352c 0q 0f 0s], EPOC 1.0 [957c 0q 0f 0s], BlackBerry Tablet OS 1.0 [288c 0q 0f 0s], Familiar Linux 1.0* [112c 0q 0f 0s], AliOS 1.0 [558c 1q 0f 0s], /e/ 0.9 [924c 0q 0f 0s], Plasma Mobile 0.9 [1497c 0q 13f 0s], Replicant 0.9 [957c 0q 0f 0s], Moblin 0.8 [381c 0q 0f 0s], Mobilinux 0.8 [0c 0q 0f 0s], Newton OS 0.8 [633c 0q 0f 0s], Droidian 0.8 [0c 0q 0f 0s], OmniROM 0.7 [441c 0q 0f 0s], Open webOS 0.7 [0c 0q 0f 0s], SlimRoms 0.7 [133c 0q 0f 0s], Openmoko Linux 0.7 [97c 2q 0f 0s], Nokia Asha platform 0.7 [436c 0q 0f 0s], BharOS 0.6 [1245c 0q 0f 0s], OPhone 0.6 [157c 0q 0f 0s], CopperheadOS 0.6 [1188c 0q 0f 0s], LuneOS 0.6 [550c 0q 0f 0s], IodéOS 0.5 [1390c 0q 0f 0s], Nemo Mobile 0.5 [0c 0q 0f 0s], Aurora OS 0.5 [605c 0q 0f 0s], Mobian 0.4 [1427c 4q 0f 0s], Qt Extended 0.4 [0c 0q 0f 0s], MotoMagx 0.4 [132c 0q 0f 0s], Mer 0.4 [0c 0q 0f 0s], SHR 0.4 [57c 0q 0f 0s], REX OS 0.4 [136c 0q 0f 0s], Hiptop OS 0.4 [0c 0q 0f 0s], Series 90 0.4 [211c 0q 0f 0s], Series 80 0.3 [251c 0q 0f 0s], Access Linux Platform 0.3 [157c 0q 0f 0s], DivestOS 0.3 [1498c 0q 0f 0s]
+PixelExperience 1.9 [691c 0q 0f 0s], Paranoid Android 1.6 [546c 0q 0f 0s], crDroid 1.5 [1283c 0q 0f 0s], AOKP 1.1 [274c 0q 0f 0s], postmarketOS 1.1 [0c 9q 0f 0s], Resurrection Remix OS 1.1 [352c 0q 0f 0s], EPOC 1.0 [957c 0q 0f 0s], BlackBerry Tablet OS 1.0 [288c 0q 0f 0s], Familiar Linux 1.0* [112c 0q 0f 0s], AliOS 1.0 [558c 1q 0f 0s], /e/ 0.9 [924c 0q 0f 0s], Plasma Mobile 0.9 [1497c 0q 13f 0s], Replicant 0.9 [957c 0q 0f 0s], Moblin 0.8 [381c 0q 0f 0s], Mobilinux 0.8 [0c 0q 0f 0s], Droidian 0.8 [0c 0q 0f 0s], OmniROM 0.7 [441c 0q 0f 0s], PenPoint OS 0.7 [204c 0q 0f 0s], Open webOS 0.7 [0c 0q 0f 0s], SlimRoms 0.7 [133c 0q 0f 0s], Openmoko Linux 0.7 [97c 2q 0f 0s], Nokia Asha platform 0.7 [436c 0q 0f 0s], BharOS 0.6 [1245c 0q 0f 0s], OPhone 0.6 [157c 0q 0f 0s], CopperheadOS 0.6 [1188c 0q 0f 0s], LuneOS 0.6 [550c 0q 0f 0s], IodéOS 0.5 [1390c 0q 0f 0s], Nemo Mobile 0.5 [0c 0q 0f 0s], Aurora OS 0.5 [605c 0q 0f 0s], Mobian 0.4 [1427c 4q 0f 0s], Qt Extended 0.4 [0c 0q 0f 0s], MotoMagx 0.4 [132c 0q 0f 0s], Mer 0.4 [0c 0q 0f 0s], SHR 0.4 [57c 0q 0f 0s], REX OS 0.4 [136c 0q 0f 0s], Hiptop OS 0.4 [0c 0q 0f 0s], Series 90 0.4 [211c 0q 0f 0s], Series 80 0.3 [251c 0q 0f 0s], Access Linux Platform 0.3 [157c 0q 0f 0s], DivestOS 0.3 [1498c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

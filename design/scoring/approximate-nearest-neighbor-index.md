@@ -1,24 +1,24 @@
 # Scoring: approximate-nearest-neighbor-index (Name an approximate nearest neighbor index)
 
-60 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+59 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 8 (13%) | 8 | 0 |
+| npe | 7 (12%) | 7 | 0 |
 | leak | 1 (2%) | 1 | 0 |
 | race | 3 (5%) | 3 | 0 |
-| heisenbug | 46 (77%) | 46 | 0 |
+| heisenbug | 46 (78%) | 46 | 0 |
 
-Same tier as today: 60/60 (100%).
+Same tier as today: 59/59 (100%).
 
 ## Off-by-one (2)
 
 KD-tree 3.5 [4989c 461q 0f 0s], FAISS 2.9 [0c 122q 12f 0s]
 
-## Null pointer exception (8)
+## Null pointer exception (7)
 
-HNSW 2.8 [0c 0q 0f 0s], LSH 2.7 [2042c 0q 0f 0s], hnswlib 2.5 [0c 3q 5f 5372s], NSW 2.4 [0c 0q 0f 0s], Annoy 2.3 [0c 0q 4f 14342s], NGT 2.3 [0c 0q 0f 1376s], FLANN 2.2 [0c 162q 27f 2382s], ball tree 2.2 [362c 0q 0f 0s]
+HNSW 2.8 [0c 0q 0f 0s], LSH 2.7 [2042c 0q 0f 0s], hnswlib 2.5 [0c 3q 5f 5372s], NSW 2.4 [0c 0q 0f 0s], NGT 2.3 [0c 0q 0f 1376s], FLANN 2.2 [0c 162q 27f 2382s], ball tree 2.2 [362c 0q 0f 0s]
 
 ## Memory leak (1)
 

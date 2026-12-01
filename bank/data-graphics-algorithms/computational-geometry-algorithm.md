@@ -6,9 +6,6 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Graham scan | Graham's scan | Graham scan algorithm (auto)
 - Crossing number test | crossing number algorithm | ray casting algorithm (auto)
 
-## Works on my machine
-- Rotating calipers
-
 ## Null pointer exception
 - Gift wrapping algorithm | Jarvis march | gift wrapping | Jarvis's march (auto)
 - Sweep line algorithm | sweep line | plane sweep (auto)
@@ -90,6 +87,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Seidel's linear programming (auto)
 - Incremental Delaunay insertion (auto)
 - Greiner–Hormann | Greiner–Hormann algorithm (auto)
+- Rotating calipers (auto)
 
 ## Bit Flip
 - Bykat's algorithm

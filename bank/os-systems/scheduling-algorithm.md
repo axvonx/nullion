@@ -8,7 +8,7 @@ id: scheduling-algorithm · domain: os-systems · status: draft
 - First come first served | FIFO | FCFS | first in first out | FIFO scheduling (auto)
 
 ## Works on my machine
-- Lottery scheduling | lottery | ticket scheduling
+- BFS | Brain Fuck Scheduler
 
 ## Null pointer exception
 - Shortest remaining time first | Shortest remaining time | SRTF | shortest remaining time next | preemptive SJF (auto)
@@ -16,7 +16,6 @@ id: scheduling-algorithm · domain: os-systems · status: draft
 - Multilevel feedback queue | MLFQ (auto)
 - O(1) scheduler | O(1) (auto)
 - C-SCAN | circular SCAN (auto)
-- BFS | Brain Fuck Scheduler (auto)
 - Longest job first | LJF | longest job next | LPT | Longest-processing-time-first scheduling (auto)
 - Shortest job first | Shortest job next | SJF | SJN (auto)
 - Multilevel queue | MLQ | Multilevel queue scheduling (auto)
@@ -139,6 +138,7 @@ id: scheduling-algorithm · domain: os-systems · status: draft
 - SCHED_NORMAL | SCHED_OTHER (auto)
 - O(n) scheduler | Linux 2.4 scheduler (auto)
 - SCHED_IDLE (auto)
+- Lottery scheduling | lottery | ticket scheduling (auto)
 
 ## Bit Flip
 - Interleaved polling with adaptive cycle time | IPACT

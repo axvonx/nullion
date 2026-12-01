@@ -8,7 +8,7 @@ id: web-attack · domain: hardware-security-history · status: draft
 - SQL injection | SQLi | SQL inject | SQL injection attack (auto)
 
 ## Works on my machine
-- DOM clobbering
+- Slowloris
 
 ## Null pointer exception
 - path traversal | directory traversal | dot-dot-slash (auto)
@@ -36,7 +36,6 @@ id: web-attack · domain: hardware-security-history · status: draft
 - Blind XSS (auto)
 - Error-based SQL injection (auto)
 - Login CSRF (auto)
-- Slowloris (auto)
 
 ## Memory leak
 - mass assignment | autobinding (auto)
@@ -88,6 +87,7 @@ id: web-attack · domain: hardware-security-history · status: draft
 - Cross-site script inclusion | XSSI (auto)
 - JSON hijacking (auto)
 - Cross-site WebSocket hijacking | CSWSH (auto)
+- DOM clobbering (auto)
 
 ## Bit Flip
 - ORM leak

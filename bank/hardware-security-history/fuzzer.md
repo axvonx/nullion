@@ -7,11 +7,11 @@ id: fuzzer · domain: hardware-security-history · status: draft
 - AFL | afl-fuzz | American Fuzzy Lop (auto)
 
 ## Works on my machine
+- Radamsa | radamsa fuzzer
 
 ## Null pointer exception
 - AFL++ | aflplusplus (auto)
 - syzkaller | syzkaller fuzzer (auto)
-- Radamsa | radamsa fuzzer (auto)
 - wfuzz | wfuzz fuzzer (auto)
 - Peach | Peach Fuzzer (auto)
 - honggfuzz | hongfuzz (auto)

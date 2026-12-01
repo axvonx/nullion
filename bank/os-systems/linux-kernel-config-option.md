@@ -5,9 +5,6 @@ id: linux-kernel-config-option · domain: os-systems · status: draft
 ## Off-by-one
 - swap | swap space | swap partition (auto)
 
-## Works on my machine
-- ReiserFS
-
 ## Null pointer exception
 - zswap | compressed swap cache | compressed swap (auto)
 - ext2 | second extended filesystem | ext2fs (auto)
@@ -102,6 +99,7 @@ id: linux-kernel-config-option · domain: os-systems · status: draft
 - TLS | Transport Layer Security | kTLS (auto)
 - CONFIG_PREEMPT_RT (auto)
 - CONFIG_TRANSPARENT_HUGEPAGE (auto)
+- ReiserFS (auto)
 
 ## Memory leak
 - Epoll (auto)

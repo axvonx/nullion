@@ -1,24 +1,24 @@
 # Scoring: fuzzer (Name a fuzzer)
 
-76 answers (Bit Flip and Works on my machine left out); 9 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+75 answers (Bit Flip and Works on my machine left out); 9 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 13 (17%) | 14 | 0 |
+| npe | 12 (16%) | 12 | 0 |
 | leak | 0 (0%) | 0 | 0 |
 | race | 6 (8%) | 6 | 0 |
-| heisenbug | 55 (72%) | 54 | 0 |
+| heisenbug | 55 (73%) | 55 | 0 |
 
-Same tier as today: 75/76 (99%).
+Same tier as today: 75/75 (100%).
 
 ## Off-by-one (2)
 
 AFL 3.3 [0c 41q 0f 6914s], libFuzzer 3.1 [0c 37q 0f 0s]
 
-## Null pointer exception (13)
+## Null pointer exception (12)
 
-AFL++ 2.9 [0c 0q 15f 6914s], kAFL 2.8 [0c 0q 0f 0s], syzkaller 2.8 [93c 0q 2f 6425s], honggfuzz 2.5 [0c 0q 9f 3418s], go-fuzz 2.3 [0c 0q 0f 0s], WinAFL 2.2 [0c 0q 0f 0s], SPIKE 2.2 [0c 0q 0f 0s], ffuf 2.2 [0c 0q 14f 17130s], Radamsa 2.2 [0c 0q 9f 1301s], wfuzz 2.2 [0c 0q 15f 6611s], Peach 2.1 [0c 0q 2f 0s], Sulley 2.0* [0c 0q 1f 0s], Trinity 2.0* [0c 0q 0f 0s]
+AFL++ 2.9 [0c 0q 15f 6914s], kAFL 2.8 [0c 0q 0f 0s], syzkaller 2.8 [93c 0q 2f 6425s], honggfuzz 2.5 [0c 0q 9f 3418s], go-fuzz 2.3 [0c 0q 0f 0s], WinAFL 2.2 [0c 0q 0f 0s], SPIKE 2.2 [0c 0q 0f 0s], ffuf 2.2 [0c 0q 14f 17130s], wfuzz 2.2 [0c 0q 15f 6611s], Peach 2.1 [0c 0q 2f 0s], Sulley 2.0* [0c 0q 1f 0s], Trinity 2.0* [0c 0q 0f 0s]
 
 ## Memory leak (0)
 

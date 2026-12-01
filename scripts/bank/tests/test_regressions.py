@@ -289,11 +289,18 @@ class Pins(unittest.TestCase):
     """Preliminary picks carry reasons and contenders (owner, 2026-11-30); a Bit Flip always, Works on my machine only
     when one fits, and then a reason why not."""
 
-    def run_pins(self, reply: dict) -> tuple[dict, list[str]]:
+    KEEP_ALL = None  # sceptic reply: None = keep every pick
+
+    def run_pins(self, reply: dict, sceptic: dict | None = None) -> tuple[dict, list[str]]:
         cands = [{"name": n} for n in ["A", "B", "C", "D", "E", "F", "G"]]
         data = {"thing": cands}
+        reply = json.loads(json.dumps(reply))  # choose_pins edits what the model returned (the sceptic's drops)
 
         def fake_call(model, prompt, validate, log=None):
+            if model == "sonnet":  # the sceptic
+                r = sceptic or {"verdicts": [{"name": w["name"], "keep": True, "why": "ok"} for w in reply["womm"]]}
+                validate(r)
+                return r
             validate(reply)
             return reply
         with Sandbox() as sb, mock.patch.object(P.llm, "call", fake_call), mock.patch.object(P, "scope_block", lambda cid: ""):
@@ -302,9 +309,31 @@ class Pins(unittest.TestCase):
             P.choose_pins(run, data)
             return json.loads((sb.root / "mined/thing/pins.json").read_text()), P.pins_block(run)
 
-    GOOD = {"bitflip": {"name": "A", "why": "exotic"}, "womm": [{"name": "B", "why": "the clever pick"}],
+    GOOD = {"bitflip": {"name": "A", "why": "exotic"}, "womm": [{"name": "B", "kind": "joke", "why": "the clever pick"}],
             "contenders": {"bitflip": [{"name": "C", "why": "c"}, {"name": "D", "why": "d"}],
-                           "womm": [{"name": "E", "why": "e"}, {"name": "F", "why": "f"}]}}
+                           "womm": [{"name": "E", "kind": "insider", "why": "e"}, {"name": "F", "kind": "joke", "why": "f"}]}}
+
+    def test_womm_pick_needs_a_kind(self):  # 2026-11-30: a pick names why a show-off says it (joke or insider)
+        bad = json.loads(json.dumps(self.GOOD))
+        del bad["womm"][0]["kind"]
+        with self.assertRaisesRegex(ValueError, "kind"):
+            self.run_pins(bad)
+
+    def test_sceptic_drops_reach_pins_and_report(self):  # 2026-11-30: picks were handed out too freely
+        pins, block = self.run_pins(self.GOOD, {"verdicts": [{"name": "B", "keep": False, "why": "casual players say it"}]})
+        self.assertEqual(pins["womm"], [])
+        self.assertEqual(pins["womm_dropped"][0]["sceptic"], "casual players say it")
+        self.assertIn("sceptic", pins["womm_none"])
+        self.assertIn("- Works on my machine, dropped by the sceptic: B: casual players say it", block)
+
+    def test_sceptic_must_judge_every_pick(self):
+        with self.assertRaises(P.llm.LLMError):
+            with mock.patch.object(P.llm, "_once", lambda *a: {"verdicts": []}):
+                P.womm_sceptic("Name a thing", [{"name": "B", "kind": "joke", "why": "x"}], log=None)
+        bad = {"verdicts": [{"name": "B", "keep": False, "why": "w"}, "x"]}  # a non-dict raised AttributeError: no retry
+        with self.assertRaises(P.llm.LLMError):
+            with mock.patch.object(P.llm, "_once", lambda *a: bad):
+                P.womm_sceptic("Name a thing", [{"name": "B", "kind": "joke", "why": "x"}], log=None)
 
     def test_reasons_reach_the_report(self):
         pins, block = self.run_pins(self.GOOD)
@@ -329,8 +358,10 @@ class Pins(unittest.TestCase):
         cands = [{"name": n} for n in "ABCDEFG"]
 
         def fake_call(model, prompt, validate, log=None):
-            validate(self.GOOD)
-            return self.GOOD
+            r = ({"verdicts": [{"name": "B", "keep": True, "why": "ok"}]} if model == "sonnet"
+                 else json.loads(json.dumps(self.GOOD)))
+            validate(r)
+            return r
         with Sandbox() as sb, mock.patch.object(P.llm, "call", fake_call), mock.patch.object(P, "scope_block", lambda cid: ""):
             (sb.root / "mined" / "thing").mkdir(parents=True)
             run = P.Run("thing")
@@ -343,6 +374,26 @@ class Pins(unittest.TestCase):
         bad["contenders"]["bitflip"][0]["name"] = "A"
         with self.assertRaisesRegex(ValueError, "only one place"):
             self.run_pins(bad)
+
+
+class RepickWomm(unittest.TestCase):
+    def test_apply_into_a_file_without_the_section(self):  # a re-pick that kept none emptied (dropped) the section
+        RW = load("repick_womm", "scripts/bank/repick-womm.py")
+        with Sandbox() as sb:
+            sb.bank.write_text(sb.bank.read_text().replace("status: approved", "status: draft"))
+            self.assertEqual(RW.apply(sb.bank, ["Plain"]), [])
+            self.assertIn("## Works on my machine\n- Plain\n", sb.bank.read_text())
+            self.assertEqual(RW.apply(sb.bank, []), ["Plain"])  # dropped again: back to NPE as (auto)
+            self.assertIn("## Null pointer exception\n- Plain (auto)", sb.bank.read_text())
+
+    def test_a_stale_name_is_a_reported_failure(self):  # BankEditError escaped main()'s except: no repick.json at all
+        RW = load("repick_womm2", "scripts/bank/repick-womm.py")
+        with Sandbox() as sb:
+            sb.bank.write_text(sb.bank.read_text().replace("status: approved", "status: draft"))
+            with self.assertRaises(BE.BankEditError):
+                RW.apply(sb.bank, ["Gone"])
+        self.assertTrue(issubclass(BE.BankEditError, Exception))
+        self.assertIn("BankEditError", (ROOT / "scripts/bank/repick-womm.py").read_text().split("def main")[1])
 
 
 class PipelinePrecision(unittest.TestCase):

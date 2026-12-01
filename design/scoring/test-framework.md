@@ -1,16 +1,16 @@
 # Scoring: test-framework (Name a test framework)
 
-78 answers (Bit Flip and Works on my machine left out); 6 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+77 answers (Bit Flip and Works on my machine left out); 6 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 24 (31%) | 25 | 0 |
-| leak | 15 (19%) | 15 | 0 |
+| npe | 24 (31%) | 24 | 0 |
+| leak | 14 (18%) | 14 | 0 |
 | race | 11 (14%) | 11 | 0 |
-| heisenbug | 26 (33%) | 25 | 0 |
+| heisenbug | 26 (34%) | 26 | 0 |
 
-Same tier as today: 77/78 (99%).
+Same tier as today: 77/77 (100%).
 
 ## Off-by-one (2)
 
@@ -20,9 +20,9 @@ JUnit 4.8 [1290c 28001q 24f 7064s], Jest 4.5 [0c 22973q 1f 0s]
 
 pytest 4.3 [956c 10275q 43f 14787s], unittest 4.0* [0c 85406q 1f 0s], Mocha 3.9 [0c 8506q 0f 0s], PHPUnit 3.7 [113c 10039q 1f 20076s], NUnit 3.5 [93c 7488q 9f 2633s], googletest 3.5 [0c 2821q 51f 39796s], Cypress 3.3 [0c 9865q 2f 51044s], Jasmine 3.0 [0c 0q 2f 0s], xUnit 3.0* [1561c 3239q 1f 4618s], RSpec 3.0 [107c 18246q 2f 0s], Cucumber 2.9 [0c 871q 3f 0s], Go testing 2.8 [0c 128q 0f 0s], TestNG 2.8 [0c 8468q 12f 2059s], MSTest 2.5 [0c 3297q 0f 0s], Playwright Test 2.5 [0c 406q 4f 101246s], Minitest 2.4 [0c 1552q 0f 0s], QUnit 2.3 [0c 1112q 0f 0s], Catch2 2.3 [0c 160q 43f 21627s], nose 2.3 [0c 0q 2f 0s], Vitest 2.3 [0c 758q 0f 0s], Ginkgo 2.3 [0c 0q 0f 0s], doctest 2.2 [0c 451q 28f 6990s], testthat 2.2 [0c 376q 0f 0s], Robot Framework 2.1 [0c 6882q 0f 0s]
 
-## Memory leak (15)
+## Memory leak (14)
 
-ScalaTest 1.9 [0c 1605q 1f 0s], SpecFlow 1.9 [0c 2289q 1f 0s], Nightwatch.js 1.8 [0c 1490q 0f 0s], Hypothesis 1.7 [0c 199q 31f 9272s], Boost.Test 1.6 [0c 269q 0f 0s], Autotest 1.6 [0c 275q 0f 0s], ExUnit 1.6 [0c 118q 0f 0s], Bats 1.6 [0c 0q 25f 6376s], cmocka 1.5 [0c 66q 45f 0s], QuickCheck 1.5 [615c 428q 16f 793s], CppUTest 1.4 [0c 99q 22f 1486s], CUnit 1.4 [0c 80q 0f 0s], CxxTest 1.3 [0c 39q 15f 173s], Hspec 1.1 [0c 77q 0f 0s], HUnit 0.9 [0c 58q 12f 132s]
+ScalaTest 1.9 [0c 1605q 1f 0s], SpecFlow 1.9 [0c 2289q 1f 0s], Nightwatch.js 1.8 [0c 1490q 0f 0s], Hypothesis 1.7 [0c 199q 31f 9272s], Boost.Test 1.6 [0c 269q 0f 0s], Autotest 1.6 [0c 275q 0f 0s], ExUnit 1.6 [0c 118q 0f 0s], Bats 1.6 [0c 0q 25f 6376s], cmocka 1.5 [0c 66q 45f 0s], CppUTest 1.4 [0c 99q 22f 1486s], CUnit 1.4 [0c 80q 0f 0s], CxxTest 1.3 [0c 39q 15f 173s], Hspec 1.1 [0c 77q 0f 0s], HUnit 0.9 [0c 58q 12f 132s]
 
 ## Race condition (11)
 

@@ -1,24 +1,24 @@
 # Scoring: procedural-noise-function (Name a procedural noise function)
 
-34 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+33 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (3%) | 1 | 0 |
-| npe | 8 (24%) | 8 | 0 |
-| leak | 0 (0%) | 2 | 0 |
-| race | 0 (0%) | 4 | 0 |
-| heisenbug | 25 (74%) | 19 | 0 |
+| npe | 7 (21%) | 7 | 0 |
+| leak | 0 (0%) | 0 | 0 |
+| race | 0 (0%) | 0 | 0 |
+| heisenbug | 25 (76%) | 25 | 0 |
 
-Same tier as today: 27/34 (79%).
+Same tier as today: 33/33 (100%).
 
 ## Off-by-one (1)
 
 Perlin noise 4.7 [0c 429q 4f 807s]
 
-## Null pointer exception (8)
+## Null pointer exception (7)
 
-Simplex noise 3.7 [2605c 83q 2f 0s], Gradient noise 2.8 [0c 0q 0f 0s], fBm 2.5 [1321c 0q 0f 0s], Value noise 2.3 [652c 0q 0f 0s], OpenSimplex 2.3 [0c 0q 0f 0s], Worley noise 2.3 [0c 550q 0f 0s], cellular noise 2.2 [0c 0q 0f 0s], Perlin-Worley noise 2.1 [0c 0q 0f 0s]
+Simplex noise 3.7 [2605c 83q 2f 0s], Gradient noise 2.8 [0c 0q 0f 0s], fBm 2.5 [1321c 0q 0f 0s], Value noise 2.3 [652c 0q 0f 0s], Worley noise 2.3 [0c 550q 0f 0s], cellular noise 2.2 [0c 0q 0f 0s], Perlin-Worley noise 2.1 [0c 0q 0f 0s]
 
 ## Memory leak (0)
 

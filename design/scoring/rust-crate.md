@@ -1,24 +1,24 @@
 # Scoring: rust-crate (Name a Rust crate)
 
-874 answers (Bit Flip and Works on my machine left out); 67 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+875 answers (Bit Flip and Works on my machine left out); 67 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 5 (1%) | 5 | 0 |
-| npe | 201 (23%) | 201 | 0 |
-| leak | 58 (7%) | 57 | 0 |
+| npe | 202 (23%) | 202 | 0 |
+| leak | 58 (7%) | 58 | 0 |
 | race | 32 (4%) | 32 | 0 |
-| heisenbug | 578 (66%) | 579 | 0 |
+| heisenbug | 578 (66%) | 578 | 0 |
 
-Same tier as today: 873/874 (100%).
+Same tier as today: 875/875 (100%).
 
 ## Off-by-one (5)
 
 serde 5.0 [0c 924q 0f 0s], regex 5.0 [0c 266008q 1f 0s], log 4.5 [0c 0q 0f 0s], rand 4.5 [0c 0q 4f 0s], chrono 4.5 [0c 1018q 0f 0s]
 
-## Null pointer exception (201)
+## Null pointer exception (202)
 
-time 4.4 [0c 0q 41f 0s], serde_json 4.3 [0c 152q 0f 0s], reqwest 4.3 [0c 230q 1f 0s], clap 4.2 [0c 0q 0f 0s], tokio 4.2 [0c 0q 0f 0s], url 4.2 [0c 0q 0f 0s], uuid 4.1 [0c 3581q 7f 0s], criterion 4.0* [0c 0q 11f 0s], itertools 4.0* [0c 3113q 0f 0s], thiserror 4.0* [0c 11q 0f 0s], image 4.0* [0c 0q 2f 0s], redis 4.0* [0c 26013q 43f 0s], rocket 4.0* [0c 0q 6f 0s], bytes 4.0* [0c 7793q 0f 0s], http 4.0* [0c 71956q 0f 0s], toml 4.0* [0c 260q 0f 0s], xml 4.0* [0c 0q 0f 0s], anyhow 3.9 [0c 0q 0f 0s], libc 3.7 [0c 1114q 0f 0s], hyper 3.7 [0c 0q 0f 0s], futures 3.7 [0c 0q 1f 0s], openssl 3.5 [0c 19787q 63f 0s], csv 3.5 [0c 0q 0f 0s], diesel 3.5 [0c 0q 1f 14288s], actix 3.4 [0c 0q 0f 0s], sha2 3.4 [0c 151q 5f 0s], rayon 3.4 [0c 0q 1f 0s], actix-web 3.3 [0c 511q 0f 0s], tempfile 3.3 [0c 1055q 0f 0s], parking_lot 3.2 [0c 0q 0f 0s], rustls 3.2 [0c 0q 1f 1s], warp 3.2 [0c 0q 0f 0s], hashbrown 3.2 [0c 0q 0f 0s], tracing 3.1 [0c 0q 0f 0s], ring 3.0 [0c 0q 3f 1s], flate2 3.0 [0c 0q 0f 0s], nix 3.0 [0c 0q 0f 0s], axum 3.0 [0c 153q 0f 0s], base64 3.0* [0c 11368q 14f 0s], hex 3.0* [0c 0q 0f 0s], lazy-static 3.0* [0c 33q 0f 0s], quote 3.0* [0c 0q 0f 0s], curl 3.0* [0c 0q 68f 0s], sha1 3.0* [0c 2167q 0f 0s], once_cell 3.0* [0c 0q 0f 0s], zip 3.0* [0c 0q 0f 0s], rusqlite 3.0* [0c 34q 1f 0s], semver 3.0* [0c 672q 0f 0s], colored 3.0* [0c 0q 2f 0s], num 3.0* [0c 0q 0f 0s], yaml 3.0* [0c 15569q 0f 0s], xz 3.0* [0c 0q 0f 0s], sqlx 3.0 [0c 208q 2f 17775s], glob 3.0 [0c 4357q 2f 0s], spin 2.9 [0c 0q 0f 0s], structopt 2.9 [0c 31q 2f 0s], md-5 2.9 [0c 0q 0f 0s], rocksdb 2.9 [0c 492q 26f 0s], insta 2.9 [0c 0q 0f 0s], bitflags 2.9 [0c 120q 1f 0s] ...
+time 4.4 [0c 0q 41f 0s], serde_json 4.3 [0c 152q 0f 0s], reqwest 4.3 [0c 230q 1f 0s], clap 4.2 [0c 0q 0f 0s], tokio 4.2 [0c 0q 0f 0s], url 4.2 [0c 0q 0f 0s], uuid 4.1 [0c 3581q 7f 0s], criterion 4.0* [0c 0q 11f 0s], itertools 4.0* [0c 3113q 0f 0s], thiserror 4.0* [0c 11q 0f 0s], image 4.0* [0c 0q 2f 0s], redis 4.0* [0c 26013q 43f 0s], rocket 4.0* [0c 0q 6f 0s], bytes 4.0* [0c 7793q 0f 0s], http 4.0* [0c 71956q 0f 0s], toml 4.0* [0c 260q 0f 0s], xml 4.0* [0c 0q 0f 0s], anyhow 3.9 [0c 0q 0f 0s], libc 3.7 [0c 1114q 0f 0s], hyper 3.7 [0c 0q 0f 0s], futures 3.7 [0c 0q 1f 0s], openssl 3.5 [0c 19787q 63f 0s], csv 3.5 [0c 0q 0f 0s], diesel 3.5 [0c 0q 1f 14288s], actix 3.4 [0c 0q 0f 0s], sha2 3.4 [0c 151q 5f 0s], rayon 3.4 [0c 0q 1f 0s], actix-web 3.3 [0c 511q 0f 0s], tempfile 3.3 [0c 1055q 0f 0s], parking_lot 3.2 [0c 0q 0f 0s], rustls 3.2 [0c 0q 1f 1s], warp 3.2 [0c 0q 0f 0s], hashbrown 3.2 [0c 0q 0f 0s], tracing 3.1 [0c 0q 0f 0s], ring 3.0 [0c 0q 3f 1s], flate2 3.0 [0c 0q 0f 0s], nix 3.0 [0c 0q 0f 0s], axum 3.0 [0c 153q 0f 0s], base64 3.0* [0c 11368q 14f 0s], hex 3.0* [0c 0q 0f 0s], lazy-static 3.0* [0c 33q 0f 0s], quote 3.0* [0c 0q 0f 0s], curl 3.0* [0c 0q 68f 0s], sha1 3.0* [0c 2167q 0f 0s], once_cell 3.0* [0c 0q 0f 0s], zip 3.0* [0c 0q 0f 0s], rusqlite 3.0* [0c 34q 1f 0s], semver 3.0* [0c 672q 0f 0s], colored 3.0* [0c 0q 2f 0s], num 3.0* [0c 0q 0f 0s], yaml 3.0* [0c 15569q 0f 0s], xz 3.0* [0c 0q 0f 0s], sqlx 3.0 [0c 208q 2f 17775s], glob 3.0 [0c 4357q 2f 0s], spin 2.9 [0c 0q 0f 0s], structopt 2.9 [0c 31q 2f 0s], md-5 2.9 [0c 0q 0f 0s], nom 2.9 [0c 0q 0f 0s], rocksdb 2.9 [0c 492q 26f 0s], insta 2.9 [0c 0q 0f 0s] ...
 
 ## Memory leak (58)
 

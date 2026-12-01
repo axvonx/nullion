@@ -5,9 +5,6 @@ id: bootloader · domain: hardware-security-history · status: draft
 ## Off-by-one
 - GRUB | grub2 | GNU GRUB | Grand Unified Bootloader (auto)
 
-## Works on my machine
-- Clover
-
 ## Null pointer exception
 - systemd-boot | gummiboot | sd-boot (auto)
 - NTLDR | NT Loader | NT OS Loader (auto)
@@ -74,6 +71,7 @@ id: bootloader · domain: hardware-security-history · status: draft
 - MCUboot (auto)
 - iBoot (auto)
 - Petitboot (auto)
+- Clover (auto)
 
 ## Bit Flip
 - PALO

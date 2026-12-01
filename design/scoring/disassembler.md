@@ -1,24 +1,24 @@
 # Scoring: disassembler (Name a disassembler or decompiler)
 
-60 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+59 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 17 (28%) | 17 | 0 |
+| npe | 16 (27%) | 16 | 0 |
 | leak | 5 (8%) | 5 | 0 |
 | race | 10 (17%) | 10 | 0 |
-| heisenbug | 26 (43%) | 26 | 0 |
+| heisenbug | 26 (44%) | 26 | 0 |
 
-Same tier as today: 60/60 (100%).
+Same tier as today: 59/59 (100%).
 
 ## Off-by-one (2)
 
 IDA Pro 3.6 [0c 638q 1f 0s], Ghidra 3.2 [14492c 128q 19f 101638s]
 
-## Null pointer exception (17)
+## Null pointer exception (16)
 
-dnSpy 3.1 [0c 34q 4f 0s], objdump 3.0 [612c 483q 0f 0s], Hex-Rays 2.9 [0c 0q 0f 0s], JD-GUI 2.9 [0c 26q 9f 15235s], Reflector 2.8 [271c 81q 3f 0s], ILSpy 2.8 [0c 80q 7f 27206s], javap 2.7 [0c 126q 0f 0s], dotPeek 2.5 [0c 74q 3f 0s], CFR 2.4 [0c 0q 0f 2760s], Hopper 2.4 [0c 0q 2f 0s], jadx 2.4 [0c 0q 11f 52091s], radare2 2.3 [1012c 75q 28f 25533s], Binary Ninja 2.2 [931c 0q 1f 0s], Capstone 2.2 [0c 0q 37f 9229s], JAD 2.1 [0c 0q 0f 0s], udis86 2.0 [0c 0q 25f 12s], JEB 2.0 [0c 0q 0f 0s]
+dnSpy 3.1 [0c 34q 4f 0s], objdump 3.0 [612c 483q 0f 0s], Hex-Rays 2.9 [0c 0q 0f 0s], JD-GUI 2.9 [0c 26q 9f 15235s], Reflector 2.8 [271c 81q 3f 0s], ILSpy 2.8 [0c 80q 7f 27206s], javap 2.7 [0c 126q 0f 0s], dotPeek 2.5 [0c 74q 3f 0s], CFR 2.4 [0c 0q 0f 2760s], Hopper 2.4 [0c 0q 2f 0s], jadx 2.4 [0c 0q 11f 52091s], Binary Ninja 2.2 [931c 0q 1f 0s], Capstone 2.2 [0c 0q 37f 9229s], JAD 2.1 [0c 0q 0f 0s], udis86 2.0 [0c 0q 25f 12s], JEB 2.0 [0c 0q 0f 0s]
 
 ## Memory leak (5)
 

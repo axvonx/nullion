@@ -5,9 +5,7 @@ id: woman-in-computing · domain: hardware-security-history · status: draft
 ## Off-by-one
 - Ada Lovelace | Ada Byron | Augusta Ada King | Lovelace | Countess of Lovelace (auto)
 - Margaret Hamilton | Margaret Heafield Hamilton | Margaret Hamilton Apollo (auto)
-
-## Works on my machine
-- Grace Hopper | Grace Murray Hopper | Admiral Hopper | Amazing Grace
+- Grace Hopper | Grace Murray Hopper | Admiral Hopper | Amazing Grace (auto)
 
 ## Null pointer exception
 - Radia Perlman | Radia Joy Perlman | Radia Perlmann (auto)

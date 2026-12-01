@@ -7,9 +7,9 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - KD-tree (auto)
 
 ## Works on my machine
+- Annoy | Approximate Nearest Neighbors Oh Yeah | spotify annoy
 
 ## Null pointer exception
-- Annoy | Approximate Nearest Neighbors Oh Yeah | spotify annoy (auto)
 - ball tree (auto)
 - hnswlib (auto)
 - FLANN | Fast Library for Approximate Nearest Neighbors (auto)

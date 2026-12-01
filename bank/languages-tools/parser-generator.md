@@ -7,7 +7,7 @@ id: parser-generator · domain: languages-tools · status: draft
 - yacc | Berkeley Yacc | Byacc | Yet Another Compiler Compiler (auto)
 
 ## Works on my machine
-- META II
+- Lemon | Lemon parser generator | Lemon parser
 
 ## Null pointer exception
 - ANTLR | ANTLR4 | ANother Tool for Language Recognition (auto)
@@ -61,7 +61,6 @@ id: parser-generator · domain: languages-tools · status: draft
 - gocc | Go Compiler Compiler (auto)
 - Ayacc (auto)
 - Eyapp (auto)
-- Lemon | Lemon parser generator | Lemon parser (auto)
 - Happy (auto)
 - OMeta (auto)
 - TREE-META (auto)
@@ -74,6 +73,7 @@ id: parser-generator · domain: languages-tools · status: draft
 - Yapps | Yet Another Python Parser System (auto)
 - Pegen (auto)
 - Rascal (auto)
+- META II (auto)
 
 ## Bit Flip
 - S/SL | S/SL programming language

@@ -1,16 +1,16 @@
 # Scoring: benchmarking-tool (Name a benchmarking tool)
 
-176 answers (Bit Flip and Works on my machine left out); 19 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+177 answers (Bit Flip and Works on my machine left out); 20 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 56 (32%) | 56 | 0 |
-| leak | 8 (5%) | 7 | 0 |
-| race | 15 (9%) | 14 | 0 |
-| heisenbug | 95 (54%) | 97 | 0 |
+| npe | 56 (32%) | 57 | 0 |
+| leak | 8 (5%) | 8 | 0 |
+| race | 15 (8%) | 15 | 0 |
+| heisenbug | 96 (54%) | 95 | 0 |
 
-Same tier as today: 173/176 (98%).
+Same tier as today: 176/177 (99%).
 
 ## Off-by-one (2)
 
@@ -28,7 +28,7 @@ YCSB 2.0 [204c 125q 1f 5238s], httperf 1.9 [0c 44q 18f 0s], SIPp 1.8 [0c 33q 16f
 
 Whetstone 2.0 [3207c 0q 3f 0s], webbench 1.9 [0c 0q 4f 2786s], Coremark 1.9 [250c 0q 2f 1283s], DaCapo 1.9 [0c 12q 0f 0s], bonnie++ 1.8 [131c 0q 30f 0s], pgbench 1.8 [0c 12q 0f 0s], kdiskmark 1.7 [0c 0q 17f 1742s], ioping 1.7 [0c 0q 20f 986s], asv 1.6 [0c 0q 0f 1023s], Y-cruncher 1.5 [1587c 0q 4f 0s], HammerDB 1.5 [49c 12q 1f 0s], glmark2 1.4 [0c 0q 27f 531s], memtier_benchmark 1.3 [0c 0q 3f 1054s], autobench 1.2 [0c 10q 6f 0s], lzbench 1.0 [0c 0q 4f 1103s]
 
-## Heisenbug (95)
+## Heisenbug (96)
 
 SPECpower 2.0 [26c 0q 0f 0s], filebench 1.9 [0c 0q 10f 389s], pytest-benchmark 1.9 [0c 8q 0f 0s], lmbench 1.9 [0c 0q 10f 0s], hackbench 1.9 [0c 0q 1f 0s], tiobench 1.9 [0c 0q 4f 0s], Unigine Sanctuary 1.9 [0c 0q 2f 0s], mdtest 1.8 [0c 0q 3f 0s], VMmark 1.8 [17c 0q 0f 0s], mysqlslap 1.8 [0c 0q 0f 0s], ffsb 1.7 [0c 0q 5f 0s], dbench 1.7 [0c 0q 13f 0s], HPL 1.7 [0c 0q 0f 0s], Unigine Tropics 1.7 [0c 0q 2f 0s], ttcp 1.7 [0c 0q 11f 0s], TPC-W 1.6 [11c 0q 0f 0s], IMB 1.6 [0c 0q 3f 0s], ubench 1.6 [0c 0q 4f 0s], WorldBench 1.6 [13c 0q 0f 0s], perftest 1.6 [0c 0q 8f 0s], NAS Parallel Benchmarks 1.6 [67c 0q 0f 0s], BenchBase 1.6 [0c 0q 0f 0s], OSU Micro-Benchmarks 1.6 [0c 0q 4f 0s], netperfmeter 1.5 [0c 0q 4f 0s], netio 1.5 [0c 0q 5f 11s], PerfKitBenchmarker 1.5 [0c 0q 0f 0s], clpeak 1.5 [0c 0q 13f 541s], pathload 1.4 [0c 0q 3f 0s], llcbench 1.4 [0c 0q 1f 0s], EEMBC 1.4 [30c 0q 0f 0s], SPECvirt 1.4 [12c 0q 0f 0s], NBench 1.4 [43c 0q 5f 0s], benchmark-ips 1.3 [0c 0q 0f 0s], Windows System Assessment Tool 1.3 [660c 5q 0f 0s], ramspeed 1.3 [0c 0q 4f 5s], Rodinia 1.3 [0c 0q 1f 0s], ebizzy 1.3 [0c 0q 1f 0s], railsbench 1.3 [0c 0q 0f 0s], bashmark 1.3 [0c 0q 1f 0s], pathrate 1.3 [0c 0q 1f 0s], GpuTest 1.3 [0c 0q 1f 0s], nosqlbench 1.2 [0c 1q 1f 16s], libmicro 1.2 [0c 0q 4f 0s], raidtest 1.2 [0c 0q 1f 0s], xbench 1.2 [0c 0q 1f 0s], pathchirp 1.2 [0c 0q 1f 0s], fs_mark 1.2 [0c 0q 5f 0s], Graph500 1.2 [93c 0q 1f 0s], Web Polygraph 1.1 [0c 0q 0f 0s], pipebench 1.1 [0c 0q 9f 0s], Commercial Processing Workload 1.1 [43c 0q 0f 0s], Himeno benchmark 1.1 [0c 0q 1f 0s], Server Efficiency Rating Tool 1.1 [10c 0q 0f 0s], benchmark-memory 1.1 [0c 0q 0f 0s], tinymembench 1.1 [0c 0q 5f 420s], vkpeak 1.1 [0c 0q 3f 181s], smhasher 1.0 [0c 0q 3f 0s], HPCG 1.0 [117c 0q 2f 348s], Kraken 1.0* [0c 0q 6f 0s], Livermore loops 0.9 [29c 0q 0f 0s] ...
 

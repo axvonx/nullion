@@ -7,6 +7,7 @@ id: join-algorithm · domain: data-graphics-algorithms · status: draft
 - nested-loop join | nested loops join | NLJ (auto)
 
 ## Works on my machine
+- leapfrog triejoin | LFTJ
 
 ## Null pointer exception
 - sort-merge join | merge join | SMJ (auto)
@@ -49,7 +50,6 @@ id: join-algorithm · domain: data-graphics-algorithms · status: draft
 - Batched key access join | BKA join | BKA (auto)
 - R-tree spatial join (auto)
 - radix hash join | radix join (auto)
-- leapfrog triejoin | LFTJ (auto)
 - generic join (auto)
 - NPRR (auto)
 - interval join (auto)

@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 4 (5%) | 4 | 0 |
-| npe | 12 (15%) | 14 | 0 |
-| leak | 8 (10%) | 8 | 0 |
-| race | 5 (6%) | 4 | 0 |
-| heisenbug | 52 (64%) | 51 | 0 |
+| npe | 12 (15%) | 13 | 0 |
+| leak | 8 (10%) | 7 | 0 |
+| race | 5 (6%) | 5 | 0 |
+| heisenbug | 52 (64%) | 52 | 0 |
 
-Same tier as today: 79/81 (98%).
+Same tier as today: 80/81 (99%).
 
 ## Off-by-one (4)
 
@@ -22,7 +22,7 @@ Event-driven programming 4.3 [1802c 430q 0f 0s], Declarative programming 4.1 [40
 
 ## Memory leak (8)
 
-Stream processing 2.0 [919c 272q 0f 0s], lambda calculus 1.9 [15797c 637q 0f 0s], Dataflow programming 1.7 [983c 5510q 0f 0s], Constraint programming 1.6 [1835c 793q 0f 0s], Literate programming 1.1 [4735c 162q 0f 0s], Probabilistic programming 0.9 [793c 48q 0f 0s], answer set programming 0.8 [1257c 170q 0f 0s], combinatory logic 0.5 [2229c 30q 0f 0s]
+Stream processing 2.0 [919c 272q 0f 0s], lambda calculus 1.9 [15797c 637q 0f 0s], Dataflow programming 1.7 [983c 5510q 0f 0s], Constraint programming 1.6 [1835c 793q 0f 0s], Probabilistic programming 0.9 [793c 48q 0f 0s], answer set programming 0.8 [1257c 170q 0f 0s], Tacit programming 0.7 [0c 73q 0f 0s], combinatory logic 0.5 [2229c 30q 0f 0s]
 
 ## Race condition (5)
 

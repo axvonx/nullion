@@ -1,24 +1,24 @@
 # Scoring: social-network (Name a social network, current or dead)
 
-201 answers (Bit Flip and Works on my machine left out); 28 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+202 answers (Bit Flip and Works on my machine left out); 28 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 8 (4%) | 4 | 0 |
-| npe | 33 (16%) | 22 | 0 |
-| leak | 10 (5%) | 38 | 0 |
-| race | 24 (12%) | 40 | 0 |
-| heisenbug | 126 (63%) | 97 | 0 |
+| off-by-one | 8 (4%) | 8 | 0 |
+| npe | 34 (17%) | 34 | 0 |
+| leak | 10 (5%) | 10 | 0 |
+| race | 24 (12%) | 24 | 0 |
+| heisenbug | 126 (62%) | 126 | 0 |
 
-Same tier as today: 112/201 (56%).
+Same tier as today: 202/202 (100%).
 
 ## Off-by-one (8)
 
 Facebook 6.4 [719350c 85868q 2f 0s], Instagram 5.8 [824294c 6162q 0f 0s], LinkedIn 5.8 [101113c 5371q 0f 0s], X 5.7 [409409c 0q 2f 0s], Threads 5.0* [25024c 140497q 0f 0s], TikTok 5.0 [244670c 217q 2f 0s], Myspace 4.7 [34287c 69q 0f 0s], Pinterest 4.5 [94341c 873q 0f 0s]
 
-## Null pointer exception (33)
+## Null pointer exception (34)
 
-Tumblr 4.3 [29814c 2061q 34f 0s], Google+ 4.2 [24733c 4157q 0f 0s], Flickr 4.0* [9101c 1208q 0f 0s], Bluesky 3.0* [31781c 0q 1f 0s], Vine 3.0* [21009c 0q 0f 0s], Mastodon 3.0* [11553c 0q 4f 50609s], Friendster 3.0* [5932c 0q 0f 0s], Clubhouse 3.0* [4917c 0q 0f 0s], Foursquare 3.0* [0c 0q 0f 0s], Goodreads 3.0 [7732c 0q 0f 0s], DeviantArt 2.8 [62835c 0q 0f 0s], Nextdoor 2.8 [5368c 0q 0f 0s], Yik Yak 2.7 [4491c 0q 0f 0s], Musical.ly 2.7 [12234c 0q 0f 0s], LiveJournal 2.7 [4878c 0q 0f 0s], VK 2.7 [20917c 308q 0f 0s], Hi5 2.6 [4528c 0q 0f 0s], Truth Social 2.6 [20841c 0q 0f 0s], Bebo 2.5 [3484c 0q 0f 0s], SixDegrees 2.4 [0c 0q 0f 0s], BeReal 2.4 [10038c 0q 0f 0s], Parler 2.3 [5036c 0q 0f 0s], Classmates.com 2.3 [1613c 0q 0f 0s], ResearchGate 2.2 [18748c 0q 0f 0s], Dribbble 2.2 [0c 0q 0f 0s], AngelList 2.2 [2242c 0q 0f 0s], Last.fm 2.2 [3422c 333q 3f 0s], Weibo 2.1 [9638c 58q 0f 0s], Letterboxd 2.1 [14884c 0q 0f 0s], Badoo 2.0 [0c 0q 0f 0s], Orkut 2.0* [15620c 0q 0f 0s], Whisper 2.0* [2984c 0q 6f 0s], Geocities 2.0* [0c 0q 0f 0s]
+Tumblr 4.3 [29814c 2061q 34f 0s], Google+ 4.2 [24733c 4157q 0f 0s], Flickr 4.0* [9101c 1208q 0f 0s], Bluesky 3.0* [31781c 0q 1f 0s], Vine 3.0* [21009c 0q 0f 0s], Mastodon 3.0* [11553c 0q 4f 50609s], Friendster 3.0* [5932c 0q 0f 0s], Clubhouse 3.0* [4917c 0q 0f 0s], Foursquare 3.0* [0c 0q 0f 0s], Goodreads 3.0 [7732c 0q 0f 0s], DeviantArt 2.8 [62835c 0q 0f 0s], Nextdoor 2.8 [5368c 0q 0f 0s], Yik Yak 2.7 [4491c 0q 0f 0s], Musical.ly 2.7 [12234c 0q 0f 0s], LiveJournal 2.7 [4878c 0q 0f 0s], VK 2.7 [20917c 308q 0f 0s], Hi5 2.6 [4528c 0q 0f 0s], Truth Social 2.6 [20841c 0q 0f 0s], Bebo 2.5 [3484c 0q 0f 0s], SixDegrees 2.4 [0c 0q 0f 0s], BeReal 2.4 [10038c 0q 0f 0s], Diaspora 2.3 [16801c 44q 0f 0s], Parler 2.3 [5036c 0q 0f 0s], Classmates.com 2.3 [1613c 0q 0f 0s], ResearchGate 2.2 [18748c 0q 0f 0s], Dribbble 2.2 [0c 0q 0f 0s], AngelList 2.2 [2242c 0q 0f 0s], Last.fm 2.2 [3422c 333q 3f 0s], Weibo 2.1 [9638c 58q 0f 0s], Letterboxd 2.1 [14884c 0q 0f 0s], Badoo 2.0 [0c 0q 0f 0s], Orkut 2.0* [15620c 0q 0f 0s], Whisper 2.0* [2984c 0q 6f 0s], Geocities 2.0* [0c 0q 0f 0s]
 
 ## Memory leak (10)
 

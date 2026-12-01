@@ -11,6 +11,7 @@ id: x86-instruction · domain: hardware-security-history · status: draft
 - OR | bitwise or (auto)
 
 ## Works on my machine
+- LOADALL
 
 ## Null pointer exception
 - AND | bitwise and (auto)
@@ -1050,7 +1051,6 @@ id: x86-instruction · domain: hardware-security-history · status: draft
 - PUSH2P (auto)
 - PUSHP (auto)
 - FFREEP (auto)
-- LOADALL (auto)
 - LOADALL286 (auto)
 - SALC (auto)
 - GETSEC (auto)

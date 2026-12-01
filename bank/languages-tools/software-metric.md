@@ -7,6 +7,7 @@ id: software-metric · domain: languages-tools · status: draft
 - code coverage | test coverage (auto)
 
 ## Works on my machine
+- Weissman score
 
 ## Null pointer exception
 - cyclomatic complexity | McCabe complexity | cyclomatic | cyclomatic number (auto)
@@ -57,7 +58,6 @@ id: software-metric · domain: languages-tools · status: draft
 - MK II FPA | Mark II function point analysis (auto)
 - SNAP points | Software Non-functional Assessment Process (auto)
 - domain-to-range ratio (auto)
-- Weissman score (auto)
 - LCSAJ | linear code sequence and jump (auto)
 - Martin's instability | Martin's I (auto)
 - Simple Function Point | SiFP | Simple Function Point method (auto)

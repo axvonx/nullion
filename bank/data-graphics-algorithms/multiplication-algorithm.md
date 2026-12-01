@@ -6,7 +6,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: draf
 - long multiplication | column multiplication | grade-school multiplication (auto)
 
 ## Works on my machine
-- Ancient Egyptian multiplication
+- Harvey-van der Hoeven algorithm
 
 ## Null pointer exception
 - Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method (auto)
@@ -28,7 +28,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: draf
 ## Heisenbug
 - Comba multiplication | Comba method (auto)
 - Fürer's algorithm (auto)
-- Harvey-van der Hoeven algorithm (auto)
 - Winograd's inner-product trick (auto)
 - Kronecker substitution (auto)
 - Shoup multiplication (auto)
@@ -73,6 +72,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: draf
 - Canonical signed digit multiplication | CSD multiplication (auto)
 - Modified Baugh–Wooley (auto)
 - Lattice multiplication | Grid method multiplication (auto)
+- Ancient Egyptian multiplication (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers

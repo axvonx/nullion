@@ -13,10 +13,12 @@ id: computer-port · domain: everyday-computing · status: draft
 - Thunderbolt | Thunderbolt 3 | Thunderbolt port | TB3 (auto)
 - parallel port | printer port | pc parallel port (auto)
 
+## Works on my machine
+- DE-9 | DB-9 | D-Sub 9 | RS-232 port
+
 ## Null pointer exception
 - DVI | Digital Visual Interface | dvi connector | DVI-D | DVI-I (auto)
 - Phone connector | Phone connector (audio) | headphone jack | audio jack | 3.5 mm jack | TRS jack (auto)
-- DE-9 | DB-9 | D-Sub 9 | RS-232 port (auto)
 - eSATA | External SATA | eSATA port | ext SATA (auto)
 - RJ-11 | 6P4C (auto)
 - Mini-USB (auto)

@@ -7,6 +7,7 @@ id: microprocessor · domain: hardware-security-history · status: draft
 - 80386 | Intel 80386 | 386 | i386 (auto)
 
 ## Works on my machine
+- Transputer | INMOS Transputer
 
 ## Null pointer exception
 - Z80 | Zilog Z80 (auto)
@@ -74,7 +75,6 @@ id: microprocessor · domain: hardware-security-history · status: draft
 - RISC-II (auto)
 - R4000 | MIPS R4000 (auto)
 - Alpha 21064 | DEC Alpha 21064 | 21064 | EV4 (auto)
-- Transputer | INMOS Transputer (auto)
 - UltraSPARC | Sun UltraSPARC (auto)
 - Crusoe | Transmeta Crusoe (auto)
 - SH-4 | Hitachi SH-4 | SuperH SH-4 (auto)

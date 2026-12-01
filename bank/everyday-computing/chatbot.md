@@ -13,7 +13,7 @@ id: chatbot · domain: everyday-computing · status: draft
 - Google Gemini | Gemini (language model) | Gemini | Gemini AI (auto)
 
 ## Works on my machine
-- Racter
+- Tay | Tay (chatbot)
 
 ## Null pointer exception
 - Cleverbot (auto)
@@ -24,7 +24,6 @@ id: chatbot · domain: everyday-computing · status: draft
 - Bixby | Samsung Bixby (auto)
 - ELIZA | Weizenbaum ELIZA (auto)
 - Replika (auto)
-- Tay | Tay (chatbot) (auto)
 - Dr. Sbaitso | Sbaitso (auto)
 - Grok | Grok (chatbot) (auto)
 - Character.ai | c.ai (auto)
@@ -71,6 +70,7 @@ id: chatbot · domain: everyday-computing · status: draft
 - Meena (auto)
 - Pi | Inflection Pi (auto)
 - Intercom Fin (auto)
+- Racter (auto)
 
 ## Bit Flip
 - Robot Monk Xian'er

@@ -859,17 +859,68 @@ def stage_escalate(run: Run) -> None:
 
 # ---------------------------------------------------------------- stage: merge (+ score + index)
 
-# Works on my machine is the "clever" pick (krillion's Too Clever), owner ruling 2026-11-29: one per question, a second
-# only when two are equally iconic, never three. The examples are the owner's own approved picks.
-WOMM_RULE = """Works on my machine = THE clever pick: the answer a show-off reaches for to sound smart, a famous oddity,
-in-joke, cult classic or story people retell. It is not just a mid-depth or second-tier name: being somewhat
-obscure is not enough (EOVERFLOW is not a clever errno; ENOTTY, "Not a typewriter", is). The owner's picks:
-TempleOS and Plan 9 (operating system), bogosort and sleep sort (sorting algorithm), 418 I'm a teapot (HTTP status
-code), Brainfuck (programming language), WTFPL (software license), `this` (Python module), yes (Unix command),
-/dev/full (Linux device node), rerere (git subcommand), RCU (lock), heisenbug (bug), Dymaxion map (map projection),
-SCUMM (game engine), futex (system call). Choose ONE; a second only when two are equally iconic. Never three.
-NONE is fine (krillion often has none): when no answer is a real clever pick, leave it empty rather than settle."""
+# Works on my machine is the "clever" pick (krillion's Too Clever). Owner rulings: 2026-11-29 one per question, a second
+# only when two are equally iconic, never three; 2026-11-30 picks were handed out too freely: the pick needs player
+# intent (said to seem smart), and none is the default (people categories almost always). The examples are the owner's
+# own picks, split into the two kinds a calibration on them showed (joke picks are what the web jokes about; insider
+# picks are not joked about at all, so no web count finds them: the rule and the sceptic below carry the judgement).
+WOMM_RULE = """Works on my machine = the answer a player types ON PURPOSE to seem smart: the move a show-off makes, which
+the category is known for. It must pass BOTH tests:
+ 1. Intent. Typing it signals something; it is not just remembered. Only two kinds count:
+    - joke pick: the famous oddity or in-joke the crowd loves to bring up: TempleOS (operating system), bogosort and
+      sleep sort (sorting algorithm), 418 I'm a teapot (HTTP status code), Brainfuck (programming language), WTFPL
+      (software license), `this` (Python module), ENOTTY "Not a typewriter" (errno);
+    - insider pick: the practitioner's word that shows you know the field from the inside, not from a textbook: Plan 9
+      (operating system), rerere (git subcommand), RCU (lock), futex (system call), /dev/full (device node), SCUMM
+      (game engine), heisenbug (bug), yes (Unix command), Lynx (web browser).
+ 2. Show-offs say it; casual players do not. Common among players trying to be clever, rare among everyone else.
+    Being obscure or mid-depth fails (EOVERFLOW is not clever). Being famous or important fails (Linux, quicksort,
+    Grace Hopper): the clever pick is never the obvious one, and never merely the best one.
+NONE IS THE DEFAULT. Most categories have no answer that passes both tests: say none rather than settle. People
+categories (pioneers, founders, figures) get none: naming a person shows knowledge, not a clever move. One pick; a
+second only when two are equally iconic; never three."""
 WOMM_MAX = 2
+WOMM_KINDS = ("joke", "insider")
+
+
+def womm_pick_ok(x, names: set[str]) -> bool:
+    """A proposed Works on my machine pick: {name (a candidate), kind (WOMM_KINDS), why (who says it, and why)}."""
+    return (isinstance(x, dict) and x.get("name") in names and x.get("kind") in WOMM_KINDS
+            and isinstance(x.get("why"), str) and x["why"].strip() != "")
+
+
+def womm_sceptic(prompt: str, picks: list[dict], *, log: pathlib.Path | None) -> tuple[list[dict], list[dict]]:
+    """Sonnet argues against each proposed Works on my machine pick (owner, 2026-11-30: picks were too free). Returns
+    (kept, dropped); each pick gains "sceptic": the one-sentence verdict. In doubt it drops: a missing pick costs the
+    owner nothing, a weak one cheapens the tier."""
+    if not picks:
+        return [], []
+    q = f"""You are the sceptic for nullion, a computing-trivia game. Category prompt: "{prompt}".
+A proposer chose these "Works on my machine" picks:
+{json.dumps(picks, ensure_ascii=False, indent=1)}
+
+{WOMM_RULE}
+
+Argue against each pick. Ask: would a casual player who knows the topic type this without trying to be clever (then
+it fails test 2)? Is it famous mainly for being clever, odd or insider (it passes), or just obscure, important or
+well known (it fails)? Is this a person (it fails, unless the person is themselves the in-joke)? Keep a pick only
+if you would bet the owner of the game agrees; in doubt, drop it.
+Reply with ONLY JSON: {{"verdicts": [{{"name": "<name exactly as given>", "keep": true|false, "why": "one sentence"}}, ...]}}
+with one verdict per pick."""
+    want = [p["name"] for p in picks]
+
+    def check(o):
+        v = o.get("verdicts") if isinstance(o, dict) else None
+        if not (isinstance(v, list) and all(isinstance(x, dict) and isinstance(x.get("name"), str) for x in v)
+                and sorted(x["name"] for x in v) == sorted(want)
+                and all(isinstance(x.get("keep"), bool) and isinstance(x.get("why"), str) and x["why"].strip() for x in v)):
+            raise ValueError(f'need {{"verdicts": [{{name, keep, why}}]}} with exactly one verdict for each of {want}')
+    o = llm.call("sonnet", q, check, log=log)
+    verdict = {x["name"]: x for x in o["verdicts"]}
+    kept, dropped = [], []
+    for p in picks:
+        (kept if verdict[p["name"]]["keep"] else dropped).append({**p, "sceptic": verdict[p["name"]]["why"]})
+    return kept, dropped
 
 
 def choose_pins(run: Run, data: dict) -> None:
@@ -887,13 +938,14 @@ Two reviewers proposed rarity picks among these accepted answers. Make prelimina
 Proposed Bit Flip: {picks.get('bitflip_candidates', [])}
 Proposed Works on my machine: {picks.get('womm_candidates', [])}
 All candidate names: {sorted(names)}
-Choose exactly ONE bitflip and 0 to 2 womm (usually 1; none when nothing is a real clever pick, and then say why in
-womm_none), plus 2-3 contenders for each role: the runners-up the owner should weigh (womm contenders may be empty
-when nothing fits). Every name spelled exactly as in
+Choose exactly ONE bitflip and 0 to 2 womm (none is the default: then say why in womm_none), plus 2-3 bitflip
+contenders: the runners-up the owner should weigh, and 0-3 womm contenders (only names that nearly pass both tests;
+usually empty). Every womm pick and contender has "kind": "joke" or "insider", and its "why" says who would type it to
+seem clever and why. A sceptic reviews every womm pick next. Every name spelled exactly as in
 the candidate names; a name in at most one place. Each "why" is one short sentence on what makes it special for that
 role (the story, the oddity, why players would or would not reach for it).{scope_block(run.cid)}
-Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [{{"name": "<name>", "why": "..."}}, ...],
-"womm_none": "<why, only when womm is empty>", "contenders": {{"bitflip": [{{"name": "...", "why": "..."}}, ...], "womm": [{{"name": "...", "why": "..."}}, ...]}}}}"""
+Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [{{"name": "<name>", "kind": "joke|insider", "why": "..."}}, ...],
+"womm_none": "<why, only when womm is empty>", "contenders": {{"bitflip": [{{"name": "...", "why": "..."}}, ...], "womm": [{{"name": "...", "kind": "joke|insider", "why": "..."}}, ...]}}}}"""
 
     def pick(x) -> bool:
         return isinstance(x, dict) and x.get("name") in names and isinstance(x.get("why"), str) and x["why"].strip() != ""
@@ -902,21 +954,24 @@ Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [
         if not isinstance(o, dict) or not pick(o.get("bitflip")):
             raise ValueError('need "bitflip": {name: <candidate name>, why: <reason>}')
         womm, con = o.get("womm"), o.get("contenders")
-        if not (isinstance(womm, list) and len(womm) <= WOMM_MAX and all(pick(w) for w in womm)):
-            raise ValueError(f'"womm" must be 0-{WOMM_MAX} {{name, why}} with candidate names')
+        if not (isinstance(womm, list) and len(womm) <= WOMM_MAX and all(womm_pick_ok(w, names) for w in womm)):
+            raise ValueError(f'"womm" must be 0-{WOMM_MAX} {{name, kind (joke|insider), why}} with candidate names')
         if not womm and not (isinstance(o.get("womm_none"), str) and o["womm_none"].strip()):
             raise ValueError('no womm pick: say why in "womm_none"')
         if womm and o.get("womm_none"):
             raise ValueError('"womm_none" only when "womm" is empty')
-        lo = {"bitflip": 2, "womm": 2 if womm else 0}  # no fitting clever pick: runners-up are optional
-        if not (isinstance(con, dict) and all(isinstance(con.get(k), list) and lo[k] <= len(con[k]) <= 3 and all(pick(c) for c in con[k])
-                                              for k in ("bitflip", "womm"))):
-            raise ValueError('"contenders" needs bitflip (2-3) and womm (2-3; 0-3 when womm is empty) lists of {name, why}')
+        if not (isinstance(con, dict) and isinstance(con.get("bitflip"), list) and 2 <= len(con["bitflip"]) <= 3
+                and all(pick(c) for c in con["bitflip"]) and isinstance(con.get("womm"), list) and len(con["womm"]) <= 3
+                and all(womm_pick_ok(c, names) for c in con["womm"])):
+            raise ValueError('"contenders" needs bitflip (2-3 {name, why}) and womm (0-3 {name, kind, why}) lists')
         used = [o["bitflip"]["name"], *[w["name"] for w in womm], *[c["name"] for k in ("bitflip", "womm") for c in con[k]]]
         if len(used) != len(set(used)):
             raise ValueError("a name may appear in only one place (pick or contender)")
 
     o = llm.call("haiku", prompt, validate, log=run.log("merge"))
+    o["womm"], o["womm_dropped"] = womm_sceptic(b["prompt"], o["womm"], log=run.log("merge"))
+    if o["womm_dropped"] and not o["womm"]:
+        o["womm_none"] = "the sceptic dropped every proposed pick (below)"
     write_json(run.mined / "pins.json", o)
     for e in data[run.cid]:
         if e["name"] == o["bitflip"]["name"]:
@@ -948,8 +1003,9 @@ def pins_block(run: Run) -> list[str]:
                        f"preliminary picks below).")
     out = ["### Preliminary picks (confirm or swap)", "", *changed, *([""] if changed else []),
            f"- **Bit Flip: {o['bitflip']['name']}**: {o['bitflip']['why']}",
-           *[f"- **Works on my machine: {w['name']}**: {w['why']}" for w in o["womm"]],
-           *([f"- **Works on my machine: none**: {o['womm_none']}"] if not o["womm"] else []), "",
+           *[f"- **Works on my machine: {w['name']}** ({w.get('kind', '?')}): {w['why']}" for w in o["womm"]],
+           *([f"- **Works on my machine: none**: {o['womm_none']}"] if not o["womm"] else []),
+           *[f"- Works on my machine, dropped by the sceptic: {d['name']}: {d['sceptic']}" for d in o.get("womm_dropped", [])], "",
            "Contenders:", "",
            *[f"- Bit Flip: {c['name']}: {c['why']}" for c in o["contenders"]["bitflip"]],
            *[f"- Works on my machine: {c['name']}: {c['why']}" for c in o["contenders"]["womm"]], ""]

@@ -6,9 +6,9 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: dra
 - Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise (auto)
 
 ## Works on my machine
+- OpenSimplex | OpenSimplex noise
 
 ## Null pointer exception
-- OpenSimplex | OpenSimplex noise (auto)
 - fBm | fractal Brownian motion | fractal noise | fBm noise | fractional Brownian motion (auto)
 - cellular noise | cellular | Cell Noise (auto)
 - Gradient noise (auto)

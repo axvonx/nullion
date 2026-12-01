@@ -2,27 +2,26 @@
 id: hispanic-latino-computing-pioneer · domain: hardware-security-history · status: draft
 > A real Hispanic or Latino person notable in computing (Luis von Ahn, Ellen Ochoa), as Wikipedia classifies them.
 
-## Works on my machine
-- Luis von Ahn | von Ahn
+## Off-by-one
+- Luis von Ahn | von Ahn (auto)
+- Guillermo Rauch (auto)
 
 ## Null pointer exception
+- Miguel de Icaza | de Icaza | Icaza (auto)
+- Matías Duarte | Matias Duarte (auto)
+- Héctor García-Molina | Hector Garcia-Molina | Garcia-Molina (auto)
+
+## Heisenbug
 - Manuel Blum | Blum (auto)
 - Ellen Ochoa | Ochoa | Ellen L. Ochoa (auto)
-
-## Memory leak
 - Gonzalo Navarro (auto)
-- Miguel de Icaza | de Icaza | Icaza (auto)
 - Alberto O. Mendelzon | Alberto Mendelzon (auto)
 - J.J. Garcia-Luna-Aceves | Jose Joaquin Garcia-Luna-Aceves (auto)
 - Carlos A. Coello Coello | Carlos Coello Coello (auto)
 - Eric Goles (auto)
-- Guillermo Rauch (auto)
-
-## Race condition
 - Ricardo Baeza-Yates | Baeza-Yates (auto)
 - Martín Abadi | Martin Abadi (auto)
 - Luis Gravano (auto)
-- Matías Duarte | Matias Duarte (auto)
 - Sergio Rajsbaum (auto)
 - Verónica Becher | Veronica Becher (auto)
 - Carlos Gershenson (auto)
@@ -38,9 +37,6 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Héctor Geffner (auto)
 - Héctor Zenil (auto)
 - Bernardo Huberman (auto)
-
-## Heisenbug
-- Héctor García-Molina | Hector Garcia-Molina | Garcia-Molina (auto)
 
 ## Bit Flip
 - Manuel Sadosky

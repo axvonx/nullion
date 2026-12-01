@@ -6,9 +6,6 @@ id: git-hosting-service · domain: languages-tools · status: draft
 - GitHub | github.com (auto)
 - GitLab | GitLab Inc. | gitlab.com (auto)
 
-## Works on my machine
-- Gitorious
-
 ## Null pointer exception
 - Gitea | gitea.io (auto)
 - Gogs (auto)
@@ -40,6 +37,7 @@ id: git-hosting-service · domain: languages-tools · status: draft
 - RhodeCode (auto)
 - SCM-Manager (auto)
 - Codebase | Codebase HQ (auto)
+- Gitorious (auto)
 
 ## Race condition
 - Codeberg (auto)

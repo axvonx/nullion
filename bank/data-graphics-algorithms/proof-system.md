@@ -6,9 +6,6 @@ id: proof-system · domain: data-graphics-algorithms · status: draft
 - Natural deduction (auto)
 - Hoare logic | Hoare triples | Hoare calculus | Floyd-Hoare logic (auto)
 
-## Works on my machine
-- Principia Mathematica
-
 ## Null pointer exception
 - Sequent calculus (auto)
 - Martin-Löf type theory | MLTT | intuitionistic type theory (auto)
@@ -22,6 +19,7 @@ id: proof-system · domain: data-graphics-algorithms · status: draft
 - Isabelle/HOL | Isabelle | HOL (auto)
 - Cubical type theory (auto)
 - Spartan (auto)
+- Principia Mathematica (auto)
 
 ## Race condition
 - Calculus of Constructions | CoC (auto)

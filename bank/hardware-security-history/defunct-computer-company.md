@@ -7,6 +7,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: dra
 - Atari Corporation | Atari | Atari Corp (auto)
 
 ## Works on my machine
+- Symbolics | Symbolics Inc | Symbolics Lisp Machines
 
 ## Null pointer exception
 - 3Com | 3Com Corporation | 3Com Corp (auto)
@@ -60,7 +61,6 @@ id: defunct-computer-company · domain: hardware-security-history · status: dra
 - MOS Technology | MOS (auto)
 - Ramtek Corporation | Ramtek (auto)
 - Sperry Corporation | Sperry | Sperry Rand (auto)
-- Symbolics | Symbolics Inc | Symbolics Lisp Machines (auto)
 - Transmeta (auto)
 - Movidius (auto)
 - S3 Graphics (auto)

@@ -7,9 +7,6 @@ id: assistive-technology · domain: everyday-computing · status: draft
 - JAWS | JAWS (screen reader) | Job Access With Speech | Jaws for Windows (auto)
 - Voice Control (auto)
 
-## Works on my machine
-- Emacspeak
-
 ## Null pointer exception
 - NVDA | NonVisual Desktop Access | NV Access (auto)
 - Narrator | Narrator (Windows) | Windows Narrator (auto)
@@ -109,6 +106,7 @@ id: assistive-technology · domain: everyday-computing · status: draft
 - Focus Braille (auto)
 - Orbit Reader (auto)
 - HeadMouse (auto)
+- Emacspeak (auto)
 
 ## Bit Flip
 - Gnopernicus

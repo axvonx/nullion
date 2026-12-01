@@ -1,16 +1,16 @@
 # Scoring: css-framework (Name a CSS framework)
 
-66 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+65 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 5 (8%) | 6 | 0 |
-| leak | 14 (21%) | 13 | 0 |
+| npe | 5 (8%) | 5 | 0 |
+| leak | 14 (22%) | 14 | 0 |
 | race | 3 (5%) | 3 | 0 |
-| heisenbug | 42 (64%) | 42 | 0 |
+| heisenbug | 41 (63%) | 41 | 0 |
 
-Same tier as today: 65/66 (98%).
+Same tier as today: 65/65 (100%).
 
 ## Off-by-one (2)
 
@@ -28,8 +28,8 @@ UIkit 1.9 [0c 12123q 0f 0s], Semantic UI 1.8 [0c 2749q 1f 0s], Material Design L
 
 PatternFly 1.6 [0c 22q 0f 0s], Windi CSS 1.6 [0c 12q 0f 0s], Sakura 0.8 [0c 6q 28f 0s]
 
-## Heisenbug (42)
+## Heisenbug (41)
 
-Less Framework 1.9 [0c 0q 0f 0s], Tabler 1.6 [0c 0q 1f 0s], Primer CSS 1.5 [0c 0q 1f 0s], Skeleton 1.4 [0c 0q 2f 0s], Pico CSS 1.4 [0c 0q 0f 0s], nes.css 1.3 [0c 0q 0f 0s], Tachyons 1.3 [0c 0q 1f 0s], Lightning Design System 1.2 [0c 0q 0f 0s], Compass 1.2 [0c 0q 2f 0s], YUI CSS 1.2 [299c 0q 0f 0s], Simple.css 1.1 [0c 0q 0f 0s], GOV.UK Frontend 1.1 [0c 0q 0f 0s], Photon 1.1 [0c 0q 5f 0s], Bootflat 1.0 [0c 3q 0f 0s], Milligram 1.0 [0c 0q 0f 0s], Boosted 1.0* [0c 0q 0f 0s], Mini.css 1.0 [0c 4q 0f 0s], MVP.css 1.0 [0c 0q 0f 0s], 1140 1.0 [0c 0q 0f 0s], Basscss 1.0 [0c 0q 0f 0s], Spectrum CSS 0.9 [0c 0q 0f 0s], Chota 0.9 [0c 0q 0f 0s], Vanilla Framework 0.9 [0c 0q 0f 0s], Amaze UI 0.9 [0c 0q 0f 0s], Kube CSS 0.8 [0c 5q 3f 0s], Water.css 0.8 [0c 0q 0f 0s], Backpack.css 0.8 [0c 0q 0f 0s], Halfmoon 0.8 [0c 4q 0f 0s], Oat 0.7 [0c 0q 0f 0s], Tacit 0.7 [0c 0q 0f 0s], Gridlex 0.7 [0c 0q 0f 0s], Ink 0.7 [0c 0q 0f 0s], Unsemantic 0.7 [0c 0q 0f 0s], Picnic CSS 0.7 [0c 0q 0f 0s], Concrete 0.7 [0c 0q 0f 0s], FrozenUI 0.7 [0c 0q 0f 0s], BeerCSS 0.6 [0c 0q 0f 0s], new.css 0.6 [0c 0q 0f 0s], Neat 0.6 [0c 0q 4f 0s], Repaintless.css 0.3 [0c 0q 0f 0s], Absurd 0.2 [0c 0q 0f 0s], Bootcards 0.0* [0c 0q 0f 0s]
+Less Framework 1.9 [0c 0q 0f 0s], Tabler 1.6 [0c 0q 1f 0s], Primer CSS 1.5 [0c 0q 1f 0s], Skeleton 1.4 [0c 0q 2f 0s], Pico CSS 1.4 [0c 0q 0f 0s], Tachyons 1.3 [0c 0q 1f 0s], Lightning Design System 1.2 [0c 0q 0f 0s], Compass 1.2 [0c 0q 2f 0s], YUI CSS 1.2 [299c 0q 0f 0s], Simple.css 1.1 [0c 0q 0f 0s], GOV.UK Frontend 1.1 [0c 0q 0f 0s], Photon 1.1 [0c 0q 5f 0s], Bootflat 1.0 [0c 3q 0f 0s], Milligram 1.0 [0c 0q 0f 0s], Boosted 1.0* [0c 0q 0f 0s], Mini.css 1.0 [0c 4q 0f 0s], MVP.css 1.0 [0c 0q 0f 0s], 1140 1.0 [0c 0q 0f 0s], Basscss 1.0 [0c 0q 0f 0s], Spectrum CSS 0.9 [0c 0q 0f 0s], Chota 0.9 [0c 0q 0f 0s], Vanilla Framework 0.9 [0c 0q 0f 0s], Amaze UI 0.9 [0c 0q 0f 0s], Kube CSS 0.8 [0c 5q 3f 0s], Water.css 0.8 [0c 0q 0f 0s], Backpack.css 0.8 [0c 0q 0f 0s], Halfmoon 0.8 [0c 4q 0f 0s], Oat 0.7 [0c 0q 0f 0s], Tacit 0.7 [0c 0q 0f 0s], Gridlex 0.7 [0c 0q 0f 0s], Ink 0.7 [0c 0q 0f 0s], Unsemantic 0.7 [0c 0q 0f 0s], Picnic CSS 0.7 [0c 0q 0f 0s], Concrete 0.7 [0c 0q 0f 0s], FrozenUI 0.7 [0c 0q 0f 0s], BeerCSS 0.6 [0c 0q 0f 0s], new.css 0.6 [0c 0q 0f 0s], Neat 0.6 [0c 0q 4f 0s], Repaintless.css 0.3 [0c 0q 0f 0s], Absurd 0.2 [0c 0q 0f 0s], Bootcards 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

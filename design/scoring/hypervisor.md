@@ -1,16 +1,16 @@
 # Scoring: hypervisor (Name a hypervisor)
 
-60 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+59 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (2%) | 1 | 0 |
-| npe | 13 (22%) | 14 | 0 |
+| npe | 13 (22%) | 13 | 0 |
 | leak | 5 (8%) | 5 | 0 |
 | race | 3 (5%) | 3 | 0 |
-| heisenbug | 38 (63%) | 37 | 0 |
+| heisenbug | 37 (63%) | 37 | 0 |
 
-Same tier as today: 59/60 (98%).
+Same tier as today: 59/59 (100%).
 
 ## Off-by-one (1)
 
@@ -28,8 +28,8 @@ Windows Virtual PC 1.9 [0c 484q 1f 0s], Microsoft Virtual Server 1.8 [162c 99q 0
 
 Nutanix AHV 1.5 [4566c 0q 0f 0s], Firecracker 1.4 [1873c 0q 10f 0s], XCP-ng 1.3 [0c 17q 0f 0s]
 
-## Heisenbug (38)
+## Heisenbug (37)
 
-AWS Nitro hypervisor 1.5 [0c 0q 0f 0s], Xen Cloud Platform 1.4 [0c 0q 0f 0s], bhyve 1.3 [818c 5q 0f 0s], VMware GSX Server 1.2 [0c 0q 0f 0s], PowerVM 1.2 [0c 0q 0f 0s], XenExpress 1.1 [0c 0q 0f 0s], xhyve 1.1 [0c 0q 3f 0s], Cloud Hypervisor 1.1 [0c 0q 11f 0s], IBM PowerKVM 1.0 [0c 0q 0f 0s], z/VM 0.9 [363c 0q 0f 0s], Sun xVM Server 0.9 [0c 0q 0f 0s], ACRN 0.9 [0c 0q 0f 0s], Hafnium 0.8 [0c 0q 0f 0s], lguest 0.8 [26c 0q 0f 0s], crosvm 0.8 [0c 0q 4f 0s], NOVA 0.8 [0c 0q 0f 0s], Virtual Iron 0.7 [67c 0q 0f 0s], pKVM 0.7 [0c 0q 0f 0s], VM/370 0.7 [0c 0q 0f 0s], VM/ESA 0.7 [0c 0q 0f 0s], CP-67 0.6 [90c 0q 0f 0s], vmm(4) 0.6 [0c 0q 0f 0s], Logical Domains 0.6 [121c 0q 0f 0s], PikeOS 0.6 [500c 0q 0f 0s], Jailhouse 0.6 [0c 0q 0f 0s], LynxSecure 0.5 [0c 0q 0f 0s], NOVA microhypervisor 0.5 [0c 0q 0f 0s], HP Integrity VM 0.5 [0c 0q 0f 0s], Wind River Helix 0.4 [0c 0q 0f 0s], OKL4 0.4 [0c 0q 0f 0s], Bareflank 0.4 [0c 0q 0f 0s], CP-40 0.4 [0c 0q 0f 0s], INTEGRITY Multivisor 0.3 [0c 0q 0f 0s], XtratuM 0.3 [0c 0q 0f 0s], NVMM 0.3 [0c 0q 0f 0s], Gunyah 0.3 [0c 0q 0f 0s], Muen 0.0* [0c 0q 0f 0s], Xvisor 0.0* [0c 0q 0f 0s]
+AWS Nitro hypervisor 1.5 [0c 0q 0f 0s], Xen Cloud Platform 1.4 [0c 0q 0f 0s], VMware GSX Server 1.2 [0c 0q 0f 0s], PowerVM 1.2 [0c 0q 0f 0s], XenExpress 1.1 [0c 0q 0f 0s], xhyve 1.1 [0c 0q 3f 0s], Cloud Hypervisor 1.1 [0c 0q 11f 0s], IBM PowerKVM 1.0 [0c 0q 0f 0s], z/VM 0.9 [363c 0q 0f 0s], Sun xVM Server 0.9 [0c 0q 0f 0s], ACRN 0.9 [0c 0q 0f 0s], Hafnium 0.8 [0c 0q 0f 0s], lguest 0.8 [26c 0q 0f 0s], crosvm 0.8 [0c 0q 4f 0s], NOVA 0.8 [0c 0q 0f 0s], Virtual Iron 0.7 [67c 0q 0f 0s], pKVM 0.7 [0c 0q 0f 0s], VM/370 0.7 [0c 0q 0f 0s], VM/ESA 0.7 [0c 0q 0f 0s], CP-67 0.6 [90c 0q 0f 0s], vmm(4) 0.6 [0c 0q 0f 0s], Logical Domains 0.6 [121c 0q 0f 0s], PikeOS 0.6 [500c 0q 0f 0s], Jailhouse 0.6 [0c 0q 0f 0s], LynxSecure 0.5 [0c 0q 0f 0s], NOVA microhypervisor 0.5 [0c 0q 0f 0s], HP Integrity VM 0.5 [0c 0q 0f 0s], Wind River Helix 0.4 [0c 0q 0f 0s], OKL4 0.4 [0c 0q 0f 0s], Bareflank 0.4 [0c 0q 0f 0s], CP-40 0.4 [0c 0q 0f 0s], INTEGRITY Multivisor 0.3 [0c 0q 0f 0s], XtratuM 0.3 [0c 0q 0f 0s], NVMM 0.3 [0c 0q 0f 0s], Gunyah 0.3 [0c 0q 0f 0s], Muen 0.0* [0c 0q 0f 0s], Xvisor 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

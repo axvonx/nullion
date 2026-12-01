@@ -6,9 +6,6 @@ id: arm-core · domain: hardware-security-history · status: draft
 - Cortex-M4 | M4 (auto)
 - Cortex-M3 | CM3 (auto)
 
-## Works on my machine
-- StrongARM | SA-110 | SA-1100
-
 ## Null pointer exception
 - Cortex-A53 | A53 (auto)
 - Cortex-A55 | A55 (auto)
@@ -99,6 +96,7 @@ id: arm-core · domain: hardware-security-history · status: draft
 - Denver | Nvidia Denver | Project Denver (auto)
 - Cortex-A710 | A710 (auto)
 - Cortex-A5 (auto)
+- StrongARM | SA-110 | SA-1100 (auto)
 
 ## Bit Flip
 - FA526

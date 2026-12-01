@@ -1,24 +1,24 @@
 # Scoring: lgbtq-person-in-computing (Name an LGBTQ+ person in computing)
 
-16 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+17 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (6%) | 1 | 0 |
-| npe | 2 (12%) | 4 | 0 |
+| npe | 3 (18%) | 3 | 0 |
 | leak | 0 (0%) | 0 | 0 |
-| race | 0 (0%) | 7 | 0 |
-| heisenbug | 13 (81%) | 4 | 0 |
+| race | 0 (0%) | 0 | 0 |
+| heisenbug | 13 (76%) | 13 | 0 |
 
-Same tier as today: 5/16 (31%).
+Same tier as today: 17/17 (100%).
 
 ## Off-by-one (1)
 
 Alan Turing 5.2 [201990c 481q 1f 0s]
 
-## Null pointer exception (2)
+## Null pointer exception (3)
 
-Tim Cook 4.0* [0c 0q 0f 0s], Audrey Tang 2.1 [0c 0q 0f 0s]
+Tim Cook 4.0* [0c 0q 0f 0s], Audrey Tang 2.1 [0c 0q 0f 0s], Lynn Conway 2.1 [0c 0q 2f 0s]
 
 ## Memory leak (0)
 

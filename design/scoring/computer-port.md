@@ -1,24 +1,24 @@
 # Scoring: computer-port (Name a computer port or connector)
 
-104 answers (Bit Flip and Works on my machine left out); 15 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+103 answers (Bit Flip and Works on my machine left out); 15 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 9 (9%) | 8 | 0 |
-| npe | 21 (20%) | 16 | 0 |
-| leak | 7 (7%) | 20 | 0 |
-| race | 10 (10%) | 21 | 0 |
-| heisenbug | 57 (55%) | 39 | 0 |
+| off-by-one | 9 (9%) | 9 | 0 |
+| npe | 20 (19%) | 20 | 0 |
+| leak | 7 (7%) | 7 | 0 |
+| race | 10 (10%) | 10 | 0 |
+| heisenbug | 57 (55%) | 57 | 0 |
 
-Same tier as today: 55/104 (53%).
+Same tier as today: 103/103 (100%).
 
 ## Off-by-one (9)
 
 USB 6.6 [33118c 0q 0f 0s], serial port 6.0* [4471c 12643q 0f 0s], parallel port 6.0* [2646c 206q 0f 0s], HDMI 5.8 [27686c 2757q 0f 0s], USB Type-C 5.2 [0c 420q 0f 0s], VGA 5.0* [6895c 0q 0f 0s], Thunderbolt 5.0* [0c 0q 2f 0s], Micro-USB 5.0 [0c 0q 0f 0s], Lightning 4.5 [11386c 0q 0f 0s]
 
-## Null pointer exception (21)
+## Null pointer exception (20)
 
-DisplayPort 4.0 [22502c 645q 0f 0s], Phone connector 4.0* [8116c 103q 0f 0s], DVI 4.0* [7023c 0q 0f 0s], Mini-USB 4.0* [0c 0q 0f 0s], SATA 3.2 [13945c 2311q 0f 0s], PS/2 3.0 [5060c 0q 0f 0s], Modular connector 3.0* [4667c 143q 0f 0s], FireWire 2.9 [10626c 184q 0f 0s], Coaxial power connector 2.8 [2695c 11q 0f 0s], Mini DisplayPort 2.8 [2858c 99q 0f 0s], DB-25 2.6 [0c 0q 0f 0s], Micro HDMI 2.6 [0c 0q 0f 0s], RJ-11 2.5 [0c 21q 0f 0s], MagSafe 2.5 [5422c 8q 0f 0s], DE-9 2.5 [0c 0q 0f 0s], RCA 2.2 [8568c 0q 0f 0s], Molex connector 2.1 [2910c 18q 0f 0s], S-Video 2.1 [7394c 27q 0f 0s], eSATA 2.1 [1866c 176q 0f 0s], Mini-DIN connector 2.0* [1497c 0q 0f 0s], USB Type-B 2.0* [0c 0q 0f 0s]
+DisplayPort 4.0 [22502c 645q 0f 0s], Phone connector 4.0* [8116c 103q 0f 0s], DVI 4.0* [7023c 0q 0f 0s], Mini-USB 4.0* [0c 0q 0f 0s], SATA 3.2 [13945c 2311q 0f 0s], PS/2 3.0 [5060c 0q 0f 0s], Modular connector 3.0* [4667c 143q 0f 0s], FireWire 2.9 [10626c 184q 0f 0s], Coaxial power connector 2.8 [2695c 11q 0f 0s], Mini DisplayPort 2.8 [2858c 99q 0f 0s], DB-25 2.6 [0c 0q 0f 0s], Micro HDMI 2.6 [0c 0q 0f 0s], RJ-11 2.5 [0c 21q 0f 0s], MagSafe 2.5 [5422c 8q 0f 0s], RCA 2.2 [8568c 0q 0f 0s], Molex connector 2.1 [2910c 18q 0f 0s], S-Video 2.1 [7394c 27q 0f 0s], eSATA 2.1 [1866c 176q 0f 0s], Mini-DIN connector 2.0* [1497c 0q 0f 0s], USB Type-B 2.0* [0c 0q 0f 0s]
 
 ## Memory leak (7)
 

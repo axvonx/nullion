@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Re-pick Works on my machine under the owner's 2026-11-29 rule (pipeline.WOMM_RULE): one clever pick per question,
-a second only when two are equally iconic, never three. Stdlib + the lean Claude CLI (llm.py).
+"""Re-pick Works on my machine under the owner's rule (pipeline.WOMM_RULE: intent, two kinds, none by default) with
+pipeline.womm_sceptic's check. Stdlib + the lean Claude CLI (llm.py).
 
-Usage: python3 -I scripts/bank/repick-womm.py --drafts | <id>... [--dry-run] [--jobs J]
-       python3 -I scripts/bank/repick-womm.py --approved-over      proposals only, for approved categories with > 2
+Usage: python3 -I scripts/bank/repick-womm.py --all | --drafts | --approved-over | <id>... [--dry-run] [--jobs J]
 
-Haiku sees every answer of the category by tier (Bit Flip excluded) plus the filter's shortlist, and chooses 1-2 with a
-one-line reason. It may pick from any tier: the clever pick is often sitting in Heisenbug (ENOTTY). In a draft:
-  - a chosen line moves to ## Works on my machine, its `(auto)` dropped (picks are never auto);
-  - a previous pick not chosen goes back to ## Null pointer exception as `(auto)`, and score.py places it.
-An approved category is never edited: its proposal goes in the report only. Reasons and before/after are saved to
-design/womm/repick.json, which the picks review sheet reads. Afterwards: `npm run bank:build -- score <ids>`.
+Sonnet sees every answer of the category by tier (Bit Flip excluded) plus the filter's shortlist and proposes 0-2 picks,
+each with its kind (joke or insider) and who would type it; the Sonnet sceptic then argues against each and drops the
+weak ones. A draft is edited:
+  - a kept pick moves to ## Works on my machine, its `(auto)` dropped (picks are never auto);
+  - a previous pick not kept goes back to ## Null pointer exception as `(auto)`, and score.py places it.
+An approved category (and OWNER_SET) is never edited: its result is a proposal only. Results (picks, the sceptic's
+drops, the reason for none, before) go to design/womm/repick.json, which the picks review sheet reads. Afterwards:
+`npm run bank:build -- score <changed drafts>`.
 """
 import concurrent.futures
 import json
@@ -26,7 +27,7 @@ import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 OUT = REPO / "design" / "womm" / "repick.json"
-OWNER_SET = {"memory-technology"}  # picks the owner set by hand (2026-11-29): never re-picked
+OWNER_SET = {"memory-technology"}  # picks the owner set by hand (2026-11-29): proposals only, never edited
 WOMM = "Works on my machine"
 
 
@@ -37,35 +38,41 @@ def choose(cid: str, b: dict) -> dict:
     short = json.loads(picks_f.read_text()).get("womm_candidates", []) if picks_f.exists() else []
     names = {a["name"] for t, v in b["tiers"].items() if t != "Bit Flip" for a in v}
     prompt = f"""For nullion, a computing-trivia game, choose the Works on my machine pick for the category "{b['prompt']}".
+Accepted answers: {b['accepts'] or 'every named kind'}.
 
 {pipeline.WOMM_RULE}
 
-Current picks: {[a['name'] for a in b['tiers'].get(WOMM, [])]}. The filter's shortlist: {short}.
+Current picks (made under a looser rule; keep them only if they pass): {[a['name'] for a in b['tiers'].get(WOMM, [])]}.
+An earlier filter's shortlist (also loose): {short}.
 Every answer in the category, by its current tier (choose from these names, spelled exactly):
 {by_tier}
 
-Reply with ONLY JSON: {{"womm": [] or ["<name>"] or ["<name>", "<name>"], "why": "one short sentence: why this is the clever pick"}}"""
+Reply with ONLY JSON: {{"womm": [{{"name": "<name>", "kind": "joke|insider", "why": "who types it to seem clever, and why"}}],
+"none": "<only when womm is empty: one sentence on why nothing passes>"}}. "womm" has 0, 1 or (only when two are equally
+iconic) 2 picks."""
 
     def check(o):
-        if not (isinstance(o, dict) and isinstance(o.get("womm"), list) and len(o["womm"]) <= pipeline.WOMM_MAX
-                and len(set(o["womm"])) == len(o["womm"]) and isinstance(o.get("why"), str)):
-            raise ValueError(f'need {{"womm": [0-{pipeline.WOMM_MAX} names], "why": "..."}}')
-        bad = [w for w in o["womm"] if w not in names]
-        if bad:
-            raise ValueError(f"not answer names exactly as listed: {bad}")
-        return o
+        w = o.get("womm") if isinstance(o, dict) else None
+        if not (isinstance(w, list) and len(w) <= pipeline.WOMM_MAX and all(pipeline.womm_pick_ok(x, names) for x in w)
+                and len({x["name"] for x in w}) == len(w)):
+            raise ValueError(f'need "womm": 0-{pipeline.WOMM_MAX} distinct {{name (an answer name exactly as listed), '
+                             f'kind (joke|insider), why}}')
+        if not w and not (isinstance(o.get("none"), str) and o["none"].strip()):
+            raise ValueError('no pick: say why in "none"')
 
     log = REPO / "scripts" / "bank" / "runs" / cid / "logs" / "womm.log"
     log.parent.mkdir(parents=True, exist_ok=True)
-    return llm.call("haiku", prompt, check, log=log)
+    o = llm.call("sonnet", prompt, check, log=log)
+    kept, dropped = pipeline.womm_sceptic(b["prompt"], o["womm"], log=log)
+    none = "" if kept else "the sceptic dropped every proposed pick" if dropped else o["none"]
+    return {"womm": kept, "dropped": dropped, "none": none}
 
 
 def apply(path: pathlib.Path, chosen: list[str]) -> list[str]:
     """Move the chosen lines into ## Works on my machine and the unchosen old picks to NPE as (auto), each with its
     note (bankedit carries it). Returns the old picks that left."""
     bank = BE.Bank(path)
-    if WOMM not in bank.sections:
-        raise RuntimeError(f"{path.name}: no ## {WOMM} section")
+    bank.sections.setdefault(WOMM, [])  # none kept last time: the edit emptied (and so dropped) the section
     moved_in = []
     for name in chosen:
         s, e = bank.find(name, "tiers")
@@ -81,17 +88,16 @@ def apply(path: pathlib.Path, chosen: list[str]) -> list[str]:
         bank.sections.setdefault("Null pointer exception", []).append(e)
     BE.write(path, bank.text, bank.render(), owner=True, index=False)  # the owner's re-pick rule: an owner-asked edit
     return [e.name for e in out]
-    return [b.split(" | ")[0] for b in moved_out]
 
 
 def run(cid: str, dry: bool, propose_only: bool) -> dict:
     path = misses.bank_file(cid)
     b = pipeline.parse_bank(path)
     before = [a["name"] for a in b["tiers"].get(WOMM, [])]
-    o = choose(cid, b)
-    rec = {"status": b["status"], "before": before, "womm": o["womm"], "why": o["why"], "applied": False}
-    if not dry and not propose_only and b["status"] == "draft":
-        apply(path, o["womm"])
+    rec = {"status": b["status"], "before": before, **choose(cid, b), "applied": False}
+    after = [w["name"] for w in rec["womm"]]
+    if not dry and not propose_only and b["status"] == "draft" and cid not in OWNER_SET and after != before:
+        apply(path, after)
         rec["applied"] = True
     return rec
 
@@ -103,9 +109,10 @@ def main() -> int:
     ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--jobs")]
     files = [p for p in sorted((REPO / "bank").glob("*/*.md")) if p.parent.name != "reports" and p.name != "index.md"]
     propose_only = "--approved-over" in argv
-    if "--drafts" in argv:
-        ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] == "draft" and b["tiers"]
-               and p.stem not in OWNER_SET]
+    if "--all" in argv:  # every live category: drafts edited, approved ones proposed (run() decides per status)
+        ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] in ("draft", "approved") and b["tiers"]]
+    elif "--drafts" in argv:
+        ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] == "draft" and b["tiers"]]
     elif propose_only:
         ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] == "approved"
                and len(b["tiers"].get(WOMM, [])) > pipeline.WOMM_MAX]
@@ -119,8 +126,9 @@ def main() -> int:
             c = futs[f]
             try:
                 saved[c] = f.result()
-                print(f"{c}: {saved[c]['before']} -> {saved[c]['womm']}", flush=True)
-            except (llm.LLMError, OSError, ValueError, RuntimeError) as e:
+                print(f"{c}: {saved[c]['before']} -> {[w['name'] for w in saved[c]['womm']]}"
+                      f" (dropped {[d['name'] for d in saved[c]['dropped']]})", flush=True)
+            except (llm.LLMError, OSError, ValueError, RuntimeError, BE.BankEditError) as e:
                 failed.append(f"{c}: {e}")
                 print(f"{c}: FAILED: {e}", file=sys.stderr, flush=True)
     if not dry:

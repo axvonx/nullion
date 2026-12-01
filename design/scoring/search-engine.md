@@ -1,16 +1,16 @@
 # Scoring: search-engine (Name a search engine)
 
-120 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+119 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
-| npe | 13 (11%) | 10 | 0 |
-| leak | 16 (13%) | 14 | 0 |
-| race | 16 (13%) | 59 | 0 |
-| heisenbug | 73 (61%) | 35 | 0 |
+| npe | 13 (11%) | 13 | 0 |
+| leak | 16 (13%) | 16 | 0 |
+| race | 15 (13%) | 15 | 0 |
+| heisenbug | 73 (61%) | 73 | 0 |
 
-Same tier as today: 50/120 (42%).
+Same tier as today: 119/119 (100%).
 
 ## Off-by-one (2)
 
@@ -24,9 +24,9 @@ DuckDuckGo 4.1 [243364c 45q 1f 0s], Google Scholar 4.0* [69314c 127q 0f 0s], Per
 
 Naver 2.0 [9197c 0q 0f 0s], Brave Search 2.0 [13415c 0q 0f 0s], AltaVista 2.0 [7123c 0q 0f 0s], Ecosia 1.9 [18184c 0q 0f 0s], Google Books 1.8 [5830c 241q 0f 0s], Semantic Scholar 1.8 [5020c 0q 0f 0s], Kagi 1.7 [6410c 0q 0f 0s], Dogpile 1.6 [5689c 0q 0f 0s], PubMed 1.6 [16231c 202q 0f 0s], Skyscanner 1.5 [20514c 62q 0f 0s], Startpage 1.5 [13651c 29q 0f 0s], Live Search 1.4 [0c 187q 0f 0s], Qwant 1.2 [7001c 0q 0f 0s], Magellan 1.1 [0c 34q 1f 0s], Ahmia 0.9 [10736c 0q 0f 0s], PubSub 0.4 [60c 2985q 0f 0s]
 
-## Race condition (16)
+## Race condition (15)
 
-You.com 2.0 [2945c 0q 0f 0s], Searx 1.7 [3434c 0q 3f 0s], Lycos 1.6 [3435c 0q 0f 0s], MetaCrawler 1.5 [1928c 0q 0f 0s], Sogou 1.4 [1618c 0q 0f 0s], Excite 1.4 [4479c 0q 0f 0s], Google Video 1.4 [2684c 2q 0f 0s], TinEye 1.4 [2688c 0q 0f 0s], Trivago 1.2 [3284c 0q 0f 0s], Petal Search 1.1 [1725c 0q 0f 0s], Goo 1.1 [1915c 0q 0f 0s], YaCy 1.1 [1014c 0q 4f 4115s], Kiddle 0.9 [2712c 0q 0f 0s], Archie 0.8 [1551c 0q 1f 0s], Mojeek 0.8 [4067c 0q 0f 0s], Teoma 0.8 [2173c 0q 0f 0s]
+You.com 2.0 [2945c 0q 0f 0s], Searx 1.7 [3434c 0q 3f 0s], Lycos 1.6 [3435c 0q 0f 0s], MetaCrawler 1.5 [1928c 0q 0f 0s], Sogou 1.4 [1618c 0q 0f 0s], Excite 1.4 [4479c 0q 0f 0s], Google Video 1.4 [2684c 2q 0f 0s], TinEye 1.4 [2688c 0q 0f 0s], Trivago 1.2 [3284c 0q 0f 0s], Petal Search 1.1 [1725c 0q 0f 0s], Goo 1.1 [1915c 0q 0f 0s], YaCy 1.1 [1014c 0q 4f 4115s], Kiddle 0.9 [2712c 0q 0f 0s], Mojeek 0.8 [4067c 0q 0f 0s], Teoma 0.8 [2173c 0q 0f 0s]
 
 ## Heisenbug (73)
 

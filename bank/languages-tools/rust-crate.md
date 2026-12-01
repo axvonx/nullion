@@ -9,9 +9,6 @@ id: rust-crate · domain: languages-tools · status: draft
 - log (auto)
 - chrono (auto)
 
-## Works on my machine
-- nom | nom parser
-
 ## Null pointer exception
 - actix-web (auto)
 - async-trait (auto)
@@ -214,6 +211,7 @@ id: rust-crate · domain: languages-tools · status: draft
 - Inflector (auto)
 - arrayvec (auto)
 - smallvec (auto)
+- nom | nom parser (auto)
 
 ## Memory leak
 - handlebars (auto)

@@ -6,6 +6,7 @@ id: state-management-library · domain: languages-tools · status: draft
 - Redux | Redux.js (auto)
 
 ## Works on my machine
+- The Elm Architecture | Elm Architecture
 
 ## Null pointer exception
 - TanStack Query | React Query | Vue Query | Tanstack (auto)
@@ -37,7 +38,6 @@ id: state-management-library · domain: languages-tools · status: draft
 
 ## Race condition
 - Alt.js (auto)
-- The Elm Architecture | Elm Architecture (auto)
 - Overmind (auto)
 - Baobab (auto)
 

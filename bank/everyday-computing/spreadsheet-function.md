@@ -21,7 +21,7 @@ id: spreadsheet-function · domain: everyday-computing · status: draft
 - NOW (auto)
 
 ## Works on my machine
-- INDIRECT
+- DATEDIF
 
 ## Null pointer exception
 - NPV (auto)
@@ -78,6 +78,7 @@ id: spreadsheet-function · domain: everyday-computing · status: draft
 - OFFSET (auto)
 - MAP (auto)
 - ISOWEEKNUM | ISO week number (auto)
+- INDIRECT (auto)
 
 ## Memory leak
 - COLUMNS (auto)
@@ -150,7 +151,6 @@ id: spreadsheet-function · domain: everyday-computing · status: draft
 - TIMEVALUE (auto)
 - T (auto)
 - DAYS360 (auto)
-- DATEDIF (auto)
 - SEQUENCE (auto)
 - EXACT (auto)
 - QUOTIENT (auto)

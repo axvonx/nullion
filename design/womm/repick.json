@@ -1,104 +1,169 @@
 {
+ "3d-model-file-format": {
+  "applied": false,
+  "before": [
+   "VRML"
+  ],
+  "dropped": [],
+  "none": "Every candidate is either a plain remembered format (OBJ, STL, VRML, PLY) or too obscure to read as a clever move (Assbin, MD2), and no famous in-joke or insider shibboleth exists for 3D file formats.",
+  "status": "approved",
+  "womm": []
+ },
+ "aapi-computing-pioneer": {
+  "applied": true,
+  "before": [
+   "Tsutomu Shimomura"
+  ],
+  "dropped": [],
+  "none": "People categories get none: naming a person, even a niche one like Tsutomu Shimomura, shows knowledge rather than a joke or insider move, so no pick passes.",
+  "status": "draft",
+  "womm": []
+ },
  "acpi-table": {
   "applied": true,
   "before": [
-   "SPCR",
-   "BGRT",
    "SLIC"
   ],
+  "dropped": [],
+  "none": "ACPI table names are either core and obvious (DSDT, SSDT, FADT) or obscure vendor-specific signatures (SLIC, MSDM, BGRT), and none is a famous in-joke or a word show-offs reach for to seem clever.",
   "status": "draft",
-  "why": "SLIC is the table with the famous story: the Windows OEM-activation hack that copied a vendor's SLIC table into a BIOS and got retold for years.",
-  "womm": [
-   "SLIC"
-  ]
+  "womm": []
  },
  "apple-macintosh-model": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Macintosh SE/30",
-   "Macintosh Color Classic",
-   "Macintosh 512Ke"
-  ],
-  "status": "draft",
-  "why": "The SE/30 is the cult classic that enthusiasts still revere decades later, with a fanbase and retold lore that the other two candidates don't match.",
-  "womm": [
    "Macintosh SE/30"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Macintosh SE/30",
+    "sceptic": "The SE/30 is the classic enthusiast's favourite, a deliberate show-off answer that casual players (who say iMac or MacBook) rarely type, and it is not so obscure or important that it fails either test.",
+    "why": "Vintage-Mac enthusiasts name it as the best compact Mac, with its 68030, 32-bit clean ROM and PDS slot. Casual players say iMac or MacBook, so typing SE/30 signals real knowledge of the field."
+   }
   ]
  },
  "approximate-nearest-neighbor-index": {
   "applied": true,
-  "before": [
-   "LSH",
-   "product quantization",
-   "KD-tree"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Annoy",
+    "sceptic": "Annoy is a real ANN library whose backronym pun name (\"Approximate Nearest Neighbors Oh Yeah\") is a known in-joke, and casual players reach for HNSW, FAISS or LSH first, so typing it is a deliberate wink that signals field knowledge.",
+    "why": "The pun name (\"Approximate Nearest Neighbors Oh Yeah\", Spotify's library) is the in-joke a show-off types to signal they know the field; casual players would name HNSW or LSH, not this."
+   }
+  ]
  },
  "architectural-pattern": {
   "applied": true,
-  "before": [
-   "Blackboard",
-   "Hexagonal architecture"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Strangler fig pattern",
+    "sceptic": "It's a practitioner's word from legacy-migration war stories that a show-off types on purpose to signal field experience, while casual players would name MVC, microservices or layered architecture.",
+    "why": "Architects who have lived through legacy rewrites reach for it. The name shows you know the incremental-migration war story and not just textbook diagrams, while casual players rarely think of it."
+   }
+  ]
  },
  "arm-core": {
   "applied": true,
   "before": [
-   "ARM1176JZF-S",
-   "StrongARM",
-   "XScale"
-  ],
-  "status": "draft",
-  "why": "StrongARM is the cult-favourite core, a DEC design that powered Apple's Newton and early PDAs, and its name is a quirky pun people like to retell.",
-  "womm": [
    "StrongARM"
-  ]
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "StrongARM",
+    "sceptic": "It is a real, fairly well-known core family (Intel's SA-110 line), so a casual player who knows ARM history types it without trying to be clever, and it is neither a joke nor an insider's word, just a mid-depth historical answer.",
+    "why": "Players who know the DEC/Acorn/Intel history type it to show they remember the Newton and RiscPC era, before Cortex naming. Casual players go for Cortex-A or M names, and it is not the obvious answer."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
+ },
+ "assistive-technology": {
+  "applied": true,
+  "before": [
+   "Emacspeak"
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Emacspeak",
+    "sceptic": "It is an obscure, niche tool rather than a famous in-joke or a widely recognised practitioner word, so it reads as mid-depth knowledge that few show-offs would type on purpose.",
+    "why": "Emacs-and-Unix veterans name T.V. Raman's audio desktop to show they know accessibility from the hacker side, not just JAWS or VoiceOver. Casual players have never heard of it."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "benchmarking-tool": {
   "applied": true,
   "before": [
-   "Dhrystone",
-   "hyperfine",
    "poop"
   ],
-  "by": "claude-manual",
+  "dropped": [
+   {
+    "kind": "joke",
+    "name": "poop",
+    "sceptic": "It is a real but niche tool (Andrew Kelley's Zig-world benchmarker), not an in-joke the crowd widely brings up like TempleOS or bogosort, and the proposer's own claim that casual players would never think of it describes obscurity rather than a show-off move.",
+    "why": "The benchmarking tool is really named 'poop' (Performance Optimizer Observation Platform). Players type it on purpose for the laugh and to show they know the in-joke name, and casual players would never think of it."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "poop (Andrew Kelley's benchmark runner): the name is the joke a show-off types",
-  "womm": [
-   "poop"
-  ]
+  "womm": []
  },
- "bluetooth-profile": {
+ "black-computing-pioneer": {
   "applied": true,
   "before": [
-   "GMAP",
-   "MCP",
-   "MICP"
+   "Gladys West"
   ],
-  "by": "claude-manual",
+  "dropped": [],
+  "none": "People categories get none: naming a Black pioneer shows knowledge rather than a clever move, and Gladys West (GPS geodesy) is a respected but sincere answer, not a joke or insider pick.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
+ },
+ "block-cipher": {
+  "applied": false,
+  "before": [
+   "Twofish"
+  ],
+  "dropped": [],
+  "none": "Nothing passes both tests: the common answers (AES, DES, Blowfish, Twofish) are textbook picks, and the quirky ones (BassOmatic, Hasty Pudding, MacGuffin) are too obscure for show-offs to type reliably, so Twofish is just a remembered sequel to Blowfish.",
+  "status": "approved",
+  "womm": []
+ },
+ "bluetooth-profile": {
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Bluetooth profiles have no famous in-joke or practitioner shibboleth: the common answers (A2DP, HFP, HID) are just well known, and the odd ones (HCRP, DUN, FAX, GMAP) are merely obscure rather than a deliberate show-off move.",
+  "status": "draft",
   "womm": []
  },
  "bootloader": {
   "applied": true,
   "before": [
-   "Petitboot",
-   "barebox",
    "Clover"
   ],
+  "dropped": [],
+  "none": "Bootloader names are either famous (GRUB, LILO, U-Boot) or niche tools (Clover, Gujin, LOADLIN) that few players type to seem clever, and none is a known in-joke or an insider word that shows up as a show-off move.",
   "status": "draft",
-  "why": "Clover is the famous Hackintosh bootloader that enthusiasts swap in to run macOS on PC hardware, a well-known oddity and in-joke in the tinkering community.",
-  "womm": [
-   "Clover"
-  ]
+  "womm": []
  },
  "bug": {
   "applied": false,
@@ -107,142 +172,181 @@
    "bit flip",
    "Y2K"
   ],
+  "dropped": [],
+  "none": "",
   "status": "approved",
-  "why": "Coined as a pun on the Heisenberg uncertainty principle, it is the famous bug that vanishes when observed, and it is on the owner's pick list.",
   "womm": [
-   "heisenbug"
+   {
+    "kind": "insider",
+    "name": "heisenbug",
+    "sceptic": "Heisenbug is the canonical insider word for a bug that vanishes when observed, a deliberate show-off answer in a bug-types category that casual players (who say segfault or memory leak) rarely type.",
+    "why": "Practitioners name this bug that vanishes when you try to observe or debug it, and it signals real field experience. Casual players name segfaults or memory leaks instead."
+   }
   ]
  },
  "bug-tracker": {
-  "applied": true,
-  "before": [
-   "Debbugs",
-   "Flyspray",
-   "Roundup"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Bug trackers have no famous in-joke entry, and the insider names (Debbugs, GNATS, ditz, Bugs Everywhere) are obscure mid-depth answers that few players would type on purpose to look clever, while the well-known ones (Jira, Bugzilla, Trac) are merely obvious.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "build-tool": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Waf",
    "redo"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Daniel J. Bernstein's proposed build system is a cult-famous oddity, notable for its minimal design and long-unfinished status, which makes it the show-off answer over Waf.",
   "womm": [
-   "redo"
+   {
+    "kind": "insider",
+    "name": "redo",
+    "sceptic": "Bernstein's redo is the classic build-system connoisseur's answer, known mainly as the clever alternative to make, and casual players naming a build tool would reach for make, Maven or Gradle instead.",
+    "why": "Bernstein's design, implemented by apenwarr, is the hipster answer to 'make'. Typing it signals you know build-system theory beyond the usual tools, and casual players never reach for it."
+   }
   ]
  },
  "bus-standard": {
   "applied": true,
   "before": [
-   "Greybus",
-   "NuBus",
-   "VMEbus"
-  ],
-  "status": "draft",
-  "why": "NuBus is the Macintosh-era bus that retro-computing enthusiasts love to name-drop, a cult-classic piece of Apple lore.",
-  "womm": [
    "NuBus"
-  ]
- },
- "cache-replacement-policy": {
-  "applied": true,
-  "before": [
-   "ARC",
-   "W-TinyLFU",
-   "LIRS"
   ],
-  "by": "claude-manual",
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "NuBus",
+    "sceptic": "NuBus is a real, obscure-ish expansion bus that Mac-knowledgeable players type simply because they remember it (and it was never an Amiga bus; Amiga used Zorro), so it reads as mid-depth knowledge rather than a deliberate show-off move like a joke or true insider pick.",
+    "why": "Retro-Mac and Amiga-era hobbyists type it to show they know expansion buses beyond PCI and USB. It is the classic deep-cut answer, and casual players rarely think of it."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
- "ci-service": {
+ "cache-replacement-policy": {
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "ARC",
+    "sceptic": "ARC is a textbook-level policy that anyone who has studied caching beyond LRU/FIFO (LFU, MRU, Clock, 2Q) could type, so it reads as mid-depth knowledge rather than a deliberate show-off move, and Bélády's/MRU/random are likelier clever picks.",
+    "why": "After LRU and FIFO, the show-off's next word is ARC. It's the ZFS adaptive cache that practitioners know from production, and casual players don't think of it."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
+ },
+ "chatbot": {
   "applied": true,
   "before": [
-   "CruiseControl",
-   "Wercker"
+   "Racter"
   ],
-  "by": "claude-manual",
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Tay",
+    "sceptic": "Tay's fame is its infamous meltdown, so naming it is a knowing in-joke that casual players (Siri, Alexa, ChatGPT) rarely type, while it is still widely recognised rather than obscure.",
+    "why": "Microsoft's 2016 Twitter bot that turned racist within hours is the in-joke people reach for to be clever. Casual players name Siri or ChatGPT. Racter is too obscure to be a show-off move."
+   }
+  ]
+ },
+ "ci-service": {
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "CI services are product names that players type because they have used them, and no joke or practitioner-flex answer reliably stands out; the obscure ones like Tinderbox, Hydra and Buildbot are merely mid-depth knowledge, not a show-off move.",
+  "status": "draft",
+  "womm": []
+ },
+ "clustering-algorithm": {
+  "applied": false,
+  "before": [
+   "Mean Shift"
+  ],
+  "dropped": [],
+  "none": "Mean Shift is a textbook mid-depth algorithm rather than a show-off signal, and the remaining names are either obscure (Chinese whispering, neural gas) or plain textbook staples (k-means, DBSCAN), so none is a recognised in-joke or insider pick.",
+  "status": "approved",
   "womm": []
  },
  "code-formatter": {
-  "applied": true,
-  "before": [
-   "perltidy",
-   "stylish-haskell",
-   "zprint"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "The famous formatters (Prettier, Black, gofmt, clang-format) are the obvious answers that any developer gives, and the rest are either obscure niche tools or mid-depth picks, so none works as a deliberate show-off move with an in-joke or insider flavour.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "code-smell": {
   "applied": true,
   "before": [
-   "Yo-yo Problem",
-   "Poltergeist",
-   "Boat Anchor"
-  ],
-  "status": "draft",
-  "why": "Borrowed from Feynman's cargo cult science story, it is a famous in-joke that programmers use to signal insider knowledge.",
-  "womm": [
    "Cargo Cult Programming"
-  ]
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Cargo Cult Programming",
+    "sceptic": "It is a widely known anti-pattern about programmer behaviour rather than a classic code smell, so a casual player who knows the topic could type it without trying to be clever, and it isn't a famous in-joke like heisenbug.",
+    "why": "Practitioners cite it to show they know the field's folklore, since it comes from Feynman's cargo cult science. Casual players default to Spaghetti Code or Long Method, so typing this one is a deliberate flex."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "collision-detection-algorithm": {
-  "applied": true,
-  "before": [
-   "spatial hash",
-   "octree",
-   "conservative advancement"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Casual players type quadtree, AABB or separating axis, while the deeper names (GJK, V-Clip, RAPID, XenoCollide) are textbook or mid-depth, not in-jokes or practitioner shibboleths, so nothing passes both tests.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "color-space": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "CIELUV",
    "Oklab"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Oklab is the modern perceptual space that show-off developers cite after Björn Ottosson's 2020 blog post, and it now powers CSS color(), so it's the one that sounds sharp to name.",
   "womm": [
-   "Oklab"
+   {
+    "kind": "insider",
+    "name": "Oklab",
+    "sceptic": "Typing Oklab is a deliberate practitioner's signal (perceptual uniformity, CSS Color 4) that casual players never reach for, and it is a niche insider word rather than a famous or textbook space.",
+    "why": "Casual players type RGB, HSL or CMYK. Devs and designers who know about perceptual uniformity, gradient banding and CSS Color 4 type Oklab to show they've moved past HSL. It's a well-known practitioner's pick, but not one the general public knows."
+   }
   ]
  },
  "column-encoding-scheme": {
-  "applied": true,
-  "before": [
-   "FSST",
-   "Gorilla"
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Gorilla",
+    "sceptic": "Gorilla is a niche time-series float compression scheme rather than a column encoding famed as an in-joke or insider shibboleth, so it reads as obscure mid-depth knowledge, and the category's insider-flavoured pick would more plausibly be something like Parquet-adjacent names or bit-packing, not one a show-off reliably types.",
+    "why": "Players who know time-series databases from the inside type Facebook's Gorilla XOR/delta-of-delta float scheme because it is a practitioner's name. Casual players stop at run-length, dictionary or delta."
+   }
   ],
-  "by": "claude-manual",
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "combinatorial-optimization-heuristic": {
-  "applied": true,
-  "before": [
-   "variable neighborhood search",
-   "late acceptance hill climbing",
-   "Lin-Kernighan heuristic"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "The famous heuristics (simulated annealing, tabu search, genetic algorithm) are the obvious picks, and quirky names like great deluge or squeaky wheel optimization are too obscure for show-offs to type reliably, so nothing is both an on-purpose flex and common among clever players.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "compiler": {
@@ -253,11 +357,27 @@
    "CHICKEN",
    "FASM"
   ],
+  "dropped": [],
+  "none": "",
   "status": "approved",
-  "why": "Its name is a famous in-joke, a chicken-and-egg pun on self-hosting Scheme compilers, with its package system called eggs.",
   "womm": [
-   "CHICKEN"
+   {
+    "kind": "joke",
+    "name": "Stalin",
+    "sceptic": "Stalin is the Scheme compiler famous for its brutal whole-program optimization and its pun of a name (it 'brutally optimizes'), so typing it is a deliberate in-joke that casual players never reach for, passing both intent and show-off tests.",
+    "why": "A brutally optimizing Scheme compiler whose name is the in-joke. Players type it to show they know the whole-program-optimization lore and enjoy the name, and casual players never think of it."
+   }
   ]
+ },
+ "compiler-optimization": {
+  "applied": false,
+  "before": [
+   "peephole optimization"
+  ],
+  "dropped": [],
+  "none": "Every candidate is either a textbook staple that casual players also name (peephole optimization, loop unrolling, constant folding, inlining) or too obscure to count as a clever move (superoptimization, rematerialization), so nothing passes both tests.",
+  "status": "approved",
+  "womm": []
  },
  "complexity-class": {
   "applied": false,
@@ -266,135 +386,213 @@
    "BQP",
    "MIP*"
   ],
+  "dropped": [],
+  "none": "",
   "status": "approved",
-  "why": "MIP* = RE, the 2020 result that stunned theorists, is a famous oddity that people love to retell at parties.",
   "womm": [
-   "MIP*"
+   {
+    "kind": "insider",
+    "name": "MIP*",
+    "sceptic": "Typing MIP* is a deliberate name-drop of the MIP*=RE result that only people following quantum complexity know, so it signals insider knowledge, and casual players who know P and NP would not type it unprompted.",
+    "why": "Typing MIP* signals you know the MIP*=RE result (2020), a headline result in quantum complexity that casual players have never heard of. It's the name-drop of someone who follows the field, and it isn't a textbook default like P or NP."
+   }
   ]
  },
  "computational-geometry-algorithm": {
   "applied": true,
   "before": [
-   "Chan's algorithm",
-   "Visvalingam–Whyatt algorithm",
    "Rotating calipers"
   ],
+  "dropped": [],
+  "none": "Every answer here is either a textbook staple (Graham scan, Bentley–Ottmann, Fortune's) or specialist depth (Rotating calipers, Chan's), and none is an in-joke or a practitioner's tell, so nothing passes both tests.",
   "status": "draft",
-  "why": "It's a famous, vividly named trick that show-offs cite to sound smart, and it's the most recognisable of the three computational geometry picks.",
-  "womm": [
-   "Rotating calipers"
-  ]
+  "womm": []
  },
  "computational-model": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Turmite",
-   "Langton's ant",
-   "Wireworld"
-  ],
-  "status": "draft",
-  "why": "Its two-rule black-and-white walker unexpectedly builds an endless diagonal highway, a famous emergent-behaviour oddity people love to show off.",
-  "womm": [
    "Langton's ant"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Langton's ant",
+    "sceptic": "Typing this famous cellular-automaton oddity is a deliberate show-off move that signals you know the quirky corners of computation, while casual players name Turing machine or Game of Life instead.",
+    "why": "Show-offs type it as the well-loved oddity: a two-rule ant that moves chaotically for about 10,000 steps and then builds a 'highway', and it is Turing-complete. It is better known as a curiosity than as a textbook model, so casual players rarely name it, while Game of Life and Turing machine are the obvious answers."
+   }
+  ]
+ },
+ "computer-port": {
+  "applied": true,
+  "before": [],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "DE-9",
+    "sceptic": "The pedantic 'it's really DE-9, not DB-9' correction is a classic insider move that casual players never type, and it is known mainly as the show-off's name rather than as an obscure or obvious answer.",
+    "why": "Show-offs type the pedant's 'well, actually' name for what everyone calls DB-9, a correction only people who know the D-sub shell-size lettering would make; casual players type USB or HDMI."
+   }
   ]
  },
  "computing-benchmark": {
   "applied": true,
   "before": [
-   "Dhrystone",
-   "Whetstone",
-   "Livermore loops"
-  ],
-  "status": "draft",
-  "why": "Its name is a pun on Whetstone, and it is the famously mocked synthetic CPU benchmark that programmers love to joke about.",
-  "womm": [
    "Dhrystone"
-  ]
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Dhrystone",
+    "sceptic": "Dhrystone and Whetstone are textbook-standard classic benchmarks that anyone who knows benchmark history names, so it reads as mid-depth recall rather than a deliberate show-off or in-joke move (a stronger insider pick would be something like LINPACK-adjacent lore or 'Doom on everything', but this one is just vintage-known).",
+    "why": "Casual players name Geekbench or 3DMark. Typing Dhrystone shows you know the vintage integer benchmark and its pun on Whetstone, and the field's habit of quoting DMIPS."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "concurrency-control-protocol": {
-  "applied": true,
-  "before": [
-   "Thomas write rule",
-   "Silo",
-   "Calvin"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every answer is either a textbook staple (two-phase locking, MVCC, snapshot isolation, timestamp ordering) or an obscure research system (Silo, Calvin, TicToc), and no joke or practitioner shibboleth is typed on purpose to look clever.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "conflict-free-replicated-data-type": {
-  "applied": true,
-  "before": [
-   "Logoot",
-   "Treedoc",
-   "Causal Tree"
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "ORSWOT",
+    "sceptic": "It is a real Riak-specific term that shows production knowledge, but it is obscure rather than a known show-off move, and the typical clever player would type OR-Set, LWW-Register or PN-Counter instead.",
+    "why": "Riak practitioners say this tongue-twister acronym (Observed-Remove Set Without Tombstones) instead of the textbook OR-Set. Typing it shows you know CRDTs from production use, and casual players default to G-Counter."
+   }
   ],
-  "by": "claude-manual",
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "consensus-protocol": {
-  "applied": true,
-  "before": [
-   "Flexible Paxos",
-   "CASPaxos",
-   "Disk Paxos"
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Viewstamped Replication",
+    "sceptic": "It is a real but mid-depth textbook protocol that only people who have studied distributed systems type, so it reads as obscure knowledge rather than a deliberate show-off move, and the usual insider flex for this category is Paxos or Raft.",
+    "why": "Show-offs type it to signal they know it predates Paxos (Oki and Liskov, 1988) and that Raft is closer to it than most people realize. Casual players don't know it."
+   }
   ],
-  "by": "claude-manual",
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
+ },
+ "cpu-side-channel-attack": {
+  "applied": false,
+  "before": [
+   "L1 Terminal Fault"
+  ],
+  "dropped": [
+   {
+    "kind": "joke",
+    "name": "Acoustic cryptanalysis",
+    "sceptic": "It is a real, fairly obscure attack class (and a physical side channel, not really a CPU one), so it reads as obscure knowledge rather than the in-joke a show-off reliably types, and the proposer's own rationale concedes casual players go for Spectre or Meltdown.",
+    "why": "The in-joke oddity of side channels: recovering RSA keys from the coil whine of a CPU. Show-offs type it to signal they know the field's weirdest, funniest attacks, while casual players go for Spectre or Meltdown."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "approved",
   "womm": []
  },
  "cpu-socket": {
-  "applied": true,
-  "before": [
-   "Super Socket 7",
-   "Socket 370",
-   "Socket A"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "CPU sockets are numbered hardware standards, so typing one signals recall rather than a joke or an insider's word, and the oddities (Socket 423, Super Socket 7) are mid-depth obscure while the familiar ones (AM4, LGA 1151) are too obvious.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "cryptographic-attack": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Kasiski examination",
-   "black-bag cryptanalysis",
    "rubber-hose cryptanalysis"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Torturing the key holder for the secret is the famous in-joke about cryptography, retold through XKCD's 'Security' and countless talks.",
   "womm": [
-   "rubber-hose cryptanalysis"
+   {
+    "kind": "joke",
+    "name": "rubber-hose cryptanalysis",
+    "sceptic": "It is the field's canonical in-joke (the xkcd wrench), typed deliberately to be witty, while casual players name brute force or man-in-the-middle.",
+    "why": "The famous in-joke of the field: 'just beat the key out of them' (cf. xkcd $5 wrench). Players type it deliberately to be witty about cryptanalysis, while casual players name brute force or man-in-the-middle."
+   }
   ]
  },
  "cryptographic-hardness-assumption": {
-  "applied": true,
-  "before": [
-   "Ring-LWE",
-   "Strong RSA",
-   "quadratic residuosity problem"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every answer is either a textbook staple (discrete log, RSA, LWE, factoring) or a specialist term (phi-hiding, Knowledge of Exponent, XDH), and no in-joke or well-known practitioner shibboleth sits between them.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
+ },
+ "cryptographic-hash-function": {
+  "applied": false,
+  "before": [
+   "Whirlpool"
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "BLAKE3",
+    "sceptic": "It is a well-known modern hash that practitioners and casual players who know the topic alike name as the current fast alternative, so it reads as a genuine answer rather than an in-joke or insider signal, and it fails the show-off-only test.",
+    "why": "Show-offs type it to signal they know modern, fast, parallelizable hashing, beyond the textbook MD5 and SHA-256. Casual players rarely know it. Whirlpool is mostly a textbook or VeraCrypt footnote, so it doesn't earn the slot."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "approved",
   "womm": []
  },
  "css-framework": {
   "applied": true,
-  "before": [
-   "Blueprint CSS",
-   "Basscss",
-   "Halfmoon"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "nes.css",
+    "sceptic": "Naming the 8-bit NES-styled framework is a well-known playful in-joke that casual players, who say Bootstrap or Tailwind, would not type without trying to be clever.",
+    "why": "The 8-bit NES-styled CSS framework is the in-joke pick from people who want to show they know the playful, retro corner of CSS. Casual players name Bootstrap or Tailwind."
+   }
+  ]
+ },
+ "data-structure": {
+  "applied": false,
+  "before": [
+   "bloom filter"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "bloom filter",
+    "sceptic": "Bloom filter is the classic clever-sounding answer to 'name a data structure': a deliberate insider flex that casual players (who say array or stack) rarely type, yet it's not obscure to those trying to impress.",
+    "why": "The textbook show-off answer to 'name a data structure'. Casual players say array or stack, while someone signaling depth reaches for the probabilistic 'maybe in set' structure that has false positives but no false negatives."
+   }
+  ]
  },
  "database": {
   "applied": false,
@@ -404,108 +602,154 @@
    "Firebird",
    "Microsoft Excel"
   ],
+  "dropped": [],
+  "none": "",
   "status": "approved",
-  "why": "Its name is a famous oddity: it is named for the insect that survives nuclear fallout, and that joke is the story people retell.",
   "womm": [
-   "CockroachDB"
+   {
+    "kind": "joke",
+    "name": "Microsoft Excel",
+    "sceptic": "Typing a spreadsheet for 'name a database' is the well-known office in-joke, entered deliberately for the laugh rather than because anyone thinks it is a database.",
+    "why": "Answering a spreadsheet to 'name a database' is the classic in-joke about offices running their whole business on Excel, so players type it on purpose for the laugh."
+   }
   ]
  },
  "debugger": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "dbx",
-   "SoftICE",
-   "Venkman"
-  ],
-  "status": "draft",
-  "why": "SoftICE is the cult Windows kernel debugger of the 1990s cracking scene, a famous piece of computing lore that show-offs and old-timers still retell.",
-  "womm": [
    "SoftICE"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "SoftICE",
+    "sceptic": "Naming the legendary 90s kernel-mode debugger of crackers and driver writers is a classic insider flex that casual players rarely type, and it is famous for that cracker-scene mystique rather than being the obvious or best-known debugger.",
+    "why": "The 90s kernel-level debugger of crackers and driver writers. Naming it signals reverse-engineering experience, and casual players reach for gdb or Visual Studio instead."
+   }
   ]
  },
  "dec-computer": {
   "applied": true,
   "before": [
-   "PDP-1",
-   "PDP-7",
-   "PDP-10"
-  ],
-  "status": "draft",
-  "why": "The PDP-1 ran Spacewar!, the first widely played video game, and its MIT hacker culture is a story people retell to sound knowledgeable.",
-  "womm": [
    "PDP-1"
-  ]
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "PDP-1",
+    "sceptic": "Anyone who knows DEC history casually names PDP-1 (or PDP-8) alongside PDP-11 and VAX, so it reads as a well-known early model rather than a deliberate show-off move, and it is not an in-joke or practitioner's word.",
+    "why": "Casual players say PDP-11 or VAX. A show-off reaches for the PDP-1, the Spacewar! machine and the seed of MIT hacker culture, to show they know DEC's history rather than just its famous models."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "defunct-computer-company": {
   "applied": true,
-  "before": [
-   "Cyrix",
-   "Acorn Computers",
-   "Inmos"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Symbolics",
+    "sceptic": "Symbolics is a defunct Lisp-machine maker that casual players wouldn't think of for this category (they say Commodore, Atari, or DEC), while Lisp hackers type it on purpose to signal inside knowledge of computing history, and it is famous mainly as an insider name (first .com domain), not as an important or well-known company.",
+    "why": "Lisp-machine maker, a hacker-lore name (first .com domain, MIT AI Lab splits). Lisp fans and old-hand programmers type it to signal they know the field's history from the inside, while casual players say Commodore or Atari."
+   }
+  ]
  },
  "dependency-injection-framework": {
-  "applied": true,
-  "before": [
-   "Ninject",
-   "Pimple",
-   "Google Wire"
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Guice",
+    "sceptic": "Guice is a well-known, mainstream Java DI framework that any Java developer would type naturally as the second answer after Spring, so it reads as a legitimate answer rather than a deliberate show-off move.",
+    "why": "Casual players say Spring; Java practitioners type Google's Guice (pronounced \"juice\") to show they know the lighter-weight, annotation-driven alternative that inspired Dagger."
+   }
   ],
-  "by": "claude-manual",
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "design-pattern": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Monostate",
-   "Multiton",
    "Curiously Recurring Template Pattern"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Its name is a famous C++ in-joke, and its self-referencing template trick is the oddity people bring up to sound clever.",
   "womm": [
-   "Curiously Recurring Template Pattern"
+   {
+    "kind": "insider",
+    "name": "Curiously Recurring Template Pattern",
+    "sceptic": "CRTP is a practitioner's in-joke name that C++ show-offs type deliberately to signal template fluency, and it's neither a textbook GoF pattern nor something casual players would type unprompted.",
+    "why": "C++ practitioners drop CRTP by name (or acronym) to show template metaprogramming fluency; the pun-like name is a known in-joke and it's not a textbook GoF pattern, yet casual players rarely type it."
+   }
   ]
  },
  "design-principle": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Conway's law",
-   "Progressive enhancement",
-   "Information hiding"
-  ],
-  "status": "draft",
-  "why": "Richard Gabriel's contrarian essay, with its New Jersey versus MIT framing, is the kind of cult-classic argument people quote to sound clever.",
-  "womm": [
    "Worse is better"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Worse is better",
+    "sceptic": "Typing it is a deliberate insider signal (Gabriel's Lisp-vs-Unix essay), the kind of answer show-offs bring up and casual players who just recall KISS, DRY or SOLID never would.",
+    "why": "Richard Gabriel's essay is a Lisp-vs-Unix in-joke that practitioners cite to show they know design philosophy beyond the textbook acronyms. Casual players rarely name it, and it is not the obvious answer like KISS or SOLID."
+   }
   ]
  },
  "disassembler": {
   "applied": true,
-  "before": [
-   "Binary Ninja",
-   "radare2"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "radare2",
+    "sceptic": "Casual players name IDA or Ghidra, while typing radare2 or r2 is a deliberate practitioner's nod to terminal-only reverse engineering and its infamously cryptic commands, so it passes as an insider pick without being merely obscure.",
+    "why": "Reverse engineers type it (or 'r2') to show they work in a terminal and skip the GUI tools like IDA and Ghidra. Its cryptic command-line interface is a running in-joke, and casual players have never heard of it."
+   }
+  ]
+ },
+ "display-technology": {
+  "applied": false,
+  "before": [
+   "Nixie tube"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Nixie tube",
+    "sceptic": "Casual players say LCD, OLED or CRT, while typing Nixie tube is a deliberate hobbyist flex that signals insider maker knowledge, and it is known mainly as a nerdy retro favorite rather than an important or obvious display.",
+    "why": "Hobbyists and hardware tinkerers type it to show they know display tech beyond LCD and OLED. Nixie clocks are a maker favorite, and casual players rarely think of cold-cathode glowing-digit tubes."
+   }
+  ]
  },
  "distributed-hash-table": {
-  "applied": true,
-  "before": [
-   "Koorde",
-   "Rendezvous hashing"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "No DHT answer is both a deliberate clever move and common among show-offs: Kademlia and Chord are the obvious picks, and Koorde, Rendezvous hashing and the rest are mid-depth or obscure rather than in-jokes or well-known insider words.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "dns-record-type": {
@@ -515,158 +759,234 @@
    "HINFO",
    "NAPTR"
   ],
+  "dropped": [],
+  "none": "",
   "status": "approved",
-  "why": "LOC, the record that stores a server's physical latitude and longitude in DNS, is the famous DNS oddity people show off and retell, while HINFO and NAPTR are obscure but not iconic.",
   "womm": [
-   "LOC"
+   {
+    "kind": "joke",
+    "name": "LOC",
+    "sceptic": "LOC (RFC 1876) is the canonical DNS in-joke/oddity that show-offs cite precisely to seem clever, while casual players type A, MX or TXT, so it passes both intent and rarity tests.",
+    "why": "The famous oddity: a DNS record that stores your latitude, longitude and altitude. Show-offs bring it up as the fun, little-used record, while casual players type A, MX or TXT."
+   }
   ]
  },
  "documentation-generator": {
-  "applied": true,
-  "before": [
-   "Haddock",
-   "Natural Docs",
-   "ROBODoc"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Doxygen and Javadoc are the obvious answers, and the rest are either language-standard tools (Haddock, rustdoc) or merely obscure (ROBODoc, Natural Docs, Noweb). None is a famous in-joke or a practitioner's shibboleth that a show-off types on purpose.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "domain-specific-language": {
-  "applied": true,
-  "before": [
-   "Esterel",
-   "Starlark",
-   "Dhall"
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "AWK",
+    "sceptic": "AWK is a well-known Unix text-processing tool that practitioners and many casual players would name for 'domain-specific language' without trying to be clever, and it is a plain on-topic answer rather than a joke or an in-joke insider word.",
+    "why": "Unix practitioners name it to show they think in pipelines rather than textbook DSLs. Casual players reach for SQL, HTML, CSS or regex instead."
+   }
   ],
-  "by": "claude-manual",
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "dynamic-programming-problem": {
   "applied": true,
-  "before": [
-   "Needleman–Wunsch",
-   "Smith–Waterman",
-   "Viterbi algorithm"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "egg dropping problem",
+    "sceptic": "It is the classic quirky interview-puzzle DP that show-offs cite to look clever instead of the obvious knapsack, LCS or Fibonacci, so it passes both the intent and the show-off tests.",
+    "why": "The quirky interview-puzzle DP that show-offs bring up instead of knapsack or LCS. It is a crowd in-joke, but casual players rarely think of it."
+   }
+  ]
  },
  "elf-section": {
   "applied": true,
-  "before": [
-   ".rodata",
-   ".debug_info",
-   ".BTF"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": ".note.GNU-stack",
+    "sceptic": "Casual players type .text, .data or .bss, while this empty marker section, familiar from executable-stack linker warnings, is the one a practitioner names deliberately to show insider knowledge.",
+    "why": "Only people who have fought linker warnings about executable stacks, or hardened binaries, know this empty marker section. Typing it is a deliberate show of practitioner knowledge, and casual players never reach it."
+   }
+  ]
  },
  "elliptic-curve": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Grumpkin",
-   "FourQ",
-   "Stark curve"
-  ],
-  "status": "draft",
-  "why": "Its whimsical name and its role as BN254's cycle partner make it the curve people reach for to sound clever in the zk-SNARK crowd.",
-  "womm": [
    "Grumpkin"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Grumpkin",
+    "sceptic": "A pun-named curve (the BN254 'pumpkin' cycle partner) that ZK insiders type deliberately to show they know the in-joke, while casual players would name secp256k1 or Curve25519 instead.",
+    "why": "A pun name (BN254 is the 'pumpkin' curve, so its cycle partner is Grumpkin) that ZK practitioners type on purpose to show they know the in-joke. Casual players have never heard of it."
+   }
+  ]
+ },
+ "emulator": {
+  "applied": false,
+  "before": [
+   "UltraHLE"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "UltraHLE",
+    "sceptic": "UltraHLE is the in-the-know retro-scene pick, famous for its 1999 high-level-emulation shock and the legal fallout, so typing it signals insider history, and casual players reach for Dolphin, MAME or RetroArch instead.",
+    "why": "Retro-scene veterans name it to show they remember the 1999 N64 emulator that ran commercial games on ordinary PCs using high-level emulation, and the controversy around it. Casual players type Dolphin or MAME."
+   }
   ]
  },
  "error-code": {
-  "applied": true,
-  "before": [
-   "Damm algorithm",
-   "Fountain code",
-   "Verhoeff algorithm"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every answer is either a textbook staple (Hamming, CRC, Reed-Solomon, Luhn, parity) or a mid-depth specialist code (Turbo, Fountain, Damm, Verhoeff), and none is a known in-joke or a practitioner shibboleth that show-offs reach for.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "exploit-mitigation": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "SafeStack",
-   "retpoline",
-   "Clang CFI"
-  ],
-  "status": "draft",
-  "why": "Its whimsical portmanteau name ('return' plus 'trampoline') and its fame as a Spectre-era hack make it the mitigation people repeat to sound clever.",
-  "womm": [
    "retpoline"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "retpoline",
+    "sceptic": "Retpoline is a pun-named practitioner's word (return trampoline) famous for its wit and insider Spectre-era origin, and typing it deliberately signals field knowledge, while casual players name ASLR, DEP or stack canaries.",
+    "why": "The pun name (return trampoline) is a practitioner's word from the Spectre-era Google/kernel crowd, so people type it to show they know the field from the inside. Casual players name ASLR or DEP instead."
+   }
   ]
  },
  "fft-algorithm": {
-  "applied": true,
-  "before": [
-   "Good-Thomas algorithm",
-   "Goertzel algorithm",
-   "Winograd FFT"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "FFT names are textbook or specialist terms (Cooley-Tukey, Bluestein, Rader, Goertzel, Winograd) that people type because they know them, and there is no in-joke or insider shibboleth that casual players leave out.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
+ },
+ "file-sharing": {
+  "applied": false,
+  "before": [
+   "Freenet"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Freenet",
+    "sceptic": "Freenet is the practitioner's deliberate pick to signal privacy-savvy, darknet knowledge over Napster/Kazaa/BitTorrent, and it is niche enough that casual players don't type it by accident yet known enough to be recognised.",
+    "why": "Players who want to look privacy-savvy name the anonymous, censorship-resistant darknet store over the mainstream clients. Casual players name Napster, Kazaa or BitTorrent, and it is still known enough to be recognised as a real answer."
+   }
+  ]
+ },
+ "filesystem": {
+  "applied": false,
+  "before": [
+   "ReiserFS"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "ReiserFS",
+    "sceptic": "ReiserFS is the filesystem players name for the in-joke about its creator's murder conviction, so it passes the joke-pick intent test, and casual players default to ext4 or NTFS rather than typing it.",
+    "why": "Typed for the in-joke about its creator's murder conviction (\"the filesystem that kills your files\"). Casual players name ext4 or NTFS, and show-offs reach for this one on purpose."
+   }
+  ]
  },
  "floating-point-format": {
   "applied": true,
   "before": [
-   "x87 extended",
-   "IBM HFP",
    "posit"
   ],
-  "by": "claude-manual",
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "posit",
+    "sceptic": "Posit is a legitimate, well-documented alternative format that someone who knows floats would name as a plain answer; it shows knowledge rather than being a joke or practitioner in-word, so it fails the show-off test, and bfloat16 or minifloat would be similar.",
+    "why": "Gustafson's IEEE 754 alternative, tapered precision. Players who follow numeric-format debates name it to show they know floats beyond binary32/64. Casual players rarely think of it."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "posit (Gustafson's unums successor): the format enthusiasts bring up to sound clever",
-  "womm": [
-   "posit"
-  ]
+  "womm": []
  },
  "frontend-ui-library": {
-  "applied": true,
-  "before": [
-   "Backbone.Marionette",
-   "Alpine.js",
-   "Atlaskit"
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "MooTools",
+    "sceptic": "MooTools is a real JavaScript library that many web developers know, and it is a mid-depth, dated answer rather than a deliberate in-joke, and the SmooshGate story is only a footnote, so a casual player who knows older front-end libraries could type it without trying to be clever.",
+    "why": "Veterans cite it as the library behind SmooshGate, where Array.prototype.flatten was renamed flat because MooTools extended native prototypes. Casual players don't know it, and it signals real web-history knowledge."
+   }
   ],
-  "by": "claude-manual",
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "fuzzer": {
   "applied": true,
-  "before": [
-   "Grimoire",
-   "Nautilus",
-   "NEUZZ"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Radamsa",
+    "sceptic": "Radamsa is the practitioner's deliberate insider answer to a fuzzer prompt, since casual players type AFL or libFuzzer, and it is distinctive enough in fuzzing circles to signal hands-on knowledge without being too obscure.",
+    "why": "Casual players name AFL or libFuzzer. Radamsa is the practitioner's grab-and-go mutational fuzzer, the one people cite when they've fuzzed real file parsers from the command line, so typing it signals hands-on field knowledge."
+   }
+  ]
  },
  "game-ai-technique": {
   "applied": true,
   "before": [
-   "alpha-beta pruning",
-   "Monte Carlo tree search"
-  ],
-  "status": "draft",
-  "why": "Oblivion's heavily hyped Radiant AI became a cult in-joke and a cautionary tale about overpromised game AI that developers still retell.",
-  "womm": [
    "Radiant AI"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "goal-oriented action planning",
+    "sceptic": "GOAP is the F.E.A.R. practitioner's word that players type to show they know game AI from the inside, while casual players default to A*, state machines or behaviour trees, so it passes both tests.",
+    "why": "Game-AI practitioners and F.E.A.R. fans type GOAP to show they know how NPCs plan actions from the inside. Casual players default to A*, finite state machines or behaviour trees."
+   }
   ]
  },
  "game-engine": {
@@ -676,60 +996,139 @@
    "Adventure Game Studio",
    "Twine"
   ],
+  "dropped": [],
+  "none": "",
   "status": "approved",
-  "why": "SCUMM powered classic LucasArts adventures like Monkey Island and Day of the Tentacle, a famous cult engine that players still retell.",
   "womm": [
-   "SCUMM"
+   {
+    "kind": "insider",
+    "name": "SCUMM",
+    "sceptic": "SCUMM is the canonical insider pick for 'game engine' (named in the spec itself): casual players type Unity or Unreal, while typing SCUMM signals deep knowledge of adventure-game history.",
+    "why": "Players who know LucasArts' adventure-game scripting engine (Monkey Island, Maniac Mansion) from the inside type it to show off. Casual players name Unity or Unreal."
+   }
+  ]
+ },
+ "garbage-collection-algorithm": {
+  "applied": false,
+  "before": [
+   "ZGC"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Epsilon GC",
+    "sceptic": "Typing the no-op collector is a deliberate insider in-joke (the best GC is no GC, a JDK 11 JEP 318 oddity) that casual players don't know and show-offs reach for, so it passes both tests.",
+    "why": "The no-op collector that allocates and never reclaims memory. Show-offs type it as the in-joke answer that the best garbage collector is no collector, and casual players don't know it exists."
+   }
   ]
  },
  "git-hosting-service": {
   "applied": true,
   "before": [
-   "Gitee",
    "Gitorious"
   ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Gitorious",
+    "sceptic": "It is a defunct, fairly obscure service that people remember rather than type to signal insider status, so it fails the show-off test, and SourceHut or Codeberg are the likelier clever picks.",
+    "why": "The defunct open-source GitHub rival that GitLab acquired in 2015. Naming it shows you remember the pre-GitLab, pre-Microsoft era of git hosting, and casual players rarely think of it."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "It's the cult-favourite git host that got absorbed into GitLab, a story git nerds like to retell, while Gitee is just a large mainstream platform.",
+  "womm": []
+ },
+ "git-subcommand": {
+  "applied": false,
+  "before": [
+   "rerere"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
   "womm": [
-   "Gitorious"
+   {
+    "kind": "insider",
+    "name": "rerere",
+    "sceptic": "Rerere is the canonical insider git pick, named in the spec itself as the example: casual players type commit or rebase, while show-offs deliberately type the stuttering 'reuse recorded resolution' command.",
+    "why": "The odd 'reuse recorded resolution' command with its stuttering name; practitioners type it to show they know git's obscure conflict-resolution internals, while casual players never think of it."
+   }
   ]
  },
  "gpu-microarchitecture": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "TeraScale",
-   "Larrabee",
-   "Kelvin"
-  ],
-  "status": "draft",
-  "why": "Intel's cancelled Larrabee GPU, meant to challenge NVIDIA and AMD, became a famous failure story that people retell, most notably as the origin of Xeon Phi.",
-  "womm": [
    "Larrabee"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Larrabee",
+    "sceptic": "Larrabee is the famous cancelled x86 GPU effort that casual players rarely name but graphics-history show-offs type deliberately as an insider nod, and it is known mainly for being a notorious failure rather than an important or popular architecture.",
+    "why": "Intel's cancelled x86-based GPU project is the graphics-nerd's famous failure. Show-offs type it to signal they know GPU history from the inside, while casual players go for Pascal, Turing or RDNA."
+   }
   ]
  },
- "graphics-api": {
-  "applied": true,
+ "gradient-based-optimizer": {
+  "applied": false,
   "before": [
-   "GDI",
-   "OpenVG",
+   "Lion"
+  ],
+  "dropped": [],
+  "none": "Adam and SGD are the obvious answers, and the rest are either textbook staples or papers that only specialists know, so no optimizer is a clever in-joke or a word that practitioners use to signal insider status (Lion is just a mid-depth paper name).",
+  "status": "approved",
+  "womm": []
+ },
+ "graph-algorithm": {
+  "applied": false,
+  "before": [
+   "Tarjan's strongly connected components algorithm"
+  ],
+  "dropped": [],
+  "none": "Every graph algorithm here is either a textbook staple or a niche specialist pick, and none is a famous in-joke or an insider shibboleth that show-offs reach for, so Tarjan's SCC fails both tests.",
+  "status": "approved",
+  "womm": []
+ },
+ "graphics-api": {
+  "applied": false,
+  "before": [
    "Glide"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "The proprietary 3dfx API that Quake and Unreal shipped with, and whose later Glide-to-OpenGL wrapper hacks are a cult-classic story retold by PC gamers.",
   "womm": [
-   "Glide"
+   {
+    "kind": "insider",
+    "name": "Glide",
+    "sceptic": "Naming 3dfx's Glide is the classic veteran's nod to the Voodoo era, a deliberate insider flex that casual players who know Vulkan, OpenGL or DirectX would not type.",
+    "why": "Retro-PC veterans name 3dfx's Voodoo-era API to show they remember the pre-Direct3D days. It's neither the obvious answer like Vulkan or OpenGL nor one casual players think of."
+   }
   ]
  },
  "hardware-description-language": {
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Verilog and VHDL are the obvious answers, and the rest (Chisel, Bluespec, Clash, MyHDL) are just remembered niche or mid-depth names with no famous in-joke or distinct insider-signal status.",
+  "status": "draft",
+  "womm": []
+ },
+ "hispanic-latino-computing-pioneer": {
   "applied": true,
   "before": [
-   "SystemC",
-   "MyHDL",
-   "Handel-C"
+   "Luis von Ahn"
   ],
-  "by": "claude-manual",
+  "dropped": [],
+  "none": "This is a people category, and naming a person (even Luis von Ahn, the obvious CAPTCHA/Duolingo answer) shows knowledge rather than a joke or insider move, so nothing passes.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "historical-cipher": {
@@ -739,140 +1138,251 @@
    "Atbash",
    "Rail fence cipher"
   ],
+  "dropped": [],
+  "none": "Every candidate is either an obvious textbook name (Caesar, Enigma, Vigenère, one-time pad) or a mid-depth or obscure one (ADFGVX, Atbash, rail fence), and none of them is a famous in-joke or a practitioner's insider word.",
   "status": "approved",
-  "why": "Atbash is the show-off favourite: a Hebrew reversal cipher whose biblical use in Jeremiah (Sheshach for Babel) is a famous oddity people love to retell.",
-  "womm": [
-   "Atbash"
-  ]
+  "womm": []
  },
  "home-computer-1980s": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Enterprise 64",
    "Jupiter Ace"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Its ROM ran Forth instead of BASIC, a famous oddity that show-offs love to bring up.",
   "womm": [
-   "Jupiter Ace"
+   {
+    "kind": "insider",
+    "name": "Jupiter Ace",
+    "sceptic": "Casual players name the C64, Spectrum or Apple II, while naming the Forth-based Jupiter Ace by ex-Sinclair engineers is a deliberate show-off move among retro fans, and it's famous mainly for being the odd one out.",
+    "why": "Retro-computing fans name it to show they know the odd home computer that shipped with Forth instead of BASIC, built by ex-Sinclair engineers. Casual players never think of it, but the in-crowd reaches for it as the deliberately clever pick."
+   }
+  ]
+ },
+ "http-status-code": {
+  "applied": false,
+  "before": [
+   "418 I'm a teapot"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "418 I'm a teapot",
+    "sceptic": "It is the textbook joke pick for HTTP status codes: casual players type 404 or 500, while 418 is typed deliberately to signal knowledge of the April Fools RFC 2324 in-joke.",
+    "why": "The canonical in-joke status code from the 1998 April Fools RFC 2324 (Hyper Text Coffee Pot Control Protocol); show-offs type it to signal they know the joke, while casual players reach for 404 or 500."
+   }
   ]
  },
  "hypervisor": {
   "applied": true,
-  "before": [
-   "bhyve",
-   "Xvisor"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "bhyve",
+    "sceptic": "Casual players name VMware, VirtualBox or Hyper-V, while typing bhyve (the FreeBSD hypervisor, pronounced 'beehive') is a deliberate practitioner signal of BSD fluency, so it passes as an insider pick and is not merely obscure.",
+    "why": "Casual players name VMware, VirtualBox or Hyper-V. A BSD hand types bhyve (pronounced 'beehive') to show they run FreeBSD, and people who know it recognise it as the in-group answer."
+   }
+  ]
  },
  "ide": {
-  "applied": true,
-  "before": [
-   "Lazarus",
-   "Code::Blocks",
-   "Geany"
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Symbolics Genera",
+    "sceptic": "It is a niche Lisp-machine environment and a mid-depth obscure answer that few players type, and it isn't a famous in-joke, so it fails the show-off test compared with clearer insider picks like Emacs-as-OS jokes.",
+    "why": "Lisp-machine devotees name it to show they know the legendary all-in-one dev environment that predates modern IDEs. Casual players have never heard of it."
+   }
   ],
-  "by": "claude-manual",
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "ieee-802-standard": {
   "applied": true,
   "before": [
-   "802.15.4",
-   "802.1X",
    "Token Ring"
   ],
+  "dropped": [],
+  "none": "No answer here is both deliberate and rare among casual players: Token Ring is a textbook legacy rival to Ethernet that anyone with networking coursework names, and the rest are either mainstream (802.11, 802.3) or merely obscure (10BROAD36, 802.22) with no in-joke or insider signal.",
   "status": "draft",
-  "why": "IBM's Token Ring lost the LAN war to Ethernet, and its token-passing story is a retold legend in networking circles.",
+  "womm": []
+ },
+ "image-file-format": {
+  "applied": false,
+  "before": [
+   "XBM"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
   "womm": [
-   "Token Ring"
+   {
+    "kind": "insider",
+    "name": "XBM",
+    "sceptic": "XBM is a C-source-array image format that only people who know X11 internals name on purpose, and casual players say PNG or JPEG, so it passes as an insider pick.",
+    "why": "Players who know X11 internals type it because the image is literally a C source array of bytes, a format you only know from the inside. Casual players name PNG or JPEG."
+   }
   ]
  },
  "image-filter": {
-  "applied": true,
-  "before": [
-   "Bilateral filter",
-   "Guided filter",
-   "Wiener filter"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every candidate is either a textbook staple (Bilateral, Gabor, Wiener, Lanczos) or a mid-depth technique (Kuwahara, Guided, Stack blur). None is a famous in-joke, and none is a distinctive practitioner's word that show-offs reach for.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
- "intel-microarchitecture": {
-  "applied": true,
-  "before": [
-   "Goldmont Plus",
-   "Gracemont",
-   "Penryn"
-  ],
-  "by": "claude-manual",
+ "instant-messenger": {
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every messenger here is either a mainstream product that casual players type (WhatsApp, ICQ, IRC, XMPP) or an obscure client or protocol (Tox, Zephyr, Centericq) that reads as mid-depth rather than a deliberate show-off move, and none is a famous in-joke.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
+ },
+ "instruction-set-architecture": {
+  "applied": false,
+  "before": [
+   "IA-64"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "IA-64",
+    "sceptic": "Itanium/IA-64 is the famous 'Itanic' in-joke flop that show-offs cite on purpose, while casual players type x86, ARM or RISC-V.",
+    "why": "Itanium, the 'Itanic', is the in-joke ISA that show-offs cite as the famous flop (EPIC/VLIW compilers were supposed to save it). Casual players type x86, ARM or RISC-V instead."
+   }
+  ]
+ },
+ "intel-microarchitecture": {
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every candidate is either a mainstream codename (Skylake, Prescott, NetBurst, P6) or an obscure one (Cannon Lake, Tejas, Gracemont); none is a recognized in-joke or insider shibboleth that show-offs reach for.",
+  "status": "draft",
+  "womm": []
+ },
+ "it-outage": {
+  "applied": false,
+  "before": [
+   "Fail Whale"
+  ],
+  "dropped": [
+   {
+    "kind": "joke",
+    "name": "Fail Whale",
+    "sceptic": "Fail Whale is a well-known Twitter error mascot rather than a famous IT outage in itself, and it's a widely recognised symbol of early Twitter downtime, so it reads as a remembered meme rather than a deliberate show-off move, and it's not clearly the clever answer the category is known for.",
+    "why": "Twitter's over-capacity error art is the in-joke people bring up when they want to show internet-history savvy. Casual players type Facebook or CrowdStrike, not a mascot."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "approved",
   "womm": []
  },
  "javascript-engine": {
-  "applied": true,
-  "before": [
-   "Rhino",
-   "JerryScript"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every JavaScript engine is either a mainstream name (V8, SpiderMonkey, Rhino, Chakra) or a mid-depth or obscure one (Narcissus, Carakan, Tamarin), and none works as a signature joke or insider move that show-offs reliably type.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "join-algorithm": {
   "applied": true,
-  "before": [
-   "Grace hash join",
-   "symmetric hash join"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "leapfrog triejoin",
+    "sceptic": "Typing it is a deliberate insider flex (worst-case-optimal joins, LogicBlox) beyond hash, merge and nested-loop, which casual players never reach for, so it passes both tests.",
+    "why": "Database people name it to show they know worst-case-optimal joins (LogicBlox, Veldhuizen). It's the clever answer past hash, merge and nested-loop, and casual players never reach for it."
+   }
+  ]
+ },
+ "keyboard-layout": {
+  "applied": true,
+  "before": [
+   "Dvorak"
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Dvorak",
+    "sceptic": "Dvorak is the textbook best-known alternative to QWERTY, so casual players who know the topic type it without trying to be clever, and it fails the show-off test (Colemak or Workman would be the insider move).",
+    "why": "It's the classic nerd flex: typing the best-known alternative to QWERTY signals 'I don't type on the default layout.' Casual players say QWERTY or AZERTY, while Dvorak is the show-off's first reach, and it's less obscure than Colemak or BÉPO."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
+ },
+ "kubernetes-resource-kind": {
+  "applied": false,
+  "before": [
+   "PodDisruptionBudget"
+  ],
+  "dropped": [],
+  "none": "Every kind is either a plain textbook resource (Deployment, DaemonSet, StatefulSet) or mid-depth API vocabulary (PodDisruptionBudget), and there is no famous in-joke kind or insider word that people type on purpose to look clever.",
+  "status": "approved",
   "womm": []
  },
  "language-feature": {
   "applied": true,
   "before": [
-   "dynamic dispatch",
-   "static polymorphism"
-  ],
-  "status": "draft",
-  "why": "Dijkstra's 'Go To Statement Considered Harmful' letter made goto the famous feature every programmer quotes to sound clever.",
-  "womm": [
    "goto"
-  ]
+  ],
+  "dropped": [
+   {
+    "kind": "joke",
+    "name": "goto",
+    "sceptic": "It is a textbook control-flow statement that casual players type without any joke in mind, so it is too obvious to be a show-off move despite the 'Considered Harmful' folklore.",
+    "why": "Players type it for the in-joke: 'Goto Considered Harmful' and the xkcd raptor. It signals they know the folklore, and casual players reach for lambda or closure instead."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
  },
- "linux-boot-parameter": {
+ "lgbtq-person-in-computing": {
   "applied": true,
   "before": [
-   "nosmt",
-   "vsyscall",
-   "nokaslr"
+   "Lynn Conway"
   ],
-  "by": "claude-manual",
+  "dropped": [],
+  "none": "People categories get none: naming an LGBTQ+ person in computing shows knowledge, not a clever move, and Lynn Conway is a famous, important figure rather than an in-joke or insider word.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
+ },
+ "linux-boot-parameter": {
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Boot parameters are a long tail of practical, mid-depth options (nokaslr, noapic, slab_nomerge, threadirqs), and the famous ones (quiet, root, nomodeset, init) are the obvious picks, so no single parameter works as a deliberate show-off signal.",
+  "status": "draft",
   "womm": []
  },
  "linux-capability": {
-  "applied": true,
-  "before": [
-   "CAP_BPF",
-   "CAP_PERFMON",
-   "CAP_SYS_RAWIO"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "The capability names are plain permission labels with no famous oddity; CAP_SYS_ADMIN, the one with insider lore as 'the new root', is also the first answer casual players type, and the rest are mid-depth or obscure rather than clever.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "linux-device-node": {
@@ -883,194 +1393,348 @@
    "/dev/full",
    "/dev/kmsg"
   ],
+  "dropped": [],
+  "none": "",
   "status": "approved",
-  "why": "/dev/full always fails writes with ENOSPC, a famous trick for testing error handling that show-offs reach for.",
   "womm": [
-   "/dev/full"
+   {
+    "kind": "insider",
+    "name": "/dev/full",
+    "sceptic": "The task's own insider examples list /dev/full for device nodes, and it is the show-off's pick that casual players rarely type, since they'd say /dev/null or /dev/zero.",
+    "why": "The classic practitioner's pick after /dev/null and /dev/zero: a device that always returns ENOSPC on write, used to test out-of-space handling. Showing you know it signals real Unix experience, and casual players rarely think of it."
+   }
   ]
  },
  "linux-errno": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "EILSEQ",
-   "ENOTRECOVERABLE",
-   "EOVERFLOW"
-  ],
-  "status": "draft",
-  "why": "Its message 'Not a typewriter' is a famous oddity, returned when a terminal ioctl is called on a non-terminal file.",
-  "womm": [
    "ENOTTY"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "ENOTTY",
+    "sceptic": "ENOTTY 'Not a typewriter' is the canonical errno in-joke, explicitly listed as a joke pick, and people type it deliberately to show they know the history rather than because it comes to mind first.",
+    "why": "The famous in-joke: 'Not a typewriter' (really 'inappropriate ioctl for device') is the errno people bring up to show they know the field's history and humor."
+   }
   ]
  },
  "linux-kernel-config-option": {
   "applied": true,
   "before": [
-   "Transcendent memory",
-   "ReiserFS",
-   "TOMOYO"
-  ],
-  "status": "draft",
-  "why": "ReiserFS is the one Linux filesystem people retell, because its creator Hans Reiser was later convicted of murdering his wife.",
-  "womm": [
    "ReiserFS"
-  ]
+  ],
+  "dropped": [
+   {
+    "kind": "joke",
+    "name": "ReiserFS",
+    "sceptic": "It is an ordinary, formerly real filesystem (now removed from the kernel) that people who know old filesystems would type plainly, not a famous config-option show-off move, so the murder-gag intent is doubtful.",
+    "why": "Players type it for the in-joke about its author's murder conviction (the 'killer filesystem' gag), which clever players bring up on purpose."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "linux-kernel-thread": {
-  "applied": true,
-  "before": [
-   "khugepaged",
-   "watchdog"
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "kthreadd",
+    "sceptic": "It is the textbook parent of all kernel threads (PID 2) and a mid-depth answer anyone who knows kernel threads would type plainly, so it reads as knowledge rather than a deliberate show-off move; a better insider pick would be something like ksoftirqd or a quirky name, but kthreadd itself is not a signalling in-joke.",
+    "why": "Typed by people who know every kernel thread descends from PID 2, the one that spawns the rest. Casual players say kworker or kswapd."
+   }
   ],
-  "by": "claude-manual",
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "linux-network-interface-type": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "netdevsim",
-   "amt",
    "plip"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "PLIP, networking over a parallel printer port cable, is a retro oddity that show-offs bring up as a famous hack.",
   "womm": [
-   "plip"
+   {
+    "kind": "joke",
+    "name": "plip",
+    "sceptic": "PLIP (networking over a parallel printer cable) is a famous retro oddity that show-offs deliberately cite as a Linux network interface type, and casual players who just know eth0 or wlan0 would never type it.",
+    "why": "Parallel Line IP, networking over a printer cable, is the retro oddity show-offs bring up to prove they know Linux networking trivia. Casual players have never heard of it."
+   }
   ]
  },
  "linux-perf-event": {
-  "applied": true,
-  "before": [
-   "alignment-faults",
-   "bpf-output",
-   "cgroup-switches"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every perf event is either a mainstream counter (cycles, cache-misses) or obscure practitioner detail (dummy, bpf-output, alignment-faults), and none is a famous in-joke or a word show-offs reach for.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "linux-sysctl-key": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "kernel.hardlockup_panic",
-   "kernel.unknown_nmi_panic",
    "kernel.sysrq"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "The Magic SysRq key and its 'Raising Elephants Is So Utterly Boring' (REISUB) recovery mnemonic are a famous sysctl story that people retell.",
   "womm": [
-   "kernel.sysrq"
+   {
+    "kind": "insider",
+    "name": "kernel.sysrq",
+    "sceptic": "Magic SysRq (REISUB) is famous practitioner lore that people type to show they've recovered a hung machine, it's rarely named by casual players who reach for swappiness or ip_forward, and it isn't merely important or obscure.",
+    "why": "The magic SysRq key (REISUB, 'Raising Elephants Is So Utterly Boring') is practitioner lore. Typing it shows you've rescued a hung box from the inside, whereas casual players reach for swappiness or ip_forward."
+   }
+  ]
+ },
+ "linux-system-call": {
+  "applied": false,
+  "before": [
+   "futex"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "futex",
+    "sceptic": "The category's own example of an insider pick: people type futex deliberately to show they know locking from the inside, while casual players say fork, open or read, and it is neither famous nor a mere mid-depth obscurity.",
+    "why": "Practitioners name the fast userspace mutex to show they know how locking works under pthreads; casual players reach for fork, open or read."
+   }
+  ]
+ },
+ "linux-tracing-tool": {
+  "applied": false,
+  "before": [
+   "SystemTap"
+  ],
+  "dropped": [],
+  "none": "Every plausible answer is either a standard tool people name sincerely (strace, perf, eBPF, ftrace, DTrace) or mid-depth practitioner jargon (SystemTap, rr, bpftrace). There is no famous in-joke or distinctly insider word that a show-off would type on purpose.",
+  "status": "approved",
+  "womm": []
+ },
+ "lock": {
+  "applied": false,
+  "before": [
+   "RCU"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "RCU",
+    "sceptic": "RCU is the exact insider example for the lock category: a practitioner's term that casual players rarely type, and typing it signals kernel-level knowledge.",
+    "why": "Kernel-minded players type it to show they know read-copy-update, the lock-free read-side scheme used in Linux. It is a practitioner's word that casual players rarely know, yet it is still a well-known answer for the category."
+   }
   ]
  },
  "logging-library": {
-  "applied": true,
-  "before": [
-   "PEAR Log",
-   "Apache Commons Logging",
-   "Logbook"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Logging libraries have no famous in-joke entry, and the insider-flavored names (lager, glog, tracing, Twiggy) are either mid-depth or too obscure to be a common show-off move, while log4j is the obvious pick.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
+ },
+ "lossless-compression-algorithm": {
+  "applied": false,
+  "before": [
+   "LZW"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "PAQ",
+    "sceptic": "Naming the PAQ context-mixing family is a classic insider flex among compression enthusiasts who know the Hutter Prize and benchmark leaders, whereas casual players type zip, gzip, LZ77 or Huffman.",
+    "why": "Practitioners who know the Hutter Prize and the top of compression benchmarks name the PAQ context-mixing family to show they know the extreme-ratio end of the field, not the textbook LZ and Huffman answers casual players give."
+   }
+  ]
  },
  "malware-family": {
   "applied": true,
-  "before": [
-   "Havex",
-   "Regin",
-   "Carberp"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Creeper",
+    "sceptic": "Creeper is the famous in-joke first 'virus' (with its 'catch me if you can' message and Reaper as the first antivirus) that show-offs deliberately name instead of WannaCry or Stuxnet, and casual players rarely think of it.",
+    "why": "Show-offs reach past WannaCry and Stuxnet for the 1971 TENEX experiment, partly for the in-joke message 'I'm the creeper, catch me if you can!' and partly for the Reaper tie-in as the first 'antivirus'. Casual players don't think of it."
+   }
+  ]
  },
  "markup-language": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "troff",
-   "Setext"
-  ],
-  "status": "draft",
-  "why": "troff is the famous Unix typesetting system behind man pages and a cult-classic show-off answer, while Setext is too obscure to be the clever pick.",
-  "womm": [
    "troff"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "troff",
+    "sceptic": "Naming troff (the man-page typesetter) as a markup language is a deliberate Unix-veteran flex that casual players, who say HTML, XML or LaTeX, almost never type, yet it is not so obscure that it fails as mere trivia.",
+    "why": "Unix veterans name it because man pages are written in it. It signals real Unix knowledge, and casual players reach for HTML, XML or LaTeX instead."
+   }
   ]
  },
  "matrix-factorization": {
-  "applied": true,
-  "before": [
-   "Crout decomposition",
-   "Jordan normal form",
-   "Bunch–Kaufman factorization"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every name here is either a standard textbook factorization (LU, QR, Cholesky, Schur, Jordan) or a mid-depth specialist term (CUR, Funk SVD, Takagi), and none is a famous in-joke or a recognizable insider shibboleth.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "mcmc-sampling-algorithm": {
-  "applied": true,
-  "before": [
-   "reversible-jump MCMC",
-   "Wang-Landau algorithm",
-   "Coupling from the past"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "MCMC names are textbook or specialist vocabulary with no famous in-joke; the well-known ones (Metropolis-Hastings, Gibbs, HMC, NUTS) are the obvious answers, and the rest are obscure physics or statistics terms that only specialists type.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
+ },
+ "media-player": {
+  "applied": false,
+  "before": [
+   "cmus"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "cmus",
+    "sceptic": "Typing cmus is a deliberate TUI-user flex that casual players never type, and it is a practitioner's pick in the same spirit as Lynx for browsers rather than a famous or merely best player.",
+    "why": "The terminal-dwelling Linux user's player. Typing it says you play music from a TUI with no GUI, and casual players have never heard of it."
+   }
+  ]
+ },
+ "memory-allocator": {
+  "applied": false,
+  "before": [
+   "jemalloc"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "jemalloc",
+    "sceptic": "Among memory allocators, jemalloc (with tcmalloc as its twin) is the practitioner's name-drop that signals real-world tuning experience, while casual players type malloc or glibc; it is not an in-joke, but it is the insider's word rather than a textbook answer.",
+    "why": "The first answer a practitioner gives to show they know allocators beyond libc malloc: the FreeBSD/Firefox/Redis allocator, known for fragmentation behaviour and tuning, and not something casual players name."
+   }
+  ]
  },
  "memory-consistency-model": {
   "applied": true,
-  "before": [
-   "Processor consistency",
-   "PRAM consistency",
-   "Causal memory"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Alpha memory model",
+    "sceptic": "Alpha's notoriously weak ordering (even dependent loads reorder) is the go-to insider reference among kernel and lock-free practitioners, while casual players would type sequential consistency, TSO, or x86-TSO instead.",
+    "why": "Alpha is the notorious weakest hardware model, famous for reordering even dependent loads and for forcing smp_read_barrier_depends in the Linux kernel. Naming it signals you know memory ordering from the kernel and lock-free side, not a textbook."
+   }
+  ]
+ },
+ "memory-technology": {
+  "applied": false,
+  "before": [
+   "core memory",
+   "NVRAM"
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "core memory",
+    "sceptic": "Magnetic core memory is a well-known textbook historical technology that knowledgeable casual players type plainly, and the 'core dump' link is mainstream trivia, so it reads as a standard correct answer rather than a deliberate show-off move.",
+    "why": "Practitioners who know why 'core dump' and 'core' mean main memory type it to show they know the field's history from the inside. Casual players default to RAM, DRAM or SSD."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
   "womm": []
  },
  "microprocessor": {
   "applied": true,
-  "before": [
-   "Xtensa",
-   "MicroBlaze",
-   "Signetics 2650"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Transputer",
+    "sceptic": "The Transputer is a cult insider pick that players type on purpose to show CPU-history depth, and casual players who know microprocessors would name Intel 4004, Z80 or 6502 instead.",
+    "why": "Inmos's occam-era chip with built-in links for parallel computing. Showing off to people who know CPU history, it's the cult pick that signals deep knowledge, not the everyday x86 or ARM answer."
+   }
+  ]
  },
- "monitoring-system": {
+ "mobile-operating-system": {
   "applied": true,
   "before": [
-   "Munin",
-   "Monit",
-   "Riemann"
+   "PenPoint OS"
   ],
-  "by": "claude-manual",
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Newton OS",
+    "sceptic": "Newton OS is the famous pre-iPhone oddity (the Simpsons handwriting gag, Apple's cult PDA) that show-offs type to signal mobile-history knowledge, while casual players say iOS or Android.",
+    "why": "Apple's cult-famous PDA OS, the in-joke of the Simpsons handwriting gag. Show-offs type it to signal they know pre-iPhone mobile history. Casual players name iOS or Android and never think of it."
+   }
+  ]
+ },
+ "monitoring-system": {
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every real monitoring tool here is either a mainstream name (Nagios, Prometheus, Zabbix) or obscure legacy software (Xymon, Munin, Monit) that merely shows depth; none is a known in-joke or an insider word that show-offs type on purpose.",
+  "status": "draft",
   "womm": []
  },
  "multiplication-algorithm": {
   "applied": true,
   "before": [
-   "Lattice multiplication",
-   "Napier's bones",
    "Ancient Egyptian multiplication"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Its doubling-and-halving method is the famous historical oddity people retell to sound clever, more iconic than the grid-based Lattice or the calculating-rods Napier's bones.",
   "womm": [
-   "Ancient Egyptian multiplication"
+   {
+    "kind": "insider",
+    "name": "Harvey-van der Hoeven algorithm",
+    "sceptic": "Typing the 2019 O(n log n) result is a deliberate frontier-aware flex over Karatsuba or Schönhage–Strassen, and it is rare among casual players yet well known enough among show-offs to be an insider pick.",
+    "why": "Players typing it to look current: it is the 2019 O(n log n) integer multiplication result that closed the long-standing Schönhage–Strassen gap, and mentioning it shows you follow the field's frontier rather than just textbook Karatsuba."
+   }
   ]
  },
  "network-protocol": {
@@ -1080,477 +1744,892 @@
    "Gopher",
    "Chaosnet"
   ],
+  "dropped": [],
+  "none": "",
   "status": "approved",
-  "why": "Gopher is the famous pre-web protocol with a cult following and a well-told story of losing to HTTP after its 1993 licensing controversy.",
   "womm": [
-   "Gopher"
+   {
+    "kind": "insider",
+    "name": "Gopher",
+    "sceptic": "Gopher is the classic retro-nerd show-off answer for 'network protocol', a pre-web relic that people name to flaunt internet history and that casual players rarely think of first, though it is not so obscure as to be merely mid-depth.",
+    "why": "The pre-web hypertext protocol is the retro-nerd flex, typed by people who want to show they remember the internet before HTTP won. Casual players rarely think of it, but show-offs reach for it first."
+   }
   ]
+ },
+ "neural-network-architecture": {
+  "applied": true,
+  "before": [
+   "Hopfield network"
+  ],
+  "dropped": [],
+  "none": "Every candidate is either a textbook or Nobel-famous architecture (Hopfield, Boltzmann) or mid-depth and merely obscure (Neural Turing machine, Helmholtz machine, Liquid state machine), so none works as a joke or an insider signal.",
+  "status": "draft",
+  "womm": []
+ },
+ "non-cryptographic-hash-function": {
+  "applied": false,
+  "before": [
+   "MurmurHash"
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "MurmurHash",
+    "sceptic": "MurmurHash is the standard, best-known example of a non-cryptographic hash that any casual player who knows hash tables would type without trying to be clever, so it fails test 2 and is neither a joke nor an insider signal.",
+    "why": "Casual players type MD5 or CRC32, which are cryptographic or checksum answers. A practitioner who knows hash tables, Bloom filters and databases reaches for MurmurHash as the go-to fast non-cryptographic hash, and the quirky name signals they know the field from the inside."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "approved",
+  "womm": []
  },
  "numerical-quadrature-rule": {
   "applied": true,
-  "before": [
-   "sparse-grid quadrature",
-   "tanh–sinh quadrature",
-   "van den Bos quadrature"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "tanh–sinh quadrature",
+    "sceptic": "Typing the double-exponential rule is a deliberate practitioner flex past Simpson and Gauss, known to numerics insiders (mpmath, endpoint singularities) and not something casual players type unprompted.",
+    "why": "Numerics people who want to look like they know past Simpson and Gauss type it. It's the double-exponential rule behind mpmath and arbitrary-precision integration, and it handles endpoint singularities. Casual players never reach it."
+   }
+  ]
  },
  "numerical-root-finding-method": {
-  "applied": true,
-  "before": [
-   "Laguerre's method",
-   "Durand–Kerner method",
-   "Jenkins–Traub algorithm"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Newton's method and bisection are the obvious answers, and the other entries (Brent, Jenkins–Traub, Halley, etc.) are textbook or specialist names with no famous in-joke or insider shibboleth, so none is a deliberate show-off move.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "ode-solver": {
-  "applied": true,
-  "before": [
-   "Cash-Karp",
-   "Bulirsch-Stoer",
-   "Störmer-Verlet"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "No answer here is both a deliberate show-off signal and rare among casual players: the famous names (Euler, RK4, ode45) are obvious, and the rest (Bulirsch-Stoer, LSODA, Störmer-Verlet, Cash-Karp) are mid-depth specialist names rather than a joke or a clear insider handle.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
- "orm": {
-  "applied": true,
+ "operating-system": {
+  "applied": false,
   "before": [
-   "EclipseLink",
-   "Diesel",
-   "Peewee"
+   "TempleOS",
+   "Plan 9"
   ],
-  "by": "claude-manual",
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "TempleOS",
+    "sceptic": "It is the canonical in-joke OS that players type deliberately to show they know the Terry Davis lore, and casual players rarely name it unprompted.",
+    "why": "The famous in-joke OS, a one-man 'temple of God' in HolyC with 16 colors and 640x480. Players bring it up on purpose to show they know the lore."
+   },
+   {
+    "kind": "insider",
+    "name": "Plan 9",
+    "sceptic": "It is the classic practitioner's pick for an OS answer, a Bell Labs research system that signals real systems knowledge and that casual players almost never type.",
+    "why": "Bell Labs' successor to Unix, known to practitioners for its 'everything is a file' idea taken to the extreme and for 9P. Naming it signals real systems knowledge, and casual players rarely think of it."
+   }
+  ]
+ },
+ "orm": {
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "ORM names are ordinary library picks with no famous in-joke or insider shibboleth. The well-known ones (Hibernate, SQLAlchemy, ActiveRecord) are the obvious answers, and the quirky ones (Peewee, Diesel, Ecto) are just mid-depth recall.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "package-manager": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "nix",
-   "aptitude",
-   "Synaptic"
-  ],
-  "status": "draft",
-  "why": "Nix's purely functional, declarative package model and notoriously steep learning curve make it the cult-classic package manager that devotees name-drop to sound clever.",
-  "womm": [
    "nix"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "nix",
+    "sceptic": "Nix is the signature show-off answer for package managers, its functional, reproducible, NixOS-evangelist reputation is an in-joke of its own, and casual players type npm, pip or apt instead.",
+    "why": "The show-off's package manager: casual players type npm or apt, while people who want to look deep in the field bring up Nix, with its purely functional, reproducible, declarative model and NixOS fandom."
+   }
   ]
  },
  "parser-generator": {
   "applied": true,
   "before": [
-   "META II",
-   "OMeta",
-   "TREE-META"
-  ],
-  "status": "draft",
-  "why": "Val Schorre's 1964 META II is a famous historical oddity, a tiny self-hosting compiler-compiler that show-offs cite as the ancestor of the whole metacompiler lineage.",
-  "womm": [
    "META II"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Lemon",
+    "sceptic": "Lemon is the insider's pick (SQLite's LALR(1) generator, also used by few others), typed to show off knowledge beyond yacc/Bison/ANTLR, and casual players who know parser generators rarely name it.",
+    "why": "Practitioners who know SQLite's internals type it to show they know the parser generator behind SQLite, not the textbook yacc/Bison/ANTLR. Casual players rarely think of it."
+   }
   ]
  },
  "parsing-algorithm": {
   "applied": true,
   "before": [
-   "Earley parser",
-   "Packrat parser",
    "Shunting yard algorithm"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Dijkstra's railway-yard metaphor for converting infix to postfix is a famous, storytold name that a show-off would drop to sound clever.",
   "womm": [
-   "Shunting yard algorithm"
+   {
+    "kind": "insider",
+    "name": "Pratt parsing",
+    "sceptic": "Textbook courses skip it, and naming it signals practitioner knowledge of hand-written parsers (Crafting Interpreters, Matklad's blog), which show-offs do bring up on purpose while casual players default to recursive descent, LL or LR.",
+    "why": "Hand-rolled compiler and interpreter writers name it to show they parse expressions the practitioner's way (top-down operator precedence, as in Crafting Interpreters) rather than reaching for textbook LL/LR or a parser generator."
+   }
   ]
  },
  "penetration-testing-tool": {
-  "applied": true,
-  "before": [
-   "Impacket",
-   "ZMap"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Pentest tools are a long list of practical tools where the iconic names (Nmap, Metasploit, Mimikatz) are obvious and the rest are just mid-depth practitioner picks, with no famous in-joke or signature insider word that show-offs reliably type.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "physics-engine": {
-  "applied": true,
-  "before": [
-   "Chipmunk",
-   "Open Dynamics Engine",
-   "Newton Game Dynamics"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Nothing passes both tests: the well-known engines (Box2D, PhysX, Bullet, Havok) are the obvious answers, and the rest (Chipmunk, ODE, Newton, Euphoria, Karma) are just mid-depth or obscure names that players remember rather than type to seem clever.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
+ },
+ "post-quantum-signature-scheme": {
+  "applied": false,
+  "before": [
+   "Falcon"
+  ],
+  "dropped": [],
+  "none": "Falcon is just a NIST finalist and the obvious pick, and the rest are either textbook names (Lamport, XMSS) or obscure round-two entries; none is a joke or an insider's word that show-offs reach for.",
+  "status": "approved",
   "womm": []
  },
  "procedural-noise-function": {
   "applied": true,
-  "before": [
-   "Simplex noise",
-   "Worley noise",
-   "Value noise"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "OpenSimplex",
+    "sceptic": "Casual players type Perlin, Simplex or Worley, while OpenSimplex is the practitioner's patent-dodging choice that mainly shows up when someone wants to signal they know the field from the inside, so it passes as an insider pick.",
+    "why": "Players who know the field type it as the patent-free stand-in for Ken Perlin's Simplex noise. It signals they know the patent history and what practitioners actually ship, while casual players stop at Perlin."
+   }
+  ]
  },
  "profiler": {
-  "applied": true,
-  "before": [
-   "offcputime",
-   "LatencyTOP",
-   "gperftools"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every profiler is either a mainstream tool casual players name (perf, Valgrind, cProfile, gprof) or a niche entry (LatencyTOP, offcputime, Scalasca, DynamoRIO) that is merely obscure, and no profiler is a famous in-joke or a word only insiders use to show off.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
+ },
+ "programming-language": {
+  "applied": false,
+  "before": [
+   "Brainfuck"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Brainfuck",
+    "sceptic": "Brainfuck is the canonical joke-language answer that show-offs type on purpose to seem clever, and casual players asked to name a programming language almost never say it.",
+    "why": "The go-to esolang in-joke: players trying to look clever type it instead of a mainstream language, and casual players rarely think of it."
+   }
+  ]
  },
  "programming-paradigm": {
   "applied": true,
   "before": [
-   "Array programming",
-   "Stack-oriented programming",
    "Tacit programming"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Point-free style is the show-off's favourite paradigm name, a cult in-joke among Haskell and APL folk, more iconic than plain array or stack programming.",
   "womm": [
-   "Tacit programming"
+   {
+    "kind": "insider",
+    "name": "Literate programming",
+    "sceptic": "Knuth's literate programming is the practitioner's name-drop (Org-mode, Jupyter, CWEB) that signals deep history knowledge, rarely typed by casual players who stick to OOP/functional, yet it is recognized by insiders and is not an obscure term like tacit programming.",
+    "why": "Knuth's WEB/CWEB idea, which Org-mode and Jupyter fans bring up to show they know programming history beyond the textbook list. It is niche enough that casual players skip it, yet widely known among practitioners, unlike obscure Tacit programming."
+   }
   ]
  },
  "proof-system": {
   "applied": true,
   "before": [
-   "Separation logic",
    "Principia Mathematica"
   ],
+  "dropped": [
+   {
+    "kind": "joke",
+    "name": "Principia Mathematica",
+    "sceptic": "It is a book and a historical logical treatise rather than a proof system players actually use, and typing it is the textbook-famous answer rather than a deliberate in-joke, so it fails the show-off test; Coq, Lean or Isabelle would be the real answers.",
+    "why": "Show-offs type it for the in-joke that it takes hundreds of pages to prove 1+1=2. It is a famous oddity, yet nobody reaches for it as the default proof system."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "It's the famous in-joke that takes about 360 pages to prove 1+1=2, a story people retell to sound clever.",
-  "womm": [
-   "Principia Mathematica"
-  ]
+  "womm": []
  },
  "pseudorandom-number-generator": {
   "applied": true,
   "before": [
-   "Blum Blum Shub",
    "Middle-square method"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Von Neumann's 1946 proposal is a famous cautionary tale: it cycles into zero or short loops, so it is the PRNG people cite to show how not to do it.",
   "womm": [
-   "Middle-square method"
+   {
+    "kind": "joke",
+    "name": "RANDU",
+    "sceptic": "RANDU is the in-joke example of a bad PRNG, which show-offs cite for its triples falling on 15 planes, while casual players would name Mersenne Twister or rand() instead.",
+    "why": "The infamous IBM generator whose triples fall on just 15 planes. Show-offs name it as the canonical example of a terrible PRNG. Casual players rarely know it."
+   }
+  ]
+ },
+ "python-stdlib-module": {
+  "applied": false,
+  "before": [
+   "this"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "this",
+    "sceptic": "`import this` is the canonical Python in-joke (the Zen of Python Easter egg), named on purpose to show insider humor, while casual players type os or sys.",
+    "why": "The Zen of Python Easter egg: show-offs type it to signal they know the in-joke that `import this` prints the Zen of Python. Casual players name os or sys instead."
+   }
   ]
  },
  "quantum-algorithm": {
-  "applied": true,
-  "before": [
-   "Quantum counting",
-   "Amplitude amplification",
-   "Quantum walk search"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "The famous quantum algorithms (Shor's, Grover's) are the obvious answers, and the rest, such as HHL, Deutsch–Jozsa and Simon's, are textbook or mid-depth entries with no in-joke or insider-shorthand pull, so no answer signals a deliberate show-off move.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "refactoring": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Introduce Null Object",
-   "Strangler Fig",
-   "Parallel Change"
-  ],
-  "status": "draft",
-  "why": "Its nature-metaphor name and Fowler's incremental-replacement story make it the most recognizable and retold refactoring name, unlike the plainer Introduce Null Object or Parallel Change.",
-  "womm": [
    "Strangler Fig"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Strangler Fig",
+    "sceptic": "Strangler Fig is a practitioner's in-word for legacy migration with a memorable name that casual players don't type, though it is technically an architectural pattern rather than a classic refactoring, which is a mild risk.",
+    "why": "Fowler's incremental-rewrite pattern, with a memorable botanical name. Veteran engineers type it to show they know legacy migration from the inside, while casual players reach for Extract Method or Rename."
+   }
   ]
  },
- "routing-protocol": {
+ "removable-storage": {
   "applied": true,
   "before": [
-   "OLSR",
-   "Babel",
+   "Bernoulli Box"
+  ],
+  "dropped": [],
+  "none": "Bernoulli Box and Floptical are retro-hardware trivia that most players never type, so they show depth rather than a show-off's move, and the well-known formats (CD, Zip, floppy, LaserDisc) are too obvious to count as clever.",
+  "status": "draft",
+  "womm": []
+ },
+ "riscv-extension": {
+  "applied": false,
+  "before": [
+   "V extension"
+  ],
+  "dropped": [],
+  "none": "No RISC-V extension is both a deliberate show-off move and rare among casual players: V and C are the famous ones, and the Z/S-prefixed names are just obscure spec entries with no in-joke or signature insider appeal.",
+  "status": "approved",
+  "womm": []
+ },
+ "routing-protocol": {
+  "applied": false,
+  "before": [
    "B.A.T.M.A.N."
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Its acronym is a deliberate pun on Batman, a famous in-joke that the mesh-networking community loves to retell.",
   "womm": [
-   "B.A.T.M.A.N."
+   {
+    "kind": "joke",
+    "name": "B.A.T.M.A.N.",
+    "sceptic": "B.A.T.M.A.N. is a real mesh routing protocol famous for its cheeky backronym, so typing it is a deliberate in-joke nod that casual players wouldn't type, unlike BGP or OSPF.",
+    "why": "The backronym pun (Better Approach To Mobile Ad-hoc Networking) is a known in-joke, and mesh and Freifunk people cite it to show they know the field. Casual players don't think of it, and it is far from the obvious pick like BGP or OSPF."
+   }
   ]
  },
  "rust-crate": {
   "applied": true,
   "before": [
-   "arrayvec",
-   "nom",
-   "smallvec"
-  ],
-  "status": "draft",
-  "why": "Its name is an in-joke: the parser combinator crate 'eats' input, and 'nom nom' is the cute pun everyone retells.",
-  "womm": [
    "nom"
-  ]
+  ],
+  "dropped": [],
+  "none": "No crate here is both a famous in-joke and a show-off's deliberate pick: 'nom' is a well-known but ordinary parser library, and the rest are either obvious (tokio, serde) or obscure.",
+  "status": "draft",
+  "womm": []
  },
  "scheduling-algorithm": {
   "applied": true,
   "before": [
-   "Lottery scheduling",
-   "Work stealing",
-   "Elevator algorithm"
-  ],
-  "status": "draft",
-  "why": "Randomly drawing a winning ticket to pick the next process is a famous, delightfully odd way to schedule work.",
-  "womm": [
    "Lottery scheduling"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "BFS",
+    "sceptic": "Brain Fuck Scheduler is a known Linux in-joke that show-offs deliberately type, and casual players would say Round robin or CFS, though BFS also means breadth-first search, which is a minor ambiguity.",
+    "why": "Con Kolivas's Brain Fuck Scheduler is a Linux-scheduler in-joke. Typing it, rather than the textbook Round robin or the famous CFS, signals kernel-scene knowledge and a nod to the Brainfuck gag."
+   }
   ]
+ },
+ "search-engine": {
+  "applied": true,
+  "before": [],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Archie",
+    "sceptic": "Archie is the pre-web FTP index tool that history-savvy show-offs name as the 'first search engine' while casual players say Google, Bing or Yahoo, so it is a deliberate insider flex rather than an obvious or merely obscure answer.",
+    "why": "Archie (1990) is the FTP-index search tool that predates the web, so naming it as the first search engine is the old-timer's flex. Casual players say Google, Yahoo or Ask Jeeves, and only people who know internet history type Archie."
+   }
+  ]
+ },
+ "serialization-format": {
+  "applied": false,
+  "before": [
+   "Protocol Buffers"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "S-expressions",
+    "sceptic": "Casual players type JSON or XML, while naming S-expressions is the Lisp-insider flex that code is data, and it is neither obscure nor the obvious best-known answer.",
+    "why": "Lisp devotees name it to claim that code and data are the same thing and that the 1960s already solved serialization. Casual players reach for JSON or XML instead."
+   }
+  ]
+ },
+ "shading-technique": {
+  "applied": false,
+  "before": [
+   "ray tracing"
+  ],
+  "dropped": [
+   {
+    "kind": "joke",
+    "name": "Charlie sheen",
+    "sceptic": "The pun is known mainly inside a narrow offline-rendering circle, and the technique is really the 'Charlie' sheen distribution, a BRDF term rather than a shading technique, so few show-offs in this category would type it; in doubt, drop.",
+    "why": "Graphics people love the pun: 'Charlie sheen' is the real name of Estevez and Kulla's cloth sheen BRDF, so typing it signals in-the-know humor, not textbook recall."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "approved",
+  "womm": []
  },
  "simd-extension": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "3DNow!",
-   "XOP",
-   "MDMX"
-  ],
-  "status": "draft",
-  "why": "Its exclamation-marked name, AMD's 2010s retirement, and the cult joke that it died for real make it the famous oddity a show-off would name.",
-  "womm": [
    "3DNow!"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "3DNow!",
+    "sceptic": "AMD's exclamation-mark SIMD extension is the famous retro-hardware oddity that show-offs type on purpose, while casual players say SSE or AVX, and it is known mainly for its quirky branding rather than importance.",
+    "why": "The retro-hardware crowd's favourite oddity: AMD's exclamation-mark answer to MMX, long dead and remembered for its branding. Casual players say SSE or AVX, so typing 3DNow! on purpose signals the player knows the history."
+   }
   ]
  },
- "socket-address-family": {
+ "social-network": {
   "applied": true,
   "before": [
-   "AF_NETLINK",
-   "AF_ALG",
-   "AF_XDP"
+   "Diaspora"
   ],
-  "by": "claude-manual",
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Diaspora",
+    "sceptic": "It is a real, mid-obscure federated network that some people know, but it is not a known show-off in-joke or signature practitioner word for social networks, so it reads as merely obscure rather than a deliberate clever move.",
+    "why": "Players who want to look like they know the decentralized, self-hosted side of the field type this early federated Facebook alternative (2010, Kickstarter-funded) instead of the obvious Mastodon. Casual players don't think of it."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
+ },
+ "socket-address-family": {
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "AF_NETLINK",
+    "sceptic": "It is a mid-depth Linux-specific family that practitioners name for its own sake, not a famous in-joke or signature show-off move, and the clever-sounding picks in this category (AF_PACKET, AF_VSOCK) are equally plausible, so it reads as obscure-ish knowledge rather than a known insider flourish.",
+    "why": "Linux practitioners who work with kernel/userspace interfaces (iproute2, udev) type it after the obvious AF_INET and AF_UNIX to show they know sockets are used for more than networking."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
+ },
+ "software-failure": {
+  "applied": true,
+  "before": [
+   "Therac-25"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Mars Pathfinder priority inversion",
+    "sceptic": "Citing the Pathfinder priority-inversion bug is a classic practitioner's war story that casual players don't type (they say Y2K, Ariane 5, Therac-25), so it signals insider knowledge without being the obvious answer.",
+    "why": "Systems and OS people cite it to show they know the field from the inside. It is the standard priority-inversion war story, the VxWorks mutex bug fixed by uploading a patch to the rover on Mars. Casual players name Y2K or Ariane 5 instead."
+   }
+  ]
+ },
+ "software-license": {
+  "applied": false,
+  "before": [
+   "WTFPL"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "WTFPL",
+    "sceptic": "WTFPL is the canonical joke license, named in the task's own examples of joke picks, and casual players rarely think of it but show-offs type it deliberately for the laugh.",
+    "why": "The canonical in-joke license (Do What The Fuck You Want To Public License); players typing it deliberately to be funny and show they know the oddities of open source licensing."
+   }
+  ]
  },
  "software-metric": {
   "applied": true,
-  "before": [
-   "Maintainability Index",
-   "Halstead volume",
-   "Henry-Kafura information flow"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Weissman score",
+    "sceptic": "It is a fictional metric from Silicon Valley that players type as a deliberate in-joke wink, and casual players asked for a software metric would name lines of code or cyclomatic complexity instead.",
+    "why": "The fictional compression metric from HBO's Silicon Valley, which the show's real academic consultants later formalised. Players type it as a wink at the in-joke, and almost nobody else would think of it as a software metric."
+   }
+  ]
+ },
+ "sorting-algorithm": {
+  "applied": false,
+  "before": [
+   "bogosort",
+   "sleep sort"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "bogosort",
+    "sceptic": "Casual players reach for quicksort or bubble sort, while bogosort is the famous joke algorithm typed on purpose to show off.",
+    "why": "The classic in-joke answer: players type it on purpose to show they know the deliberately absurd shuffle-until-sorted algorithm, and casual players never reach for it."
+   },
+   {
+    "kind": "joke",
+    "name": "sleep sort",
+    "sceptic": "It is an equally iconic joke algorithm that show-offs name next to bogosort and casual players almost never type.",
+    "why": "The other famous oddity, a 4chan-born joke algorithm that sorts by sleeping proportionally to each value. Show-offs name it alongside bogosort, and casual players rarely do."
+   }
+  ]
+ },
+ "spreadsheet-function": {
+  "applied": true,
+  "before": [
+   "INDIRECT"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "DATEDIF",
+    "sceptic": "DATEDIF is famous mainly as Excel's hidden, undocumented function missing from autocomplete, so typing it is a deliberate insider wink that casual players rarely bring up but show-offs reach for.",
+    "why": "Excel's famously hidden, undocumented function, absent from autocomplete and the function list. Typing it shows you know spreadsheet lore from the inside. It is more of an in-joke than a bread-and-butter pick like INDIRECT."
+   }
+  ]
  },
  "state-management-library": {
   "applied": true,
-  "before": [
-   "Jotai",
-   "XState",
-   "Recoil"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "The Elm Architecture",
+    "sceptic": "It is a practitioner's insider word (TEA, the pattern Redux descends from) that signals real functional-programming knowledge, and casual players naming a state management library would type Redux or MobX instead.",
+    "why": "Functional-programming purists name it to show they know Redux and similar libraries descend from Elm's model-update-view loop, which casual players never mention."
+   }
+  ]
  },
  "static-analysis-tool": {
   "applied": true,
-  "before": [
-   "Sparse",
-   "Coccinelle",
-   "Splint"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Clippy",
+    "sceptic": "Typing the Office paperclip as a static analysis tool is a deliberate pun that works because Clippy is also the real Rust linter, and casual players naming linters would say ESLint, Pylint or SonarQube instead.",
+    "why": "Players type it for the Microsoft Office paperclip pun. It is also the Rust linter, so the answer is real, and Rust folk say it with a grin."
+   }
+  ]
  },
  "static-site-generator": {
-  "applied": true,
-  "before": [
-   "Eleventy"
+  "applied": false,
+  "before": [],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Hakyll",
+    "sceptic": "Hakyll is a niche Haskell tool that mostly Haskell users know, so it reads as obscure rather than a recognised show-off move, and the typical SSG show-off answer is not clearly this one.",
+    "why": "The Haskell SSG is the functional-programming flex. Players who want to look like they know the field from the inside type it instead of Jekyll or Hugo, and casual players rarely know it."
+   }
   ],
-  "by": "claude-manual",
+  "none": "the sceptic dropped every proposed pick",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "storage-engine": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "NDB Cluster",
-   "BLACKHOLE",
-   "Mroonga"
-  ],
-  "status": "draft",
-  "why": "MySQL's BLACKHOLE engine silently discards every write while still accepting queries, a famous in-joke that people retell as a /dev/null-style storage engine.",
-  "womm": [
    "BLACKHOLE"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "BLACKHOLE",
+    "sceptic": "MySQL's write-discarding /dev/null engine is the famous in-joke storage engine that show-offs bring up deliberately, while casual players would type InnoDB or MyISAM.",
+    "why": "MySQL's engine that accepts writes and discards them, /dev/null as a table. Show-offs name it as the in-joke answer, and casual players don't know it exists."
+   }
+  ]
+ },
+ "stream-cipher": {
+  "applied": false,
+  "before": [
+   "Salsa20"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Solitaire",
+    "sceptic": "Schneier's Solitaire/Pontifex is the famous hand-run, deck-of-cards stream cipher from Cryptonomicon, a well-known in-joke that show-offs bring up on purpose and casual players never type.",
+    "why": "Schneier's card-deck cipher from Cryptonomicon (also called Pontifex) is a well-known cryptography in-joke. Typing it shows you know a stream cipher can be run by hand with a deck of cards. Casual players don't know it."
+   }
   ]
  },
  "stream-processing-system": {
-  "applied": true,
-  "before": [
-   "Naiad",
-   "Trill",
-   "Timely Dataflow"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Nothing passes both tests: the famous names (Flink, Spark Structured Streaming, Storm) are the obvious answers, and the insider-sounding ones (Naiad, Timely Dataflow, Trill, Kappa architecture, the Boyer–Moore and Misra–Gries algorithms) are merely obscure or mid-depth, with no joke or in-joke the crowd reaches for.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "string-matching-algorithm": {
-  "applied": true,
-  "before": [
-   "Bitap",
-   "Boyer-Moore-Horspool",
-   "Two-way string-matching"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every candidate here is either a textbook staple (Boyer-Moore, KMP, Rabin-Karp, Aho-Corasick) or a mid-depth specialist name (Bitap, Two-way, Z-algorithm) that signals knowledge rather than an in-joke or an instantly recognised insider word, so none passes both tests.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "string-similarity-measure": {
-  "applied": true,
-  "before": [
-   "Tversky index",
-   "Ratcliff/Obershelp",
-   "Monge-Elkan"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Levenshtein, Hamming, Jaccard and cosine are the obvious answers, and the rarer measures (Sift4, Editex, Monge-Elkan, Tversky) are merely obscure rather than a clever-sounding move, so no measure here is both a deliberate show-off pick and rare among casual players.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "supercomputer-pre-2000": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "ILLIAC IV",
-   "Goodyear MPP",
-   "NYU Ultracomputer"
-  ],
-  "status": "draft",
-  "why": "Its famous story of a huge, over-budget machine that was only partly built and then ran for years as a research oddity is the one people retell.",
-  "womm": [
    "ILLIAC IV"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "ILLIAC IV",
+    "sceptic": "Casual players name Cray-1, Deep Blue or ENIAC, while ILLIAC IV is the knowing in-group nod to the late, over-budget SIMD array machine, a deliberate show-off pick rather than a famous default.",
+    "why": "Casual players name Cray-1 or Deep Blue. Show-offs reach for ILLIAC IV, the notoriously late and over-budget SIMD array machine that is the in-group example of early massively parallel computing."
+   }
   ]
  },
  "systemd-directive": {
-  "applied": true,
-  "before": [
-   "ExecCondition",
-   "OOMPolicy",
-   "SuccessExitStatus"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Casual players type the common directives (ExecStart, After, Restart), and the rarer hardening or odd-sounding ones like DynamicUser or LockPersonality are just mid-depth rather than a recognised in-joke or an insider signal.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
+ },
+ "tcp-congestion-control-algorithm": {
+  "applied": false,
+  "before": [
+   "TCP Vegas"
+  ],
+  "dropped": [],
+  "none": "Vegas is a textbook entry and the rest are either household names (Reno, CUBIC, BBR) or obscure research and kernel modules, so no answer works as a deliberate show-off move.",
+  "status": "approved",
   "womm": []
  },
  "template-engine": {
-  "applied": true,
-  "before": [
-   "Smarty",
-   "Genshi",
-   "Haml"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "The common answers (Jinja, Mustache, Handlebars, Smarty) are what casual players type, and the rest are merely obscure or mid-depth, so no template engine is a famous in-joke or a widely known insider word.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "terminal-emulator": {
   "applied": true,
   "before": [
-   "st",
-   "cool-retro-term",
    "Ghostty"
   ],
-  "by": "owner",
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "owner's pick (2026-11-28): Ghostty replaced rxvt as Works on my machine",
   "womm": [
-   "Ghostty"
+   {
+    "kind": "insider",
+    "name": "st",
+    "sceptic": "The two-letter suckless terminal is a recognised practitioner's flex among minimalist Linux users, who name it deliberately to signal they patch their own config.h, while casual players would type xterm, iTerm2 or GNOME Terminal.",
+    "why": "The suckless terminal. Minimalist Linux users name it to show they patch their own C source and config instead of using a mainstream terminal."
+   }
   ]
  },
  "test-framework": {
   "applied": true,
-  "before": [
-   "Hedgehog",
-   "easytest",
-   "nanospec"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "QuickCheck",
+    "sceptic": "Casual players type JUnit or pytest, while QuickCheck is the Haskell property-based testing original that show-offs deliberately name to signal functional-programming literacy, and it is neither a joke nor the obvious answer.",
+    "why": "Players who want to look like they know testing beyond JUnit and pytest type it. It is the original property-based testing tool, and naming it signals Haskell and functional-programming literacy. Casual players default to JUnit or pytest."
+   }
+  ]
  },
  "testing-technique": {
   "applied": true,
-  "before": [
-   "concolic testing",
-   "metamorphic testing",
-   "mutation testing"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "mutation testing",
+    "sceptic": "Mutation testing is a practitioner's word that a show-off types to look like they know testing from the inside, while casual players type unit, regression or smoke testing, and it is neither a household term nor so obscure that only specialists know it.",
+    "why": "Casual players type unit, regression or smoke testing. Practitioners who want to look sharp name mutation testing, the trick of injecting bugs to check whether the test suite catches them. It's a known insider technique but not a household one."
+   }
+  ]
+ },
+ "text-editor": {
+  "applied": false,
+  "before": [
+   "Helix",
+   "Kakoune"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "ed",
+    "sceptic": "'Ed is the standard text editor' is a beloved Unix in-joke and typing ed signals deep Unix lineage, while casual players name vim, nano, or Notepad instead.",
+    "why": "Show-offs type ed because 'ed is the standard text editor' is a Unix in-joke. It is the line-editor ancestor of vi and sed, and the pick signals real Unix lineage rather than casual use."
+   }
+  ]
  },
  "texture-compression-format": {
-  "applied": true,
-  "before": [
-   "ETC1",
-   "PVRTC",
-   "S3TC"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Every format here is either a standard that casual players name (DXT1, BC7, ASTC, S3TC, ETC1, PVRTC) or mid-depth jargon (Crunch, RGTC, ETC1S, 3Dc), and none is a famous joke or a signature insider word that show-offs reach for.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "time-series-database": {
   "applied": true,
-  "before": [
-   "RRDtool",
-   "Whisper",
-   "Gorilla"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "kdb+",
+    "sceptic": "kdb+ is the well-known finance/HFT practitioner's time-series database, famous alongside the terse q language, and casual players type InfluxDB or Prometheus while someone flaunting quant credentials types kdb+.",
+    "why": "The high-frequency-trading practitioner's answer, tied to the terse q language. Casual players type InfluxDB or Prometheus, while someone showing off their finance or quant background types kdb+."
+   }
+  ]
+ },
+ "timekeeping-bug": {
+  "applied": false,
+  "before": [
+   "Zune leap-year freeze"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Zune leap-year freeze",
+    "sceptic": "Casual players type Y2K or the 2038 problem, while the Zune's 31 Dec 2008 freeze is the in-joke show-offs bring up on purpose, famous mainly as a leap-year loop oddity rather than as an important or obvious bug.",
+    "why": "Casual players type Y2K; show-offs go for the Zune, the in-joke bug about 30GB players all freezing on 31 Dec 2008 and the loop that never exited on day 366. It's a crowd favourite, not the obvious answer."
+   }
+  ]
+ },
+ "top-level-domain": {
+  "applied": false,
+  "before": [
+   "su"
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "arpa",
+    "sceptic": "It is a real TLD that is mid-depth insider knowledge but not a famous in-joke, and the owner would likely see it as a textbook-adjacent answer rather than a show-off move.",
+    "why": "The original ARPANET TLD, still used for in-addr.arpa reverse DNS. Sysadmins type it to show they know DNS from the inside, not just the websites."
+   }
+  ],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "su",
+    "sceptic": "The still-living Soviet Union TLD is a famous in-joke that show-offs type deliberately, and casual players would not think of it.",
+    "why": "The Soviet Union's TLD, which outlived the country that created it. Players who know the in-joke type it to show they know about DNS zombies."
+   }
+  ]
  },
  "turing-award-winner": {
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Turing Award laureates are people, and naming a person shows knowledge rather than a clever move, so nothing passes both the intent and show-off tests.",
+  "status": "draft",
+  "womm": []
+ },
+ "typeface": {
   "applied": true,
   "before": [
-   "Charles Bachman",
-   "Leslie Lamport",
-   "Niklaus Wirth"
+   "Wingdings"
   ],
-  "by": "claude-manual",
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Papyrus",
+    "sceptic": "Papyrus is the internet's in-joke font (SNL Avatar sketch), typed as a knowing meme nod rather than because it's the first typeface people think of.",
+    "why": "The in-joke font of the internet (SNL's Avatar sketch, Ryan Gosling); people type it to show they get the meme."
+   },
+   {
+    "kind": "joke",
+    "name": "Wingdings",
+    "sceptic": "Wingdings is a famous oddity font with its own lore (the 'I hate Wingdings' gag, Q33NY), and typing it signals a nod to that folklore, though casual players may also type it as a plain well-known Windows font.",
+    "why": "The famous oddity font, from the 'I hate Wingdings' gag and the Q33NY 9/11 conspiracy; typed as a knowing nod to the lore."
+   }
+  ]
+ },
+ "unix-command": {
+  "applied": false,
+  "before": [
+   "yes"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "approved",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "yes",
+    "sceptic": "The task's own definition lists `yes` as the canonical insider pick for Unix command: casual players type ls or cat, while those wanting to show they know the field from the inside type this quirky tiny command.",
+    "why": "Practitioners name this tiny command that endlessly prints 'y' (used to auto-confirm prompts and to benchmark throughput) as a quirky pick, while casual players reach for ls or cat."
+   }
+  ]
  },
  "unix-daemon": {
   "applied": false,
@@ -1559,163 +2638,266 @@
    "fingerd",
    "talkd"
   ],
+  "dropped": [
+   {
+    "kind": "joke",
+    "name": "fingerd",
+    "sceptic": "The Morris worm and finger are known history, but fingerd is a mid-depth, mostly obscure daemon that casual players rarely type and show-offs rarely reach for, so it is neither a clear joke nor insider pick.",
+    "why": "A relic of the finger protocol and the daemon the 1988 Morris worm exploited. Show-offs bring it up as the famous Unix in-joke, while casual players name cron or sshd."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
   "status": "approved",
-  "why": "fingerd is the daemon behind the 1988 Morris worm, the famous Unix story people retell.",
-  "womm": [
-   "fingerd"
-  ]
+  "womm": []
  },
  "unix-shell": {
   "applied": true,
   "before": [
-   "rc",
-   "es",
-   "xonsh"
-  ],
-  "status": "draft",
-  "why": "Tom Duff's Plan 9 shell is a cult classic that show-offs cite as the cleaner, quirkier successor to the Bourne shell.",
-  "womm": [
    "rc"
-  ]
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "rc",
+    "sceptic": "Typing rc is a mid-depth Unix-lineage answer that people who know shells give plainly rather than a signature show-off move; the category's real insider/joke picks (e.g. fish, or esoteric shells) are more characteristic, and in doubt it is dropped.",
+    "why": "Plan 9 devotees type the Tom Duff shell to show they know the Unix lineage beyond bash and zsh. Casual players never reach for it."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "unix-signal": {
   "applied": true,
   "before": [
-   "SIGEMT",
-   "SIGINFO",
-   "SIGSTKFLT"
-  ],
-  "status": "draft",
-  "why": "Pressing Ctrl-T on a BSD or macOS terminal sends SIGINFO to print a status line, a well-known trick that show-offs love to mention.",
-  "womm": [
    "SIGINFO"
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "SIGINFO",
+    "sceptic": "It is a real practitioner's signal but mid-depth and BSD/macOS-specific, so it reads as obscure rather than a widely recognised in-joke, and the owner would likely not bet on it as the show-off move.",
+    "why": "Practitioners who use BSD or macOS know it as the Ctrl+T status request, e.g. poking a running dd. Linux lacks it, so naming it signals real hands-on knowledge."
+   }
+  ],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "SIGSTKFLT",
+    "sceptic": "It is the famous Linux oddity, a defined stack-fault signal the kernel never sends, and players type it deliberately to show off, while casual players name SIGKILL or SIGSEGV.",
+    "why": "The famous oddity: a Linux 'stack fault' signal that is defined but never sent by the kernel. Show-offs type it as the signal that exists but does nothing."
+   }
   ]
  },
  "version-control-system": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Darcs",
-   "Monotone",
-   "Pijul"
-  ],
-  "status": "draft",
-  "why": "Darcs's patch-theory model and its infamous exponential merge slowdowns make it the cult-classic VCS a show-off name-drops.",
-  "womm": [
    "Darcs"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Darcs",
+    "sceptic": "Darcs is the practitioner's hipster VCS name (Haskell, theory of patches) that show-offs drop to signal knowledge beyond git and SVN, while casual players almost never type it, so it passes both tests.",
+    "why": "The Haskell-written 'theory of patches' VCS is the classic name a show-off drops to signal they know version control beyond git and SVN. Casual players rarely type it, and it isn't the obvious or best answer."
+   }
   ]
  },
  "video-codec": {
   "applied": true,
   "before": [
-   "Cinepak",
-   "Theora",
-   "Dirac"
-  ],
-  "status": "draft",
-  "why": "Cinepak is the codec people retell from early CD-ROM and 90s QuickTime/Video for Windows, the one a show-off name-drops to sound like they remember the old video days.",
-  "womm": [
    "Cinepak"
+  ],
+  "dropped": [
+   {
+    "kind": "insider",
+    "name": "Cinepak",
+    "sceptic": "Cinepak is a mid-depth, textbook-level retro codec that anyone who knows 1990s multimedia history would type plainly, and it lacks the in-joke or practitioner-slang flavour of a true show-off pick.",
+    "why": "Casual players say H.264, MPEG or DivX. Typing Cinepak, the 1990s CD-ROM and early QuickTime/AVI codec, signals retro-multimedia know-how and is a familiar show-off pick for the category."
+   }
+  ],
+  "none": "the sceptic dropped every proposed pick",
+  "status": "draft",
+  "womm": []
+ },
+ "video-game-console": {
+  "applied": false,
+  "before": [
+   "Virtual Boy"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "Virtual Boy",
+    "sceptic": "Nintendo's infamous red-and-black flop is the go-to in-joke console that show-offs type on purpose to display knowledge of oddities, while casual players name Nintendo, PlayStation or Xbox.",
+    "why": "Nintendo's red-and-black 3D flop is the in-joke console that players name on purpose to show they know the oddities, while casual players stick to Nintendo, PlayStation and Xbox."
+   }
   ]
  },
  "video-game-console-1990s": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "Amiga CD32",
-   "Atari Jaguar",
    "Philips CD-i"
   ],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "Its infamous Zelda and Hotel Mario CD-i games, with their bizarre animation, are a famous in-joke and a story people still retell.",
   "womm": [
-   "Philips CD-i"
+   {
+    "kind": "joke",
+    "name": "Philips CD-i",
+    "sceptic": "Naming the CD-i is a deliberate in-joke nod to the Zelda/Hotel Mario cutscene memes, a flop casual players skip in favor of Sega, Nintendo or Sony, so it passes both tests.",
+    "why": "Players who want to show they know gaming's punchlines type it for the infamous Zelda and Hotel Mario CD-i cutscene memes. It is a deliberate in-joke, and casual players name Sega, Nintendo or Sony consoles instead."
+   }
   ]
  },
  "web-attack": {
   "applied": true,
   "before": [
-   "prototype pollution",
-   "DOM clobbering",
-   "tabnabbing"
-  ],
-  "status": "draft",
-  "why": "Its mechanism is a bizarre quirk, since plain HTML elements with matching ids or names silently overwrite JavaScript globals, which is the kind of oddity people love to show off.",
-  "womm": [
    "DOM clobbering"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Slowloris",
+    "sceptic": "Slowloris is a practitioner's name for a specific partial-header attack that casual players skip in favor of XSS, SQL injection or DDoS, so typing it signals insider knowledge without being a textbook staple or obscure.",
+    "why": "Players who skip XSS and SQL injection and want to look like they know the field reach for this. The animal name and the low-bandwidth trick of holding connections open with partial headers are a favorite with people who know web servers from the inside. Casual players say DDoS, not Slowloris."
+   }
+  ]
+ },
+ "web-browser": {
+  "applied": false,
+  "before": [
+   "Lynx"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Lynx",
+    "sceptic": "Lynx is the canonical insider answer for 'name a web browser': the text-mode browser is typed deliberately to show terminal and accessibility know-how, while casual players say Chrome, Firefox or Safari, and it is explicitly the listed example of an insider pick.",
+    "why": "The text-mode browser is the go-to clever answer for 'name a web browser': typing it signals you know the terminal and accessibility-testing side of the web, while casual players name Chrome, Firefox or Safari."
+   }
   ]
  },
  "web-framework": {
-  "applied": true,
-  "before": [
-   "CherryPy",
-   "Klein",
-   "Pippo"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Nothing here is a joke pick or a practitioner's shibboleth: the obscure entries (Klein, Pippo, Webware, CherryPy) are just mid-depth, and the famous ones (Rails, Express, Flask, Django) are the obvious answers.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "web-server": {
-  "applied": true,
-  "before": [
-   "Mongoose",
-   "Cherokee",
-   "Monkey HTTP Server"
-  ],
-  "by": "claude-manual",
+  "applied": false,
+  "before": [],
+  "dropped": [],
+  "none": "Web servers have no famous in-joke and no single insider word that show-offs reach for; the clever-sounding options (thttpd, darkhttpd, Yaws, Mongrel2) are merely obscure or mid-depth, while the famous ones (nginx, Apache httpd, IIS) are the obvious answers.",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
   "womm": []
  },
  "win32-api-function": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "DuplicateHandle",
-   "PulseEvent",
-   "RegisterWaitForSingleObject"
-  ],
-  "status": "draft",
-  "why": "Its documentation warns it is unreliable and it can lose wakeups, a well-known Windows oddity that people retell.",
-  "womm": [
    "PulseEvent"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "PulseEvent",
+    "sceptic": "PulseEvent is the well-known 'broken by design' Win32 function that Microsoft's docs warn against, so naming it is a deliberate insider nod that casual players wouldn't reach for, and it's famous mainly for being a notorious oddity rather than for being important.",
+    "why": "Win32 veterans name it as the notoriously broken function that Microsoft's own docs say is unreliable and should not be used, because it can miss waiters in a race. Typing it signals real familiarity with synchronization pitfalls, and casual players don't reach for it."
+   }
   ]
  },
  "window-manager": {
-  "applied": true,
+  "applied": false,
   "before": [
-   "dwm",
-   "Xmonad",
    "ratpoison"
   ],
-  "by": "claude-manual",
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "ratpoison: the WM whose name says it hates the mouse",
   "womm": [
-   "ratpoison"
+   {
+    "kind": "insider",
+    "name": "ratpoison",
+    "sceptic": "Its keyboard-only, no-decoration minimalism and punning name make it the classic insider show-off pick for window managers, which casual players would not type and which is neither famous nor merely obscure.",
+    "why": "A keyboard-only, GNU Screen-style window manager with no decorations, and a name that is itself a joke. Linux power users bring it up to show they live in the terminal. Casual players have never heard of it."
+   }
   ]
+ },
+ "windows-version": {
+  "applied": false,
+  "before": [
+   "Longhorn"
+  ],
+  "dropped": [],
+  "none": "",
+  "status": "draft",
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "Longhorn",
+    "sceptic": "Longhorn is the famous Vista codename and typing a codename instead of a shipped product name is a deliberate insider move that casual players (who type XP, 7, 10) rarely make, and it is the iconic one among codenames.",
+    "why": "Typing the Vista codename instead of a shipped product name signals you know the Windows history from the inside, and casual players type XP, 7 or 10 instead. It is the best-known codename, so it beats obscure ones like Cairo or Neptune."
+   }
+  ]
+ },
+ "woman-in-computing": {
+  "applied": true,
+  "before": [
+   "Grace Hopper"
+  ],
+  "dropped": [],
+  "none": "People categories get none: naming a woman in computing shows knowledge, not a clever move, and Grace Hopper is the obvious famous pick, which fails the test.",
+  "status": "draft",
+  "womm": []
  },
  "x86-cpu-feature-flag": {
   "applied": true,
-  "before": [
-   "TXT",
-   "XOP",
-   "3DNow!"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "joke",
+    "name": "3DNow!",
+    "sceptic": "A famously dead AMD extension with a quirky exclamation-mark name that people type as a retro in-joke, while casual players go for SSE, AVX or MMX.",
+    "why": "AMD's long-dead K6-2 answer to MMX, with the exclamation mark in the name. Show-offs type it as a retro in-joke to prove they remember the 90s CPU wars, and casual players going for SSE or AVX never think of it."
+   }
+  ]
  },
  "x86-instruction": {
   "applied": true,
-  "before": [
-   "VZEROUPPER",
-   "WBINVD",
-   "XLAT"
-  ],
-  "by": "claude-manual",
+  "before": [],
+  "dropped": [],
+  "none": "",
   "status": "draft",
-  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
-  "womm": []
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "LOADALL",
+    "sceptic": "Famous mainly as the undocumented 286/386 opcode (0F 05/0F 07) that enabled unreal mode, so naming it is a deliberate insider flex that casual players who know x86 would not type, unlike MOV or JMP.",
+    "why": "The famous undocumented 286/386 instruction behind unreal mode and old HIMEM.SYS tricks. Typing it signals you know x86 history from the inside, and casual players don't name it."
+   }
+  ]
  }
 }

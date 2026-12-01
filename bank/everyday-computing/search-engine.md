@@ -6,6 +6,9 @@ id: search-engine · domain: everyday-computing · status: draft
 - Google | Google Search | google.com (auto)
 - Bing | Microsoft Bing | bing.com (auto)
 
+## Works on my machine
+- Archie
+
 ## Null pointer exception
 - Baidu | Baidu Search | Baidu.com (auto)
 - Ask Jeeves | Ask.com | Ask (auto)
@@ -55,7 +58,6 @@ id: search-engine · domain: everyday-computing · status: draft
 - Lycos | Lycos Search | Lycos.com (auto)
 - Excite | Excite (web portal) | Excite Search | Excite.com (auto)
 - MetaCrawler | MetaCrawler.com (auto)
-- Archie (auto)
 
 ## Heisenbug
 - Najdi.si (auto)

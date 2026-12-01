@@ -7,6 +7,7 @@ id: elf-section · domain: os-systems · status: draft
 - .data (auto)
 
 ## Works on my machine
+- .note.GNU-stack
 
 ## Null pointer exception
 - .symtab | symbol table (auto)
@@ -73,7 +74,6 @@ id: elf-section · domain: os-systems · status: draft
 - .eh_frame_hdr (auto)
 - .tdata (auto)
 - .tbss (auto)
-- .note.GNU-stack (auto)
 - .note.gnu.property (auto)
 - .rodata.str1.1 (auto)
 - .debug_aranges (auto)

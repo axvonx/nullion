@@ -7,7 +7,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Linear congruential generator | JDKRandom | LCG | linear congruential (auto)
 
 ## Works on my machine
-- Middle-square method | middle square | von Neumann middle-square
+- RANDU | RANDU generator
 
 ## Null pointer exception
 - PCG | Permuted congruential generator | PCG64 (auto)
@@ -63,7 +63,6 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Yarrow | Yarrow algorithm (auto)
 - Wichmann-Hill (auto)
 - Threefry (auto)
-- RANDU | RANDU generator (auto)
 - Knuth's subtractive generator | ran3 (auto)
 - Lehmer generator | Lehmer random number generator | Lehmer RNG (auto)
 - xoroshiro128** (auto)
@@ -86,6 +85,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - xorwow (auto)
 - Salsa20 (auto)
 - Blum Blum Shub | BBS (auto)
+- Middle-square method | middle square | von Neumann middle-square (auto)
 
 ## Bit Flip
 - Self-shrinking generator

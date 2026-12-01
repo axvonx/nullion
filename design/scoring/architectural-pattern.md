@@ -1,16 +1,16 @@
 # Scoring: architectural-pattern (Name an architectural pattern)
 
-67 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+66 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 8 (12%) | 8 | 0 |
-| npe | 31 (46%) | 32 | 0 |
+| npe | 31 (47%) | 31 | 0 |
 | leak | 2 (3%) | 2 | 0 |
-| race | 2 (3%) | 2 | 0 |
-| heisenbug | 24 (36%) | 23 | 0 |
+| race | 1 (2%) | 1 | 0 |
+| heisenbug | 24 (36%) | 24 | 0 |
 
-Same tier as today: 66/67 (99%).
+Same tier as today: 66/66 (100%).
 
 ## Off-by-one (8)
 
@@ -24,9 +24,9 @@ Publish–subscribe 4.4 [4411c 2985q 0f 0s], Peer-to-peer 4.4 [9034c 2025q 1f 0s
 
 Passive view 1.7 [0c 46q 0f 0s], Hierarchical model-view-controller 1.0* [0c 426q 0f 0s]
 
-## Race condition (2)
+## Race condition (1)
 
-Strangler fig pattern 1.9 [2996c 0q 0f 0s], Model-View-Intent 1.1 [0c 11q 0f 0s]
+Model-View-Intent 1.1 [0c 11q 0f 0s]
 
 ## Heisenbug (24)
 

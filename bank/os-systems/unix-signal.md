@@ -10,7 +10,7 @@ id: unix-signal · domain: os-systems · status: draft
 - SIGABRT | ABRT | SIGIOT | IOT (auto)
 
 ## Works on my machine
-- SIGINFO
+- SIGSTKFLT | STKFLT
 
 ## Null pointer exception
 - SIGALRM | ALRM (auto)
@@ -48,7 +48,6 @@ id: unix-signal · domain: os-systems · status: draft
 - SIGKAP | KAP (auto)
 - SIGGRANT (auto)
 - SIGEMT | EMT (auto)
-- SIGSTKFLT | STKFLT (auto)
 - SIGIO | SIGPOLL (auto)
 - SIGPROF | PROF (auto)
 - SIGSYS | SIGUNUSED | SYS | bad system call (auto)
@@ -66,6 +65,7 @@ id: unix-signal · domain: os-systems · status: draft
 - SIGVIRT | VIRT (auto)
 - SIGMSG | MSG (auto)
 - SIGSAK | secure attention key (auto)
+- SIGINFO (auto)
 
 ## Bit Flip
 - SIGLWP | LWP
