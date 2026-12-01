@@ -6,8 +6,11 @@ state point the module's path globals at a temporary directory. Run: python3 -I 
 """
 import importlib.util
 import json
+import urllib.parse
+import contextlib
 import os
 import pathlib
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -374,6 +377,46 @@ class Pins(unittest.TestCase):
         bad["contenders"]["bitflip"][0]["name"] = "A"
         with self.assertRaisesRegex(ValueError, "only one place"):
             self.run_pins(bad)
+
+
+class ObviousMatcherGate(unittest.TestCase):
+    """The obvious-coverage gate asks the game's matcher (2026-11-30: a Python key check passed five lists that
+    approval then failed)."""
+
+    TITLE = "thing (draft): every obvious answer is accepted"
+
+    def run_gate(self, code: int, assertions: list[dict] | None):
+        def fake_run(cmd, **kw):
+            out = next(a.split("=", 1)[1] for a in cmd if a.startswith("--outputFile="))
+            if assertions is not None:
+                pathlib.Path(out).write_text(json.dumps({"testResults": [{"assertionResults": assertions}]}))
+            self.env = kw["env"]
+            return subprocess.CompletedProcess(cmd, code, stdout="", stderr="vitest output")
+        with mock.patch.object(P.subprocess, "run", fake_run), mock.patch.object(P.BE, "reindex", lambda: None), \
+                mock.patch.object(P.BE, "bank_lock", contextlib.nullcontext):
+            got = P.matcher_rejects("thing")
+        self.assertEqual(self.env["NULLION_OBVIOUS_DRAFTS"], "thing")
+        return got
+
+    def test_pass_and_rejects(self):
+        self.assertEqual(self.run_gate(0, [{"title": self.TITLE, "status": "passed"}]), [])
+        enc = urllib.parse.quote(json.dumps(["PCG32", "x] END", "Array[5]"]))
+        fail = {"title": self.TITLE, "status": "failed", "failureMessages": [f"AssertionError: OBVIOUS-REJECTED {enc} END: expected"]}
+        self.assertEqual(self.run_gate(1, [fail]), ["PCG32", "x] END", "Array[5]"])
+
+    def test_a_broken_run_is_loud_not_a_pass(self):
+        with self.assertRaises(P.PipelineError):
+            self.run_gate(1, None)  # vitest crashed: no report
+
+    def test_a_skipped_test_is_not_a_pass(self):  # a renamed or skipped test exits 0 too (console.log is swallowed)
+        with self.assertRaises(P.PipelineError):
+            self.run_gate(0, [{"title": self.TITLE, "status": "skipped"}])
+        with self.assertRaises(P.PipelineError):
+            self.run_gate(0, [])
+
+    def test_another_failure_is_loud(self):  # both lists present: not a reject list
+        with self.assertRaisesRegex(P.PipelineError, "both"):
+            self.run_gate(1, [{"title": self.TITLE, "status": "failed", "failureMessages": ["has both obvious/ and obvious-draft/"]}])
 
 
 class RepickWomm(unittest.TestCase):

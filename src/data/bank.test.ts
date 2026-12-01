@@ -169,6 +169,21 @@ describe('answer sources (bank/sources, scripts/bank/source-names.py) and hint o
   });
 });
 
+describe('links stay keyed to the tiers in every category (scripts/bank/bankedit.py prunes on each write)', () => {
+  const files = import.meta.glob('../../bank/links/*.json', { eager: true, import: 'default' }) as Record<string, { answers: Record<string, string> }>;
+  // Approval failed on Inbox lines left in drafts' links files (2026-11-30: matrix-factorization, design-pattern): the
+  // check covered approved categories only, so leftovers from before bankedit went unseen until approval day.
+  it('no category, draft or retired included, has a links key that is not one of its tiered answers', () => {
+    const stale = ALL.flatMap((c) => {
+      const f = files[`../../bank/links/${c.id}.json`];
+      if (!f) return [];
+      const names = new Set(c.entries.map((e) => e.name));
+      return Object.keys(f.answers).filter((k) => !names.has(k)).map((k) => `${c.id}: ${k}`);
+    });
+    expect(stale, 'links keys that are not answers (drop them; bankedit.write keeps them in step from here)').toEqual([]);
+  });
+});
+
 describe('search queries (bank/search, scripts/bank/search-names.py)', () => {
   const files = import.meta.glob('../../bank/search/*.json', { eager: true, import: 'default' }) as Record<string, Record<string, string>>;
   it('every approved category has a search file whose keys are exactly its answers and whose queries are plain, non-empty, never URLs', async () => {

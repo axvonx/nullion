@@ -53,6 +53,7 @@ import shutil
 import signal
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.parse
 from datetime import datetime, timezone
@@ -1150,6 +1151,35 @@ def obvious_path(cid: str) -> pathlib.Path:
                 OBVIOUS_DRAFT / f"{cid}.json")
 
 
+def matcher_rejects(cid: str) -> list[str]:
+    """The category's obvious names and aliases the GAME's matcher rejects (src/core/match.ts, via the opt-in draft
+    check in src/data/obvious.test.ts): exactly what approval tests. A Python key check passed groups whose aliases the
+    matcher rejects (ambiguous ones: 'PCG32'; other forms: 'Hopfield net'), and five lists failed only at approval."""
+    # Under the bank lock: the test reads bank/index.md and every obvious list, which parallel jobs rewrite.
+    title = f"{cid} (draft): every obvious answer is accepted"
+    with BE.bank_lock(), tempfile.TemporaryDirectory() as tmp:
+        BE.reindex()
+        report = pathlib.Path(tmp) / "vitest.json"
+        try:
+            r = subprocess.run(["npx", "vitest", "run", "src/data/obvious.test.ts", "-t", "(draft)", "--reporter=json",
+                                f"--outputFile={report}"], cwd=REPO, capture_output=True, text=True, timeout=300,
+                               env={**os.environ, "NULLION_OBVIOUS_DRAFTS": cid})
+        except subprocess.TimeoutExpired as e:
+            raise PipelineError(f"{cid}: the obvious-list matcher check timed out after 300 s") from e
+        results = json.loads(report.read_text()) if report.exists() else {}
+    # The test's own verdict, found by its title: a skipped, renamed or crashed test is loud, never a pass.
+    got = [a for f in results.get("testResults", []) for a in f.get("assertionResults", []) if a.get("title") == title]
+    if len(got) != 1 or got[0].get("status") not in ("passed", "failed"):
+        raise PipelineError(f"{cid}: the obvious-list matcher check did not run cleanly (exit {r.returncode}):\n"
+                            f"{(r.stdout + r.stderr)[-1500:]}")
+    if got[0]["status"] == "passed":
+        return []
+    m = re.search(r"OBVIOUS-REJECTED (\S+) END", "\n".join(got[0].get("failureMessages", [])))
+    if not m:  # failed on something else (both lists present, no list, not in the index): its message says what
+        raise PipelineError(f"{cid}: the obvious-list matcher check failed: {got[0].get('failureMessages', ['?'])[0][:800]}")
+    return json.loads(urllib.parse.unquote(m.group(1)))
+
+
 def apply_obvious(run: Run, path: pathlib.Path) -> None:
     """Put every obvious answer in a tier (apply-obvious.py), then gate: all of them playable, and the Bit Flip not one."""
     out = py(run, "recall", "apply-obvious.py", run.cid)  # its write locks itself (bankedit)
@@ -1161,6 +1191,11 @@ def apply_obvious(run: Run, path: pathlib.Path) -> None:
     missing = [g["name"] for g in groups if not any(wm.key(n) in owned for n in [g["name"], *g.get("aliases", [])])]
     if missing:
         run.gate("recall", "obvious coverage", "fail", f"{len(missing)}/{len(groups)} obvious answers still rejected: {missing[:8]}")
+    rejected = matcher_rejects(run.cid)
+    if rejected:
+        run.gate("recall", "obvious coverage", "fail", f"the game's matcher rejects {len(rejected)} obvious names or aliases "
+                 f"(approval would fail src/data/obvious.test.ts): {rejected[:10]}: add the alias to its answer, or drop "
+                 f"it from {path.relative_to(REPO)} if it is ambiguous or not what players type, then rerun with --from recall")
     # The Bit Flip is the one deep cut nobody reaches for; an obvious answer there (CSV for serialization formats) is
     # a bad pin, whoever chose it.
     obvious_keys = {wm.key(n) for g in groups for n in [g["name"], *g.get("aliases", [])]}
