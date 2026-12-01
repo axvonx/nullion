@@ -18,21 +18,21 @@
   "womm": []
  },
  "acpi-table": {
-  "applied": false,
+  "applied": true,
   "before": [
    "WPBT"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "WPBT",
-    "sceptic": "Strongest case against: it's a mid-depth firmware fact few ordinary players would type sincerely (so test 2 passes), but its reputation as the 'legit rootkit' table is well known in security and firmware circles, from the Microsoft/Lenovo Superfish-era bloatware and Absolute Computrace/LoJax persistence stories (and the Microsoft advisory on WPBT abuse), which makes it the insider show-off answer, so it holds.",
+    "sceptic": "the owner dropped it (2026-11-30): merely obscure or history trivia, not a show-off pick",
     "why": "Firmware people type it to show they know ACPI from the security side. The Windows Platform Binary Table lets the BIOS hand Windows an executable to run at every boot. It is known as the 'legit rootkit' hook, abused in the Lenovo Superfish-era bloatware and Absolute Computrace/LoJax persistence stories. Ordinary players don't reach for it sincerely."
    }
-  ]
+  ],
+  "none": "the owner dropped the proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "apple-macintosh-model": {
   "applied": false,
@@ -84,21 +84,21 @@
   ]
  },
  "arm-core": {
-  "applied": false,
+  "applied": true,
   "before": [
    "ARM1"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "ARM1",
-    "sceptic": "Strongest case against: it's an obscure 1985 chip few would type sincerely, but that's a point for it (nobody answers it sincerely over Cortex-A/ARM7TDMI), and it has a well-known reputation: the Wilson/Furber first-silicon-worked-first-time story and the chip that ran off leakage current with power disconnected, a staple of computing-history lore that people cite to signal, so it holds as an insider pick.",
+    "sceptic": "the owner dropped it (2026-11-30): merely obscure or history trivia, not a show-off pick",
     "why": "Typed by people who know the history from the inside: the original 1985 Acorn core by Sophie Wilson and Steve Furber, whose first silicon worked first time and famously ran from leakage current with the power supply effectively disconnected. Almost nobody reaches for it sincerely over Cortex-A or ARM7TDMI, but the lore makes it the show-off answer."
    }
-  ]
+  ],
+  "none": "the owner dropped the proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "assistive-technology": {
   "applied": true,
@@ -220,21 +220,21 @@
   ]
  },
  "bus-standard": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Zorro"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "Zorro",
-    "sceptic": "Strongest case against: it is a specialist fact only Amiga owners would type sincerely, so it might be mere obscurity; but it holds up as an insider pick because Zorro II/III with Autoconfig is retrocomputing's well-known 'plug-and-play years before PC' brag, and Amiga fans cite it to signal they know the machine from the inside.",
+    "sceptic": "the owner dropped it (2026-11-30): merely obscure or history trivia, not a show-off pick",
     "why": "Amiga people type it to show they know the machine from the inside. It is the Amiga's Zorro II/III expansion bus, known for its Autoconfig plug-and-play, years ahead of PC buses. Retrocomputing circles bring it up as the cool bus that PC ISA owners never got."
    }
-  ]
+  ],
+  "none": "the owner dropped the proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "cache-replacement-policy": {
   "applied": false,
@@ -262,21 +262,21 @@
   ]
  },
  "ci-service": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Tinderbox"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "Tinderbox",
-    "sceptic": "Strongest case against: it is obscure to most players and a specialist could cite it as a mere fact, but it holds because Mozilla's Tinderbox with its 'burning tree' lore is a famous old-guard shibboleth that veterans bring up to signal they remember CI before Jenkins, and nobody would type it sincerely as an ordinary answer.",
+    "sceptic": "the owner dropped it (2026-11-30): merely obscure or history trivia, not a show-off pick",
     "why": "Mozilla's original build-and-test dashboard, where a 'burning' or red tree meant the checkin-freeze lore of the 1990s-2000s browser wars. Typing it signals you remember CI before Jenkins, and old-guard Mozilla hackers still bring it up."
    }
-  ]
+  ],
+  "none": "the owner dropped the proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "clustering-algorithm": {
   "applied": false,
@@ -1025,21 +1025,21 @@
   ]
  },
  "git-hosting-service": {
-  "applied": false,
+  "applied": true,
   "before": [
    "repo.or.cz"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "repo.or.cz",
-    "sceptic": "Strongest case against: it is obscure to most tech-literate players, who would sincerely type GitHub, GitLab or Bitbucket, and a specialist could cite it as a mere fact; but it holds as the insider deep cut, since it is widely known in git and kernel circles as the first public git host (Petr Baudis, 2006, Girocco), and its odd .cz domain is the nameable lore people drop to signal they know git from the inside.",
+    "sceptic": "the owner dropped it (2026-11-30): merely obscure or history trivia, not a show-off pick",
     "why": "Git veterans type it to show they remember public git hosting before GitHub. Petr Baudis started it in 2006 as the first public git host, and it still runs on his Girocco software. The odd .cz domain and its place in early git and kernel-community history make it a known deep cut that people use to signal they know the field from the inside."
    }
-  ]
+  ],
+  "none": "the owner dropped the proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "git-subcommand": {
   "applied": false,
@@ -1612,21 +1612,21 @@
   "womm": []
  },
  "mcmc-sampling-algorithm": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Coupling from the past"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "Coupling from the past",
-    "sceptic": "Strongest case against: it is a specialist fact that most tech-literate players wouldn't type sincerely, and its fame is mostly among statisticians, so it could be merely obscure; but it is a known 'perfect sampling' curiosity (Propp-Wilson) that MCMC people cite as the clever, counterintuitive outlier, though that reputation is narrow and I'm not certain many in the wider field would recognise it, so this is a marginal hold.",
+    "sceptic": "the owner dropped it (2026-11-30): merely obscure or history trivia, not a show-off pick",
     "why": "Players type it to show they know MCMC from the inside: Propp and Wilson's 1996 trick runs chains from the past until they coalesce, giving exact 'perfect' samples with no burn-in guesswork. It is known as the counterintuitive, clever outlier among samplers."
    }
-  ]
+  ],
+  "none": "the owner dropped the proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "media-player": {
   "applied": false,
@@ -1673,22 +1673,23 @@
   ]
  },
  "memory-technology": {
-  "applied": false,
+  "applied": true,
   "before": [
    "core memory",
    "NVRAM"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "core memory",
-    "sceptic": "Strongest case against: a tech-literate player might type it sincerely as a plain historical memory type, but most would reach for RAM, DRAM or SSD first; it is known in the field as the etymology deep cut (the 'core dump' and 'out of core' lineage, plus Apollo core rope memory lore), so people bring it up to signal insider knowledge, and the case held.",
+    "sceptic": "the owner dropped it (2026-11-30): merely obscure or history trivia, not a show-off pick",
     "why": "A show-off types it to signal they know why Unix still says 'core dump' and 'out of core', which come from hand-threaded magnetic-core planes (and the Apollo core rope memory lore). The field treats it as the etymology deep cut, so it is a historical flex rather than an answer most people would give sincerely."
    }
-  ]
+  ],
+  "none": "the owner dropped the proposed pick",
+  "note": "owner's hand picks were core memory + NVRAM; owner dropped core memory 2026-11-30, NVRAM stays",
+  "status": "draft",
+  "womm": []
  },
  "microprocessor": {
   "applied": true,
@@ -1769,17 +1770,17 @@
  "neural-network-architecture": {
   "applied": true,
   "before": [],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "Neocognitron",
-    "sceptic": "Strongest case against: it is a mid-depth textbook name that an ordinary Hacker News reader would rarely type sincerely, so it does not fail test 2 as a plain answer; its reputation as the clever answer is real and nameable: Fukushima's 1980 'CNN before CNNs' is the standard priority-claim deep cut in the Schmidhuber-style 'who really invented it' banter, so it holds as an insider pick.",
+    "sceptic": "the owner dropped it (2026-11-30): merely obscure or history trivia, not a show-off pick",
     "why": "Typed by people who know deep learning history: Fukushima's 1980 'CNN before CNNs'. Citing it as the true ancestor of convolutional nets (before LeNet) is the standard priority-claim one-upmanship, and it feeds the Schmidhuber-style 'who really invented it' banter."
    }
-  ]
+  ],
+  "none": "the owner dropped the proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "non-cryptographic-hash-function": {
   "applied": false,
@@ -2356,21 +2357,21 @@
   "womm": []
  },
  "static-site-generator": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Hakyll"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "Hakyll",
-    "sceptic": "Strongest case against: it is merely a niche tool that Haskell users sincerely run, and an ordinary HN reader would type Jekyll or Hugo, so it is not a sincere answer for them; but it is also known as the Haskell SSG, the stock cheeky answer Haskell people bring up to signal (alongside xmonad and pandoc), and it passes as an insider pick, so it holds.",
+    "sceptic": "the owner dropped it (2026-11-30): merely obscure or history trivia, not a show-off pick",
     "why": "Typed by Haskell-minded players to show they know the field from the inside. Its reputation is as the Haskell static site generator: the site is configured as Haskell code in a DSL, and many Haskell bloggers' personal sites run on it. An ordinary HN reader would name Jekyll or Hugo instead."
    }
-  ]
+  ],
+  "none": "the owner dropped the proposed pick",
+  "status": "draft",
+  "womm": []
  },
  "storage-engine": {
   "applied": false,

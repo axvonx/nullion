@@ -8,9 +8,6 @@ id: bus-standard · domain: hardware-security-history · status: draft
 - Lightning | Apple Lightning | Lightning connector (auto)
 - VGA | Video Graphics Array | D-Sub 15 (auto)
 
-## Works on my machine
-- Zorro
-
 ## Null pointer exception
 - I2C | I²C | IIC | I2C bus | Inter-Integrated Circuit (auto)
 - PCI | PCI Local Bus | Peripheral Component Interconnect | Conventional PCI (auto)
@@ -95,6 +92,7 @@ id: bus-standard · domain: hardware-security-history · status: draft
 - Greybus (auto)
 - VMEbus | VME | VERSAmodule Eurocard bus (auto)
 - NuBus | Apple NuBus (auto)
+- Zorro (auto)
 
 ## Bit Flip
 - IPMB

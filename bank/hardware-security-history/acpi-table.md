@@ -6,9 +6,6 @@ id: acpi-table · domain: hardware-security-history · status: draft
 - DSDT | Differentiated System Description Table (auto)
 - SSDT | Secondary System Description Table (auto)
 
-## Works on my machine
-- WPBT
-
 ## Null pointer exception
 - RSDP | rsdp table | Root System Description Pointer (auto)
 - MADT | apic description table | Multiple APIC Description Table (auto)
@@ -71,6 +68,7 @@ id: acpi-table · domain: hardware-security-history · status: draft
 - SPCR | console redirection table | Serial Port Console Redirection Table (auto)
 - BGRT | Boot Graphics Resource Table (auto)
 - SLIC | software licensing table | Software Licensing Description Table (auto)
+- WPBT (auto)
 
 ## Bit Flip
 - PMTT | memory topology table

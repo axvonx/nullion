@@ -13,7 +13,6 @@ id: memory-technology · domain: hardware-security-history · status: draft
 - cache memory | CPU cache | processor cache (auto)
 
 ## Works on my machine
-- core memory | magnetic core memory | magnetic core
 - NVRAM | non-volatile RAM
 
 ## Null pointer exception
@@ -42,6 +41,7 @@ id: memory-technology · domain: hardware-security-history · status: draft
 ## Memory leak
 - High Bandwidth Memory | HBM | HBM2 | HBM3 (auto)
 - CompactFlash | CF card | CompactFlash card (auto)
+- core memory | magnetic core memory | magnetic core (auto)
 
 ## Race condition
 - 3D XPoint | Optane | XPoint | Intel Optane (auto)

@@ -5,9 +5,6 @@ id: static-site-generator · domain: languages-tools · status: draft
 ## Off-by-one
 - Next.js | next | nextjs (auto)
 
-## Works on my machine
-- Hakyll
-
 ## Null pointer exception
 - GitBook (auto)
 - Hexo (auto)
@@ -46,6 +43,7 @@ id: static-site-generator · domain: languages-tools · status: draft
 - Docsify (auto)
 - React Static (auto)
 - Publii (auto)
+- Hakyll (auto)
 
 ## Race condition
 - mdBook (auto)

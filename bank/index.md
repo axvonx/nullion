@@ -35,10 +35,10 @@
 | lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 107 | 105 | 4 |
 | map-projection | Name a map projection | data-graphics-algorithms | retired | 114 | 112 | 62 |
 | matrix-factorization | Name a matrix factorization | data-graphics-algorithms | draft | 54 | 53 | 10 |
-| mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 64 | 0 |
+| mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 65 | 0 |
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | draft | 61 | 59 | 1 |
-| neural-network-architecture | Name a neural network architecture | data-graphics-algorithms | draft | 111 | 109 | 1 |
+| neural-network-architecture | Name a neural network architecture | data-graphics-algorithms | draft | 111 | 110 | 1 |
 | non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 83 | 81 | 3 |
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | draft | 64 | 62 | 0 |
 | numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | draft | 57 | 56 | 5 |
@@ -85,14 +85,14 @@
 | web-browser | Name a web browser | everyday-computing | draft | 120 | 118 | 9 |
 | windows-version | Name a Windows version | everyday-computing | draft | 53 | 51 | 2 |
 | aapi-computing-pioneer | Name an Asian American or Pacific Islander computing pioneer | hardware-security-history | draft | 115 | 114 | 14 |
-| acpi-table | Name an ACPI table | hardware-security-history | draft | 61 | 59 | 1 |
+| acpi-table | Name an ACPI table | hardware-security-history | draft | 61 | 60 | 1 |
 | apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | draft | 66 | 64 | 1 |
-| arm-core | Name an ARM core | hardware-security-history | draft | 87 | 85 | 7 |
+| arm-core | Name an ARM core | hardware-security-history | draft | 87 | 86 | 7 |
 | black-computing-pioneer | Name a Black pioneer in computing | hardware-security-history | draft | 35 | 34 | 8 |
 | block-cipher | Name a block cipher | hardware-security-history | approved | 111 | 109 | 0 |
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | draft | 56 | 55 | 0 |
 | bootloader | Name a bootloader | hardware-security-history | draft | 62 | 61 | 0 |
-| bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | draft | 83 | 81 | 0 |
+| bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | draft | 83 | 82 | 0 |
 | computing-benchmark | Name a computing benchmark | hardware-security-history | draft | 159 | 157 | 7 |
 | cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 69 | 67 | 5 |
 | cpu-socket | Name a CPU socket | hardware-security-history | draft | 77 | 76 | 3 |
@@ -119,7 +119,7 @@
 | lgbtq-person-in-computing | Name an LGBTQ+ person in computing | hardware-security-history | draft | 18 | 17 | 0 |
 | logic-gate | Name a logic gate | hardware-security-history | draft | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | draft | 710 | 708 | 28 |
-| memory-technology | Name a computer memory technology | hardware-security-history | draft | 42 | 38 | 5 |
+| memory-technology | Name a computer memory technology | hardware-security-history | draft | 42 | 39 | 5 |
 | microprocessor | Name a microprocessor | hardware-security-history | draft | 92 | 90 | 0 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | draft | 65 | 64 | 0 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 57 | 55 | 4 |
@@ -142,7 +142,7 @@
 | bug | Name a type of bug | languages-tools | approved | 117 | 91 | 0 |
 | bug-tracker | Name a bug tracker | languages-tools | draft | 60 | 59 | 1 |
 | build-tool | Name a build tool | languages-tools | draft | 79 | 77 | 0 |
-| ci-service | Name a continuous integration service | languages-tools | draft | 61 | 59 | 1 |
+| ci-service | Name a continuous integration service | languages-tools | draft | 61 | 60 | 1 |
 | code-formatter | Name a code formatter | languages-tools | draft | 142 | 141 | 10 |
 | code-smell | Name a code smell | languages-tools | draft | 109 | 108 | 6 |
 | compiler | Name a compiler | languages-tools | approved | 203 | 198 | 27 |
@@ -156,7 +156,7 @@
 | domain-specific-language | Name a domain-specific language | languages-tools | draft | 335 | 334 | 17 |
 | frontend-ui-library | Name a front-end UI library | languages-tools | draft | 78 | 76 | 0 |
 | garbage-collection-algorithm | Name a garbage collection algorithm | languages-tools | approved | 44 | 42 | 0 |
-| git-hosting-service | Name a git hosting service | languages-tools | draft | 58 | 56 | 1 |
+| git-hosting-service | Name a git hosting service | languages-tools | draft | 58 | 57 | 1 |
 | git-subcommand | Name a git subcommand | languages-tools | approved | 159 | 157 | 1 |
 | ide | Name an IDE | languages-tools | draft | 70 | 69 | 0 |
 | javascript-engine | Name a JavaScript engine | languages-tools | draft | 44 | 43 | 0 |
@@ -176,7 +176,7 @@
 | software-metric | Name a software metric | languages-tools | draft | 75 | 73 | 0 |
 | state-management-library | Name a state management library | languages-tools | draft | 61 | 59 | 1 |
 | static-analysis-tool | Name a static analysis tool | languages-tools | draft | 112 | 111 | 1 |
-| static-site-generator | Name a static site generator | languages-tools | draft | 368 | 366 | 3 |
+| static-site-generator | Name a static site generator | languages-tools | draft | 368 | 367 | 3 |
 | template-engine | Name a template engine | languages-tools | draft | 68 | 67 | 1 |
 | terminal-emulator | Name a terminal emulator | languages-tools | draft | 77 | 75 | 0 |
 | test-framework | Name a test framework | languages-tools | draft | 79 | 77 | 0 |

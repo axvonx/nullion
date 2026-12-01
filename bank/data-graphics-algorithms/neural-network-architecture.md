@@ -6,9 +6,6 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: d
 - Convolutional neural network | CNN | ConvNet (auto)
 - Transformer | transformer network | transformer model (auto)
 
-## Works on my machine
-- Neocognitron
-
 ## Null pointer exception
 - Autoencoder | autoencoder network (auto)
 - Graph neural network | GNN (auto)
@@ -121,6 +118,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: d
 - Graph isomorphism network (auto)
 - Stacked autoencoder | SAE (auto)
 - Memory network | MemNN (auto)
+- Neocognitron (auto)
 
 ## Bit Flip
 - Compositional pattern-producing network | CPPN

@@ -1,16 +1,16 @@
 # Scoring: memory-technology (Name a computer memory technology)
 
-39 answers (Bit Flip and Works on my machine left out); 10 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+40 answers (Bit Flip and Works on my machine left out); 10 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 8 (21%) | 8 | 0 |
-| npe | 21 (54%) | 21 | 0 |
-| leak | 2 (5%) | 2 | 0 |
+| off-by-one | 8 (20%) | 8 | 0 |
+| npe | 21 (52%) | 22 | 0 |
+| leak | 3 (8%) | 2 | 0 |
 | race | 4 (10%) | 4 | 0 |
 | heisenbug | 4 (10%) | 4 | 0 |
 
-Same tier as today: 39/39 (100%).
+Same tier as today: 39/40 (98%).
 
 ## Off-by-one (8)
 
@@ -18,11 +18,11 @@ RAM 6.7 [21291c 0q 0f 0s], read-only memory 5.3 [8343c 0q 0f 0s], flash memory 5
 
 ## Null pointer exception (21)
 
-DDR4 4.3 [11384c 0q 0f 0s], SDRAM 4.2 [4465c 29q 0f 0s], VRAM 4.1 [0c 87q 0f 0s], solid-state drive 4.0* [16599c 6753q 0f 0s], SRAM 3.4 [6127c 0q 0f 0s], floppy disk 3.0* [27043c 140q 3f 0s], ECC memory 2.8 [3812c 0q 0f 0s], EEPROM 2.7 [4539c 354q 0f 0s], EPROM 2.6 [2768c 0q 0f 0s], magnetic tape 2.5 [4200c 90q 1f 0s], PROM 2.5 [0c 0q 0f 0s], NVRAM 2.5 [1446c 5q 0f 0s], GDDR 2.4 [1510c 0q 0f 0s], LPDDR 2.3 [7277c 0q 0f 0s], serial flash 2.0 [0c 0q 0f 0s], NOR flash 2.0 [0c 0q 0f 0s], DVD 2.0* [25768c 0q 0f 0s], SD card 2.0* [21625c 2715q 0f 0s], USB flash drive 2.0* [11495c 3759q 0f 0s], CD-ROM 2.0* [7696c 730q 0f 0s], NAND flash 2.0* [0c 0q 0f 0s]
+DDR4 4.3 [11384c 0q 0f 0s], SDRAM 4.2 [4465c 29q 0f 0s], VRAM 4.1 [0c 87q 0f 0s], solid-state drive 4.0* [16599c 6753q 0f 0s], SRAM 3.4 [6127c 0q 0f 0s], floppy disk 3.0* [27043c 140q 3f 0s], ECC memory 2.8 [3812c 0q 0f 0s], persistent memory 2.7 [202c 28q 0f 0s], EEPROM 2.7 [4539c 354q 0f 0s], EPROM 2.6 [2768c 0q 0f 0s], magnetic tape 2.5 [4200c 90q 1f 0s], PROM 2.5 [0c 0q 0f 0s], GDDR 2.4 [1510c 0q 0f 0s], LPDDR 2.3 [7277c 0q 0f 0s], serial flash 2.0 [0c 0q 0f 0s], NOR flash 2.0 [0c 0q 0f 0s], DVD 2.0* [25768c 0q 0f 0s], SD card 2.0* [21625c 2715q 0f 0s], USB flash drive 2.0* [11495c 3759q 0f 0s], CD-ROM 2.0* [7696c 730q 0f 0s], NAND flash 2.0* [0c 0q 0f 0s]
 
-## Memory leak (2)
+## Memory leak (3)
 
-High Bandwidth Memory 1.8 [13416c 0q 0f 0s], CompactFlash 1.0* [3555c 53q 0f 0s]
+core memory 1.9 [7035c 0q 0f 0s], High Bandwidth Memory 1.8 [13416c 0q 0f 0s], CompactFlash 1.0* [3555c 53q 0f 0s]
 
 ## Race condition (4)
 

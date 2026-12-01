@@ -6,9 +6,6 @@ id: ci-service · domain: languages-tools · status: draft
 - GitHub Actions | GitHub Actions CI | GH Actions (auto)
 - Jenkins | Jenkins CI | Jenkins server (auto)
 
-## Works on my machine
-- Tinderbox
-
 ## Null pointer exception
 - Travis CI | Travis (auto)
 - TeamCity (auto)
@@ -73,6 +70,7 @@ id: ci-service · domain: languages-tools · status: draft
 - Taskcluster (auto)
 - Dagger (auto)
 - Appcircle (auto)
+- Tinderbox (auto)
 
 ## Bit Flip
 - AnthillPro
