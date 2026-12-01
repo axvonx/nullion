@@ -1,16 +1,32 @@
 # Changelog
 
 The version lives in `package.json` (read by `src/version.ts`; shown on the title screen, in Settings, at the foot
-of the end card, and as `nullion.version` in the browser console). Semver: `0.x` until a stable 1.0; the
-pre-release tag is the stage (`alpha`, then `beta`). Bump the minor version for a release-worthy batch, the patch
-for fixes, and add an entry here. Stage bars (ROADMAP.md): beta at ~100 approved categories with no known matching
-or data bugs and phones verified; 1.0 at ~150 categories, a schedule kept 30+ days ahead, and the small backend for
-"% of players".
+of the end card, and as `nullion.version` in the browser console). Semver, `0.x`; the pre-release tag is the stage.
+The rules (what counts as player-visible, a line here in the same commit, minor vs patch, 25 categories make a minor)
+are in CLAUDE.md's Version section. Stages are decided together when the time comes, not by pre-set bars.
 
-## Unreleased (next patch)
+## Unreleased
 
-- **Import boundaries are tested:** `src/architecture.test.ts` runs dependency-cruiser over `src/` against `.dependency-cruiser.cjs` (core innermost, game free of presentation and DOM code, no test code shipped, no runtime cycles). The quip controller's DOM and storage half moved out of `game/quip-engine.ts` into `ui/dynamic-quips.ts`.
-- **Fixes (UI pass review):** tactile click sounds now reach the Field Manual binder's page and close buttons (the delegate was mounted on `#app`, the binder lives on `body`); the debug build's narrow-screen rail clearance now applies to the unified modals (it still targeted the retired `.title-how`).
+## 0.4.0-alpha — 2026-11-30
+
+- **203 approved answer categories** (from 45): web browsers, video game consoles, top-level domains, emulators,
+  famous outages and software failures, computing pioneers, Windows versions and about 150 more, each built from
+  sources, precision-checked, and given an obvious-answer list so the common answers are never rejected.
+- **Works on my machine is the clever pick, or nothing:** a joke pick (TempleOS, bogosort) or an insider pick
+  (rerere, Lynx) typed to seem smart; most categories have none, and no person is ever one.
+- **Canonical answers:** only an answer's name as written submits at once (case aside); any other accepted spelling,
+  alias or typo is shown corrected and waits for Enter.
+- **Answer sheet:** each answer opens a web search (engine chosen in Settings) instead of a page link, and each
+  category credits its sources; the prompt's book shows hint and answer sources above the entry box.
+- **Event days:** Cyber Monday is the pilot (sky banner, burning servers, a 503).
+- **How to play** is an interactive walkthrough; reveal quips react to your answers.
+- **Endless:** hearts are RAM sticks, and the end of Endless has a finale, the Landauer Limit singularity.
+- Your typed answer survives a reload, and time running out submits it; Enter defaults to Unwind further on the
+  reveal; the frame counter sits under the layer stack and flies into the end card's headline.
+- Sound is fully silent while the tab is hidden or unfocused.
+- Phones: smoother at 120 Hz, and fixes for the keyboard closing on autocorrect.
+- Fixes: click sounds on the Field Manual binder's buttons, the binder's focus trap, a double timeout, Endless
+  hiding Unwind further across a form boundary.
 
 ## 0.3.0-alpha — 2026-11-27
 

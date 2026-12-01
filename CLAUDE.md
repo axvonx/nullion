@@ -10,7 +10,13 @@ The owner's open review queue (content approvals, naming, writing, feel checks) 
 
 ## Version
 
-`package.json`'s `version` is the one source (semver; the pre-release tag is the stage: `0.1.0-alpha`). Code reads it from `src/version.ts` (`VERSION`, `STAGE`, `VERSION_LABEL`); it shows on the title screen, in Settings, at the foot of the end card, and as `nullion.version` in the browser console. Bump the minor version for a release-worthy batch and the patch for fixes, add a `CHANGELOG.md` entry, and tag the commit `v<version>`. There is no "launch": the goal is a stable 1.0 (stage bars in `CHANGELOG.md` and `ROADMAP.md`).
+`package.json`'s `version` is the one source (semver, `0.x`; the pre-release tag is the stage: `0.4.0-alpha`). Code reads it from `src/version.ts` (`VERSION`, `STAGE`, `VERSION_LABEL`); it shows on the title screen, in Settings, at the foot of the end card, and as `nullion.version` in the browser console. Rules (owner, 2026-11-30; versioning had stalled because "release-worthy" never prompted anyone):
+
+- **Player-visible** means the shipped build changes: `src/` outside `src/debug/` and tests, `writing/`, the art, or the approved bank (categories, tiers, picks, aliases). Scripts, docs, `design/`, drafts, the debug build and tests are not.
+- **Same commit:** a player-visible commit adds one line under `## Unreleased` in `CHANGELOG.md`.
+- **Which bump**, read off Unreleased: **minor** for a new mode, screen or feature, a rule change that alters results (scoring, tiers, layers, matching), a save-format change, or **25+ newly approved categories**; **patch** for fixes and content corrections only (aliases, tier moves, pick swaps, copy); none otherwise.
+- **Call it out, proactively:** when a task the owner calls done leaves player-visible lines in Unreleased, and before any push, say in one line which bump it warrants and why, and ask. Cutting it: the version in `package.json` and `package-lock.json` (its two root fields; when another session has those files uncommitted, stage only the version lines), Unreleased moves under `## <version> — <date>`, tag `v<version>`. The tag and its push wait for the owner's yes.
+- **Stages** (alpha, beta, 1.0) are not pre-set goals or checklists: they are moments the owner and Claude decide together. Never propose one from a bar being met.
 
 ## Commands
 
