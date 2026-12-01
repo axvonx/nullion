@@ -1,5 +1,5 @@
 # Name a smartphone or mobile operating system
-id: mobile-operating-system · domain: everyday-computing · status: draft
+id: mobile-operating-system · domain: everyday-computing · status: approved
 > Any operating system made for phones, PDAs or tablets, current or dead (Symbian, webOS, Sailfish, Firefox OS); launchers and custom skins (One UI) are out.
 
 ## Off-by-one

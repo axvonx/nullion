@@ -434,5 +434,17 @@
  "/dev/userfaultfd": {
   "score": 0.56,
   "confidence": 0.73
+ },
+ "/dev/ptmx": {
+  "score": 1.64,
+  "confidence": 0.54
+ },
+ "/dev/kmem": {
+  "score": 1.38,
+  "confidence": 0.57
+ },
+ "/dev/kmsg": {
+  "score": 1.91,
+  "confidence": 0.47
  }
 }

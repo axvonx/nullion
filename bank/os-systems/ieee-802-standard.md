@@ -1,5 +1,5 @@
 # Name an IEEE 802 standard
-id: ieee-802-standard · domain: os-systems · status: draft
+id: ieee-802-standard · domain: os-systems · status: approved
 > Any published IEEE 802 standard or amendment, identified by its 802.x number.
 
 ## Off-by-one

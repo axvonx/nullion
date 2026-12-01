@@ -1,14 +1,11 @@
 # Name a media player
-id: media-player · domain: everyday-computing · status: draft
+id: media-player · domain: everyday-computing · status: approved
 > Any audio or video player application (VLC, Winamp, foobar2000, MPlayer); streaming services and hardware players are out.
 
 ## Off-by-one
 - VLC | VLC media player | VideoLAN Client (auto)
 - iTunes | Apple iTunes | itunes app (auto)
 - Windows Media Player | Windows Media Player (2022) | WMP | Media Player Windows (auto)
-
-## Works on my machine
-- cmus | C* Music Player | cmus player
 
 ## Null pointer exception
 - MPlayer | MPlayer movie player (auto)
@@ -29,6 +26,7 @@ id: media-player · domain: everyday-computing · status: draft
 - PowerDVD | CyberLink PowerDVD (auto)
 - mpg123 (auto)
 - lxmusic (auto)
+- cmus | C* Music Player | cmus player (auto)
 
 ## Memory leak
 - Windows Media Center | WMC (auto)

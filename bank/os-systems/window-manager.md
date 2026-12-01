@@ -1,5 +1,5 @@
 # Name a window manager
-id: window-manager · domain: os-systems · status: draft
+id: window-manager · domain: os-systems · status: approved
 > Any named X11 or Wayland program that manages window placement and decoration, tiling or floating, including historic ones.
 
 ## Off-by-one

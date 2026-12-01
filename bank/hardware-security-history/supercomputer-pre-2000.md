@@ -1,5 +1,5 @@
 # Name a supercomputer built before 2000
-id: supercomputer-pre-2000 · domain: hardware-security-history · status: draft
+id: supercomputer-pre-2000 · domain: hardware-security-history · status: approved
 > a named high-performance computer system manufactured before the year 2000.
 
 ## Off-by-one

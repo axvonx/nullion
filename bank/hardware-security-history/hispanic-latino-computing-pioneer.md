@@ -1,5 +1,5 @@
 # Name a Hispanic or Latino computing pioneer
-id: hispanic-latino-computing-pioneer · domain: hardware-security-history · status: draft
+id: hispanic-latino-computing-pioneer · domain: hardware-security-history · status: approved
 > A real Hispanic or Latino person notable in computing (Luis von Ahn, Ellen Ochoa), as Wikipedia classifies them.
 
 ## Off-by-one
@@ -33,24 +33,24 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - María Cecilia Rivara | Maria Cecilia Rivara (auto)
 - Raúl Rojas (auto)
 - Armando Solar-Lezama (auto)
-- Jaime Carbonell (auto)
-- Héctor Geffner (auto)
 - Héctor Zenil (auto)
 - Bernardo Huberman (auto)
+- Marcos Kiwi (auto)
+- Pablo Barceló (auto)
+- Juan Reutter (auto)
+- Jorge Pérez (auto)
+- Francisco Rodríguez-Henríquez (auto)
+- Eduardo Sontag (auto)
+- Carlos Castillo (auto)
+- César Hidalgo (auto)
 
 ## Bit Flip
 - Manuel Sadosky
 
 ## Inbox
-- Eduardo Sontag (suggested: race)
-- Marcos Kiwi (suggested: heisenbug)
 - Alejandro López-Ortiz (suggested: heisenbug)
-- Carlos Castillo (suggested: race)
-- César Hidalgo (suggested: race)
-- Marcelo Arenas (suggested: heisenbug)
-- Pablo Barceló (suggested: heisenbug)
 - Leopoldo Bertossi (suggested: heisenbug)
-- Juan Reutter (suggested: heisenbug)
-- Jorge Pérez (suggested: heisenbug)
-- Francisco Rodríguez-Henríquez (suggested: heisenbug)
+- Marcelo Arenas (suggested: heisenbug)
+- Héctor Geffner (suggested: heisenbug)
 - Rafael Reif (suggested: race)
+- Jaime Carbonell (suggested: heisenbug)

@@ -1,5 +1,5 @@
 # Name an x86 instruction
-id: x86-instruction · domain: hardware-security-history · status: draft
+id: x86-instruction · domain: hardware-security-history · status: approved
 > a mnemonic for an x86 or x86-64 machine instruction, including SSE, AVX and system instructions, as listed in Intel's SDM.
 
 ## Off-by-one

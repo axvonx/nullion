@@ -1,5 +1,5 @@
 # Name a pseudorandom number generator
-id: pseudorandom-number-generator · domain: data-graphics-algorithms · status: draft
+id: pseudorandom-number-generator · domain: data-graphics-algorithms · status: approved
 > Any named deterministic generator of pseudorandom numbers, from papers, standards or library implementations.
 
 ## Off-by-one

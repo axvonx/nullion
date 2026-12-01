@@ -1,5 +1,5 @@
 # Name a debugger
-id: debugger · domain: languages-tools · status: draft
+id: debugger · domain: languages-tools · status: approved
 > Any named program that runs or inspects another program with breakpoints, stepping, or variable inspection, current or historical.
 
 ## Off-by-one

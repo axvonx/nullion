@@ -1,5 +1,5 @@
 # Name a stream processing system
-id: stream-processing-system · domain: data-graphics-algorithms · status: draft
+id: stream-processing-system · domain: data-graphics-algorithms · status: approved
 > Any named system or framework for continuous processing of unbounded data streams, research or production.
 
 ## Off-by-one

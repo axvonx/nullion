@@ -1,5 +1,5 @@
 # Name an MCMC sampling algorithm
-id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: draft
+id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named Markov chain Monte Carlo algorithm or transition kernel for sampling from a target distribution.
 
 ## Off-by-one

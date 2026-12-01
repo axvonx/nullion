@@ -6,21 +6,11 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - Reno | TCP Reno (auto)
 - Additive increase/multiplicative decrease | AIMD (auto)
 
-## Works on my machine
-- TCP Vegas | cc_vegas | Vegas
-  note: The delay-based classic everyone names right after Reno, CUBIC, and BBR.
-
 ## Null pointer exception
 - BBR | TCP BBR | Bottleneck Bandwidth and Round-trip propagation time (auto)
 - TCP Tahoe | Tahoe (auto)
 - NewReno | cc_newreno | TCP NewReno (auto)
 - CUBIC | TCP CUBIC | cc_cubic | CUBIC TCP (auto)
-
-## Race condition
-- Binomial congestion control | Binomial Mechanisms (auto)
-- GAIMD (auto)
-- TCP Jersey (auto)
-- TCP Prague | Prague (auto)
 
 ## Heisenbug
 - TCP-NV | New Vegas (auto)
@@ -52,6 +42,12 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - TCP-Real (auto)
 - Elastic-TCP (auto)
 - Agile-TCP (auto)
+- TCP Vegas | cc_vegas | Vegas (auto)
+  note: The delay-based classic everyone names right after Reno, CUBIC, and BBR.
+- Binomial congestion control | Binomial Mechanisms (auto)
+- GAIMD (auto)
+- TCP Jersey (auto)
+- TCP Prague | Prague (auto)
 
 ## Bit Flip
 - CDG | tcp_cdg | cc_cdg | CAIA Delay-Gradient

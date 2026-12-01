@@ -1,5 +1,5 @@
 # Name a socket address family
-id: socket-address-family · domain: os-systems · status: draft
+id: socket-address-family · domain: os-systems · status: approved
 > Any AF_ constant defined in the Linux or BSD socket headers for a socket domain.
 
 ## Off-by-one

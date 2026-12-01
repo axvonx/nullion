@@ -1,5 +1,5 @@
 # Name a front-end UI library
-id: frontend-ui-library · domain: languages-tools · status: draft
+id: frontend-ui-library · domain: languages-tools · status: approved
 > Any named JavaScript library or framework for building user interfaces in the browser, current or historical.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name an ORM
-id: orm · domain: languages-tools · status: draft
+id: orm · domain: languages-tools · status: approved
 > Any named object-relational mapping library or framework that maps database rows to objects in a programming language.
 
 ## Off-by-one

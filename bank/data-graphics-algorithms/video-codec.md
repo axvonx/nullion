@@ -1,5 +1,5 @@
 # Name a video codec
-id: video-codec · domain: data-graphics-algorithms · status: draft
+id: video-codec · domain: data-graphics-algorithms · status: approved
 > Any named video compression codec, standardized, open-source, proprietary or historical.
 
 ## Off-by-one

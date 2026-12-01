@@ -1,5 +1,5 @@
 # Name a cryptographic hardness assumption
-id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · status: draft
+id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · status: approved
 > Any named computational or decisional problem assumed hard and used as the basis of a cryptographic security proof.
 
 ## Off-by-one

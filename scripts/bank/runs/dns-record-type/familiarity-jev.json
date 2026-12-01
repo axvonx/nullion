@@ -254,5 +254,105 @@
  "KEY": {
   "score": 0.9,
   "confidence": 0.68
+ },
+ "NULL": {
+  "score": 1.26,
+  "confidence": 0.58
+ },
+ "HINFO": {
+  "score": 0.85,
+  "confidence": 0.69
+ },
+ "NAPTR": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "MD": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "MF": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "MINFO": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "MB": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "MG": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "MR": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "NXT": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "A6": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "UNSPEC": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "NB": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "EID": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "NIMLOC": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "ATMA": {
+  "score": 1.13,
+  "confidence": 0.42
+ },
+ "SINK": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "RKEY": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "TALINK": {
+  "score": 0.96,
+  "confidence": 0.5
+ },
+ "UINFO": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "UID": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "GID": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "DOA": {
+  "score": 1.04,
+  "confidence": 0.46
+ },
+ "TA": {
+  "score": 2.36,
+  "confidence": 0.17
+ },
+ "NBSTAT": {
+  "score": 0.34,
+  "confidence": 0.84
  }
 }

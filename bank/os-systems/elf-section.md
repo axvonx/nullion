@@ -1,5 +1,5 @@
 # Name an ELF section
-id: elf-section · domain: os-systems · status: draft
+id: elf-section · domain: os-systems · status: approved
 > Any section name defined in the ELF specification, the System V gABI, or a toolchain or ABI extension for ELF object files.
 
 ## Off-by-one

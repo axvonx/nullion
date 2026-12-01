@@ -1,5 +1,5 @@
 # Name a parser generator
-id: parser-generator · domain: languages-tools · status: draft
+id: parser-generator · domain: languages-tools · status: approved
 > Any named tool that produces a parser from a grammar specification, in any language, current or historical.
 
 ## Off-by-one

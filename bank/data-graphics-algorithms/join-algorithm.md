@@ -1,5 +1,5 @@
 # Name a join algorithm
-id: join-algorithm · domain: data-graphics-algorithms · status: draft
+id: join-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for computing a relational join, including variants and worst-case-optimal joins.
 
 ## Off-by-one

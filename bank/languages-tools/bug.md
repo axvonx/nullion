@@ -15,8 +15,6 @@ id: bug · domain: languages-tools · status: approved
 ## Works on my machine
 - heisenbug
   note: The bug that vanishes when you try to observe it — everyone's favorite jargon pick (and our 8-frame tier!).
-- bit flip | cosmic ray | cosmic ray bit flip
-- Y2K | y2k bug | millennium bug | Year 2000 problem
 
 ## Null pointer exception
 - race condition | data race
@@ -51,6 +49,7 @@ id: bug · domain: languages-tools · status: approved
 - Leap year problem | Year 1900 problem (auto)
 - Handle leak (auto)
 - Stale pointer bug (auto)
+- Y2K | y2k bug | millennium bug | Year 2000 problem (auto)
 
 ## Memory leak
 - use-after-free | uaf
@@ -130,6 +129,7 @@ id: bug · domain: languages-tools · status: approved
 - Fragile binary interface problem (auto)
 - Sorcerer's Apprentice syndrome (auto)
 - Japanese calendar era bug (auto)
+- bit flip | cosmic ray | cosmic ray bit flip (auto)
 
 ## Bit Flip
 - moth | the moth

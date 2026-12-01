@@ -1,5 +1,5 @@
 # Name a documentation generator
-id: documentation-generator · domain: languages-tools · status: draft
+id: documentation-generator · domain: languages-tools · status: approved
 > Any named tool that builds API or project reference documentation from source code comments or annotations.
 
 ## Off-by-one

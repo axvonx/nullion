@@ -1,5 +1,5 @@
 # Name a JavaScript engine
-id: javascript-engine · domain: languages-tools · status: draft
+id: javascript-engine · domain: languages-tools · status: approved
 > Any named implementation of ECMAScript or JavaScript, current or historical, that executes JavaScript code.
 
 ## Off-by-one

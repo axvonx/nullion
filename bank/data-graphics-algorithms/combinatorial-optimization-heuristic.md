@@ -1,5 +1,5 @@
 # Name a combinatorial optimization heuristic
-id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · status: draft
+id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · status: approved
 > Any named metaheuristic or local-search heuristic for NP-hard combinatorial optimization problems.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a state management library
-id: state-management-library · domain: languages-tools · status: draft
+id: state-management-library · domain: languages-tools · status: approved
 > Any named published library for holding and updating application state in a front-end framework, current or historical.
 
 ## Off-by-one

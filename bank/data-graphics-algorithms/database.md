@@ -11,12 +11,6 @@ id: database · domain: data-graphics-algorithms · status: approved
 - SQLite | sqlite3 (auto)
 
 ## Works on my machine
-- CockroachDB | Cockroach
-  note: A distributed SQL database modelled on Google Spanner, named for being hard to kill.
-- DuckDB
-  note: An in-process analytical SQL database, often called SQLite for analytics.
-- Firebird | Firebird (database server)
-  note: The open-source relational database forked from Borland's InterBase in 2000.
 - Microsoft Excel | Excel
   note: Not a database, says every DBA; the database half the world actually runs on, says everyone else.
 
@@ -60,6 +54,8 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Bigtable (auto)
 - OrientDB (auto)
 - Valkey (auto)
+- DuckDB (auto)
+  note: An in-process analytical SQL database, often called SQLite for analytics.
 
 ## Memory leak
 - Couchbase | Couchbase Server (auto)
@@ -126,7 +122,9 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Essbase (auto)
 - BaseX (auto)
 - Extensible Storage Engine (auto)
-- DataEase (auto)
+- CockroachDB | Cockroach (auto)
+  note: A distributed SQL database modelled on Google Spanner, named for being hard to kill.
+- Polyhedra (auto)
 
 ## Race condition
 - StarRocks (auto)
@@ -147,8 +145,8 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Starcounter (auto)
 - TerminusDB (auto)
 - Xeround (auto)
-- Aster Data nCluster | Aster Data Systems (auto)
-- Progress OpenEdge (auto)
+- Firebird | Firebird (database server) (auto)
+  note: The open-source relational database forked from Borland's InterBase in 2000.
 
 ## Heisenbug
 - Hologres (auto)
@@ -258,9 +256,11 @@ id: database · domain: data-graphics-algorithms · status: approved
 - SAND CDBMS (auto)
 - WebScaleSQL (auto)
 - Britton Lee IDM | Britton Lee IDMs (auto)
-- Polyhedra (auto)
 - Unisys RDMS 2200 (auto)
 - IBM PRTV (auto)
+- DataEase (auto)
+- Aster Data nCluster | Aster Data Systems (auto)
+- Progress OpenEdge (auto)
 
 ## Bit Flip
 - Ocient

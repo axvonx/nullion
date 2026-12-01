@@ -1,16 +1,16 @@
 # Scoring: color-space (Name a color space)
 
-71 answers (Bit Flip and Works on my machine left out); 6 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+72 answers (Bit Flip and Works on my machine left out); 6 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 4 (6%) | 4 | 0 |
 | npe | 7 (10%) | 8 | 0 |
-| leak | 2 (3%) | 2 | 0 |
-| race | 4 (6%) | 3 | 0 |
-| heisenbug | 54 (76%) | 54 | 0 |
+| leak | 3 (4%) | 2 | 0 |
+| race | 4 (6%) | 4 | 0 |
+| heisenbug | 54 (75%) | 54 | 0 |
 
-Same tier as today: 70/71 (99%).
+Same tier as today: 71/72 (99%).
 
 ## Off-by-one (4)
 
@@ -20,9 +20,9 @@ RGB 6.2 [15433c 13q 0f 0s], Grayscale 6.0* [4351c 1005q 2f 0s], sRGB 4.7 [6739c 
 
 HSV 4.3 [0c 0q 0f 0s], CMYK 4.1 [15072c 322q 0f 0s], YCbCr 2.6 [4450c 21q 0f 0s], YUV 2.6 [0c 0q 0f 0s], CIELAB 2.2 [0c 63q 0f 0s], DCI-P3 2.1 [0c 0q 0f 0s], CIE XYZ 2.1 [0c 0q 0f 0s]
 
-## Memory leak (2)
+## Memory leak (3)
 
-PAL/SECAM 1.5 [18917c 0q 0f 0s], NTSC 1.5 [9875c 4q 0f 0s]
+PAL/SECAM 1.5 [18917c 0q 0f 0s], NTSC 1.5 [9875c 4q 0f 0s], Oklab 0.9 [6354c 0q 0f 0s]
 
 ## Race condition (4)
 

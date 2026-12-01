@@ -1,5 +1,5 @@
 # Name a template engine
-id: template-engine · domain: languages-tools · status: draft
+id: template-engine · domain: languages-tools · status: approved
 > Any named library that renders text or HTML by filling a template with data, in any programming language.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a hypervisor
-id: hypervisor · domain: hardware-security-history · status: draft
+id: hypervisor · domain: hardware-security-history · status: approved
 > a named hypervisor or virtual machine monitor software.
 
 ## Off-by-one

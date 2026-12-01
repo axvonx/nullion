@@ -9,10 +9,6 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - SHA-2 (auto)
 - Secure Hash Algorithms | SHA (auto)
 
-## Works on my machine
-- Whirlpool | wp512 | whrlpool | Whirlpool (hash function)
-  note: The 512-bit AES-derived hash everyone names to avoid saying SHA-256.
-
 ## Null pointer exception
 - SHA-512 (auto)
 - SHA-3 | Keccak | keccak1600 (auto)
@@ -23,13 +19,9 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 ## Memory leak
 - BLAKE3 (auto)
 - SIMD (auto)
-- SHA3-224 (auto)
-- SHA3-384 (auto)
 
 ## Race condition
 - RIPEMD-160 | RIPEMD | rmd160 (auto)
-- ECOH (auto)
-- FSB (auto)
 
 ## Heisenbug
 - Streebog | streebog_generic | GOST R 34.11-2012 (auto)
@@ -90,6 +82,12 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - Spectral Hash (auto)
 - MASH-2 (auto)
 - VSH (auto)
+- Whirlpool | wp512 | whrlpool | Whirlpool (hash function) (auto)
+  note: The 512-bit AES-derived hash everyone names to avoid saying SHA-256.
+- SHA3-224 (auto)
+- SHA3-384 (auto)
+- ECOH (auto)
+- FSB (auto)
 
 ## Bit Flip
 - RadioGatun

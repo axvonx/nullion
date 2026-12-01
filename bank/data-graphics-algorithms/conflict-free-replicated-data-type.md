@@ -1,5 +1,5 @@
 # Name a conflict-free replicated data type
-id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · status: draft
+id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · status: approved
 > Any named CRDT design, counter, register, set or sequence, from the literature or a published implementation.
 
 ## Off-by-one

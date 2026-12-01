@@ -1,5 +1,5 @@
 # Name a collision detection algorithm
-id: collision-detection-algorithm · domain: data-graphics-algorithms · status: draft
+id: collision-detection-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for testing or computing intersection or distance between two convex or polygonal shapes or meshes.
 
 ## Off-by-one

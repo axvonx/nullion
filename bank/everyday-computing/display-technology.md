@@ -1,5 +1,5 @@
 # Name a display technology
-id: display-technology · domain: everyday-computing · status: draft
+id: display-technology · domain: everyday-computing · status: approved
 > Any technology a screen or display uses to make an image (LCD, OLED, CRT, e-ink, plasma, Nixie tube); resolutions, panel sizes and connector standards are out.
 
 ## Off-by-one

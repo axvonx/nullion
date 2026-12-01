@@ -1,13 +1,10 @@
 # Name a package manager
-id: package-manager · domain: languages-tools · status: draft
+id: package-manager · domain: languages-tools · status: approved
 > Any named software that installs, updates, or removes software packages and their dependencies, for any language or operating system.
 
 ## Off-by-one
 - npm | Node Package Manager (auto)
 - pip | pip3 (auto)
-
-## Works on my machine
-- nix | Nix package manager
 
 ## Null pointer exception
 - Composer | PHP Composer (auto)
@@ -40,6 +37,7 @@ id: package-manager · domain: languages-tools · status: draft
 - Conan (auto)
 - Hex (auto)
 - aptitude (auto)
+- nix | Nix package manager (auto)
 
 ## Memory leak
 - Spack (auto)

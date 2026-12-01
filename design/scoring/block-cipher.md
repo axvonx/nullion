@@ -1,24 +1,24 @@
 # Scoring: block-cipher (Name a block cipher)
 
-109 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+110 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
-| npe | 2 (2%) | 2 | 0 |
-| leak | 3 (3%) | 2 | 0 |
-| race | 3 (3%) | 10 | 0 |
-| heisenbug | 99 (91%) | 93 | 0 |
+| npe | 3 (3%) | 3 | 0 |
+| leak | 3 (3%) | 3 | 0 |
+| race | 3 (3%) | 3 | 0 |
+| heisenbug | 99 (90%) | 99 | 0 |
 
-Same tier as today: 101/109 (93%).
+Same tier as today: 110/110 (100%).
 
 ## Off-by-one (2)
 
 AES 5.3 [23310c 433q 0f 0s], DES 4.5 [4939c 0q 0f 0s]
 
-## Null pointer exception (2)
+## Null pointer exception (3)
 
-Triple DES 3.7 [2374c 359q 0f 0s], Blowfish 2.9 [1855c 0q 0f 0s]
+Triple DES 3.7 [2374c 359q 0f 0s], Blowfish 2.9 [1855c 0q 0f 0s], Twofish 2.0 [1189c 31q 1f 0s]
 
 ## Memory leak (3)
 

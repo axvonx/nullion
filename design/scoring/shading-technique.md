@@ -1,24 +1,24 @@
 # Scoring: shading-technique (Name a shading technique)
 
-95 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+96 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 4 | 0 |
-| npe | 13 (14%) | 8 | 4 |
-| leak | 0 (0%) | 5 | 0 |
+| npe | 14 (15%) | 11 | 5 |
+| leak | 0 (0%) | 3 | 0 |
 | race | 9 (9%) | 11 | 1 |
-| heisenbug | 71 (75%) | 67 | 4 |
+| heisenbug | 71 (74%) | 67 | 4 |
 
-Same tier as today: 84/95 (88%).
+Same tier as today: 85/96 (89%).
 
 ## Off-by-one (2)
 
-flat shading 3.1 [0c 0q 2f 0s], cel shading 3.0 [7513c 0q 0f 0s]
+ray tracing 3.4 [7962c 1071q 0f 0s], flat shading 3.1 [0c 0q 2f 0s]
 
-## Null pointer exception (13)
+## Null pointer exception (14)
 
-shadow mapping 2.7 [1243c 201q 0f 0s], deferred shading 2.6 [0c 144q 0f 0s], Phong shading 2.5 [2503c 102q 0f 0s], ambient occlusion 2.3 [2986c 63q 0f 0s], Forward shading 2.3 [0c 0q 0f 0s], physically based rendering 2.3 [2952c 0q 0f 0s], Blinn-Phong 2.2 [2373c 0q 0f 0s], Gouraud shading 2.2 [2080c 14q 0f 0s], Bump mapping 2.1 [1216c 62q 0f 0s], Lightmapping 2.1 [430c 0q 0f 0s], Lambertian shading 2.0 [2982c 0q 0f 0s], Volumetric lighting 2.0 [740c 0q 0f 0s], Color bleeding 2.0* [173c 0q 0f 0s]
+cel shading 3.0 [7513c 0q 0f 0s], shadow mapping 2.7 [1243c 201q 0f 0s], deferred shading 2.6 [0c 144q 0f 0s], Phong shading 2.5 [2503c 102q 0f 0s], ambient occlusion 2.3 [2986c 63q 0f 0s], Forward shading 2.3 [0c 0q 0f 0s], physically based rendering 2.3 [2952c 0q 0f 0s], Blinn-Phong 2.2 [2373c 0q 0f 0s], Gouraud shading 2.2 [2080c 14q 0f 0s], Bump mapping 2.1 [1216c 62q 0f 0s], Lightmapping 2.1 [430c 0q 0f 0s], Lambertian shading 2.0 [2982c 0q 0f 0s], Volumetric lighting 2.0 [740c 0q 0f 0s], Color bleeding 2.0* [173c 0q 0f 0s]
 
 ## Memory leak (0)
 
@@ -36,6 +36,7 @@ Procedural shading 2.0 [0c 0q 0f 0s], Per-pixel lighting 1.9 [123c 0q 0f 0s], Ri
 
 - Phong shading: off-by-one in the bank, scores say npe (Phong shading 2.5 [2503c 102q 0f 0s])
 - Gouraud shading: off-by-one in the bank, scores say npe (Gouraud shading 2.2 [2080c 14q 0f 0s])
+- cel shading: off-by-one in the bank, scores say npe (cel shading 3.0 [7513c 0q 0f 0s])
 - normal mapping: npe in the bank, scores say race (normal mapping 1.8 [2747c 0q 0f 0s])
 - deferred shading: leak in the bank, scores say npe (deferred shading 2.6 [0c 144q 0f 0s])
 - shadow mapping: leak in the bank, scores say npe (shadow mapping 2.7 [1243c 201q 0f 0s])

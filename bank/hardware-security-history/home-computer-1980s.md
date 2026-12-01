@@ -1,5 +1,5 @@
 # Name a home computer from the 1980s
-id: home-computer-1980s · domain: hardware-security-history · status: draft
+id: home-computer-1980s · domain: hardware-security-history · status: approved
 > a microcomputer marketed for home use and first released between 1980 and 1989.
 
 ## Off-by-one

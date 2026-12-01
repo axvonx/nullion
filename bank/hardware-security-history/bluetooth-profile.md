@@ -1,5 +1,5 @@
 # Name a Bluetooth profile
-id: bluetooth-profile · domain: hardware-security-history · status: draft
+id: bluetooth-profile · domain: hardware-security-history · status: approved
 > a profile defined in the Bluetooth SIG profile specifications, identified by its name or abbreviation.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a numerical quadrature rule
-id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: draft
+id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: approved
 > Any named rule or method for approximating a definite integral numerically from function samples.
 
 ## Off-by-one

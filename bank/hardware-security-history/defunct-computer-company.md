@@ -1,5 +1,5 @@
 # Name a computer hardware company that no longer exists
-id: defunct-computer-company · domain: hardware-security-history · status: draft
+id: defunct-computer-company · domain: hardware-security-history · status: approved
 > a computer hardware maker that went bankrupt, dissolved, or was absorbed into another company and no longer operates independently.
 
 ## Off-by-one

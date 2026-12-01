@@ -238,5 +238,37 @@
  "cross-thread-rsb": {
   "score": 0.4,
   "confidence": 0.8
+ },
+ "Spectre-BHI": {
+  "score": 1.7,
+  "confidence": 0.52
+ },
+ "L1 Terminal Fault": {
+  "score": 1.96,
+  "confidence": 0.59
+ },
+ "Transient Scheduler Attacks": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Meltdown-GP": {
+  "score": 1.7,
+  "confidence": 0.14
+ },
+ "TikTag": {
+  "score": 0.79,
+  "confidence": 0.58
+ },
+ "Meltdown-NM": {
+  "score": 1.8,
+  "confidence": 0.11
+ },
+ "SQUIP": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "Indirector": {
+  "score": 0.95,
+  "confidence": 0.54
  }
 }

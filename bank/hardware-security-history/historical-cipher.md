@@ -6,14 +6,6 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Caesar cipher | caesar | Caesar shift | ROT13 | Caesar code (auto)
 - Enigma | Enigma machine | Enigma cipher (auto)
 
-## Works on my machine
-- ADFGVX | ADFGVX cipher
-  note: The German WWI field cipher of a Polybius square plus transposition, broken by Painvin in 1918.
-- Atbash | Atbash cipher | Atbash code
-  note: The Hebrew substitution that maps the alphabet onto itself reversed, found in the Book of Jeremiah.
-- Rail fence cipher | railfence | zigzag cipher
-  note: A transposition that writes the message in a zigzag across rows, then reads it off row by row.
-
 ## Null pointer exception
 - Affine cipher | affine | Affine code (auto)
 - Simple substitution | simple substitution cipher | Monoalphabetic substitution | substitution cipher | monoalphabetic cipher (auto)
@@ -25,12 +17,15 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Transposition cipher (auto)
 - Rotor machine (auto)
 - Polyalphabetic cipher (auto)
+- Atbash | Atbash cipher | Atbash code (auto)
+  note: The Hebrew substitution that maps the alphabet onto itself reversed, found in the Book of Jeremiah.
+- Rail fence cipher | railfence | zigzag cipher (auto)
+  note: A transposition that writes the message in a zigzag across rows, then reads it off row by row.
 
 ## Memory leak
 - Autokey cipher | autokey (auto)
 - Pigpen cipher | pigpen | Freemason cipher (auto)
 - Lorenz cipher | Lorenz machine | Lorenz SZ40 | Tunny (auto)
-- Trithemius cipher | Trithemius (auto)
 
 ## Race condition
 - Baconian cipher | Bacon's cipher | Bacon cipher (auto)
@@ -39,7 +34,6 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Purple cipher | Purple machine | Angooki Taipu B (auto)
 - Book cipher | book code (auto)
 - Tap code (auto)
-- Route cipher | Route (auto)
 
 ## Heisenbug
 - Fractionated Morse | fracmorse | Fractionated Morse cipher (auto)
@@ -93,6 +87,10 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Shackle code (auto)
 - Myszkowski transposition cipher | Myszkowski (auto)
 - Slidex (auto)
+- ADFGVX | ADFGVX cipher (auto)
+  note: The German WWI field cipher of a Polybius square plus transposition, broken by Painvin in 1918.
+- Trithemius cipher | Trithemius (auto)
+- Route cipher | Route (auto)
 
 ## Bit Flip
 - M-209 | Hagelin M-209 | Hagelin cipher machine

@@ -126,5 +126,37 @@
  "Zeta-TCP": {
   "score": 0.18,
   "confidence": 0.92
+ },
+ "TCP Vegas": {
+  "score": 1.79,
+  "confidence": 0.58
+ },
+ "Binomial congestion control": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "GAIMD": {
+  "score": 2.89,
+  "confidence": 0.32
+ },
+ "TCP Jersey": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "TCP Prague": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "TCP-Real": {
+  "score": 0.72,
+  "confidence": 0.63
+ },
+ "Elastic-TCP": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Agile-TCP": {
+  "score": 0.75,
+  "confidence": 0.64
  }
 }

@@ -1,5 +1,5 @@
 # Name a matrix factorization
-id: matrix-factorization · domain: data-graphics-algorithms · status: draft
+id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 > Any named decomposition that writes a matrix as a product of structured matrices, from numerical linear algebra.
 
 ## Off-by-one

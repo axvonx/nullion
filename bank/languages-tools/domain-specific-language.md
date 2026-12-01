@@ -1,5 +1,5 @@
 # Name a domain-specific language
-id: domain-specific-language · domain: languages-tools · status: draft
+id: domain-specific-language · domain: languages-tools · status: approved
 > Any named language designed for one application area rather than general programming, with a published specification or documentation.
 
 ## Off-by-one

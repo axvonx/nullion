@@ -1,5 +1,5 @@
 # Name an assistive or accessibility technology
-id: assistive-technology · domain: everyday-computing · status: draft
+id: assistive-technology · domain: everyday-computing · status: approved
 > Any assistive or accessibility technology, product or feature (screen reader, JAWS, NVDA, braille display, Sticky Keys, switch access); general input devices are out.
 
 ## Off-by-one

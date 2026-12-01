@@ -1,5 +1,5 @@
 # Name an approximate nearest neighbor index
-id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · status: draft
+id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · status: approved
 > Any named index or algorithm for approximate nearest neighbor search over vectors, from papers or libraries.
 
 ## Off-by-one

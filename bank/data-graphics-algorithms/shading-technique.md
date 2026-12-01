@@ -7,9 +7,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Phong shading | phong
 - Gouraud shading | gouraud
 - cel shading | toon shading | cel
-
-## Works on my machine
-- ray tracing | raytracing | Ray tracing (graphics)
+- ray tracing | raytracing | Ray tracing (graphics) (auto)
   note: The photorealistic rendering buzzword everyone reaches for first.
 
 ## Null pointer exception

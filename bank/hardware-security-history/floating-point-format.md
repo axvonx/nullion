@@ -1,5 +1,5 @@
 # Name a floating-point format
-id: floating-point-format · domain: hardware-security-history · status: draft
+id: floating-point-format · domain: hardware-security-history · status: approved
 > a named binary or decimal floating-point number format, standard or vendor-specific.
 
 ## Off-by-one

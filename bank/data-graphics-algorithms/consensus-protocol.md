@@ -1,5 +1,5 @@
 # Name a consensus protocol
-id: consensus-protocol · domain: data-graphics-algorithms · status: draft
+id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 > Any named protocol from the literature or a system that lets distributed processes agree on a value or log.
 
 ## Off-by-one

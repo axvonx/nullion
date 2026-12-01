@@ -1,5 +1,5 @@
 # Name a CSS framework
-id: css-framework · domain: languages-tools · status: draft
+id: css-framework · domain: languages-tools · status: approved
 > Any named published stylesheet library or utility system for styling web pages with predefined components or classes.
 
 ## Off-by-one

@@ -4830,5 +4830,17 @@
  "prometheus_sysctl_exporter": {
   "score": 0.88,
   "confidence": 0.66
+ },
+ "inetd": {
+  "score": 2.96,
+  "confidence": 0.74
+ },
+ "fingerd": {
+  "score": 2.22,
+  "confidence": 0.52
+ },
+ "talkd": {
+  "score": 0.77,
+  "confidence": 0.72
  }
 }

@@ -1,5 +1,5 @@
 # Name a quantum algorithm
-id: quantum-algorithm · domain: data-graphics-algorithms · status: draft
+id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm designed to run on a quantum computer, from the literature.
 
 ## Off-by-one

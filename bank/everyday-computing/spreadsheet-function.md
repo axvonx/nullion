@@ -1,5 +1,5 @@
 # Name a spreadsheet function
-id: spreadsheet-function · domain: everyday-computing · status: draft
+id: spreadsheet-function · domain: everyday-computing · status: approved
 > Any built-in function of Excel, LibreOffice Calc or Google Sheets (SUM, VLOOKUP, DATEDIF, LAMBDA); user-defined names and add-in functions are out.
 
 ## Off-by-one

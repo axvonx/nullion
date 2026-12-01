@@ -1,13 +1,10 @@
 # Name a build tool
-id: build-tool · domain: languages-tools · status: draft
+id: build-tool · domain: languages-tools · status: approved
 > Any named program that drives compiling, linking, or other build steps from a dependency description, such as Ninja or Bazel.
 
 ## Off-by-one
 - make | GNU make | gmake (auto)
 - Maven | Apache Maven | mvn (auto)
-
-## Works on my machine
-- redo | goredo
 
 ## Null pointer exception
 - Ant | Apache Ant (auto)
@@ -91,6 +88,7 @@ id: build-tool · domain: languages-tools · status: draft
 - EasyBuild (auto)
 - Mix (auto)
 - Nx (auto)
+- redo | goredo (auto)
 
 ## Bit Flip
 - icmake

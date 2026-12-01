@@ -12,10 +12,7 @@ id: text-editor · domain: languages-tools · status: approved
 - vi | Visual editor | vi editor | 2bsd-vi | Vi (text editor) (auto)
 
 ## Works on my machine
-- Helix | helix editor
-  note: A modal terminal editor in Rust with tree-sitter and language servers built in.
-- Kakoune | kak
-  note: A modal editor that selects first and acts second, Vim's grammar inverted.
+- ed | GNU ed | Ed (text editor)
 
 ## Null pointer exception
 - nano | GNU nano (auto)
@@ -37,6 +34,8 @@ id: text-editor · domain: languages-tools · status: approved
 - Lapce (auto)
 - mcedit (auto)
 - TED Notepad (auto)
+- Helix | helix editor (auto)
+  note: A modal terminal editor in Rust with tree-sitter and language servers built in.
 
 ## Memory leak
 - jEdit (auto)
@@ -61,6 +60,8 @@ id: text-editor · domain: languages-tools · status: approved
 - Light Table (auto)
 - Eddie | Eddie (text editor) (auto)
 - MarkEdit (auto)
+- Kakoune | kak (auto)
+  note: A modal editor that selects first and acts second, Vim's grammar inverted.
 
 ## Race condition
 - NEdit (auto)
@@ -81,10 +82,8 @@ id: text-editor · domain: languages-tools · status: approved
 - retext (auto)
 - kibi (auto)
 - Notepadqq (auto)
-- ed | GNU ed | Ed (text editor) (auto)
 - ConTEXT (auto)
 - CPEditor (auto)
-- TPU (auto)
 
 ## Heisenbug
 - Diakonos (auto)
@@ -216,6 +215,7 @@ id: text-editor · domain: languages-tools · status: approved
 - The SemWare Editor (auto)
 - GoldED (auto)
 - Arachnophilia (auto)
+- TPU (auto)
 
 ## Bit Flip
 - SciTECO

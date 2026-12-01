@@ -2078,5 +2078,189 @@
  "VLACP": {
   "score": 0.42,
   "confidence": 0.8
+ },
+ "LACP": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "LLDP": {
+  "score": 1.47,
+  "confidence": 0.65
+ },
+ "NDP": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "STP": {
+  "score": 2.27,
+  "confidence": 0.56
+ },
+ "RIP": {
+  "score": 2.11,
+  "confidence": 0.5
+ },
+ "NetBEUI": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "RPC": {
+  "score": 3.0,
+  "confidence": 0.56
+ },
+ "SSL": {
+  "score": 3.76,
+  "confidence": 0.21
+ },
+ "SOAP": {
+  "score": 2.58,
+  "confidence": 0.53
+ },
+ "SCTP": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "Chaosnet": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "SPX": {
+  "score": 1.08,
+  "confidence": 0.71
+ },
+ "HDLC": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "SLIP": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "X.25 LAPB": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Econet": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "PAP": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "RPR": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "SPB": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "MTP": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "TRILL": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "AH": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "iSCSI": {
+  "score": 1.71,
+  "confidence": 0.59
+ },
+ "iSNS": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "X11": {
+  "score": 2.35,
+  "confidence": 0.53
+ },
+ "X.25 PLP": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "SDLC": {
+  "score": 1.06,
+  "confidence": 0.46
+ },
+ "CSLIP": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Q.922 LAPF": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "G.hn (G.9960)": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "AEP": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "NBF": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "NBP": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "ADSP": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "Cisco HDLC": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "Echo": {
+  "score": 2.28,
+  "confidence": 0.29
+ },
+ "X.225": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Etherloop": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "ARINC 818": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "DCAP": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "LattisNet": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Split Multi-Link Trunking (SMLT)": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "SINEC H1": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "LPP": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "IEEE 1905.1": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "RFCOMM": {
+  "score": 1.06,
+  "confidence": 0.76
  }
 }

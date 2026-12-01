@@ -6,10 +6,6 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - SGD | Stochastic Gradient Descent | gradient descent | Polyak SGD (auto)
 - Adam | Adaptive Moment Estimation (auto)
 
-## Works on my machine
-- Lion | Evolved Sign Momentum
-  note: Google's EvoLved Sign Momentum optimizer — everyone's favorite recent drop-in after AdamW.
-
 ## Null pointer exception
 - AdamW | Adam with decoupled weight decay (auto)
 - Adagrad | Adaptive Gradient (auto)
@@ -30,7 +26,6 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - LARS | Layer-wise Adaptive Rate Scaling (auto)
 - Ranger (auto)
 - Conjugate gradient | CG (auto)
-- Signum | optax.signum (auto)
 
 ## Heisenbug
 - Schedule-Free AdamW | Schedule-Free (auto)
@@ -82,6 +77,9 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Landweber iteration (auto)
 - Sharpness-Aware Minimization | SAM (auto)
 - SM3 | optax.sm3 (auto)
+- Lion | Evolved Sign Momentum (auto)
+  note: Google's EvoLved Sign Momentum optimizer — everyone's favorite recent drop-in after AdamW.
+- Signum | optax.signum (auto)
 
 ## Bit Flip
 - Shampoo

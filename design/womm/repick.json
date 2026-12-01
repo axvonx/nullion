@@ -1,6 +1,6 @@
 {
  "3d-model-file-format": {
-  "applied": false,
+  "applied": true,
   "before": [
    "VRML"
   ],
@@ -141,7 +141,7 @@
   "womm": []
  },
  "block-cipher": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Twofish"
   ],
@@ -167,7 +167,7 @@
   "womm": []
  },
  "bug": {
-  "applied": false,
+  "applied": true,
   "before": [
    "heisenbug",
    "bit flip",
@@ -203,21 +203,21 @@
   "womm": []
  },
  "build-tool": {
-  "applied": false,
+  "applied": true,
   "before": [
    "redo"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "redo",
-    "sceptic": "Bernstein's redo is the classic build-system connoisseur's answer, known mainly as the clever alternative to make, and casual players naming a build tool would reach for make, Maven or Gradle instead.",
+    "sceptic": "round 2 (stricter rule) dropped it; owner took Claude's picks 2026-11-30",
     "why": "Bernstein's design, implemented by apenwarr, is the hipster answer to 'make'. Typing it signals you know build-system theory beyond the usual tools, and casual players never reach for it."
    }
-  ]
+  ],
+  "none": "round 2 (stricter rule) dropped the pick",
+  "status": "draft",
+  "womm": []
  },
  "bus-standard": {
   "applied": true,
@@ -279,7 +279,7 @@
   "womm": []
  },
  "clustering-algorithm": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Mean Shift"
   ],
@@ -322,21 +322,21 @@
   "womm": []
  },
  "color-space": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Oklab"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "Oklab",
-    "sceptic": "Typing Oklab is a deliberate practitioner's signal (perceptual uniformity, CSS Color 4) that casual players never reach for, and it is a niche insider word rather than a famous or textbook space.",
+    "sceptic": "round 2 (stricter rule) dropped it; owner took Claude's picks 2026-11-30",
     "why": "Casual players type RGB, HSL or CMYK. Devs and designers who know about perceptual uniformity, gradient banding and CSS Color 4 type Oklab to show they've moved past HSL. It's a well-known practitioner's pick, but not one the general public knows."
    }
-  ]
+  ],
+  "none": "round 2 (stricter rule) dropped the pick",
+  "status": "draft",
+  "womm": []
  },
  "column-encoding-scheme": {
   "applied": false,
@@ -364,7 +364,7 @@
   ]
  },
  "compiler": {
-  "applied": false,
+  "applied": true,
   "before": [
    "GHC",
    "SBCL",
@@ -384,7 +384,7 @@
   ]
  },
  "compiler-optimization": {
-  "applied": false,
+  "applied": true,
   "before": [
    "peephole optimization"
   ],
@@ -394,7 +394,7 @@
   "womm": []
  },
  "complexity-class": {
-  "applied": false,
+  "applied": true,
   "before": [
    "P/poly",
    "BQP",
@@ -501,7 +501,7 @@
   "womm": []
  },
  "cpu-side-channel-attack": {
-  "applied": false,
+  "applied": true,
   "before": [
    "L1 Terminal Fault"
   ],
@@ -551,7 +551,7 @@
   "womm": []
  },
  "cryptographic-hash-function": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Whirlpool"
   ],
@@ -585,7 +585,7 @@
   ]
  },
  "data-structure": {
-  "applied": false,
+  "applied": true,
   "before": [
    "bloom filter"
   ],
@@ -602,7 +602,7 @@
   "womm": []
  },
  "database": {
-  "applied": false,
+  "applied": true,
   "before": [
    "CockroachDB",
    "DuckDB",
@@ -755,7 +755,7 @@
   "womm": []
  },
  "dns-record-type": {
-  "applied": false,
+  "applied": true,
   "before": [
    "LOC",
    "HINFO",
@@ -822,38 +822,38 @@
   ]
  },
  "elliptic-curve": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Grumpkin"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "joke",
     "name": "Grumpkin",
-    "sceptic": "A pun-named curve (the BN254 'pumpkin' cycle partner) that ZK insiders type deliberately to show they know the in-joke, while casual players would name secp256k1 or Curve25519 instead.",
+    "sceptic": "round 2 (stricter rule) dropped it; owner took Claude's picks 2026-11-30",
     "why": "A pun name (BN254 is the 'pumpkin' curve, so its cycle partner is Grumpkin) that ZK practitioners type on purpose to show they know the in-joke. Casual players have never heard of it."
    }
-  ]
+  ],
+  "none": "round 2 (stricter rule) dropped the pick",
+  "status": "draft",
+  "womm": []
  },
  "emulator": {
-  "applied": false,
+  "applied": true,
   "before": [
    "UltraHLE"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "UltraHLE",
-    "sceptic": "UltraHLE is the in-the-know retro-scene pick, famous for its 1999 high-level-emulation shock and the legal fallout, so typing it signals insider history, and casual players reach for Dolphin, MAME or RetroArch instead.",
+    "sceptic": "round 2 (stricter rule) dropped it; owner took Claude's picks 2026-11-30",
     "why": "Retro-scene veterans name it to show they remember the 1999 N64 emulator that ran commercial games on ordinary PCs using high-level emulation, and the controversy around it. Casual players type Dolphin or MAME."
    }
-  ]
+  ],
+  "none": "round 2 (stricter rule) dropped the pick",
+  "status": "draft",
+  "womm": []
  },
  "error-code": {
   "applied": false,
@@ -989,7 +989,7 @@
   ]
  },
  "game-engine": {
-  "applied": false,
+  "applied": true,
   "before": [
    "SCUMM",
    "Adventure Game Studio",
@@ -1008,7 +1008,7 @@
   ]
  },
  "garbage-collection-algorithm": {
-  "applied": false,
+  "applied": true,
   "before": [
    "ZGC"
   ],
@@ -1076,7 +1076,7 @@
   ]
  },
  "gradient-based-optimizer": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Lion"
   ],
@@ -1086,7 +1086,7 @@
   "womm": []
  },
  "graph-algorithm": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Tarjan's strongly connected components algorithm"
   ],
@@ -1129,7 +1129,7 @@
   "womm": []
  },
  "historical-cipher": {
-  "applied": false,
+  "applied": true,
   "before": [
    "ADFGVX",
    "Atbash",
@@ -1298,7 +1298,7 @@
   ]
  },
  "it-outage": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Fail Whale"
   ],
@@ -1357,7 +1357,7 @@
   "womm": []
  },
  "kubernetes-resource-kind": {
-  "applied": false,
+  "applied": true,
   "before": [
    "PodDisruptionBudget"
   ],
@@ -1399,7 +1399,7 @@
   "womm": []
  },
  "linux-device-node": {
-  "applied": false,
+  "applied": true,
   "before": [
    "/dev/ptmx",
    "/dev/kmem",
@@ -1520,7 +1520,7 @@
   ]
  },
  "linux-tracing-tool": {
-  "applied": false,
+  "applied": true,
   "before": [
    "SystemTap"
   ],
@@ -1555,7 +1555,7 @@
   "womm": []
  },
  "lossless-compression-algorithm": {
-  "applied": false,
+  "applied": true,
   "before": [
    "LZW"
   ],
@@ -1587,21 +1587,21 @@
   ]
  },
  "markup-language": {
-  "applied": false,
+  "applied": true,
   "before": [
    "troff"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "troff",
-    "sceptic": "Naming troff (the man-page typesetter) as a markup language is a deliberate Unix-veteran flex that casual players, who say HTML, XML or LaTeX, almost never type, yet it is not so obscure that it fails as mere trivia.",
+    "sceptic": "round 2 (stricter rule) dropped it; owner took Claude's picks 2026-11-30",
     "why": "Unix veterans name it because man pages are written in it. It signals real Unix knowledge, and casual players reach for HTML, XML or LaTeX instead."
    }
-  ]
+  ],
+  "none": "round 2 (stricter rule) dropped the pick",
+  "status": "draft",
+  "womm": []
  },
  "matrix-factorization": {
   "applied": false,
@@ -1629,24 +1629,24 @@
   "womm": []
  },
  "media-player": {
-  "applied": false,
+  "applied": true,
   "before": [
    "cmus"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "cmus",
-    "sceptic": "Typing cmus is a deliberate TUI-user flex that casual players never type, and it is a practitioner's pick in the same spirit as Lynx for browsers rather than a famous or merely best player.",
+    "sceptic": "round 2 (stricter rule) dropped it; owner took Claude's picks 2026-11-30",
     "why": "The terminal-dwelling Linux user's player. Typing it says you play music from a TUI with no GUI, and casual players have never heard of it."
    }
-  ]
+  ],
+  "none": "round 2 (stricter rule) dropped the pick",
+  "status": "draft",
+  "womm": []
  },
  "memory-allocator": {
-  "applied": false,
+  "applied": true,
   "before": [
    "jemalloc"
   ],
@@ -1749,7 +1749,7 @@
   ]
  },
  "network-protocol": {
-  "applied": false,
+  "applied": true,
   "before": [
    "SCTP",
    "Gopher",
@@ -1783,7 +1783,7 @@
   "womm": []
  },
  "non-cryptographic-hash-function": {
-  "applied": false,
+  "applied": true,
   "before": [
    "MurmurHash"
   ],
@@ -1865,21 +1865,21 @@
   "womm": []
  },
  "package-manager": {
-  "applied": false,
+  "applied": true,
   "before": [
    "nix"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "insider",
     "name": "nix",
-    "sceptic": "Nix is the signature show-off answer for package managers, its functional, reproducible, NixOS-evangelist reputation is an in-joke of its own, and casual players type npm, pip or apt instead.",
+    "sceptic": "round 2 (stricter rule) dropped it; owner took Claude's picks 2026-11-30",
     "why": "The show-off's package manager: casual players type npm or apt, while people who want to look deep in the field bring up Nix, with its purely functional, reproducible, declarative model and NixOS fandom."
    }
-  ]
+  ],
+  "none": "round 2 (stricter rule) dropped the pick",
+  "status": "draft",
+  "womm": []
  },
  "parser-generator": {
   "applied": false,
@@ -1932,7 +1932,7 @@
   "womm": []
  },
  "post-quantum-signature-scheme": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Falcon"
   ],
@@ -2092,7 +2092,7 @@
   ]
  },
  "riscv-extension": {
-  "applied": false,
+  "applied": true,
   "before": [
    "V extension"
   ],
@@ -2159,7 +2159,7 @@
   ]
  },
  "serialization-format": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Protocol Buffers"
   ],
@@ -2176,7 +2176,7 @@
   ]
  },
  "shading-technique": {
-  "applied": false,
+  "applied": true,
   "before": [
    "ray tracing"
   ],
@@ -2391,7 +2391,7 @@
   ]
  },
  "stream-cipher": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Salsa20"
   ],
@@ -2457,7 +2457,7 @@
   "womm": []
  },
  "tcp-congestion-control-algorithm": {
-  "applied": false,
+  "applied": true,
   "before": [
    "TCP Vegas"
   ],
@@ -2524,7 +2524,7 @@
   ]
  },
  "text-editor": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Helix",
    "Kakoune"
@@ -2567,21 +2567,21 @@
   ]
  },
  "timekeeping-bug": {
-  "applied": false,
+  "applied": true,
   "before": [
    "Zune leap-year freeze"
   ],
-  "dropped": [],
-  "none": "",
-  "status": "draft",
-  "womm": [
+  "dropped": [
    {
     "kind": "joke",
     "name": "Zune leap-year freeze",
-    "sceptic": "Casual players type Y2K or the 2038 problem, while the Zune's 31 Dec 2008 freeze is the in-joke show-offs bring up on purpose, famous mainly as a leap-year loop oddity rather than as an important or obvious bug.",
+    "sceptic": "round 2 (stricter rule) dropped it; owner took Claude's picks 2026-11-30",
     "why": "Casual players type Y2K; show-offs go for the Zune, the in-joke bug about 30GB players all freezing on 31 Dec 2008 and the loop that never exited on day 366. It's a crowd favourite, not the obvious answer."
    }
-  ]
+  ],
+  "none": "round 2 (stricter rule) dropped the pick",
+  "status": "draft",
+  "womm": []
  },
  "top-level-domain": {
   "applied": false,
@@ -2648,7 +2648,7 @@
   ]
  },
  "unix-daemon": {
-  "applied": false,
+  "applied": true,
   "before": [
    "inetd",
    "fingerd",

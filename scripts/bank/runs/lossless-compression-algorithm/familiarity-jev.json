@@ -378,5 +378,53 @@
  "Package-merge algorithm": {
   "score": 0.48,
   "confidence": 0.78
+ },
+ "LZW": {
+  "score": 3.73,
+  "confidence": 0.32
+ },
+ "Apple Lossless": {
+  "score": 1.64,
+  "confidence": 0.65
+ },
+ "WMA Lossless": {
+  "score": 1.13,
+  "confidence": 0.8
+ },
+ "JBIG2": {
+  "score": 0.69,
+  "confidence": 0.75
+ },
+ "JPEG-LS": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "Sequitur": {
+  "score": 0.69,
+  "confidence": 0.75
+ },
+ "842": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Direct Stream Transfer": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "TTA": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Lempel–Ziv 842": {
+  "score": 1.1,
+  "confidence": 0.48
+ },
+ "Context Tree Weighting (CTW)": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "LZS": {
+  "score": 0.86,
+  "confidence": 0.72
  }
 }

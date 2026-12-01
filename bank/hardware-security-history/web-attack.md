@@ -1,5 +1,5 @@
 # Name a web attack
-id: web-attack · domain: hardware-security-history · status: draft
+id: web-attack · domain: hardware-security-history · status: approved
 > a named class or technique of attack against web applications or HTTP services.
 
 ## Off-by-one

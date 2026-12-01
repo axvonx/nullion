@@ -1,5 +1,5 @@
 # Name a Unix signal
-id: unix-signal · domain: os-systems · status: draft
+id: unix-signal · domain: os-systems · status: approved
 > Any signal name defined in signal.h or signal(7) on a Unix-like system, including platform-specific and real-time signals.
 
 ## Off-by-one

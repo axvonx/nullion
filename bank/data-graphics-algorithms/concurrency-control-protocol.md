@@ -1,5 +1,5 @@
 # Name a concurrency control protocol
-id: concurrency-control-protocol · domain: data-graphics-algorithms · status: draft
+id: concurrency-control-protocol · domain: data-graphics-algorithms · status: approved
 > Any named protocol from the database or transaction literature for serializing concurrent transactions.
 
 ## Off-by-one

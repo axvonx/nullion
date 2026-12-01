@@ -6,10 +6,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - strace (auto)
 - tcpdump (auto)
 
-## Works on my machine
-- SystemTap | stap
-  note: The pre-eBPF kernel scripting tool everyone remembers from the DTrace vs. Linux era.
-
 ## Null pointer exception
 - eBPF | BPF (auto)
 - ltrace (auto)
@@ -32,6 +28,8 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - auditd | Linux Audit (auto)
 - gprof (auto)
 - perf | perf_events (auto)
+- SystemTap | stap (auto)
+  note: The pre-eBPF kernel scripting tool everyone remembers from the DTrace vs. Linux era.
 
 ## Memory leak
 - OProfile (auto)
@@ -39,7 +37,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - wakeup (auto)
 - function
 - function_graph | funcgraph
-- CTF | CTF (Common Trace Format) | Common Trace Format (auto)
 
 ## Race condition
 - javaflow (auto)
@@ -219,6 +216,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - wakeup_dl
 - preemptirqsoff
 - branch | branch tracer
+- CTF | CTF (Common Trace Format) | Common Trace Format (auto)
 
 ## Bit Flip
 - criticalstat

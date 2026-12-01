@@ -1,5 +1,5 @@
 # Name a software testing technique
-id: testing-technique · domain: languages-tools · status: draft
+id: testing-technique · domain: languages-tools · status: approved
 > Any named method for designing or running software tests that is described in the testing literature or a standards document.
 
 ## Off-by-one
@@ -46,7 +46,7 @@ id: testing-technique · domain: languages-tools · status: draft
 - performance testing | software performance testing (auto)
 - security testing | security test | security assessment (auto)
 - all-pairs testing | pairwise testing (auto)
-- exploratory testing (auto)
+- exploratory testing | exploratory test (auto)
 - monkey testing (auto)
 - keyword-driven testing (auto)
 - negative testing (auto)

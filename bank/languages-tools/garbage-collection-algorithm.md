@@ -6,8 +6,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - reference counting | refcounting | RC (auto)
 
 ## Works on my machine
-- ZGC | Z Garbage Collector
-  note: Java's sub-millisecond colored-pointer collector — everyone's modern GC flex.
+- Epsilon GC | Epsilon | Epsilon Garbage Collector | no-op GC
 
 ## Null pointer exception
 - G1 | G1GC | Garbage-First | Garbage-First GC (auto)
@@ -21,6 +20,8 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - incremental garbage collection | incremental GC (auto)
 - Cheney's algorithm | Cheney copying (auto)
 - Concurrent Mark Sweep | CMS (auto)
+- ZGC | Z Garbage Collector (auto)
+  note: Java's sub-millisecond colored-pointer collector — everyone's modern GC flex.
 
 ## Memory leak
 - Boehm GC | Boehm-Demers-Weiser (auto)
@@ -52,7 +53,6 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - tri-color marking | tri-color abstraction (auto)
 - Orinoco | V8 Orinoco (auto)
 - Generational ZGC (auto)
-- Epsilon GC | Epsilon | Epsilon Garbage Collector | no-op GC (auto)
 - Metronome (auto)
 - C4 | Pauseless GC | Continuously Concurrent Compacting Collector (auto)
 - deferred reference counting | DRC (auto)

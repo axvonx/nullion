@@ -9,10 +9,6 @@ id: dns-record-type · domain: os-systems · status: approved
 ## Works on my machine
 - LOC | location | geo location | LOC record
   note: RFC 1876's record for a host's latitude, longitude and altitude.
-- HINFO | host info | host information
-  note: Names a host's CPU and OS; nearly unused until RFC 8482 recycled it for minimal ANY answers.
-- NAPTR | naming authority pointer | NAPTR record
-  note: Rewrites names with regular expressions; ENUM uses it to turn phone numbers into SIP addresses.
 
 ## Null pointer exception
 - SOA | start of authority | start of authority record | SOA record (auto)
@@ -23,7 +19,6 @@ id: dns-record-type · domain: os-systems · status: approved
 - PTR | pointer | reverse | reverse pointer (auto)
 - TXT | text | text record | TXT record (auto)
 - SPF | sender policy framework | SPF record (auto)
-- NULL (auto)
 
 ## Memory leak
 - HTTPS | HTTPS binding | HTTPS RR | HTTPS record (auto)
@@ -36,19 +31,13 @@ id: dns-record-type · domain: os-systems · status: approved
 - LP (auto)
 - CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization (auto)
 - MD (auto)
-- MF (auto)
-- MINFO (auto)
+- NXT (auto)
+- UID (auto)
 
 ## Race condition
 - CERT | certificate | CERT record (auto)
 - DLV (auto)
-- MB (auto)
-- MG (auto)
-- MR (auto)
-- NXT (auto)
-- A6 (auto)
-- UNSPEC (auto)
-- NB (auto)
+- EID (auto)
 
 ## Heisenbug
 - AMTRELAY (auto)
@@ -94,18 +83,29 @@ id: dns-record-type · domain: os-systems · status: approved
 - NSEC3 | NSEC version 3 | hashed NSEC (auto)
 - DNAME | delegation name | DNAME record (auto)
 - HIP (auto)
-- EID (auto)
 - NIMLOC (auto)
 - ATMA (auto)
 - SINK (auto)
 - RKEY (auto)
 - TALINK (auto)
 - UINFO (auto)
-- UID (auto)
 - GID (auto)
 - DOA (auto)
 - TA (auto)
 - NBSTAT (auto)
+- NULL (auto)
+- HINFO | host info | host information (auto)
+  note: Names a host's CPU and OS; nearly unused until RFC 8482 recycled it for minimal ANY answers.
+- NAPTR | naming authority pointer | NAPTR record (auto)
+  note: Rewrites names with regular expressions; ENUM uses it to turn phone numbers into SIP addresses.
+- MF (auto)
+- MINFO (auto)
+- MB (auto)
+- MG (auto)
+- MR (auto)
+- A6 (auto)
+- UNSPEC (auto)
+- NB (auto)
 
 ## Bit Flip
 - X25

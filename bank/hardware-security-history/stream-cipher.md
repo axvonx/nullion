@@ -6,8 +6,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - RC4 | ARC4 | ARCFOUR | RC4+ (auto)
 
 ## Works on my machine
-- Salsa20 | Salsa | Salsa20/5 | Salsa20/6 | Salsa20/7 | Salsa20/8 | Salsa20/12 | Salsa20/20
-  note: Daniel J. Bernstein's ARX cipher — everyone's go-to pick right beside ChaCha20.
+- Solitaire | Solitaire (cipher)
 
 ## Null pointer exception
 - ChaCha20 | ChaCha | chacha20poly1305 | ChaCha6 | ChaCha7 | ChaCha10 (auto)
@@ -15,11 +14,11 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - Turing | Turing (cipher) (auto)
+- Pypy (auto)
 
 ## Race condition
 - FISH (auto)
 - ORYX (auto)
-- Pypy (auto)
 
 ## Heisenbug
 - SNOW 2.0 (auto)
@@ -84,7 +83,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - MULTI-S01 (auto)
 - Polar Bear | Polar Bear (cipher) (auto)
 - SSS | SSS (cipher) (auto)
-- Solitaire | Solitaire (cipher) (auto)
 - TSC-3 (auto)
 - Schlüsselgerät 41 (auto)
 - TRBDK3 YAEA (auto)
@@ -96,6 +94,8 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Fubuki (auto)
 - Py6 (auto)
 - MOSQUITO (auto)
+- Salsa20 | Salsa | Salsa20/5 | Salsa20/6 | Salsa20/7 | Salsa20/8 | Salsa20/12 | Salsa20/20 (auto)
+  note: Daniel J. Bernstein's ARX cipher — everyone's go-to pick right beside ChaCha20.
 
 ## Bit Flip
 - Lorenz cipher | SZ40 | SZ42

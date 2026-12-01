@@ -1,5 +1,5 @@
 # Name an image filter
-id: image-filter · domain: data-graphics-algorithms · status: draft
+id: image-filter · domain: data-graphics-algorithms · status: approved
 > Any named convolution, edge-preserving or edge-detecting image filter from image processing literature.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a Linux capability
-id: linux-capability · domain: os-systems · status: draft
+id: linux-capability · domain: os-systems · status: approved
 > Any CAP_ name defined in capabilities(7) for the current Linux kernel.
 
 ## Off-by-one

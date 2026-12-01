@@ -1,5 +1,5 @@
 # Name a storage engine
-id: storage-engine · domain: data-graphics-algorithms · status: draft
+id: storage-engine · domain: data-graphics-algorithms · status: approved
 > Any named storage engine or embedded key-value storage backend, as a standalone project or a database's pluggable engine.
 
 ## Off-by-one

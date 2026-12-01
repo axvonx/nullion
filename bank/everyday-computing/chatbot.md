@@ -1,5 +1,5 @@
 # Name a chatbot or AI assistant
-id: chatbot · domain: everyday-computing · status: draft
+id: chatbot · domain: everyday-computing · status: approved
 > Any chatbot, conversational agent or voice assistant, past or present (ELIZA, SmarterChild, Siri, ChatGPT); the underlying model names alone (GPT-4) count only as aliases of the product.
 
 ## Off-by-one

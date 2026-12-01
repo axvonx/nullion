@@ -14,14 +14,11 @@ id: network-protocol · domain: os-systems · status: approved
 - Ethernet | IEEE 802.3 (auto)
 - Bluetooth (auto)
 - OAuth (auto)
+- SSL | SSL Secure Socket Tunneling (auto)
 
 ## Works on my machine
-- SCTP
-  note: A message-oriented transport with multi-streaming and multi-homing, born for telephone signalling.
 - Gopher
   note: The University of Minnesota's menu-driven document protocol from 1991, the early web's rival.
-- Chaosnet
-  note: MIT's network for Lisp machines; DNS still carries its CH class.
 
 ## Null pointer exception
 - BGP | Border Gateway Protocol (auto)
@@ -75,15 +72,13 @@ id: network-protocol · domain: os-systems · status: approved
 - WHOIS (auto)
 - Syslog (auto)
 - QOTD | Quote of the Day (auto)
-- LACP | LACP Link Aggregation Control Protocol (auto)
-- LLDP | LLDP Link Layer Discovery Protocol (auto)
-- NDP | NDP Neighbor Discovery Protocol (auto)
 - STP | STP Spanning Tree Protocol (auto)
 - RIP | RIP Routing Information Protocol (auto)
-- NetBEUI (auto)
 - RPC | RPC Remote Procedure Call (auto)
-- SSL | SSL Secure Socket Tunneling (auto)
 - SOAP | SOAP Simple Object Access Protocol (auto)
+- iSCSI | iSCSI Internet Small Computer System Interface (auto)
+- X11 (auto)
+- Echo | Echo (communications protocol) | Echo Protocol (auto)
 
 ## Memory leak
 - CoAP | Constrained Application Protocol (auto)
@@ -141,20 +136,11 @@ id: network-protocol · domain: os-systems · status: approved
 - CredSSP (auto)
 - DICT (auto)
 - SASL | Simple Authentication and Security Layer (auto)
-- SPX (auto)
-- HDLC (auto)
-- SLIP (auto)
-- X.25 LAPB (auto)
-- Econet (auto)
-- PAP | PAP Password Authentication Protocol (auto)
-- RPR | RPR IEEE 802.17 Resilient Packet Ring (auto)
-- SPB | SPB Shortest Path Bridging (auto)
-- MTP | MTP Message Transfer Part (auto)
-- TRILL (auto)
-- AH | AH Authentication Header over IP or IPSec (auto)
-- iSCSI | iSCSI Internet Small Computer System Interface (auto)
-- iSNS (auto)
-- X11 (auto)
+- LACP | LACP Link Aggregation Control Protocol (auto)
+- SCTP (auto)
+  note: A message-oriented transport with multi-streaming and multi-homing, born for telephone signalling.
+- SDLC (auto)
+- RFCOMM (auto)
 
 ## Race condition
 - DOCSIS (auto)
@@ -187,16 +173,8 @@ id: network-protocol · domain: os-systems · status: approved
 - Portmap (auto)
 - Reliable User Datagram Protocol | RUDP (auto)
 - Simple Certificate Enrollment Protocol | SCEP (auto)
-- X.25 PLP (auto)
-- SDLC (auto)
-- CSLIP (auto)
-- Q.922 LAPF (auto)
-- G.hn (G.9960) | G.hn / G.9960 physical layer (auto)
-- AEP | AEP AppleTalk Echo Protocol (auto)
-- NBF | NBF NetBIOS Frames protocol (auto)
-- NBP | NBP Name Binding Protocol {for AppleTalk} (auto)
-- ADSP | ADSP AppleTalk Data Stream Protocol (auto)
-- Cisco HDLC (auto)
+- LLDP | LLDP Link Layer Discovery Protocol (auto)
+- HDLC (auto)
 
 ## Heisenbug
 - ES-IS (auto)
@@ -523,7 +501,6 @@ id: network-protocol · domain: os-systems · status: approved
 - DSDV | Destination-Sequenced Distance Vector routing (auto)
 - TACACS (auto)
 - EGP | Exterior Gateway Protocol (auto)
-- Echo | Echo (communications protocol) | Echo Protocol (auto)
 - Frame Relay (auto)
 - Highway Addressable Remote Transducer Protocol | HART (auto)
 - Line Printer Daemon protocol | LPD (auto)
@@ -580,7 +557,30 @@ id: network-protocol · domain: os-systems · status: approved
 - SINEC H1 | Sinec H1 for telecontrol (auto)
 - LPP | Lightweight Presentation Protocol (auto)
 - IEEE 1905.1 | IEEE 1905 (auto)
-- RFCOMM (auto)
+- NDP | NDP Neighbor Discovery Protocol (auto)
+- NetBEUI (auto)
+- Chaosnet (auto)
+  note: MIT's network for Lisp machines; DNS still carries its CH class.
+- SPX (auto)
+- SLIP (auto)
+- X.25 LAPB (auto)
+- Econet (auto)
+- PAP | PAP Password Authentication Protocol (auto)
+- RPR | RPR IEEE 802.17 Resilient Packet Ring (auto)
+- SPB | SPB Shortest Path Bridging (auto)
+- MTP | MTP Message Transfer Part (auto)
+- TRILL (auto)
+- AH | AH Authentication Header over IP or IPSec (auto)
+- iSNS (auto)
+- X.25 PLP (auto)
+- CSLIP (auto)
+- Q.922 LAPF (auto)
+- G.hn (G.9960) | G.hn / G.9960 physical layer (auto)
+- AEP | AEP AppleTalk Echo Protocol (auto)
+- NBF | NBF NetBIOS Frames protocol (auto)
+- NBP | NBP Name Binding Protocol {for AppleTalk} (auto)
+- ADSP | ADSP AppleTalk Data Stream Protocol (auto)
+- Cisco HDLC (auto)
 
 ## Bit Flip
 - EtherIP

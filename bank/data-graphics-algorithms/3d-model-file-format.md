@@ -6,10 +6,6 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - OBJ | Wavefront OBJ (auto)
 - STL | Stereolithography (auto)
 
-## Works on my machine
-- VRML | Virtual Reality Modeling Language | WRL
-  note: The 1990s web-VR text format everyone reaches for when trying to sound retro.
-
 ## Null pointer exception
 - DXF | Drawing Exchange Format (auto)
 - BLEND | Blender (auto)
@@ -35,16 +31,13 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - AMF | Additive Manufacturing File Format (auto)
 - MD5 | MD5mesh | id Tech 4 model (auto)
 - MDC (auto)
-- JT (auto)
-- U3D (auto)
-- Rhinoceros 3DM | Rhino 3D Models (auto)
+- VRML | Virtual Reality Modeling Language | WRL (auto)
+  note: The 1990s web-VR text format everyone reaches for when trying to sound retro.
 
 ## Race condition
 - Ogre XML (auto)
 - SMD | Studiomdl Data (auto)
-- IPT (auto)
-- GTS (auto)
-- DWF | Autodesk Design Web Format (auto)
+- U3D (auto)
 
 ## Heisenbug
 - Assbin (auto)
@@ -79,6 +72,11 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - ASE | ASCII Scene Exporter (auto)
 - MA | Maya ASCII (auto)
 - MB | Maya Binary (auto)
+- JT (auto)
+- Rhinoceros 3DM | Rhino 3D Models (auto)
+- IPT (auto)
+- GTS (auto)
+- DWF | Autodesk Design Web Format (auto)
 
 ## Bit Flip
 - NDO | Nendo

@@ -1,5 +1,5 @@
 # Name a computer memory technology
-id: memory-technology · domain: hardware-security-history · status: draft
+id: memory-technology · domain: hardware-security-history · status: approved
 > a named technology used to store data in a computer, historical or current.
 
 ## Off-by-one

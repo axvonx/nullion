@@ -3,8 +3,7 @@
   "name": "Mersenne Twister",
   "aliases": [
    "MT19937",
-   "MT19937-64",
-   "Mersenne twister MT19937"
+   "MT19937-64"
   ],
   "tier": "off-by-one"
  },
@@ -30,7 +29,6 @@
   "name": "PCG",
   "aliases": [
    "PCG64",
-   "PCG32",
    "PCG-XSH-RR",
    "permuted congruential generator"
   ],

@@ -1,5 +1,5 @@
 # Name a procedural noise function
-id: procedural-noise-function · domain: data-graphics-algorithms · status: draft
+id: procedural-noise-function · domain: data-graphics-algorithms · status: approved
 > Any named gradient, cellular, spectral or other coherent noise function used to generate procedural content.
 
 ## Off-by-one

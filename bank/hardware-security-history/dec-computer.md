@@ -1,5 +1,5 @@
 # Name a Digital Equipment Corporation computer
-id: dec-computer · domain: hardware-security-history · status: draft
+id: dec-computer · domain: hardware-security-history · status: approved
 > a computer model made by Digital Equipment Corporation (DEC).
 
 ## Off-by-one

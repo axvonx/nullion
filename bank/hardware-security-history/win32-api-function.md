@@ -1,5 +1,5 @@
 # Name a Windows API function
-id: win32-api-function · domain: hardware-security-history · status: draft
+id: win32-api-function · domain: hardware-security-history · status: approved
 > an exported function of the Windows API (Win32 or native), as documented by Microsoft or exported by its system DLLs.
 
 ## Off-by-one

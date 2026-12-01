@@ -1,24 +1,24 @@
 # Scoring: riscv-extension (Name a RISC-V extension)
 
-76 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+77 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 2 (3%) | 1 | 0 |
-| npe | 5 (7%) | 6 | 0 |
+| off-by-one | 2 (3%) | 2 | 0 |
+| npe | 6 (8%) | 6 | 0 |
 | leak | 1 (1%) | 1 | 0 |
 | race | 0 (0%) | 0 | 0 |
-| heisenbug | 68 (89%) | 68 | 0 |
+| heisenbug | 68 (88%) | 68 | 0 |
 
-Same tier as today: 75/76 (99%).
+Same tier as today: 77/77 (100%).
 
 ## Off-by-one (2)
 
 C 3.4 [0c 11q 0f 0s], A 3.3 [0c 0q 1f 0s]
 
-## Null pointer exception (5)
+## Null pointer exception (6)
 
-M 3.3 [0c 0q 0f 0s], F 3.3 [0c 0q 0f 0s], G 3.0* [0c 0q 0f 0s], D 2.9 [0c 0q 0f 0s], B 2.2 [0c 7937q 0f 0s]
+M 3.3 [0c 0q 0f 0s], F 3.3 [0c 0q 0f 0s], V extension 3.0 [0c 0q 7f 0s], G 3.0* [0c 0q 0f 0s], D 2.9 [0c 0q 0f 0s], B 2.2 [0c 7937q 0f 0s]
 
 ## Memory leak (1)
 

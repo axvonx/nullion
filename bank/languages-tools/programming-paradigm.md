@@ -1,5 +1,5 @@
 # Name a programming paradigm
-id: programming-paradigm · domain: languages-tools · status: draft
+id: programming-paradigm · domain: languages-tools · status: approved
 > Any named style or model of computation used to classify programming languages, with a recognised name in the literature.
 
 ## Off-by-one

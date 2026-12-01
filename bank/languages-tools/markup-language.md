@@ -1,14 +1,11 @@
 # Name a markup language
-id: markup-language · domain: languages-tools · status: draft
+id: markup-language · domain: languages-tools · status: approved
 > Any named language that embeds structure or formatting in plain text through markup tags or syntax, with a published specification or documentation.
 
 ## Off-by-one
 - HTML | XHTML | CE-HTML | DVB-HTML | Hypertext Markup Language | eXtensible HyperText Markup Language (auto)
 - XML | Extensible Markup Language (auto)
 - Markdown | MultiMarkdown | CommonMark | GitHub Flavored Markdown | GFM (auto)
-
-## Works on my machine
-- troff | groff
 
 ## Null pointer exception
 - LaTeX | AMS-LaTeX | LaTeX2e | Lamport TeX (auto)
@@ -57,6 +54,7 @@ id: markup-language · domain: languages-tools · status: draft
 - Predictive Model Markup Language | PMML (auto)
 - SyncML | Synchronization Markup Language (auto)
 - XSL Formatting Objects | XSL-FO (auto)
+- troff | groff (auto)
 
 ## Race condition
 - Txt2tags (auto)

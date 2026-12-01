@@ -1,5 +1,5 @@
 # Name a logging library
-id: logging-library · domain: languages-tools · status: draft
+id: logging-library · domain: languages-tools · status: approved
 > Any named published library for writing diagnostic log messages from a program, in any programming language.
 
 ## Off-by-one

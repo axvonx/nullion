@@ -1,5 +1,5 @@
 # Name a microprocessor
-id: microprocessor · domain: hardware-security-history · status: draft
+id: microprocessor · domain: hardware-security-history · status: approved
 > a named single-chip central processing unit sold as a commercial product.
 
 ## Off-by-one

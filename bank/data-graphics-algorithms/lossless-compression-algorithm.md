@@ -6,8 +6,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Huffman coding | Huffman (auto)
 
 ## Works on my machine
-- LZW | Lempel-Ziv-Welch
-  note: The GIF/TIFF dictionary coder everyone remembers from the Unisys patent drama.
+- PAQ | PAQ8
 
 ## Null pointer exception
 - Burrows-Wheeler transform | bwt (auto)
@@ -25,6 +24,8 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - bzip2 (auto)
 - FLAC | Free Lossless Audio Codec (auto)
 - Dictionary coder (auto)
+- LZW | Lempel-Ziv-Welch (auto)
+  note: The GIF/TIFF dictionary coder everyone remembers from the Unisys patent drama.
 
 ## Memory leak
 - Byte-pair encoding (auto)
@@ -32,7 +33,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Fibonacci coding | Fibonacci (auto)
 - Levenshtein coding | Levenshtein (auto)
 - Re-Pair | Grammar Re-Pair (auto)
-- Apple Lossless (auto)
 
 ## Race condition
 - LZFSE (auto)
@@ -42,10 +42,8 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - FLIF (auto)
 - Apple Lossless Audio Codec | ALAC (auto)
 - WavPack (auto)
-- WMA Lossless | Windows Media Audio 9 Lossless (auto)
 - JBIG2 (auto)
-- JPEG-LS (auto)
-- Sequitur (auto)
+- Apple Lossless (auto)
 
 ## Heisenbug
 - LZRW (auto)
@@ -67,7 +65,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Shannon-Fano coding | Shannon-Fano (auto)
 - Golomb coding | Golomb-Rice coding (auto)
 - move-to-front transform | MTF (auto)
-- PAQ | PAQ8 (auto)
 - Elias gamma coding | Elias gamma (auto)
 - LZJB (auto)
 - LZMA2 (auto)
@@ -120,6 +117,9 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Lempel–Ziv 842 (auto)
 - Context Tree Weighting (CTW) | CTW (auto)
 - LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac (auto)
+- WMA Lossless | Windows Media Audio 9 Lossless (auto)
+- JPEG-LS (auto)
+- Sequitur (auto)
 
 ## Bit Flip
 - Tunstall coding

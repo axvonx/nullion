@@ -1,13 +1,10 @@
 # Name an emulator
-id: emulator · domain: everyday-computing · status: draft
+id: emulator · domain: everyday-computing · status: approved
 > A hardware or game-console emulator that a major distribution packages or that has a Wikipedia article (MAME, Dolphin, bsnes, UAE, DOSBox); one-off hobby repositories, frontends and ROM managers are out.
 
 ## Off-by-one
 - DOSBox | DOSBox Emulator (auto)
 - Virtual PC (auto)
-
-## Works on my machine
-- UltraHLE
 
 ## Null pointer exception
 - PCSX2 | PlayStation 2 emulator | PS2 emulator (auto)
@@ -95,6 +92,7 @@ id: emulator · domain: everyday-computing · status: draft
 - SameBoy (auto)
 - ARAnyM (auto)
 - Gambatte (auto)
+- UltraHLE (auto)
 
 ## Bit Flip
 - PearPC

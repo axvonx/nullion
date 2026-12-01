@@ -1,5 +1,5 @@
 # Name an x86 CPU feature flag
-id: x86-cpu-feature-flag · domain: hardware-security-history · status: draft
+id: x86-cpu-feature-flag · domain: hardware-security-history · status: approved
 > a CPU feature flag reported by CPUID or listed in Linux /proc/cpuinfo for x86 processors.
 
 ## Off-by-one

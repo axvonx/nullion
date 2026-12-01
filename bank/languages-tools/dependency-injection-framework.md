@@ -1,5 +1,5 @@
 # Name a dependency injection framework
-id: dependency-injection-framework · domain: languages-tools · status: draft
+id: dependency-injection-framework · domain: languages-tools · status: approved
 > Any named library or framework that wires object dependencies by injection for a programming language, current or historical.
 
 ## Off-by-one

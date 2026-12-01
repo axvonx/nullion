@@ -6,14 +6,8 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/null | null (auto)
 
 ## Works on my machine
-- /dev/ptmx | ptmx
-  note: The pseudo-terminal multiplexer: each open hands out a fresh pty pair.
-- /dev/kmem
-  note: Kernel virtual memory as a file, finally removed from Linux in 5.13.
 - /dev/full
   note: Every write fails with ENOSPC, for testing how programs handle a full disk.
-- /dev/kmsg
-  note: The kernel log buffer: reads follow printk records, writes inject new ones.
 
 ## Null pointer exception
 - /dev/sda | /dev/sdb | /dev/sdc | sda | sdb (auto)
@@ -128,6 +122,12 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/spi0 | /dev/spi1 (auto)
 - /dev/perfctr (auto)
 - /dev/rfcomm0 | /dev/rfcomm1 (auto)
+- /dev/ptmx | ptmx (auto)
+  note: The pseudo-terminal multiplexer: each open hands out a fresh pty pair.
+- /dev/kmem (auto)
+  note: Kernel virtual memory as a file, finally removed from Linux in 5.13.
+- /dev/kmsg (auto)
+  note: The kernel log buffer: reads follow printk records, writes inject new ones.
 
 ## Bit Flip
 - /dev/scanners/cuecat

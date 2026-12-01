@@ -1,5 +1,5 @@
 # Name a neural network architecture
-id: neural-network-architecture · domain: data-graphics-algorithms · status: draft
+id: neural-network-architecture · domain: data-graphics-algorithms · status: approved
 > Any named neural network architecture or family (CNN, LSTM, Transformer, Hopfield network, Mamba); training methods, optimizers and individual trained models are out.
 
 ## Off-by-one
@@ -42,7 +42,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: d
 - Self-organizing map | SOM (auto)
 - Kolmogorov–Arnold network | KAN | Kolmogorov–Arnold Networks (auto)
 - Boltzmann machine (auto)
-- Hopfield network (auto)
+- Hopfield network | Hopfield net (auto)
 
 ## Heisenbug
 - Differentiable neural computer | DNC (auto)

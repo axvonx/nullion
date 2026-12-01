@@ -1294,5 +1294,61 @@
  "(a,b)-tree": {
   "score": 1.19,
   "confidence": 0.65
+ },
+ "Lookup table": {
+  "score": 2.61,
+  "confidence": 0.51
+ },
+ "Decision tree": {
+  "score": 2.15,
+  "confidence": 0.39
+ },
+ "Record": {
+  "score": 2.96,
+  "confidence": 0.4
+ },
+ "bloom filter": {
+  "score": 2.06,
+  "confidence": 0.69
+ },
+ "Bit field": {
+  "score": 2.01,
+  "confidence": 0.47
+ },
+ "Distributed hash table": {
+  "score": 1.88,
+  "confidence": 0.54
+ },
+ "AND-OR tree": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Alternating decision tree": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Routing table": {
+  "score": 1.98,
+  "confidence": 0.49
+ },
+ "VList": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "Bx-tree": {
+  "score": 2.35,
+  "confidence": 0.26
+ },
+ "Leonardo heap": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Enfilade": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "Dynamic perfect hash table": {
+  "score": 0.5,
+  "confidence": 0.74
  }
 }

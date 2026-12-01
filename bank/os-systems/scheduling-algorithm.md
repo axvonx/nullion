@@ -1,5 +1,5 @@
 # Name a scheduling algorithm
-id: scheduling-algorithm · domain: os-systems · status: draft
+id: scheduling-algorithm · domain: os-systems · status: approved
 > Any named algorithm, policy or kernel scheduler that decides which task, I/O request, packet or job is served next, from textbooks, papers or real OS and runtime source.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a version control system
-id: version-control-system · domain: languages-tools · status: draft
+id: version-control-system · domain: languages-tools · status: approved
 > Any named software that records and manages revisions of a file tree, centralized or distributed, current or historical, such as RCS or Perforce.
 
 ## Off-by-one

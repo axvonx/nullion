@@ -1,5 +1,5 @@
 # Name a code smell
-id: code-smell · domain: languages-tools · status: draft
+id: code-smell · domain: languages-tools · status: approved
 > Any named symptom of poor code structure from Fowler and Beck's catalogue or a published anti-pattern or smell list.
 
 ## Off-by-one

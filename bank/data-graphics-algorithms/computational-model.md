@@ -1,5 +1,5 @@
 # Name a computational model
-id: computational-model · domain: data-graphics-algorithms · status: draft
+id: computational-model · domain: data-graphics-algorithms · status: approved
 > Any named formal model of computation, such as an automaton, machine, rewriting system or calculus, from theory literature.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a test framework
-id: test-framework · domain: languages-tools · status: draft
+id: test-framework · domain: languages-tools · status: approved
 > Any named library or tool for writing and running automated tests in a programming language, current or historical.
 
 ## Off-by-one

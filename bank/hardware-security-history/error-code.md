@@ -1,5 +1,5 @@
 # Name an error-detecting or error-correcting code
-id: error-code · domain: hardware-security-history · status: draft
+id: error-code · domain: hardware-security-history · status: approved
 > a named code or check scheme for detecting or correcting errors in data.
 
 ## Off-by-one

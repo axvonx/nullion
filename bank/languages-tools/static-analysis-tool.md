@@ -1,5 +1,5 @@
 # Name a static analysis tool
-id: static-analysis-tool · domain: languages-tools · status: draft
+id: static-analysis-tool · domain: languages-tools · status: approved
 > Any named program that analyses source or binary code without running it to find bugs, style problems, or vulnerabilities.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a hardware description language
-id: hardware-description-language · domain: hardware-security-history · status: draft
+id: hardware-description-language · domain: hardware-security-history · status: approved
 > a named language for describing digital hardware, including HDLs embedded in other languages.
 
 ## Off-by-one

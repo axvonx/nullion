@@ -1,5 +1,5 @@
 # Name a web framework
-id: web-framework · domain: languages-tools · status: draft
+id: web-framework · domain: languages-tools · status: approved
 > Any named software framework for building web applications or HTTP services, in any language, that is documented or published.
 
 ## Off-by-one

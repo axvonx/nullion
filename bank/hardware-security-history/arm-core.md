@@ -1,5 +1,5 @@
 # Name an ARM core
-id: arm-core · domain: hardware-security-history · status: draft
+id: arm-core · domain: hardware-security-history · status: approved
 > a named ARM processor core design, first-party or licensed, past or present.
 
 ## Off-by-one

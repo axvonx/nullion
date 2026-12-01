@@ -1,5 +1,5 @@
 # Name an IDE
-id: ide · domain: languages-tools · status: draft
+id: ide · domain: languages-tools · status: approved
 > Any named integrated development environment that bundles editing, building, and debugging for programming, current or historical.
 
 ## Off-by-one

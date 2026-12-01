@@ -1,5 +1,5 @@
 # Name a software metric
-id: software-metric · domain: languages-tools · status: draft
+id: software-metric · domain: languages-tools · status: approved
 > Any named quantitative measure of a software artefact or process that has a published definition in the software engineering literature.
 
 ## Off-by-one

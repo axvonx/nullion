@@ -6,20 +6,14 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - ML-DSA | Dilithium | CRYSTALS-Dilithium (auto)
 - SPHINCS (auto)
 
-## Works on my machine
-- Falcon | FN-DSA | Falcon (signature scheme)
-  note: Fast-Fourier Lattice-based Compact Signatures — the NTRU pick everyone reaches for after Dilithium.
-
 ## Null pointer exception
 - Lamport signature | Lamport OTS | Lamport one-time signature (auto)
-
-## Memory leak
+- Falcon | FN-DSA | Falcon (signature scheme) (auto)
+  note: Fast-Fourier Lattice-based Compact Signatures — the NTRU pick everyone reaches for after Dilithium.
 - Lamport (auto)
 
 ## Race condition
 - LESS (auto)
-- RankSign (auto)
-- Gui (auto)
 
 ## Heisenbug
 - CROSS (auto)
@@ -70,6 +64,8 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - HiMQ-3 (auto)
 - HAETAE (auto)
 - MIRA (auto)
+- RankSign (auto)
+- Gui (auto)
 
 ## Bit Flip
 - SQIsign

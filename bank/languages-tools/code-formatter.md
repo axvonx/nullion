@@ -1,5 +1,5 @@
 # Name a code formatter
-id: code-formatter · domain: languages-tools · status: draft
+id: code-formatter · domain: languages-tools · status: approved
 > Any named tool that rewrites source code into a canonical layout without changing its meaning, for any language.
 
 ## Off-by-one

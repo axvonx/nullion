@@ -1,5 +1,5 @@
 # Name a column encoding scheme
-id: column-encoding-scheme · domain: data-graphics-algorithms · status: draft
+id: column-encoding-scheme · domain: data-graphics-algorithms · status: approved
 > Any named encoding scheme for column-store data, excluding general-purpose byte compressors.
 
 ## Off-by-one

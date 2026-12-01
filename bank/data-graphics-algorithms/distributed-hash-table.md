@@ -1,5 +1,5 @@
 # Name a distributed hash table
-id: distributed-hash-table · domain: data-graphics-algorithms · status: draft
+id: distributed-hash-table · domain: data-graphics-algorithms · status: approved
 > Any named DHT protocol or overlay design from peer-to-peer research or deployed systems.
 
 ## Off-by-one

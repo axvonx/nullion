@@ -1,5 +1,5 @@
 # Name a memory consistency model
-id: memory-consistency-model · domain: os-systems · status: draft
+id: memory-consistency-model · domain: os-systems · status: approved
 > Any named model that specifies the allowed orderings of memory reads and writes across processors or replicas, from hardware, language or distributed-systems literature.
 
 ## Off-by-one

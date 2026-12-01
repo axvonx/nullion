@@ -1,5 +1,5 @@
 # Name a color space
-id: color-space · domain: data-graphics-algorithms · status: draft
+id: color-space · domain: data-graphics-algorithms · status: approved
 > Any named color space or encoding defining how color values map to perceived or displayed color.
 
 ## Off-by-one
@@ -7,9 +7,6 @@ id: color-space · domain: data-graphics-algorithms · status: draft
 - HSL | Hue Saturation Lightness | HLS | HSL color space (auto)
 - sRGB | standard RGB | IEC 61966-2-1 | sRGB color space (auto)
 - Grayscale | Greyscale | Gray | Grey (auto)
-
-## Works on my machine
-- Oklab | Oklab color space
 
 ## Null pointer exception
 - DCI-P3 | DCI-P3 color (auto)
@@ -23,6 +20,7 @@ id: color-space · domain: data-graphics-algorithms · status: draft
 ## Memory leak
 - PAL/SECAM | pal_secam (auto)
 - NTSC | NTSC color | NTSC 1953 | National Television System Committee (auto)
+- Oklab | Oklab color space (auto)
 
 ## Race condition
 - Rec. 2020 | BT.2020 | ITU-R BT.2020 | itur_bt_2020 (auto)

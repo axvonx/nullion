@@ -1,13 +1,10 @@
 # Name an elliptic curve
-id: elliptic-curve · domain: hardware-security-history · status: draft
+id: elliptic-curve · domain: hardware-security-history · status: approved
 > a named elliptic curve used in cryptography, defined in a standard or paper.
 
 ## Off-by-one
 - Curve25519 (auto)
 - P-256 | secp256r1 | prime256v1 | NIST P256 (auto)
-
-## Works on my machine
-- Grumpkin
 
 ## Null pointer exception
 - secp256k1 | K-256 (auto)
@@ -78,6 +75,7 @@ id: elliptic-curve · domain: hardware-security-history · status: draft
 - brainpoolP512r1 (auto)
 - FourQ (auto)
 - Stark curve (auto)
+- Grumpkin (auto)
 
 ## Bit Flip
 - BW6-633

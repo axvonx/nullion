@@ -7,9 +7,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - CrowdStrike outage | 2024 CrowdStrike-related IT outages | CrowdStrike | CrowdStrike 2024 | 2024 CrowdStrike outage (auto)
 - 2021 AWS us-east-1 outage | AWS us-east-1 outage | AWS us-east-1 outage 2021 (auto)
 - Dyn DDoS | 2016 Dyn DDoS | DDoS attacks on Dyn | Dyn | Dyn outage (auto)
-
-## Works on my machine
-- Fail Whale | Twitter Fail Whale | Twitter outage | Twitter over capacity
+- Fail Whale | Twitter Fail Whale | Twitter outage | Twitter over capacity (auto)
 
 ## Null pointer exception
 - 2017 AWS S3 outage | AWS S3 outage | S3 outage | AWS outage | Amazon S3 outage (auto)
@@ -53,6 +51,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - Leap second outage 2012 (auto)
 - Cloudflare outage 2025 (auto)
 - Google Cloud outage 2025 | Google Cloud Service Control outage (auto)
+- Shopify Cyber Monday outage 2021 | Shopify 2021 (auto)
 
 ## Heisenbug
 - 2021 Roblox outage | Roblox outage (auto)
@@ -83,10 +82,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - CenturyLink outage 2018 (auto)
 - United Airlines outage 2015 (auto)
 - Azure Front Door outage 2025 (auto)
+- J.Crew Cyber Monday outage 2017 | J.Crew 2017 (auto)
 
 ## Bit Flip
 - ARPANET routing collapse | ARPANET collapse | ARPANET collapse 1980 | 1980 ARPANET collapse
-
-## Inbox
-- J.Crew Cyber Monday outage 2017 | J.Crew 2017 (suggested: heisenbug)
-- Shopify Cyber Monday outage 2021 | Shopify 2021 (suggested: race)

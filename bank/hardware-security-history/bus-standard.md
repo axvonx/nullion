@@ -1,5 +1,5 @@
 # Name a computer bus or peripheral interface standard
-id: bus-standard · domain: hardware-security-history · status: draft
+id: bus-standard · domain: hardware-security-history · status: approved
 > a named standard for a computer system bus, expansion bus or peripheral interface.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a proof system
-id: proof-system · domain: data-graphics-algorithms · status: draft
+id: proof-system · domain: data-graphics-algorithms · status: approved
 > Any named interactive or succinct argument or zero-knowledge proof system from the literature or a published implementation.
 
 ## Off-by-one

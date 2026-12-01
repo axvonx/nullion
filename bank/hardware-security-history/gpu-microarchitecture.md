@@ -1,5 +1,5 @@
 # Name a GPU microarchitecture
-id: gpu-microarchitecture · domain: hardware-security-history · status: draft
+id: gpu-microarchitecture · domain: hardware-security-history · status: approved
 > a named GPU architecture (codename or family) from any vendor, past or present.
 
 ## Off-by-one

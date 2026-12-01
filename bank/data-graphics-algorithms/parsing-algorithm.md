@@ -1,5 +1,5 @@
 # Name a parsing algorithm
-id: parsing-algorithm · domain: data-graphics-algorithms · status: draft
+id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm that turns a token stream or string into a syntax tree or recognizes a grammar.
 
 ## Off-by-one

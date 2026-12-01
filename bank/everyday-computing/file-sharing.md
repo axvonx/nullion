@@ -1,5 +1,5 @@
 # Name a file-sharing network or program
-id: file-sharing · domain: everyday-computing · status: draft
+id: file-sharing · domain: everyday-computing · status: approved
 > Any peer-to-peer or file-sharing network, protocol or client (Napster, Kazaa, Gnutella, Soulseek, BitTorrent); cloud storage services are out.
 
 ## Off-by-one

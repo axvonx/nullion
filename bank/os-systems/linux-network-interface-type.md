@@ -1,5 +1,5 @@
 # Name a Linux network interface type
-id: linux-network-interface-type · domain: os-systems · status: draft
+id: linux-network-interface-type · domain: os-systems · status: approved
 > Any link type accepted by iproute2's ip link add command or listed in its link-type documentation.
 
 ## Off-by-one

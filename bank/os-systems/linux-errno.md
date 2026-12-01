@@ -1,5 +1,5 @@
 # Name a Linux errno value
-id: linux-errno · domain: os-systems · status: draft
+id: linux-errno · domain: os-systems · status: approved
 > Any E-prefixed error constant defined in the Linux errno-base or errno headers.
 
 ## Off-by-one

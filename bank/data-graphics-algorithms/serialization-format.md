@@ -8,8 +8,7 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - XML | eXtensible Markup Language | xml file (auto)
 
 ## Works on my machine
-- Protocol Buffers | protobuf | protocol buffer | Google Protocol Buffers
-  note: Google's schema-compiled binary format, the pick that says you've shipped gRPC.
+- S-expressions | S-expression | sexp | Lisp s-expression | Canonical S-expressions
 
 ## Null pointer exception
 - TSV | tab-separated values (auto)
@@ -30,27 +29,22 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - GeoJSON (auto)
 - JSON-LD (auto)
 - Delimiter-separated values | DSV (auto)
+- Protocol Buffers | protobuf | protocol buffer | Google Protocol Buffers (auto)
+  note: Google's schema-compiled binary format, the pick that says you've shipped gRPC.
 
 ## Memory leak
 - Cap'n Proto | Capnp (auto)
 - CBOR | Concise Binary Object Representation (auto)
-- S-expressions | S-expression | sexp | Lisp s-expression | Canonical S-expressions (auto)
 - ASN.1 | Abstract Syntax Notation One (auto)
 - Hessian | Hessian binary protocol (auto)
 - SGML (auto)
 - WDDX (auto)
 - IDoc (auto)
-- BER (auto)
 
 ## Race condition
 - Fast Infoset (auto)
 - Turtle (auto)
 - Recutils (auto)
-- Netstrings (auto)
-- OPC UA Binary (auto)
-- DER (auto)
-- XER (auto)
-- JER (auto)
 
 ## Heisenbug
 - Bencode | BitTorrent bencode (auto)
@@ -74,6 +68,12 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - Common Data Representation (auto)
 - OER (auto)
 - GSER (auto)
+- BER (auto)
+- Netstrings (auto)
+- OPC UA Binary (auto)
+- DER (auto)
+- XER (auto)
+- JER (auto)
 
 ## Bit Flip
 - Ion | Amazon Ion

@@ -1,5 +1,5 @@
 # Name a search engine
-id: search-engine · domain: everyday-computing · status: draft
+id: search-engine · domain: everyday-computing · status: approved
 > Any general or vertical web search engine, current or defunct (AltaVista, Cuil, Kagi); site search boxes and metasearch libraries are out.
 
 ## Off-by-one

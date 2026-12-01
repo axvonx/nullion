@@ -1,5 +1,5 @@
 # Name a CPU socket
-id: cpu-socket · domain: hardware-security-history · status: draft
+id: cpu-socket · domain: hardware-security-history · status: approved
 > a named processor socket or slot standard used to mount a CPU.
 
 ## Off-by-one

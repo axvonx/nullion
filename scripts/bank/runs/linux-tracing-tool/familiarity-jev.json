@@ -830,5 +830,13 @@
  "kretprobes": {
   "score": 1.71,
   "confidence": 0.54
+ },
+ "SystemTap": {
+  "score": 2.61,
+  "confidence": 0.74
+ },
+ "CTF": {
+  "score": 1.04,
+  "confidence": 0.64
  }
 }

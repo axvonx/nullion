@@ -1,5 +1,5 @@
 # Name a refactoring
-id: refactoring · domain: languages-tools · status: draft
+id: refactoring · domain: languages-tools · status: approved
 > Any named behaviour-preserving code transformation from Martin Fowler's refactoring catalogue or an equivalent published catalogue.
 
 ## Off-by-one

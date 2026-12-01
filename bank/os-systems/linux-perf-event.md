@@ -1,5 +1,5 @@
 # Name a Linux perf event
-id: linux-perf-event · domain: os-systems · status: draft
+id: linux-perf-event · domain: os-systems · status: approved
 > Any event name listed by perf list, including generic hardware, cache, software and tracepoint events.
 
 ## Off-by-one

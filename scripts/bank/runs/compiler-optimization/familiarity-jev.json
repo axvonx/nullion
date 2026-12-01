@@ -414,5 +414,17 @@
  "Compile-time function execution": {
   "score": 1.59,
   "confidence": 0.64
+ },
+ "peephole optimization": {
+  "score": 2.24,
+  "confidence": 0.66
+ },
+ "Induction variable elimination": {
+  "score": 2.03,
+  "confidence": 0.64
+ },
+ "Local value numbering": {
+  "score": 1.33,
+  "confidence": 0.68
  }
 }

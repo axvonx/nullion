@@ -1,5 +1,5 @@
 # Name a string matching algorithm
-id: string-matching-algorithm · domain: data-graphics-algorithms · status: draft
+id: string-matching-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for finding occurrences of a pattern string in a text.
 
 ## Off-by-one

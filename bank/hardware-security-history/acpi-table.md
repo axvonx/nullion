@@ -1,5 +1,5 @@
 # Name an ACPI table
-id: acpi-table · domain: hardware-security-history · status: draft
+id: acpi-table · domain: hardware-security-history · status: approved
 > a table defined by the ACPI specification, identified by its four-character signature.
 
 ## Off-by-one

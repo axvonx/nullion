@@ -1,5 +1,5 @@
 # Name a numerical root-finding method
-id: numerical-root-finding-method · domain: data-graphics-algorithms · status: draft
+id: numerical-root-finding-method · domain: data-graphics-algorithms · status: approved
 > Any named iterative method for finding roots of scalar equations or polynomials.
 
 ## Off-by-one

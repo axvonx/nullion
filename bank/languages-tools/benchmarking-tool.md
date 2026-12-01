@@ -1,5 +1,5 @@
 # Name a benchmarking tool
-id: benchmarking-tool · domain: languages-tools · status: draft
+id: benchmarking-tool · domain: languages-tools · status: approved
 > Any named tool that measures the speed or load capacity of code or a command, with a published project or documentation.
 
 ## Off-by-one

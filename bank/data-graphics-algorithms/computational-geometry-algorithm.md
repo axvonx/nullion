@@ -1,5 +1,5 @@
 # Name a computational geometry algorithm
-id: computational-geometry-algorithm · domain: data-graphics-algorithms · status: draft
+id: computational-geometry-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for geometric problems on points, segments, polygons or planar subdivisions, such as hulls, triangulations or intersections.
 
 ## Off-by-one

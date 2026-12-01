@@ -274,5 +274,33 @@
  "Elliptic curve only hash": {
   "score": 0.27,
   "confidence": 0.88
+ },
+ "Whirlpool": {
+  "score": 1.26,
+  "confidence": 0.75
+ },
+ "SHA3-224": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "SHA3-384": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "ECOH": {
+  "score": 1.57,
+  "confidence": 0.22
+ },
+ "FSB": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "MASH-2": {
+  "score": 1.46,
+  "confidence": 0.22
+ },
+ "VSH": {
+  "score": 0.15,
+  "confidence": 0.93
  }
 }

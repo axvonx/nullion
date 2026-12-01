@@ -1,5 +1,5 @@
 # Name a physics engine
-id: physics-engine · domain: data-graphics-algorithms · status: draft
+id: physics-engine · domain: data-graphics-algorithms · status: approved
 > Any named rigid-body or soft-body simulation library or engine, current or historical.
 
 ## Off-by-one

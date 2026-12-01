@@ -1,5 +1,5 @@
 # Name an Apple Macintosh model
-id: apple-macintosh-model · domain: hardware-security-history · status: draft
+id: apple-macintosh-model · domain: hardware-security-history · status: approved
 > a specific named Apple Macintosh computer model (a product name, not a chip or OS).
 
 ## Off-by-one

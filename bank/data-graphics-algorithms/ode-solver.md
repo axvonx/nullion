@@ -1,5 +1,5 @@
 # Name an ODE solver
-id: ode-solver · domain: data-graphics-algorithms · status: draft
+id: ode-solver · domain: data-graphics-algorithms · status: approved
 > Any named numerical method for integrating ordinary differential equations, one-step, multistep or extrapolation.
 
 ## Off-by-one

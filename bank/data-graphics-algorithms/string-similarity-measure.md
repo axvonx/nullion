@@ -1,5 +1,5 @@
 # Name a string similarity measure
-id: string-similarity-measure · domain: data-graphics-algorithms · status: draft
+id: string-similarity-measure · domain: data-graphics-algorithms · status: approved
 > Any named measure of similarity or distance between two strings, including alignment scores.
 
 ## Off-by-one

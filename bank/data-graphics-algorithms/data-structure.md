@@ -13,10 +13,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - graph | DirectedGraph | graphs | Graph (abstract data type) | Graph (data structure)
 - tuple
 
-## Works on my machine
-- bloom filter
-  note: The probabilistic set everyone reaches for to sound clever — which is why everyone says it.
-
 ## Null pointer exception
 - linked list | singly linked list | single-linked list | Non-blocking linked list
 - binary tree | BT | Left-child right-sibling binary tree
@@ -47,6 +43,9 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Lookup table (auto)
 - Decision tree (auto)
 - Record (auto)
+- bloom filter (auto)
+  note: The probabilistic set everyone reaches for to sound clever — which is why everyone says it.
+- Bit field (auto)
 
 ## Memory leak
 - doubly linked list | double linked list | list_head | IntrusiveList | DLL
@@ -96,8 +95,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Sparse matrix (auto)
 - Bitboard (auto)
 - MinHash (auto)
-- Bit field (auto)
-- Distributed hash table (auto)
+- Routing table (auto)
 
 ## Race condition
 - Fenwick tree | binary indexed tree | BIT
@@ -154,9 +152,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Bounding volume hierarchy (auto)
 - SimHash (auto)
 - Leftist tree (auto)
-- AND-OR tree (auto)
-- Alternating decision tree (auto)
-- Routing table (auto)
+- Distributed hash table (auto)
 
 ## Heisenbug
 - skew heap
@@ -344,6 +340,8 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Leonardo heap (auto)
 - Enfilade (auto)
 - Dynamic perfect hash table (auto)
+- AND-OR tree (auto)
+- Alternating decision tree (auto)
 
 ## Bit Flip
 - fusion tree

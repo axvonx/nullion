@@ -1,5 +1,5 @@
 # Name an optical disc or removable storage format
-id: removable-storage · domain: everyday-computing · status: draft
+id: removable-storage · domain: everyday-computing · status: approved
 > Any optical disc or removable storage medium format (CD, MiniDisc, Zip, Jaz, UMD, floppy disk); fixed internal drives and memory chip technologies are out.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a top-level domain
-id: top-level-domain · domain: everyday-computing · status: draft
+id: top-level-domain · domain: everyday-computing · status: approved
 > Any top-level domain in the DNS root zone, past or present (.com, .su, .arpa); second-level domains (.co.uk) are out.
 
 ## Off-by-one

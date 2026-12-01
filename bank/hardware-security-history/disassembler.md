@@ -1,5 +1,5 @@
 # Name a disassembler or decompiler
-id: disassembler · domain: hardware-security-history · status: draft
+id: disassembler · domain: hardware-security-history · status: approved
 > a named program that disassembles or decompiles machine code.
 
 ## Off-by-one

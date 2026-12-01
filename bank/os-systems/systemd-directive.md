@@ -1,5 +1,5 @@
 # Name a systemd unit directive
-id: systemd-directive · domain: os-systems · status: draft
+id: systemd-directive · domain: os-systems · status: approved
 > Any setting name documented in systemd.exec, systemd.service, systemd.unit or related systemd.* manual pages for unit files.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a bug tracker
-id: bug-tracker · domain: languages-tools · status: draft
+id: bug-tracker · domain: languages-tools · status: approved
 > Any named software system for recording, assigning, and tracking defect reports or issues, hosted or self-hosted, current or historical.
 
 ## Off-by-one

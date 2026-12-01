@@ -5,10 +5,6 @@ id: memory-allocator · domain: os-systems · status: approved
 ## Off-by-one
 - malloc | C malloc (auto)
 
-## Works on my machine
-- jemalloc
-  note: Jason Evans's arena allocator (Firefox, FreeBSD, Redis) — everyone's go-to beyond malloc.
-
 ## Null pointer exception
 - first-fit allocator | first fit (auto)
 - Free list allocator | freelist (auto)
@@ -28,6 +24,8 @@ id: memory-allocator · domain: os-systems · status: approved
 - BumpPtrAllocator | bump allocator | bump pointer allocator | linear allocator | monotonic allocator (auto)
 - SLUB allocator | SLUB (auto)
 - bitmap allocator (auto)
+- jemalloc (auto)
+  note: Jason Evans's arena allocator (Firefox, FreeBSD, Redis) — everyone's go-to beyond malloc.
 
 ## Race condition
 - talloc | Samba talloc (auto)

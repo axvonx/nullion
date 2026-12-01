@@ -250,5 +250,17 @@
  "quantum clustering": {
   "score": 0.31,
   "confidence": 0.86
+ },
+ "Mean Shift": {
+  "score": 1.72,
+  "confidence": 0.7
+ },
+ "Latent class analysis": {
+  "score": 1.2,
+  "confidence": 0.77
+ },
+ "HCS clustering": {
+  "score": 1.37,
+  "confidence": 0.53
  }
 }

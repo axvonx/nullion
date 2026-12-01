@@ -1,5 +1,5 @@
 # Name a Linux sysctl key
-id: linux-sysctl-key · domain: os-systems · status: draft
+id: linux-sysctl-key · domain: os-systems · status: approved
 > Any dotted tunable name that appears under /proc/sys and is documented in the kernel Documentation/admin-guide or sysctl.conf references.
 
 ## Off-by-one

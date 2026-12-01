@@ -1,5 +1,5 @@
 # Name a git hosting service
-id: git-hosting-service · domain: languages-tools · status: draft
+id: git-hosting-service · domain: languages-tools · status: approved
 > Any named service or self-hosted platform that hosts git repositories, current or historical, such as SourceForge.
 
 ## Off-by-one

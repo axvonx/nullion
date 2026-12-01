@@ -1,5 +1,5 @@
 # Name a Rust crate
-id: rust-crate · domain: languages-tools · status: draft
+id: rust-crate · domain: languages-tools · status: approved
 > Any library package published on crates.io, which a judge can look up by name.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a continuous integration service
-id: ci-service · domain: languages-tools · status: draft
+id: ci-service · domain: languages-tools · status: approved
 > Any named hosted or self-hosted system that automatically builds and tests code on each change.
 
 ## Off-by-one

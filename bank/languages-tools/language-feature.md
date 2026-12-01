@@ -1,5 +1,5 @@
 # Name a programming language feature
-id: language-feature · domain: languages-tools · status: draft
+id: language-feature · domain: languages-tools · status: approved
 > Any named construct or capability of a programming language, described in a language manual, specification, or research paper.
 
 ## Off-by-one

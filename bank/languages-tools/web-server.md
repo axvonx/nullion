@@ -1,5 +1,5 @@
 # Name a web server
-id: web-server · domain: languages-tools · status: draft
+id: web-server · domain: languages-tools · status: approved
 > Any named software that accepts and answers HTTP requests, current or historical.
 
 ## Off-by-one

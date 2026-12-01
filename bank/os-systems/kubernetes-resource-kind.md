@@ -6,10 +6,6 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - Deployment | deployment-v1 | deploy (auto)
 - Pod | pod-v1 | po (auto)
 
-## Works on my machine
-- PodDisruptionBudget | PDB | pod-disruption-budget-v1
-  note: The availability guardrail everyone names to show they've run production clusters.
-
 ## Null pointer exception
 - DaemonSet | daemon-set-v1 | ds (auto)
 - ReplicaSet | replica-set-v1 | rs (auto)
@@ -36,12 +32,10 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - Endpoints | endpoints-v1 | ep (auto)
 - LimitRange | limit-range-v1 | limits (auto)
 - IPAddress | ip-address-v1 (auto)
-- Binding (auto)
 
 ## Race condition
 - CSIDriver | csi-driver-v1 (auto)
 - CertificateSigningRequest | CSR | certificate-signing-request-v1 (auto)
-- StorageVersion (auto)
 
 ## Heisenbug
 - MutatingAdmissionPolicyBinding | mutating-admission-policy-binding-v1 (auto)
@@ -83,6 +77,10 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - Workload | workload-v1beta1 (auto)
 - StorageClass | storage-class-v1 | sc (auto)
 - StorageVersionMigration (auto)
+- PodDisruptionBudget | PDB | pod-disruption-budget-v1 (auto)
+  note: The availability guardrail everyone names to show they've run production clusters.
+- Binding (auto)
+- StorageVersion (auto)
 
 ## Bit Flip
 - FlowSchema | flow-schema-v1

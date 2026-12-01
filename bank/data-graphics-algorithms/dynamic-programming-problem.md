@@ -1,5 +1,5 @@
 # Name a dynamic programming problem
-id: dynamic-programming-problem · domain: data-graphics-algorithms · status: draft
+id: dynamic-programming-problem · domain: data-graphics-algorithms · status: approved
 > Any named optimization or counting problem with a standard dynamic programming solution.
 
 ## Off-by-one

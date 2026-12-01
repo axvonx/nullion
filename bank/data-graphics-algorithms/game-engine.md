@@ -9,10 +9,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 ## Works on my machine
 - SCUMM
   note: LucasArts' adventure engine from Maniac Mansion, the namesake of ScummVM.
-- Adventure Game Studio | AGS | Adventure Game Studio Engine
-  note: Chris Jones's free engine for point-and-click adventures, still in use by indie studios.
-- Twine | Twine (software)
-  note: Chris Klimas's open-source tool for branching hypertext fiction.
 
 ## Null pointer exception
 - Cocos2d | Cocos2d-x | Cocos Creator (auto)
@@ -56,9 +52,8 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Kinetica | Kinetica (game engine) (auto)
 - Enforce | Enforce (game engine) (auto)
 - Cobra | Cobra (game engine) (auto)
-- Irrlicht Engine (auto)
-- Moai (auto)
 - Babylon.js (auto)
+- Glacier (auto)
 
 ## Race condition
 - id Tech | id Tech 4 | id Tech 7 | Id Tech 3 | Id Tech 5 | Id Tech 6 | Id Tech 8 | id Tech 2 | id Tech 2 Quake II engine (auto)
@@ -88,14 +83,13 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Katana Engine (auto)
 - Plasma | Plasma (game engine) (auto)
 - Sherlock engine | Sherlock (auto)
-- Virtools (auto)
-- 4A Engine (auto)
-- Forgelight (auto)
-- Aurora Engine | Aurora toolset (auto)
-- Marmalade (auto)
 - Felgo (auto)
-- AppGameKit (auto)
-- Platinum Arts Sandbox (auto)
+- Adventure Game Studio | AGS | Adventure Game Studio Engine (auto)
+  note: Chris Jones's free engine for point-and-click adventures, still in use by indie studios.
+- Twine | Twine (software) (auto)
+  note: Chris Klimas's open-source tool for branching hypertext fiction.
+- Moai (auto)
+- Horde3D (auto)
 
 ## Heisenbug
 - Groovie (auto)
@@ -179,10 +173,16 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Essence Engine (auto)
 - Dæmon Engine (auto)
 - Cube Engine (auto)
-- Glacier (auto)
-- Horde3D (auto)
 - LURE engine (auto)
 - Cube 2 Engine (auto)
+- Irrlicht Engine (auto)
+- Virtools (auto)
+- 4A Engine (auto)
+- Forgelight (auto)
+- Aurora Engine | Aurora toolset (auto)
+- Marmalade (auto)
+- AppGameKit (auto)
+- Platinum Arts Sandbox (auto)
 
 ## Bit Flip
 - Tinsel

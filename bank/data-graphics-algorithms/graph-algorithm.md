@@ -9,10 +9,6 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - depth-first search | DFS (auto)
 - PageRank (auto)
 
-## Works on my machine
-- Tarjan's strongly connected components algorithm | Tarjan's algorithm | Tarjan's strongly connected components | Tarjan
-  note: Everyone's favorite single-DFS strongly-connected-components flex.
-
 ## Null pointer exception
 - Prim's algorithm | Prim (auto)
 - Ford-Fulkerson algorithm | Ford-Fulkerson (auto)
@@ -22,6 +18,8 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Floyd-Warshall algorithm | Floyd-Warshall (auto)
 - Kruskal's algorithm | Kruskal (auto)
 - bidirectional search | bidirectional BFS (auto)
+- Tarjan's strongly connected components algorithm | Tarjan's algorithm | Tarjan's strongly connected components | Tarjan (auto)
+  note: Everyone's favorite single-DFS strongly-connected-components flex.
 
 ## Memory leak
 - Hungarian algorithm | Kuhn-Munkres (auto)
@@ -33,7 +31,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Louvain method (auto)
 - Karger's algorithm | Karger (auto)
 - D* (auto)
-- TrustRank (auto)
+- Beam stack search (auto)
 
 ## Heisenbug
 - Christofides algorithm (auto)
@@ -91,7 +89,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Suurballe's algorithm (auto)
 - Tarjan's off-line lowest common ancestors algorithm (auto)
 - Fringe search (auto)
-- Beam stack search (auto)
+- TrustRank (auto)
 
 ## Bit Flip
 - Gomory-Hu tree

@@ -1,5 +1,5 @@
 # Name a time-series database
-id: time-series-database · domain: data-graphics-algorithms · status: draft
+id: time-series-database · domain: data-graphics-algorithms · status: approved
 > Any named database or storage system designed primarily for timestamped measurements.
 
 ## Off-by-one

@@ -43,35 +43,11 @@
    "seconds": 10,
    "finished": "2026-11-29T18:27:18+00:00"
   },
-  "recall": {
-   "status": "done",
-   "started": "2026-11-29T18:31:27+00:00",
-   "seconds": 7,
-   "finished": "2026-11-29T18:31:34+00:00"
-  },
   "dupes": {
    "status": "done",
    "started": "2026-11-29T18:31:34+00:00",
    "seconds": 0,
    "finished": "2026-11-29T18:31:34+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T18:31:34+00:00",
-   "seconds": 13,
-   "finished": "2026-11-29T18:31:47+00:00"
-  },
-  "precision": {
-   "status": "done",
-   "started": "2026-11-29T18:31:47+00:00",
-   "seconds": 37,
-   "finished": "2026-11-29T18:32:25+00:00"
-  },
-  "report": {
-   "status": "done",
-   "started": "2026-11-29T18:32:25+00:00",
-   "seconds": 0,
-   "finished": "2026-11-29T18:32:25+00:00"
   }
  },
  "gates": {
@@ -85,30 +61,10 @@
    "level": "pass",
    "detail": "12/12 obvious answers accepted"
   },
-  "head recall": {
-   "stage": "recall",
-   "level": "pass",
-   "detail": "56/60 real probe answers playable (93%); 0 Inbox-only, 4 added to the Inbox; misses: AWS us-east-1 outage 2021, Allegro outage 2018, AWS ELB outage 2012, Azure Leap Day outage 2012 (design/recall/it-outage-probe.md)"
-  },
   "duplicates": {
    "stage": "dupes",
    "level": "pass",
    "detail": "0 likely duplicate pairs"
-  },
-  "link coverage": {
-   "stage": "links",
-   "level": "warn",
-   "detail": "9/77 answers have a verified link (12%); prompt link no"
-  },
-  "precision": {
-   "stage": "precision",
-   "level": "pass",
-   "detail": "19/20 sampled answers are members (95%), 10/20 with acceptable tier"
-  },
-  "head recall (re-source: no drop)": {
-   "stage": "recall",
-   "level": "pass",
-   "detail": "22/41 -> 22/41 probe answers playable; misses: 2011 AWS EBS outage, 2021 Akamai outage, 2012 GoDaddy outage, Gmail outage, 2011 BlackBerry outage, 2000 Yahoo DDoS, 2010 McAfee outage, 2024 AT&T outage, 2018 CenturyLink outage, SimCity 2013 launch, 2015 Target Cyber Monday outage, 2018 Amazon Prime Day outage"
   }
  },
  "warnings": [

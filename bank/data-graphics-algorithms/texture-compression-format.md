@@ -1,5 +1,5 @@
 # Name a texture compression format
-id: texture-compression-format · domain: data-graphics-algorithms · status: draft
+id: texture-compression-format · domain: data-graphics-algorithms · status: approved
 > Any named block or transcodable texture compression format used by GPUs or game engines.
 
 ## Off-by-one

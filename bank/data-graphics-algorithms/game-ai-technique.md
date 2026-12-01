@@ -1,5 +1,5 @@
 # Name a game AI technique
-id: game-ai-technique · domain: data-graphics-algorithms · status: draft
+id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 > Any named technique for controlling non-player characters or game decision-making, from papers or engines.
 
 ## Off-by-one

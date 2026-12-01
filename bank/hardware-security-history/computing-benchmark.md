@@ -1,5 +1,5 @@
 # Name a computing benchmark
-id: computing-benchmark · domain: hardware-security-history · status: draft
+id: computing-benchmark · domain: hardware-security-history · status: approved
 > a named benchmark program or suite used to measure computer performance.
 
 ## Off-by-one

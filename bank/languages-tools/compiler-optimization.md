@@ -5,10 +5,6 @@ id: compiler-optimization · domain: languages-tools · status: approved
 ## Off-by-one
 - inlining | function inlining | AlwaysInliner | inline expansion | Inliner (auto)
 
-## Works on my machine
-- peephole optimization
-  note: The classic sliding-window instruction tweak everyone recalls from compilers class.
-
 ## Null pointer exception
 - dead store elimination | DSE | dead store | store elimination (auto)
 - interprocedural optimization | IPO (auto)
@@ -36,15 +32,16 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - Automatic parallelization (auto)
 - code motion (auto)
 - bypass slow division (auto)
+- peephole optimization (auto)
+  note: The classic sliding-window instruction tweak everyone recalls from compilers class.
+- Induction variable elimination | Induction variable (auto)
 
 ## Memory leak
 - Escape analysis (auto)
 - copy elision (auto)
-- Induction variable elimination | Induction variable (auto)
 
 ## Race condition
 - whole-program devirtualization | devirtualization | WholeProgramDevirt (auto)
-- Local value numbering (auto)
 
 ## Heisenbug
 - argument promotion (auto)
@@ -121,6 +118,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - Partial evaluation (auto)
 - flattening transformation | FlattenCFG (auto)
 - value numbering (auto)
+- Local value numbering (auto)
 
 ## Bit Flip
 - DFA jump threading

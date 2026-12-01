@@ -1,5 +1,5 @@
 # Name a social network, current or dead
-id: social-network · domain: everyday-computing · status: draft
+id: social-network · domain: everyday-computing · status: approved
 > Any social networking service, current or defunct (Friendster, Orkut, Vine, Mastodon); messaging-only apps and forums software are out.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a graphics API
-id: graphics-api · domain: data-graphics-algorithms · status: draft
+id: graphics-api · domain: data-graphics-algorithms · status: approved
 > Any named programming interface for issuing GPU rendering or compute commands, historical or current, including console-specific APIs.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name an Intel microarchitecture
-id: intel-microarchitecture · domain: hardware-security-history · status: draft
+id: intel-microarchitecture · domain: hardware-security-history · status: approved
 > a named Intel CPU core microarchitecture (codename or family), past or present.
 
 ## Off-by-one

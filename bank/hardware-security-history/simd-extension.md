@@ -1,5 +1,5 @@
 # Name a SIMD extension
-id: simd-extension · domain: hardware-security-history · status: draft
+id: simd-extension · domain: hardware-security-history · status: approved
 > a named SIMD instruction set extension for a processor architecture.
 
 ## Off-by-one

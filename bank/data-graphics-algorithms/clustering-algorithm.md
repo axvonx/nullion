@@ -5,10 +5,6 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 ## Off-by-one
 - k-means | Lloyd's algorithm | k-means clustering (auto)
 
-## Works on my machine
-- Mean Shift
-  note: The go-to non-parametric mode-seeker everyone names right after k-means and DBSCAN.
-
 ## Null pointer exception
 - agglomerative clustering | agglomerative hierarchical clustering | hierarchical agglomerative clustering | agglomerative (auto)
 - DBSCAN | Density-Based Spatial Clustering of Applications with Noise (auto)
@@ -21,10 +17,11 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 ## Memory leak
 - fuzzy c-means | FCM (auto)
 - OPTICS | Ordering Points To Identify the Clustering Structure | OPTICS algorithm (auto)
+- Mean Shift (auto)
+  note: The go-to non-parametric mode-seeker everyone names right after k-means and DBSCAN.
 
 ## Race condition
 - self-organizing map | SOM | Kohonen map | Kohonen network (auto)
-- Latent class analysis (auto)
 
 ## Heisenbug
 - Elkan's k-means | Elkan k-means (auto)
@@ -80,6 +77,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - Neighbor joining (auto)
 - WPGMA | weighted pair group method average (auto)
 - HCS clustering (auto)
+- Latent class analysis (auto)
 
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies

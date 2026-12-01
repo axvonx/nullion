@@ -1,5 +1,5 @@
 # Name a Windows version
-id: windows-version · domain: everyday-computing · status: draft
+id: windows-version · domain: everyday-computing · status: approved
 > Any released Microsoft Windows version by name, 1.0 to 11, including the NT, Server, CE and Mobile lines, plus cancelled projects (Longhorn, Cairo); build numbers, Insider/Canary/Dev channels, editions (Home, Pro) and service packs are not separate answers.
 
 ## Off-by-one

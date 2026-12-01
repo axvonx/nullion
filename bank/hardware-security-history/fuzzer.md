@@ -1,5 +1,5 @@
 # Name a fuzzer
-id: fuzzer · domain: hardware-security-history · status: draft
+id: fuzzer · domain: hardware-security-history · status: approved
 > a named software tool that generates random or mutated inputs to find bugs.
 
 ## Off-by-one

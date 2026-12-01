@@ -1,5 +1,5 @@
 # Name a multiplication algorithm
-id: multiplication-algorithm · domain: data-graphics-algorithms · status: draft
+id: multiplication-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for multiplying integers, polynomials or matrices, including asymptotic and practical variants.
 
 ## Off-by-one

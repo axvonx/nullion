@@ -1,5 +1,5 @@
 # Name a design pattern
-id: design-pattern · domain: languages-tools · status: draft
+id: design-pattern · domain: languages-tools · status: approved
 > Any named reusable object-oriented design solution from the Gang of Four catalogue or a published pattern language, such as Adapter or Decorator.
 
 ## Off-by-one

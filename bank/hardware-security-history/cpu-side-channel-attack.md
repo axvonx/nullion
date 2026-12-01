@@ -7,10 +7,6 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Meltdown | Rogue Data Cache Load (auto)
 - Spectre-PHT (auto)
 
-## Works on my machine
-- L1 Terminal Fault | L1TF | Foreshadow | Foreshadow-NG (OS) | Foreshadow-OS | Foreshadow-NG (VMM) | Foreshadow-VMM
-  note: Foreshadow — the first speculative-execution leak people name after Spectre and Meltdown.
-
 ## Null pointer exception
 - Flush+Reload | Flush and Reload (auto)
 - Rowhammer (auto)
@@ -19,19 +15,14 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - ZombieLoad (auto)
 - Spectre v1 (auto)
 - Spectre v2 (auto)
-- Spectre-BHI (auto)
 
 ## Memory leak
 - PACMAN (auto)
 - Special Register Buffer Data Sampling | SRBDS | CrossTalk (auto)
-- Transient Scheduler Attacks (auto)
-- Meltdown-GP (auto)
 
 ## Race condition
 - Speculative Return Stack Overflow | SRSO | Inception (auto)
 - PortSmash (auto)
-- TikTag (auto)
-- Meltdown-NM (auto)
 
 ## Heisenbug
 - VMSCAPE (auto)
@@ -82,6 +73,13 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Lazy FP | Lazy FP state restore (auto)
 - SQUIP (auto)
 - Indirector (auto)
+- Spectre-BHI (auto)
+- L1 Terminal Fault | L1TF | Foreshadow | Foreshadow-NG (OS) | Foreshadow-OS | Foreshadow-NG (VMM) | Foreshadow-VMM (auto)
+  note: Foreshadow — the first speculative-execution leak people name after Spectre and Meltdown.
+- Transient Scheduler Attacks (auto)
+- Meltdown-GP (auto)
+- TikTag (auto)
+- Meltdown-NM (auto)
 
 ## Bit Flip
 - Collide+Power

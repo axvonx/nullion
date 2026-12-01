@@ -1,5 +1,5 @@
 # Name a routing protocol
-id: routing-protocol · domain: os-systems · status: draft
+id: routing-protocol · domain: os-systems · status: approved
 > Any named protocol that exchanges routing information to build forwarding tables, wired, wireless, mesh or historic.
 
 ## Off-by-one

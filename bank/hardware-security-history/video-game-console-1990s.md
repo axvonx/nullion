@@ -1,5 +1,5 @@
 # Name a video game console from the 1990s
-id: video-game-console-1990s · domain: hardware-security-history · status: draft
+id: video-game-console-1990s · domain: hardware-security-history · status: approved
 > a home or handheld video game console first released between 1990 and 1999.
 
 ## Off-by-one

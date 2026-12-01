@@ -1,5 +1,5 @@
 # Name a woman in computing
-id: woman-in-computing · domain: hardware-security-history · status: draft
+id: woman-in-computing · domain: hardware-security-history · status: approved
 > A real woman notable in computing, past or present (Ada Lovelace, Grace Hopper, Radia Perlman), as Wikipedia classifies her.
 
 ## Off-by-one

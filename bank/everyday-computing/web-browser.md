@@ -1,5 +1,5 @@
 # Name a web browser
-id: web-browser · domain: everyday-computing · status: draft
+id: web-browser · domain: everyday-computing · status: approved
 > Any web browser, current or historical, by its product name (Mosaic, Lynx, Ladybird); engines, extensions and forks' version numbers are not browsers.
 
 ## Off-by-one

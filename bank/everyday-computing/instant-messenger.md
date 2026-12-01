@@ -1,5 +1,5 @@
 # Name an instant messenger
-id: instant-messenger · domain: everyday-computing · status: draft
+id: instant-messenger · domain: everyday-computing · status: approved
 > Any instant-messaging service, client or protocol people chatted with (ICQ, AIM, WhatsApp, Jabber/XMPP); social networks whose main purpose is not messaging are out.
 
 ## Off-by-one

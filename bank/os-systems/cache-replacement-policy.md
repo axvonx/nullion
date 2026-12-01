@@ -1,5 +1,5 @@
 # Name a cache replacement policy
-id: cache-replacement-policy · domain: os-systems · status: draft
+id: cache-replacement-policy · domain: os-systems · status: approved
 > Any named policy that decides which cached item to evict, whether in OS page caches, hardware caches or software caches.
 
 ## Off-by-one

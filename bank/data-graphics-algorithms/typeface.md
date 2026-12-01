@@ -1,5 +1,5 @@
 # Name a font or typeface
-id: typeface · domain: data-graphics-algorithms · status: draft
+id: typeface · domain: data-graphics-algorithms · status: approved
 > Any named typeface or font family people use or document, from Helvetica and Fira Code to Wingdings and Chicago, but not font file formats, CSS or API names, rendering libraries, or individual weights and styles.
 
 ## Off-by-one

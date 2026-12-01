@@ -1,5 +1,5 @@
 # Name a terminal emulator
-id: terminal-emulator · domain: languages-tools · status: draft
+id: terminal-emulator · domain: languages-tools · status: approved
 > Any named program that emulates a text terminal inside a graphical desktop, current or historical.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a bootloader
-id: bootloader · domain: hardware-security-history · status: draft
+id: bootloader · domain: hardware-security-history · status: approved
 > a named program that loads an operating system or kernel at boot.
 
 ## Off-by-one

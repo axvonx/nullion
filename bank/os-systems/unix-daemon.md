@@ -8,14 +8,6 @@ id: unix-daemon · domain: os-systems · status: approved
 - httpd | apache | apache httpd | apache2 | apache2-bin (auto)
 - nginx | nginx server (auto)
 
-## Works on my machine
-- inetd | internet daemon
-  note: The super-server that listens on many ports and starts the right daemon per connection.
-- fingerd | in.fingerd
-  note: Answers finger queries; the 1988 Morris worm got in through its gets() overflow.
-- talkd | in.talkd
-  note: Brokers the split-screen talk chat between logged-in users.
-
 ## Null pointer exception
 - nfsd | nfs daemon | nfs server | rpc.nfsd (auto)
 - tftpd | tftp daemon | in.tftpd | tftpd-hpa (auto)
@@ -91,6 +83,10 @@ id: unix-daemon · domain: os-systems · status: approved
 - hastd (auto)
 - khungtaskd (auto)
 - master (auto)
+- inetd | internet daemon (auto)
+  note: The super-server that listens on many ports and starts the right daemon per connection.
+- fingerd | in.fingerd (auto)
+  note: Answers finger queries; the 1988 Morris worm got in through its gets() overflow.
 
 ## Memory leak
 - PipeWire (auto)
@@ -1186,6 +1182,8 @@ id: unix-daemon · domain: os-systems · status: approved
 - buf_daemon (auto)
 - prometheus_sysctl_exporter (auto)
 - X Font Server | xfs (auto)
+- talkd | in.talkd (auto)
+  note: Brokers the split-screen talk chat between logged-in users.
 
 ## Bit Flip
 - rpc.sprayd

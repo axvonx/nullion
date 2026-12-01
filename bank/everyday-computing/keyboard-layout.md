@@ -1,5 +1,5 @@
 # Name a keyboard layout
-id: keyboard-layout · domain: everyday-computing · status: draft
+id: keyboard-layout · domain: everyday-computing · status: approved
 > Any keyboard layout, standard or alternative (QWERTY, AZERTY, Dvorak, Colemak, BÉPO); physical form factors (60%, TKL) and keyboard models are out.
 
 ## Off-by-one

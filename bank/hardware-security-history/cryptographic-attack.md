@@ -1,5 +1,5 @@
 # Name a cryptographic attack
-id: cryptographic-attack · domain: hardware-security-history · status: draft
+id: cryptographic-attack · domain: hardware-security-history · status: approved
 > a named attack that breaks or weakens a cryptographic algorithm, protocol or implementation.
 
 ## Off-by-one

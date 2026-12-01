@@ -3,11 +3,8 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 > Any named function mapping arbitrary byte input to a fixed-size digest, cryptographic or non-cryptographic.
 
 ## Off-by-one
-- MD5 (auto)
 - CRC32 | crc32c | crc | crc32_hw | Cyclic redundancy check (auto)
-
-## Works on my machine
-- MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2
+- MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2 (auto)
   note: Austin Appleby's fast hash — the first non-crypto name almost every engineer thinks of.
 
 ## Null pointer exception
@@ -22,6 +19,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - cksum (auto)
 - CRC-8 (auto)
 - CRC-16 (auto)
+- MD5 (auto)
 
 ## Memory leak
 - SHA-3 (auto)

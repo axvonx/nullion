@@ -1,5 +1,5 @@
 # Name a profiler
-id: profiler · domain: languages-tools · status: draft
+id: profiler · domain: languages-tools · status: approved
 > Any named tool that measures where a running program spends time or memory, current or historical.
 
 ## Off-by-one

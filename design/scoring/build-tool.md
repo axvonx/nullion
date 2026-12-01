@@ -1,16 +1,16 @@
 # Scoring: build-tool (Name a build tool)
 
-77 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+78 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 2 (3%) | 4 | 0 |
-| npe | 19 (25%) | 19 | 0 |
-| leak | 16 (21%) | 6 | 0 |
-| race | 11 (14%) | 24 | 0 |
-| heisenbug | 29 (38%) | 24 | 0 |
+| off-by-one | 2 (3%) | 2 | 0 |
+| npe | 19 (24%) | 20 | 0 |
+| leak | 16 (21%) | 16 | 0 |
+| race | 11 (14%) | 11 | 0 |
+| heisenbug | 30 (38%) | 29 | 0 |
 
-Same tier as today: 37/77 (48%).
+Same tier as today: 77/78 (99%).
 
 ## Off-by-one (2)
 
@@ -28,8 +28,8 @@ Meson 2.0 [943c 0q 56f 6683s], sbt 1.9 [262c 9952q 0f 4960s], Buck 1.9 [229c 0q 
 
 Dune 1.8 [0c 0q 26f 1942s], Mill 1.6 [0c 0q 6f 2806s], dmake 1.6 [0c 17q 6f 0s], Just 1.2 [0c 0q 33f 0s], Premake 1.2 [95c 0q 32f 0s], bmake 1.2 [0c 28q 26f 0s], Buck2 1.2 [0c 3q 2f 4542s], cargo-make 1.1 [0c 0q 8f 2962s], Imake 1.0 [100c 5q 36f 0s], OMake 0.9 [0c 28q 11f 0s], Tup 0.7 [0c 0q 0f 1269s]
 
-## Heisenbug (29)
+## Heisenbug (30)
 
-Bam 2.0 [0c 0q 0f 155s], Mix 2.0 [25c 0q 0f 0s], Nx 1.9 [0c 0q 0f 0s], Cabal 1.6 [104c 0q 0f 0s], Pants 1.5 [0c 0q 0f 0s], Mage 1.5 [0c 0q 0f 0s], remake 1.5 [0c 0q 16f 30s], GYP 1.4 [220c 0q 0f 158s], pmake 1.4 [0c 0q 6f 0s], NAnt 1.3 [55c 0q 12f 261s], Rebar 1.3 [0c 0q 16f 929s], EasyBuild 1.2 [0c 0q 2f 518s], Rolldown 1.2 [0c 0q 4f 0s], xmake 1.1 [0c 8q 0f 0s], mk-configure 1.1 [0c 0q 14f 71s], Shake 1.1 [294c 0q 9f 0s], Waf 1.1 [0c 0q 0f 0s], muon 1.1 [0c 3q 0f 0s], Boot 1.0* [17c 0q 3f 0s], kas 0.9 [0c 0q 0f 615s], Jam 0.8 [0c 0q 0f 0s], Qbs 0.7 [51c 0q 0f 181s], Justbuild 0.6 [0c 0q 5f 114s], samurai 0.6 [0c 0q 0f 0s], BuildStream 0.5 [0c 0q 9f 158s], FoBiS 0.4 [0c 0q 2f 143s], pdpmake 0.0* [0c 0q 9f 0s], Please 0.0* [0c 0q 0f 0s], mk 0.0* [0c 0q 0f 0s]
+Bam 2.0 [0c 0q 0f 155s], Mix 2.0 [25c 0q 0f 0s], Nx 1.9 [0c 0q 0f 0s], Cabal 1.6 [104c 0q 0f 0s], Pants 1.5 [0c 0q 0f 0s], Mage 1.5 [0c 0q 0f 0s], remake 1.5 [0c 0q 16f 30s], GYP 1.4 [220c 0q 0f 158s], pmake 1.4 [0c 0q 6f 0s], NAnt 1.3 [55c 0q 12f 261s], Rebar 1.3 [0c 0q 16f 929s], EasyBuild 1.2 [0c 0q 2f 518s], redo 1.2 [0c 0q 7f 0s], Rolldown 1.2 [0c 0q 4f 0s], mk-configure 1.1 [0c 0q 14f 71s], xmake 1.1 [0c 8q 0f 0s], Shake 1.1 [294c 0q 9f 0s], Waf 1.1 [0c 0q 0f 0s], muon 1.1 [0c 3q 0f 0s], Boot 1.0* [17c 0q 3f 0s], kas 0.9 [0c 0q 0f 615s], Jam 0.8 [0c 0q 0f 0s], Qbs 0.7 [51c 0q 0f 181s], Justbuild 0.6 [0c 0q 5f 114s], samurai 0.6 [0c 0q 0f 0s], BuildStream 0.5 [0c 0q 9f 158s], FoBiS 0.4 [0c 0q 2f 143s], pdpmake 0.0* [0c 0q 9f 0s], Please 0.0* [0c 0q 0f 0s], mk 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

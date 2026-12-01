@@ -1,5 +1,5 @@
 # Name an FFT algorithm
-id: fft-algorithm · domain: data-graphics-algorithms · status: draft
+id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for computing the discrete Fourier transform fast, including radix, prime-factor and convolution-based variants.
 
 ## Off-by-one

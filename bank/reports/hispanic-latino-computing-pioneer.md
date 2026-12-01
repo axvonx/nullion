@@ -125,11 +125,55 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/hispanic-latino-computing-pioneer.md: 0.
 - Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
 
+## hispanic-latino-computing-pioneer
+_Name a Hispanic or Latino computing pioneer_
+
+Works on my machine:
+- [ ] Manuel Blum
+- [ ] Luis von Ahn
+- [ ] Gonzalo Navarro
+- [ ] Héctor García-Molina
+- [ ] other: 
+
+Bit Flip:
+- [ ] Verónica Dahl
+- [ ] Alberto O. Mendelzon
+- [ ] Manuel Sadosky
+- [ ] Eric Goles
+- [ ] Verónica Becher
+- [ ] Veronica Dahl
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 0 |
+| harvest | done | 0 |
+| filter | done | 27 |
+| compare | done | 0 |
+| escalate | done | 15 |
+| merge | done | 10 |
+| aliases | done | 6 |
+| recall | failed | 4 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+14/20 sampled answers are members (70%); 10/20 also have an acceptable tier. Not members: Alejandro López-Ortiz (No source line names him; kept from memory, and his Hispanic or Latino classification is not established.), Leopoldo Bertossi (No source line names him; kept from memory, and his Hispanic or Latino classification is not established.), Marcelo Arenas (No source line names him; kept from memory, so it cannot be confirmed from the evidence.), Héctor Geffner (No source line names him; kept from memory, and his Hispanic or Latino classification is not established.), Rafael Reif (No source line names him; he is notable mainly as an MIT president, outside computing, and the tier race does not fit.), Jaime Carbonell (No source line names him; kept from memory, and his Hispanic or Latino classification is unclear.).
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: Jorge Pérez (Too generic: the only evidence is a disambiguation page, and I cannot confirm a specific Hispanic computing pioneer of this name.).
+
 ## Pipeline report
 
-Generated 2026-11-30 23:11 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 11/15 common and mid probe answers playable (73%); all depths 18/30 (60%); 12 Inbox-only, 0 added to the Inbox; misses: Eduardo Sontag, Marcos Kiwi, Alejandro López-Ortiz, Carlos Castillo, César Hidalgo, Marcelo Arenas, Pablo Barceló, Leopoldo Bertossi, Juan Reutter, J**
+Generated 2026-12-01 02:37 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - Bit Flip / Works on my machine are PRELIMINARY (Manuel Sadosky; Luis von Ahn): the owner confirms or swaps them (reasons and contenders in the report)
@@ -140,30 +184,34 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 17, pass B kept 22 of 126 harvested lines |
 | obvious coverage | PASS | 6/6 obvious answers accepted |
-| head recall | FAIL | head 11/15 common and mid probe answers playable (73%); all depths 18/30 (60%); 12 Inbox-only, 0 added to the Inbox; misses: Eduardo Sontag, Marcos Kiwi, Alejandro López-Ortiz, Carlos Castillo, César Hidalgo, Marcelo Arenas, Pablo Barceló, Leopoldo Bertossi, Juan Reutter, Jorge Pérez, Francisco Rodríguez-Henríquez, Rafael Reif (design/recall/hispanic-latino-computing-pioneer-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | WARN | 31 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| head recall | PASS | head 15/15 common and mid probe answers playable (100%); all depths 30/30 (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/hispanic-latino-computing-pioneer-probe.md) |
+| link coverage | WARN | 0/43 answers have an article (0 found now) (0%); score.py looks up the rest itself |
+| precision | PASS | first sample 70%: 6 flagged moved to the Inbox (Alejandro López-Ortiz, Leopoldo Bertossi, Marcelo Arenas, Héctor Geffner, Rafael Reif, Jaime Carbonell); 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
+| answer count | WARN | 37 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 0 | 0 |
-| Works on my machine | 1 | 0 |
-| Null pointer exception | 2 | 2 |
-| Memory leak | 7 | 7 |
-| Race condition | 19 | 19 |
-| Heisenbug | 1 | 1 |
+| Off-by-one | 2 | 2 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 3 | 3 |
+| Memory leak | 0 | 0 |
+| Race condition | 3 | 3 |
+| Heisenbug | 28 | 28 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 12.
+Inbox (never accepted in play): 6.
 
-Source gaps (report only, adopting a source is the owner's call): 13 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/hispanic-latino-computing-pioneer.md).
+Source gaps (report only, adopting a source is the owner's call): 1 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/hispanic-latino-computing-pioneer.md).
 
 ### Preliminary picks (confirm or swap)
 
+- **The bank's Works on my machine is now none** (changed since the preliminary picks below).
+
 - **Bit Flip: Manuel Sadosky**: Argentina's pioneer of computing, who built early machines and ran the country's computer science programs, so almost nobody would name him.
-- **Works on my machine: Luis von Ahn**: The CAPTCHA and reCAPTCHA story is widely retold, and a show-off can use it to sound like they know the origin of the internet's 'I am not a robot' checks.
+- **Works on my machine: Luis von Ahn** (?): The CAPTCHA and reCAPTCHA story is widely retold, and a show-off can use it to sound like they know the origin of the internet's 'I am not a robot' checks.
 
 Contenders:
 
@@ -210,8 +258,8 @@ Bit Flip:
 | escalate | done | 15 |
 | merge | done | 10 |
 | aliases | done | 6 |
-| recall | failed | 4 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| recall | done | 4 |
+| links | done | 0 |
+| precision | done | 44 |
+| search | done | 5 |
+| report | running |  |

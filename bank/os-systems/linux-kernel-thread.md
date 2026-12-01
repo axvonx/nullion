@@ -1,5 +1,5 @@
 # Name a Linux kernel thread
-id: linux-kernel-thread · domain: os-systems · status: draft
+id: linux-kernel-thread · domain: os-systems · status: approved
 > Any named kernel thread that appears as a kernel process in the Linux kernel source or in ps output.
 
 ## Off-by-one

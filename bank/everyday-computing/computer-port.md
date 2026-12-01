@@ -1,5 +1,5 @@
 # Name a computer port or connector
-id: computer-port · domain: everyday-computing · status: draft
+id: computer-port · domain: everyday-computing · status: approved
 > Any physical computer port, connector or interface plug (USB-C, HDMI, DE-9, AUI, SCART); wireless standards and internal bus slots are out.
 
 ## Off-by-one

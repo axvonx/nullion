@@ -6,13 +6,11 @@ id: block-cipher · domain: hardware-security-history · status: approved
 - AES | Rijndael | Advanced Encryption Standard (auto)
 - DES | Data Encryption Standard | des_generic (auto)
 
-## Works on my machine
-- Twofish | twofish_common | twofish_generic
-  note: Bruce Schneier's AES finalist — the classic 'I know more than AES' pick.
-
 ## Null pointer exception
 - Blowfish | blowfish_common | blowfish_generic (auto)
 - Triple DES | 3DES | TDEA (auto)
+- Twofish | twofish_common | twofish_generic (auto)
+  note: Bruce Schneier's AES finalist — the classic 'I know more than AES' pick.
 
 ## Memory leak
 - REDOC (auto)

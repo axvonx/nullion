@@ -1,5 +1,5 @@
 # Name a Linux kernel boot parameter
-id: linux-boot-parameter · domain: os-systems · status: draft
+id: linux-boot-parameter · domain: os-systems · status: approved
 > Any option documented in the kernel's admin-guide kernel-parameters list that can be passed on the kernel command line.
 
 ## Off-by-one

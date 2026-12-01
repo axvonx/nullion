@@ -1,5 +1,5 @@
 # Name a software design principle
-id: design-principle · domain: languages-tools · status: draft
+id: design-principle · domain: languages-tools · status: approved
 > Any named guideline for structuring software, with a recognised name and source, such as Separation of Concerns.
 
 ## Off-by-one

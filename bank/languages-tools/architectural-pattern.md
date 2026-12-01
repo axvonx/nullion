@@ -1,5 +1,5 @@
 # Name an architectural pattern
-id: architectural-pattern · domain: languages-tools · status: draft
+id: architectural-pattern · domain: languages-tools · status: approved
 > Any named high-level structure for organising a software system, described in a published architecture catalogue or in the literature.
 
 ## Off-by-one

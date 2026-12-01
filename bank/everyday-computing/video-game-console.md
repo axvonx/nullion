@@ -1,5 +1,5 @@
 # Name a video game console
-id: video-game-console · domain: everyday-computing · status: draft
+id: video-game-console · domain: everyday-computing · status: approved
 > Any home or handheld video game console of any era (Vectrex, Virtual Boy, Switch); arcade boards, PCs and accessories are out; regional names of one console are one answer.
 
 ## Off-by-one

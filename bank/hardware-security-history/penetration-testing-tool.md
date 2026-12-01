@@ -1,5 +1,5 @@
 # Name a penetration testing tool
-id: penetration-testing-tool · domain: hardware-security-history · status: draft
+id: penetration-testing-tool · domain: hardware-security-history · status: approved
 > a named software tool used in security testing or red teaming.
 
 ## Off-by-one
