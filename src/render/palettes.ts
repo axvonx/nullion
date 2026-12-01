@@ -1,3 +1,5 @@
+import { enforce } from '../core/enforce';
+
 /** Color depth drops (or shifts into physical/hardware false-color masks) as you descend. */
 export type PaletteMode =
   | 'full'
@@ -151,68 +153,78 @@ const RAMP_MAP = {
 } as const;
 
 const EXACT_LUM_EPS = 1.5 / 255;
-const INV_255 = 1 / 255;
+
+// The kernel reads and writes whole pixels through a Uint32Array view, which assumes little-endian RGBA bytes
+// (every browser platform we target). A big-endian host would scramble every quantized frame: refuse it loudly.
+enforce(new Uint8Array(new Uint32Array([1]).buffer)[0] === 1, 'palettes: quantize assumes a little-endian host');
+
+/** Pack an RGB triple as a little-endian RGBA word with zero alpha (the pixel's own alpha is OR-ed back in). */
+const pack = (r: number, g: number, b: number) => ((b << 16) | (g << 8) | r) >>> 0;
+
+/** The last buffer quantized, viewed as words: one view per frame's ImageData instead of one per row. */
+let viewBuf: ArrayBufferLike | undefined;
+let viewOff = -1;
+let viewU32: Uint32Array<ArrayBufferLike> = new Uint32Array(0);
+function wordsOf(px: Uint8ClampedArray): Uint32Array {
+  if (px.buffer !== viewBuf || px.byteOffset !== viewOff || viewU32.length !== px.length >> 2) {
+    enforce(px.byteOffset % 4 === 0 && px.length % 4 === 0, 'palettes: quantize needs whole, word-aligned RGBA pixels');
+    viewBuf = px.buffer;
+    viewOff = px.byteOffset;
+    viewU32 = new Uint32Array(px.buffer, px.byteOffset, px.length >> 2);
+  }
+  return viewU32;
+}
+
+/** Slot 0..15 is the Bayer cell (row & 3) * 4 + (x & 3); slot 16 is undithered. */
+const NO_DITHER = 16;
 
 /**
- * Quantize one row of RGBA pixels in place.
- * `dither` adds an ordered-dither offset before snapping, which keeps gradients readable at 2–5 colors.
+ * Per indexed palette: for each slot, a channel table v -> clamp(v + bias * spread) >> 3 (the 5-bit LUT coordinate),
+ * so the per-pixel bias, clamps and shifts of the nearest-colour lookup become three table reads.
  */
-export function quantizeRow(px: Uint8ClampedArray, rowStart: number, width: number, y: number, mode: PaletteMode, dither: boolean) {
-  if (mode === 'full') return;
-  const bRow = (y & 3) * 4;
-
-  if (mode === 'rgb6' || mode === 'rgb4') {
-    const lut = mode === 'rgb6' ? RGB6_LUT : RGB4_LUT;
-    if (dither) {
-      for (let x = 0; x < width; x++) {
-        const i = rowStart + (x << 2);
-        const off = (bRow + (x & 3)) << 8;
-        px[i] = lut[off | px[i]!]!;
-        px[i + 1] = lut[off | px[i + 1]!]!;
-        px[i + 2] = lut[off | px[i + 2]!]!;
-      }
-    } else {
-      const off = 16 << 8;
-      for (let x = 0; x < width; x++) {
-        const i = rowStart + (x << 2);
-        px[i] = lut[off | px[i]!]!;
-        px[i + 1] = lut[off | px[i + 1]!]!;
-        px[i + 2] = lut[off | px[i + 2]!]!;
-      }
+interface IndexedFast {
+  chan: Uint8Array;
+  lut: Uint8Array;
+  words: Uint32Array;
+}
+const indexedFast = new Map<IndexedPalette, IndexedFast>();
+function fastIndexed(spec: IndexedPalette): IndexedFast {
+  let f = indexedFast.get(spec);
+  if (f) return f;
+  const chan = new Uint8Array(17 * 256);
+  for (let slot = 0; slot < 17; slot++) {
+    const bOff = slot < 16 ? BAYER4[slot]! * spec.spread : 0;
+    for (let v = 0; v < 256; v++) {
+      let c = v + bOff;
+      if (c < 0) c = 0;
+      else if (c > 255) c = 255;
+      chan[(slot << 8) | v] = c >> 3;
     }
-    return;
   }
+  const words = new Uint32Array(spec.pal.length);
+  spec.pal.forEach((c, i) => (words[i] = pack(c[0], c[1], c[2])));
+  f = { chan, lut: ensureIndexedLut(spec), words };
+  indexedFast.set(spec, f);
+  return f;
+}
 
-  if (mode === 'cga16' || mode === 'cga4' || mode === 'wafer') {
-    const spec = INDEXED_PALS[mode];
-    const lut = ensureIndexedLut(spec);
-    const flat = spec.flat;
-    const spread = spec.spread;
-    for (let x = 0; x < width; x++) {
-      const i = rowStart + (x << 2);
-      const bOff = dither ? BAYER4[bRow + (x & 3)]! * spread : 0;
-      let r = px[i]! + bOff;
-      let g = px[i + 1]! + bOff;
-      let b = px[i + 2]! + bOff;
-      if (r < 0) r = 0;
-      else if (r > 255) r = 255;
-      if (g < 0) g = 0;
-      else if (g > 255) g = 255;
-      if (b < 0) b = 0;
-      else if (b > 255) b = 255;
-      const idx = lut[((r >> 3) << 10) | ((g >> 3) << 5) | (b >> 3)]! * 3;
-      px[i] = flat[idx]!;
-      px[i + 1] = flat[idx + 1]!;
-      px[i + 2] = flat[idx + 2]!;
-    }
-    return;
-  }
-
-  const rampSpec = RAMP_MAP[mode];
-  const { flat, lums, len, maxIdx, invSpan } = rampSpec;
-  for (let x = 0; x < width; x++) {
-    const i = rowStart + (x << 2);
-    const lum = (0.3 * px[i]! + 0.59 * px[i + 1]! + 0.11 * px[i + 2]!) * INV_255;
+/**
+ * Per ramp palette: the level for every (slot, luminance), where luminance is the exact integer 30r + 59g + 11b
+ * (0..25500, i.e. 100 × 255 × the float luma the ramp is defined on). 17 × 25501 bytes, built on first use.
+ */
+const LUM_KEYS = 25501;
+interface RampFast {
+  level: Uint8Array;
+  words: Uint32Array;
+}
+const rampFast = new Map<RampPalette, RampFast>();
+function fastRamp(spec: RampPalette): RampFast {
+  let f = rampFast.get(spec);
+  if (f) return f;
+  const { lums, len, maxIdx, invSpan } = spec;
+  const level = new Uint8Array(17 * LUM_KEYS);
+  for (let q = 0; q < LUM_KEYS; q++) {
+    const lum = q / 25500;
     // A pixel already on one of the ramp's levels stays put: the levels aren't evenly spaced, so without this
     // the dither bias would speckle solid fills (e.g. near-black backgrounds) into a dot grid.
     let match = -1;
@@ -223,19 +235,81 @@ export function quantizeRow(px: Uint8ClampedArray, rowStart: number, width: numb
         break;
       }
     }
-    let idx: number;
-    if (match >= 0) {
-      idx = match;
-    } else {
-      const bias = dither ? BAYER4[bRow + (x & 3)]! : 0;
-      idx = Math.round((lum + bias * invSpan) * maxIdx);
-      if (idx < 0) idx = 0;
-      else if (idx > maxIdx) idx = maxIdx;
+    for (let slot = 0; slot < 17; slot++) {
+      let idx = match;
+      if (idx < 0) {
+        const bias = slot < 16 ? BAYER4[slot]! : 0;
+        idx = Math.round((lum + bias * invSpan) * maxIdx);
+        if (idx < 0) idx = 0;
+        else if (idx > maxIdx) idx = maxIdx;
+      }
+      level[slot * LUM_KEYS + q] = idx;
     }
-    const off = idx * 3;
-    px[i] = flat[off]!;
-    px[i + 1] = flat[off + 1]!;
-    px[i + 2] = flat[off + 2]!;
+  }
+  const words = new Uint32Array(len);
+  for (let i = 0; i < len; i++) words[i] = pack(spec.flat[i * 3]!, spec.flat[i * 3 + 1]!, spec.flat[i * 3 + 2]!);
+  f = { level, words };
+  rampFast.set(spec, f);
+  return f;
+}
+
+/**
+ * Build a palette's lookup tables now (1–2 ms; otherwise the first frame that shows the palette pays for them).
+ * Returns whether there was anything to build, so a caller can spread the work one palette per frame.
+ */
+export function prewarmPalette(mode: PaletteMode): boolean {
+  if (mode === 'full' || mode === 'rgb6' || mode === 'rgb4') return false;
+  if (mode === 'cga16' || mode === 'cga4' || mode === 'wafer') {
+    if (indexedFast.has(INDEXED_PALS[mode])) return false;
+    fastIndexed(INDEXED_PALS[mode]);
+    return true;
+  }
+  if (rampFast.has(RAMP_MAP[mode])) return false;
+  fastRamp(RAMP_MAP[mode]);
+  return true;
+}
+
+/**
+ * Quantize one row of RGBA pixels in place (alpha is kept).
+ * `dither` adds an ordered-dither offset before snapping, which keeps gradients readable at 2–5 colors.
+ * This runs on every pixel of every frame below the first layers, so it is all table lookups on whole-pixel words;
+ * src/render/palettes.test.ts pins it to the straightforward per-channel version in src/test-support.
+ */
+export function quantizeRow(px: Uint8ClampedArray, rowStart: number, width: number, y: number, mode: PaletteMode, dither: boolean) {
+  if (mode === 'full') return;
+  enforce(rowStart % 4 === 0, 'palettes: rowStart must be a pixel boundary');
+  const u = wordsOf(px);
+  const j0 = rowStart >> 2;
+  const j1 = j0 + width;
+  const bRow = (y & 3) << 2;
+
+  if (mode === 'rgb6' || mode === 'rgb4') {
+    const lut = mode === 'rgb6' ? RGB6_LUT : RGB4_LUT;
+    for (let j = j0, x = 0; j < j1; j++, x++) {
+      const p = u[j]!;
+      const off = (dither ? bRow + (x & 3) : NO_DITHER) << 8;
+      u[j] = (p & 0xff000000) | (lut[off | ((p >>> 16) & 255)]! << 16) | (lut[off | ((p >>> 8) & 255)]! << 8) | lut[off | (p & 255)]!;
+    }
+    return;
+  }
+
+  if (mode === 'cga16' || mode === 'cga4' || mode === 'wafer') {
+    const { chan, lut, words } = fastIndexed(INDEXED_PALS[mode]);
+    for (let j = j0, x = 0; j < j1; j++, x++) {
+      const p = u[j]!;
+      const off = (dither ? bRow + (x & 3) : NO_DITHER) << 8;
+      const key = (chan[off | (p & 255)]! << 10) | (chan[off | ((p >>> 8) & 255)]! << 5) | chan[off | ((p >>> 16) & 255)]!;
+      u[j] = (p & 0xff000000) | words[lut[key]!]!;
+    }
+    return;
+  }
+
+  const { level, words } = fastRamp(RAMP_MAP[mode]);
+  for (let j = j0, x = 0; j < j1; j++, x++) {
+    const p = u[j]!;
+    const q = 30 * (p & 255) + 59 * ((p >>> 8) & 255) + 11 * ((p >>> 16) & 255);
+    const slot = dither ? bRow + (x & 3) : NO_DITHER;
+    u[j] = (p & 0xff000000) | words[level[slot * LUM_KEYS + q]!]!;
   }
 }
 

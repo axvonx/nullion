@@ -4,7 +4,7 @@ import { layersFor } from '../core/modes';
 import { look } from '../looks';
 import { offscreen, vis, type Art, type Band } from './art-common';
 import { LAYER_ART } from '../layers';
-import type { PaletteMode } from './palettes';
+import { prewarmPalette, type PaletteMode } from './palettes';
 import { baked, c, checkLibrary, drawEntity, hasBaked, setPaint } from './v4/kit';
 import { V4_LIBRARIES } from './v4/libraries';
 import { FAR_F, type LayerPlacement, type Placed } from './v4/place';
@@ -90,6 +90,9 @@ export function prewarmNextBand(currentIdx: number, budget = 2): void {
   const stack = layersFor(worldSpec.mode ?? 'daily');
   const id = stack[nextIdx]?.id;
   if (!id) return;
+  // The palette quantizer's lookup tables, one palette per idle frame, so no dive (even one across several layers)
+  // pays for building them mid-flight.
+  if (look('palette') === 'per-layer' && stack.some((l) => prewarmPalette(LAYER_ART[l.id].palette))) return;
   if (!bandCache[nextIdx]) {
     bandCache[nextIdx] = placeBandForSpec(worldSpec, nextIdx);
     return;
