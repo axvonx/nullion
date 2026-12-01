@@ -1,22 +1,24 @@
 /**
- * Singularity pull, "orbit" look: the RHS stack unwinds into orbit around the Landauer point.
+ * Singularity pull, "orbit" look: the real RHS stack unwinds into orbit around the Landauer point.
  *
- * Landauer pops first and lights the hole. Every other layer then pops off the bottom of the stack and flies out to
- * its own named ring, so the rings fill inside-out in pop order (deepest layer innermost). The squashed older layers
- * unsquash as the stack shortens. The orbits turn at ω ∝ r^-1.5 on a tilted disk, then decay inner-first while the
- * frame counter runs to 0; at 0 the hole does `ret` and swallows the screen (Acts 2–4 take it from there).
- *
- * Drawn in 2D at the scene's own pixel grid and upscaled without smoothing, like the rest of the world.
+ * The live scene keeps running under the hole. The stack's bottom block (Landauer) pops first, flies into the point and
+ * lights it. Every other block then pops off the bottom of the real stack (a clone of the block flies; the stack's own
+ * strata rule unsquashes one older layer per pop) and settles into its own ring, written in the stack's 5×7 bitmap font
+ * with its 9×9 icon at the same pixel size as on the stack. Rings fill inside-out in pop order and turn at ω ∝ r^-1.5
+ * on a tilted disk. They decay inner-first while the stack's real frame counter runs to 0; then the hole swallows the
+ * screen (Acts 2–4 take it from there).
  */
-import { ENDLESS_LAYERS } from '../core/layers';
+import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
+import type { LayerTheme } from '../ui/layer-stack';
+import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from './v4/watermark';
 
 /** Act 1 length for this look; the timeline below runs on u = p · U_END so the gulp lands right at the blackout. */
 export const ORBIT_PULL_MS = 6300;
 const U_END = 0.9;
 
 export const ORBIT_PHASES = {
-  /** Landauer pops and the hole lights. */
+  /** The bottom block (Landauer) pops and the hole lights. */
   ignite: 0.05,
   /** First and last of the other pops (deepest first, accelerating). */
   firstPop: 0.08,
@@ -30,7 +32,7 @@ export const ORBIT_PHASES = {
 } as const;
 const SWALLOW_DUR = 0.12;
 const FLY_DUR = 0.07;
-/** Matches the RHS stack: the deepest MAX_EXPANDED layers are full blocks, the rest squashed strata. */
+/** The RHS stack's rule: the deepest this-many blocks are full, the older ones squashed strata. */
 const EXPANDED = 10;
 
 const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
@@ -40,7 +42,7 @@ const smooth = (a: number, b: number, x: number) => {
 };
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 
-/** When layer `i` (0 = top of the stack) pops off. The bottom (Landauer) goes first; the rest accelerate. */
+/** When layer `i` (0 = top of the stack) pops off. The bottom goes first; the rest accelerate. */
 export function popAt(i: number, n: number): number {
   if (i === n - 1) return ORBIT_PHASES.ignite;
   const { firstPop, lastPop } = ORBIT_PHASES;
@@ -53,7 +55,7 @@ export function swallowAt(j: number, n: number): number {
   return swallowFrom + (swallowTo - SWALLOW_DUR - swallowFrom) * (j / Math.max(1, n - 2));
 }
 
-/** Frames still on screen at timeline position u (counts down as rings are swallowed; 0 from `ret` on). */
+/** Frames still on screen at timeline position u (counts down as rings are swallowed; 0 from swallowTo on). */
 export function framesLeft(u: number, n: number, total: number): number {
   if (u >= ORBIT_PHASES.swallowTo) return 0;
   let gone = 0;
@@ -64,53 +66,83 @@ export function framesLeft(u: number, n: number, total: number): number {
 /** Map Act 1 progress p ∈ [0, 1] onto the orbit timeline. */
 export const orbitU = (p: number) => clamp01(p) * U_END;
 
-export interface OrbitGeom {
-  /** Scene pixel grid. */
-  sw: number;
-  sh: number;
-  /** The Landauer point in scene px. */
-  hx: number;
-  hy: number;
-  /** The RHS stack's right edge and top, in scene px. */
-  stackRight: number;
-  stackTop: number;
-  /** Frame count shown by the counter at the start. */
+/** The real RHS stack, handed over by the HUD. */
+export interface OrbitStack {
+  /** Block elements, top to bottom, each with `data-layer`. */
+  blocks: HTMLElement[];
+  /** Show `n` on the stack's frame counter. */
+  setFrames(n: number): void;
+}
+
+export interface OrbitSetup {
+  root: HTMLElement;
+  /** CSS viewport size and the scene canvas's CSS rect + pixel grid (for the pixel-art disk). */
+  vw: number;
+  vh: number;
+  scene: { left: number; top: number; width: number; height: number; sw: number; sh: number };
+  /** The Landauer point in CSS px. */
+  hole: { x: number; y: number };
+  /** Frames at the start (the counter runs from here to 0). */
   frames: number;
+  /** Null when the stack is off or hidden: the rings then fade in where they form. */
+  stack: OrbitStack | null;
+  /** Convert a client rect coordinate to CSS px (UI zoom). */
+  toCss: (px: number) => number;
+  onPop: (id: LayerId) => void;
 }
 
-interface Particle {
-  f: number;
-  a: number;
+interface Ring {
+  id: LayerId;
+  theme: LayerTheme;
+  name: string;
+  /** Label pixel scale: 2 for short names, 1 for long ones, like the stack. */
+  scale: number;
+  el: HTMLElement | null;
+  flyer: HTMLElement | null;
+  /** Flyer start: its rect's left-middle in CSS px, and its height. */
+  from: { x: number; y: number; h: number } | null;
+  popped: boolean;
 }
 
-const FONT = '8px Silkscreen';
 const K = 0.5; // disk tilt: vertical squash of every orbit
-const ROW = 7.7; // full stack block pitch, scene px
-const THIN = 2.2; // squashed stratum pitch
-const COL_W = 84;
+const RED = '#ff4030';
+const RED_STEPS = 5;
+const ICON = '\u0000';
 
 export class OrbitPull {
-  readonly canvas: HTMLCanvasElement;
-  private ctx: CanvasRenderingContext2D;
-  private layers: { name: string; color: string }[];
-  private widths = new Map<string, number>();
-  private disk: Particle[];
-  private ringGap: number;
+  private rings: Ring[];
+  private disk: { f: number; a: number }[];
+  private diskCanvas: HTMLCanvasElement;
+  private dctx: CanvasRenderingContext2D;
+  private sprites = new Map<string, HTMLCanvasElement>();
+  private r0: number;
+  private gap: number;
+  private touched: { el: HTMLElement; display: string; strata: boolean }[] = [];
+  private lastFrames = -1;
 
-  constructor(
-    private geom: OrbitGeom,
-    private snap: HTMLCanvasElement,
-  ) {
-    this.canvas = document.createElement('canvas');
-    this.canvas.width = geom.sw;
-    this.canvas.height = geom.sh;
-    const ctx = this.canvas.getContext('2d');
-    if (!ctx) throw new Error('singularity orbit: no 2D context');
-    this.ctx = ctx;
-    this.layers = ENDLESS_LAYERS.map((l) => ({ name: l.name.toUpperCase(), color: LAYER_ART[l.id].stackTheme.accent }));
-    for (const l of this.layers) {
-      if (!/^#[0-9a-f]{6}$/i.test(l.color)) throw new Error(`singularity orbit: ${l.name} accent ${l.color} is not #rrggbb`);
+  constructor(private s: OrbitSetup) {
+    const fromStack = s.stack?.blocks ?? [];
+    const ids = fromStack.length > 0 ? fromStack.map((el) => el.dataset.layer as LayerId) : ENDLESS_LAYERS.map((l) => l.id);
+    this.rings = ids.map((id, i) => {
+      const layer = ENDLESS_LAYERS.find((l) => l.id === id);
+      if (!layer) throw new Error(`singularity orbit: stack block ${id} is not an Endless layer`);
+      const name = layer.name.toUpperCase();
+      return {
+        id,
+        theme: LAYER_ART[id].stackTheme,
+        name,
+        scale: lineWidth(name) <= 78 ? 2 : 1,
+        el: fromStack[i] ?? null,
+        flyer: null,
+        from: null,
+        popped: false,
+      };
+    });
+    for (const r of this.rings) {
+      if (!/^#[0-9a-f]{6}$/i.test(r.theme.accent)) throw new Error(`singularity orbit: ${r.id} accent ${r.theme.accent} is not #rrggbb`);
     }
+    for (const el of fromStack) this.touched.push({ el, display: el.style.display, strata: el.classList.contains('is-strata') });
+
     let seed = 7;
     const rnd = () => {
       seed = (seed + 0x6d2b79f5) | 0;
@@ -119,48 +151,175 @@ export class OrbitPull {
       return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
     };
     this.disk = Array.from({ length: 260 }, () => ({ f: Math.pow(rnd(), 1.6), a: rnd() * Math.PI * 2 }));
-    // Fit the outermost orbit to the screen around the hole (it may run off the sides, not off the top/bottom).
-    const n = this.layers.length;
-    const rMax = Math.min(0.46 * geom.sw, (Math.min(geom.hy, geom.sh - geom.hy) - 6) / K);
-    this.ringGap = Math.max(2.5, (rMax - 20) / (n - 2));
+    this.diskCanvas = document.createElement('canvas');
+    this.diskCanvas.width = s.scene.sw;
+    this.diskCanvas.height = s.scene.sh;
+    const dctx = this.diskCanvas.getContext('2d');
+    if (!dctx) throw new Error('singularity orbit: no 2D context');
+    this.dctx = dctx;
+
+    // Orbits fit the screen around the hole (the outer ones may run off the sides, never off the top or bottom).
+    const px = s.scene.width / s.scene.sw;
+    const n = this.rings.length;
+    this.r0 = 22 * px;
+    const rMax = Math.min(0.46 * s.vw, (Math.min(s.hole.y, s.vh - s.hole.y) - 16) / K);
+    this.gap = Math.max(4, (rMax - this.r0) / Math.max(1, n - 2));
   }
 
-  /** The Landauer point in scene px. */
-  get hole(): { x: number; y: number } {
-    return { x: this.geom.hx, y: this.geom.hy };
-  }
-
-  private w(ch: string): number {
-    let v = this.widths.get(ch);
-    if (v === undefined) {
-      v = this.ctx.measureText(ch).width;
-      this.widths.set(ch, v);
+  /** Pixel sprite of one glyph (or the ring's icon) in the ring's colours, reddened by `t` (quantized, cached). */
+  private sprite(ch: string, ring: Ring, t: number): HTMLCanvasElement {
+    const step = Math.round(clamp01(t) * RED_STEPS);
+    const key = `${ring.id}|${ch}|${step}`;
+    const hit = this.sprites.get(key);
+    if (hit) return hit;
+    const c = document.createElement('canvas');
+    const cx = c.getContext('2d');
+    if (!cx) throw new Error('singularity orbit: no 2D context');
+    const red = step / RED_STEPS;
+    if (ch === ICON) {
+      c.width = 9;
+      c.height = 9;
+      const pal: Record<string, string> = { '#': ring.theme.accent, '+': ring.theme.hi, '.': 'rgba(235,230,214,0.35)' };
+      ring.theme.icon.forEach((row, y) => {
+        for (let x = 0; x < row.length; x++) {
+          const col = pal[row[x]!];
+          if (!col) continue;
+          cx.fillStyle = /^#[0-9a-f]{6}$/i.test(col) ? mix(col, RED, red) : col;
+          cx.fillRect(x, y, 1, 1);
+        }
+      });
+    } else {
+      const rows = WATERMARK_GLYPHS[ch];
+      if (!rows) throw new Error(`singularity orbit: no bitmap glyph for ${JSON.stringify(ch)}`);
+      c.width = GLYPH_W;
+      c.height = GLYPH_H;
+      cx.fillStyle = mix(ring.theme.accent, RED, red);
+      for (let y = 0; y < GLYPH_H; y++) for (let x = 0; x < GLYPH_W; x++) if (rows[y]![x] === '1') cx.fillRect(x, y, 1, 1);
     }
-    return v;
+    this.sprites.set(key, c);
+    return c;
   }
 
-  private glyph(ch: string, x: number, y: number, rot: number, sx: number, sy: number, color: string, alpha: number) {
-    if (alpha <= 0.01) return;
-    const c = this.ctx;
-    c.save();
-    c.globalAlpha = alpha;
-    c.translate(x, y);
-    if (rot) c.rotate(rot);
-    c.scale(sx, sy);
-    c.fillStyle = color;
-    c.fillText(ch, 0, 0);
-    c.restore();
+  /** Ring j's radius and decay at timeline u (j = 0 innermost). */
+  private orbit(j: number, n: number, u: number, R: number) {
+    const dec = smooth(swallowAt(j, n), swallowAt(j, n) + SWALLOW_DUR, u);
+    const r = lerp(this.r0 + j * this.gap, R * 0.9, Math.pow(dec, 2.2));
+    return { r, dec };
   }
 
-  private drawDisk(R: number, phase: number, alpha: number, half: 'back' | 'front') {
+  /** Where ring i's text begins: it turns at ω ∝ r^-1.5. */
+  private ringStartAngle(i: number, r: number, t: number): number {
+    const px = this.s.scene.width / this.s.scene.sw;
+    const om = 0.77 * Math.pow((40 * px) / r, 1.5);
+    return i * 0.7 - t * om;
+  }
+
+  private pop(i: number) {
+    const ring = this.rings[i]!;
+    ring.popped = true;
+    this.s.onPop(ring.id);
+    const el = ring.el;
+    if (!el || !el.isConnected) return;
+    const r = el.getBoundingClientRect();
+    const toCss = this.s.toCss;
+    if (r.width > 0) {
+      const flyer = el.cloneNode(true) as HTMLElement;
+      flyer.classList.remove('is-tip-auto', 'is-tip-pinned', 'ls-enter', 'ls-bump', 'ls-bump-soft', 'ls-crunch');
+      flyer.classList.add('sg-pop-flyer');
+      flyer.removeAttribute('tabindex');
+      flyer.setAttribute('aria-hidden', 'true');
+      Object.assign(flyer.style, {
+        left: `${toCss(r.left)}px`,
+        top: `${toCss(r.top)}px`,
+        width: `${toCss(r.width)}px`,
+        height: `${toCss(r.height)}px`,
+      });
+      this.s.root.append(flyer);
+      ring.flyer = flyer;
+      ring.from = { x: toCss(r.left), y: toCss(r.top + r.height / 2), h: toCss(r.height) };
+    }
+    el.style.display = 'none';
+    // The stack's own rule: only the deepest EXPANDED remaining blocks are full.
+    const left = this.rings.filter((rg) => !rg.popped && rg.el);
+    const squash = left.length - EXPANDED;
+    left.forEach((rg, k) => rg.el!.classList.toggle('is-strata', k < squash));
+  }
+
+  /** Draw Act 1 at progress p onto the CSS-px background context `ctx` (drawn at `bgScale` device px per CSS px). */
+  render(ctx: CanvasRenderingContext2D, p: number, bgScale: number) {
+    const u = orbitU(p);
+    const t = (p * ORBIT_PULL_MS) / 1000;
+    const { vw, vh, hole, scene } = this.s;
+    const n = this.rings.length;
+    const px = scene.width / scene.sw;
+
+    for (let i = n - 1; i >= 0; i--) if (!this.rings[i]!.popped && u >= popAt(i, n)) this.pop(i);
+    const frames = framesLeft(u, n, this.s.frames);
+    if (frames !== this.lastFrames) {
+      this.lastFrames = frames;
+      this.s.stack?.setFrames(frames);
+    }
+
+    // The live scene dims under the hole, then goes dark as the orbits fall in.
+    ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
+    ctx.imageSmoothingEnabled = false;
+    ctx.fillStyle = `rgba(0,0,0,${(0.55 * smooth(0, 0.14, u) + 0.45 * smooth(0.45, 0.85, u)).toFixed(3)})`;
+    ctx.fillRect(0, 0, vw, vh);
+
+    const lit = smooth(ORBIT_PHASES.ignite, ORBIT_PHASES.ignite + 0.07, u);
+    const Rs = 5 + 5 * lit; // scene px
+    const R = Rs * px; // CSS px
+    const phase = t * (1.4 + 4 * u * u);
+    const hs = { x: (hole.x - scene.left) / px, y: (hole.y - scene.top) / px };
+
+    const blitDisk = (part: 'back' | 'core' | 'front') => {
+      const d = this.dctx;
+      d.clearRect(0, 0, scene.sw, scene.sh);
+      if (part === 'core') {
+        if (lit <= 0) return;
+        d.fillStyle = '#000';
+        d.beginPath();
+        d.arc(hs.x, hs.y, Rs, 0, Math.PI * 2);
+        d.fill();
+        d.globalAlpha = lit;
+        d.strokeStyle = '#9ce0ff';
+        d.lineWidth = 1;
+        d.beginPath();
+        d.arc(hs.x, hs.y, Rs + 0.5, 0, Math.PI * 2);
+        d.stroke();
+        d.globalAlpha = 1;
+      } else {
+        this.drawDisk(hs.x, hs.y, Rs, phase, lit, part);
+      }
+      ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
+      ctx.drawImage(this.diskCanvas, scene.left, scene.top, scene.width, scene.height);
+    };
+
+    blitDisk('back');
+    this.drawRings(ctx, 'back', u, t, R, bgScale);
+    blitDisk('core');
+    this.drawRings(ctx, 'front', u, t, R, bgScale);
+    blitDisk('front');
+    ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
+    this.moveFlyers(u, t, R);
+
+    const { gulpFrom, gulpTo } = ORBIT_PHASES;
+    if (u > gulpFrom) {
+      ctx.fillStyle = '#000';
+      ctx.beginPath();
+      ctx.arc(hole.x, hole.y, R + Math.hypot(vw, vh) * Math.pow(smooth(gulpFrom, gulpTo, u), 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  private drawDisk(hx: number, hy: number, R: number, phase: number, alpha: number, half: 'back' | 'front') {
     if (alpha <= 0) return;
-    const c = this.ctx;
-    const { hx, hy } = this.geom;
+    const c = this.dctx;
     for (const p of this.disk) {
       const rr = R * (1.35 + 2.6 * p.f);
       const a = p.a + phase * Math.pow((R * 1.35) / rr, 1.5);
       if (Math.sin(a) < 0 !== (half === 'back')) continue;
-      const dop = 0.55 + 0.45 * -Math.cos(a);
+      const dop = 0.55 + 0.45 * -Math.cos(a); // the side coming toward us is brighter
       const heat = 1 - p.f;
       c.globalAlpha = alpha * dop * (0.35 + 0.65 * heat);
       c.fillStyle = heat > 0.7 ? '#fff1c8' : heat > 0.4 ? '#ffb060' : heat > 0.2 ? '#ff7a4c' : '#a05ad0';
@@ -172,163 +331,101 @@ export class OrbitPull {
     c.globalAlpha = 1;
   }
 
-  /** Draw the frame for Act 1 progress p into `canvas` (scene px). */
-  render(p: number) {
-    const u = orbitU(p);
-    const c = this.ctx;
-    const { sw, sh, hx, hy, stackRight, stackTop } = this.geom;
-    const L = this.layers;
-    const n = L.length;
-    c.setTransform(1, 0, 0, 1, 0, 0);
-    c.imageSmoothingEnabled = false;
-    c.font = FONT;
-    c.textBaseline = 'alphabetic';
-    c.fillStyle = '#000';
-    c.fillRect(0, 0, sw, sh);
-    // The live Landauer screen dims behind the hole, then goes as the orbits fall in.
-    const bgA = (1 - 0.65 * smooth(0, 0.12, u)) * (1 - smooth(0.5, 0.85, u));
-    if (bgA > 0) {
-      c.globalAlpha = bgA;
-      c.drawImage(this.snap, 0, 0);
-      c.globalAlpha = 1;
-    }
-
-    const lit = smooth(ORBIT_PHASES.ignite, ORBIT_PHASES.ignite + 0.07, u);
-    const R = 5 + 5 * lit;
-    const t = u * 7; // seconds-ish for the spin, matching the preview's 7 s loop
-    const phase = t * (1.4 + 4 * u * u);
-
-    // Stack column: popped blocks collapse out; squashed strata unsquash as the stack shortens.
-    let popped = 0;
-    for (let i = 0; i < n; i++) if (u > popAt(i, n)) popped++;
-    const unsquash = clamp01(popped / Math.max(1, n - EXPANDED));
-    const blockY: number[] = [];
-    const blockH: number[] = [];
-    let y = stackTop;
-    for (let i = 0; i < n; i++) {
-      const full = i >= n - EXPANDED;
-      const h = (full ? ROW : lerp(THIN, ROW, unsquash)) * (1 - smooth(popAt(i, n), popAt(i, n) + 0.03, u));
-      blockY[i] = y + h;
-      blockH[i] = h;
-      y += h;
-    }
-    const colX = stackRight - COL_W;
-
-    const rings = (pass: 'back' | 'front') => {
-      for (let i = 0; i < n - 1; i++) {
-        const p0 = popAt(i, n);
-        if (u < p0) continue;
-        const j = n - 2 - i; // 0 = innermost
-        const fly = smooth(p0, p0 + FLY_DUR, u);
-        const dec = smooth(swallowAt(j, n), swallowAt(j, n) + SWALLOW_DUR, u);
-        const r = lerp(20 + j * this.ringGap, R * 0.9, Math.pow(dec, 2.2));
-        if (r < R * 1.05) continue;
-        const om = 2.2 * Math.pow(40 / r, 1.5);
-        const a0 = i * 0.7 - t * om * 0.35;
-        let a = a0;
-        let off = 0;
-        const layer = L[i]!;
-        const near = 1 - smooth(R, R * 5, r);
-        for (const ch of layer.name + ' ') {
-          const w = this.w(ch);
-          a += w / r;
-          const settled = fly > 0.98;
-          const back = Math.sin(a) < 0;
-          // In flight, everything draws in front; once in orbit, the far half goes behind the hole.
-          if (settled ? (pass === 'back') !== back : pass === 'back') {
-            off += w;
-            continue;
-          }
-          const tx = hx + r * Math.cos(a);
-          const ty = hy + r * Math.sin(a) * K;
-          const sx = colX + 2 + off * 0.62;
-          const sy = blockY[i]!;
-          off += w;
-          const arc = Math.sin(fly * Math.PI) * -26; // lift off the stack before curving into orbit
-          const dop = 0.55 + 0.45 * -Math.cos(a);
-          const rot = Math.atan2(Math.cos(a) * K, -Math.sin(a)) * fly;
-          this.glyph(
-            ch,
-            lerp(sx, tx, fly),
-            lerp(sy, ty, fly) + arc,
-            rot,
-            lerp(0.62, 1, fly) * (1 + 1.4 * near),
-            1 - 0.4 * near,
-            mix(layer.color, '#ff4030', Math.max(near, dec * 0.6)),
-            lerp(1, 0.35 + 0.65 * dop, fly) * (1 - smooth(0.85, 1, dec)),
-          );
-        }
-      }
-    };
-
-    this.drawDisk(R, phase, lit, 'back');
-    rings('back');
-    if (lit > 0) {
-      c.fillStyle = '#000';
-      c.beginPath();
-      c.arc(hx, hy, R, 0, Math.PI * 2);
-      c.fill();
-      c.globalAlpha = lit;
-      c.strokeStyle = '#9ce0ff';
-      c.lineWidth = 1;
-      c.beginPath();
-      c.arc(hx, hy, R + 0.5, 0, Math.PI * 2);
-      c.stroke();
-      c.globalAlpha = 1;
-    }
-    rings('front');
-    this.drawDisk(R, phase, lit, 'front');
-
-    // Blocks still on the stack.
-    for (let i = 0; i < n; i++) {
-      if (u > popAt(i, n) || blockH[i]! < 0.5) continue;
-      const by = blockY[i]!;
-      const h = blockH[i]!;
-      c.globalAlpha = h < 4 ? 0.9 : 0.22;
-      c.fillStyle = L[i]!.color;
-      c.fillRect(colX, by - h + 1, COL_W, Math.max(1, h - 1));
-      c.globalAlpha = 1;
-      if (h > 5) {
-        c.save();
-        c.beginPath();
-        c.rect(colX, by - h, COL_W, h);
-        c.clip();
-        this.glyph(L[i]!.name, colX + 2, by, 0, 0.62, 1, L[i]!.color, 1);
-        c.restore();
+  /** Ring text: the icon, then the name in the stack's bitmap font, one sprite per glyph along the orbit. */
+  private drawRings(ctx: CanvasRenderingContext2D, pass: 'back' | 'front', u: number, t: number, R: number, bs: number) {
+    const n = this.rings.length;
+    const { hole } = this.s;
+    for (let i = 0; i < n - 1; i++) {
+      const ring = this.rings[i]!;
+      if (!ring.popped) continue;
+      const p0 = popAt(i, n);
+      // The ring text takes over from the flying block as it lands (or fades in when there is no stack).
+      const arrive = smooth(p0 + FLY_DUR * 0.75, p0 + FLY_DUR, u);
+      if (arrive <= 0) continue;
+      const { r, dec } = this.orbit(n - 2 - i, n, u, R);
+      if (r < R * 1.05) continue;
+      const alphaBase = arrive * (1 - smooth(0.85, 1, dec));
+      if (alphaBase <= 0.01) continue;
+      const near = 1 - smooth(R, R * 5, r);
+      const red = Math.max(near, dec * 0.6);
+      // A 2× label that would overlap itself on a short orbit drops to 1×.
+      const sc = lineWidth(ring.name) * ring.scale > 2 * Math.PI * r * 0.75 ? 1 : ring.scale;
+      let a = this.ringStartAngle(i, r, t);
+      const items: [string, number][] = [[ICON, 12], ...[...ring.name].map((ch): [string, number] => [ch, ch === ' ' ? SPACE_W : GLYPH_W + 1])];
+      for (const [ch, adv] of items) {
+        const w = adv * sc;
+        const am = a + w / 2 / r;
+        a += w / r;
+        if (ch === ' ') continue;
+        if (Math.sin(am) < 0 !== (pass === 'back')) continue;
+        const x = hole.x + r * Math.cos(am);
+        const y = hole.y + r * Math.sin(am) * K;
+        const rot = Math.atan2(Math.cos(am) * K, -Math.sin(am));
+        const dop = 0.55 + 0.45 * -Math.cos(am);
+        const spr = this.sprite(ch, ring, red);
+        const sx = sc * (1 + 1.4 * near);
+        const sy = sc * (1 - 0.4 * near);
+        const cs = Math.cos(rot);
+        const sn = Math.sin(rot);
+        ctx.globalAlpha = alphaBase * (0.4 + 0.6 * dop);
+        ctx.setTransform(bs * cs * sx, bs * sn * sx, -bs * sn * sy, bs * cs * sy, bs * x, bs * y);
+        ctx.drawImage(spr, -spr.width / 2, -spr.height / 2);
       }
     }
-
-    // Counter and pop trace (top-left, under the bar).
-    const frames = framesLeft(u, n, this.geom.frames);
-    this.glyph(`${frames} STACK FRAMES`, 8, 26, 0, 1, 1, '#ebe6d6', smooth(0, 0.05, u));
-    const trace = L.map((l, i) => [popAt(i, n), l.name] as const)
-      .filter(([at]) => u > at)
-      .sort((x, y2) => x[0] - y2[0])
-      .map(([, name]) => `pop ${name.toLowerCase().slice(0, 18)}`);
-    if (u >= ORBIT_PHASES.swallowTo) trace.push('ret');
-    if (trace.length > 0) {
-      const lines = trace.slice(-5);
-      c.fillStyle = 'rgba(16,14,22,0.9)';
-      c.fillRect(6, 31, 112, 46);
-      c.strokeStyle = '#34303f';
-      c.strokeRect(6.5, 31.5, 111, 45);
-      lines.forEach((line, ix) => this.glyph(line, 10, 40 + ix * 7.5, 0, 0.62, 1, line === 'ret' ? '#7ee0a1' : '#8b8598', 1));
-    }
-
-    // ret: the hole swallows the screen.
-    const { gulpFrom, gulpTo } = ORBIT_PHASES;
-    if (u > gulpFrom) {
-      const gr = R + Math.hypot(sw, sh) * Math.pow(smooth(gulpFrom, gulpTo, u), 3);
-      c.fillStyle = '#000';
-      c.beginPath();
-      c.arc(hx, hy, gr, 0, Math.PI * 2);
-      c.fill();
-    }
+    ctx.globalAlpha = 1;
   }
 
+  /** Popped blocks fly from the stack to where their ring text begins, turning onto the orbit, then hand over. */
+  private moveFlyers(u: number, t: number, R: number) {
+    const n = this.rings.length;
+    const { hole } = this.s;
+    this.rings.forEach((ring, i) => {
+      const f = ring.flyer;
+      if (!f || !ring.from) return;
+      const p0 = popAt(i, n);
+      const fly = smooth(p0, p0 + FLY_DUR, u);
+      if (fly >= 1) {
+        f.remove();
+        ring.flyer = null;
+        return;
+      }
+      let tx: number;
+      let ty: number;
+      let rot = 0;
+      let endScale: number;
+      if (i === n - 1) {
+        // Landauer falls straight into the point.
+        tx = hole.x;
+        ty = hole.y;
+        endScale = 0.05;
+      } else {
+        const { r } = this.orbit(n - 2 - i, n, u, R);
+        const a = this.ringStartAngle(i, r, t);
+        tx = hole.x + r * Math.cos(a);
+        ty = hole.y + r * Math.sin(a) * K;
+        rot = Math.atan2(Math.cos(a) * K, -Math.sin(a));
+        endScale = (GLYPH_H * ring.scale + 4) / Math.max(1, ring.from.h);
+      }
+      const arc = Math.sin(fly * Math.PI) * -60; // lift off the stack before curving into orbit
+      const dx = (tx - ring.from.x) * fly;
+      const dy = (ty - ring.from.y) * fly + arc;
+      const sc = lerp(1, endScale, fly);
+      f.style.transformOrigin = '0 50%';
+      f.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px) rotate(${((rot * fly * 180) / Math.PI).toFixed(1)}deg) scale(${sc.toFixed(3)})`;
+      f.style.opacity = String(1 - smooth(0.8, 1, fly));
+    });
+  }
+
+  /** Remove the flyers and put the real stack back as it was. */
   dispose() {
-    this.canvas.width = 0;
-    this.canvas.height = 0;
+    for (const r of this.rings) r.flyer?.remove();
+    for (const { el, display, strata } of this.touched) {
+      el.style.display = display;
+      el.classList.toggle('is-strata', strata);
+    }
+    this.s.stack?.setFrames(this.s.frames);
+    this.diskCanvas.width = 0;
+    this.diskCanvas.height = 0;
   }
 }
 

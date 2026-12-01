@@ -10,7 +10,7 @@ import { drawEntity, setPaint } from './v4/kit';
 import { V4_LIBRARIES } from './v4/libraries';
 import { drawSetpiece } from './v4/setpieces';
 import { LANDAUER_DROP, LENS_PHASES, LensWarpGL, lensFrame, type LensGeom, type StackTexture } from './singularity-lens';
-import { ORBIT_PULL_MS, OrbitPull } from './singularity-orbit';
+import { ORBIT_PHASES, ORBIT_PULL_MS, OrbitPull, orbitU, type OrbitStack } from './singularity-orbit';
 import './singularity.css';
 
 /**
@@ -57,6 +57,8 @@ export interface SingularityOpts {
   origin?: () => { x: number; y: number };
   /** Called right after the white emergence clears so the Victory End Card appears. */
   onShowCard: () => void;
+  /** The real RHS stack, complete for the run (the orbit look pops its blocks off one by one). */
+  stack?: OrbitStack;
   /** Returns the live screen rect of the victory card so foreground props bounce gently around its perimeter. */
   cardRect: () => DOMRect | null;
 }
@@ -572,7 +574,8 @@ export class SingularityFinale {
   private stackStrip: HTMLCanvasElement | null = null;
   private warpGL: SingularityWarpGL | null = null;
   private lens: LensRun | null = null;
-  private orbit: { pull: OrbitPull; rect: SceneRect } | null = null;
+  private orbit: OrbitPull | null = null;
+  private bgScale = 1;
   /** Act 1 length for the active look (the orbit look runs longer). */
   private pullMs = PULL_MS;
   private layerThumbs = new Map<LayerId, HTMLCanvasElement>();
@@ -657,7 +660,8 @@ export class SingularityFinale {
     this.capturePanels();
 
     // Hide the live canvas.scene while Act 1's smooth-distorted stack snapshot owns the screen.
-    if (!this.reduced && sceneCanvas) {
+    // (The orbit look keeps it: the hole opens over the live scene.)
+    if (!this.reduced && sceneCanvas && !this.orbit) {
       sceneCanvas.style.opacity = '0';
     }
 
@@ -711,6 +715,7 @@ export class SingularityFinale {
     const dpr = Math.min(2, window.devicePixelRatio || 1);
     // Cap Act 1/4 background canvas to 1x on mobile (<=640px) to cut pixel fill work 4x; foreground sprites stay crisp at native DPR.
     const bgScale = vw <= 640 ? 1 : Math.min(2, dpr * uiZoom());
+    this.bgScale = bgScale;
     this.bgCanvas.width = Math.max(1, Math.round(vw * bgScale));
     this.bgCanvas.height = Math.max(1, Math.round(vh * bgScale));
     this.cachedVig = null;
@@ -948,26 +953,31 @@ export class SingularityFinale {
     return { geom, rect, gl: LensWarpGL.create(snap, stack, geom), snap };
   }
 
-  /** Orbit look: the RHS stack unwinds into orbit around the point. The canvas draws its own copy of the stack. */
-  private startOrbit(sceneCanvas: HTMLCanvasElement): { pull: OrbitPull; rect: SceneRect } {
-    const { sw, sh, rect, snap, hx, hy } = this.snapshotScene(sceneCanvas);
-    const toScene = sw / Math.max(1, rect.width);
-    const stackEl = this.root?.querySelector<HTMLElement>('.layer-stack');
-    // The stack can be hidden (e.g. narrow layouts); then the drawn copy sits at the top-right corner.
-    const sr = stackEl && !stackEl.hidden ? stackEl.getBoundingClientRect() : null;
-    const stackRight = sr ? (toCss(sr.right) - rect.left) * toScene : sw - 6;
-    const stackTop = sr ? (toCss(sr.top) - rect.top) * toScene : 30;
-    const pull = new OrbitPull(
-      { sw, sh, hx, hy, stackRight: Math.min(sw - 2, stackRight), stackTop, frames: ENDLESS_SINGULARITY_DEPTH },
-      snap,
-    );
-    return { pull, rect };
+  /** Orbit look: the real RHS stack unwinds into orbit around the point, over the live scene. */
+  private startOrbit(sceneCanvas: HTMLCanvasElement): OrbitPull {
+    if (!this.root) throw new Error('singularity: startOrbit before start');
+    const r = sceneCanvas.getBoundingClientRect();
+    const scene = { left: toCss(r.left), top: toCss(r.top), width: toCss(r.width), height: toCss(r.height), sw: sceneCanvas.width, sh: sceneCanvas.height };
+    const stack = this.opts?.stack;
+    // The stack is an expected absence when it's switched off or hidden: the rings then fade in where they form.
+    const shown = stack && stack.blocks.length > 0 && stack.blocks[0]!.getBoundingClientRect().width > 0 ? stack : null;
+    return new OrbitPull({
+      root: this.root,
+      vw: this.vw,
+      vh: this.vh,
+      scene,
+      hole: this.opts?.origin?.() ?? { x: scene.left + scene.width / 2, y: scene.top + scene.height / 2 },
+      frames: ENDLESS_SINGULARITY_DEPTH,
+      stack: shown,
+      toCss,
+      onPop: (id) => sound.stackCrunch(id),
+    });
   }
 
   private releaseAct1Resources() {
     this.lens?.gl?.dispose();
     this.lens = null;
-    this.orbit?.pull.dispose();
+    this.orbit?.dispose();
     this.orbit = null;
     this.warpGL?.dispose();
     this.warpGL = null;
@@ -1107,39 +1117,30 @@ export class SingularityFinale {
   }
 
   /**
-   * Act 1, orbit look (see `singularity-orbit.ts`). The canvas draws the stack itself, so the real RHS stack hides at once;
-   * the other HUD panels fall in while the orbits decay.
+   * Act 1, orbit look (see `singularity-orbit.ts`): drawn over the live scene. The other HUD panels fall in while the
+   * orbits decay; the emptied stack (just its frame counter by then) goes last, at ret.
    */
-  private renderOrbitPull(ctx: CanvasRenderingContext2D, p: number, orbit: { pull: OrbitPull; rect: SceneRect }) {
-    const { pull, rect } = orbit;
-    pull.render(p);
-    ctx.fillStyle = '#000000';
-    ctx.fillRect(0, 0, this.vw, this.vh);
-    ctx.save();
-    ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(pull.canvas, rect.left, rect.top, rect.width, rect.height);
-    ctx.restore();
-    const px = rect.width / pull.canvas.width;
-    this.infallPanels(p, rect.left + pull.hole.x * px, rect.top + pull.hole.y * px, 0.55, 0.2, 0.95, '.layer-stack');
+  private renderOrbitPull(ctx: CanvasRenderingContext2D, p: number, orbit: OrbitPull) {
+    orbit.render(ctx, p, this.bgScale);
+    ctx.setTransform(this.bgScale, 0, 0, this.bgScale, 0, 0);
+    const { x, y } = this.opts?.origin?.() ?? this.originPoint();
+    const retP = ORBIT_PHASES.swallowTo / orbitU(1);
+    this.infallPanels(p, x, y, 0.55, 0.2, 0.97, { sel: '.layer-stack', from: retP });
   }
 
   /**
    * HUD panels fall into the hole at (hx, hy) one by one, nearest first: the nearest starts at p = `from`, the farthest
    * `spread` later, and all are gone by `to`:
-   * accelerating, stretched along the line to the hole, curling with it, and reddening. `hide` panels vanish at once.
+   * accelerating, stretched along the line to the hole, curling with it, and reddening. A `late` panel starts at its own time.
    */
-  private infallPanels(p: number, hx: number, hy: number, from: number, spread: number, to: number, hide?: string) {
+  private infallPanels(p: number, hx: number, hy: number, from: number, spread: number, to: number, late?: { sel: string; from: number }) {
     const far = Math.hypot(this.vw, this.vh);
     for (const s of this.savedStyles) {
       if (s.el.tagName === 'CANVAS') continue;
-      if (hide && s.el.matches(hide)) {
-        s.el.style.opacity = '0';
-        continue;
-      }
       const dx = hx - s.cx;
       const dy = hy - s.cy;
       const dist = Math.hypot(dx, dy);
-      const start = from + spread * clamp(dist / far, 0, 1);
+      const start = late && s.el.matches(late.sel) ? late.from : from + spread * clamp(dist / far, 0, 1);
       const u = clamp((p - start) / (to - start), 0, 1);
       const fallen = u * u * u;
       // Frame dragging: the path curls around the hole as it closes in.

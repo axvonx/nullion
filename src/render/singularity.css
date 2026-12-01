@@ -22,6 +22,15 @@
   z-index: 44;
 }
 
+/* Orbit look: a real stack block, cloned off the stack, flying out to its ring (above the pull canvas). */
+.sg-pop-flyer {
+  position: fixed;
+  z-index: 45;
+  margin: 0;
+  pointer-events: none;
+  will-change: transform;
+}
+
 /* During Act 4 (victory card up), keep the card narrow so the replay wall & bouncing props frame it,
    popping in with underdamped spring physics (stiffness ≈ 460, damping ≈ 14, ζ ≈ 0.32) + squash-and-stretch wobble. */
 #app.in-singularity .console.has-result {

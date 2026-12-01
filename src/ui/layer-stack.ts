@@ -591,6 +591,11 @@ export class LayerStack {
     return this.depthEl.getBoundingClientRect();
   }
 
+  /** The stack's block elements, top to bottom (each carries `data-layer`). */
+  blockEls(): HTMLElement[] {
+    return [...this.list.children] as HTMLElement[];
+  }
+
   /** Where each layer's block is on screen right now (empty widths when the stack is hidden or off). */
   blockRects(): Map<LayerId, DOMRect> {
     const out = new Map<LayerId, DOMRect>();

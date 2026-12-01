@@ -1348,9 +1348,16 @@ ${REVEAL_HTML}`;
       }
       cumDepth += pushed;
     }
+    // The stack holds new layers back during play; show the run's whole stack before the finale unwinds it.
+    this.layerStack.flushTo(depth, 'endless');
+    this.layerStack.setFrames(framesLabel(depth));
     this.singularity.start({
       root: this.root,
       clips,
+      stack: {
+        blocks: this.layerStack.blockEls(),
+        setFrames: (n) => this.layerStack.setFrames(framesLabel(n)),
+      },
       origin: () => this.scene!.landauerCenterCss(),
       onShowCard: () => {
         this.card.show(rows, depth, puzzle, { bottom: true });
