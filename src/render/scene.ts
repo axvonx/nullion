@@ -20,7 +20,7 @@ import { ReactionPaint } from './reaction-paint';
 import { BAYER16, get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
 import { CURSOR_FRAC, MARK_RX, MARK_RY, cursorNudge, markCenter, markExtentY, pixelScale, type CursorForm } from './cursor-geom';
-import type { OrbitWarp } from './black-hole';
+import { holeDrawnAt, type OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from '../ui/title-logo';
 import { sound } from '../audio/sound';
 import { toCss, uiZoom } from '../ui/ui-scale';
@@ -317,6 +317,8 @@ export class Scene {
   private cursorHidden = false;
   /** Set while the Endless finale has the cursor in orbit (see setCursorWarp). */
   private cursorWarp: OrbitWarp | null = null;
+  /** Scene px the view is slid down by (the Endless finale centring the hole); 0 otherwise. */
+  private viewShift = 0;
   /**
    * The frame as the reveal opened. The black region (the core and the darker half of its feather) samples this,
    * not the live frame, so nothing moving behind the reveal (a held jiggle, critters, ambience) flickers through it.
@@ -684,6 +686,22 @@ export class Scene {
    */
   setCursorWarp(warp: OrbitWarp | null) {
     this.cursorWarp = warp;
+  }
+
+  /**
+   * Slide the whole view (world and cursor together) down by `px` scene px: the Endless finale centres the hole on
+   * screen with it. 0 puts it back.
+   */
+  setViewShift(px: number) {
+    this.viewShift = px;
+  }
+
+  /** Where the world drew the Landauer hole last frame, in CSS px of the (zoomed) page. Throws if it never has. */
+  landauerHoleCss(): { x: number; y: number } {
+    const at = holeDrawnAt();
+    if (!at) throw new Error('scene: the Landauer hole has not been drawn yet');
+    const rect = this.canvas.getBoundingClientRect();
+    return { x: toCss(rect.left + (at.x / this.W) * rect.width), y: toCss(rect.top + (at.y / this.H) * rect.height) };
   }
 
   /**
@@ -1222,7 +1240,7 @@ export class Scene {
   /** Place the camera: the world y at the screen top, with WOMM's rigid z-layer binding and its release. */
   private placeCamera(dt: number, reduced: boolean): number {
     const camWorldY = worldY(this.cam, this.stackMode);
-    const camY = Math.round(camWorldY - this.cursorY);
+    const camY = Math.round(camWorldY - this.cursorY - this.viewShift);
     // Rigid z-layer binding during WOMM's forced scroll; eases smoothly back to natural parallax once released.
     if (this.wommBound) {
       this.farShift = -(camY - this.wommAnchorCamY) * (1 - FAR_F);
@@ -1346,7 +1364,7 @@ export class Scene {
     if (!this.cursorHidden && this.cursorWarp) {
       // The finale has it: the cursor alone, posed where the finale says (no bubbles or pops).
       const cx = this.W / 2;
-      const cy = this.cursorY;
+      const cy = this.cursorY + this.viewShift;
       const pose = this.cursorWarp(this, cx, cy, 0, 0);
       if (pose && pose.alpha > 0.01) {
         const ctx = this.ctx;
@@ -1611,7 +1629,7 @@ export class Scene {
     let outline = style.outline;
     let alpha = style.alpha;
     let x = Math.round(this.W / 2 + this.swayAmp * 6 * Math.sin(this.swayPhase) + this.nudge.x);
-    let y = Math.round(this.cursorY + this.cursorLead + this.swayAmp * 2 * Math.sin(this.swayPhase * 2) + this.nudge.y);
+    let y = Math.round(this.cursorY + this.viewShift + this.cursorLead + this.swayAmp * 2 * Math.sin(this.swayPhase * 2) + this.nudge.y);
     // Landing impact thud after a big dive (>= 5 frames).
     if (!reduced && now - this.landThudStart < 180) {
       const tp = (now - this.landThudStart) / 180;

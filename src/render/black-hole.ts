@@ -55,6 +55,18 @@ export interface OrbitPose {
 /** Natural centre and size (scene px) → pose, or null to leave it out this frame. */
 export type OrbitWarp = (key: object, x: number, y: number, w: number, h: number) => OrbitPose | null;
 
+let drawnAt: { x: number; y: number } | null = null;
+
+/** The Landauer setpiece notes where it drew the hole this frame (scene px), so the finale lines up with it exactly. */
+export function noteHoleDrawn(x: number, y: number) {
+  drawnAt = { x, y };
+}
+
+/** Where the world last drew the hole (scene px), or null if it never has. */
+export function holeDrawnAt(): { x: number; y: number } | null {
+  return drawnAt;
+}
+
 let active = false;
 
 /** While the finale owns the hole, the world draws only its shadow and horizon (the finale draws the disk). */

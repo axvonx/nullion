@@ -1,6 +1,6 @@
 /** Layer `landauer`: The thermodynamic floor of computation: kT ln 2 per erased bit. */
 import { hash, vis } from '../render/art-common';
-import { DISK, HOLE, diskPoint, holeActive } from '../render/black-hole';
+import { DISK, HOLE, diskPoint, holeActive, noteHoleDrawn } from '../render/black-hole';
 import { c } from '../render/v4/kit';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef } from '../render/v4/kit';
@@ -108,6 +108,7 @@ const ANCHORS: EntityDef[] = [
 /** The idle hole: disk behind, shadow, dim horizon, disk in front. While the finale owns it, only shadow and horizon. */
 function idleHole(ctx: CanvasRenderingContext2D, cx: number, cy: number, t: number) {
   const { R, tilt } = HOLE;
+  noteHoleDrawn(cx, cy);
   const phase = t * HOLE.idleSpin;
   const disk = (front: boolean) => {
     if (holeActive()) return;

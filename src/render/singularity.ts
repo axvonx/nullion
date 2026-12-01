@@ -65,6 +65,10 @@ export interface SingularityOpts {
   cursorWarp?: (warp: OrbitWarp | null) => void;
   /** Hand every entity and critter on screen to the finale (null gives them back): they follow the cursor in. */
   worldWarp?: (warp: OrbitWarp | null) => void;
+  /** Where the world drew the Landauer hole this frame (CSS px): the orbit look reads it every frame. */
+  hole?: () => { x: number; y: number };
+  /** Slide the world's view down (scene px; 0 restores): the orbit look centres the hole with it. */
+  viewShift?: (px: number) => void;
   /** Returns the live screen rect of the victory card so foreground props bounce gently around its perimeter. */
   cardRect: () => DOMRect | null;
 }
@@ -986,6 +990,9 @@ export class SingularityFinale {
       cards.push({ cx: saved.cx, cy: saved.cy, w: toCss(r.width), h: toCss(r.height) });
       return saved;
     });
+    const hole = this.opts?.hole;
+    const viewShift = this.opts?.viewShift;
+    if (!hole || !viewShift) throw new Error('singularity: the orbit look needs the world hooks (hole, viewShift)');
     const pull = new OrbitPull({
       diskPhase0: worldArtTime() * HOLE.idleSpin,
       cards,
@@ -993,7 +1000,8 @@ export class SingularityFinale {
       vw: this.vw,
       vh: this.vh,
       scene,
-      hole: this.opts?.origin?.() ?? { x: scene.left + scene.width / 2, y: scene.top + scene.height / 2 },
+      hole,
+      viewShift,
       stack: shown,
       toCss,
       onPop: (id) => sound.stackCrunch(id),
@@ -1013,6 +1021,7 @@ export class SingularityFinale {
       setHoleActive(false);
       this.opts?.cursorWarp?.(null);
       this.opts?.worldWarp?.(null);
+      this.opts?.viewShift?.(0);
     }
     this.orbit = null;
     this.orbitCards = [];

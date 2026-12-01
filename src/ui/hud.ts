@@ -1356,6 +1356,8 @@ ${REVEAL_HTML}`;
       clips,
       cursorWarp: (warp) => this.scene!.setCursorWarp(warp),
       worldWarp: (warp) => this.scene!.setWorldWarp(warp),
+      hole: () => this.scene!.landauerHoleCss(),
+      viewShift: (px) => this.scene!.setViewShift(px),
       stack: {
         blocks: this.layerStack.blockEls(),
         counter: this.layerStack.depthEl,
