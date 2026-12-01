@@ -16,7 +16,7 @@ import { finishDaily } from './game/stats';
 import { canPersistRun, clearRun, hasRun, loadBest, loadRun, newRunSeed, savedRunSeed, saveRun } from './game/endless-save';
 import { LOOK_SLOTS, looks, type LookSlot } from './looks';
 import { Scene } from './render/scene';
-import { ENDLESS_SINGULARITY_DEPTH } from './render/singularity';
+import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore } from './render/singularity';
 import { DEFAULT_SETTINGS, settings, type Settings } from './settings';
 import { prefs } from './prefs';
 import { sound } from './audio/sound';
@@ -278,6 +278,8 @@ async function boot() {
       if (triggeringSingularity) return;
       triggeringSingularity = true;
       try {
+        // The demo skips the run that would have rendered the score's bed in the background: wait for it first.
+        await prepareSingularityScore();
         endlessDebugMode = 'endless';
         teleport = false;
         await startDay(true);

@@ -1,4 +1,4 @@
-import { playSingularityBloom, playSingularityScore, type ScoreTimeline } from './singularity-score';
+import { playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
 import type { LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
 import type { TierId } from '../core/tiers';
@@ -1546,16 +1546,41 @@ export class SoundEngine {
   }
 
   /**
-   * The orbit finale's score (src/audio/singularity-score.ts): from the hole waking (now) through the gulp. `cues` are
-   * times from the main pull's start, which is `wakeSec` after now.
+   * The orbit finale's score (src/audio/singularity-score.ts) from the hole waking (now) through the gulp: the
+   * pre-rendered bed plus the per-run cues, live. `cues` are times from the main pull's start, `bed.wakeSec` from now.
    */
-  singularityScore(cues: Omit<ScoreTimeline, 'wake' | 'main'>, wakeSec: number) {
+  singularityScore(bed: ScoreBed, cues: ScoreCues) {
     this.stopReactions();
     const ctx = this.ensureCtx();
     if (!ctx || !this.master) return;
-    this.duckAmbience(wakeSec + cues.pull + 5.0);
+    const rendered = this.prepareSingularityScore(bed);
+    if (!rendered) return;
+    this.duckAmbience(bed.wakeSec + bed.pull + 5.0);
     const wake = ctx.currentTime + 0.02;
-    this.reactionNodes.push(playSingularityScore(ctx, this.master, { ...cues, wake, main: wake + wakeSec }));
+    this.reactionNodes.push(playSingularityScore(ctx, this.master, rendered, cues, wake, wake + bed.wakeSec));
+  }
+
+  /** The finale score's bed, rendered offline once per bed timeline (see singularity-score.ts). */
+  private scoreBed: { key: string; buffer: Promise<AudioBuffer> } | null = null;
+
+  /**
+   * Start rendering the finale score's bed in the background (a few seconds of audio-thread work), so it is ready
+   * when the finale plays. Call it well ahead (an Endless run starting); repeat calls with the same bed are free.
+   * Returns the pending buffer, or null where there is no Web Audio or sound is off.
+   */
+  prepareSingularityScore(bed: ScoreBed): Promise<AudioBuffer> | null {
+    if (!this.enabled || typeof OfflineAudioContext === 'undefined') return null;
+    const key = JSON.stringify(bed);
+    if (this.scoreBed?.key !== key) {
+      const buffer = renderScoreBed(bed, this.ctx?.sampleRate ?? 48000);
+      buffer.catch((err: unknown) => {
+        // A failed render is a bug: surface it rather than play a silent finale.
+        console.error('singularity score: the bed failed to render', err);
+        throw err;
+      });
+      this.scoreBed = { key, buffer };
+    }
+    return this.scoreBed.buffer;
   }
 
   /** The orbit finale's pop-out: the grand C major bloom, now. */

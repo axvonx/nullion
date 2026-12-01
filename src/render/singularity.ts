@@ -10,7 +10,7 @@ import { drawEntity, setPaint } from './v4/kit';
 import { V4_LIBRARIES } from './v4/libraries';
 import { drawSetpiece } from './v4/setpieces';
 import { LANDAUER_DROP, LENS_PHASES, LensWarpGL, lensFrame, type LensGeom, type StackTexture } from './singularity-lens';
-import { ORBIT_PULL_MS, ORBIT_WAKE_MS, OrbitPull, type OrbitStack } from './singularity-orbit';
+import { ORBIT_PULL_MS, ORBIT_WAKE_MS, OrbitPull, orbitScoreBed, type OrbitStack } from './singularity-orbit';
 import { HOLE, setHoleActive, type OrbitWarp } from './black-hole';
 import { worldArtTime } from './art-v4';
 import './singularity.css';
@@ -20,6 +20,15 @@ import './singularity.css';
  * (`landauer.ts`: `base + 56` = `bandTop + 386` ≈ `worldY(2500, 'endless') + 374`, at 6 px/frame).
  */
 export const ENDLESS_SINGULARITY_DEPTH = ENDLESS_MAX_DEPTH + 62;
+
+/**
+ * Start rendering the finale's score bed in the background (orbit look only), so the finale never waits on it. Call it
+ * when an Endless run starts. Returns the pending render, or null when the finale won't need it (or sound is off).
+ */
+export function prepareSingularityScore(): Promise<AudioBuffer> | null {
+  if (look('singularity') !== 'orbit' || reducedMotion()) return null;
+  return sound.prepareSingularityScore(orbitScoreBed());
+}
 
 /** The scene canvas's rect in CSS px. */
 interface SceneRect {
@@ -936,7 +945,7 @@ export class SingularityFinale {
       this.centring = null;
       this.orbit = this.startOrbit(c.canvas);
       this.startedAt = now;
-      sound.singularityScore(this.orbit.scoreCues(), ORBIT_WAKE_MS / 1000);
+      sound.singularityScore(orbitScoreBed(), this.orbit.scoreCues());
       return;
     }
 

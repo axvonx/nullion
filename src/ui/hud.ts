@@ -38,7 +38,7 @@ import { mountUiScale, toCss } from './ui-scale';
 import { recordMiss } from '../game/misses';
 import { browserStorage } from '../game/daily-save';
 import { storageKey } from '../keys';
-import { ENDLESS_SINGULARITY_DEPTH, SingularityFinale, type SingularityClip } from '../render/singularity';
+import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore, SingularityFinale, type SingularityClip } from '../render/singularity';
 
 /** Below this share of the answer time left, the watchdog goes into its low-time state. */
 export const LOW_TIME = 0.25;
@@ -621,6 +621,7 @@ ${REVEAL_HTML}`;
     this.singularity.stop();
     this.singularityTriggered = false;
     this.game = g;
+    if (g.mode === 'endless') prepareSingularityScore();
     this.historyPage = 'latest';
     this.restoreDraft(g);
     // Match input disabled state to the incoming game's phase immediately so a restored buzzer draft isn't dropped on mode switch.

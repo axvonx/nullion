@@ -9,26 +9,41 @@
  * pop-out is a grand, bright C major bloom with a bell arpeggio: the one stark turn.
  *
  * Everything is 16/32-bit flavoured: one bus with a gentle lo-fi stage, a console-style echo and its own reverb.
- * Nodes are created just ahead of time by a small lookahead scheduler, so starting the finale never hitches a frame.
+ *
+ * The bed (wake, cascade, choir, Landauer hit, cursor run, gulp swell) is far too dense to synthesize in real time: at
+ * its peak the cascade starts ~270 notes a second and the live audio thread falls behind (the clock stalls, the sound
+ * cuts out). It is the same every finale, so it is rendered offline once (`renderScoreBed`, ahead of time, building its
+ * nodes in chunks at offline suspend points so the main thread never hitches) and played back as a buffer. Only the
+ * per-run cues (joins, pops, swallows) are synthesized live, by a small lookahead scheduler.
  */
 
-/** Times in seconds. `wake` is the AudioContext time the hole starts waking; every other time is from `main`. */
-export interface ScoreTimeline {
-  wake: number;
-  main: number;
-  /** The wake holds at full level until `hold` (from `wake`), then fades over `fade`. */
+/** The fixed timeline, in seconds: the bed starts at 0 with the hole waking; the main pull starts at `wakeSec`. */
+export interface ScoreBed {
+  wakeSec: number;
+  /** The wake holds at full level until `hold` (from the wake), then fades over `fade`. */
   hold: number;
   fade: number;
-  /** The main pull's length, and its cue times. */
+  /** The main pull's length, and its cue times (from the main pull's start). */
   pull: number;
   landauer: number;
+  lastPop: number;
   cursorFall: number;
   gulp: number;
+}
+
+/** The per-run cues, in seconds from the main pull's start. */
+export interface ScoreCues {
   joins: { t: number; kind: 'cursor' | 'entity' | 'card'; k: number; pan: number }[];
   /** Pops in pop order (j = 0 first). */
   pops: { t: number; j: number; pan: number }[];
   /** Swallows inside-out (k = 0 first). */
   swallows: { t: number; k: number; pan: number }[];
+}
+
+/** A bed placed in some context's time: `wake` is when the hole starts waking, `main` when the main pull starts. */
+interface Placed extends ScoreBed {
+  wake: number;
+  main: number;
 }
 
 export interface ScoreHandle {
@@ -340,9 +355,9 @@ const TRIM = { wake: 2.5 * 0.75, note: 0.5, choir: 0.48 };
 type Later = (at: number, fn: () => void) => void;
 
 /** The choir's envelope: swells in as the runs blur, holds, slides down (redshift) and slows into the gulp. */
-function choirBus(main: number, tl: ScoreTimeline, peak: number) {
+function choirBus(main: number, tl: Placed, peak: number) {
   const { ctx } = st();
-  const last = tl.pops.at(-1)!.t;
+  const last = tl.lastPop;
   const first = 0.15;
   const d = tl.pull;
   const cg = ctx.createGain();
@@ -373,7 +388,7 @@ function choirBus(main: number, tl: ScoreTimeline, peak: number) {
   started(lfo, main, main + d);
   return { input: trem as AudioNode, slideAt: last + 0.4 };
 }
-function padChoir(main: number, tl: ScoreTimeline, peak: number, type: OscillatorType = 'sawtooth', voices = 2): { input: AudioNode; slideAt: number } {
+function padChoir(main: number, tl: Placed, peak: number, type: OscillatorType = 'sawtooth', voices = 2): { input: AudioNode; slideAt: number } {
   const { ctx } = st();
   const cb = choirBus(main, tl, peak);
   const lfo = ctx.createOscillator();
@@ -423,9 +438,9 @@ function note(f: number, at: number, dur: number, g: number, pan: number, acc: n
 const blip = (f: number, at: number, dur: number, g: number, pan: number, f2?: number) => glass({ f, f2, at, dur: dur * 1.5, g: g * 1.2, pan, rev: 0.5 });
 
 /** The cascade: staggered descending runs entering C7, G7, C6, G6 …, each cycling down again, faster with the pops. */
-function cascade(main: number, tl: ScoreTimeline, later: Later) {
+function cascade(main: number, tl: Placed, later: Later) {
   const first = 0.15;
-  const last = tl.pops.at(-1)!.t;
+  const last = tl.lastPop;
   const stop = last + 1.1;
   [96, 103, 84, 91, 72, 79, 60, 67].forEach((top, k) => {
     const run = runFrom(top);
@@ -456,7 +471,7 @@ function cascade(main: number, tl: ScoreTimeline, later: Later) {
 }
 
 /** The wake: Glass's opening, its tail stretching into the warm string ensemble (sagging, a little digital). */
-function wake(t0: number, tl: ScoreTimeline) {
+function wake(t0: number, tl: Placed) {
   const { hold, fade } = tl;
   const W = tl.main - tl.wake;
   const tail = hold + fade + 1.4;
@@ -494,13 +509,12 @@ function popSound(f: number, at: number, g: number, pan: number) {
 // ---------------------------------------------------------------------------------------------
 // Scheduling
 
-/** Run each job about LOOKAHEAD s before its time, from a timer, so nodes are created just in time. */
+/** Run each job about LOOKAHEAD s before its time, so nodes are created just in time. */
 const LOOKAHEAD = 0.7;
 function scheduler(ctx: BaseAudioContext, bus: Bus) {
   const jobs: { at: number; fn: () => void }[] = [];
   const state: State = { ctx, bus, nodes: [] };
-  const run = () => {
-    const horizon = ctx.currentTime + LOOKAHEAD;
+  const runUntil = (horizon: number) => {
     jobs.sort((a, b) => a.at - b.at);
     while (jobs.length && jobs[0]!.at <= horizon) {
       const job = jobs.shift()!;
@@ -512,12 +526,10 @@ function scheduler(ctx: BaseAudioContext, bus: Bus) {
       }
     }
   };
-  const timer = setInterval(run, 100);
   return {
     later: ((at, fn) => jobs.push({ at, fn })) as Later,
-    run,
-    stop() {
-      clearInterval(timer);
+    runUntil,
+    stopNodes() {
       jobs.length = 0;
       for (const n of state.nodes) {
         try {
@@ -527,17 +539,38 @@ function scheduler(ctx: BaseAudioContext, bus: Bus) {
         }
       }
     },
-    idle: () => jobs.length === 0,
   };
 }
 
-/** Play the score from the hole waking to the gulp into `dest`. */
-export function playSingularityScore(ctx: BaseAudioContext, dest: AudioNode, tl: ScoreTimeline): ScoreHandle {
-  const { bus, out: busOut } = makeBus(ctx, dest);
+/** A scheduler driven by a timer against a live context's clock. */
+function liveScheduler(ctx: BaseAudioContext, bus: Bus) {
   const sch = scheduler(ctx, bus);
+  const run = () => sch.runUntil(ctx.currentTime + LOOKAHEAD);
+  const timer = setInterval(run, 100);
+  return {
+    later: sch.later,
+    run,
+    stop() {
+      clearInterval(timer);
+      sch.stopNodes();
+    },
+  };
+}
+
+/** How long the bed runs past the end of the pull (reverb and echo tails). */
+const BED_TAIL = 3;
+/** Offline, nodes are built this many seconds of render time apart (a suspend point each). */
+const OFFLINE_CHUNK = 0.5;
+
+/** Render the bed offline at `sampleRate` (stereo; time 0 = the hole starts waking). */
+export async function renderScoreBed(bed: ScoreBed, sampleRate: number): Promise<AudioBuffer> {
+  const len = bed.wakeSec + bed.pull + BED_TAIL;
+  const ctx = new OfflineAudioContext(2, Math.ceil(len * sampleRate), sampleRate);
+  const { bus } = makeBus(ctx, ctx.destination);
+  const sch = scheduler(ctx, bus);
+  const tl: Placed = { ...bed, wake: 0.02, main: 0.02 + bed.wakeSec };
   const main = tl.main;
   const { later } = sch;
-
   later(tl.wake, () => withTrim(TRIM.wake, () => wake(tl.wake, tl)));
   later(main, () => withTrim(TRIM.choir, () => {
     const cb = padChoir(main, tl, 0.3, 'square', 3);
@@ -545,29 +578,10 @@ export function playSingularityScore(ctx: BaseAudioContext, dest: AudioNode, tl:
     padChoir(main, tl, 0.22);
   }));
   cascade(main, tl, later);
-  for (const e of tl.joins) {
-    later(main + e.t, () => blip(1760 * Math.pow(2, -e.k / 12), main + e.t, e.kind === 'cursor' ? 0.14 : 0.06, e.kind === 'cursor' ? 0.08 : 0.04, e.pan));
-  }
   later(main + tl.landauer, () => {
     blip(65.41, main + tl.landauer, 0.6, 0.14, 0, 32.7);
     thud(main + tl.landauer, 90, 30, 0.6, 0.35);
   });
-  const n = tl.pops.length + 1;
-  for (const e of tl.pops) {
-    later(main + e.t, () => {
-      const soft = Math.pow(e.j / Math.max(1, n - 2), 1.6);
-      popSound(hz(cyc(e.j)), main + e.t, 0.1 * (1 - soft * 0.5), e.pan);
-      crunch(main + e.t, e.pan, 0.22 * (1 - soft * 0.6));
-    });
-  }
-  for (const e of tl.swallows) {
-    later(main + e.t, () => {
-      const f = hz(cyc(e.k) - 12);
-      const at = main + e.t;
-      blip(f, at, 0.35, 0.032, e.pan, f * 0.84);
-      tone({ f: f / 2, f2: f / 4, at, dur: 0.5, g: 0.03, a: 0.01, pan: e.pan, rev: 0.6 });
-    });
-  }
   later(main + tl.cursorFall, () => {
     const at = main + tl.cursorFall;
     const run = [...runFrom(96), ...runFrom(84).slice(1)];
@@ -581,15 +595,68 @@ export function playSingularityScore(ctx: BaseAudioContext, dest: AudioNode, tl:
     noise({ at, dur: d, f: 600, f2: 2600, q: 0.6, g: 0.25, a: d - 0.01, rev: 0.9, curve: 'lin' });
     for (const f of [130.81, 196, 261.63]) tone({ f: f * 0.5, f2: f * 0.25, type: 'sawtooth', at, dur: d, g: 0.05, a: d - 0.02, lp: 1200, curve: 'lin', rev: 0.6 });
   });
+  // Build the first stretch now, then each next stretch at a suspend point (the render pauses while it is built).
+  sch.runUntil(LOOKAHEAD);
+  for (let t = OFFLINE_CHUNK; t < len; t += OFFLINE_CHUNK) {
+    const at = t;
+    void ctx.suspend(at).then(() => {
+      sch.runUntil(at + LOOKAHEAD);
+      void ctx.resume();
+    });
+  }
+  return ctx.startRendering();
+}
+
+/**
+ * Play the score: the pre-rendered bed (`bed`, resolving to its buffer) from `wake`, and the per-run cues live from
+ * `main`. If the bed is still rendering at `wake`, it joins late at the matching offset so it stays in time.
+ */
+export function playSingularityScore(ctx: BaseAudioContext, dest: AudioNode, bed: Promise<AudioBuffer>, cues: ScoreCues, wake: number, main: number): ScoreHandle {
+  const { bus, out: busOut } = makeBus(ctx, dest);
+  const sch = liveScheduler(ctx, bus);
+  const { later } = sch;
+  let stopped = false;
+  let src: AudioBufferSourceNode | null = null;
+  void bed.then((buf) => {
+    if (stopped) return;
+    const now = ctx.currentTime + 0.02;
+    const offset = Math.max(0, now - wake);
+    if (offset >= buf.duration) return;
+    src = ctx.createBufferSource();
+    src.buffer = buf;
+    src.connect(busOut);
+    src.start(Math.max(now, wake), offset);
+  });
+  for (const e of cues.joins) {
+    later(main + e.t, () => blip(1760 * Math.pow(2, -e.k / 12), main + e.t, e.kind === 'cursor' ? 0.14 : 0.06, e.kind === 'cursor' ? 0.08 : 0.04, e.pan));
+  }
+  const n = cues.pops.length + 1;
+  for (const e of cues.pops) {
+    later(main + e.t, () => {
+      const soft = Math.pow(e.j / Math.max(1, n - 2), 1.6);
+      popSound(hz(cyc(e.j)), main + e.t, 0.1 * (1 - soft * 0.5), e.pan);
+      crunch(main + e.t, e.pan, 0.22 * (1 - soft * 0.6));
+    });
+  }
+  for (const e of cues.swallows) {
+    later(main + e.t, () => {
+      const f = hz(cyc(e.k) - 12);
+      const at = main + e.t;
+      blip(f, at, 0.35, 0.032, e.pan, f * 0.84);
+      tone({ f: f / 2, f2: f / 4, at, dur: 0.5, g: 0.03, a: 0.01, pan: e.pan, rev: 0.6 });
+    });
+  }
   sch.run();
 
   return {
     stop() {
+      stopped = true;
       sch.stop();
       const now = ctx.currentTime;
       busOut.gain.cancelScheduledValues(now);
       busOut.gain.setValueAtTime(busOut.gain.value, now);
       busOut.gain.linearRampToValueAtTime(0, now + 0.05);
+      src?.stop(now + 0.06);
     },
   };
 }
@@ -597,7 +664,7 @@ export function playSingularityScore(ctx: BaseAudioContext, dest: AudioNode, tl:
 /** The pop-out at `at`: a grand, bright C major bloom with a bell arpeggio (the one stark turn). */
 export function playSingularityBloom(ctx: BaseAudioContext, dest: AudioNode, at: number): ScoreHandle {
   const { bus, out: busOut } = makeBus(ctx, dest);
-  const sch = scheduler(ctx, bus);
+  const sch = liveScheduler(ctx, bus);
   sch.later(at, () => {
     thud(at, 120, 32, 0.9, 0.6);
     noise({ at, dur: 1.6, type: 'highpass', f: 3500, f2: 1200, g: 0.16, a: 0.004, rev: 0.95 });

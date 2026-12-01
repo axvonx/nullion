@@ -18,7 +18,7 @@ import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
 import { look } from '../looks';
 import type { LayerTheme } from '../ui/layer-stack';
-import type { ScoreTimeline } from '../audio/singularity-score';
+import type { ScoreBed, ScoreCues } from '../audio/singularity-score';
 import { DISK, HOLE, diskPoint, type OrbitPose } from './black-hole';
 import { snapColor } from './palettes';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from './v4/watermark';
@@ -158,6 +158,25 @@ const K = HOLE.tilt; // every orbit lies in the disk's tilted plane
 const RED = '#ff4030';
 const RED_STEPS = 5;
 const ICON = '\u0000';
+
+/** Seconds from the main pull's start for orbit progress u. */
+const sec = (u: number) => (u / U_END) * (ORBIT_MAIN_MS / 1000);
+
+/** The score's fixed timeline (the same every finale, so its bed is rendered once, ahead of time). */
+export function orbitScoreBed(): ScoreBed {
+  const P = ORBIT_PHASES;
+  const wakeSec = ORBIT_WAKE_MS / 1000;
+  return {
+    wakeSec,
+    hold: wakeSec + 1.5,
+    fade: 1.6,
+    pull: ORBIT_MAIN_MS / 1000,
+    landauer: sec(P.landauerPop),
+    lastPop: sec(P.lastPop),
+    cursorFall: sec(P.cursorFallFrom),
+    gulp: sec(P.gulpFrom),
+  };
+}
 
 export class OrbitPull {
   private rings: Ring[];
@@ -354,19 +373,11 @@ export class OrbitPull {
    * The score's cue times (src/audio/singularity-score.ts), in seconds from the main pull's start, read off this very
    * timeline so the music lands on what the screen does.
    */
-  scoreCues(): Omit<ScoreTimeline, 'wake' | 'main'> {
+  scoreCues(): ScoreCues {
     const n = this.rings.length;
-    const sec = (u: number) => (u / U_END) * (ORBIT_MAIN_MS / 1000);
     const count = INNER_RINGS + n - 1;
     const P = ORBIT_PHASES;
-    const wakeSec = ORBIT_WAKE_MS / 1000;
     return {
-      hold: wakeSec + 1.5,
-      fade: 1.6,
-      pull: ORBIT_MAIN_MS / 1000,
-      landauer: sec(P.landauerPop),
-      cursorFall: sec(P.cursorFallFrom),
-      gulp: sec(P.gulpFrom),
       joins: [
         { t: sec(P.cursorJoin), kind: 'cursor' as const, k: 0, pan: 0 },
         ...Array.from({ length: 10 }, (_, k) => ({ t: sec(entityJoinAt(k)), kind: 'entity' as const, k: k + 1, pan: Math.sin(k * 2.3) * 0.8 })),
