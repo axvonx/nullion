@@ -98,6 +98,24 @@ export const cardJoinAt = (k: number) => ORBIT_PHASES.cardsJoin + ORBIT_PHASES.c
 export const orbitU = (p: number) => clamp01(p) * U_END;
 
 /** Act 1 progress p (wake + main) → ms since Act 1 began, and the main timeline's u and seconds. */
+/** The disk's extra spin speed (rad/s at the inner edge) at ms: eases in from SPIN_FROM, then grows with the pull. */
+function spinSpeed(ms: number): number {
+  const W = ORBIT_WAKE_MS;
+  const u = orbitU(Math.max(0, ms - W) / ORBIT_MAIN_MS);
+  return smooth(W * SPIN_FROM, W * 1.05, ms) * (0.9 + 9 * u * u);
+}
+
+/** The extra spin's angle by ms: the integral of spinSpeed, so the disk speeds up smoothly and never lurches. */
+function spinUp(ms: number): number {
+  const from = ORBIT_WAKE_MS * SPIN_FROM;
+  if (ms <= from) return 0;
+  const steps = Math.ceil((ms - from) / 10);
+  const h = (ms - from) / steps;
+  let acc = 0;
+  for (let k = 0; k < steps; k++) acc += spinSpeed(from + (k + 0.5) * h);
+  return (acc * h) / 1000;
+}
+
 function clockOf(p: number): { ms: number; u: number; t: number } {
   const ms = clamp01(p) * ORBIT_PULL_MS;
   const main = Math.max(0, ms - ORBIT_WAKE_MS);
@@ -490,9 +508,7 @@ export class OrbitPull {
     const R = this.holeR();
     const Rs = HOLE.R;
     // The disk carries on at its idle spin through most of the wake, then spins up from near its end.
-    const spin = smooth(W * SPIN_FROM, W * 1.05, ms);
-    const spinT = Math.max(0, ms - W * SPIN_FROM) / 1000;
-    const phase = this.s.diskPhase0 + (ms / 1000) * HOLE.idleSpin + spin * spinT * (0.9 + 2.6 * u * u);
+    const phase = this.s.diskPhase0 + (ms / 1000) * HOLE.idleSpin + spinUp(ms);
     const hs = { x: (hole.x - scene.left) / px, y: (hole.y - scene.top) / px };
 
     const blit = (part: 'back' | 'core' | 'front') => {
@@ -556,6 +572,8 @@ export class OrbitPull {
       const y = Math.round(hy + r * Math.sin(a) * K);
       d.fillRect(x, y, 1, 1);
       if (lit > 0.3) {
+        // The streak behind each particle fades in (a hard switch doubled the disk in one frame).
+        d.globalAlpha *= smooth(0.3, 0.6, lit);
         const at = a - 0.05;
         d.fillRect(Math.round(hx + r * Math.cos(at)), Math.round(hy + r * Math.sin(at) * K), 1, 1);
       }

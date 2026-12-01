@@ -148,8 +148,9 @@ export const landauer: LayerArt = {
   background: (ctx, b, { T, entities }) => {
     const [y0, y1] = vis(b);
     fill(ctx, 0, y0, b.w, y1 - y0, '#000000');
-    // Rare cosmic-ray bit-flip streaks across the pure abyss
-    if (!b.reduced) {
+    // Rare cosmic-ray bit-flip streaks across the pure abyss (none once the hole wakes: they can't be pulled into orbit,
+    // so in the finale they read as stray artifacts).
+    if (!b.reduced && !holeActive()) {
       const slot = Math.floor(T * 0.6);
       if (hash(slot * 31) > 0.55) {
         const rx = hash(slot * 17) * b.w;
@@ -187,9 +188,9 @@ export const landauer: LayerArt = {
           rect(ctx, cx + Math.cos(a) * (8 + q * 32), bitY + Math.sin(a) * (8 + q * 32), 2, 2, '#ffffff');
         }
       }
-      // Rare dramatic diagonal cosmic-ray track slicing across the abyss
+      // Rare dramatic diagonal cosmic-ray track slicing across the abyss (not once the hole wakes, as above)
       const slot = Math.floor(t * 0.55);
-      if (t > 0 && hash(slot * 47 + 3) > 0.58) {
+      if (t > 0 && !holeActive() && hash(slot * 47 + 3) > 0.58) {
         const x0 = R(hash(slot * 13) * W * 0.55);
         const y0 = top + 12;
         line(ctx, x0, y0, x0 + 130, y0 + 130, '#aaaaaa');
@@ -197,6 +198,8 @@ export const landauer: LayerArt = {
       }
     },
     detail: ({ ctx, t, W, top, H }) => {
+      // Blinking flecks: still once the hole wakes (stray stars popping in mid-finale read as artifacts).
+      if (holeActive()) return;
       for (let k = 0; k < 10; k++) {
         if (Math.floor(t * 0.8 + k * 2.1) % 4 === 0) {
           rect(ctx, hash(k * 41 + 1) * W, top + hash(k * 43 + 2) * H, 2, 2, '#aaaaaa');
