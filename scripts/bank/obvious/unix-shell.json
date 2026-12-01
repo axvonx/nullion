@@ -214,9 +214,11 @@
   "tier": "npe"
  },
  {
-  "name": "powershell",
+  "name": "PowerShell",
   "aliases": [
-   "PowerShell on Linux"
+   "PowerShell on Linux",
+   "pwsh",
+   "PowerShell Core"
   ],
   "tier": "npe"
  },
@@ -241,21 +243,6 @@
   "aliases": [
    "Legacy Korn shell",
    "legacy ksh"
-  ],
-  "tier": "npe"
- },
- {
-  "name": "pwsh",
-  "aliases": [
-   "PowerShell Core"
-  ],
-  "tier": "npe"
- },
- {
-  "name": "tcl",
-  "aliases": [
-   "Tcl shell",
-   "tclsh"
   ],
   "tier": "npe"
  }

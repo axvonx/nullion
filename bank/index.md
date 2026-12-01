@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-224 categories: 1 draft, 202 approved, 21 retired.
+224 categories: 0 draft, 203 approved, 21 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -226,7 +226,7 @@
 | tls-extension | Name a TLS extension | os-systems | retired | 0 | 0 | 7 |
 | unix-command | Name a Unix command | os-systems | approved | 451 | 449 | 10 |
 | unix-daemon | Name a Unix daemon | os-systems | approved | 1171 | 1170 | 0 |
-| unix-shell | Name a Unix shell | os-systems | draft | 41 | 40 | 12 |
+| unix-shell | Name a Unix shell | os-systems | approved | 43 | 42 | 8 |
 | unix-signal | Name a Unix signal | os-systems | approved | 56 | 54 | 2 |
 | window-manager | Name a window manager | os-systems | approved | 80 | 78 | 1 |
 | windows-kernel-object-type | Name a Windows kernel object type | os-systems | retired | 0 | 0 | 7 |

@@ -1,7 +1,6 @@
 {
  "bash": "GNU Bash Unix shell",
  "sh": "Bourne shell sh Unix",
- "rc": "rc Plan 9 Unix shell",
  "dash": "Debian Almquist shell dash",
  "ash": "Almquist shell ash Unix",
  "ksh": "KornShell ksh Unix shell",
@@ -9,10 +8,13 @@
  "fish": "fish friendly interactive shell",
  "csh": "C shell csh Unix",
  "nushell": "Nushell nu shell",
+ "PowerShell": "Microsoft PowerShell command shell",
+ "lksh": "lksh Loadable Korn shell MirBSD",
  "elvish": "Elvish shell programming language",
  "tcsh": "tcsh TENEX C shell",
  "xonsh": "xonsh Python shell",
  "hotwire": "Hotwire shell Python object",
+ "rc": "rc Plan 9 Unix shell",
  "mksh": "MirBSD Korn shell mksh",
  "oksh": "OpenBSD Korn shell oksh",
  "yash": "yash yet another shell",
@@ -34,10 +36,10 @@
  "ysh": "Oils YSH shell",
  "hush": "hush Ash-based Bourne shell BusyBox",
  "es": "es es shell Haskell rc",
- "scsh": "scsh Scheme shell",
  "pdksh": "pdksh public domain Korn shell",
  "posh": "posh Policy-compliant Ordinary SHell Debian",
  "Oils": "Oils shell oilshell",
  "loksh": "loksh Linux OpenBSD Korn shell",
+ "scsh": "scsh Scheme shell",
  "schemesh": "schemesh Scheme shell"
 }

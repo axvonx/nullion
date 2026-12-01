@@ -1,5 +1,5 @@
 # Name a Unix shell
-id: unix-shell · domain: os-systems · status: draft
+id: unix-shell · domain: os-systems · status: approved
 > Any named command interpreter that runs scripts or interactive sessions on a Unix-like system, including historic and niche shells.
 
 ## Off-by-one
@@ -14,6 +14,8 @@ id: unix-shell · domain: os-systems · status: draft
 - fish | fish shell | Friendly Interactive Shell (auto)
 - csh | 44bsd-csh | C shell (auto)
 - nushell | Nu (auto)
+- PowerShell | PowerShell on Linux | pwsh | PowerShell Core (auto)
+- lksh | Legacy Korn shell | legacy ksh (auto)
 
 ## Memory leak
 - elvish | elvish shell (auto)
@@ -64,7 +66,3 @@ id: unix-shell · domain: os-systems · status: draft
 - Mashey shell (suggested: heisenbug)
 - Hilbish (suggested: heisenbug)
 - busybox ash | busybox sh (suggested: npe)
-- powershell | PowerShell on Linux (suggested: npe)
-- lksh | Legacy Korn shell | legacy ksh (suggested: npe)
-- pwsh | PowerShell Core (suggested: npe)
-- tcl | Tcl shell | tclsh (suggested: npe)
