@@ -804,6 +804,12 @@ export class SingularityFinale {
     return saved;
   }
 
+  /** Hide the console, or give it back its own opacity (it holds the prompt box until the card replaces it). */
+  private consoleShown(on: boolean) {
+    const saved = this.savedStyles.find((x) => x.el.classList.contains('console'));
+    if (saved) saved.el.style.opacity = on ? saved.opacity : '0';
+  }
+
   private restorePanels(keepHiddenExceptConsole = false) {
     for (const s of this.savedStyles) {
       s.el.style.transform = s.transform;
@@ -950,12 +956,15 @@ export class SingularityFinale {
     if (!this.explodePlayed) {
       this.explodePlayed = true;
       this.restorePanels(true);
+      // The console comes back only as the victory card: until then it would show the empty prompt box.
+      this.consoleShown(false);
       sound.singularityExplode();
     }
 
     if (!this.cardShown && elapsed >= showCardAt) {
       this.cardShown = true;
       this.opts?.onShowCard();
+      this.consoleShown(true);
     }
 
     const postMs = elapsed - (pullMs + blackoutMs);
