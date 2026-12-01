@@ -88,6 +88,8 @@ const BLACKOUT_MS = 1050;
 const EMERGE_MS = 1650;
 /** The victory card shows this long after the blackout ends. */
 const CARD_AFTER_BLACKOUT_MS = 880;
+/** Orbit look: how long the intact screen takes to scroll the hole to the centre before the pull. */
+const CENTRE_MS = 1600;
 
 const REDUCED_PULL_MS = 700;
 const REDUCED_BLACKOUT_MS = 350;
@@ -585,6 +587,8 @@ export class SingularityFinale {
   private warpGL: SingularityWarpGL | null = null;
   private lens: LensRun | null = null;
   private orbit: OrbitPull | null = null;
+  /** Orbit look: the scroll that centres the hole before Act 1 (scene px to slide the view by). */
+  private centring: { canvas: HTMLCanvasElement; from: number; shift: number } | null = null;
   /** The orbit look's HUD cards (the bar's groups, any open panel), in card order. */
   private orbitCards: SavedStyle[] = [];
   private bgScale = 1;
@@ -669,11 +673,13 @@ export class SingularityFinale {
 
     // Capture every visible UI panel in #app so Act 1 can spaghettify & pull them inward from the sides.
     this.capturePanels();
-    if (this.pullMs === ORBIT_PULL_MS && sceneCanvas) this.orbit = this.startOrbit(sceneCanvas);
+    // The orbit look first scrolls the whole intact screen until the hole is centred; the pull starts after (see tick).
+    const orbitLook = this.pullMs === ORBIT_PULL_MS && !!sceneCanvas;
+    if (orbitLook) this.centring = { canvas: sceneCanvas!, from: this.startedAt, shift: this.centringShift(sceneCanvas!) };
 
     // Hide the live canvas.scene while Act 1's smooth-distorted stack snapshot owns the screen.
     // (The orbit look keeps it: the hole opens over the live scene.)
-    if (!this.reduced && sceneCanvas && !this.orbit) {
+    if (!this.reduced && sceneCanvas && !orbitLook) {
       sceneCanvas.style.opacity = '0';
     }
 
@@ -682,7 +688,7 @@ export class SingularityFinale {
     this.buildColumns(opts.clips, rng);
     this.buildProps(rng);
 
-    sound.singularityPull((this.reduced ? REDUCED_PULL_MS : this.pullMs) / 1000);
+    if (!this.centring) sound.singularityPull((this.reduced ? REDUCED_PULL_MS : this.pullMs) / 1000);
 
     const loop = (now: number) => {
       if (!this.active) return;
@@ -699,6 +705,10 @@ export class SingularityFinale {
     this.raf = 0;
     window.removeEventListener('resize', this.onResizeBound);
     this.restorePanels();
+    if (this.centring) {
+      this.centring = null;
+      this.opts?.viewShift?.(0);
+    }
     this.bgCanvas?.remove();
     this.fgCanvas?.remove();
     this.bgCanvas = null;
@@ -907,6 +917,20 @@ export class SingularityFinale {
     bg.clearRect(0, 0, this.vw, this.vh);
     fg.clearRect(0, 0, this.vw, this.vh);
 
+    // Orbit look, before Act 1: the intact screen scrolls (world and cursor together) until the hole is centred.
+    if (this.centring) {
+      const c = this.centring;
+      const k = clamp((now - c.from) / CENTRE_MS, 0, 1);
+      const ease = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+      this.opts?.viewShift?.(Math.round(c.shift * ease));
+      if (k < 1) return;
+      this.centring = null;
+      this.orbit = this.startOrbit(c.canvas);
+      this.startedAt = now;
+      sound.singularityPull(this.pullMs / 1000);
+      return;
+    }
+
     if (elapsed < pullMs) {
       this.renderPull(bg, elapsed / pullMs);
       return;
@@ -970,6 +994,16 @@ export class SingularityFinale {
     return { geom, rect, gl: LensWarpGL.create(snap, stack, geom), snap };
   }
 
+  /** How far (scene px) to slide the view so the world's hole sits in the middle of the scene canvas. */
+  private centringShift(sceneCanvas: HTMLCanvasElement): number {
+    const hole = this.opts?.hole;
+    if (!hole) throw new Error('singularity: the orbit look needs the world hook `hole`');
+    const r = sceneCanvas.getBoundingClientRect();
+    const top = toCss(r.top);
+    const height = toCss(r.height);
+    return (top + height / 2 - hole().y) / (height / sceneCanvas.height);
+  }
+
   /** Orbit look: the real RHS stack unwinds into orbit around the point, over the live scene. */
   private startOrbit(sceneCanvas: HTMLCanvasElement): OrbitPull {
     if (!this.root) throw new Error('singularity: startOrbit before start');
@@ -991,8 +1025,7 @@ export class SingularityFinale {
       return saved;
     });
     const hole = this.opts?.hole;
-    const viewShift = this.opts?.viewShift;
-    if (!hole || !viewShift) throw new Error('singularity: the orbit look needs the world hooks (hole, viewShift)');
+    if (!hole) throw new Error('singularity: the orbit look needs the world hook `hole`');
     const pull = new OrbitPull({
       diskPhase0: worldArtTime() * HOLE.idleSpin,
       cards,
@@ -1001,7 +1034,6 @@ export class SingularityFinale {
       vh: this.vh,
       scene,
       hole,
-      viewShift,
       stack: shown,
       toCss,
       onPop: (id) => sound.stackCrunch(id),

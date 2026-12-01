@@ -106,8 +106,6 @@ export interface OrbitSetup {
   scene: { left: number; top: number; width: number; height: number; sw: number; sh: number };
   /** Where the world drew the hole this frame, in CSS px (read every frame: the finale and the world stay one hole). */
   hole: () => { x: number; y: number };
-  /** Slide the view down by this many scene px (the finale centres the hole on screen as it wakes). */
-  viewShift: (px: number) => void;
   /** The idle disk's phase when the finale starts (world art time × idle spin), so the disk carries on unbroken. */
   diskPhase0: number;
   /** Null when the stack is off or hidden: the rings then fade in where they form. */
@@ -164,9 +162,8 @@ export class OrbitPull {
   private p = 0;
   private bodies = new Map<object, Body>();
   private idleInk: (hex: string) => string;
-  /** The hole this frame (CSS px), and where it was when the finale began. */
+  /** The hole this frame (CSS px). */
   private hole: { x: number; y: number };
-  private startHoleY: number;
 
   constructor(private s: OrbitSetup) {
     const fromStack = s.stack?.blocks ?? [];
@@ -209,9 +206,8 @@ export class OrbitPull {
     this.px = s.scene.width / s.scene.sw;
     this.ringCount = 1 + INNER_RINGS + this.rings.length - 1;
     this.r0 = HOLE.R * 1.45 * this.px;
-    // Orbits are fitted to where the hole ends up: the middle of the screen.
+    // Orbits are fitted to the hole in the middle of the screen (the finale centres it before it starts).
     this.hole = s.hole();
-    this.startHoleY = this.hole.y;
     const rMax = Math.min(0.62 * s.vw, (s.scene.height / 2 - 6) / K);
     this.gap = Math.max(4, (rMax - this.r0) / Math.max(1, this.ringCount - 1));
   }
@@ -423,9 +419,7 @@ export class OrbitPull {
     const u = orbitU(p);
     const t = this.t();
     const { vw, vh, scene } = this.s;
-    // Centre the hole as it wakes (the world and the cursor slide together), then follow where the world drew it.
-    const centreBy = (scene.top + scene.height / 2 - this.startHoleY) * smooth(0, ORBIT_PHASES.activated * 1.4, u);
-    this.s.viewShift(Math.round(centreBy / this.px));
+    // Follow where the world drew the hole this frame (it draws first), so the two are one object.
     this.hole = this.s.hole();
     const { hole } = this;
     const n = this.rings.length;
