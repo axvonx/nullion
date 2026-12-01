@@ -5,6 +5,9 @@ import type { TierId } from '../core/tiers';
 import { CASCADE, TEASE_AT, WOMM } from '../render/reaction-fx';
 import type { TitleGlitchKind } from '../ui/title-logo';
 
+/** The sample rate the finale score's bed renders at (see prepareSingularityScore). */
+const SCORE_BED_RATE = 22050;
+
 /**
  * Rich, layered procedural Web Audio API sound engine for Nullion.
  *
@@ -1572,7 +1575,9 @@ export class SoundEngine {
     if (!this.enabled || typeof OfflineAudioContext === 'undefined') return null;
     const key = JSON.stringify(bed);
     if (this.scoreBed?.key !== key) {
-      const buffer = renderScoreBed(bed, this.ctx?.sampleRate ?? 48000);
+      // 22.05 kHz: the score's lo-fi stage already cuts above 12.5 kHz, and it renders ~7x faster than at 44.1/48 kHz
+      // (about 0.7 s against 5-8 s on a laptop); playback resamples.
+      const buffer = renderScoreBed(bed, SCORE_BED_RATE);
       buffer.catch((err: unknown) => {
         // A failed render is a bug: surface it rather than play a silent finale.
         console.error('singularity score: the bed failed to render', err);

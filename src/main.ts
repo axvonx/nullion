@@ -278,8 +278,9 @@ async function boot() {
       if (triggeringSingularity) return;
       triggeringSingularity = true;
       try {
-        // The demo skips the run that would have rendered the score's bed in the background: wait for it first.
-        await prepareSingularityScore();
+        // The demo skips the run that would have rendered the score's bed in the background: start it now (it renders
+        // in about a second, during the dive; if it is still going when the hole wakes, it joins late, in time).
+        prepareSingularityScore();
         endlessDebugMode = 'endless';
         teleport = false;
         await startDay(true);
