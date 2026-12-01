@@ -50,3 +50,23 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   re-source memory call that proposes sources, the plan, choose_pins, inbox-triage already), token-heavy ones stay on
   Haiku (the filter passes, aliases, search queries). Make the model a per-stage table, then A/B a handful of categories
   per change (recall, precision, sources verified, tokens) before switching anything: baseline before blame. First data point (2026-11-30): re-planning five thin drafts on Sonnet (`NULLION_PLAN_MODEL`) picked the same unhelpful Wikipedia categories as Haiku, because the plan prompt only offers what a word search of the local index finds; for the plan stage, better candidate sources (curated lists, category intersections) matter more than the model. Second (same day): the recall stage's memory call on Sonnet (`NULLION_MEMORY_MODEL`) listed enough well-formed answers for the LGBTQ+ and Hispanic/Latino pioneer drafts where Haiku failed twice each; knowledge-heavy, token-light calls are where Sonnet pays.
+- **Odd prompts: question classes beyond rarity (WIP, unsettled, pinned 2026-11-30; long pole, not next up).**
+  Rarity scoring breaks on one-answer questions ("What year was Turing born?"): right/wrong gives 0 or N frames and
+  breaks the depth curve, so each new class needs a dial that yields a tier. Agreed so far: these appear **every other
+  day as one of the 7 slots** (never an 8th prompt; 7 is kept), inline in the daily rather than krillion-style themed
+  packs (which players rarely find), and **no popularity scoring** for them for now. The owner's starting point is a
+  **closeness dial**: years by the size of the miss (shown on a **timeline** in the UI); identification questions
+  (algorithm, data structure) by "logic distance" using the bank, so k-means for heapsort scores far below quicksort.
+  Proposed, not agreed: (1) distance from a per-category **attribute table** (sorts: comparison-based, in-place, stable,
+  worst-case O, family), drafted by the pipeline and owner-vetted, not embedding distance, so the feedback explains
+  itself ("in-place ✓, stable ✗"); the bank gives valid guesses, aliases and matching but no distances today.
+  (2) A **7-guess ladder**: closeness is per-guess feedback and the tier comes from the guess number (guess 1 = Bit
+  Flip … guess 7 = Off-by-one, miss = 0); one UI shell with feedback per kind: timeline pins for years, ✓/✗ attribute
+  grid for concept ID, a growing clue strip for sound/snippet/screenshot (beep codes, modem handshake, language from
+  a snippet). The alternative is single-shot closeness (miss size sets the tier), which is faster but needs a per-question
+  tier for exact answers. Open: ladder or single shot; the 30 s clock on a multi-guess prompt; whether odd prompts
+  appear in Endless; what Bit Flip means per kind (its "one hand-picked answer" invariant doesn't apply); which
+  categories have clean attributes first (sorts, data structures); and re-running the player-profile sim on
+  alternating days before any layer thresholds are trusted. Precedents: Bandle/Heardle (clue ladder), Chronophoto,
+  WhenTaken, Musiqal (year closeness), Pokedle/Loldle (attribute feedback), Globle (distance), Contexto/Semantle
+  (embedding distance, rejected as opaque).

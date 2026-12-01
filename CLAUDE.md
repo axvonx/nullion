@@ -72,7 +72,7 @@ The owner's open review queue (content approvals, naming, writing, feel checks) 
 - `docs/devices.md`: phones (visual viewport, keyboard) and big screens (pixel and UI scale).
 - `docs/writing.md`: the game's words in `writing/<surface>.md` and how code reads them.
 - `docs/events.md`: event days (draft spec): sky banners, event entities and screen effects keyed by `bank/themes.md`'s `event` column via `eventsOn` in `src/data/schedule.ts`; Cyber Monday is the pilot.
-- `docs/decisions.md`: deferred decisions (don't lose these): world cull, hosting, other players' answers, achievements and True Endless, hearts and revives, Field Manual as a book, Settings, past runs.
+- `docs/decisions.md`: deferred decisions (don't lose these): world cull, hosting, other players' answers, achievements and True Endless, hearts and revives, Field Manual as a book, Settings, past runs, odd prompts (WIP).
 
 ## Rules that bite without reading the docs
 
