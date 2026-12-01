@@ -7,6 +7,8 @@ are in CLAUDE.md's Version section. Stages are decided together when the time co
 
 ## Unreleased
 
+## 0.5.0-alpha — 2026-12-01
+
 - **New Endless finale:** at Ring −3's Landauer limit the idle black hole wakes, the cursor, the layer's entities, the HUD cards and the whole RHS stack swirl into orbit and are swallowed one frame at a time, then everything bursts back out on a C major bloom; with its own score (a cascade of descending runs into a choir).
 
 ## 0.4.0-alpha — 2026-11-30
