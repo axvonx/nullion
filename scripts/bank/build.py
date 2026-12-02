@@ -304,8 +304,18 @@ def harvest(cid: str, log: pathlib.Path | None = None) -> None:
                 raise
 
 
+def start_batch(kind: str, ids: list[str]) -> None:
+    """scripts/bank/runs/batch.json: the batch the status line counts finished builds for ("✓ 11/21"). Written at the
+    start of every batch, so a new batch resets the counter (owner, 2026-12-02); single reruns leave it alone."""
+    from datetime import datetime
+    (REPO / "scripts" / "bank" / "runs").mkdir(parents=True, exist_ok=True)
+    (REPO / "scripts" / "bank" / "runs" / "batch.json").write_text(json.dumps(
+        {"kind": kind, "started": datetime.now().isoformat(timespec="seconds"), "ids": ids}, indent=1) + "\n")
+
+
 def do_new(prompt: str, domain: str, cid: str | None) -> None:
     cid = cid or slug(prompt)
+    start_batch("new", [cid])
     path = REPO / "bank" / domain / f"{cid}.md"
     scope = REPO / "scripts" / "bank" / "scopes" / f"{cid}.md"
     if any((REPO / "bank").glob(f"*/{cid}.md")) and not path.exists():
@@ -354,6 +364,7 @@ def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
         if skipped:
             print(f"skipped by triage verdict: {', '.join(skipped)}")
     ids = ids[:limit] if limit else ids
+    start_batch("drafts", ids)
     print(f"drafts: {len(ids)} categories, {jobs} at a time; per-category logs in scripts/bank/runs/<id>/build.log", flush=True)
     results: dict[str, str] = {}
     lock = threading.Lock()
@@ -451,6 +462,7 @@ def resource_one(cid: str, log: pathlib.Path) -> str:
 def do_resource(ids: list[str], jobs: int, limit: int | None) -> None:
     ids = ids or resource_pending()
     ids = ids[:limit] if limit else ids
+    start_batch("resource", ids)
     print(f"resource: {len(ids)} categories, {jobs} at a time; logs in scripts/bank/runs/<id>/resource.log", flush=True)
     results: dict[str, str] = {}
     lock = threading.Lock()

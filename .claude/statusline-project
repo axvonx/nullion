@@ -7,7 +7,8 @@ whose pipeline is running, paused (a running stage whose process died: no change
 failed, plus any category with a running stage. Approved categories' old failed stages (from runs that later
 succeeded) and stages a re-source or Inbox step reset are not in progress. A failure stays until it is fixed.
 
-Line 1  what is moving: the running count, then running builds (spinner, the short name as a progress bar: bold
+Line 1  what is moving: the current batch's finished counter (✓ done/total, scripts/bank/runs/batch.json; reset by
+        each new batch, gone an hour after the batch is all finished), the running count, then running builds (spinner, the short name as a progress bar: bold
         green underlined letters fill it from the left by expected time, the stage in 4 letters, time since the
         build started: this run of stages, not a resumed run's old ones), then
         builds finished in the last hour (✓), "+N" for the rest, then how long since anything changed.
@@ -223,12 +224,30 @@ def fill(head, xs, tail=""):
     return out + (" " + tail if tail else "")
 
 
+# The current batch's finished counter ("✓ 11/21"): scripts/bank/runs/batch.json, written by build.py at the start of
+# every batch, so a new batch resets it. A build counts when its report stage finished after the batch began. Once the
+# whole batch is finished the counter flushes itself an hour later (owner, 2026-12-02).
+batch_tag = ""
+try:
+    batch = json.loads(pathlib.Path("scripts/bank/runs/batch.json").read_text())
+    b0 = datetime.fromisoformat(batch["started"]).timestamp()
+    by_id = {cid: st for cid, _, st in states}
+    fins = [f for cid in batch["ids"]
+            if (f := finished((by_id.get(cid, {}).get("stages", {}).get("report")) or {})) and f >= b0
+            and not any(v.get("status") in ("failed", "running") for v in by_id[cid].get("stages", {}).values())]
+    n_done, n_all = len(fins), len(batch["ids"])
+    if n_done < n_all or now - max(fins, default=now) < SHOWN:
+        batch_tag = c("32", f"{I_OK} {n_done}/{n_all}")
+except (FileNotFoundError, KeyError, ValueError, TypeError):
+    pass  # no batch recorded yet (or an older file): no counter
+
 by = lambda k: sorted((x for x in cats if x["kind"] == k), key=lambda x: x["age"])  # noqa: E731
 running, built, failed, paused = by("running"), by("built"), by("failed"), by("paused")
 # Line 2: what is moving (running, then built in the last hour) and how long since anything changed.
-if running or built:
-    head = c("1;33", f"{I_RUN} {len(running)}") if running else ""
-    print(fill(head, running + built, grey(f"{I_AGE} {ago(min(x['age'] for x in running + built))}")))
+if running or built or batch_tag:
+    head = " ".join(x for x in (batch_tag, c("1;33", f"{I_RUN} {len(running)}") if running else "") if x)
+    tail = grey(f"{I_AGE} {ago(min(x['age'] for x in running + built))}") if running or built else ""
+    print(fill(head, running + built, tail))
 # Line 3: what needs you (failed, then paused), counts first; absent when nothing does.
 if failed or paused:
     counts = " ".join(([c("31", f"{I_FAIL} {len(failed)}")] if failed else []) + ([grey(f"{I_PAUSE} {len(paused)}")] if paused else []))
