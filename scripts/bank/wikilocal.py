@@ -81,6 +81,14 @@ def resolve(title: str) -> str | None:
     return t.replace("_", " ")
 
 
+def page_categories(title: str) -> list[str]:
+    """The categories an article is in (titles with spaces, no "Category:"), hidden/maintenance ones included."""
+    t = title.strip().replace(" ", "_")
+    return [c.replace("_", " ") for (c,) in db().execute(
+        "SELECT lt.title FROM page p JOIN cl ON cl.page = p.id AND cl.type = 'page' JOIN lt ON lt.id = cl.cat "
+        "WHERE p.ns = 0 AND p.title = ?", (t[:1].upper() + t[1:],))]
+
+
 def is_disambiguation(title: str) -> bool:
     """In "All disambiguation pages" (every disambiguation page carries it, through its template)."""
     t = title.strip().replace(" ", "_")

@@ -41,6 +41,7 @@ Stages (see STAGES below for the code):
   report     bank/reports/<id>.md gets a "Pipeline report" section: gates, tier counts, pick shortlists
 """
 import argparse
+import collections
 import concurrent.futures
 import contextlib
 import fcntl
@@ -526,6 +527,65 @@ def wiki_suggestions(cid: str, prompt: str) -> str:
     return "\n".join(lines)
 
 
+# The title search above misses whenever a prompt's words are not a category's words ("music-making program" found
+# Chair-making and Fire making, 2026-12-02; round 3's first plans each got one usable category and failed recall).
+# The scope spec already lists real examples per sub-kind: the categories their articles sit in are real sources.
+# Buckets every product falls into: they hold examples by accident, not by kind.
+EXAMPLE_BUCKETS = re.compile(r"^(Software using |Cross-platform|Free software programmed in|Products (introduced|and services)|"
+                             r"\d{4}s? (software|introductions|establishments)|Internet properties|American |British |"
+                             r"Japanese |Multilingual|Companies|Discontinued)", re.I)
+EXAMPLE_SUFFIXES = (""," (software)", " (programming language)", " (video game)", " (company)", " (computing)")
+
+
+def scope_examples(text: str) -> dict[str, list[str]]:
+    """Sub-kind -> its example names, from the scope spec's `- <sub-kind>: A, B, C` lines (parentheticals dropped)."""
+    m = re.search(r"^## Sub-kinds\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    out = {}
+    for line in (m.group(1).splitlines() if m else []):
+        if line.startswith("- ") and ":" in line:
+            kind, _, ex = line[2:].partition(":")
+            names = [re.sub(r"\s*\(.*?\)", "", x).strip(" .") for x in re.split(r",|;", ex)]
+            out[kind.strip()] = [n for n in names if 1 < len(n) < 60]
+    return out
+
+
+def example_categories(names: list[str], min_hits: int = 2) -> list[tuple[str, int, int]]:
+    """Wikipedia categories holding at least `min_hits` of these example names' articles, most hits first:
+    (category title, hits, article count). Disambiguation pages and maintenance categories are skipped."""
+    hits: collections.Counter = collections.Counter()
+    for n in names:
+        cats: set[str] = set()
+        for suf in EXAMPLE_SUFFIXES:
+            t = wikilocal.resolve(n + suf)
+            if t and not wikilocal.is_disambiguation(t):
+                cats |= set(wikilocal.page_categories(t))
+        hits.update(cats)
+    out = []
+    for c, k in hits.most_common():
+        if k < min_hits:
+            break
+        title = "Category:" + c
+        if WIKI_MAINTENANCE.search(title) or re.search(r"\b(births|deaths|alumni|people|companies|stubs|Commons|Wikidata|"
+                                                       r"articles|pages|CS1|Webarchive|All |Use \w+ dates)\b", c) \
+                or EXAMPLE_BUCKETS.search(c):
+            continue
+        n_art = wikilocal.article_count(c)
+        if 8 <= n_art <= MAX_WIKI_ARTICLES:
+            out.append((title, k, n_art))
+    return out
+
+
+def example_suggestions(cid: str) -> str:
+    """For the plan prompt: per sub-kind, the real categories that hold its scope-spec examples."""
+    ex = scope_examples(scope_text(cid) or "")
+    lines = []
+    for kind, names in ex.items():
+        cats = example_categories(names)
+        lines.append(f"- {kind}: " + ("; ".join(f"{t} ({k} of its {len(names)} examples; {n} articles)" for t, k, n in cats[:6])
+                                      or "none hold 2+ of its examples"))
+    return "\n".join(lines)
+
+
 def repology_suggestions(cid: str, prompt: str) -> str:
     """Local Repology package categories whose name shares a word with the prompt's subject or a scope sub-kind, with
     project counts (local, instant): software kinds are listed by distros, so no repository path has to be guessed."""
@@ -602,6 +662,9 @@ list leaves the rest of the category out), so use as many sources as the scope's
 every sub-kind of the scope spec mapped to the sources that name its members. Wikipedia categories ("wiki") are good for
 kinds no single repo lists, but use ONLY titles from this verified list (searched just now; any other title fails):
 {wiki_suggestions(run.cid, b['prompt'])}
+Categories that actually hold the scope spec's own example answers (the strongest evidence a category lists this kind;
+also verified, also usable):
+{example_suggestions(run.cid)}
 When the prompt names a closed set (award winners, a company's products, a decade's machines), the category that lists
 exactly that set ("Category:Turing Award laureates") is the source; broad topic categories around it are not.
 Category membership is noisy (people, companies, concepts): the filter passes remove those, so a broad category is fine,

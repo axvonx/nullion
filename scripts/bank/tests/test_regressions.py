@@ -842,6 +842,22 @@ class DraftLinks(unittest.TestCase):
                     DL.rebuild()
 
 
+class ExampleCategories(unittest.TestCase):
+    """2026-12-02: the plan prompt's title search found Chair-making and Fire making for "music-making program", so
+    round 3's first plans each had one usable Wikipedia category and failed head recall. The scope spec's own example
+    names now point at the categories that really hold them."""
+
+    def test_scope_examples_and_bucket_filter(self):
+        P = load("pipeline", "scripts/bank/pipeline.py")
+        spec = "## Sub-kinds\n- Notation software: MuseScore, Finale (MakeMusic), Sibelius\n- Trackers: ProTracker; Renoise\n\n## In\n"
+        self.assertEqual(P.scope_examples(spec), {"Notation software": ["MuseScore", "Finale", "Sibelius"],
+                                                  "Trackers": ["ProTracker", "Renoise"]})
+        for bucket in ["Software using the GNU General Public License", "Cross-platform software", "2016 software",
+                       "Products introduced in 1995", "American inventions"]:
+            self.assertTrue(P.EXAMPLE_BUCKETS.search(bucket), bucket)
+        self.assertFalse(P.EXAMPLE_BUCKETS.search("Scorewriters"))
+
+
 if __name__ == "__main__":
     unittest.main()
 
