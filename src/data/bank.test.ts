@@ -96,7 +96,9 @@ describe('answer phrasings never land on the wrong answer (src/core/match.ts)', 
     expect(wrong.slice(0, 20), `${wrong.length} phrasings land on another answer`).toEqual([]);
     // And the point of it: almost all of them land.
     expect(landed / tried).toBeGreaterThan(0.95);
-  });
+    // Every approved answer, matched once per phrasing: ~1.4s locally, 4-9s on a GitHub runner (it timed out at the
+    // 5s default on a slow runner, 2026-12-02). The budget grows with the bank; the checks above stay exact.
+  }, 30_000);
 });
 
 describe('bank file grammar', () => {
