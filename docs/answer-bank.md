@@ -50,6 +50,11 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 ## Build, scoring and sources (2026-11-28)
 
 - **One entry point: `npm run bank:build -- all|fetch|derive|score|check|new|drafts|status`** (`scripts/bank/build.py`). `fetch` pulls corpora and references into `~/nullion-corpora` and backs up to the Development SSD (restic); `derive` runs the source-first builders (`scripts/sources/<id>.py`) and the membership merge; `score` runs `scripts/bank/score.py`; `check` is the bank index plus the test suite; `new "<prompt>" --domain <d>` drafts a scope spec and runs a fresh category end to end; `drafts [--jobs J] [--limit N] [<id>...]` builds every empty or stopped draft in `design/triage/ranked.md` order (cut and merge verdicts skipped). `status` prints one row per category.
+- **Mine before brainstorming (2026-12-02, `scripts/bank/discover.py`):** candidate categories come from structured
+  data, not from free association: Wikipedia categories under each ACM CCS concept, scored on size, head, named
+  share and novelty against the live bank, with a per-area shortlist so breadth is built in. Agents judge and write
+  up the shortlist. Phases in `docs/review-sheets.md`. Data: `fetch-corpora.py ccs`, the local Wikipedia category
+  index, the clickstream totals.
 - **Deduplicate before proposing (2026-12-02, `scripts/bank/overlap.py`).** `samename.py` only compares answers inside
   one category; nothing compared a new category with the other 200. A round of 105 proposals reached the owner
   unchecked: named-vulnerability had 29/49 answers already scoring in software-failure and the attack banks,

@@ -24,14 +24,22 @@ decisions are applied). This format is a work in progress; change it when a roun
 
 ## Category proposals: the phases
 
-1. **Brief.** The drafting agents get the live prompts and `> Accepts` lines, the owner's past rejections (the sheet's
-   "Rejected before" footer) and the ranking weights below.
-2. **Draft**, fanned out per domain if useful.
-3. **Deduplicate (required, before the owner sees anything):** merge the candidates proposed more than once, then run
+1. **Mine (2026-12-02).** `python3 -I scripts/bank/discover.py` (about 30 s, local data only) scores Wikipedia
+   categories reached from every ACM CCS 2012 concept and a few culture/people/theory roots. It measures size, head (the
+   5th member's monthly clicks), how many members look like names, and how many the live bank already accepts. It writes
+   `design/discover/<date>.md`: a breadth grid (published categories per CCS area) and a shortlist with the best 15 per
+   area. Why: agents asked to "think of 20" converge on the same salient ideas (round 2: HTTP header, message broker
+   and IaC three times each), lean to systems, and re-propose what the bank has.
+2. **Brief.** The judging agents get a slice of the shortlist (by area), the live prompts and `> Accepts` lines, the
+   owner's past rejections (the sheet's "Rejected before" footer) and the ranking weights below.
+3. **Judge and draft**, fanned out per slice. The agents judge the mined candidates (named kind? playable head?), turn
+   them into prompts and write the items; they add an unmined idea only when the mined members point at it, marked
+   "(not mined)".
+4. **Deduplicate (required, before the owner sees anything):** merge the candidates proposed more than once, then run
    `python3 -I scripts/bank/overlap.py sheet <sheet>` (`docs/answer-bank.md`, "Deduplicate before proposing"). It exits 1 on
    a ticked near-duplicate. Record what it finds in each item's `risks` (`overlap: 9/44 in lossless-compression-algorithm
    (FLAC, ALAC…)`), and name twins of an existing category (same shape, different answers) there too.
-4. **Rank and tick**, then hand the sheet over.
+5. **Rank and tick**, then hand the sheet over.
 
 ## Category proposal item
 
@@ -44,6 +52,7 @@ decisions are applied). This format is a work in progress; change it when a roun
   - why: <what makes it fun>
   - risks: <scope fuzz, overlap, thin head>
   - calendar: <pin or boost, or —>
+  - mined: <Wikipedia category> · <members> members · head <n> · covered <pct>
 ```
 
 **entry** is how easy the head is for a general player (1 anyone … 5 deep internals). The examples are drafts from

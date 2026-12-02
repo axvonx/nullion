@@ -507,7 +507,12 @@ def fetch_wikipedia() -> None:
         list(ex.map(lambda t: download(base.format(t), d / f"enwiki-latest-{t}.sql.gz"), WIKI_TABLES))
 
 
-SOURCES = {"wikipedia": fetch_wikipedia, "debian": fetch_debian, "homebrew": fetch_homebrew, "stackexchange": fetch_stackexchange,
+def fetch_ccs() -> None:
+    """ACM Computing Classification System 2012 (SKOS): the breadth grid scripts/bank/discover.py maps categories to."""
+    download("https://dl.acm.org/pb-assets/dl_ccs/acm_ccs2012-1626988337597.xml", CORPORA / "ccs" / "ccs2012.xml")
+
+
+SOURCES = {"ccs": fetch_ccs, "wikipedia": fetch_wikipedia, "debian": fetch_debian, "homebrew": fetch_homebrew, "stackexchange": fetch_stackexchange,
            "repology": fetch_repology, "wikidata": fetch_wikidata, "kernel-src": fetch_kernel_src,
            "freebsd-daemons": fetch_freebsd_daemons, "macos": fetch_macos, "google-fonts": fetch_google_fonts}
 

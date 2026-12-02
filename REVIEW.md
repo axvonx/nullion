@@ -8,9 +8,9 @@ re-running the pipeline).
 
 Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read from the top, stop anywhere.
 
-1. **`REVIEW-categories.md`: new categories, round 2 (2026-12-02).** 105 drafted, 50 ticked as recommended, each with
-   examples, picks, source, reasons and risks. It also proposes new domains (security-crypto and history now) and a
-   calendar fix (backup-tool replaces the retired erasure-code on World Backup Day). Tick, then tell Claude to build.
+1. **`REVIEW-categories.md`: new categories, round 3, mined (2026-12-02).** 36 candidates mined from the ACM CCS and
+   Wikipedia (`scripts/bank/discover.py`) and judged by agents, 20 ticked, with a breadth grid. Round 2's 105 (50 ticked)
+   are archived at `design/discover/round-2-sheet-2026-12-02.md`. Tick, then tell Claude which round(s) to build.
 2. `REVIEW-picks.md`: Works on my machine round 2 for every category (2026-11-30). Still links to `/tmp`; skip it if
    it's already applied.
 3. `REVIEW-merges.md`: duplicate-answer merges in approved categories (small). Still links to `/tmp`.

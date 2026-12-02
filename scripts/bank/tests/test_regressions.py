@@ -770,6 +770,45 @@ class CrossCategoryOverlap(unittest.TestCase):
             self.assertEqual(self.OV.check_sheet(p), 0)  # unticked: reported, not blocking
 
 
+class Discover(unittest.TestCase):
+    """2026-12-02: six free-associating agents converged on the same few ideas (HTTP header, message broker and IaC
+    three times each), leaned to systems, and proposed duplicates. discover.py mines candidates first; these pin the
+    named-kind test, the per-area shortlist (breadth by construction) and the CCS parse."""
+
+    def setUp(self):
+        self.D = load("discover", "scripts/bank/discover.py")
+
+    def test_named_vs_concept(self):
+        words = {"graph", "coloring", "binary", "search", "clique", "problem", "busy", "beaver", "halting", "game", "of", "life"}
+        named = ["Petersen graph", "Rule 110", "Dijkstra's algorithm", "Quicksort", "Game of Life", "Wireworld"]
+        concepts = ["Graph coloring", "Binary search", "Clique problem", "Halting problem"]
+        self.assertEqual([self.D.looks_named(t, words) for t in named], [True] * len(named))
+        self.assertEqual([self.D.looks_named(t, words) for t in concepts], [False] * len(concepts))
+
+    def test_shortlist_caps_each_area_and_drops_same_members(self):
+        def cand(name, area, top, head=5000):
+            return {"category": name, "members": 100, "head": head, "named": 0.9, "covered": 0.0,
+                    "covered_by": [], "top": top, "ccs": [f"{area} › x"]}
+        many = [cand(f"A{i}", "Theory", [f"t{i}-{j}" for j in range(6)], head=5000 + i) for i in range(self.D.PER_AREA + 5)]
+        twin = cand("A-twin", "Theory", many[-1]["top"], head=99999)  # same members as the best A: one survives
+        other = cand("B", "Hardware", ["b1", "b2", "b3"], head=600)
+        out = self.D.shortlist(many + [twin, other])
+        self.assertEqual(sum(s["area"] == "Theory" for s in out), self.D.PER_AREA)
+        self.assertIn("B", [s["category"] for s in out])  # a weak area still gets its own slots
+        self.assertEqual(len({frozenset(s["top"]) for s in out}), len(out))
+
+    def test_ccs_paths(self):
+        xml = """<?xml version="1.0"?><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:skos="http://www.w3.org/2004/02/skos/core#">""" + "".join(
+            f'<skos:Concept rdf:about="{i}"><skos:prefLabel lang="en">L{i}</skos:prefLabel>'
+            + (f'<skos:broader rdf:resource="{i - 1}"/>' if i % 3 else "") + "</skos:Concept>" for i in range(1200)) + "</rdf:RDF>"
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / "ccs.xml"
+            p.write_text(xml)
+            nodes = self.D.ccs_nodes(p)
+        self.assertEqual(nodes["5"]["path"], ["L3", "L4", "L5"])
+
+
 if __name__ == "__main__":
     unittest.main()
 
