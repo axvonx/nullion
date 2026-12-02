@@ -890,6 +890,17 @@ class Restart(unittest.TestCase):
             BE.check(before, after, p, owner=True)  # not released: a confirmed line is never deleted
 
 
+class SourceNamesAwesome(unittest.TestCase):
+    """2026-12-02: map-software's plan used src/awesome-geospatial, which was missing from TREES, and the search
+    stage crashed. Every awesome-list clone is the same kind of source."""
+
+    def test_any_awesome_tree(self):
+        SN = load("source_names", "scripts/bank/source-names.py")
+        self.assertEqual(SN.sources_of_heading("src/awesome-geospatial/README.md (registry lines)"), [SN.GITHUB_AWESOME])
+        with self.assertRaises(SN.SourceError):
+            SN.sources_of_heading("src/not-a-known-tree/README.md (registry lines)")
+
+
 if __name__ == "__main__":
     unittest.main()
 

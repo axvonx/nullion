@@ -325,6 +325,8 @@ def sources_of_heading(h: str) -> list[tuple[str, str]]:
         tree = "kernel" if parts[0] == "kernel" else (parts[1] if parts[0] == "src" and len(parts) > 1 else None)
         if tree in TREES:
             return [TREES[tree]]
+        if tree and tree.startswith("awesome-"):  # every awesome-list clone is the same kind of source (map-software's
+            return [GITHUB_AWESOME]               # awesome-geospatial crashed this stage, 2026-12-02)
         raise SourceError(f"unknown source tree {path!r} (heading {h!r}): add it to TREES in source-names.py")
     raise SourceError(f"unknown source heading {h!r}: add it to a table in source-names.py")
 
