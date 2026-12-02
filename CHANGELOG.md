@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.5.1-alpha — 2026-12-02
+
 - The answer bank has its own version (the date of its last change), shown next to the game's in Settings and on
   the end card, and stamped into missed-answer reports.
 - How to play's tier guide: each tier's name has a one-line description as its tooltip.
