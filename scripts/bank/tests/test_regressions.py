@@ -858,6 +858,38 @@ class ExampleCategories(unittest.TestCase):
         self.assertFalse(P.EXAMPLE_BUCKETS.search("Scorewriters"))
 
 
+class Restart(unittest.TestCase):
+    """2026-12-02: --from harvest --force on a built draft re-filtered into the Inbox and recall reused the old probe,
+    so three reruns reported the same failure. --restart empties a draft; it must refuse to delete a confirmed line."""
+
+    def test_refuses_confirmed_lines(self):
+        P = load("pipeline", "scripts/bank/pipeline.py")
+        with tempfile.TemporaryDirectory() as d:
+            bank = pathlib.Path(d) / "x.md"
+            bank.write_text("# Name an x\nid: x · domain: os-systems · status: draft\n> X.\n\n## Off-by-one\n- Mine\n"
+                            "- Auto one (auto)\n\n## Bit Flip\n- Pinned\n\n## Inbox\n")
+            with mock.patch.object(P, "bank_path", lambda cid: bank), mock.patch.object(P, "RUNS", pathlib.Path(d) / "runs"), \
+                    mock.patch.object(P, "MINED", pathlib.Path(d) / "mined"):
+                run = P.Run("x")
+                run.state["pins"] = {"bitflip": "Pinned", "womm": []}
+                run.save()
+                with self.assertRaises(P.PipelineError) as e:
+                    P.restart("x")
+                self.assertIn("Mine", str(e.exception))
+                self.assertIn("- Mine", bank.read_text())  # nothing written
+
+    def test_bankedit_releases_only_named_picks_with_owner(self):
+        BE = load("bankedit", "scripts/bank/bankedit.py")
+        before = "# Name an x\nid: x · domain: os-systems · status: draft\n> X.\n\n## Heisenbug\n- A (auto)\n\n## Bit Flip\n- Pinned\n"
+        after = "# Name an x\nid: x · domain: os-systems · status: draft\n> X.\n"
+        p = pathlib.Path("x.md")
+        BE.check(before, after, p, owner=True, released=frozenset({"Pinned"}))  # passes
+        with self.assertRaises(BE.BankEditError):
+            BE.check(before, after, p, owner=False, released=frozenset({"Pinned"}))
+        with self.assertRaises(BE.BankEditError):
+            BE.check(before, after, p, owner=True)  # not released: a confirmed line is never deleted
+
+
 if __name__ == "__main__":
     unittest.main()
 

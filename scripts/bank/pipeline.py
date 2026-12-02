@@ -2,7 +2,7 @@
 """One resumable command per bank category: plan -> harvest -> filter -> compare -> escalate -> merge -> aliases ->
 recall -> links -> precision -> search -> report. Stdlib only.
 
-  python3 -I scripts/bank/pipeline.py <id> [--from <stage>] [--dry-run] [--force]
+  python3 -I scripts/bank/pipeline.py <id> [--from <stage>] [--dry-run] [--force] [--restart]
   python3 -I scripts/bank/pipeline.py --batch N [--from-rank K] [--jobs J] [--dry-run]
 
 Progress lives in scripts/bank/runs/<id>/state.json (per-stage status, timings, gates, warnings) and
@@ -1941,6 +1941,37 @@ def run_stages(run: Run, stages: list[str], dry: bool, force: bool) -> None:
         print(f"[{run.cid}] {stage}: done in {entry['seconds']}s", flush=True)
 
 
+def restart(cid: str) -> list[str]:
+    """Start a draft over: its tiers emptied, its run state, probe and mined outputs deleted; its plan, scope spec,
+    obvious draft, Inbox and logs kept. Why (2026-12-02): --from harvest --force on a built draft re-filtered into the
+    Inbox, because merge fills tiers only when a draft has none (anything new to a built category waits for the
+    owner), and recall reused the old probe, so three reruns reported the very same failure. Refused, loudly, unless
+    every tiered line is unconfirmed (auto) or one of the pipeline's own preliminary pins. Returns what it removed."""
+    run = Run(cid)
+    text = run.bank.read_text()
+    b = parse_bank(run.bank)
+    if b["status"] != "draft":
+        raise PipelineError(f"{cid}: --restart is for drafts only (status {b['status']!r})")
+    pins = run.state.get("pins") or {}
+    pinned = {pins.get("bitflip"), *pins.get("womm", [])} - {None}
+    confirmed = [a["name"] for h, lst in b["tiers"].items() for a in lst if not a["auto"] and a["name"] not in pinned]
+    if confirmed:
+        raise PipelineError(f"{cid}: --restart would delete confirmed lines {confirmed[:8]}: move them by hand first")
+    bank = BE.Bank(run.bank, text)
+    gone = [e.line(s)[2:] for s in BE.TIERS for e in bank.sections.get(s, [])]
+    for s in BE.TIERS:
+        bank.sections.pop(s, None)
+    try:  # the pins are the pipeline's own preliminary picks (state["pins"]): released for exactly this edit
+        BE.write(run.bank, text, bank.render(), owner=True, released=frozenset(pinned))
+    except BE.BankEditError as e:
+        raise PipelineError(f"{cid}: --restart refused by bankedit: {e}") from e
+    shutil.rmtree(run.mined, ignore_errors=True)
+    for p in run.dir.iterdir() if run.dir.exists() else []:
+        if p.name not in ("logs", "build.log", "plan-rejected.json"):
+            shutil.rmtree(p) if p.is_dir() else p.unlink()
+    return gone
+
+
 def run_category(cid: str, start: str | None, dry: bool, force: bool) -> int:
     run = Run(cid)
     b = parse_bank(run.bank)
@@ -2046,6 +2077,8 @@ def main() -> int:
     ap.add_argument("--from", dest="start", choices=STAGES, help="forget this stage and every later one, then run from it")
     ap.add_argument("--dry-run", action="store_true", help="print what would run; change nothing")
     ap.add_argument("--force", action="store_true", help="discard hand-run mined outputs / allow non-draft status")
+    ap.add_argument("--restart", action="store_true", help="a draft with nothing confirmed: empty its tiers, delete its run "
+                    "state, probe and mined outputs (plan, scope, Inbox kept), then run every stage")
     ap.add_argument("--batch", type=int, metavar="N", help="run the next N not-yet-done categories in design/triage/ranked.md order")
     ap.add_argument("--from-rank", type=int, default=1, metavar="K", help="with --batch: start at rank K")
     ap.add_argument("--jobs", type=int, default=1, help="with --batch: categories in parallel (default 1)")
@@ -2059,6 +2092,10 @@ def main() -> int:
             return run_batch(a.batch, a.from_rank, a.jobs, a.dry_run)
         if not a.id:
             ap.error("give a category id or --batch N")
+        if a.restart:
+            if a.start or a.dry_run:
+                ap.error("--restart runs every stage: no --from, no --dry-run")
+            print(f"[{a.id}] restart: removed {len(restart(a.id))} tiered lines, run state and mined outputs")
         return run_category(a.id, a.start, a.dry_run, a.force)
     except (PipelineError, llm.LLMError) as e:
         print(f"\nPIPELINE FAILED: {e}", file=sys.stderr)

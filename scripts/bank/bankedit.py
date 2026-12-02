@@ -255,7 +255,8 @@ def split(body: str) -> list[str]:
 # -------------------------------------------------------------------- the gate
 
 
-def check(before: str, after: str, path: pathlib.Path, owner: bool = False, approved: frozenset[str] = frozenset()) -> None:
+def check(before: str, after: str, path: pathlib.Path, owner: bool = False, approved: frozenset[str] = frozenset(),
+          released: frozenset[str] = frozenset()) -> None:
     """The invariants write() enforces (raises BankEditError). Exposed for tests and dry runs.
 
     Every confirmed line (tier line without " (auto)"; the owner's picks are confirmed lines) keeps its names, in
@@ -263,7 +264,9 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
     leaves the Bit Flip and Works on my machine sections, unless `owner=True` (an owner-asked edit: the repin, the
     Works on my machine re-pick, a fresh draft's fill), which lets lines move INTO or OUT OF those two sections and
     nothing more: a confirmed line elsewhere is still held to the rule. `approved`: confirmed answers (by name, never
-    a pick) the owner ticked for exactly this edit (a merge sheet): those may be merged away or lose an alias."""
+    a pick) the owner ticked for exactly this edit (a merge sheet): those may be merged away or lose an alias.
+    `released`: the pipeline's own preliminary picks of a draft being restarted (pipeline --restart), which may be
+    deleted; only with owner=True and only lines in the Bit Flip or Works on my machine sections."""
     b, a = Bank(path, before), Bank(path, after)
     if [l for l in b.head if l.strip()] != [l for l in a.head if l.strip()]:
         raise BankEditError(f"{path.name}: the title, id line or accepts changed")
@@ -275,8 +278,14 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
     wrong = sorted(n for n in approved if confirmed.get(n) in (None, *OWNER))
     if wrong:  # a typo or a pick must not pass silently
         raise BankEditError(f"{path.name}: approved names {wrong} are not confirmed, non-pick tier lines")
+    if released:
+        picks = {e.name for s in OWNER for e in b.sections.get(s, [])}
+        if not owner or not released <= picks:
+            raise BankEditError(f"{path.name}: released names {sorted(released - picks)} are not picks, or owner=False")
     tier_keys = {norm(n) for _, e in a.tiered() for n in e.names}
     for s, e in b.tiered():
+        if e.name in released and e.name not in after_by_name:
+            continue
         if e.name in approved:  # the owner ticked this line for this edit: merged away, or an alias dropped
             got = after_by_name.get(e.name)
             if got is None:
@@ -385,7 +394,8 @@ def bank_lock():
 
 
 def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str] | None = None,
-          owner: bool = False, index: bool = True, held: bool = False, approved: frozenset[str] = frozenset()) -> list[str]:
+          owner: bool = False, index: bool = True, held: bool = False, approved: frozenset[str] = frozenset(),
+          released: frozenset[str] = frozenset()) -> list[str]:
     """Check and write one bank file edit, then keep bank/links and bank/search keyed to its tiers. `before` is the
     text the edit was made from (a different file on disk is a stale edit). Returns the tiered answers new to the
     file: they need the names stages. `held`: the caller already holds the bank lock in this thread (checked)."""
@@ -395,7 +405,7 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
     with (contextlib.nullcontext() if held else bank_lock()):
         if path.read_text() != before:
             raise BankEditError(f"{path.name}: the file changed since it was read: redo the edit on the new file")
-        check(before, after, path, owner, approved)
+        check(before, after, path, owner, approved, released)
         old = {e.name for _, e in Bank(path, before).tiered()}
         new = {e.name for _, e in Bank(path, after).tiered()}
         for o, n in renames.items():
