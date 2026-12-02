@@ -4,7 +4,7 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - C | Compressed | Compressed Instructions | RVC | C extension (auto)
-- A | Atomic | Atomic Instructions | RV32A | RV64A (auto)
+- A | Atomic | Atomic Instructions | RV32A | RV64A | A extension (auto)
 
 ## Null pointer exception
 - M | Integer Multiplication and Division | RV32M | RV64M | M extension (auto)
@@ -83,7 +83,6 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - Ztso (auto)
 - Zmmul (auto)
 - Sstc | Supervisor-mode Timer Interrupts (auto)
-- A extension (auto)
 - Q | Quad-Precision Floating-Point | Q extension (auto)
 - P extension (auto)
 - Zk | Scalar Cryptography (auto)

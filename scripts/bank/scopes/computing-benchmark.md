@@ -18,6 +18,7 @@ A named benchmark: a standard test or suite that experts run to measure computin
 - Named benchmark suites and programs, current or historical, in any field of computing.
 - Model and task benchmarks in AI and machine learning when they carry a name (MMLU, HumanEval).
 - Named stress tests that are used as benchmarks (stress-ng, Prime95).
+- Benchmarking and load-testing tools (hyperfine, JMH, criterion, wrk, JMeter, Locust, k6): benchmarking-tool was folded in here on 2026-12-02 (owner).
 
 ## Out
 - Single workloads or scripts inside a suite: 429.mcf in SPEC CPU, a pgbench select-only script, a single MLPerf task.

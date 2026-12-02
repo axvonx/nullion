@@ -341,7 +341,7 @@ id: operating-system · domain: os-systems · status: approved
 - visionOS | rOS (auto)
 - SteamOS (auto)
 - XNU (auto)
-- Pick (auto)
+- Pick | Pick operating system (auto)
 - IBM System/38 CPF (auto)
 
 ## Race condition
@@ -399,7 +399,6 @@ id: operating-system · domain: os-systems · status: approved
 - ScreenOS (auto)
 - Windows 10 S | Windows 10 Cloud (auto)
 - PC/IX (auto)
-- Pick operating system (auto)
 - Auditor (auto)
 - watchOS 8 (auto)
 - XCP-ng (auto)

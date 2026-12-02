@@ -132,7 +132,7 @@ id: filesystem · domain: os-systems · status: approved
 - Boot File System (auto)
 - CMS file system | CMS Shared File System (auto)
 - Chiron FS (auto)
-- Episode filesystem (auto)
+- Episode filesystem | Episode (auto)
 - Fusion-io NVMFS (auto)
 - Hierarchical File System | Hierarchical File System (IBM MVS) | IBM HFS (auto)
 - StegFS | Steganographic file system (auto)
@@ -177,7 +177,6 @@ id: filesystem · domain: os-systems · status: approved
 - FLEX file system | Flex machine file system (auto)
 - PFS (auto)
 - Reliance (auto)
-- Episode (auto)
 - Soup (auto)
 
 ## Bit Flip

@@ -107,7 +107,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - OptimFROG (auto)
 - Shannon–Fano–Elias coding | Shannon–Fano–Elias (auto)
 - Grammar-based code (auto)
-- Sequitur algorithm (auto)
+- Sequitur algorithm | Sequitur (auto)
 - Lossless JPEG (auto)
 - JBIG (auto)
 - Huffyuv (auto)
@@ -119,7 +119,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac (auto)
 - WMA Lossless | Windows Media Audio 9 Lossless (auto)
 - JPEG-LS (auto)
-- Sequitur (auto)
 
 ## Bit Flip
 - Tunstall coding

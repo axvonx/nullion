@@ -265,5 +265,154 @@
    "stress-ng benchmark"
   ],
   "tier": "npe"
+ },
+ {
+  "name": "wrk",
+  "aliases": [
+   "wrk2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Locust",
+  "aliases": [
+   "locust.io"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "k6",
+  "aliases": [
+   "Grafana k6"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "JMeter",
+  "aliases": [
+   "Apache JMeter"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ApacheBench",
+  "aliases": [
+   "Apache HTTP benchmark"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "hey",
+  "aliases": [
+   "hey load generator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "siege",
+  "aliases": [
+   "Siege HTTP load tester"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "The Computer Language Benchmarks Game",
+  "aliases": [
+   "Benchmarks Game"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JMH",
+  "aliases": [
+   "Java Microbenchmark Harness"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Benchmark",
+  "aliases": [
+   "gbenchmark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "criterion",
+  "aliases": [
+   "criterion.rs"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BenchmarkDotNet",
+  "aliases": [
+   "Benchmark DotNet"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pytest-benchmark",
+  "aliases": [
+   "pytest benchmark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Benchmark.js",
+  "aliases": [
+   "Benchmark.js library"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hyperfine",
+  "aliases": [
+   "hyperfine CLI"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JetStream",
+  "aliases": [
+   "JetStream 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UnixBench",
+  "aliases": [
+   "Unix Bench",
+   "byte-unixbench"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HammerDB",
+  "aliases": [
+   "Hammer DB"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "memtier_benchmark",
+  "aliases": [
+   "memtier benchmark",
+   "memtier"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "redis-benchmark",
+  "aliases": [
+   "redis benchmark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gatling",
+  "aliases": [
+   "Gatling load tester"
+  ],
+  "tier": "npe"
  }
 ]

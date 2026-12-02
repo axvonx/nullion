@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-224 categories: 0 draft, 203 approved, 21 retired.
+224 categories: 0 draft, 202 approved, 22 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@
 | combinatorial-optimization-heuristic | Name a combinatorial optimization heuristic | data-graphics-algorithms | approved | 82 | 80 | 0 |
 | complexity-class | Name a complexity class | data-graphics-algorithms | approved | 193 | 191 | 12 |
 | computational-geometry-algorithm | Name a computational geometry algorithm | data-graphics-algorithms | approved | 78 | 77 | 0 |
-| computational-model | Name a computational model | data-graphics-algorithms | approved | 185 | 183 | 0 |
+| computational-model | Name a computational model | data-graphics-algorithms | approved | 184 | 182 | 0 |
 | concurrency-control-protocol | Name a concurrency control protocol | data-graphics-algorithms | approved | 62 | 61 | 0 |
 | conflict-free-replicated-data-type | Name a conflict-free replicated data type | data-graphics-algorithms | approved | 32 | 31 | 1 |
 | consensus-protocol | Name a consensus protocol | data-graphics-algorithms | approved | 68 | 67 | 0 |
@@ -24,7 +24,7 @@
 | database | Name a database | data-graphics-algorithms | approved | 246 | 244 | 2 |
 | distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | approved | 59 | 58 | 1 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | approved | 60 | 58 | 1 |
-| fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | approved | 57 | 56 | 0 |
+| fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | approved | 55 | 54 | 0 |
 | game-ai-technique | Name a game AI technique | data-graphics-algorithms | approved | 87 | 85 | 0 |
 | game-engine | Name a game engine | data-graphics-algorithms | approved | 168 | 166 | 2 |
 | gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 69 | 68 | 1 |
@@ -32,7 +32,7 @@
 | graphics-api | Name a graphics API | data-graphics-algorithms | approved | 32 | 30 | 0 |
 | image-filter | Name an image filter | data-graphics-algorithms | approved | 65 | 64 | 0 |
 | join-algorithm | Name a join algorithm | data-graphics-algorithms | approved | 53 | 52 | 3 |
-| lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 107 | 105 | 2 |
+| lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 106 | 104 | 2 |
 | map-projection | Name a map projection | data-graphics-algorithms | retired | 114 | 112 | 62 |
 | matrix-factorization | Name a matrix factorization | data-graphics-algorithms | approved | 55 | 54 | 2 |
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | approved | 66 | 65 | 0 |
@@ -50,12 +50,12 @@
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | approved | 76 | 74 | 0 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | approved | 60 | 59 | 1 |
 | query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | retired | 0 | 0 | 7 |
-| serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 63 | 59 | 3 |
+| serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 62 | 58 | 3 |
 | shading-technique | Name a shading technique | data-graphics-algorithms | approved | 97 | 78 | 0 |
 | sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 66 | 45 | 0 |
 | storage-engine | Name a storage engine | data-graphics-algorithms | approved | 64 | 62 | 1 |
 | stream-processing-system | Name a stream processing system | data-graphics-algorithms | approved | 63 | 62 | 0 |
-| string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | approved | 59 | 58 | 1 |
+| string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | approved | 58 | 57 | 1 |
 | string-similarity-measure | Name a string similarity measure | data-graphics-algorithms | approved | 59 | 58 | 0 |
 | texture-compression-format | Name a texture compression format | data-graphics-algorithms | approved | 37 | 36 | 4 |
 | time-series-database | Name a time-series database | data-graphics-algorithms | approved | 58 | 56 | 1 |
@@ -93,7 +93,7 @@
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | approved | 56 | 55 | 0 |
 | bootloader | Name a bootloader | hardware-security-history | approved | 62 | 61 | 0 |
 | bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | approved | 83 | 82 | 0 |
-| computing-benchmark | Name a computing benchmark | hardware-security-history | approved | 165 | 163 | 1 |
+| computing-benchmark | Name a computing benchmark | hardware-security-history | approved | 232 | 229 | 1 |
 | cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 69 | 68 | 5 |
 | cpu-socket | Name a CPU socket | hardware-security-history | approved | 78 | 77 | 0 |
 | cryptographic-attack | Name a cryptographic attack | hardware-security-history | approved | 103 | 101 | 0 |
@@ -124,7 +124,7 @@
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 65 | 64 | 0 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 57 | 56 | 4 |
 | public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | retired | 0 | 0 | 7 |
-| riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 78 | 77 | 0 |
+| riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 77 | 76 | 0 |
 | simd-extension | Name a SIMD extension | hardware-security-history | approved | 73 | 71 | 0 |
 | stream-cipher | Name a stream cipher | hardware-security-history | approved | 83 | 81 | 1 |
 | supercomputer-pre-2000 | Name a supercomputer built before 2000 | hardware-security-history | approved | 87 | 85 | 0 |
@@ -138,7 +138,7 @@
 | x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | approved | 75 | 74 | 0 |
 | x86-instruction | Name an x86 instruction | hardware-security-history | approved | 1045 | 1043 | 32 |
 | architectural-pattern | Name an architectural pattern | languages-tools | approved | 68 | 66 | 0 |
-| benchmarking-tool | Name a benchmarking tool | languages-tools | approved | 178 | 176 | 0 |
+| benchmarking-tool | Name a benchmarking tool | languages-tools | retired | 178 | 176 | 0 |
 | bug | Name a type of bug | languages-tools | approved | 117 | 93 | 0 |
 | bug-tracker | Name a bug tracker | languages-tools | approved | 60 | 59 | 1 |
 | build-tool | Name a build tool | languages-tools | approved | 79 | 78 | 0 |
@@ -172,7 +172,7 @@
 | python-stdlib-module | Name a Python standard library module | languages-tools | approved | 321 | 319 | 4 |
 | refactoring | Name a refactoring | languages-tools | approved | 76 | 75 | 3 |
 | rust-crate | Name a Rust crate | languages-tools | approved | 879 | 878 | 0 |
-| software-license | Name a software license | languages-tools | approved | 524 | 522 | 15 |
+| software-license | Name a software license | languages-tools | approved | 501 | 499 | 15 |
 | software-metric | Name a software metric | languages-tools | approved | 75 | 73 | 0 |
 | state-management-library | Name a state management library | languages-tools | approved | 61 | 59 | 1 |
 | static-analysis-tool | Name a static analysis tool | languages-tools | approved | 113 | 112 | 0 |
@@ -194,7 +194,7 @@
 | eap-method | Name an EAP method | os-systems | retired | 0 | 0 | 7 |
 | elf-section | Name an ELF section | os-systems | approved | 72 | 70 | 0 |
 | erasure-code | Name an erasure code | os-systems | retired | 0 | 0 | 7 |
-| filesystem | Name a filesystem | os-systems | approved | 166 | 164 | 7 |
+| filesystem | Name a filesystem | os-systems | approved | 165 | 163 | 7 |
 | http-status-code | Name an HTTP status code | os-systems | approved | 62 | 60 | 0 |
 | ieee-802-standard | Name an IEEE 802 standard | os-systems | approved | 105 | 104 | 0 |
 | kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 70 | 69 | 0 |
@@ -217,7 +217,7 @@
 | monitoring-system | Name a monitoring system | os-systems | approved | 67 | 66 | 0 |
 | network-protocol | Name a network protocol | os-systems | approved | 572 | 570 | 11 |
 | nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |
-| operating-system | Name an operating system | os-systems | approved | 2182 | 2161 | 5 |
+| operating-system | Name an operating system | os-systems | approved | 2181 | 2160 | 5 |
 | routing-protocol | Name a routing protocol | os-systems | approved | 76 | 74 | 1 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 130 | 128 | 7 |
 | socket-address-family | Name a socket address family | os-systems | approved | 61 | 60 | 0 |

@@ -1,5 +1,6 @@
 # Name a benchmarking tool
-id: benchmarking-tool · domain: languages-tools · status: approved
+id: benchmarking-tool · domain: languages-tools · status: retired
+<!-- Retired 2026-12-02 (owner): folded into computing-benchmark, which shared 111 of its 178 answers; its other 67 answers and aliases moved there. -->
 > Any named tool that measures the speed or load capacity of code or a command, with a published project or documentation.
 
 ## Off-by-one
